@@ -1,4 +1,9 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.20 (section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.21 (section W in a dungeon group as a healer)
+
+**0.7.21 over 0.7.20:** New weights for Holy Paladin (Stamina lower at 40-60, about 3.1 -> 2.0 of Strength at
+60; Spirit up across the levels) and Marksmanship Hunter (Stamina about half at 40-59; Spirit and Intellect up, Spirit
+above Agility at 10-19 where Forever's low-Spirit regen makes mana the limit). Both get one more small update after
+tonight's run. No new files: `/reload` is enough.
 
 **0.7.20 over 0.7.19:** New weights for Demonology and Destruction Warlock (small changes: the pet already kept
 warlocks alive) and Restoration Druid (fake deaths removed; Stamina and Intellect now both ~0.4-0.55 of spell power,
