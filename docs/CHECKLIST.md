@@ -1,4 +1,10 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.21 (section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.22 (section W in a dungeon group as a healer)
+
+**0.7.22 over 0.7.21:** Stamina fix part 3: new weights for Restoration Shaman, Holy and Protection Paladin, Beast
+Mastery and Marksmanship Hunter (first run on the new model), and a refresh for Shadow/Discipline/Holy Priest,
+Retribution, Enhancement, Feral, Restoration Druid and Elemental: the sim no longer runs from fights it would win with
+a heal, HoT or potion still available. Biggest effect: Resto Shaman Stamina down ~20% at 44-60. Protection Warrior is
+still to come.
 
 **0.7.21 over 0.7.20:** New weights for Holy Paladin (Stamina lower at 40-60, about 3.1 -> 2.0 of Strength at
 60; Spirit up across the levels) and Marksmanship Hunter (Stamina about half at 40-59; Spirit and Intellect up, Spirit

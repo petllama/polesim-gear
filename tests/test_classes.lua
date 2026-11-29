@@ -21,8 +21,8 @@ local WEBSITE = {
 	{ "warlock/affliction", 20, 11288, "ranged", 65.2 },      -- Greater Magic Wand
 	{ "warlock/destruction", 20, 6540, "gear", 0.126 },       -- Willow Pants (armor only)
 	{ "shaman/elemental", 40, 4007, "gear", 5.376 },          -- Overlinked Chain Armor (mail at 40)
-	{ "paladin/holy", 40, 7922, "gear", 66.72 },              -- Steel Plate Helm (plate at 40)
-	{ "paladin/holy", 40, 4068, "oh", 93.636 },               -- Chief Brigadier Shield
+	{ "paladin/holy", 40, 7922, "gear", 65.21 },              -- Steel Plate Helm (plate at 40)
+	{ "paladin/holy", 40, 4068, "oh", 91.773 },               -- Chief Brigadier Shield
 	{ "druid/balance", 60, 23197, "ranged", 0 },              -- Idol of the Moon: no stats (its effect isn't scored)
 	{ "shaman/restoration", 57, 22345, "ranged", 0 },         -- Totem of Tides
 }
