@@ -41,8 +41,22 @@ local function blocked(s, base, slot, why) return { score = s, gain = 0, base = 
 
 -- canDw: the character dual wields at this band (a one-hander may go into the off hand); rules: the
 -- spec's weapon-type rules. -> { score, gain, base, slot, note, equipped, blocked (the rule's reason:
--- never an upgrade) }
+-- never an upgrade), owned (equipped = the owned weapon in the bags the weapons are compared with:
+-- Equip.OwnedBase), vsOwned (a weapon compared with an owned set that has a bag item) }
+local compare
 function Equip.Compare(inst, w, cls, worn, canDw, rules)
+	local r = compare(inst, w, cls, worn, canDw, rules)
+	if r and (r.slot == 16 or r.slot == 17) then
+		local e = worn[r.slot]
+		if r.equipped then
+			r.owned = e and e.bag or nil
+		elseif (worn[16] and worn[16].bag) or (worn[17] and worn[17].bag) then
+			r.vsOwned = true
+		end
+	end
+	return r
+end
+compare = function(inst, w, cls, worn, canDw, rules)
 	if not inst then return nil end
 	local S = ns.Score
 	local function at(slot) local e = worn[slot] return e and e.score or 0, e end
@@ -111,4 +125,76 @@ function Equip.Compare(inst, w, cls, worn, canDw, rules)
 	local why = RANGED[inv] and Equip.RuleWhy(rules, "ranged", inst)
 	if why then return blocked(s, base, slot, why) end
 	return { score = s, gain = s - base, base = base, slot = slot }
+end
+
+-- Weapon swap (Options ownedBase, on by default): the weapons are compared with the best weapon SET the
+-- character owns, worn or in the bags, not only the one worn (a Feral druid wearing a healing staff out
+-- of form with a better mace in the bags gets upgrades over the mace). Sets follow the weapon set rule:
+-- a two-hander alone, a main hand / one-hander + an off hand (the off hand weapons dual wield allows),
+-- a one-hander alone; worn items count as options (keep the worn one-hander, swap the off hand). An
+-- owned item counts when the character can use it now (class, proficiency, required level, the spec's
+-- weapon-type rules) and its equip location is one the band's weapon style plays (Browser.Invs: the
+-- invs passed in). One physical item never fills both hands; a unique item not twice.
+-- worn: slot -> { inst, score } with these weights (Context.WornAt); owned: Live instances from the bags
+-- (inst.link); o = { w, cls, level, rules, mhInvs, ohInvs }.
+-- -> worn itself when no owned set beats the worn one (ties keep what is worn), else a copy whose 16/17
+-- are the best set; entries from the bags are { inst, score, bag = true }.
+local function has(list, inv)
+	for _, v in ipairs(list or {}) do if v == inv then return true end end
+	return false
+end
+function Equip.OwnedBase(worn, owned, o)
+	if not owned or #owned == 0 then return worn end
+	local S = ns.Score
+	local function usable(inst, role)
+		return Equip.CanUse(inst, o.cls, o.level) and (inst.rl or 0) <= o.level and not Equip.RuleWhy(o.rules, role, inst)
+	end
+	local w16, w17 = worn[16], worn[17]
+	local w2h = w16 and w16.inst.inv == 17
+	local mh, oh = {}, {}
+	if w16 then mh[1] = w16 end
+	if w17 and not w2h then oh[1] = w17 end
+	local any = false
+	for _, inst in ipairs(owned) do
+		if has(o.mhInvs, inst.inv) and usable(inst, "mh") then
+			mh[#mh + 1] = { inst = inst, score = S.Score(inst, o.w, o.cls, "mh"), bag = true }
+			any = true
+		end
+		if has(o.ohInvs, inst.inv) and usable(inst, "oh") then
+			oh[#oh + 1] = { inst = inst, score = S.Score(inst, o.w, o.cls, "oh"), bag = true }
+			any = true
+		end
+	end
+	if not any then return worn end
+	local function pairs2(a, b)
+		if a.inst == b.inst then return false end -- one physical item
+		return not (a.inst.unique and a.inst.id == b.inst.id)
+	end
+	local best = (w16 and w16.score or 0) + ((not w2h and w17) and w17.score or 0)
+	local bm, bo, found
+	for _, m in ipairs(mh) do
+		local total, partner = m.score, nil
+		if m.inst.inv ~= 17 then
+			for _, x in ipairs(oh) do
+				if x.score > 0 and pairs2(m, x) and (not partner or x.score > partner.score) then partner = x end
+			end
+			if partner then total = total + partner.score end
+		end
+		if total > best + 1e-6 then best, bm, bo, found = total, m, partner, true end
+	end
+	if not found then return worn end
+	local out = {}
+	for k, v in pairs(worn) do out[k] = v end
+	out[16], out[17] = bm, bo
+	return out
+end
+
+-- The owned set's weapons for display: base (OwnedBase's) -> "<item> (in bags)[ + <item>]" when one of
+-- them is in the bags, else nil.
+function Equip.OwnedText(base)
+	local a, b = base and base[16], base and base[17]
+	if not ((a and a.bag) or (b and b.bag)) then return nil end
+	local function name(e) return (e.inst.name or "?") .. (e.bag and " (in bags)" or "") end
+	if a and b then return name(a) .. " + " .. name(b) end
+	return name(a or b)
 end
