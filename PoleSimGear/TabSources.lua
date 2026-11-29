@@ -218,8 +218,14 @@ local function initDetail(row, d)
 		local ok, z = pcall(function() return codex.Zone(d.src.zoneId) end)
 		if ok and type(z) == "table" and z.name then sub = sub .. ", " .. z.name end
 	end
-	sub = sub .. ns.LevelText(d.at, "  (level ", ")")
-	row.item:Set(d.c.inst, sub)
+	local level = ns.LevelText(d.at, "  (level ", ")")
+	row.item:Set(d.c.inst, sub .. level)
+	-- a craft: its materials' cost after the profession, as much as the row's width shows (Reagents.lua)
+	if d.src and d.src.kind == "crafted" then
+		local spell = ns.Reagents.SpellFor(d.c.inst.id, d.src)
+		local full, short = ns.Reagents.Tags(spell and ns.Reagents.Cost(spell))
+		if full then ns.Reagents.FitText(row.item.sub, sub, ns.Reagents.Gold(full), ns.Reagents.Gold(short), " · ", level) end
+	end
 	if d.rare then row.item:SetDim(true) end
 	row.delta:SetText(S.Signed(d.gain))
 	row.star:Set(ns.Wishlist.Has(d.c.inst))

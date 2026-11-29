@@ -74,7 +74,7 @@ end
 
 -- One Codex source -> { kind = "quest"|"dungeon"|"crafted"|"vendor"|"world", ok, why, text, where,
 -- + the kind's grouping fields (quest: questId, title, level, zoneId, elite, needs; dungeon: instanceKey,
--- npcName, boss, container, chance, levels; crafted: profession, skill, skillLine; vendor: npcId,
+-- npcName, boss, container, chance, levels; crafted: profession, skill, skillLine, spell; vendor: npcId,
 -- npcName, cost, zoneId, spot) } | nil   (dungeon: a drop or a container in a dungeon)
 -- generic: the item is a generic world drop (Sources.GenericWorld): its in-instance drops and containers
 -- are BoE / World views (with `where`), never dungeon ones.
@@ -154,7 +154,7 @@ function Sources.View(src, codex, player, lim, generic)
 		local need = math.floor((src.skill or 0) / 5)
 		return {
 			kind = "crafted", ok = need <= lim, why = need > lim and ("skill " .. src.skill .. " (about level " .. need .. ")") or nil,
-			profession = src.profession, skill = src.skill, skillLine = src.skillLine,
+			profession = src.profession, skill = src.skill, skillLine = src.skillLine, spell = src.spell,
 			text = "Crafted: " .. (src.profession or "a profession") .. (src.skill and (" " .. src.skill) or ""),
 		}
 	elseif src.type == "world" then

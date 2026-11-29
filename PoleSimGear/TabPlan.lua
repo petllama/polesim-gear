@@ -127,9 +127,13 @@ local function fill(row, e)
 			sub = sub and (sub .. "  " .. tag) or tag
 		end
 		row.plan:Set(r.c.inst, sub)
+		local k = primaryKind(r)
+		if k == "crafted" then -- a craft: its materials' cost when the width has room (Reagents.lua)
+			local full, short = ns.Reagents.RowTags(r.c)
+			if full then ns.Reagents.FitText(row.plan.sub, sub, ns.Reagents.Gold(full), ns.Reagents.Gold(short), "  ") end
+		end
 		row.delta:SetText(S.Signed(r.gain))
 		row.pct:SetText(S.Pct(r.gain, r.base)) -- over everything it replaces (main + off hand for a staff)
-		local k = primaryKind(r)
 		row.srcIcon:SetTexture(k and S.KIND_ICON[k])
 		row.srcIcon:SetShown(k ~= nil)
 		row.kind:SetText(k and S.KIND_SHORT[k] or "")

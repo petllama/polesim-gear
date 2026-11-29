@@ -15,6 +15,7 @@ Core.lua
 Data\Weights.lua
 Data\Suffixes.lua
 Data\Items.lua
+Data\Reagents.lua
 Items.lua
 Score.lua
 Bands.lua
@@ -37,6 +38,7 @@ View.lua
 Groups.lua
 Waypoint.lua
 AH.lua
+Reagents.lua
 Style.lua
 Window.lua
 TabPlan.lua

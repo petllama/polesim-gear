@@ -321,6 +321,7 @@ end
 function Win.Refresh()
 	if not visible() then return end
 	pass = {}
+	if ns.Reagents then ns.Reagents.Reset() end -- material prices read again (an Auctionator scan since)
 	local ok, err = pcall(redrawAll)
 	pass = nil
 	if not ok then error(err, 0) end
@@ -819,7 +820,15 @@ end
 -- first: our lines say so).
 local function itemLoaded(id, success)
 	local t = shown(GameTooltip and GameTooltip.GetOwner and GameTooltip:GetOwner())
-	if not (t and t.id == id) then return end
+	if not t then return end
+	if t.id ~= id then
+		-- a material's name the Materials block waits for (Reagents.Name asked for it once)
+		if ns.Reagents and ns.Reagents.IsWaiting(id) then
+			if drawing then C_Timer.After(0, function() if shown(t.owner) == t then drawTip(t) end end)
+			else drawTip(t) end
+		end
+		return
+	end
 	local fallback = success == false or ns.Items.IsMissing(id)
 	-- already the game's tooltip of a loaded item: nothing to redraw (Auctionator's hook fires these
 	-- events from inside SetHyperlink for every item shown)
@@ -879,6 +888,11 @@ function Win.RowLines(r, ctx, band, hint, extra)
 	end
 	if type(extra) == "string" then extra = { extra } end
 	for _, line in ipairs(extra or {}) do GameTooltip:AddLine(line, 1, 0.82, 0, true) end
+	-- a crafted item: its materials with prices (Reagents.lua); an error there never costs the tooltip
+	if ns.Reagents then
+		local ok, err = pcall(ns.Reagents.AddTooltip, r.c)
+		if not ok then ns.ReportOnce("reagents:" .. tostring(inst.id), err) end
+	end
 	if type(hint) == "table" then
 		for _, line in ipairs(hint) do GameTooltip:AddLine(line, 0.6, 0.6, 0.6, true) end
 	elseif hint then GameTooltip:AddLine(hint, 0.6, 0.6, 0.6, true) end

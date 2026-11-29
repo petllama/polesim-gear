@@ -152,6 +152,10 @@ function Tab.Init(row, d)
 	if s and s.route then sub = sub .. " " .. S.Colour(C.blue) .. ns.Route.Tag(s.route) .. "|r" end -- "in 12 steps"
 	if s and s.needs then sub = sub .. " " .. S.Colour(C.orange) .. "needs: " .. s.needs .. " first|r" end
 	row.item:Set(d.c.inst, sub)
+	if s and s.kind == "crafted" then -- a craft: its materials' cost when the width has room (Reagents.lua)
+		local full, short = ns.Reagents.RowTags(d.c)
+		if full then ns.Reagents.FitText(row.item.sub, sub, ns.Reagents.Gold(full), ns.Reagents.Gold(short), "  ") end
+	end
 	row.level:SetText(ns.LevelText(d.at or d.c.rl, "lvl "))
 	row.delta:SetText(S.Signed(d.gain))
 	row.pct:SetText(S.Pct(d.gain, d.base)) -- over everything it replaces (main + off hand for a staff)
