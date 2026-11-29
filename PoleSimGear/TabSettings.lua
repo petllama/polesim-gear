@@ -34,7 +34,7 @@ Tab.SWITCHES = {
 	{ "Update notices (joins a hidden PoleSimGear channel)", function() return ns.Options.Get("shareVersion") end,
 		function(on) ns.Options.Set("shareVersion", on) end },
 }
-local ROW = 24
+local ROW = 22 -- (22 since the weapon swap switch: the left column still fits the default window height)
 Tab.SWITCH_W = 520 -- the left column's switches: box + label (the right column starts at 590)
 
 -- the minimum gain choices: { { value, text } }

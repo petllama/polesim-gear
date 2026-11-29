@@ -177,6 +177,13 @@ return {
 		for _, sw in ipairs(Tab.SWITCHES) do
 			T.ok(U.textWidth(sw[1], 12) <= Tab.SWITCH_W - 20, sw[1] .. " (" .. U.textWidth(sw[1], 12) .. " px)")
 		end
+		-- the left column (switches ... the healer note) ends inside the content at the default size
+		local f = _G.PoleSimGearFrame
+		resize(f, 980, 600)
+		local p = fx.tab("settings")
+		local pt = p.healer.points[1]
+		local y = pt[#pt]
+		T.ok(-y + 16 <= f.content.h, "healer note bottom " .. (-y + 16) .. " of " .. f.content.h)
 		fx.done()
 	end,
 	other_tabs_fit_and_stretch = function()
