@@ -804,6 +804,41 @@ Expected: one line: the main-hand plan and its gain, then `true nil` when the be
 - Choose an off hand as your pick: the Main hand row becomes the best one-hander (no staff);
 - header progress: "N / 14".
 
+**K25. Near quests only when at least half as good.** Covered by K23's new bullet: on a slot where an
+upcoming guide quest gains less than half of the best overall, the Gear Plan row is the best overall and
+its tooltip names the quest ("Upcoming guide quest: <item> +N (less than half the gain of the best, so not
+suggested)"). Settings: hover the switch "Prefer upcoming guide quests (within 2 levels, when at least
+half as good)": a tooltip explains the rule.
+
+**K26. Weapon swap: compare with the best weapon you own.** Any class with two weapon sets, e.g. a druid
+wearing a staff with a better (for the spec PoleSim scores) mace in the bags. Settings: "Compare weapons
+with the best weapon I own (bags included)" is ticked (also on an old install: default on); hover explains.
+What the weapons are compared with now:
+
+```
+/run local c=PoleSimGear.Context.Get() for _,s in ipairs({16,17}) do local e=c.worn[s] print(s,e and e.inst.name,e and e.bag,c.equipped[s] and c.equipped[s].inst.name) end
+```
+
+Expected: `16 <mace> true <staff>` (the base from the bags, the worn staff after it) and `17 nil nil nil`.
+Then:
+- Gear Plan, Main hand row: Current item = the mace with gold "in bags"; hover: the mace's tooltip, "In
+  your bags: better than what you wear ...", "You wear: <staff> (N)", the Settings hint; the suggestion's
+  gain is over the mace (e.g. Taran Icebreaker +39 rather than +124 over the staff); row hover: "Gain over
+  your best weapons" and "compared with <mace> (in bags)"; the equipped strip's main-hand tooltip says the
+  same;
+- header gear score unchanged by the switch (it counts what you wear);
+- hover the mace in your bags: "your best weapon", no green arrow on it; hover the worn staff: a negative
+  gain, "compared with <mace> (in bags), the best weapons you own"; Shift: "minus best owned";
+- move the mace to the bank (or sell it to a vendor and buy it back): within ~1 s the Gear Plan rebuilds
+  against the staff; put it back: against the mace. Looting junk or moving other items does not rebuild
+  (no "Scoring items..." flash);
+- equip the mace (`/psg` stays open): nothing changes in the plan (the base is the same mace, now worn);
+  swap back to the staff: same;
+- loot or buy a weapon better than the mace: the equip prompt still asks ("Upgrade +N"), though the new
+  weapon has become the base (no arrow on it in the bags);
+- untick the switch: the Main hand row is compared with the staff again (no "in bags"); tick it again;
+- a weapon in the bags the class can't use, or above your level, is never the base.
+
 ## L. Later in the session (or another session)
 
 **L1. Arrows follow changes.** Level up, change talents or equip something: within a moment the arrows
@@ -1302,6 +1337,8 @@ Then `/psg export` as usual (R8): the upload works and the confirmation code cle
 | K21 | item tooltips in the window (suffix stats, one score block, Shift compare, current item) | |
 | K22 | Polestar route: "in N steps", count drops after a step, other tab / next guide | |
 | K23 | upcoming guide quests over BiS: "near quest", "BiS +N", Suggested, setting off | |
+| K25 | near quest under half of BiS: BiS stays, tooltip names the quest; switch hover | |
+| K26 | weapon swap: base from the bags ("in bags"), tooltips, no arrow on the base, bag/bank moves rebuild, prompt still asks, switch off | |
 | L1 | arrows follow changes | |
 | L2 | other character not asked | |
 | M1 | mage: spec auto-detect, context | |
