@@ -14,6 +14,19 @@ Spec.ORDER = {
 	warrior = { "arms", "fury", "protection" }, rogue = { "assassination", "combat", "subtlety" },
 	hunter = { "beastmastery", "marksmanship", "survival" },
 }
+-- Specs a player picks by hand (Settings > Spec, /psg spec) that the talents never name: PoleSim's Feral
+-- bear tank ("bear") has the same Feral tree as the cat build, so detection keeps saying "feral" and only
+-- the player's choice selects the tank's weights (listed after the class's columns, when it has weights).
+Spec.EXTRA = { druid = { "bear" } }
+-- Display names where the key alone is ambiguous (the website's labels: 'Feral Druid (cat)' / '(tank)').
+Spec.TITLES = { druid = { feral = "Feral (cat)", bear = "Feral (tank)" } }
+
+-- cls, key -> the spec's display name ("Shadow", "Feral (tank)")
+function Spec.Title(cls, key)
+	local t = cls and Spec.TITLES[cls] and key and Spec.TITLES[cls][key]
+	return t or ((key or ""):gsub("^%l", string.upper))
+end
+
 -- The spec with no talent points: armory.DEFAULT_BUILD, shipped in Data/Weights.lua (the website's),
 -- except the hybrids, which start as casters here (CASTER_DEFAULT, when that spec has weights).
 Spec.CASTER_DEFAULT = { druid = "balance", shaman = "elemental", paladin = "holy" }
@@ -119,12 +132,15 @@ function Spec.Supported(cls, key)
 	return sd ~= nil and sd ~= false and (not sd.needsWeaponModel or sd.weaponModel ~= nil)
 end
 
--- The class's specs with weights (the ones a player can pick): its talent columns in order, else its
--- weight files by name.
+-- The class's specs with weights (the ones a player can pick): its talent columns in order, then its
+-- hand-picked specs (EXTRA), else its weight files by name.
 function Spec.Keys(cls)
 	local out = {}
 	if Spec.ORDER[cls] then
 		for _, k in ipairs(Spec.ORDER[cls]) do
+			if Spec.Supported(cls, k) then out[#out + 1] = k end
+		end
+		for _, k in ipairs(Spec.EXTRA[cls] or {}) do
 			if Spec.Supported(cls, k) then out[#out + 1] = k end
 		end
 		return out

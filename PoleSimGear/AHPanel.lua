@@ -226,7 +226,7 @@ end
 function P.SpecText()
 	local ctx = ctxNow()
 	if not (ctx and ctx.spec) then return "" end
-	return format("Scored for: %s (%s)", S.Title(ctx.spec), ctx.specSource or "talents")
+	return format("Scored for: %s (%s)", ns.Spec.Title(ctx.cls, ctx.spec), ctx.specSource or "talents")
 end
 
 -- Rows per slot key in the results -> counts

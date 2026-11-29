@@ -19,13 +19,18 @@ game when updating to them).
 | Warrior | Arms, Fury, Protection†                 | Arms          |
 | Rogue   | Assassination, Combat, Subtlety         | Combat        |
 | Hunter  | Beast Mastery, Marksmanship, Survival   | Beast Mastery |
-| Druid   | Balance, Feral, Restoration             | Balance       |
+| Druid   | Balance, Feral (cat), Restoration, Feral (tank)‡ | Balance |
 | Shaman  | Elemental, Enhancement, Restoration     | Elemental     |
 | Paladin | Holy, Retribution, Protection†          | Holy          |
 
 \* The spec used before you have spent any talent points (below level 10). Druids, shamans and paladins
 start on their caster spec (the website's import starts them on Feral, Enhancement and Retribution).
 You can pick another in Settings (or `/psg spec`) at any time.
+
+‡ Feral (tank) is PoleSim's bear-tank leveling build (questing in Bear Form). Its talents use the same
+Feral tree as the cat build, so the addon can't tell them apart: Automatic always means Feral (cat), and
+you pick Feral (tank) in Settings > Spec or with `/psg spec bear`; the choice is kept for the character.
+It is listed once its weights ship; like the other tanks its weights are less certain.
 
 † Tanks (since 0.7.1): Protection weights are less certain than the others: Stamina, armor and
 avoidance rest on the least validated parts of PoleSim's model (the Weights tab says so). Prot Paladin:
@@ -265,7 +270,8 @@ needed the first time (not just `/reload`).
 
 - `/psg`: open or close the window.
 - `/psg spec`: the spec in use and your talent points; `/psg spec auto` or `/psg spec <name>` (e.g.
-  `shadow`, `frost`, `balance`) chooses it (only specs with weights). Automatic = the talent tree with
+  `shadow`, `frost`, `balance`, `bear` for Feral (tank)) chooses it (only specs with weights; Feral (tank) is
+  never chosen automatically). Automatic = the talent tree with
   the most points; a tie goes as on the website's import, to the spec name later in the alphabet (Frost
   over Fire over Arcane, Shadow over Holy over Discipline, Destruction over Demonology over Affliction,
   Restoration over Feral over Balance, Restoration over Enhancement over Elemental, Retribution over
