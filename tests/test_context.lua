@@ -169,6 +169,89 @@ return {
 		ns.Context.Get()
 		T.eq(#W.timers, 1, "entering the world tries again")
 	end,
+	-- Weapon swap (Options ownedBase, on by default): ctx.worn's weapons are the best set owned, bags
+	-- included (a druid wearing a healing staff with a better mace in the bags: the mace); ctx.equipped
+	-- keeps what is worn. Off -> the worn staff. Bag changes are checked once per burst, after
+	-- OWNED_DELAY, and rescore only when the owned base's weapons change.
+	owned_weapons = function()
+		local W = require("wow")
+		local ns = T.addon({ "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua", "Score.lua",
+			"Bands.lua", "Spec.lua", "Equip.lua", "Live.lua", "Context.lua", "Options.lua", "Sources.lua", "Browser.lua" })
+		local savedItem, savedContainer = _G.C_Item, _G.C_Container
+		W.class = { "Druid", "DRUID", 11 }
+		W.level = 30
+		_G.PoleSimGearDB, _G.PoleSimGearCharDB = {}, {}
+		ns._frame.scripts.OnEvent(ns._frame, "ADDON_LOADED", "PoleSimGear")
+		-- items: id -> { name, equipLoc, classID, subclassID, sp, minLevel }
+		local ITEMS = {
+			[990001] = { "Staff of Lore", "INVTYPE_2HWEAPON", 2, 10, 5 },
+			[990002] = { "Mace", "INVTYPE_2HWEAPON", 2, 5, 30 },
+			[990003] = { "Greatsword", "INVTYPE_2HWEAPON", 2, 8, 90 }, -- druids can't use swords
+			[990004] = { "Cloth Belt", "INVTYPE_WAIST", 4, 1, 3 },
+			[990005] = { "Big Mace", "INVTYPE_2HWEAPON", 2, 5, 90, 31 }, -- required level 31
+		}
+		local function link(id) return "|cff1eff00|Hitem:" .. id .. "::::::::30|h[" .. ITEMS[id][1] .. "]|h|r" end
+		_G.C_Item = {
+			GetItemInfo = function(l)
+				local d = ITEMS[tonumber(l:match("item:(%d+)"))]
+				return d[1], l, 2, 30, d[6] or 25, "", "", 1, d[2], 134, 0, d[3], d[4]
+			end,
+			GetItemStats = function(l) return { ITEM_MOD_SPELL_POWER_SHORT = ITEMS[tonumber(l:match("item:(%d+)"))][5] } end,
+			GetItemInfoInstant = function(l)
+				local id = tonumber(l:match("item:(%d+)"))
+				return id, "", "", ITEMS[id][2]
+			end,
+		}
+		_G.GetInventoryItemLink = function(_, slot) return slot == 16 and link(990001) or nil end
+		local bag = { link(990002), link(990004) }
+		_G.C_Container = {
+			GetContainerNumSlots = function(b) return b == 0 and 6 or 0 end,
+			GetContainerItemInfo = function(b, s) return b == 0 and bag[s] and { hyperlink = bag[s] } or nil end,
+		}
+		local C = ns.Context
+		T.eq(ns.Options.Get("ownedBase"), true, "on by default")
+		local ctx = C.Get()
+		T.eq(ctx.cls, "druid")
+		T.eq(ctx.equipped[16].inst.name, "Staff of Lore", "equipped: what is worn")
+		T.eq(ctx.worn[16].inst.name, "Mace", "the comparison base: the mace in the bags"); T.eq(ctx.worn[16].bag, true)
+		T.eq(ctx.baseKey, "990002:0b/-")
+		T.eq(C.At(32).worn[16].inst.name, "Mace", "coming levels too")
+		T.eq(C.At(32).equipped[16].inst.name, "Staff of Lore")
+		T.eq(C.BaseWithout(link(990002))[16].inst.name, "Staff of Lore", "the mace itself is compared with the staff")
+		-- the option off: the worn staff (a STATE on the switch)
+		local changed = 0
+		ns.On("SCORES_CHANGED", function() changed = changed + 1 end)
+		ns.Options.Set("ownedBase", false)
+		T.eq(changed, 1)
+		T.eq(C.Get().worn[16].inst.name, "Staff of Lore"); T.eq(C.Get().worn, C.Get().equipped)
+		ns.Options.Set("ownedBase", true)
+		T.eq(C.Get().worn[16].inst.name, "Mace")
+		changed = 0
+		-- bag bursts: one check after the delay; an unrelated change (a belt moved) does not rescore
+		W.timers = {}
+		bag[3] = link(990004)
+		for _ = 1, 4 do ns._frame.scripts.OnEvent(ns._frame, "BAG_UPDATE_DELAYED") end
+		T.eq(#W.timers, 1, "one check per burst")
+		W.flush()
+		T.eq(changed, 0, "the base did not change")
+		-- unusable weapons in the bags change nothing: a sword, a mace for level 31
+		bag[4], bag[5] = link(990003), link(990005)
+		ns._frame.scripts.OnEvent(ns._frame, "BAG_UPDATE_DELAYED")
+		W.flush()
+		T.eq(changed, 0, "unusable: ignored")
+		-- the mace leaves the bags (sold, banked): one rescore, back to the staff
+		bag[1] = nil
+		ns._frame.scripts.OnEvent(ns._frame, "BAG_UPDATE_DELAYED")
+		W.flush()
+		T.eq(changed, 1, "the base changed: rescore")
+		T.eq(C.Get().worn[16].inst.name, "Staff of Lore")
+		-- the option off: bag events are not even checked
+		ns.Options.Set("ownedBase", false)
+		W.timers = {}
+		ns._frame.scripts.OnEvent(ns._frame, "BAG_UPDATE_DELAYED")
+		T.eq(#W.timers, 0)
+		_G.C_Item, _G.C_Container, W.level = savedItem, savedContainer, 20
+	end,
 	-- Best suffixes are kept per item and band until the scores change.
 	best_suffix_cached = function()
 		local ns = T.addon(FILES)

@@ -133,6 +133,14 @@ function Plan.Why(model, key, pick, ahead, filters)
 		end
 	end
 	local r = find(model.now[key]) or find((model.coming or {})[key]) or find((model.under2h or {})[key])
+	if not r and (key == "mainhand" or key == "offhand") then
+		-- weapon swap: the pick is the owned weapon in the bags the weapons are compared with
+		local ctx = ns.Context and ns.Context.Get()
+		for _, slot in ipairs({ 16, 17 }) do
+			local e = ctx and ctx.worn and ctx.worn[slot]
+			if e and e.bag and ns.Browser.KeyOf(e.inst) == pick then return "in your bags: your best weapon, the base of the comparisons" end
+		end
+	end
 	if not r then return "not available now (quest done, retired, or no longer an upgrade)" end
 	if r.at and r.at > model.level + (ahead or 0) then
 		return string.format("needs level %d (look ahead +%d)", r.at, r.at - model.level)
@@ -173,7 +181,10 @@ function Plan.ClearWorn(worn)
 end
 
 -- Equipping a picked item (any score change: Context fires SCORES_CHANGED after STATE) clears its pick.
+-- Worn means really worn (ctx.equipped): a picked weapon that is only the owned base in the bags (weapon
+-- swap) stays picked until it is put on.
 ns.On("SCORES_CHANGED", function()
 	local ctx = ns.Context and ns.Context.Get()
-	if ctx and ctx.worn then Plan.ClearWorn(ctx.worn) end
+	local worn = ctx and (ctx.equipped or ctx.worn)
+	if worn then Plan.ClearWorn(worn) end
 end)

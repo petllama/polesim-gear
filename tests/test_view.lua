@@ -84,6 +84,19 @@ return {
 		st.ahead = 5
 		T.eq((ns.View.Progress(m, worn, st)), total - 1, "progress counts upgrades available NOW")
 	end,
+	-- Weapon swap: worn = the owned base (a staff in the bags). No weapon upgrade over it: the weapon set
+	-- counts done, unless the player picked that bag staff (picks count once worn: not yet).
+	progress_owned_weapon = function()
+		local st = { spec = "shadow", filters = ALL, ahead = 0, show = "upgrades" }
+		local base = { [16] = { inst = { id = 77, inv = 17, name = "Bag Staff" }, score = 30, bag = true } }
+		local ns = load()
+		local m = { level = 20, now = {}, coming = {} }
+		local done, total = ns.View.Progress(m, base, st)
+		T.eq(done, total, "nothing planned anywhere")
+		ns = load({ plan = { shadow = { mainhand = "77:0" } } })
+		done, total = ns.View.Progress(m, base, st)
+		T.eq(done, total - 1, "picked, still in the bags")
+	end,
 	-- st.preferQuest: the suggestion is the best upgrade from an upcoming guide quest within 2 levels of
 	-- the model's level (the player's, not the look ahead); off -> the best overall.
 	near_quest_suggestion = function()

@@ -79,7 +79,10 @@ end
 
 -- Header progress: slots done / slots. Done = the plan item is worn (its pick was cleared, Plan.ClearWorn)
 -- or no upgrade is available NOW under the source filters (look ahead not counted). Main and off hand
--- count once: the weapon set is done when View.Weapons plans neither hand.
+-- count once: the weapon set is done when View.Weapons plans neither hand. With the weapon swap option
+-- (worn = the owned base, Context.BaseAt) "no upgrade" is measured against the best weapons owned, so a
+-- weapon swapper whose best weapon is in the bags is done; a picked weapon still counts only once worn
+-- (ClearWorn reads ctx.equipped).
 function View.Progress(model, worn, st)
 	local done, total = 0, 1
 	for _, def in ipairs(B.SLOTS) do
@@ -96,7 +99,14 @@ function View.Progress(model, worn, st)
 		end
 	end
 	local mh, oh = View.Weapons(model, worn, { spec = st.spec, filters = st.filters }, 0)
-	if not (mh.plan or oh.plan) then done = done + 1 end
+	-- a picked weapon that is the owned base in the bags is not worn yet: not done
+	local inBags = false
+	for _, slot in ipairs({ 16, 17 }) do
+		local e = worn[slot]
+		local k = e and e.bag and B.KeyOf(e.inst)
+		if k and (k == ns.Plan.Get(st.spec, "mainhand") or k == ns.Plan.Get(st.spec, "offhand")) then inBags = true end
+	end
+	if not (mh.plan or oh.plan or inBags) then done = done + 1 end
 	return done, total
 end
 
@@ -180,9 +190,11 @@ function View.Weapons(model, worn, st, ahead)
 		local p = oh.plan
 		local d
 		if p then
-			local names = W2 and (wm.inst.name or "?")
-				or (wm and wo and ((wm.inst.name or "?") .. " + " .. (wo.inst.name or "?")))
-				or (wm and wm.inst.name) or (wo and wo.inst.name) or "empty hands"
+			-- (weapon swap: an owned weapon from the bags says so)
+			local function nm(x) return (x.inst.name or "?") .. (x.bag and " (in bags)" or "") end
+			local names = W2 and nm(wm)
+				or (wm and wo and (nm(wm) .. " + " .. nm(wo)))
+				or (wm and nm(wm)) or (wo and nm(wo)) or "empty hands"
 			local text = string.format("Weapon set: %s over %s", ns.Style and ns.Style.Signed(mp.gain) or string.format("%+.1f", mp.gain), names)
 			d = copy(mp, { gain = mp.own, setGain = mp.gain, setText = text, note = "with " .. (p.c.inst.name or "?") .. " (also planned)" })
 			local od = copy(p, { gain = ohOwn(p), base = W2 and 0 or p.base, setGain = mp.gain, setText = text,

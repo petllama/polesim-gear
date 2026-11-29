@@ -26,6 +26,9 @@ Tab.SWITCHES = {
 	{ Tab.PREFER_QUEST, function() return ns.Options.Get("preferQuest") end,
 		function(on) ns.Options.Set("preferQuest", on) end,
 		"A slot's suggestion is an upgrade from a quest coming up on your Polestar guide (quest and item within 2 levels of yours) instead of the best overall, when it gains at least half as much as the best." },
+	-- weapon swap (Context.BaseAt, Options ownedBase, on by default)
+	{ ns.Window.OWNED_SWITCH, function() return ns.Options.Get("ownedBase") end, function(on) ns.Options.Set("ownedBase", on) end,
+		"For players who swap weapons (a healing staff out of form, a mace in forms): weapon upgrades, arrows and tooltips are compared with the best weapon set you own, worn or in your bags (not the bank), instead of only the one you wear. Gear score and progress still count what you wear." },
 	{ "Ask to equip upgrades I pick up", function() return ns.Options.Get("askEquip") end, function(on) ns.Options.Set("askEquip", on) end },
 	-- Update.lua: off = leave the channel, send nothing
 	{ "Update notices (joins a hidden PoleSimGear channel)", function() return ns.Options.Get("shareVersion") end,

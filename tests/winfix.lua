@@ -78,6 +78,13 @@ function F.load(opts)
 	local worn = opts.worn or { [1] = { inst = { id = 999001, name = "Old Hat", quality = 1, icon = "inv_helmet_01", inv = 1, stats = {} }, score = 1 } }
 	local unsupported = opts.unsupportedSpec
 	local canDw = ns.Context.CanDw -- the real rule (class Dual Wield level + the band's "dw" style)
+	-- opts.owned: weapons in the bags (instances with a link): the weapon swap base (Equip.OwnedBase, the
+	-- real rule) while the option ownedBase is on; ctx.equipped = opts.worn
+	local function base(b, s, dw)
+		if not (opts.owned and ns.Options.Get("ownedBase")) then return worn end
+		return ns.Equip.OwnedBase(worn, opts.owned, { w = b.w, cls = cls, level = L, rules = s.rules,
+			mhInvs = ns.Browser.Invs({ key = "mainhand" }, b.style, dw), ohInvs = ns.Browser.Invs({ key = "offhand" }, b.style, dw) })
+	end
 	ns.Context = {
 		CanDw = canDw,
 		ClassKey = function() return cls end,
@@ -96,12 +103,20 @@ function F.load(opts)
 				band, lo, sd = ns.Bands.For(cls, key, L)
 			end
 			return { cls = cls, spec = key, specSource = source, level = L, lo = lo, band = band,
-				ref = sd.ref, w = band.w, worn = worn, faction = who[1], classBit = ns.DATA.proficiency[cls].bit, raceBit = who[2],
-				canDw = canDw(cls, L, band), rules = sd.rules }
+				ref = sd.ref, w = band.w, worn = base(band, sd, canDw(cls, L, band)), equipped = worn, faction = who[1],
+				classBit = ns.DATA.proficiency[cls].bit, raceBit = who[2], canDw = canDw(cls, L, band), rules = sd.rules }
 		end,
 		At = function(L2)
 			local b, l = ns.Bands.For(cls, spec, L2)
-			return { band = b, lo = l, w = b.w, worn = worn, canDw = canDw(cls, L2, b), rules = sd.rules }
+			return { band = b, lo = l, w = b.w, worn = base(b, sd, canDw(cls, L2, b)), equipped = worn, canDw = canDw(cls, L2, b), rules = sd.rules }
+		end,
+		BaseWithout = function(link)
+			if not (opts.owned and ns.Options.Get("ownedBase")) then return worn end
+			local list = {}
+			for _, i in ipairs(opts.owned) do if i.link ~= link then list[#list + 1] = i end end
+			return ns.Equip.OwnedBase(worn, list, { w = band.w, cls = cls, level = L, rules = sd.rules,
+				mhInvs = ns.Browser.Invs({ key = "mainhand" }, band.style, canDw(cls, L, band)),
+				ohInvs = ns.Browser.Invs({ key = "offhand" }, band.style, canDw(cls, L, band)) })
 		end,
 	}
 	local fx = { ns = ns, W = W, U = U, worn = worn }

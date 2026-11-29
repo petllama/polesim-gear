@@ -18,7 +18,8 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	local lines = {}
 	local right, color
 	if cmp.equipped then
-		right, color = "equipped", GREY
+		-- (weapon swap: the owned weapon in the bags the weapons are compared with is no upgrade over itself)
+		right, color = cmp.owned and "your best weapon" or "equipped", GREY
 	elseif cmp.blocked then
 		right, color = "not for " .. title(ctx.spec), RED
 	else
@@ -29,6 +30,11 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	lines[2] = { format("%s, levels %d-%d: points of %s", title(ctx.spec), ctx.lo, ctx.band.upTo, label(ctx.ref)), nil, GREY }
 	if (inst.rl or 0) > ctx.level then lines[#lines + 1] = { format("requires level %d", inst.rl), nil, GREY } end
 	if cmp.note then lines[#lines + 1] = { cmp.note, nil, GREY } end
+	if cmp.owned then
+		lines[#lines + 1] = { "In your bags and better than what you wear: other weapons are compared with it (Settings)", nil, GREY }
+	elseif cmp.vsOwned then
+		lines[#lines + 1] = { "compared with " .. (ns.Equip.OwnedText(ctx.worn) or "?") .. ", the best weapons you own", nil, GREY }
+	end
 	if cmp.blocked then lines[#lines + 1] = { cmp.blocked, nil, RED } end
 	if not shift then
 		lines[#lines + 1] = { "Shift: how?", nil, GREY }
@@ -43,7 +49,7 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 			format("%.2f", p[5]), GREY, GREY }
 	end
 	if not cmp.equipped and not cmp.blocked then
-		lines[#lines + 1] = { "  minus worn", format("%.2f", cmp.base), GREY, GREY }
+		lines[#lines + 1] = { cmp.vsOwned and "  minus best owned" or "  minus worn", format("%.2f", cmp.base), GREY, GREY }
 		lines[#lines + 1] = { "  gain", format("%+.2f", cmp.gain), GREY, color }
 	end
 	return lines

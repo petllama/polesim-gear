@@ -94,7 +94,8 @@ local function fill(row, e)
 	row.badge:Set(e.priority)
 	row.slotText:SetText(def and (def.short or def.label) or "")
 	local w = e.worn
-	row.cur:Set(w and w.inst, nil)
+	-- weapon swap: the owned weapon in the bags the weapons are compared with
+	row.cur:Set(w and w.inst, w and w.bag and (S.Colour(C.gold) .. "in bags|r") or nil)
 	row.curScore:SetText(w and format("%.1f", w.score) or "")
 	local r = planRow(e)
 	local entry = e.entry or {}
@@ -278,7 +279,7 @@ function Tab.Tooltip(row)
 	if e.entry and e.entry.twoHander then
 		GameTooltip:SetOwner(row, "ANCHOR_RIGHT")
 		GameTooltip:AddLine("Off hand: uses the two-hander", 1, 1, 1)
-		GameTooltip:AddLine("The best weapon set is a two-hander (planned or worn): an off hand would replace it with a weaker pair. Nothing to plan here.", 0.6, 0.6, 0.6, true)
+		GameTooltip:AddLine("The best weapon set is a two-hander (planned, worn or in your bags): an off hand would replace it with a weaker pair. Nothing to plan here.", 0.6, 0.6, 0.6, true)
 		GameTooltip:AddLine("Click: off-hand upgrades.", 0.6, 0.6, 0.6, true)
 		GameTooltip:Show()
 		return
@@ -298,7 +299,16 @@ function Tab.CurrentTooltip(row, cell)
 	local slot = e.def.slot
 	if ctx and ctx.worn[slot] ~= e.worn and ctx.worn[slot + 1] == e.worn then slot = slot + 1 end
 	GameTooltip:SetOwner(cell, "ANCHOR_RIGHT")
-	GameTooltip:SetInventoryItem("player", slot)
+	if e.worn.bag then
+		-- weapon swap: an owned weapon from the bags (its own link: it may have moved since)
+		GameTooltip:SetHyperlink(e.worn.inst.link or ns.Window.ItemLink(e.worn.inst))
+		GameTooltip:AddLine("In your bags: better than what you wear, so upgrades for this slot are compared with it.", 1, 0.82, 0, true)
+		local worn = ctx and ctx.equipped and ctx.equipped[slot]
+		if worn then GameTooltip:AddLine("You wear: " .. (worn.inst.name or "?") .. format(" (%.1f)", worn.score), 0.6, 0.6, 0.6, true) end
+		GameTooltip:AddLine("Settings: " .. ns.Window.OWNED_SWITCH .. " (untick to compare with what you wear)", 0.6, 0.6, 0.6, true)
+	else
+		GameTooltip:SetInventoryItem("player", slot)
+	end
 	local line, r, g, b = ns.Window.SlotPlanLine(slot)
 	if line then GameTooltip:AddLine(line, r, g, b, true) end
 	local ah = ns.Window.AHLine(slot)
