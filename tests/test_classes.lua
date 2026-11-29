@@ -55,7 +55,7 @@ return {
 	supported_keys = function()
 		local S = addon("druid").Spec
 		T.eq(table.concat(S.Keys("warlock"), ","), "affliction,demonology,destruction")
-		T.eq(table.concat(S.Keys("druid"), ","), "balance,feral,restoration")
+		T.eq(table.concat(S.Keys("druid"), ","), "balance,feral,restoration" .. (S.Supported("druid", "bear") and ",bear" or "")) -- + Feral (tank) once its data ships
 		T.eq(table.concat(S.Keys("shaman"), ","), "elemental,enhancement,restoration")
 		T.eq(table.concat(S.Keys("paladin"), ","), "holy,protection,retribution")
 		T.eq(table.concat(S.Keys("warrior"), ","), "arms,fury,protection")
