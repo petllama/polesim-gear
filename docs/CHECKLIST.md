@@ -1,5 +1,10 @@
 # In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.23 (section W in a dungeon group as a healer)
 
+**Crafting materials (branch `reagents`, ships with 0.7.24; fold into its paragraph):** crafted items show the cost
+of their materials (Sources > Crafting rows, Slot Upgrades and the Gear Plan where it fits), and hovering one lists
+the materials with price, price source and how many you have (section X). New files (`Data/Reagents.lua`,
+`Reagents.lua`): **restart the game**, `/reload` is not enough.
+
 **0.7.23 over 0.7.22:** Holy Paladin: the sim spent its mana on Holy Shock and Consecration and then could not heal; now it does that only above half mana. Escapes at 44-60 drop from 10-13% to about 3%, and Stamina from 2.6x to 1.7x Strength at 44. Priests now keep Power Word: Fortitude up (they never did in the sim), and Holy/Disc stop spending mana on Mind Blast below half mana. Stamina drops for all priests at low levels (Shadow 22: 0.70 to 0.49); Holy Priest at 44 escapes 6% instead of 17%.
 
 **0.7.22 over 0.7.21:** Stamina fix part 3: new weights for Restoration Shaman, Holy and Protection Paladin, Beast
@@ -1235,6 +1240,40 @@ the Before line), `/reload`, one more pull, `/psg group` again: tell me whether 
 **W7. Leaving.** Hearth or walk out mid-run: `/psg group` says off again; no Lua errors anywhere in the run.
 Then `/psg export` as usual (R8): the upload works and the confirmation code clears it.
 
+## X. Crafting materials (0.7.24; full game restart after installing)
+
+Auctionator installed (TSM optional), ideally after an Auctionator scan at the auction house.
+
+**X1. Price sources.**
+
+```
+/run local i=Polestar.Codex.Item(2321) for _,s in ipairs(i.sources) do if s.type=="vendor" then print("codex",s.cost) break end end
+/run print("auctionator",Auctionator.API.v1.GetAuctionPriceByItemID("PoleSimGear",4306))
+/run local R=PoleSimGear.Reagents print(R.Auctionator() and "AH ok",R.TSM() and "TSM ok",R.Price(4291))
+```
+
+Expected: `codex 100` (Fine Thread costs 1 silver at a trade goods vendor: the Codex cost is copper per item),
+`auctionator <n>` = Auctionator's tooltip "Auction" price of Silk Cloth in copper per item (nil: not seen in a
+scan yet), and `AH ok nil 500 vendor false` (Silken Thread, 5 silver at a vendor; a lower number with `ah`
+means the auction house is cheaper; `TSM ok` only with TSM).
+
+**X2. The rows.** Open the window, Sources > Crafting, Tailoring (or your crafting profession): every craft's
+second line reads "Tailoring 100 · mats ~1g 20s" (gold text), or "mats 45s+, 1 unknown" when some material has
+no price, or "mats: no prices". Nothing is cut at the default size; at the least size the cost shortens
+("~1g 20s") or goes, the profession stays. Slot Upgrades (a slot with a crafted upgrade) and the Gear Plan (a
+crafted plan item) show the same tag after the source when there is room.
+
+**X3. The tooltip.** Hover Spidersilk Boots (Tailoring 100, level 25 cloth: raise the look ahead if needed):
+after the item tooltip and the PoleSim lines, "Materials" with `2 x Bolt of Silk Cloth`, `4 x Medium Leather`,
+`4 x Spider's Silk`, `1 x Iridescent Pearl`, each with "N each = total" and its source (vendor / AH / TSM /
+scan / from materials; Bolt of Silk Cloth without an AH price: "from materials" and a line "made from 4 Silk
+Cloth (AH)"), "(have N)" when you carry or bank some, and "Total about ...". Open the tailoring window on the
+boots: the same materials and counts. Without Auctionator/TSM the block ends with "Install Auctionator (or TSM)
+for auction prices of the materials."
+
+**X4. Names load.** On a fresh login hover a crafted row whose materials you have never seen: a material may
+read "item 4305 (loading)" for a moment and turns into its name without moving the mouse.
+
 ## Probe results (B1, fill in)
 
 | Question | Answer |
@@ -1337,8 +1376,15 @@ Then `/psg export` as usual (R8): the upload works and the confirmation code cle
 | N14 | AH: last scan back on reopen (other character too), deal tag + tooltip, Deals sort | |
 | U1 | /psg export gear: line, paste on the website fills the character | |
 | V1-V3 | Update notices: hidden channel, older one sees one line + title line, off leaves the channel | |
+| X1-X4 | Crafting materials: Codex cost units, Auctionator price, row cost tags, Materials tooltip vs the profession window, names load | |
 
 ## Known limits (tell me if they bother you)
+
+- Crafting materials (0.7.24): prices are the cheapest of a vendor (Polestar's data, any vendor that sells it,
+  an unlimited one before a limited one), Auctionator's or TSM's last seen auction price, and the addon's own
+  scans (they record gear only, so materials rarely have one); an unpriced material made by a profession is
+  priced from its own materials (at most 3 crafts deep). Materials you already have are listed, not taken off
+  the total. Vendors of the other faction are not left out (the price is the same).
 
 - Quests in Polestar (0.7.13) use Polestar.Lookup.Show, which Polestar does not list as public API:
   a Polestar update may change it (then Shift-click prints "Update Polestar to open quests in its

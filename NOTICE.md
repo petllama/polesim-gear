@@ -14,6 +14,10 @@ Polestar, which it requires and reads at runtime.
   Entertainment's game data, used as facts. World of Warcraft and Blizzard Entertainment are
   trademarks or registered trademarks of Blizzard Entertainment, Inc. This addon is not made,
   endorsed or supported by Blizzard Entertainment.
+- **Crafting materials** (`PoleSimGear/Data/Reagents.lua`): the materials of each craft and the crafts that
+  make materials, from the World of Warcraft: Forever client tables SpellReagents, SpellEffect and
+  SkillLineAbility (Blizzard Entertainment's game data, used as facts). Prices are read in game only
+  (Polestar's Codex vendors, Auctionator, TradeSkillMaster); none are shipped.
 - **Combat rating conversion** (hit 10, crit 14 ... rating per 1%): the client's CombatRatings table
   as wowsims/forever (MIT) extracted it.
 - **Where items come from:** read in game from Polestar's Codex and active guide (Polestar, GPL-3.0;

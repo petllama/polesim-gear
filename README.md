@@ -95,7 +95,11 @@ upgrade, gold: your pick; hover a slot for the item and its gain), and the stat 
   when the list was trimmed. The star adds an item to your wishlist (in every list).
 - **Sources:** where to go: dungeons, quest zones, professions, vendors and world drops, each with its
   upgrades; **Waypoint** sets Polestar's arrow to a quest giver, a dungeon entrance or a vendor
-  (through Polestar's Nav API).
+  (through Polestar's Nav API). Crafted items show what their **materials cost** ("Tailoring 100 · mats
+  ~1g 20s"; "45s+, 1 unknown" when some have no price; Slot Upgrades and the Gear Plan too, where it fits),
+  and hovering one lists each material with its count, price, where the price comes from (vendor from
+  Polestar's data, AH from Auctionator, TSM, the addon's own scans, or "from materials" for a bolt or bar
+  priced from what it is made of) and how many you have. Auction prices need Auctionator or TSM.
 - **Weights:** your band's weights (step through the other bands) and the spec switch.
 - **Settings:** minimap button, tooltip score line, upgrade arrows, the quest reward mark, preferring upcoming guide quests, the look
   ahead a new character starts with, the equip prompt (on/off, minimum gain, the never list),

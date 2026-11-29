@@ -27,6 +27,10 @@ for _, a in ipairs(arg) do
 end
 if #levels == 0 then levels = { 10, 30, 60 } end
 local TOP = tonumber(os.getenv("TOP") or "")
+-- MATS=N: a fake Auctionator (made-up prices: 10-509c by item id, none for ids divisible by 7) and item
+-- names from the Codex; prints N rows of each Crafting place with their materials cost and the Materials
+-- block of Spidersilk Boots (4320) or the first crafted row. Vendor prices are the real Codex's.
+local MATS = tonumber(os.getenv("MATS") or "")
 local VISIBLE = 12 -- rows a list shows at once
 
 -- 1. Polestar's Codex standalone (Lookup/Codex.lua + the Polestar_Codex pack), loaded once
@@ -77,6 +81,16 @@ for li, L in ipairs(levels) do
 		failures = failures + 1
 	else
 		local ns, U, W = fx.ns, fx.U, fx.W
+		if MATS then
+			_G.Auctionator = { API = { v1 = { GetAuctionPriceByItemID = function(_, id)
+				if id % 7 == 0 then return nil end
+				return 10 + (id * 37) % 500
+			end } } }
+			_G.GetItemInfo = function(id)
+				local ok, it = pcall(P.Codex.Item, id)
+				return ok and type(it) == "table" and it.name or nil
+			end
+		end
 		-- SYNTH=1: the run's melee/hunter spec with synthetic weapon weights (speed, off hand, ranged speed and
 		-- the reference speeds) and weaponModel, as its bands will look after the melee results run (0.7.0)
 		if os.getenv("SYNTH") and run.cls then
@@ -368,6 +382,34 @@ for li, L in ipairs(levels) do
 					end
 				end
 				counts["rows " .. k[1]] = rows
+				if MATS and k[1] == "crafted" then
+					local tipRow
+					for _, key in ipairs(places) do
+						for _, row in ipairs(U.rows(src.groups)) do
+							if row.d and row.d.g and row.d.g.key == key then row:Click() print("  " .. U.texts(row):gsub("\n", ": ")) end
+						end
+						for i, row in ipairs(U.rows(src.detail, 400)) do
+							if row.d and row.d.c and i <= MATS then
+								print(format("    %-34s %s  %s", row.d.c.inst.name or "?", (row.item.sub.text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""), row.delta.text or ""))
+							end
+							if row.d and row.d.c and (row.d.c.inst.id == 4320 or not tipRow) then tipRow = { key = key, id = row.d.c.inst.id }
+							end
+						end
+					end
+					if tipRow then
+						for _, row in ipairs(U.rows(src.groups)) do if row.d and row.d.g and row.d.g.key == tipRow.key then row:Click() end end
+						for _, row in ipairs(U.rows(src.detail, 400)) do
+							if row.d and row.d.c and row.d.c.inst.id == tipRow.id then
+								row.scripts.OnEnter(row)
+								local on = false
+								for _, l in ipairs(U.tip.lines) do
+									on = on or l == "Materials"
+									if on then print("    | " .. l) end
+								end
+							end
+						end
+					end
+				end
 			end)
 		end
 		step("sources look ahead", function()
