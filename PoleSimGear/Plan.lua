@@ -50,6 +50,10 @@ end
 
 Plan.NEAR_LEVELS = 2 -- "within 2 levels": quest level and wear level <= the player's level + 2
 Plan.NEAR_TIE = 0.05 -- near quests whose gains differ less than this: the fewest steps ahead wins
+-- A near quest replaces the best overall only when it is at least half as good (gain >= NEAR_SHARE x the
+-- best row's gain; user rule): a +5.9 quest weapon never hides a +124.7 BiS. Under that it stays a hint
+-- (Resolve's nearAlt: the row tooltip names it).
+Plan.NEAR_SHARE = 0.5
 
 -- A row's quest source that makes it a "near quest" at this level: available (ok: not done, class,
 -- faction), on the player's Polestar route (s.route: an upcoming turn-in), quest level (else the
@@ -84,14 +88,25 @@ function Plan.NearQuest(rows, level)
 	return top
 end
 
+-- Whether a near-quest row is good enough to replace the best row: at least NEAR_SHARE of its gain
+-- (equal counts; the best itself always is).
+function Plan.NearEnough(near, best)
+	if not (near and best) or near == best then return near ~= nil end
+	return near.gain >= Plan.NEAR_SHARE * best.gain - 1e-9
+end
+
 -- rows: the slot's upgrade rows as shown (Browser.SlotRows: filters + look ahead), best first;
 -- pick: Plan.Get's "id:bonus" | nil; level (optional): the player's level, to prefer an upgrade from an
--- upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion; nil = the best overall.
+-- upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion when it is at least half as
+-- good as the best (Plan.NearEnough); nil = the best overall.
 -- -> { suggestion = row|nil, best = rows[1], near (the suggestion is a near quest), plan = row|nil,
--- isPick, betterBy = best gain - pick gain (when > 0), missing = { id, bonus } (a pick not in rows) }
+-- isPick, betterBy = best gain - pick gain (when > 0), missing = { id, bonus } (a pick not in rows),
+-- nearAlt = the near-quest row that was under half of the best (a hint only) }
 function Plan.Resolve(rows, pick, level)
 	local near = level and Plan.NearQuest(rows, level)
-	local e = { suggestion = near or rows[1], best = rows[1], near = near and true or nil, isPick = pick ~= nil }
+	local alt
+	if near and not Plan.NearEnough(near, rows[1]) then near, alt = nil, near end
+	local e = { suggestion = near or rows[1], best = rows[1], near = near and true or nil, isPick = pick ~= nil, nearAlt = alt }
 	if not pick then
 		e.plan = e.suggestion
 		return e

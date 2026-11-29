@@ -265,6 +265,12 @@ function Tab.Tooltip(row)
 		-- a weapon of a planned set: the set's whole gain (the other hand is planned with it)
 		local extra = r.setText and { r.setText } or {}
 		if better then extra[#extra + 1] = better end
+		-- an upcoming guide quest that was under half of the best (Plan.NEAR_SHARE): named, not suggested
+		local alt = entry and not entry.isPick and entry.nearAlt
+		if alt and alt ~= r then
+			extra[#extra + 1] = format("Upcoming guide quest: %s %s (less than half the gain of the best, so not suggested)",
+				alt.c.inst.name or "?", S.Signed(alt.gain))
+		end
 		local hint = entry and "Click: this slot's upgrades. Right-click: back to suggestion, wishlist."
 			or "Click: this slot's upgrades."
 		return ns.Window.RowTooltip(row, r, ns.Window.Hints(hint, Tab.QuestOf(e)), extra)

@@ -684,7 +684,7 @@ switches scoring (the header, the bottom weights card and the lists follow; "Now
 **Automatic (talents)** goes back.
 
 **K16. Settings.** Each switch works at once, no `/reload`: minimap button (hidden/shown), the score line
-in item tooltips, the upgrade arrows (bags, merchant), the best quest reward mark, "Prefer upgrades from upcoming guide quests (within 2 levels)" (K23). "Look ahead for a new
+in item tooltips, the upgrade arrows (bags, merchant), the best quest reward mark, "Prefer upcoming guide quests (within 2 levels, when at least half as good)" (K23; hover: what it does), "Compare weapons with the best weapon I own (bags included)" (K26). "Look ahead for a new
 character" sets the default for a character that never chose one. **Ask again** shows the Polestar
 question (wording pending, see A4) when Polestar's scores are on; the line under it says what you
 answered.
@@ -777,8 +777,12 @@ beats what you wear. Then:
 - Slot Upgrades on that slot: the quest's row says "Suggested", the BiS row is still listed ("Set as
   plan"); Set as plan on the BiS row -> Gear Plan: "Your pick" (a pick always wins);
 - a reward of a quest NOT on your guide (or above your level + 2) is never suggested over the best;
-- Settings: untick "Prefer upgrades from upcoming guide quests (within 2 levels)": the Gear Plan shows
-  the best overall again (no "near quest"); tick it again.
+- a near quest gaining LESS than half of the best overall is not suggested (since the weapons-plan
+  change): the row shows the best overall, and its tooltip adds "Upcoming guide quest: <item> +N (less
+  than half the gain of the best, so not suggested)" (the Feral report: Spellshifter Rod +5.9 no longer
+  hides a +124.7 BiS);
+- Settings: untick "Prefer upcoming guide quests (within 2 levels, when at least half as good)": the Gear
+  Plan shows the best overall again (no "near quest"); tick it again.
 
 **K24. Weapon set (0.3.5).** Wearing a staff (e.g. Wind Rider Staff), window open (Gear Plan, All gear):
 

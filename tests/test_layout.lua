@@ -166,6 +166,19 @@ return {
 		T.ok(prevLeft >= 56 + U.textWidth("PoleSim Gear", 20) + 16, "tabs clear the title: " .. prevLeft)
 		fx.done()
 	end,
+	-- Settings switches: every label fits its click area (labels have no width, so U.overflows misses
+	-- them) and stays left of the right column (recording, x 590)
+	settings_switch_labels_fit = function()
+		local fx = F.load()
+		local U, Tab = fx.U, fx.ns.TabSettings
+		fx.open()
+		fx.tab("settings")
+		T.ok(16 + Tab.SWITCH_W <= 590 - 8, "switches end before the right column")
+		for _, sw in ipairs(Tab.SWITCHES) do
+			T.ok(U.textWidth(sw[1], 12) <= Tab.SWITCH_W - 20, sw[1] .. " (" .. U.textWidth(sw[1], 12) .. " px)")
+		end
+		fx.done()
+	end,
 	other_tabs_fit_and_stretch = function()
 		local fx = F.load()
 		local ns, U = fx.ns, fx.U

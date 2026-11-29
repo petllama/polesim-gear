@@ -934,7 +934,7 @@ function Win.PlanLabel(btn, d, slotList)
 		btn.tip = "Click: back to the suggestion"
 	elseif not pick and suggested then
 		btn.label:SetText("Suggested")
-		btn.tip = near and "An upgrade from an upcoming guide quest within 2 levels: the plan unless you pick another"
+		btn.tip = near and "An upgrade from an upcoming guide quest within 2 levels, at least half as good as the best: the plan unless you pick another"
 			or "The best upgrade: the plan unless you pick another"
 	else
 		btn.label:SetText("Set as plan")

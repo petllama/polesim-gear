@@ -83,8 +83,9 @@ Wishlist). At the bottom: your equipped gear, with a dot on each slot that has a
 upgrade, gold: your pick; hover a slot for the item and its gain), and the stat weights in use.
 
 - **Gear Plan:** one row per slot: your pick, else the suggestion: the best upgrade from an upcoming
-  quest of your Polestar guide within 2 levels ("near quest", with the best overall's "BiS +N"; Settings
-  can turn this off), else the best upgrade, with its gain and source. Click a
+  quest of your Polestar guide within 2 levels when it gains at least half as much as the best overall
+  ("near quest", with the best overall's "BiS +N"; a smaller one is only named in the row's tooltip;
+  Settings can turn this off), else the best upgrade, with its gain and source. Click a
   row for that slot's upgrades; right-click: back to the suggestion, wishlist, open the quest in Polestar;
   Shift-click a quest-sourced row: the quest in Polestar's Lookup. BoP crafts of a profession you can't
   take up any more (you have two others) are not suggested. Hover: the game's item tooltip (with

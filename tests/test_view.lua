@@ -89,7 +89,7 @@ return {
 	near_quest_suggestion = function()
 		local ns = load()
 		local m = model()
-		local q = r(6, 2, { quest = true })
+		local q = r(6, 3, { quest = true }) -- 60% of the BiS's 5 (Plan.NEAR_SHARE: at least half)
 		q.c.sources = { { kind = "quest", ok = true, questId = 600, level = 21, route = { ahead = 4, guide = "G" } } }
 		m.now.head[3] = q
 		local st = { spec = "shadow", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true }
@@ -160,15 +160,21 @@ return {
 		T.eq(oh.plan.c.id, 3, "the next off hand, not a second claw")
 		T.near(mh.plan.setGain, 74.7, 1e-9)
 	end,
-	-- The near-quest rule per item: The Stitcher from an upcoming guide quest is the main hand (its set
-	-- with the best off hand, Skum's Bucket, still beats the staff: +4.1), BiS the two-hander (+30.4).
+	-- The near-quest rule per item, on the set's gain: The Stitcher from an upcoming guide quest pairs with
+	-- the best off hand (Skum's Bucket) for +4.1 over the staff, BiS the two-hander +30.4: under half, so
+	-- BiS stays the plan and The Stitcher is only the hint (nearAlt; the Feral report's case). A Stitcher
+	-- worth over half of BiS (score 28: set +16.2) is the plan again.
 	weapon_set_near_quest = function()
 		local ns = load()
 		local m, worn = weaponModel()
 		local st = { spec = "shadow", filters = { quest = true, dungeon = true }, ahead = 0, show = "all", preferQuest = true }
 		local mh, oh = ns.View.Weapons(m, worn, st, 0)
+		T.eq(mh.plan.c.id, 1, "+4.1 near quest vs +30.4 BiS: BiS"); T.eq(mh.near, nil); T.ok(oh.twoHander)
+		T.eq(mh.nearAlt.c.id, 3); T.near(mh.nearAlt.gain, 15.9 + 6.5 - 18.3, 1e-9)
+		m.under2h.mainhand[1].c.score = 28
+		mh, oh = ns.View.Weapons(m, worn, st, 0)
 		T.eq(mh.plan.c.id, 3); T.eq(mh.near, true); T.eq(mh.best.c.id, 1); T.near(mh.best.gain, 30.4, 1e-9)
-		T.near(mh.plan.gain, 15.9 - 18.3, 1e-9); T.near(mh.plan.setGain, 15.9 + 6.5 - 18.3, 1e-9)
+		T.near(mh.plan.gain, 28 - 18.3, 1e-9); T.near(mh.plan.setGain, 28 + 6.5 - 18.3, 1e-9)
 		T.eq(oh.plan.c.id, 4); T.eq(oh.plan.note, "with The Stitcher (also planned)")
 	end,
 	-- Picks fix their part of the set: an off-hand pick takes the best one-hander (no two-hander); a
