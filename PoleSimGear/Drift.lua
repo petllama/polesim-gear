@@ -44,6 +44,9 @@ function Drift.Diff(link, client)
 	local inst = ns.Score.Instance(rec, bonus)
 	local shipped = {}
 	for k, v in pairs(inst.stats) do shipped[k] = v end
+	-- "other" (weapon skills, profession bonuses: PoleSim's catch-all, shown but never scored) has no
+	-- GetItemStats key, so the client always reads 0 for it: never drift.
+	shipped.other = nil
 	if bonus then
 		local base = ns.Score.Instance(rec).stats
 		for k in pairs(SILENT_SUFFIX) do

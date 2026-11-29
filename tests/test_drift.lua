@@ -102,6 +102,16 @@ return {
 		T.ok(next(inst.stats), "owl has stats")
 		T.ok(D.Diff(owl, client({ [owl] = { loc = "INVTYPE_CLOAK", stats = { RESISTANCE0_NAME = 16 } } })), "owl stats missing")
 	end,
+	-- "other" (weapon skills, professions: shown, never scored) has no client stat key: never drift.
+	-- Edgemaster's Handguards (other 14, armor 201) as a Forever client reports it: armor only.
+	other_stat = function()
+		local ns = T.addon(FILES)
+		local D = ns.Drift
+		local function diff(stats) return D.Diff("item:14551", client({ ["item:14551"] = { loc = "INVTYPE_HAND", stats = stats } })) end
+		T.eq(ns.Items.Get(14551).s.other, 14, "shipped table has the skill bonus")
+		T.eq(diff({ RESISTANCE0_NAME = 201 }), nil, "no client key for skills: not drift")
+		T.eq(D.Text(diff({ RESISTANCE0_NAME = 250 })), "armor 201 -> 250", "a real armor change still is")
+	end,
 	-- /psg drift: worn + bags (each link once), a compact line per item, 'no differences', items not
 	-- loaded are requested and counted; /psg drift <id> checks one; runs at most every few seconds
 	command = function()
