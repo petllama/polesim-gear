@@ -1,4 +1,6 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.22 (section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.7.23 (section W in a dungeon group as a healer)
+
+**0.7.23 over 0.7.22:** Holy Paladin: the sim spent its mana on Holy Shock and Consecration and then could not heal; now it does that only above half mana. Escapes at 44-60 drop from 10-13% to about 3%, and Stamina from 2.6x to 1.7x Strength at 44. Priests now keep Power Word: Fortitude up (they never did in the sim), and Holy/Disc stop spending mana on Mind Blast below half mana. Stamina drops for all priests at low levels (Shadow 22: 0.70 to 0.49); Holy Priest at 44 escapes 6% instead of 17%.
 
 **0.7.22 over 0.7.21:** Stamina fix part 3: new weights for Restoration Shaman, Holy and Protection Paladin, Beast
 Mastery and Marksmanship Hunter (first run on the new model), and a refresh for Shadow/Discipline/Holy Priest,

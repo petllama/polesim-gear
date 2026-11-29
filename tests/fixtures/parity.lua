@@ -232,1536 +232,1536 @@ X	hunter	281313	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0
 X	hunter	284101	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	24.37	agi:4:agi:1:4,dps:40.74:dps:0.5:20.37
 X	hunter	285328	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	11.47	dps:22.94:dps:0.5:11.47
 X	hunter	287066	0	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	56.2	agi:2:agi:1:2,rdps:14:rdps:4:56,rspeed:-0.6:rspeed:3:-1.8
-R	priest/shadow	12	1315	0	gear	12.15	sta:10:sta:0.63:6.3,spi:15:spi:0.39:5.85
+R	priest/shadow	12	1315	0	gear	7.85	sta:10:sta:0.23:2.3,spi:15:spi:0.37:5.55
 R	priest/shadow	12	2140	0	mh	0.0	
-R	priest/shadow	12	2140	12718	mh	0.8	int:1:int:0.17:0.17,sta:1:sta:0.63:0.63
-R	priest/shadow	12	2140	12917	mh	5.67	sp:5:sp:1.1:5.5,int:1:int:0.17:0.17
+R	priest/shadow	12	2140	12718	mh	0.37	int:1:int:0.14:0.14,sta:1:sta:0.23:0.23
+R	priest/shadow	12	2140	12917	mh	5.64	sp:5:sp:1.1:5.5,int:1:int:0.14:0.14
 R	priest/shadow	12	2225	0	mh	0.0	
-R	priest/shadow	12	2614	0	gear	1.334	armor:29:armor:0.046:1.334
+R	priest/shadow	12	2614	0	gear	1.218	armor:29:armor:0.042:1.218
 R	priest/shadow	12	3570	0	mh	0.0	
 R	priest/shadow	12	4023	0	mh	0.0	
 R	priest/shadow	12	5079	0	gear	0.0	
-R	priest/shadow	12	6540	0	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12718	gear	3.6880000000000006	int:3:int:0.17:0.51,sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12719	gear	4.348	spi:3:spi:0.39:1.17,sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12720	gear	2.968	int:3:int:0.17:0.51,spi:3:spi:0.39:1.17,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12729	gear	2.138	int:5:int:0.17:0.85,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12730	gear	3.2380000000000004	spi:5:spi:0.39:1.95,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12731	gear	4.438	sta:5:sta:0.63:3.15,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12734	gear	7.888000000000001	sp:6:sp:1.1:6.6,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12735	gear	5.688000000000001	spDmg:4:sp:1.1:4.4,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12740	gear	3.178	sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12741	gear	3.178	sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12742	gear	3.178	sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12743	gear	3.178	sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12744	gear	3.178	sta:3:sta:0.63:1.89,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12745	gear	5.428000000000001	int:4:int:0.17:0.68,sta:2:sta:0.63:1.26,sp:2:sp:1.1:2.2,armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12756	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12757	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12758	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12759	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/shadow	12	6540	12761	gear	8.288	spShadow:7:spShadow:1:7,armor:28:armor:0.046:1.288
-R	priest/shadow	12	7047	0	gear	12.145999999999999	spi:5:spi:0.39:1.95,spShadow:9:spShadow:1:9,armor:26:armor:0.046:1.196
-R	priest/shadow	12	11187	0	gear	0.184	armor:4:armor:0.046:0.184
-R	priest/shadow	12	11288	0	ranged	115.95	sp:2:sp:1.1:2.2,rdps:17.5:rdps:6.5:113.75
+R	priest/shadow	12	6540	0	gear	1.1760000000000002	armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12718	gear	2.2860000000000005	int:3:int:0.14:0.42,sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12719	gear	2.976	spi:3:spi:0.37:1.11,sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12720	gear	2.706	int:3:int:0.14:0.42,spi:3:spi:0.37:1.11,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12729	gear	1.8760000000000003	int:5:int:0.14:0.7,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12730	gear	3.0260000000000002	spi:5:spi:0.37:1.85,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12731	gear	2.3260000000000005	sta:5:sta:0.23:1.15,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12734	gear	7.776000000000001	sp:6:sp:1.1:6.6,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12735	gear	5.5760000000000005	spDmg:4:sp:1.1:4.4,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12740	gear	1.866	sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12741	gear	1.866	sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12742	gear	1.866	sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12743	gear	1.866	sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12744	gear	1.866	sta:3:sta:0.23:0.69,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12745	gear	4.396000000000001	int:4:int:0.14:0.56,sta:2:sta:0.23:0.46,sp:2:sp:1.1:2.2,armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12756	gear	1.1760000000000002	armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12757	gear	1.1760000000000002	armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12758	gear	1.1760000000000002	armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12759	gear	1.1760000000000002	armor:28:armor:0.042:1.176
+R	priest/shadow	12	6540	12761	gear	8.176	spShadow:7:spShadow:1:7,armor:28:armor:0.042:1.176
+R	priest/shadow	12	7047	0	gear	11.942	spi:5:spi:0.37:1.85,spShadow:9:spShadow:1:9,armor:26:armor:0.042:1.092
+R	priest/shadow	12	11187	0	gear	0.168	armor:4:armor:0.042:0.168
+R	priest/shadow	12	11288	0	ranged	110.7	sp:2:sp:1.1:2.2,rdps:17.5:rdps:6.2:108.5
 R	priest/shadow	12	11994	0	gear	0.0	
-R	priest/shadow	12	11994	12718	gear	2.4000000000000004	int:3:int:0.17:0.51,sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12719	gear	3.06	spi:3:spi:0.39:1.17,sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12720	gear	1.68	int:3:int:0.17:0.51,spi:3:spi:0.39:1.17
-R	priest/shadow	12	11994	12721	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12722	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12723	gear	0.51	int:3:int:0.17:0.51
-R	priest/shadow	12	11994	12724	gear	0.51	int:3:int:0.17:0.51
-R	priest/shadow	12	11994	12725	gear	1.17	spi:3:spi:0.39:1.17
-R	priest/shadow	12	11994	12726	gear	1.17	spi:3:spi:0.39:1.17
+R	priest/shadow	12	11994	12718	gear	1.11	int:3:int:0.14:0.42,sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12719	gear	1.7999999999999998	spi:3:spi:0.37:1.11,sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12720	gear	1.5299999999999998	int:3:int:0.14:0.42,spi:3:spi:0.37:1.11
+R	priest/shadow	12	11994	12721	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12722	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12723	gear	0.42000000000000004	int:3:int:0.14:0.42
+R	priest/shadow	12	11994	12724	gear	0.42000000000000004	int:3:int:0.14:0.42
+R	priest/shadow	12	11994	12725	gear	1.1099999999999999	spi:3:spi:0.37:1.11
+R	priest/shadow	12	11994	12726	gear	1.1099999999999999	spi:3:spi:0.37:1.11
 R	priest/shadow	12	11994	12727	gear	0.0	
 R	priest/shadow	12	11994	12728	gear	0.0	
-R	priest/shadow	12	11994	12729	gear	0.8500000000000001	int:5:int:0.17:0.85
-R	priest/shadow	12	11994	12730	gear	1.9500000000000002	spi:5:spi:0.39:1.95
-R	priest/shadow	12	11994	12731	gear	3.15	sta:5:sta:0.63:3.15
+R	priest/shadow	12	11994	12729	gear	0.7000000000000001	int:5:int:0.14:0.7
+R	priest/shadow	12	11994	12730	gear	1.85	spi:5:spi:0.37:1.85
+R	priest/shadow	12	11994	12731	gear	1.1500000000000001	sta:5:sta:0.23:1.15
 R	priest/shadow	12	11994	12732	gear	0.0	
 R	priest/shadow	12	11994	12733	gear	0.0	
 R	priest/shadow	12	11994	12737	gear	0.0	
-R	priest/shadow	12	11994	12738	gear	0.42	mp5:2:mp5:0.21:0.42
+R	priest/shadow	12	11994	12738	gear	0.36	mp5:2:mp5:0.18:0.36
 R	priest/shadow	12	11994	12739	gear	0.0	
-R	priest/shadow	12	11994	12740	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12741	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12742	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12743	gear	1.8900000000000001	sta:3:sta:0.63:1.89
-R	priest/shadow	12	11994	12744	gear	1.8900000000000001	sta:3:sta:0.63:1.89
+R	priest/shadow	12	11994	12740	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12741	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12742	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12743	gear	0.6900000000000001	sta:3:sta:0.23:0.69
+R	priest/shadow	12	11994	12744	gear	0.6900000000000001	sta:3:sta:0.23:0.69
 R	priest/shadow	12	13183	0	mh	0.0	
-R	priest/shadow	12	14122	0	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12718	gear	2.244	int:2:int:0.17:0.34,sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12719	gear	2.684	spi:2:spi:0.39:0.78,sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12720	gear	1.7640000000000002	int:2:int:0.17:0.34,spi:2:spi:0.39:0.78,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12729	gear	1.154	int:3:int:0.17:0.51,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12730	gear	1.814	spi:3:spi:0.39:1.17,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12731	gear	2.5340000000000003	sta:3:sta:0.63:1.89,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12734	gear	5.0440000000000005	sp:4:sp:1.1:4.4,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12735	gear	2.8440000000000003	spDmg:2:sp:1.1:2.2,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12740	gear	1.904	sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12741	gear	1.904	sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12742	gear	1.904	sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12743	gear	1.904	sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12744	gear	1.904	sta:2:sta:0.63:1.26,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12745	gear	2.7140000000000004	int:2:int:0.17:0.34,sta:1:sta:0.63:0.63,sp:1:sp:1.1:1.1,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12756	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12757	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12758	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12759	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/shadow	12	14122	12761	gear	4.644	spShadow:4:spShadow:1:4,armor:14:armor:0.046:0.644
-R	priest/shadow	12	14340	0	gear	16.018	sta:19:sta:0.63:11.97,armor:88:armor:0.046:4.048
-R	priest/shadow	12	14673	0	gear	4.714	sta:5:sta:0.63:3.15,armor:34:armor:0.046:1.564
-R	priest/shadow	12	15945	0	oh	2.04	sta:2:sta:0.63:1.26,spi:2:spi:0.39:0.78
-R	priest/shadow	12	21410	0	mh	76.11000000000001	int:11:int:0.17:1.87,sta:10:sta:0.63:6.3,mp5:4:mp5:0.21:0.84,spDmg:61:sp:1.1:67.1
-R	priest/shadow	12	254111	0	gear	12.203999999999999	int:9:int:0.17:1.53,sta:13:sta:0.63:8.19,armor:54:armor:0.046:2.484
-R	priest/shadow	12	272577	0	gear	48.758	int:18:int:0.17:3.06,sta:34:sta:0.63:21.42,crit:0.5:spellCrit:0.86:0.43,sp:18:sp:1.1:19.8,armor:88:armor:0.046:4.048
-R	priest/shadow	12	280082	0	mh	86.34	int:15:int:0.17:2.55,hit:1.5:spellHit:2:3,spi:21:spi:0.39:8.19,sp:66:sp:1.1:72.6
-R	priest/shadow	25	1315	0	gear	18.3	sta:10:sta:0.84:8.4,spi:15:spi:0.66:9.9
+R	priest/shadow	12	14122	0	gear	0.5880000000000001	armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12718	gear	1.328	int:2:int:0.14:0.28,sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12719	gear	1.788	spi:2:spi:0.37:0.74,sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12720	gear	1.608	int:2:int:0.14:0.28,spi:2:spi:0.37:0.74,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12729	gear	1.008	int:3:int:0.14:0.42,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12730	gear	1.698	spi:3:spi:0.37:1.11,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12731	gear	1.278	sta:3:sta:0.23:0.69,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12734	gear	4.988	sp:4:sp:1.1:4.4,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12735	gear	2.7880000000000003	spDmg:2:sp:1.1:2.2,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12740	gear	1.048	sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12741	gear	1.048	sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12742	gear	1.048	sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12743	gear	1.048	sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12744	gear	1.048	sta:2:sta:0.23:0.46,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12745	gear	2.1980000000000004	int:2:int:0.14:0.28,sta:1:sta:0.23:0.23,sp:1:sp:1.1:1.1,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12756	gear	0.5880000000000001	armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12757	gear	0.5880000000000001	armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12758	gear	0.5880000000000001	armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12759	gear	0.5880000000000001	armor:14:armor:0.042:0.588
+R	priest/shadow	12	14122	12761	gear	4.588	spShadow:4:spShadow:1:4,armor:14:armor:0.042:0.588
+R	priest/shadow	12	14340	0	gear	8.066	sta:19:sta:0.23:4.37,armor:88:armor:0.042:3.696
+R	priest/shadow	12	14673	0	gear	2.5780000000000003	sta:5:sta:0.23:1.15,armor:34:armor:0.042:1.428
+R	priest/shadow	12	15945	0	oh	1.2	sta:2:sta:0.23:0.46,spi:2:spi:0.37:0.74
+R	priest/shadow	12	21410	0	mh	71.66000000000001	int:11:int:0.14:1.54,sta:10:sta:0.23:2.3,mp5:4:mp5:0.18:0.72,spDmg:61:sp:1.1:67.1
+R	priest/shadow	12	254111	0	gear	6.518000000000001	int:9:int:0.14:1.26,sta:13:sta:0.23:2.99,armor:54:armor:0.042:2.268
+R	priest/shadow	12	272577	0	gear	34.271	int:18:int:0.14:2.52,sta:34:sta:0.23:7.82,crit:0.5:spellCrit:0.87:0.435,sp:18:sp:1.1:19.8,armor:88:armor:0.042:3.696
+R	priest/shadow	12	280082	0	mh	85.62	int:15:int:0.14:2.1,hit:1.5:spellHit:2.1:3.15,spi:21:spi:0.37:7.77,sp:66:sp:1.1:72.6
+R	priest/shadow	25	1315	0	gear	14.05	sta:10:sta:0.61:6.1,spi:15:spi:0.53:7.95
 R	priest/shadow	25	2140	0	mh	0.0	
-R	priest/shadow	25	2140	12718	mh	1.77	int:1:int:0.93:0.93,sta:1:sta:0.84:0.84
-R	priest/shadow	25	2140	12917	mh	6.43	sp:5:sp:1.1:5.5,int:1:int:0.93:0.93
+R	priest/shadow	25	2140	12718	mh	1.08	int:1:int:0.47:0.47,sta:1:sta:0.61:0.61
+R	priest/shadow	25	2140	12917	mh	5.97	sp:5:sp:1.1:5.5,int:1:int:0.47:0.47
 R	priest/shadow	25	2225	0	mh	0.0	
-R	priest/shadow	25	2614	0	gear	1.305	armor:29:armor:0.045:1.305
+R	priest/shadow	25	2614	0	gear	1.189	armor:29:armor:0.041:1.189
 R	priest/shadow	25	3570	0	mh	0.0	
 R	priest/shadow	25	4023	0	mh	0.0	
 R	priest/shadow	25	5079	0	gear	0.0	
-R	priest/shadow	25	6540	0	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12718	gear	6.57	int:3:int:0.93:2.79,sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12719	gear	5.76	spi:3:spi:0.66:1.98,sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12720	gear	6.029999999999999	int:3:int:0.93:2.79,spi:3:spi:0.66:1.98,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12729	gear	5.91	int:5:int:0.93:4.65,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12730	gear	4.5600000000000005	spi:5:spi:0.66:3.3,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12731	gear	5.46	sta:5:sta:0.84:4.2,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12734	gear	7.86	sp:6:sp:1.1:6.6,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12735	gear	5.66	spDmg:4:sp:1.1:4.4,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12740	gear	3.7800000000000002	sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12741	gear	3.7800000000000002	sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12742	gear	3.7800000000000002	sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12743	gear	3.7800000000000002	sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12744	gear	3.7800000000000002	sta:3:sta:0.84:2.52,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12745	gear	8.860000000000001	int:4:int:0.93:3.72,sta:2:sta:0.84:1.68,sp:2:sp:1.1:2.2,armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12756	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12757	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12758	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12759	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/shadow	25	6540	12761	gear	8.26	spShadow:7:spShadow:1:7,armor:28:armor:0.045:1.26
-R	priest/shadow	25	7047	0	gear	13.47	spi:5:spi:0.66:3.3,spShadow:9:spShadow:1:9,armor:26:armor:0.045:1.17
-R	priest/shadow	25	11187	0	gear	0.18	armor:4:armor:0.045:0.18
-R	priest/shadow	25	11288	0	ranged	121.2	sp:2:sp:1.1:2.2,rdps:17.5:rdps:6.8:119
+R	priest/shadow	25	6540	0	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12718	gear	4.388	int:3:int:0.47:1.41,sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12719	gear	4.568	spi:3:spi:0.53:1.59,sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12720	gear	4.148	int:3:int:0.47:1.41,spi:3:spi:0.53:1.59,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12729	gear	3.4979999999999998	int:5:int:0.47:2.35,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12730	gear	3.7980000000000005	spi:5:spi:0.53:2.65,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12731	gear	4.198	sta:5:sta:0.61:3.05,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12734	gear	7.748000000000001	sp:6:sp:1.1:6.6,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12735	gear	5.548	spDmg:4:sp:1.1:4.4,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12740	gear	2.978	sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12741	gear	2.978	sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12742	gear	2.978	sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12743	gear	2.978	sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12744	gear	2.978	sta:3:sta:0.61:1.83,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12745	gear	6.448	int:4:int:0.47:1.88,sta:2:sta:0.61:1.22,sp:2:sp:1.1:2.2,armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12756	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12757	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12758	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12759	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	priest/shadow	25	6540	12761	gear	8.148	spShadow:7:spShadow:1:7,armor:28:armor:0.041:1.148
+R	priest/shadow	25	7047	0	gear	12.716000000000001	spi:5:spi:0.53:2.65,spShadow:9:spShadow:1:9,armor:26:armor:0.041:1.066
+R	priest/shadow	25	11187	0	gear	0.164	armor:4:armor:0.041:0.164
+R	priest/shadow	25	11288	0	ranged	122.95	sp:2:sp:1.1:2.2,rdps:17.5:rdps:6.9:120.75
 R	priest/shadow	25	11994	0	gear	0.0	
-R	priest/shadow	25	11994	12718	gear	5.3100000000000005	int:3:int:0.93:2.79,sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12719	gear	4.5	spi:3:spi:0.66:1.98,sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12720	gear	4.77	int:3:int:0.93:2.79,spi:3:spi:0.66:1.98
-R	priest/shadow	25	11994	12721	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12722	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12723	gear	2.79	int:3:int:0.93:2.79
-R	priest/shadow	25	11994	12724	gear	2.79	int:3:int:0.93:2.79
-R	priest/shadow	25	11994	12725	gear	1.98	spi:3:spi:0.66:1.98
-R	priest/shadow	25	11994	12726	gear	1.98	spi:3:spi:0.66:1.98
+R	priest/shadow	25	11994	12718	gear	3.24	int:3:int:0.47:1.41,sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12719	gear	3.42	spi:3:spi:0.53:1.59,sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12720	gear	3.0	int:3:int:0.47:1.41,spi:3:spi:0.53:1.59
+R	priest/shadow	25	11994	12721	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12722	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12723	gear	1.41	int:3:int:0.47:1.41
+R	priest/shadow	25	11994	12724	gear	1.41	int:3:int:0.47:1.41
+R	priest/shadow	25	11994	12725	gear	1.59	spi:3:spi:0.53:1.59
+R	priest/shadow	25	11994	12726	gear	1.59	spi:3:spi:0.53:1.59
 R	priest/shadow	25	11994	12727	gear	0.0	
 R	priest/shadow	25	11994	12728	gear	0.0	
-R	priest/shadow	25	11994	12729	gear	4.65	int:5:int:0.93:4.65
-R	priest/shadow	25	11994	12730	gear	3.3000000000000003	spi:5:spi:0.66:3.3
-R	priest/shadow	25	11994	12731	gear	4.2	sta:5:sta:0.84:4.2
+R	priest/shadow	25	11994	12729	gear	2.3499999999999996	int:5:int:0.47:2.35
+R	priest/shadow	25	11994	12730	gear	2.6500000000000004	spi:5:spi:0.53:2.65
+R	priest/shadow	25	11994	12731	gear	3.05	sta:5:sta:0.61:3.05
 R	priest/shadow	25	11994	12732	gear	0.0	
 R	priest/shadow	25	11994	12733	gear	0.0	
 R	priest/shadow	25	11994	12737	gear	0.0	
-R	priest/shadow	25	11994	12738	gear	1.62	mp5:2:mp5:0.81:1.62
+R	priest/shadow	25	11994	12738	gear	0.98	mp5:2:mp5:0.49:0.98
 R	priest/shadow	25	11994	12739	gear	0.0	
-R	priest/shadow	25	11994	12740	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12741	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12742	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12743	gear	2.52	sta:3:sta:0.84:2.52
-R	priest/shadow	25	11994	12744	gear	2.52	sta:3:sta:0.84:2.52
+R	priest/shadow	25	11994	12740	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12741	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12742	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12743	gear	1.83	sta:3:sta:0.61:1.83
+R	priest/shadow	25	11994	12744	gear	1.83	sta:3:sta:0.61:1.83
 R	priest/shadow	25	13183	0	mh	0.0	
-R	priest/shadow	25	14122	0	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12718	gear	4.17	int:2:int:0.93:1.86,sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12719	gear	3.63	spi:2:spi:0.66:1.32,sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12720	gear	3.81	int:2:int:0.93:1.86,spi:2:spi:0.66:1.32,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12729	gear	3.42	int:3:int:0.93:2.79,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12730	gear	2.61	spi:3:spi:0.66:1.98,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12731	gear	3.15	sta:3:sta:0.84:2.52,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12734	gear	5.03	sp:4:sp:1.1:4.4,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12735	gear	2.83	spDmg:2:sp:1.1:2.2,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12740	gear	2.31	sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12741	gear	2.31	sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12742	gear	2.31	sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12743	gear	2.31	sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12744	gear	2.31	sta:2:sta:0.84:1.68,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12745	gear	4.430000000000001	int:2:int:0.93:1.86,sta:1:sta:0.84:0.84,sp:1:sp:1.1:1.1,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12756	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12757	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12758	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12759	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/shadow	25	14122	12761	gear	4.63	spShadow:4:spShadow:1:4,armor:14:armor:0.045:0.63
-R	priest/shadow	25	14340	0	gear	19.919999999999998	sta:19:sta:0.84:15.96,armor:88:armor:0.045:3.96
-R	priest/shadow	25	14673	0	gear	5.73	sta:5:sta:0.84:4.2,armor:34:armor:0.045:1.53
-R	priest/shadow	25	15945	0	oh	3.0	sta:2:sta:0.84:1.68,spi:2:spi:0.66:1.32
-R	priest/shadow	25	21410	0	mh	88.97000000000001	int:11:int:0.93:10.23,sta:10:sta:0.84:8.4,mp5:4:mp5:0.81:3.24,spDmg:61:sp:1.1:67.1
-R	priest/shadow	25	254111	0	gear	21.72	int:9:int:0.93:8.37,sta:13:sta:0.84:10.92,armor:54:armor:0.045:2.43
-R	priest/shadow	25	272577	0	gear	69.91	int:18:int:0.93:16.74,sta:34:sta:0.84:28.56,crit:0.5:spellCrit:1.7:0.85,sp:18:sp:1.1:19.8,armor:88:armor:0.045:3.96
-R	priest/shadow	25	280082	0	mh	106.11000000000001	int:15:int:0.93:13.95,hit:1.5:spellHit:3.8:5.7,spi:21:spi:0.66:13.86,sp:66:sp:1.1:72.6
-R	priest/shadow	34	1315	0	gear	21.0	sta:10:sta:0.6:6,spi:15:spi:1:15
+R	priest/shadow	25	14122	0	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12718	gear	2.734	int:2:int:0.47:0.94,sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12719	gear	2.854	spi:2:spi:0.53:1.06,sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12720	gear	2.574	int:2:int:0.47:0.94,spi:2:spi:0.53:1.06,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12729	gear	1.984	int:3:int:0.47:1.41,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12730	gear	2.164	spi:3:spi:0.53:1.59,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12731	gear	2.404	sta:3:sta:0.61:1.83,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12734	gear	4.974	sp:4:sp:1.1:4.4,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12735	gear	2.774	spDmg:2:sp:1.1:2.2,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12740	gear	1.794	sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12741	gear	1.794	sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12742	gear	1.794	sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12743	gear	1.794	sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12744	gear	1.794	sta:2:sta:0.61:1.22,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12745	gear	3.224	int:2:int:0.47:0.94,sta:1:sta:0.61:0.61,sp:1:sp:1.1:1.1,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12756	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12757	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12758	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12759	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	priest/shadow	25	14122	12761	gear	4.574	spShadow:4:spShadow:1:4,armor:14:armor:0.041:0.574
+R	priest/shadow	25	14340	0	gear	15.198	sta:19:sta:0.61:11.59,armor:88:armor:0.041:3.608
+R	priest/shadow	25	14673	0	gear	4.444	sta:5:sta:0.61:3.05,armor:34:armor:0.041:1.394
+R	priest/shadow	25	15945	0	oh	2.2800000000000002	sta:2:sta:0.61:1.22,spi:2:spi:0.53:1.06
+R	priest/shadow	25	21410	0	mh	80.33000000000001	int:11:int:0.47:5.17,sta:10:sta:0.61:6.1,mp5:4:mp5:0.49:1.96,spDmg:61:sp:1.1:67.1
+R	priest/shadow	25	254111	0	gear	14.374	int:9:int:0.47:4.23,sta:13:sta:0.61:7.93,armor:54:armor:0.041:2.214
+R	priest/shadow	25	272577	0	gear	53.45799999999999	int:18:int:0.47:8.46,sta:34:sta:0.61:20.74,crit:0.5:spellCrit:1.7:0.85,sp:18:sp:1.1:19.8,armor:88:armor:0.041:3.608
+R	priest/shadow	25	280082	0	mh	96.33000000000001	int:15:int:0.47:7.05,hit:1.5:spellHit:3.7:5.55,spi:21:spi:0.53:11.13,sp:66:sp:1.1:72.6
+R	priest/shadow	34	1315	0	gear	20.3	sta:10:sta:0.38:3.8,spi:15:spi:1.1:16.5
 R	priest/shadow	34	2140	0	mh	0.0	
-R	priest/shadow	34	2140	12718	mh	0.9199999999999999	int:1:int:0.32:0.32,sta:1:sta:0.6:0.6
-R	priest/shadow	34	2140	12917	mh	5.32	sp:5:sp:1:5,int:1:int:0.32:0.32
+R	priest/shadow	34	2140	12718	mh	0.72	int:1:int:0.34:0.34,sta:1:sta:0.38:0.38
+R	priest/shadow	34	2140	12917	mh	5.34	sp:5:sp:1:5,int:1:int:0.34:0.34
 R	priest/shadow	34	2225	0	mh	0.0	
-R	priest/shadow	34	2614	0	gear	0.754	armor:29:armor:0.026:0.754
+R	priest/shadow	34	2614	0	gear	0.6960000000000001	armor:29:armor:0.024:0.696
 R	priest/shadow	34	3570	0	mh	0.0	
 R	priest/shadow	34	4023	0	mh	0.0	
 R	priest/shadow	34	5079	0	gear	0.0	
-R	priest/shadow	34	6540	0	gear	0.728	armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12718	gear	3.4879999999999995	int:3:int:0.32:0.96,sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12719	gear	5.528	spi:3:spi:1:3,sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12720	gear	4.688	int:3:int:0.32:0.96,spi:3:spi:1:3,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12729	gear	2.3280000000000003	int:5:int:0.32:1.6,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12730	gear	5.728	spi:5:spi:1:5,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12731	gear	3.7279999999999998	sta:5:sta:0.6:3,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12734	gear	6.728	sp:6:sp:1:6,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12735	gear	4.728	spDmg:4:sp:1:4,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12740	gear	2.5279999999999996	sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12741	gear	2.5279999999999996	sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12742	gear	2.5279999999999996	sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12743	gear	2.5279999999999996	sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12744	gear	2.5279999999999996	sta:3:sta:0.6:1.8,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12745	gear	5.208	int:4:int:0.32:1.28,sta:2:sta:0.6:1.2,sp:2:sp:1:2,armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12756	gear	0.728	armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12757	gear	0.728	armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12758	gear	0.728	armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12759	gear	0.728	armor:28:armor:0.026:0.728
-R	priest/shadow	34	6540	12761	gear	7.728	spShadow:7:spShadow:1:7,armor:28:armor:0.026:0.728
-R	priest/shadow	34	7047	0	gear	14.676	spi:5:spi:1:5,spShadow:9:spShadow:1:9,armor:26:armor:0.026:0.676
-R	priest/shadow	34	11187	0	gear	0.104	armor:4:armor:0.026:0.104
-R	priest/shadow	34	11288	0	ranged	114.0	sp:2:sp:1:2,rdps:17.5:rdps:6.4:112
+R	priest/shadow	34	6540	0	gear	0.672	armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12718	gear	2.8320000000000003	int:3:int:0.34:1.02,sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12719	gear	5.112	spi:3:spi:1.1:3.3,sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12720	gear	4.992	int:3:int:0.34:1.02,spi:3:spi:1.1:3.3,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12729	gear	2.3720000000000003	int:5:int:0.34:1.7,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12730	gear	6.172	spi:5:spi:1.1:5.5,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12731	gear	2.572	sta:5:sta:0.38:1.9,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12734	gear	6.672	sp:6:sp:1:6,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12735	gear	4.672	spDmg:4:sp:1:4,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12740	gear	1.8120000000000003	sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12741	gear	1.8120000000000003	sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12742	gear	1.8120000000000003	sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12743	gear	1.8120000000000003	sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12744	gear	1.8120000000000003	sta:3:sta:0.38:1.14,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12745	gear	4.792	int:4:int:0.34:1.36,sta:2:sta:0.38:0.76,sp:2:sp:1:2,armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12756	gear	0.672	armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12757	gear	0.672	armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12758	gear	0.672	armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12759	gear	0.672	armor:28:armor:0.024:0.672
+R	priest/shadow	34	6540	12761	gear	7.672	spShadow:7:spShadow:1:7,armor:28:armor:0.024:0.672
+R	priest/shadow	34	7047	0	gear	15.124	spi:5:spi:1.1:5.5,spShadow:9:spShadow:1:9,armor:26:armor:0.024:0.624
+R	priest/shadow	34	11187	0	gear	0.096	armor:4:armor:0.024:0.096
+R	priest/shadow	34	11288	0	ranged	115.75	sp:2:sp:1:2,rdps:17.5:rdps:6.5:113.75
 R	priest/shadow	34	11994	0	gear	0.0	
-R	priest/shadow	34	11994	12718	gear	2.76	int:3:int:0.32:0.96,sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12719	gear	4.8	spi:3:spi:1:3,sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12720	gear	3.96	int:3:int:0.32:0.96,spi:3:spi:1:3
-R	priest/shadow	34	11994	12721	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12722	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12723	gear	0.96	int:3:int:0.32:0.96
-R	priest/shadow	34	11994	12724	gear	0.96	int:3:int:0.32:0.96
-R	priest/shadow	34	11994	12725	gear	3.0	spi:3:spi:1:3
-R	priest/shadow	34	11994	12726	gear	3.0	spi:3:spi:1:3
+R	priest/shadow	34	11994	12718	gear	2.16	int:3:int:0.34:1.02,sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12719	gear	4.44	spi:3:spi:1.1:3.3,sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12720	gear	4.32	int:3:int:0.34:1.02,spi:3:spi:1.1:3.3
+R	priest/shadow	34	11994	12721	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12722	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12723	gear	1.02	int:3:int:0.34:1.02
+R	priest/shadow	34	11994	12724	gear	1.02	int:3:int:0.34:1.02
+R	priest/shadow	34	11994	12725	gear	3.3000000000000003	spi:3:spi:1.1:3.3
+R	priest/shadow	34	11994	12726	gear	3.3000000000000003	spi:3:spi:1.1:3.3
 R	priest/shadow	34	11994	12727	gear	0.0	
 R	priest/shadow	34	11994	12728	gear	0.0	
-R	priest/shadow	34	11994	12729	gear	1.6	int:5:int:0.32:1.6
-R	priest/shadow	34	11994	12730	gear	5.0	spi:5:spi:1:5
-R	priest/shadow	34	11994	12731	gear	3.0	sta:5:sta:0.6:3
+R	priest/shadow	34	11994	12729	gear	1.7000000000000002	int:5:int:0.34:1.7
+R	priest/shadow	34	11994	12730	gear	5.5	spi:5:spi:1.1:5.5
+R	priest/shadow	34	11994	12731	gear	1.9	sta:5:sta:0.38:1.9
 R	priest/shadow	34	11994	12732	gear	0.0	
 R	priest/shadow	34	11994	12733	gear	0.0	
 R	priest/shadow	34	11994	12737	gear	0.0	
-R	priest/shadow	34	11994	12738	gear	2.0	mp5:2:mp5:1:2
+R	priest/shadow	34	11994	12738	gear	2.4	mp5:2:mp5:1.2:2.4
 R	priest/shadow	34	11994	12739	gear	0.0	
-R	priest/shadow	34	11994	12740	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12741	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12742	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12743	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/shadow	34	11994	12744	gear	1.7999999999999998	sta:3:sta:0.6:1.8
+R	priest/shadow	34	11994	12740	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12741	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12742	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12743	gear	1.1400000000000001	sta:3:sta:0.38:1.14
+R	priest/shadow	34	11994	12744	gear	1.1400000000000001	sta:3:sta:0.38:1.14
 R	priest/shadow	34	13183	0	mh	0.0	
-R	priest/shadow	34	14122	0	gear	0.364	armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12718	gear	2.2039999999999997	int:2:int:0.32:0.64,sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12719	gear	3.564	spi:2:spi:1:2,sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12720	gear	3.004	int:2:int:0.32:0.64,spi:2:spi:1:2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12729	gear	1.3239999999999998	int:3:int:0.32:0.96,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12730	gear	3.364	spi:3:spi:1:3,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12731	gear	2.1639999999999997	sta:3:sta:0.6:1.8,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12734	gear	4.364	sp:4:sp:1:4,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12735	gear	2.364	spDmg:2:sp:1:2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12740	gear	1.564	sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12741	gear	1.564	sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12742	gear	1.564	sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12743	gear	1.564	sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12744	gear	1.564	sta:2:sta:0.6:1.2,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12745	gear	2.604	int:2:int:0.32:0.64,sta:1:sta:0.6:0.6,sp:1:sp:1:1,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12756	gear	0.364	armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12757	gear	0.364	armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12758	gear	0.364	armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12759	gear	0.364	armor:14:armor:0.026:0.364
-R	priest/shadow	34	14122	12761	gear	4.364	spShadow:4:spShadow:1:4,armor:14:armor:0.026:0.364
-R	priest/shadow	34	14340	0	gear	13.688	sta:19:sta:0.6:11.4,armor:88:armor:0.026:2.288
-R	priest/shadow	34	14673	0	gear	3.884	sta:5:sta:0.6:3,armor:34:armor:0.026:0.884
-R	priest/shadow	34	15945	0	oh	3.2	sta:2:sta:0.6:1.2,spi:2:spi:1:2
-R	priest/shadow	34	21410	0	mh	74.52	int:11:int:0.32:3.52,sta:10:sta:0.6:6,mp5:4:mp5:1:4,spDmg:61:sp:1:61
-R	priest/shadow	34	254111	0	gear	12.084	int:9:int:0.32:2.88,sta:13:sta:0.6:7.8,armor:54:armor:0.026:1.404
-R	priest/shadow	34	272577	0	gear	47.49799999999999	int:18:int:0.32:5.76,sta:34:sta:0.6:20.4,crit:0.5:spellCrit:2.1:1.05,sp:18:sp:1:18,armor:88:armor:0.026:2.288
-R	priest/shadow	34	280082	0	mh	102.3	int:15:int:0.32:4.8,hit:1.5:spellHit:7:10.5,spi:21:spi:1:21,sp:66:sp:1:66
-R	priest/shadow	45	1315	0	gear	14.25	sta:10:sta:0.12:1.2,spi:15:spi:0.87:13.05
+R	priest/shadow	34	14122	0	gear	0.336	armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12718	gear	1.776	int:2:int:0.34:0.68,sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12719	gear	3.296	spi:2:spi:1.1:2.2,sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12720	gear	3.216	int:2:int:0.34:0.68,spi:2:spi:1.1:2.2,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12729	gear	1.356	int:3:int:0.34:1.02,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12730	gear	3.636	spi:3:spi:1.1:3.3,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12731	gear	1.4760000000000002	sta:3:sta:0.38:1.14,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12734	gear	4.336	sp:4:sp:1:4,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12735	gear	2.336	spDmg:2:sp:1:2,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12740	gear	1.096	sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12741	gear	1.096	sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12742	gear	1.096	sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12743	gear	1.096	sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12744	gear	1.096	sta:2:sta:0.38:0.76,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12745	gear	2.396	int:2:int:0.34:0.68,sta:1:sta:0.38:0.38,sp:1:sp:1:1,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12756	gear	0.336	armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12757	gear	0.336	armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12758	gear	0.336	armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12759	gear	0.336	armor:14:armor:0.024:0.336
+R	priest/shadow	34	14122	12761	gear	4.336	spShadow:4:spShadow:1:4,armor:14:armor:0.024:0.336
+R	priest/shadow	34	14340	0	gear	9.332	sta:19:sta:0.38:7.22,armor:88:armor:0.024:2.112
+R	priest/shadow	34	14673	0	gear	2.716	sta:5:sta:0.38:1.9,armor:34:armor:0.024:0.816
+R	priest/shadow	34	15945	0	oh	2.96	sta:2:sta:0.38:0.76,spi:2:spi:1.1:2.2
+R	priest/shadow	34	21410	0	mh	73.34	int:11:int:0.34:3.74,sta:10:sta:0.38:3.8,mp5:4:mp5:1.2:4.8,spDmg:61:sp:1:61
+R	priest/shadow	34	254111	0	gear	9.296	int:9:int:0.34:3.06,sta:13:sta:0.38:4.94,armor:54:armor:0.024:1.296
+R	priest/shadow	34	272577	0	gear	40.202000000000005	int:18:int:0.34:6.12,sta:34:sta:0.38:12.92,crit:0.5:spellCrit:2.1:1.05,sp:18:sp:1:18,armor:88:armor:0.024:2.112
+R	priest/shadow	34	280082	0	mh	105.0	int:15:int:0.34:5.1,hit:1.5:spellHit:7.2:10.8,spi:21:spi:1.1:23.1,sp:66:sp:1:66
+R	priest/shadow	45	1315	0	gear	14.05	sta:10:sta:0.13:1.3,spi:15:spi:0.85:12.75
 R	priest/shadow	45	2140	0	mh	0.0	
-R	priest/shadow	45	2140	12718	mh	0.82	int:1:int:0.7:0.7,sta:1:sta:0.12:0.12
-R	priest/shadow	45	2140	12917	mh	5.7	sp:5:sp:1:5,int:1:int:0.7:0.7
+R	priest/shadow	45	2140	12718	mh	0.8	int:1:int:0.67:0.67,sta:1:sta:0.13:0.13
+R	priest/shadow	45	2140	12917	mh	5.67	sp:5:sp:1:5,int:1:int:0.67:0.67
 R	priest/shadow	45	2225	0	mh	0.0	
 R	priest/shadow	45	2614	0	gear	0.6960000000000001	armor:29:armor:0.024:0.696
 R	priest/shadow	45	3570	0	mh	0.0	
 R	priest/shadow	45	4023	0	mh	0.0	
 R	priest/shadow	45	5079	0	gear	0.0	
 R	priest/shadow	45	6540	0	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12718	gear	3.1319999999999997	int:3:int:0.7:2.1,sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12719	gear	3.642	spi:3:spi:0.87:2.61,sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12720	gear	5.381999999999999	int:3:int:0.7:2.1,spi:3:spi:0.87:2.61,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12729	gear	4.172	int:5:int:0.7:3.5,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12730	gear	5.021999999999999	spi:5:spi:0.87:4.35,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12731	gear	1.272	sta:5:sta:0.12:0.6,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12718	gear	3.0720000000000005	int:3:int:0.67:2.01,sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12719	gear	3.612	spi:3:spi:0.85:2.55,sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12720	gear	5.232	int:3:int:0.67:2.01,spi:3:spi:0.85:2.55,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12729	gear	4.022	int:5:int:0.67:3.35,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12730	gear	4.922	spi:5:spi:0.85:4.25,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12731	gear	1.322	sta:5:sta:0.13:0.65,armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12734	gear	6.672	sp:6:sp:1:6,armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12735	gear	4.672	spDmg:4:sp:1:4,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12740	gear	1.032	sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12741	gear	1.032	sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12742	gear	1.032	sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12743	gear	1.032	sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12744	gear	1.032	sta:3:sta:0.12:0.36,armor:28:armor:0.024:0.672
-R	priest/shadow	45	6540	12745	gear	5.712	int:4:int:0.7:2.8,sta:2:sta:0.12:0.24,sp:2:sp:1:2,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12740	gear	1.062	sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12741	gear	1.062	sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12742	gear	1.062	sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12743	gear	1.062	sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12744	gear	1.062	sta:3:sta:0.13:0.39,armor:28:armor:0.024:0.672
+R	priest/shadow	45	6540	12745	gear	5.612	int:4:int:0.67:2.68,sta:2:sta:0.13:0.26,sp:2:sp:1:2,armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12756	gear	0.672	armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12757	gear	0.672	armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12758	gear	0.672	armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12759	gear	0.672	armor:28:armor:0.024:0.672
 R	priest/shadow	45	6540	12761	gear	7.672	spShadow:7:spShadow:1:7,armor:28:armor:0.024:0.672
-R	priest/shadow	45	7047	0	gear	13.974	spi:5:spi:0.87:4.35,spShadow:9:spShadow:1:9,armor:26:armor:0.024:0.624
+R	priest/shadow	45	7047	0	gear	13.874	spi:5:spi:0.85:4.25,spShadow:9:spShadow:1:9,armor:26:armor:0.024:0.624
 R	priest/shadow	45	11187	0	gear	0.096	armor:4:armor:0.024:0.096
-R	priest/shadow	45	11288	0	ranged	12.674999999999999	sp:2:sp:1:2,rdps:17.5:rdps:0.61:10.675
+R	priest/shadow	45	11288	0	ranged	17.049999999999997	sp:2:sp:1:2,rdps:17.5:rdps:0.86:15.05
 R	priest/shadow	45	11994	0	gear	0.0	
-R	priest/shadow	45	11994	12718	gear	2.4599999999999995	int:3:int:0.7:2.1,sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12719	gear	2.9699999999999998	spi:3:spi:0.87:2.61,sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12720	gear	4.709999999999999	int:3:int:0.7:2.1,spi:3:spi:0.87:2.61
-R	priest/shadow	45	11994	12721	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12722	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12723	gear	2.0999999999999996	int:3:int:0.7:2.1
-R	priest/shadow	45	11994	12724	gear	2.0999999999999996	int:3:int:0.7:2.1
-R	priest/shadow	45	11994	12725	gear	2.61	spi:3:spi:0.87:2.61
-R	priest/shadow	45	11994	12726	gear	2.61	spi:3:spi:0.87:2.61
+R	priest/shadow	45	11994	12718	gear	2.4000000000000004	int:3:int:0.67:2.01,sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12719	gear	2.94	spi:3:spi:0.85:2.55,sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12720	gear	4.5600000000000005	int:3:int:0.67:2.01,spi:3:spi:0.85:2.55
+R	priest/shadow	45	11994	12721	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12722	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12723	gear	2.0100000000000002	int:3:int:0.67:2.01
+R	priest/shadow	45	11994	12724	gear	2.0100000000000002	int:3:int:0.67:2.01
+R	priest/shadow	45	11994	12725	gear	2.55	spi:3:spi:0.85:2.55
+R	priest/shadow	45	11994	12726	gear	2.55	spi:3:spi:0.85:2.55
 R	priest/shadow	45	11994	12727	gear	0.0	
 R	priest/shadow	45	11994	12728	gear	0.0	
-R	priest/shadow	45	11994	12729	gear	3.5	int:5:int:0.7:3.5
-R	priest/shadow	45	11994	12730	gear	4.35	spi:5:spi:0.87:4.35
-R	priest/shadow	45	11994	12731	gear	0.6	sta:5:sta:0.12:0.6
+R	priest/shadow	45	11994	12729	gear	3.35	int:5:int:0.67:3.35
+R	priest/shadow	45	11994	12730	gear	4.25	spi:5:spi:0.85:4.25
+R	priest/shadow	45	11994	12731	gear	0.65	sta:5:sta:0.13:0.65
 R	priest/shadow	45	11994	12732	gear	0.0	
 R	priest/shadow	45	11994	12733	gear	0.0	
 R	priest/shadow	45	11994	12737	gear	0.0	
-R	priest/shadow	45	11994	12738	gear	1.48	mp5:2:mp5:0.74:1.48
+R	priest/shadow	45	11994	12738	gear	1.6	mp5:2:mp5:0.8:1.6
 R	priest/shadow	45	11994	12739	gear	0.0	
-R	priest/shadow	45	11994	12740	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12741	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12742	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12743	gear	0.36	sta:3:sta:0.12:0.36
-R	priest/shadow	45	11994	12744	gear	0.36	sta:3:sta:0.12:0.36
+R	priest/shadow	45	11994	12740	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12741	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12742	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12743	gear	0.39	sta:3:sta:0.13:0.39
+R	priest/shadow	45	11994	12744	gear	0.39	sta:3:sta:0.13:0.39
 R	priest/shadow	45	13183	0	mh	0.0	
 R	priest/shadow	45	14122	0	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12718	gear	1.976	int:2:int:0.7:1.4,sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12719	gear	2.316	spi:2:spi:0.87:1.74,sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12720	gear	3.4759999999999995	int:2:int:0.7:1.4,spi:2:spi:0.87:1.74,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12729	gear	2.4359999999999995	int:3:int:0.7:2.1,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12730	gear	2.9459999999999997	spi:3:spi:0.87:2.61,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12731	gear	0.696	sta:3:sta:0.12:0.36,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12718	gear	1.9360000000000002	int:2:int:0.67:1.34,sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12719	gear	2.296	spi:2:spi:0.85:1.7,sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12720	gear	3.376	int:2:int:0.67:1.34,spi:2:spi:0.85:1.7,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12729	gear	2.346	int:3:int:0.67:2.01,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12730	gear	2.8859999999999997	spi:3:spi:0.85:2.55,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12731	gear	0.726	sta:3:sta:0.13:0.39,armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12734	gear	4.336	sp:4:sp:1:4,armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12735	gear	2.336	spDmg:2:sp:1:2,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12740	gear	0.5760000000000001	sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12741	gear	0.5760000000000001	sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12742	gear	0.5760000000000001	sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12743	gear	0.5760000000000001	sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12744	gear	0.5760000000000001	sta:2:sta:0.12:0.24,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14122	12745	gear	2.856	int:2:int:0.7:1.4,sta:1:sta:0.12:0.12,sp:1:sp:1:1,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12740	gear	0.5960000000000001	sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12741	gear	0.5960000000000001	sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12742	gear	0.5960000000000001	sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12743	gear	0.5960000000000001	sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12744	gear	0.5960000000000001	sta:2:sta:0.13:0.26,armor:14:armor:0.024:0.336
+R	priest/shadow	45	14122	12745	gear	2.806	int:2:int:0.67:1.34,sta:1:sta:0.13:0.13,sp:1:sp:1:1,armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12756	gear	0.336	armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12757	gear	0.336	armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12758	gear	0.336	armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12759	gear	0.336	armor:14:armor:0.024:0.336
 R	priest/shadow	45	14122	12761	gear	4.336	spShadow:4:spShadow:1:4,armor:14:armor:0.024:0.336
-R	priest/shadow	45	14340	0	gear	4.3919999999999995	sta:19:sta:0.12:2.28,armor:88:armor:0.024:2.112
-R	priest/shadow	45	14673	0	gear	1.416	sta:5:sta:0.12:0.6,armor:34:armor:0.024:0.816
-R	priest/shadow	45	15945	0	oh	1.98	sta:2:sta:0.12:0.24,spi:2:spi:0.87:1.74
-R	priest/shadow	45	21410	0	mh	72.86	int:11:int:0.7:7.7,sta:10:sta:0.12:1.2,mp5:4:mp5:0.74:2.96,spDmg:61:sp:1:61
-R	priest/shadow	45	254111	0	gear	9.155999999999999	int:9:int:0.7:6.3,sta:13:sta:0.12:1.56,armor:54:armor:0.024:1.296
-R	priest/shadow	45	272577	0	gear	39.192	int:18:int:0.7:12.6,sta:34:sta:0.12:4.08,crit:0.5:spellCrit:4.8:2.4,sp:18:sp:1:18,armor:88:armor:0.024:2.112
-R	priest/shadow	45	280082	0	mh	97.17	int:15:int:0.7:10.5,hit:1.5:spellHit:1.6:2.4,spi:21:spi:0.87:18.27,sp:66:sp:1:66
-R	priest/shadow	55	1315	0	gear	15.24	sta:10:sta:0.099:0.99,spi:15:spi:0.95:14.25
+R	priest/shadow	45	14340	0	gear	4.582000000000001	sta:19:sta:0.13:2.47,armor:88:armor:0.024:2.112
+R	priest/shadow	45	14673	0	gear	1.4660000000000002	sta:5:sta:0.13:0.65,armor:34:armor:0.024:0.816
+R	priest/shadow	45	15945	0	oh	1.96	sta:2:sta:0.13:0.26,spi:2:spi:0.85:1.7
+R	priest/shadow	45	21410	0	mh	72.87	int:11:int:0.67:7.37,sta:10:sta:0.13:1.3,mp5:4:mp5:0.8:3.2,spDmg:61:sp:1:61
+R	priest/shadow	45	254111	0	gear	9.016	int:9:int:0.67:6.03,sta:13:sta:0.13:1.69,armor:54:armor:0.024:1.296
+R	priest/shadow	45	272577	0	gear	38.942	int:18:int:0.67:12.06,sta:34:sta:0.13:4.42,crit:0.5:spellCrit:4.7:2.35,sp:18:sp:1:18,armor:88:armor:0.024:2.112
+R	priest/shadow	45	280082	0	mh	96.45	int:15:int:0.67:10.05,hit:1.5:spellHit:1.7:2.55,spi:21:spi:0.85:17.85,sp:66:sp:1:66
+R	priest/shadow	55	1315	0	gear	14.38	sta:10:sta:0.058:0.58,spi:15:spi:0.92:13.8
 R	priest/shadow	55	2140	0	mh	0.0	
-R	priest/shadow	55	2140	12718	mh	0.759	int:1:int:0.66:0.66,sta:1:sta:0.099:0.099
-R	priest/shadow	55	2140	12917	mh	5.66	sp:5:sp:1:5,int:1:int:0.66:0.66
+R	priest/shadow	55	2140	12718	mh	0.648	int:1:int:0.59:0.59,sta:1:sta:0.058:0.058
+R	priest/shadow	55	2140	12917	mh	5.59	sp:5:sp:1:5,int:1:int:0.59:0.59
 R	priest/shadow	55	2225	0	mh	0.0	
 R	priest/shadow	55	2614	0	gear	0.24650000000000002	armor:29:armor:0.0085:0.247
 R	priest/shadow	55	3570	0	mh	0.0	
 R	priest/shadow	55	4023	0	mh	0.0	
 R	priest/shadow	55	5079	0	gear	0.0	
 R	priest/shadow	55	6540	0	gear	0.23800000000000002	armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12718	gear	2.515	int:3:int:0.66:1.98,sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12719	gear	3.385	spi:3:spi:0.95:2.85,sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12720	gear	5.0680000000000005	int:3:int:0.66:1.98,spi:3:spi:0.95:2.85,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12729	gear	3.5380000000000003	int:5:int:0.66:3.3,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12730	gear	4.988	spi:5:spi:0.95:4.75,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12731	gear	0.733	sta:5:sta:0.099:0.495,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12718	gear	2.182	int:3:int:0.59:1.77,sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12719	gear	3.172	spi:3:spi:0.92:2.76,sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12720	gear	4.768000000000001	int:3:int:0.59:1.77,spi:3:spi:0.92:2.76,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12729	gear	3.1879999999999997	int:5:int:0.59:2.95,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12730	gear	4.838000000000001	spi:5:spi:0.92:4.6,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12731	gear	0.528	sta:5:sta:0.058:0.29,armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12734	gear	6.238	sp:6:sp:1:6,armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12735	gear	4.238	spDmg:4:sp:1:4,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12740	gear	0.535	sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12741	gear	0.535	sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12742	gear	0.535	sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12743	gear	0.535	sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12744	gear	0.535	sta:3:sta:0.099:0.297,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	6540	12745	gear	5.0760000000000005	int:4:int:0.66:2.64,sta:2:sta:0.099:0.198,sp:2:sp:1:2,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12740	gear	0.41200000000000003	sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12741	gear	0.41200000000000003	sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12742	gear	0.41200000000000003	sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12743	gear	0.41200000000000003	sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12744	gear	0.41200000000000003	sta:3:sta:0.058:0.174,armor:28:armor:0.0085:0.238
+R	priest/shadow	55	6540	12745	gear	4.714	int:4:int:0.59:2.36,sta:2:sta:0.058:0.116,sp:2:sp:1:2,armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12756	gear	0.23800000000000002	armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12757	gear	0.23800000000000002	armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12758	gear	0.23800000000000002	armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12759	gear	0.23800000000000002	armor:28:armor:0.0085:0.238
 R	priest/shadow	55	6540	12761	gear	7.238	spShadow:7:spShadow:1:7,armor:28:armor:0.0085:0.238
-R	priest/shadow	55	7047	0	gear	13.971	spi:5:spi:0.95:4.75,spShadow:9:spShadow:1:9,armor:26:armor:0.0085:0.221
+R	priest/shadow	55	7047	0	gear	13.821000000000002	spi:5:spi:0.92:4.6,spShadow:9:spShadow:1:9,armor:26:armor:0.0085:0.221
 R	priest/shadow	55	11187	0	gear	0.034	armor:4:armor:0.0085:0.034
-R	priest/shadow	55	11288	0	ranged	14.424999999999999	sp:2:sp:1:2,rdps:17.5:rdps:0.71:12.425
+R	priest/shadow	55	11288	0	ranged	15.125	sp:2:sp:1:2,rdps:17.5:rdps:0.75:13.125
 R	priest/shadow	55	11994	0	gear	0.0	
-R	priest/shadow	55	11994	12718	gear	2.277	int:3:int:0.66:1.98,sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12719	gear	3.147	spi:3:spi:0.95:2.85,sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12720	gear	4.83	int:3:int:0.66:1.98,spi:3:spi:0.95:2.85
-R	priest/shadow	55	11994	12721	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12722	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12723	gear	1.98	int:3:int:0.66:1.98
-R	priest/shadow	55	11994	12724	gear	1.98	int:3:int:0.66:1.98
-R	priest/shadow	55	11994	12725	gear	2.8499999999999996	spi:3:spi:0.95:2.85
-R	priest/shadow	55	11994	12726	gear	2.8499999999999996	spi:3:spi:0.95:2.85
+R	priest/shadow	55	11994	12718	gear	1.944	int:3:int:0.59:1.77,sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12719	gear	2.934	spi:3:spi:0.92:2.76,sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12720	gear	4.53	int:3:int:0.59:1.77,spi:3:spi:0.92:2.76
+R	priest/shadow	55	11994	12721	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12722	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12723	gear	1.77	int:3:int:0.59:1.77
+R	priest/shadow	55	11994	12724	gear	1.77	int:3:int:0.59:1.77
+R	priest/shadow	55	11994	12725	gear	2.7600000000000002	spi:3:spi:0.92:2.76
+R	priest/shadow	55	11994	12726	gear	2.7600000000000002	spi:3:spi:0.92:2.76
 R	priest/shadow	55	11994	12727	gear	0.0	
 R	priest/shadow	55	11994	12728	gear	0.0	
-R	priest/shadow	55	11994	12729	gear	3.3000000000000003	int:5:int:0.66:3.3
-R	priest/shadow	55	11994	12730	gear	4.75	spi:5:spi:0.95:4.75
-R	priest/shadow	55	11994	12731	gear	0.495	sta:5:sta:0.099:0.495
+R	priest/shadow	55	11994	12729	gear	2.9499999999999997	int:5:int:0.59:2.95
+R	priest/shadow	55	11994	12730	gear	4.6000000000000005	spi:5:spi:0.92:4.6
+R	priest/shadow	55	11994	12731	gear	0.29000000000000004	sta:5:sta:0.058:0.29
 R	priest/shadow	55	11994	12732	gear	0.0	
 R	priest/shadow	55	11994	12733	gear	0.0	
 R	priest/shadow	55	11994	12737	gear	0.0	
 R	priest/shadow	55	11994	12738	gear	2.2	mp5:2:mp5:1.1:2.2
 R	priest/shadow	55	11994	12739	gear	0.0	
-R	priest/shadow	55	11994	12740	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12741	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12742	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12743	gear	0.29700000000000004	sta:3:sta:0.099:0.297
-R	priest/shadow	55	11994	12744	gear	0.29700000000000004	sta:3:sta:0.099:0.297
+R	priest/shadow	55	11994	12740	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12741	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12742	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12743	gear	0.17400000000000002	sta:3:sta:0.058:0.174
+R	priest/shadow	55	11994	12744	gear	0.17400000000000002	sta:3:sta:0.058:0.174
 R	priest/shadow	55	13183	0	mh	0.0	
 R	priest/shadow	55	14122	0	gear	0.11900000000000001	armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12718	gear	1.637	int:2:int:0.66:1.32,sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12719	gear	2.217	spi:2:spi:0.95:1.9,sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12720	gear	3.339	int:2:int:0.66:1.32,spi:2:spi:0.95:1.9,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12729	gear	2.099	int:3:int:0.66:1.98,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12730	gear	2.969	spi:3:spi:0.95:2.85,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12731	gear	0.41600000000000004	sta:3:sta:0.099:0.297,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12718	gear	1.415	int:2:int:0.59:1.18,sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12719	gear	2.075	spi:2:spi:0.92:1.84,sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12720	gear	3.1390000000000002	int:2:int:0.59:1.18,spi:2:spi:0.92:1.84,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12729	gear	1.889	int:3:int:0.59:1.77,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12730	gear	2.8790000000000004	spi:3:spi:0.92:2.76,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12731	gear	0.29300000000000004	sta:3:sta:0.058:0.174,armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12734	gear	4.119	sp:4:sp:1:4,armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12735	gear	2.119	spDmg:2:sp:1:2,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12740	gear	0.317	sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12741	gear	0.317	sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12742	gear	0.317	sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12743	gear	0.317	sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12744	gear	0.317	sta:2:sta:0.099:0.198,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14122	12745	gear	2.5380000000000003	int:2:int:0.66:1.32,sta:1:sta:0.099:0.099,sp:1:sp:1:1,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12740	gear	0.23500000000000001	sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12741	gear	0.23500000000000001	sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12742	gear	0.23500000000000001	sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12743	gear	0.23500000000000001	sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12744	gear	0.23500000000000001	sta:2:sta:0.058:0.116,armor:14:armor:0.0085:0.119
+R	priest/shadow	55	14122	12745	gear	2.357	int:2:int:0.59:1.18,sta:1:sta:0.058:0.058,sp:1:sp:1:1,armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12756	gear	0.11900000000000001	armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12757	gear	0.11900000000000001	armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12758	gear	0.11900000000000001	armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12759	gear	0.11900000000000001	armor:14:armor:0.0085:0.119
 R	priest/shadow	55	14122	12761	gear	4.119	spShadow:4:spShadow:1:4,armor:14:armor:0.0085:0.119
-R	priest/shadow	55	14340	0	gear	2.629	sta:19:sta:0.099:1.881,armor:88:armor:0.0085:0.748
-R	priest/shadow	55	14673	0	gear	0.784	sta:5:sta:0.099:0.495,armor:34:armor:0.0085:0.289
-R	priest/shadow	55	15945	0	oh	2.098	sta:2:sta:0.099:0.198,spi:2:spi:0.95:1.9
-R	priest/shadow	55	21410	0	mh	73.65	int:11:int:0.66:7.26,sta:10:sta:0.099:0.99,mp5:4:mp5:1.1:4.4,spDmg:61:sp:1:61
-R	priest/shadow	55	254111	0	gear	7.686	int:9:int:0.66:5.94,sta:13:sta:0.099:1.287,armor:54:armor:0.0085:0.459
-R	priest/shadow	55	272577	0	gear	36.744	int:18:int:0.66:11.88,sta:34:sta:0.099:3.366,crit:0.5:spellCrit:5.5:2.75,sp:18:sp:1:18,armor:88:armor:0.0085:0.748
-R	priest/shadow	55	280082	0	mh	98.85	int:15:int:0.66:9.9,hit:1.5:spellHit:2:3,spi:21:spi:0.95:19.95,sp:66:sp:1:66
-R	priest/shadow	60	1315	0	gear	21.77	sta:10:sta:0.077:0.77,spi:15:spi:1.4:21
+R	priest/shadow	55	14340	0	gear	1.85	sta:19:sta:0.058:1.102,armor:88:armor:0.0085:0.748
+R	priest/shadow	55	14673	0	gear	0.5790000000000001	sta:5:sta:0.058:0.29,armor:34:armor:0.0085:0.289
+R	priest/shadow	55	15945	0	oh	1.9560000000000002	sta:2:sta:0.058:0.116,spi:2:spi:0.92:1.84
+R	priest/shadow	55	21410	0	mh	72.47	int:11:int:0.59:6.49,sta:10:sta:0.058:0.58,mp5:4:mp5:1.1:4.4,spDmg:61:sp:1:61
+R	priest/shadow	55	254111	0	gear	6.523	int:9:int:0.59:5.31,sta:13:sta:0.058:0.754,armor:54:armor:0.0085:0.459
+R	priest/shadow	55	272577	0	gear	34.089999999999996	int:18:int:0.59:10.62,sta:34:sta:0.058:1.972,crit:0.5:spellCrit:5.5:2.75,sp:18:sp:1:18,armor:88:armor:0.0085:0.748
+R	priest/shadow	55	280082	0	mh	97.17	int:15:int:0.59:8.85,hit:1.5:spellHit:2:3,spi:21:spi:0.92:19.32,sp:66:sp:1:66
+R	priest/shadow	60	1315	0	gear	21.27	sta:10:sta:0.027:0.27,spi:15:spi:1.4:21
 R	priest/shadow	60	2140	0	mh	0.0	
-R	priest/shadow	60	2140	12718	mh	0.6869999999999999	int:1:int:0.61:0.61,sta:1:sta:0.077:0.077
-R	priest/shadow	60	2140	12917	mh	5.61	sp:5:sp:1:5,int:1:int:0.61:0.61
+R	priest/shadow	60	2140	12718	mh	0.5870000000000001	int:1:int:0.56:0.56,sta:1:sta:0.027:0.027
+R	priest/shadow	60	2140	12917	mh	5.5600000000000005	sp:5:sp:1:5,int:1:int:0.56:0.56
 R	priest/shadow	60	2225	0	mh	0.0	
-R	priest/shadow	60	2614	0	gear	0.377	armor:29:armor:0.013:0.377
+R	priest/shadow	60	2614	0	gear	0.319	armor:29:armor:0.011:0.319
 R	priest/shadow	60	3570	0	mh	0.0	
 R	priest/shadow	60	4023	0	mh	0.0	
 R	priest/shadow	60	5079	0	gear	0.0	
-R	priest/shadow	60	6540	0	gear	0.364	armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12718	gear	2.425	int:3:int:0.61:1.83,sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12719	gear	4.794999999999999	spi:3:spi:1.4:4.2,sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12720	gear	6.393999999999999	int:3:int:0.61:1.83,spi:3:spi:1.4:4.2,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12729	gear	3.4139999999999997	int:5:int:0.61:3.05,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12730	gear	7.364	spi:5:spi:1.4:7,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12731	gear	0.749	sta:5:sta:0.077:0.385,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12734	gear	6.364	sp:6:sp:1:6,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12735	gear	4.364	spDmg:4:sp:1:4,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12740	gear	0.595	sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12741	gear	0.595	sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12742	gear	0.595	sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12743	gear	0.595	sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12744	gear	0.595	sta:3:sta:0.077:0.231,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12745	gear	4.957999999999999	int:4:int:0.61:2.44,sta:2:sta:0.077:0.154,sp:2:sp:1:2,armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12756	gear	0.364	armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12757	gear	0.364	armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12758	gear	0.364	armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12759	gear	0.364	armor:28:armor:0.013:0.364
-R	priest/shadow	60	6540	12761	gear	7.364	spShadow:7:spShadow:1:7,armor:28:armor:0.013:0.364
-R	priest/shadow	60	7047	0	gear	16.338	spi:5:spi:1.4:7,spShadow:9:spShadow:1:9,armor:26:armor:0.013:0.338
-R	priest/shadow	60	11187	0	gear	0.052	armor:4:armor:0.013:0.052
-R	priest/shadow	60	11288	0	ranged	12.325	sp:2:sp:1:2,rdps:17.5:rdps:0.59:10.325
+R	priest/shadow	60	6540	0	gear	0.308	armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12718	gear	2.069	int:3:int:0.56:1.68,sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12719	gear	4.5889999999999995	spi:3:spi:1.4:4.2,sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12720	gear	6.187999999999999	int:3:int:0.56:1.68,spi:3:spi:1.4:4.2,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12729	gear	3.108	int:5:int:0.56:2.8,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12730	gear	7.308	spi:5:spi:1.4:7,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12731	gear	0.443	sta:5:sta:0.027:0.135,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12734	gear	6.308	sp:6:sp:1:6,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12735	gear	4.308	spDmg:4:sp:1:4,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12740	gear	0.389	sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12741	gear	0.389	sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12742	gear	0.389	sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12743	gear	0.389	sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12744	gear	0.389	sta:3:sta:0.027:0.081,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12745	gear	4.602	int:4:int:0.56:2.24,sta:2:sta:0.027:0.054,sp:2:sp:1:2,armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12756	gear	0.308	armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12757	gear	0.308	armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12758	gear	0.308	armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12759	gear	0.308	armor:28:armor:0.011:0.308
+R	priest/shadow	60	6540	12761	gear	7.308	spShadow:7:spShadow:1:7,armor:28:armor:0.011:0.308
+R	priest/shadow	60	7047	0	gear	16.286	spi:5:spi:1.4:7,spShadow:9:spShadow:1:9,armor:26:armor:0.011:0.286
+R	priest/shadow	60	11187	0	gear	0.044	armor:4:armor:0.011:0.044
+R	priest/shadow	60	11288	0	ranged	11.975	sp:2:sp:1:2,rdps:17.5:rdps:0.57:9.975
 R	priest/shadow	60	11994	0	gear	0.0	
-R	priest/shadow	60	11994	12718	gear	2.061	int:3:int:0.61:1.83,sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12719	gear	4.430999999999999	spi:3:spi:1.4:4.2,sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12720	gear	6.029999999999999	int:3:int:0.61:1.83,spi:3:spi:1.4:4.2
-R	priest/shadow	60	11994	12721	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12722	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12723	gear	1.83	int:3:int:0.61:1.83
-R	priest/shadow	60	11994	12724	gear	1.83	int:3:int:0.61:1.83
+R	priest/shadow	60	11994	12718	gear	1.7610000000000001	int:3:int:0.56:1.68,sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12719	gear	4.281	spi:3:spi:1.4:4.2,sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12720	gear	5.879999999999999	int:3:int:0.56:1.68,spi:3:spi:1.4:4.2
+R	priest/shadow	60	11994	12721	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12722	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12723	gear	1.6800000000000002	int:3:int:0.56:1.68
+R	priest/shadow	60	11994	12724	gear	1.6800000000000002	int:3:int:0.56:1.68
 R	priest/shadow	60	11994	12725	gear	4.199999999999999	spi:3:spi:1.4:4.2
 R	priest/shadow	60	11994	12726	gear	4.199999999999999	spi:3:spi:1.4:4.2
 R	priest/shadow	60	11994	12727	gear	0.0	
 R	priest/shadow	60	11994	12728	gear	0.0	
-R	priest/shadow	60	11994	12729	gear	3.05	int:5:int:0.61:3.05
+R	priest/shadow	60	11994	12729	gear	2.8000000000000003	int:5:int:0.56:2.8
 R	priest/shadow	60	11994	12730	gear	7.0	spi:5:spi:1.4:7
-R	priest/shadow	60	11994	12731	gear	0.385	sta:5:sta:0.077:0.385
+R	priest/shadow	60	11994	12731	gear	0.135	sta:5:sta:0.027:0.135
 R	priest/shadow	60	11994	12732	gear	0.0	
 R	priest/shadow	60	11994	12733	gear	0.0	
 R	priest/shadow	60	11994	12737	gear	0.0	
 R	priest/shadow	60	11994	12738	gear	3.0	mp5:2:mp5:1.5:3
 R	priest/shadow	60	11994	12739	gear	0.0	
-R	priest/shadow	60	11994	12740	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12741	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12742	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12743	gear	0.23099999999999998	sta:3:sta:0.077:0.231
-R	priest/shadow	60	11994	12744	gear	0.23099999999999998	sta:3:sta:0.077:0.231
+R	priest/shadow	60	11994	12740	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12741	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12742	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12743	gear	0.081	sta:3:sta:0.027:0.081
+R	priest/shadow	60	11994	12744	gear	0.081	sta:3:sta:0.027:0.081
 R	priest/shadow	60	13183	0	mh	0.0	
-R	priest/shadow	60	14122	0	gear	0.182	armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12718	gear	1.5559999999999998	int:2:int:0.61:1.22,sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12719	gear	3.1359999999999997	spi:2:spi:1.4:2.8,sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12720	gear	4.202	int:2:int:0.61:1.22,spi:2:spi:1.4:2.8,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12729	gear	2.012	int:3:int:0.61:1.83,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12730	gear	4.382	spi:3:spi:1.4:4.2,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12731	gear	0.413	sta:3:sta:0.077:0.231,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12734	gear	4.182	sp:4:sp:1:4,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12735	gear	2.182	spDmg:2:sp:1:2,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12740	gear	0.33599999999999997	sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12741	gear	0.33599999999999997	sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12742	gear	0.33599999999999997	sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12743	gear	0.33599999999999997	sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12744	gear	0.33599999999999997	sta:2:sta:0.077:0.154,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12745	gear	2.4789999999999996	int:2:int:0.61:1.22,sta:1:sta:0.077:0.077,sp:1:sp:1:1,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12756	gear	0.182	armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12757	gear	0.182	armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12758	gear	0.182	armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12759	gear	0.182	armor:14:armor:0.013:0.182
-R	priest/shadow	60	14122	12761	gear	4.182	spShadow:4:spShadow:1:4,armor:14:armor:0.013:0.182
-R	priest/shadow	60	14340	0	gear	2.607	sta:19:sta:0.077:1.463,armor:88:armor:0.013:1.144
-R	priest/shadow	60	14673	0	gear	0.827	sta:5:sta:0.077:0.385,armor:34:armor:0.013:0.442
-R	priest/shadow	60	15945	0	oh	2.9539999999999997	sta:2:sta:0.077:0.154,spi:2:spi:1.4:2.8
-R	priest/shadow	60	21410	0	mh	74.48	int:11:int:0.61:6.71,sta:10:sta:0.077:0.77,mp5:4:mp5:1.5:6,spDmg:61:sp:1:61
-R	priest/shadow	60	254111	0	gear	7.193	int:9:int:0.61:5.49,sta:13:sta:0.077:1.001,armor:54:armor:0.013:0.702
-R	priest/shadow	60	272577	0	gear	36.692	int:18:int:0.61:10.98,sta:34:sta:0.077:2.618,crit:0.5:spellCrit:7.9:3.95,sp:18:sp:1:18,armor:88:armor:0.013:1.144
-R	priest/shadow	60	280082	0	mh	108.15	int:15:int:0.61:9.15,hit:1.5:spellHit:2.4:3.6,spi:21:spi:1.4:29.4,sp:66:sp:1:66
-R	priest/holy	12	1315	0	gear	11.700000000000001	sta:10:sta:0.78:7.8,spi:15:spi:0.26:3.9
+R	priest/shadow	60	14122	0	gear	0.154	armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12718	gear	1.328	int:2:int:0.56:1.12,sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12719	gear	3.0079999999999996	spi:2:spi:1.4:2.8,sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12720	gear	4.074	int:2:int:0.56:1.12,spi:2:spi:1.4:2.8,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12729	gear	1.834	int:3:int:0.56:1.68,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12730	gear	4.353999999999999	spi:3:spi:1.4:4.2,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12731	gear	0.235	sta:3:sta:0.027:0.081,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12734	gear	4.154	sp:4:sp:1:4,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12735	gear	2.154	spDmg:2:sp:1:2,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12740	gear	0.208	sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12741	gear	0.208	sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12742	gear	0.208	sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12743	gear	0.208	sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12744	gear	0.208	sta:2:sta:0.027:0.054,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12745	gear	2.301	int:2:int:0.56:1.12,sta:1:sta:0.027:0.027,sp:1:sp:1:1,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12756	gear	0.154	armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12757	gear	0.154	armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12758	gear	0.154	armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12759	gear	0.154	armor:14:armor:0.011:0.154
+R	priest/shadow	60	14122	12761	gear	4.154	spShadow:4:spShadow:1:4,armor:14:armor:0.011:0.154
+R	priest/shadow	60	14340	0	gear	1.4809999999999999	sta:19:sta:0.027:0.513,armor:88:armor:0.011:0.968
+R	priest/shadow	60	14673	0	gear	0.509	sta:5:sta:0.027:0.135,armor:34:armor:0.011:0.374
+R	priest/shadow	60	15945	0	oh	2.8539999999999996	sta:2:sta:0.027:0.054,spi:2:spi:1.4:2.8
+R	priest/shadow	60	21410	0	mh	73.43	int:11:int:0.56:6.16,sta:10:sta:0.027:0.27,mp5:4:mp5:1.5:6,spDmg:61:sp:1:61
+R	priest/shadow	60	254111	0	gear	5.985000000000001	int:9:int:0.56:5.04,sta:13:sta:0.027:0.351,armor:54:armor:0.011:0.594
+R	priest/shadow	60	272577	0	gear	33.916	int:18:int:0.56:10.08,sta:34:sta:0.027:0.918,crit:0.5:spellCrit:7.9:3.95,sp:18:sp:1:18,armor:88:armor:0.011:0.968
+R	priest/shadow	60	280082	0	mh	107.4	int:15:int:0.56:8.4,hit:1.5:spellHit:2.4:3.6,spi:21:spi:1.4:29.4,sp:66:sp:1:66
+R	priest/holy	12	1315	0	gear	7.5	sta:10:sta:0.27:2.7,spi:15:spi:0.32:4.8
 R	priest/holy	12	2140	0	mh	0.0	
-R	priest/holy	12	2140	12718	mh	1.1	int:1:int:0.32:0.32,sta:1:sta:0.78:0.78
-R	priest/holy	12	2140	12917	mh	5.32	sp:5:sp:1:5,int:1:int:0.32:0.32
+R	priest/holy	12	2140	12718	mh	0.46	int:1:int:0.19:0.19,sta:1:sta:0.27:0.27
+R	priest/holy	12	2140	12917	mh	5.19	sp:5:sp:1:5,int:1:int:0.19:0.19
 R	priest/holy	12	2225	0	mh	0.0	
-R	priest/holy	12	2614	0	gear	1.2469999999999999	armor:29:armor:0.043:1.247
+R	priest/holy	12	2614	0	gear	1.0439999999999998	armor:29:armor:0.036:1.044
 R	priest/holy	12	3570	0	mh	0.0	
 R	priest/holy	12	4023	0	mh	0.0	
 R	priest/holy	12	5079	0	gear	0.0	
-R	priest/holy	12	6540	0	gear	1.204	armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12718	gear	4.504	int:3:int:0.32:0.96,sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12719	gear	4.324	spi:3:spi:0.26:0.78,sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12720	gear	2.944	int:3:int:0.32:0.96,spi:3:spi:0.26:0.78,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12729	gear	2.8040000000000003	int:5:int:0.32:1.6,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12730	gear	2.504	spi:5:spi:0.26:1.3,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12731	gear	5.104	sta:5:sta:0.78:3.9,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12734	gear	7.204	sp:6:sp:1:6,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12735	gear	5.204	spDmg:4:sp:1:4,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12740	gear	3.5439999999999996	sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12741	gear	3.5439999999999996	sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12742	gear	3.5439999999999996	sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12743	gear	3.5439999999999996	sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12744	gear	3.5439999999999996	sta:3:sta:0.78:2.34,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12745	gear	6.044	int:4:int:0.32:1.28,sta:2:sta:0.78:1.56,sp:2:sp:1:2,armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12756	gear	1.204	armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12757	gear	1.204	armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12758	gear	1.204	armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12759	gear	1.204	armor:28:armor:0.043:1.204
-R	priest/holy	12	6540	12761	gear	7.364	spShadow:7:spShadow:0.88:6.16,armor:28:armor:0.043:1.204
-R	priest/holy	12	7047	0	gear	10.338000000000001	spi:5:spi:0.26:1.3,spShadow:9:spShadow:0.88:7.92,armor:26:armor:0.043:1.118
-R	priest/holy	12	11187	0	gear	0.172	armor:4:armor:0.043:0.172
-R	priest/holy	12	11288	0	ranged	94.75	sp:2:sp:1:2,rdps:17.5:rdps:5.3:92.75
+R	priest/holy	12	6540	0	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12718	gear	2.388	int:3:int:0.19:0.57,sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12719	gear	2.778	spi:3:spi:0.32:0.96,sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12720	gear	2.5380000000000003	int:3:int:0.19:0.57,spi:3:spi:0.32:0.96,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12729	gear	1.958	int:5:int:0.19:0.95,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12730	gear	2.608	spi:5:spi:0.32:1.6,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12731	gear	2.358	sta:5:sta:0.27:1.35,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12734	gear	7.008	sp:6:sp:1:6,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12735	gear	5.008	spDmg:4:sp:1:4,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12740	gear	1.818	sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12741	gear	1.818	sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12742	gear	1.818	sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12743	gear	1.818	sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12744	gear	1.818	sta:3:sta:0.27:0.81,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12745	gear	4.308	int:4:int:0.19:0.76,sta:2:sta:0.27:0.54,sp:2:sp:1:2,armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12756	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12757	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12758	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12759	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/holy	12	6540	12761	gear	7.308	spShadow:7:spShadow:0.9:6.3,armor:28:armor:0.036:1.008
+R	priest/holy	12	7047	0	gear	10.636	spi:5:spi:0.32:1.6,spShadow:9:spShadow:0.9:8.1,armor:26:armor:0.036:0.936
+R	priest/holy	12	11187	0	gear	0.144	armor:4:armor:0.036:0.144
+R	priest/holy	12	11288	0	ranged	98.25	sp:2:sp:1:2,rdps:17.5:rdps:5.5:96.25
 R	priest/holy	12	11994	0	gear	0.0	
-R	priest/holy	12	11994	12718	gear	3.3	int:3:int:0.32:0.96,sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12719	gear	3.12	spi:3:spi:0.26:0.78,sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12720	gear	1.74	int:3:int:0.32:0.96,spi:3:spi:0.26:0.78
-R	priest/holy	12	11994	12721	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12722	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12723	gear	0.96	int:3:int:0.32:0.96
-R	priest/holy	12	11994	12724	gear	0.96	int:3:int:0.32:0.96
-R	priest/holy	12	11994	12725	gear	0.78	spi:3:spi:0.26:0.78
-R	priest/holy	12	11994	12726	gear	0.78	spi:3:spi:0.26:0.78
+R	priest/holy	12	11994	12718	gear	1.3800000000000001	int:3:int:0.19:0.57,sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12719	gear	1.77	spi:3:spi:0.32:0.96,sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12720	gear	1.53	int:3:int:0.19:0.57,spi:3:spi:0.32:0.96
+R	priest/holy	12	11994	12721	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12722	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12723	gear	0.5700000000000001	int:3:int:0.19:0.57
+R	priest/holy	12	11994	12724	gear	0.5700000000000001	int:3:int:0.19:0.57
+R	priest/holy	12	11994	12725	gear	0.96	spi:3:spi:0.32:0.96
+R	priest/holy	12	11994	12726	gear	0.96	spi:3:spi:0.32:0.96
 R	priest/holy	12	11994	12727	gear	0.0	
 R	priest/holy	12	11994	12728	gear	0.0	
-R	priest/holy	12	11994	12729	gear	1.6	int:5:int:0.32:1.6
-R	priest/holy	12	11994	12730	gear	1.3	spi:5:spi:0.26:1.3
-R	priest/holy	12	11994	12731	gear	3.9000000000000004	sta:5:sta:0.78:3.9
+R	priest/holy	12	11994	12729	gear	0.95	int:5:int:0.19:0.95
+R	priest/holy	12	11994	12730	gear	1.6	spi:5:spi:0.32:1.6
+R	priest/holy	12	11994	12731	gear	1.35	sta:5:sta:0.27:1.35
 R	priest/holy	12	11994	12732	gear	0.0	
 R	priest/holy	12	11994	12733	gear	0.0	
 R	priest/holy	12	11994	12737	gear	0.0	
-R	priest/holy	12	11994	12738	gear	0.76	mp5:2:mp5:0.38:0.76
+R	priest/holy	12	11994	12738	gear	0.62	mp5:2:mp5:0.31:0.62
 R	priest/holy	12	11994	12739	gear	0.0	
-R	priest/holy	12	11994	12740	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12741	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12742	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12743	gear	2.34	sta:3:sta:0.78:2.34
-R	priest/holy	12	11994	12744	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	12	11994	12740	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12741	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12742	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12743	gear	0.81	sta:3:sta:0.27:0.81
+R	priest/holy	12	11994	12744	gear	0.81	sta:3:sta:0.27:0.81
 R	priest/holy	12	13183	0	mh	0.0	
-R	priest/holy	12	14122	0	gear	0.602	armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12718	gear	2.802	int:2:int:0.32:0.64,sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12719	gear	2.682	spi:2:spi:0.26:0.52,sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12720	gear	1.762	int:2:int:0.32:0.64,spi:2:spi:0.26:0.52,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12729	gear	1.5619999999999998	int:3:int:0.32:0.96,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12730	gear	1.3820000000000001	spi:3:spi:0.26:0.78,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12731	gear	2.9419999999999997	sta:3:sta:0.78:2.34,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12734	gear	4.602	sp:4:sp:1:4,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12735	gear	2.602	spDmg:2:sp:1:2,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12740	gear	2.162	sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12741	gear	2.162	sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12742	gear	2.162	sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12743	gear	2.162	sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12744	gear	2.162	sta:2:sta:0.78:1.56,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12745	gear	3.022	int:2:int:0.32:0.64,sta:1:sta:0.78:0.78,sp:1:sp:1:1,armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12756	gear	0.602	armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12757	gear	0.602	armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12758	gear	0.602	armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12759	gear	0.602	armor:14:armor:0.043:0.602
-R	priest/holy	12	14122	12761	gear	4.122	spShadow:4:spShadow:0.88:3.52,armor:14:armor:0.043:0.602
-R	priest/holy	12	14340	0	gear	18.604	sta:19:sta:0.78:14.82,armor:88:armor:0.043:3.784
-R	priest/holy	12	14673	0	gear	5.362	sta:5:sta:0.78:3.9,armor:34:armor:0.043:1.462
-R	priest/holy	12	15945	0	oh	2.08	sta:2:sta:0.78:1.56,spi:2:spi:0.26:0.52
-R	priest/holy	12	21410	0	mh	73.84	int:11:int:0.32:3.52,sta:10:sta:0.78:7.8,mp5:4:mp5:0.38:1.52,spDmg:61:sp:1:61
-R	priest/holy	12	254111	0	gear	15.341999999999999	int:9:int:0.32:2.88,sta:13:sta:0.78:10.14,armor:54:armor:0.043:2.322
-R	priest/holy	12	272577	0	gear	54.454	int:18:int:0.32:5.76,sta:34:sta:0.78:26.52,crit:0.5:spellCrit:0.78:0.39,sp:18:sp:1:18,armor:88:armor:0.043:3.784
-R	priest/holy	12	280082	0	mh	78.96000000000001	int:15:int:0.32:4.8,hit:1.5:spellHit:1.8:2.7,spi:21:spi:0.26:5.46,sp:66:sp:1:66
-R	priest/holy	25	1315	0	gear	18.5	sta:10:sta:1.1:11,spi:15:spi:0.5:7.5
+R	priest/holy	12	14122	0	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12718	gear	1.424	int:2:int:0.19:0.38,sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12719	gear	1.6840000000000002	spi:2:spi:0.32:0.64,sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12720	gear	1.524	int:2:int:0.19:0.38,spi:2:spi:0.32:0.64,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12729	gear	1.074	int:3:int:0.19:0.57,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12730	gear	1.464	spi:3:spi:0.32:0.96,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12731	gear	1.314	sta:3:sta:0.27:0.81,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12734	gear	4.504	sp:4:sp:1:4,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12735	gear	2.504	spDmg:2:sp:1:2,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12740	gear	1.044	sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12741	gear	1.044	sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12742	gear	1.044	sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12743	gear	1.044	sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12744	gear	1.044	sta:2:sta:0.27:0.54,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12745	gear	2.154	int:2:int:0.19:0.38,sta:1:sta:0.27:0.27,sp:1:sp:1:1,armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12756	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12757	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12758	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12759	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/holy	12	14122	12761	gear	4.104	spShadow:4:spShadow:0.9:3.6,armor:14:armor:0.036:0.504
+R	priest/holy	12	14340	0	gear	8.298	sta:19:sta:0.27:5.13,armor:88:armor:0.036:3.168
+R	priest/holy	12	14673	0	gear	2.574	sta:5:sta:0.27:1.35,armor:34:armor:0.036:1.224
+R	priest/holy	12	15945	0	oh	1.1800000000000002	sta:2:sta:0.27:0.54,spi:2:spi:0.32:0.64
+R	priest/holy	12	21410	0	mh	67.03	int:11:int:0.19:2.09,sta:10:sta:0.27:2.7,mp5:4:mp5:0.31:1.24,spDmg:61:sp:1:61
+R	priest/holy	12	254111	0	gear	7.164000000000001	int:9:int:0.19:1.71,sta:13:sta:0.27:3.51,armor:54:armor:0.036:1.944
+R	priest/holy	12	272577	0	gear	34.178	int:18:int:0.19:3.42,sta:34:sta:0.27:9.18,crit:0.5:spellCrit:0.82:0.41,sp:18:sp:1:18,armor:88:armor:0.036:3.168
+R	priest/holy	12	280082	0	mh	78.27	int:15:int:0.19:2.85,hit:1.5:spellHit:1.8:2.7,spi:21:spi:0.32:6.72,sp:66:sp:1:66
+R	priest/holy	25	1315	0	gear	12.8	sta:10:sta:0.53:5.3,spi:15:spi:0.5:7.5
 R	priest/holy	25	2140	0	mh	0.0	
-R	priest/holy	25	2140	12718	mh	2.0700000000000003	int:1:int:0.97:0.97,sta:1:sta:1.1:1.1
-R	priest/holy	25	2140	12917	mh	5.97	sp:5:sp:1:5,int:1:int:0.97:0.97
+R	priest/holy	25	2140	12718	mh	0.93	int:1:int:0.4:0.4,sta:1:sta:0.53:0.53
+R	priest/holy	25	2140	12917	mh	5.4	sp:5:sp:1:5,int:1:int:0.4:0.4
 R	priest/holy	25	2225	0	mh	0.0	
-R	priest/holy	25	2614	0	gear	1.653	armor:29:armor:0.057:1.653
+R	priest/holy	25	2614	0	gear	0.87	armor:29:armor:0.03:0.87
 R	priest/holy	25	3570	0	mh	0.0	
 R	priest/holy	25	4023	0	mh	0.0	
 R	priest/holy	25	5079	0	gear	0.0	
-R	priest/holy	25	6540	0	gear	1.596	armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12718	gear	7.806000000000001	int:3:int:0.97:2.91,sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12719	gear	6.396000000000001	spi:3:spi:0.5:1.5,sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12720	gear	6.006	int:3:int:0.97:2.91,spi:3:spi:0.5:1.5,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12729	gear	6.446	int:5:int:0.97:4.85,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12730	gear	4.096	spi:5:spi:0.5:2.5,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12731	gear	7.096	sta:5:sta:1.1:5.5,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12734	gear	7.596	sp:6:sp:1:6,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12735	gear	5.596	spDmg:4:sp:1:4,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12740	gear	4.896000000000001	sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12741	gear	4.896000000000001	sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12742	gear	4.896000000000001	sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12743	gear	4.896000000000001	sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12744	gear	4.896000000000001	sta:3:sta:1.1:3.3,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12745	gear	9.676	int:4:int:0.97:3.88,sta:2:sta:1.1:2.2,sp:2:sp:1:2,armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12756	gear	1.596	armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12757	gear	1.596	armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12758	gear	1.596	armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12759	gear	1.596	armor:28:armor:0.057:1.596
-R	priest/holy	25	6540	12761	gear	7.756	spShadow:7:spShadow:0.88:6.16,armor:28:armor:0.057:1.596
-R	priest/holy	25	7047	0	gear	11.902	spi:5:spi:0.5:2.5,spShadow:9:spShadow:0.88:7.92,armor:26:armor:0.057:1.482
-R	priest/holy	25	11187	0	gear	0.228	armor:4:armor:0.057:0.228
-R	priest/holy	25	11288	0	ranged	112.25	sp:2:sp:1:2,rdps:17.5:rdps:6.3:110.25
+R	priest/holy	25	6540	0	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12718	gear	3.63	int:3:int:0.4:1.2,sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12719	gear	3.9299999999999997	spi:3:spi:0.5:1.5,sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12720	gear	3.54	int:3:int:0.4:1.2,spi:3:spi:0.5:1.5,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12729	gear	2.84	int:5:int:0.4:2,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12730	gear	3.34	spi:5:spi:0.5:2.5,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12731	gear	3.49	sta:5:sta:0.53:2.65,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12734	gear	6.84	sp:6:sp:1:6,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12735	gear	4.84	spDmg:4:sp:1:4,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12740	gear	2.43	sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12741	gear	2.43	sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12742	gear	2.43	sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12743	gear	2.43	sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12744	gear	2.43	sta:3:sta:0.53:1.59,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12745	gear	5.5	int:4:int:0.4:1.6,sta:2:sta:0.53:1.06,sp:2:sp:1:2,armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12756	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12757	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12758	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12759	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/holy	25	6540	12761	gear	7.28	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.03:0.84
+R	priest/holy	25	7047	0	gear	11.56	spi:5:spi:0.5:2.5,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.03:0.78
+R	priest/holy	25	11187	0	gear	0.12	armor:4:armor:0.03:0.12
+R	priest/holy	25	11288	0	ranged	135.0	sp:2:sp:1:2,rdps:17.5:rdps:7.6:133
 R	priest/holy	25	11994	0	gear	0.0	
-R	priest/holy	25	11994	12718	gear	6.210000000000001	int:3:int:0.97:2.91,sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12719	gear	4.800000000000001	spi:3:spi:0.5:1.5,sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12720	gear	4.41	int:3:int:0.97:2.91,spi:3:spi:0.5:1.5
-R	priest/holy	25	11994	12721	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12722	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12723	gear	2.91	int:3:int:0.97:2.91
-R	priest/holy	25	11994	12724	gear	2.91	int:3:int:0.97:2.91
+R	priest/holy	25	11994	12718	gear	2.79	int:3:int:0.4:1.2,sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12719	gear	3.09	spi:3:spi:0.5:1.5,sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12720	gear	2.7	int:3:int:0.4:1.2,spi:3:spi:0.5:1.5
+R	priest/holy	25	11994	12721	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12722	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12723	gear	1.2000000000000002	int:3:int:0.4:1.2
+R	priest/holy	25	11994	12724	gear	1.2000000000000002	int:3:int:0.4:1.2
 R	priest/holy	25	11994	12725	gear	1.5	spi:3:spi:0.5:1.5
 R	priest/holy	25	11994	12726	gear	1.5	spi:3:spi:0.5:1.5
 R	priest/holy	25	11994	12727	gear	0.0	
 R	priest/holy	25	11994	12728	gear	0.0	
-R	priest/holy	25	11994	12729	gear	4.85	int:5:int:0.97:4.85
+R	priest/holy	25	11994	12729	gear	2.0	int:5:int:0.4:2
 R	priest/holy	25	11994	12730	gear	2.5	spi:5:spi:0.5:2.5
-R	priest/holy	25	11994	12731	gear	5.5	sta:5:sta:1.1:5.5
+R	priest/holy	25	11994	12731	gear	2.6500000000000004	sta:5:sta:0.53:2.65
 R	priest/holy	25	11994	12732	gear	0.0	
 R	priest/holy	25	11994	12733	gear	0.0	
 R	priest/holy	25	11994	12737	gear	0.0	
-R	priest/holy	25	11994	12738	gear	1.64	mp5:2:mp5:0.82:1.64
+R	priest/holy	25	11994	12738	gear	1.22	mp5:2:mp5:0.61:1.22
 R	priest/holy	25	11994	12739	gear	0.0	
-R	priest/holy	25	11994	12740	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12741	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12742	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12743	gear	3.3000000000000003	sta:3:sta:1.1:3.3
-R	priest/holy	25	11994	12744	gear	3.3000000000000003	sta:3:sta:1.1:3.3
+R	priest/holy	25	11994	12740	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12741	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12742	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12743	gear	1.59	sta:3:sta:0.53:1.59
+R	priest/holy	25	11994	12744	gear	1.59	sta:3:sta:0.53:1.59
 R	priest/holy	25	13183	0	mh	0.0	
-R	priest/holy	25	14122	0	gear	0.798	armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12718	gear	4.938000000000001	int:2:int:0.97:1.94,sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12719	gear	3.998	spi:2:spi:0.5:1,sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12720	gear	3.738	int:2:int:0.97:1.94,spi:2:spi:0.5:1,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12729	gear	3.708	int:3:int:0.97:2.91,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12730	gear	2.298	spi:3:spi:0.5:1.5,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12731	gear	4.098000000000001	sta:3:sta:1.1:3.3,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12734	gear	4.798	sp:4:sp:1:4,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12735	gear	2.798	spDmg:2:sp:1:2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12740	gear	2.998	sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12741	gear	2.998	sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12742	gear	2.998	sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12743	gear	2.998	sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12744	gear	2.998	sta:2:sta:1.1:2.2,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12745	gear	4.838	int:2:int:0.97:1.94,sta:1:sta:1.1:1.1,sp:1:sp:1:1,armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12756	gear	0.798	armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12757	gear	0.798	armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12758	gear	0.798	armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12759	gear	0.798	armor:14:armor:0.057:0.798
-R	priest/holy	25	14122	12761	gear	4.318	spShadow:4:spShadow:0.88:3.52,armor:14:armor:0.057:0.798
-R	priest/holy	25	14340	0	gear	25.916000000000004	sta:19:sta:1.1:20.9,armor:88:armor:0.057:5.016
-R	priest/holy	25	14673	0	gear	7.438000000000001	sta:5:sta:1.1:5.5,armor:34:armor:0.057:1.938
-R	priest/holy	25	15945	0	oh	3.2	sta:2:sta:1.1:2.2,spi:2:spi:0.5:1
-R	priest/holy	25	21410	0	mh	85.95	int:11:int:0.97:10.67,sta:10:sta:1.1:11,mp5:4:mp5:0.82:3.28,spDmg:61:sp:1:61
-R	priest/holy	25	254111	0	gear	26.108	int:9:int:0.97:8.73,sta:13:sta:1.1:14.3,armor:54:armor:0.057:3.078
-R	priest/holy	25	272577	0	gear	78.62600000000002	int:18:int:0.97:17.46,sta:34:sta:1.1:37.4,crit:0.5:spellCrit:1.5:0.75,sp:18:sp:1:18,armor:88:armor:0.057:5.016
-R	priest/holy	25	280082	0	mh	96.9	int:15:int:0.97:14.55,hit:1.5:spellHit:3.9:5.85,spi:21:spi:0.5:10.5,sp:66:sp:1:66
-R	priest/holy	34	1315	0	gear	24.25	sta:10:sta:1:10,spi:15:spi:0.95:14.25
+R	priest/holy	25	14122	0	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12718	gear	2.2800000000000002	int:2:int:0.4:0.8,sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12719	gear	2.48	spi:2:spi:0.5:1,sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12720	gear	2.22	int:2:int:0.4:0.8,spi:2:spi:0.5:1,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12729	gear	1.62	int:3:int:0.4:1.2,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12730	gear	1.92	spi:3:spi:0.5:1.5,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12731	gear	2.0100000000000002	sta:3:sta:0.53:1.59,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12734	gear	4.42	sp:4:sp:1:4,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12735	gear	2.42	spDmg:2:sp:1:2,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12740	gear	1.48	sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12741	gear	1.48	sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12742	gear	1.48	sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12743	gear	1.48	sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12744	gear	1.48	sta:2:sta:0.53:1.06,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12745	gear	2.75	int:2:int:0.4:0.8,sta:1:sta:0.53:0.53,sp:1:sp:1:1,armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12756	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12757	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12758	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12759	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/holy	25	14122	12761	gear	4.1000000000000005	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.03:0.42
+R	priest/holy	25	14340	0	gear	12.71	sta:19:sta:0.53:10.07,armor:88:armor:0.03:2.64
+R	priest/holy	25	14673	0	gear	3.6700000000000004	sta:5:sta:0.53:2.65,armor:34:armor:0.03:1.02
+R	priest/holy	25	15945	0	oh	2.06	sta:2:sta:0.53:1.06,spi:2:spi:0.5:1
+R	priest/holy	25	21410	0	mh	73.14	int:11:int:0.4:4.4,sta:10:sta:0.53:5.3,mp5:4:mp5:0.61:2.44,spDmg:61:sp:1:61
+R	priest/holy	25	254111	0	gear	12.11	int:9:int:0.4:3.6,sta:13:sta:0.53:6.89,armor:54:armor:0.03:1.62
+R	priest/holy	25	272577	0	gear	46.66	int:18:int:0.4:7.2,sta:34:sta:0.53:18.02,crit:0.5:spellCrit:1.6:0.8,sp:18:sp:1:18,armor:88:armor:0.03:2.64
+R	priest/holy	25	280082	0	mh	88.2	int:15:int:0.4:6,hit:1.5:spellHit:3.8:5.7,spi:21:spi:0.5:10.5,sp:66:sp:1:66
+R	priest/holy	34	1315	0	gear	18.75	sta:10:sta:0.78:7.8,spi:15:spi:0.73:10.95
 R	priest/holy	34	2140	0	mh	0.0	
-R	priest/holy	34	2140	12718	mh	2.7	int:1:int:1.7:1.7,sta:1:sta:1:1
-R	priest/holy	34	2140	12917	mh	6.7	sp:5:sp:1:5,int:1:int:1.7:1.7
+R	priest/holy	34	2140	12718	mh	1.62	int:1:int:0.84:0.84,sta:1:sta:0.78:0.78
+R	priest/holy	34	2140	12917	mh	5.84	sp:5:sp:1:5,int:1:int:0.84:0.84
 R	priest/holy	34	2225	0	mh	0.0	
-R	priest/holy	34	2614	0	gear	1.334	armor:29:armor:0.046:1.334
+R	priest/holy	34	2614	0	gear	1.131	armor:29:armor:0.039:1.131
 R	priest/holy	34	3570	0	mh	0.0	
 R	priest/holy	34	4023	0	mh	0.0	
 R	priest/holy	34	5079	0	gear	0.0	
-R	priest/holy	34	6540	0	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12718	gear	9.388	int:3:int:1.7:5.1,sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12719	gear	7.138	spi:3:spi:0.95:2.85,sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12720	gear	9.238	int:3:int:1.7:5.1,spi:3:spi:0.95:2.85,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12729	gear	9.788	int:5:int:1.7:8.5,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12730	gear	6.038	spi:5:spi:0.95:4.75,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12731	gear	6.288	sta:5:sta:1:5,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12734	gear	7.288	sp:6:sp:1:6,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12735	gear	5.288	spDmg:4:sp:1:4,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12740	gear	4.288	sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12741	gear	4.288	sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12742	gear	4.288	sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12743	gear	4.288	sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12744	gear	4.288	sta:3:sta:1:3,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12745	gear	12.088000000000001	int:4:int:1.7:6.8,sta:2:sta:1:2,sp:2:sp:1:2,armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12756	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12757	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12758	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12759	gear	1.288	armor:28:armor:0.046:1.288
-R	priest/holy	34	6540	12761	gear	7.798000000000001	spShadow:7:spShadow:0.93:6.51,armor:28:armor:0.046:1.288
-R	priest/holy	34	7047	0	gear	14.316	spi:5:spi:0.95:4.75,spShadow:9:spShadow:0.93:8.37,armor:26:armor:0.046:1.196
-R	priest/holy	34	11187	0	gear	0.184	armor:4:armor:0.046:0.184
-R	priest/holy	34	11288	0	ranged	156.0	sp:2:sp:1:2,rdps:17.5:rdps:8.8:154
+R	priest/holy	34	6540	0	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12718	gear	5.952	int:3:int:0.84:2.52,sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12719	gear	5.622	spi:3:spi:0.73:2.19,sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12720	gear	5.802	int:3:int:0.84:2.52,spi:3:spi:0.73:2.19,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12729	gear	5.292	int:5:int:0.84:4.2,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12730	gear	4.742	spi:5:spi:0.73:3.65,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12731	gear	4.992000000000001	sta:5:sta:0.78:3.9,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12734	gear	7.0920000000000005	sp:6:sp:1:6,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12735	gear	5.0920000000000005	spDmg:4:sp:1:4,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12740	gear	3.432	sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12741	gear	3.432	sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12742	gear	3.432	sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12743	gear	3.432	sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12744	gear	3.432	sta:3:sta:0.78:2.34,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12745	gear	8.012	int:4:int:0.84:3.36,sta:2:sta:0.78:1.56,sp:2:sp:1:2,armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12756	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12757	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12758	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12759	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/holy	34	6540	12761	gear	7.741999999999999	spShadow:7:spShadow:0.95:6.65,armor:28:armor:0.039:1.092
+R	priest/holy	34	7047	0	gear	13.213999999999999	spi:5:spi:0.73:3.65,spShadow:9:spShadow:0.95:8.55,armor:26:armor:0.039:1.014
+R	priest/holy	34	11187	0	gear	0.156	armor:4:armor:0.039:0.156
+R	priest/holy	34	11288	0	ranged	154.25	sp:2:sp:1:2,rdps:17.5:rdps:8.7:152.25
 R	priest/holy	34	11994	0	gear	0.0	
-R	priest/holy	34	11994	12718	gear	8.1	int:3:int:1.7:5.1,sta:3:sta:1:3
-R	priest/holy	34	11994	12719	gear	5.85	spi:3:spi:0.95:2.85,sta:3:sta:1:3
-R	priest/holy	34	11994	12720	gear	7.949999999999999	int:3:int:1.7:5.1,spi:3:spi:0.95:2.85
-R	priest/holy	34	11994	12721	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12722	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12723	gear	5.1	int:3:int:1.7:5.1
-R	priest/holy	34	11994	12724	gear	5.1	int:3:int:1.7:5.1
-R	priest/holy	34	11994	12725	gear	2.8499999999999996	spi:3:spi:0.95:2.85
-R	priest/holy	34	11994	12726	gear	2.8499999999999996	spi:3:spi:0.95:2.85
+R	priest/holy	34	11994	12718	gear	4.859999999999999	int:3:int:0.84:2.52,sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12719	gear	4.529999999999999	spi:3:spi:0.73:2.19,sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12720	gear	4.71	int:3:int:0.84:2.52,spi:3:spi:0.73:2.19
+R	priest/holy	34	11994	12721	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12722	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12723	gear	2.52	int:3:int:0.84:2.52
+R	priest/holy	34	11994	12724	gear	2.52	int:3:int:0.84:2.52
+R	priest/holy	34	11994	12725	gear	2.19	spi:3:spi:0.73:2.19
+R	priest/holy	34	11994	12726	gear	2.19	spi:3:spi:0.73:2.19
 R	priest/holy	34	11994	12727	gear	0.0	
 R	priest/holy	34	11994	12728	gear	0.0	
-R	priest/holy	34	11994	12729	gear	8.5	int:5:int:1.7:8.5
-R	priest/holy	34	11994	12730	gear	4.75	spi:5:spi:0.95:4.75
-R	priest/holy	34	11994	12731	gear	5.0	sta:5:sta:1:5
+R	priest/holy	34	11994	12729	gear	4.2	int:5:int:0.84:4.2
+R	priest/holy	34	11994	12730	gear	3.65	spi:5:spi:0.73:3.65
+R	priest/holy	34	11994	12731	gear	3.9000000000000004	sta:5:sta:0.78:3.9
 R	priest/holy	34	11994	12732	gear	0.0	
 R	priest/holy	34	11994	12733	gear	0.0	
 R	priest/holy	34	11994	12737	gear	0.0	
-R	priest/holy	34	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
+R	priest/holy	34	11994	12738	gear	1.62	mp5:2:mp5:0.81:1.62
 R	priest/holy	34	11994	12739	gear	0.0	
-R	priest/holy	34	11994	12740	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12741	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12742	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12743	gear	3.0	sta:3:sta:1:3
-R	priest/holy	34	11994	12744	gear	3.0	sta:3:sta:1:3
+R	priest/holy	34	11994	12740	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12741	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12742	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12743	gear	2.34	sta:3:sta:0.78:2.34
+R	priest/holy	34	11994	12744	gear	2.34	sta:3:sta:0.78:2.34
 R	priest/holy	34	13183	0	mh	0.0	
-R	priest/holy	34	14122	0	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12718	gear	6.0440000000000005	int:2:int:1.7:3.4,sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12719	gear	4.544	spi:2:spi:0.95:1.9,sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12720	gear	5.944	int:2:int:1.7:3.4,spi:2:spi:0.95:1.9,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12729	gear	5.744	int:3:int:1.7:5.1,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12730	gear	3.4939999999999998	spi:3:spi:0.95:2.85,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12731	gear	3.644	sta:3:sta:1:3,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12734	gear	4.644	sp:4:sp:1:4,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12735	gear	2.644	spDmg:2:sp:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12740	gear	2.644	sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12741	gear	2.644	sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12742	gear	2.644	sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12743	gear	2.644	sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12744	gear	2.644	sta:2:sta:1:2,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12745	gear	6.0440000000000005	int:2:int:1.7:3.4,sta:1:sta:1:1,sp:1:sp:1:1,armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12756	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12757	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12758	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12759	gear	0.644	armor:14:armor:0.046:0.644
-R	priest/holy	34	14122	12761	gear	4.364	spShadow:4:spShadow:0.93:3.72,armor:14:armor:0.046:0.644
-R	priest/holy	34	14340	0	gear	23.048000000000002	sta:19:sta:1:19,armor:88:armor:0.046:4.048
-R	priest/holy	34	14673	0	gear	6.564	sta:5:sta:1:5,armor:34:armor:0.046:1.564
-R	priest/holy	34	15945	0	oh	3.9	sta:2:sta:1:2,spi:2:spi:0.95:1.9
-R	priest/holy	34	21410	0	mh	96.5	int:11:int:1.7:18.7,sta:10:sta:1:10,mp5:4:mp5:1.7:6.8,spDmg:61:sp:1:61
-R	priest/holy	34	254111	0	gear	30.784	int:9:int:1.7:15.3,sta:13:sta:1:13,armor:54:armor:0.046:2.484
-R	priest/holy	34	272577	0	gear	87.99799999999999	int:18:int:1.7:30.6,sta:34:sta:1:34,crit:0.5:spellCrit:2.7:1.35,sp:18:sp:1:18,armor:88:armor:0.046:4.048
-R	priest/holy	34	280082	0	mh	123.15	int:15:int:1.7:25.5,hit:1.5:spellHit:7.8:11.7,spi:21:spi:0.95:19.95,sp:66:sp:1:66
-R	priest/holy	45	1315	0	gear	21.95	sta:10:sta:0.95:9.5,spi:15:spi:0.83:12.45
+R	priest/holy	34	14122	0	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12718	gear	3.7860000000000005	int:2:int:0.84:1.68,sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12719	gear	3.566	spi:2:spi:0.73:1.46,sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12720	gear	3.686	int:2:int:0.84:1.68,spi:2:spi:0.73:1.46,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12729	gear	3.066	int:3:int:0.84:2.52,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12730	gear	2.7359999999999998	spi:3:spi:0.73:2.19,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12731	gear	2.886	sta:3:sta:0.78:2.34,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12734	gear	4.546	sp:4:sp:1:4,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12735	gear	2.5460000000000003	spDmg:2:sp:1:2,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12740	gear	2.106	sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12741	gear	2.106	sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12742	gear	2.106	sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12743	gear	2.106	sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12744	gear	2.106	sta:2:sta:0.78:1.56,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12745	gear	4.006	int:2:int:0.84:1.68,sta:1:sta:0.78:0.78,sp:1:sp:1:1,armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12756	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12757	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12758	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12759	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/holy	34	14122	12761	gear	4.346	spShadow:4:spShadow:0.95:3.8,armor:14:armor:0.039:0.546
+R	priest/holy	34	14340	0	gear	18.252	sta:19:sta:0.78:14.82,armor:88:armor:0.039:3.432
+R	priest/holy	34	14673	0	gear	5.226000000000001	sta:5:sta:0.78:3.9,armor:34:armor:0.039:1.326
+R	priest/holy	34	15945	0	oh	3.02	sta:2:sta:0.78:1.56,spi:2:spi:0.73:1.46
+R	priest/holy	34	21410	0	mh	81.28	int:11:int:0.84:9.24,sta:10:sta:0.78:7.8,mp5:4:mp5:0.81:3.24,spDmg:61:sp:1:61
+R	priest/holy	34	254111	0	gear	19.805999999999997	int:9:int:0.84:7.56,sta:13:sta:0.78:10.14,armor:54:armor:0.039:2.106
+R	priest/holy	34	272577	0	gear	64.472	int:18:int:0.84:15.12,sta:34:sta:0.78:26.52,crit:0.5:spellCrit:2.8:1.4,sp:18:sp:1:18,armor:88:armor:0.039:3.432
+R	priest/holy	34	280082	0	mh	103.83	int:15:int:0.84:12.6,hit:1.5:spellHit:6.6:9.9,spi:21:spi:0.73:15.33,sp:66:sp:1:66
+R	priest/holy	45	1315	0	gear	18.65	sta:10:sta:0.59:5.9,spi:15:spi:0.85:12.75
 R	priest/holy	45	2140	0	mh	0.0	
-R	priest/holy	45	2140	12718	mh	1.92	int:1:int:0.97:0.97,sta:1:sta:0.95:0.95
-R	priest/holy	45	2140	12917	mh	5.97	sp:5:sp:1:5,int:1:int:0.97:0.97
+R	priest/holy	45	2140	12718	mh	1.69	int:1:int:1.1:1.1,sta:1:sta:0.59:0.59
+R	priest/holy	45	2140	12917	mh	6.1	sp:5:sp:1:5,int:1:int:1.1:1.1
 R	priest/holy	45	2225	0	mh	0.0	
-R	priest/holy	45	2614	0	gear	1.7109999999999999	armor:29:armor:0.059:1.711
+R	priest/holy	45	2614	0	gear	1.827	armor:29:armor:0.063:1.827
 R	priest/holy	45	3570	0	mh	0.0	
 R	priest/holy	45	4023	0	mh	0.0	
 R	priest/holy	45	5079	0	gear	0.0	
-R	priest/holy	45	6540	0	gear	1.652	armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12718	gear	7.412	int:3:int:0.97:2.91,sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12719	gear	6.992	spi:3:spi:0.83:2.49,sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12720	gear	7.0520000000000005	int:3:int:0.97:2.91,spi:3:spi:0.83:2.49,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12729	gear	6.502	int:5:int:0.97:4.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12730	gear	5.802	spi:5:spi:0.83:4.15,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12731	gear	6.402	sta:5:sta:0.95:4.75,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12734	gear	7.652	sp:6:sp:1:6,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12735	gear	5.652	spDmg:4:sp:1:4,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12740	gear	4.502	sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12741	gear	4.502	sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12742	gear	4.502	sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12743	gear	4.502	sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12744	gear	4.502	sta:3:sta:0.95:2.85,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12745	gear	9.431999999999999	int:4:int:0.97:3.88,sta:2:sta:0.95:1.9,sp:2:sp:1:2,armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12756	gear	1.652	armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12757	gear	1.652	armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12758	gear	1.652	armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12759	gear	1.652	armor:28:armor:0.059:1.652
-R	priest/holy	45	6540	12761	gear	8.092	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.059:1.652
-R	priest/holy	45	7047	0	gear	13.963999999999999	spi:5:spi:0.83:4.15,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.059:1.534
-R	priest/holy	45	11187	0	gear	0.236	armor:4:armor:0.059:0.236
-R	priest/holy	45	11288	0	ranged	136.75	sp:2:sp:1:2,rdps:17.5:rdps:7.7:134.75
+R	priest/holy	45	6540	0	gear	1.764	armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12718	gear	6.8340000000000005	int:3:int:1.1:3.3,sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12719	gear	6.0840000000000005	spi:3:spi:0.85:2.55,sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12720	gear	7.614	int:3:int:1.1:3.3,spi:3:spi:0.85:2.55,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12729	gear	7.264	int:5:int:1.1:5.5,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12730	gear	6.014	spi:5:spi:0.85:4.25,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12731	gear	4.7139999999999995	sta:5:sta:0.59:2.95,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12734	gear	7.764	sp:6:sp:1:6,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12735	gear	5.764	spDmg:4:sp:1:4,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12740	gear	3.534	sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12741	gear	3.534	sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12742	gear	3.534	sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12743	gear	3.534	sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12744	gear	3.534	sta:3:sta:0.59:1.77,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12745	gear	9.344	int:4:int:1.1:4.4,sta:2:sta:0.59:1.18,sp:2:sp:1:2,armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12756	gear	1.764	armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12757	gear	1.764	armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12758	gear	1.764	armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12759	gear	1.764	armor:28:armor:0.063:1.764
+R	priest/holy	45	6540	12761	gear	7.434	spShadow:7:spShadow:0.81:5.67,armor:28:armor:0.063:1.764
+R	priest/holy	45	7047	0	gear	13.178	spi:5:spi:0.85:4.25,spShadow:9:spShadow:0.81:7.29,armor:26:armor:0.063:1.638
+R	priest/holy	45	11187	0	gear	0.252	armor:4:armor:0.063:0.252
+R	priest/holy	45	11288	0	ranged	164.75	sp:2:sp:1:2,rdps:17.5:rdps:9.3:162.75
 R	priest/holy	45	11994	0	gear	0.0	
-R	priest/holy	45	11994	12718	gear	5.76	int:3:int:0.97:2.91,sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12719	gear	5.34	spi:3:spi:0.83:2.49,sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12720	gear	5.4	int:3:int:0.97:2.91,spi:3:spi:0.83:2.49
-R	priest/holy	45	11994	12721	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12722	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12723	gear	2.91	int:3:int:0.97:2.91
-R	priest/holy	45	11994	12724	gear	2.91	int:3:int:0.97:2.91
-R	priest/holy	45	11994	12725	gear	2.4899999999999998	spi:3:spi:0.83:2.49
-R	priest/holy	45	11994	12726	gear	2.4899999999999998	spi:3:spi:0.83:2.49
+R	priest/holy	45	11994	12718	gear	5.07	int:3:int:1.1:3.3,sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12719	gear	4.32	spi:3:spi:0.85:2.55,sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12720	gear	5.85	int:3:int:1.1:3.3,spi:3:spi:0.85:2.55
+R	priest/holy	45	11994	12721	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12722	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12723	gear	3.3000000000000003	int:3:int:1.1:3.3
+R	priest/holy	45	11994	12724	gear	3.3000000000000003	int:3:int:1.1:3.3
+R	priest/holy	45	11994	12725	gear	2.55	spi:3:spi:0.85:2.55
+R	priest/holy	45	11994	12726	gear	2.55	spi:3:spi:0.85:2.55
 R	priest/holy	45	11994	12727	gear	0.0	
 R	priest/holy	45	11994	12728	gear	0.0	
-R	priest/holy	45	11994	12729	gear	4.85	int:5:int:0.97:4.85
-R	priest/holy	45	11994	12730	gear	4.1499999999999995	spi:5:spi:0.83:4.15
-R	priest/holy	45	11994	12731	gear	4.75	sta:5:sta:0.95:4.75
+R	priest/holy	45	11994	12729	gear	5.5	int:5:int:1.1:5.5
+R	priest/holy	45	11994	12730	gear	4.25	spi:5:spi:0.85:4.25
+R	priest/holy	45	11994	12731	gear	2.9499999999999997	sta:5:sta:0.59:2.95
 R	priest/holy	45	11994	12732	gear	0.0	
 R	priest/holy	45	11994	12733	gear	0.0	
 R	priest/holy	45	11994	12737	gear	0.0	
-R	priest/holy	45	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
+R	priest/holy	45	11994	12738	gear	2.6	mp5:2:mp5:1.3:2.6
 R	priest/holy	45	11994	12739	gear	0.0	
-R	priest/holy	45	11994	12740	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12741	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12742	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12743	gear	2.8499999999999996	sta:3:sta:0.95:2.85
-R	priest/holy	45	11994	12744	gear	2.8499999999999996	sta:3:sta:0.95:2.85
+R	priest/holy	45	11994	12740	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12741	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12742	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12743	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	45	11994	12744	gear	1.77	sta:3:sta:0.59:1.77
 R	priest/holy	45	13183	0	mh	0.0	
-R	priest/holy	45	14122	0	gear	0.826	armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12718	gear	4.6659999999999995	int:2:int:0.97:1.94,sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12719	gear	4.385999999999999	spi:2:spi:0.83:1.66,sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12720	gear	4.425999999999999	int:2:int:0.97:1.94,spi:2:spi:0.83:1.66,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12729	gear	3.736	int:3:int:0.97:2.91,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12730	gear	3.316	spi:3:spi:0.83:2.49,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12731	gear	3.6759999999999997	sta:3:sta:0.95:2.85,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12734	gear	4.826	sp:4:sp:1:4,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12735	gear	2.826	spDmg:2:sp:1:2,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12740	gear	2.726	sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12741	gear	2.726	sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12742	gear	2.726	sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12743	gear	2.726	sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12744	gear	2.726	sta:2:sta:0.95:1.9,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12745	gear	4.715999999999999	int:2:int:0.97:1.94,sta:1:sta:0.95:0.95,sp:1:sp:1:1,armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12756	gear	0.826	armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12757	gear	0.826	armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12758	gear	0.826	armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12759	gear	0.826	armor:14:armor:0.059:0.826
-R	priest/holy	45	14122	12761	gear	4.506	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.059:0.826
-R	priest/holy	45	14340	0	gear	23.242	sta:19:sta:0.95:18.05,armor:88:armor:0.059:5.192
-R	priest/holy	45	14673	0	gear	6.756	sta:5:sta:0.95:4.75,armor:34:armor:0.059:2.006
-R	priest/holy	45	15945	0	oh	3.5599999999999996	sta:2:sta:0.95:1.9,spi:2:spi:0.83:1.66
-R	priest/holy	45	21410	0	mh	86.77000000000001	int:11:int:0.97:10.67,sta:10:sta:0.95:9.5,mp5:4:mp5:1.4:5.6,spDmg:61:sp:1:61
-R	priest/holy	45	254111	0	gear	24.266	int:9:int:0.97:8.73,sta:13:sta:0.95:12.35,armor:54:armor:0.059:3.186
-R	priest/holy	45	272577	0	gear	74.55199999999999	int:18:int:0.97:17.46,sta:34:sta:0.95:32.3,crit:0.5:spellCrit:3.2:1.6,sp:18:sp:1:18,armor:88:armor:0.059:5.192
-R	priest/holy	45	280082	0	mh	107.43	int:15:int:0.97:14.55,hit:1.5:spellHit:6.3:9.45,spi:21:spi:0.83:17.43,sp:66:sp:1:66
-R	priest/holy	55	1315	0	gear	22.5	sta:10:sta:0.87:8.7,spi:15:spi:0.92:13.8
+R	priest/holy	45	14122	0	gear	0.882	armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12718	gear	4.262	int:2:int:1.1:2.2,sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12719	gear	3.762	spi:2:spi:0.85:1.7,sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12720	gear	4.782	int:2:int:1.1:2.2,spi:2:spi:0.85:1.7,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12729	gear	4.182	int:3:int:1.1:3.3,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12730	gear	3.432	spi:3:spi:0.85:2.55,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12731	gear	2.652	sta:3:sta:0.59:1.77,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12734	gear	4.882	sp:4:sp:1:4,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12735	gear	2.882	spDmg:2:sp:1:2,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12740	gear	2.062	sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12741	gear	2.062	sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12742	gear	2.062	sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12743	gear	2.062	sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12744	gear	2.062	sta:2:sta:0.59:1.18,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12745	gear	4.672	int:2:int:1.1:2.2,sta:1:sta:0.59:0.59,sp:1:sp:1:1,armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12756	gear	0.882	armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12757	gear	0.882	armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12758	gear	0.882	armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12759	gear	0.882	armor:14:armor:0.063:0.882
+R	priest/holy	45	14122	12761	gear	4.122	spShadow:4:spShadow:0.81:3.24,armor:14:armor:0.063:0.882
+R	priest/holy	45	14340	0	gear	16.753999999999998	sta:19:sta:0.59:11.21,armor:88:armor:0.063:5.544
+R	priest/holy	45	14673	0	gear	5.092	sta:5:sta:0.59:2.95,armor:34:armor:0.063:2.142
+R	priest/holy	45	15945	0	oh	2.88	sta:2:sta:0.59:1.18,spi:2:spi:0.85:1.7
+R	priest/holy	45	21410	0	mh	84.2	int:11:int:1.1:12.1,sta:10:sta:0.59:5.9,mp5:4:mp5:1.3:5.2,spDmg:61:sp:1:61
+R	priest/holy	45	254111	0	gear	20.972	int:9:int:1.1:9.9,sta:13:sta:0.59:7.67,armor:54:armor:0.063:3.402
+R	priest/holy	45	272577	0	gear	65.054	int:18:int:1.1:19.8,sta:34:sta:0.59:20.06,crit:0.5:spellCrit:3.3:1.65,sp:18:sp:1:18,armor:88:armor:0.063:5.544
+R	priest/holy	45	280082	0	mh	110.7	int:15:int:1.1:16.5,hit:1.5:spellHit:6.9:10.35,spi:21:spi:0.85:17.85,sp:66:sp:1:66
+R	priest/holy	55	1315	0	gear	19.7	sta:10:sta:0.59:5.9,spi:15:spi:0.92:13.8
 R	priest/holy	55	2140	0	mh	0.0	
-R	priest/holy	55	2140	12718	mh	2.07	int:1:int:1.2:1.2,sta:1:sta:0.87:0.87
-R	priest/holy	55	2140	12917	mh	6.2	sp:5:sp:1:5,int:1:int:1.2:1.2
+R	priest/holy	55	2140	12718	mh	1.69	int:1:int:1.1:1.1,sta:1:sta:0.59:0.59
+R	priest/holy	55	2140	12917	mh	6.1	sp:5:sp:1:5,int:1:int:1.1:1.1
 R	priest/holy	55	2225	0	mh	0.0	
-R	priest/holy	55	2614	0	gear	2.407	armor:29:armor:0.083:2.407
+R	priest/holy	55	2614	0	gear	2.0589999999999997	armor:29:armor:0.071:2.059
 R	priest/holy	55	3570	0	mh	0.0	
 R	priest/holy	55	4023	0	mh	0.0	
 R	priest/holy	55	5079	0	gear	0.0	
-R	priest/holy	55	6540	0	gear	2.3240000000000003	armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12718	gear	8.533999999999999	int:3:int:1.2:3.6,sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12719	gear	7.694000000000001	spi:3:spi:0.92:2.76,sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12720	gear	8.684	int:3:int:1.2:3.6,spi:3:spi:0.92:2.76,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12729	gear	8.324	int:5:int:1.2:6,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12730	gear	6.924000000000001	spi:5:spi:0.92:4.6,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12731	gear	6.6739999999999995	sta:5:sta:0.87:4.35,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12734	gear	8.324	sp:6:sp:1:6,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12735	gear	6.324	spDmg:4:sp:1:4,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12740	gear	4.934	sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12741	gear	4.934	sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12742	gear	4.934	sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12743	gear	4.934	sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12744	gear	4.934	sta:3:sta:0.87:2.61,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12745	gear	10.863999999999999	int:4:int:1.2:4.8,sta:2:sta:0.87:1.74,sp:2:sp:1:2,armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12756	gear	2.3240000000000003	armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12757	gear	2.3240000000000003	armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12758	gear	2.3240000000000003	armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12759	gear	2.3240000000000003	armor:28:armor:0.083:2.324
-R	priest/holy	55	6540	12761	gear	8.764000000000001	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.083:2.324
-R	priest/holy	55	7047	0	gear	15.038000000000002	spi:5:spi:0.92:4.6,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.083:2.158
-R	priest/holy	55	11187	0	gear	0.332	armor:4:armor:0.083:0.332
-R	priest/holy	55	11288	0	ranged	150.75	sp:2:sp:1:2,rdps:17.5:rdps:8.5:148.75
+R	priest/holy	55	6540	0	gear	1.9879999999999998	armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12718	gear	7.058	int:3:int:1.1:3.3,sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12719	gear	6.518	spi:3:spi:0.92:2.76,sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12720	gear	8.048	int:3:int:1.1:3.3,spi:3:spi:0.92:2.76,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12729	gear	7.4879999999999995	int:5:int:1.1:5.5,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12730	gear	6.588	spi:5:spi:0.92:4.6,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12731	gear	4.938	sta:5:sta:0.59:2.95,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12734	gear	7.9879999999999995	sp:6:sp:1:6,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12735	gear	5.9879999999999995	spDmg:4:sp:1:4,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12740	gear	3.758	sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12741	gear	3.758	sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12742	gear	3.758	sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12743	gear	3.758	sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12744	gear	3.758	sta:3:sta:0.59:1.77,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12745	gear	9.568	int:4:int:1.1:4.4,sta:2:sta:0.59:1.18,sp:2:sp:1:2,armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12756	gear	1.9879999999999998	armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12757	gear	1.9879999999999998	armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12758	gear	1.9879999999999998	armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12759	gear	1.9879999999999998	armor:28:armor:0.071:1.988
+R	priest/holy	55	6540	12761	gear	8.078	spShadow:7:spShadow:0.87:6.09,armor:28:armor:0.071:1.988
+R	priest/holy	55	7047	0	gear	14.276	spi:5:spi:0.92:4.6,spShadow:9:spShadow:0.87:7.83,armor:26:armor:0.071:1.846
+R	priest/holy	55	11187	0	gear	0.284	armor:4:armor:0.071:0.284
+R	priest/holy	55	11288	0	ranged	171.75	sp:2:sp:1:2,rdps:17.5:rdps:9.7:169.75
 R	priest/holy	55	11994	0	gear	0.0	
-R	priest/holy	55	11994	12718	gear	6.209999999999999	int:3:int:1.2:3.6,sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12719	gear	5.37	spi:3:spi:0.92:2.76,sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12720	gear	6.359999999999999	int:3:int:1.2:3.6,spi:3:spi:0.92:2.76
-R	priest/holy	55	11994	12721	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12722	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12723	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	priest/holy	55	11994	12724	gear	3.5999999999999996	int:3:int:1.2:3.6
+R	priest/holy	55	11994	12718	gear	5.07	int:3:int:1.1:3.3,sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12719	gear	4.53	spi:3:spi:0.92:2.76,sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12720	gear	6.0600000000000005	int:3:int:1.1:3.3,spi:3:spi:0.92:2.76
+R	priest/holy	55	11994	12721	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12722	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12723	gear	3.3000000000000003	int:3:int:1.1:3.3
+R	priest/holy	55	11994	12724	gear	3.3000000000000003	int:3:int:1.1:3.3
 R	priest/holy	55	11994	12725	gear	2.7600000000000002	spi:3:spi:0.92:2.76
 R	priest/holy	55	11994	12726	gear	2.7600000000000002	spi:3:spi:0.92:2.76
 R	priest/holy	55	11994	12727	gear	0.0	
 R	priest/holy	55	11994	12728	gear	0.0	
-R	priest/holy	55	11994	12729	gear	6.0	int:5:int:1.2:6
+R	priest/holy	55	11994	12729	gear	5.5	int:5:int:1.1:5.5
 R	priest/holy	55	11994	12730	gear	4.6000000000000005	spi:5:spi:0.92:4.6
-R	priest/holy	55	11994	12731	gear	4.35	sta:5:sta:0.87:4.35
+R	priest/holy	55	11994	12731	gear	2.9499999999999997	sta:5:sta:0.59:2.95
 R	priest/holy	55	11994	12732	gear	0.0	
 R	priest/holy	55	11994	12733	gear	0.0	
 R	priest/holy	55	11994	12737	gear	0.0	
-R	priest/holy	55	11994	12738	gear	2.4	mp5:2:mp5:1.2:2.4
+R	priest/holy	55	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
 R	priest/holy	55	11994	12739	gear	0.0	
-R	priest/holy	55	11994	12740	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12741	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12742	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12743	gear	2.61	sta:3:sta:0.87:2.61
-R	priest/holy	55	11994	12744	gear	2.61	sta:3:sta:0.87:2.61
+R	priest/holy	55	11994	12740	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12741	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12742	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12743	gear	1.77	sta:3:sta:0.59:1.77
+R	priest/holy	55	11994	12744	gear	1.77	sta:3:sta:0.59:1.77
 R	priest/holy	55	13183	0	mh	0.0	
-R	priest/holy	55	14122	0	gear	1.1620000000000001	armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12718	gear	5.302	int:2:int:1.2:2.4,sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12719	gear	4.742	spi:2:spi:0.92:1.84,sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12720	gear	5.402	int:2:int:1.2:2.4,spi:2:spi:0.92:1.84,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12729	gear	4.762	int:3:int:1.2:3.6,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12730	gear	3.9220000000000006	spi:3:spi:0.92:2.76,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12731	gear	3.7720000000000002	sta:3:sta:0.87:2.61,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12734	gear	5.162	sp:4:sp:1:4,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12735	gear	3.162	spDmg:2:sp:1:2,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12740	gear	2.902	sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12741	gear	2.902	sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12742	gear	2.902	sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12743	gear	2.902	sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12744	gear	2.902	sta:2:sta:0.87:1.74,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12745	gear	5.4319999999999995	int:2:int:1.2:2.4,sta:1:sta:0.87:0.87,sp:1:sp:1:1,armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12756	gear	1.1620000000000001	armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12757	gear	1.1620000000000001	armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12758	gear	1.1620000000000001	armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12759	gear	1.1620000000000001	armor:14:armor:0.083:1.162
-R	priest/holy	55	14122	12761	gear	4.8420000000000005	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.083:1.162
-R	priest/holy	55	14340	0	gear	23.834000000000003	sta:19:sta:0.87:16.53,armor:88:armor:0.083:7.304
-R	priest/holy	55	14673	0	gear	7.172	sta:5:sta:0.87:4.35,armor:34:armor:0.083:2.822
-R	priest/holy	55	15945	0	oh	3.58	sta:2:sta:0.87:1.74,spi:2:spi:0.92:1.84
-R	priest/holy	55	21410	0	mh	87.7	int:11:int:1.2:13.2,sta:10:sta:0.87:8.7,mp5:4:mp5:1.2:4.8,spDmg:61:sp:1:61
-R	priest/holy	55	254111	0	gear	26.592	int:9:int:1.2:10.8,sta:13:sta:0.87:11.31,armor:54:armor:0.083:4.482
-R	priest/holy	55	272577	0	gear	78.984	int:18:int:1.2:21.6,sta:34:sta:0.87:29.58,crit:0.5:spellCrit:5:2.5,sp:18:sp:1:18,armor:88:armor:0.083:7.304
-R	priest/holy	55	280082	0	mh	117.42	int:15:int:1.2:18,hit:1.5:spellHit:9.4:14.1,spi:21:spi:0.92:19.32,sp:66:sp:1:66
-R	priest/holy	60	1315	0	gear	22.9	sta:10:sta:0.49:4.9,spi:15:spi:1.2:18
+R	priest/holy	55	14122	0	gear	0.9939999999999999	armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12718	gear	4.374	int:2:int:1.1:2.2,sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12719	gear	4.014	spi:2:spi:0.92:1.84,sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12720	gear	5.034	int:2:int:1.1:2.2,spi:2:spi:0.92:1.84,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12729	gear	4.2940000000000005	int:3:int:1.1:3.3,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12730	gear	3.754	spi:3:spi:0.92:2.76,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12731	gear	2.764	sta:3:sta:0.59:1.77,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12734	gear	4.994	sp:4:sp:1:4,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12735	gear	2.9939999999999998	spDmg:2:sp:1:2,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12740	gear	2.174	sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12741	gear	2.174	sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12742	gear	2.174	sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12743	gear	2.174	sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12744	gear	2.174	sta:2:sta:0.59:1.18,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12745	gear	4.784	int:2:int:1.1:2.2,sta:1:sta:0.59:0.59,sp:1:sp:1:1,armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12756	gear	0.9939999999999999	armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12757	gear	0.9939999999999999	armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12758	gear	0.9939999999999999	armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12759	gear	0.9939999999999999	armor:14:armor:0.071:0.994
+R	priest/holy	55	14122	12761	gear	4.474	spShadow:4:spShadow:0.87:3.48,armor:14:armor:0.071:0.994
+R	priest/holy	55	14340	0	gear	17.458	sta:19:sta:0.59:11.21,armor:88:armor:0.071:6.248
+R	priest/holy	55	14673	0	gear	5.363999999999999	sta:5:sta:0.59:2.95,armor:34:armor:0.071:2.414
+R	priest/holy	55	15945	0	oh	3.02	sta:2:sta:0.59:1.18,spi:2:spi:0.92:1.84
+R	priest/holy	55	21410	0	mh	84.6	int:11:int:1.1:12.1,sta:10:sta:0.59:5.9,mp5:4:mp5:1.4:5.6,spDmg:61:sp:1:61
+R	priest/holy	55	254111	0	gear	21.404	int:9:int:1.1:9.9,sta:13:sta:0.59:7.67,armor:54:armor:0.071:3.834
+R	priest/holy	55	272577	0	gear	66.408	int:18:int:1.1:19.8,sta:34:sta:0.59:20.06,crit:0.5:spellCrit:4.6:2.3,sp:18:sp:1:18,armor:88:armor:0.071:6.248
+R	priest/holy	55	280082	0	mh	118.32	int:15:int:1.1:16.5,hit:1.5:spellHit:11:16.5,spi:21:spi:0.92:19.32,sp:66:sp:1:66
+R	priest/holy	60	1315	0	gear	23.4	sta:10:sta:0.39:3.9,spi:15:spi:1.3:19.5
 R	priest/holy	60	2140	0	mh	0.0	
-R	priest/holy	60	2140	12718	mh	1.3	int:1:int:0.81:0.81,sta:1:sta:0.49:0.49
-R	priest/holy	60	2140	12917	mh	5.8100000000000005	sp:5:sp:1:5,int:1:int:0.81:0.81
+R	priest/holy	60	2140	12718	mh	1.32	int:1:int:0.93:0.93,sta:1:sta:0.39:0.39
+R	priest/holy	60	2140	12917	mh	5.93	sp:5:sp:1:5,int:1:int:0.93:0.93
 R	priest/holy	60	2225	0	mh	0.0	
-R	priest/holy	60	2614	0	gear	1.566	armor:29:armor:0.054:1.566
+R	priest/holy	60	2614	0	gear	1.305	armor:29:armor:0.045:1.305
 R	priest/holy	60	3570	0	mh	0.0	
 R	priest/holy	60	4023	0	mh	0.0	
 R	priest/holy	60	5079	0	gear	0.0	
-R	priest/holy	60	6540	0	gear	1.512	armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12718	gear	5.412000000000001	int:3:int:0.81:2.43,sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12719	gear	6.581999999999999	spi:3:spi:1.2:3.6,sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12720	gear	7.542	int:3:int:0.81:2.43,spi:3:spi:1.2:3.6,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12729	gear	5.562000000000001	int:5:int:0.81:4.05,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12730	gear	7.5120000000000005	spi:5:spi:1.2:6,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12731	gear	3.962	sta:5:sta:0.49:2.45,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12734	gear	7.5120000000000005	sp:6:sp:1:6,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12735	gear	5.5120000000000005	spDmg:4:sp:1:4,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12740	gear	2.982	sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12741	gear	2.982	sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12742	gear	2.982	sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12743	gear	2.982	sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12744	gear	2.982	sta:3:sta:0.49:1.47,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12745	gear	7.732000000000001	int:4:int:0.81:3.24,sta:2:sta:0.49:0.98,sp:2:sp:1:2,armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12756	gear	1.512	armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12757	gear	1.512	armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12758	gear	1.512	armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12759	gear	1.512	armor:28:armor:0.054:1.512
-R	priest/holy	60	6540	12761	gear	7.952	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.054:1.512
-R	priest/holy	60	7047	0	gear	15.684000000000001	spi:5:spi:1.2:6,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.054:1.404
-R	priest/holy	60	11187	0	gear	0.216	armor:4:armor:0.054:0.216
+R	priest/holy	60	6540	0	gear	1.26	armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12718	gear	5.22	int:3:int:0.93:2.79,sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12719	gear	6.33	spi:3:spi:1.3:3.9,sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12720	gear	7.95	int:3:int:0.93:2.79,spi:3:spi:1.3:3.9,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12729	gear	5.91	int:5:int:0.93:4.65,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12730	gear	7.76	spi:5:spi:1.3:6.5,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12731	gear	3.21	sta:5:sta:0.39:1.95,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12734	gear	7.26	sp:6:sp:1:6,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12735	gear	5.26	spDmg:4:sp:1:4,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12740	gear	2.4299999999999997	sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12741	gear	2.4299999999999997	sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12742	gear	2.4299999999999997	sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12743	gear	2.4299999999999997	sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12744	gear	2.4299999999999997	sta:3:sta:0.39:1.17,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12745	gear	7.76	int:4:int:0.93:3.72,sta:2:sta:0.39:0.78,sp:2:sp:1:2,armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12756	gear	1.26	armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12757	gear	1.26	armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12758	gear	1.26	armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12759	gear	1.26	armor:28:armor:0.045:1.26
+R	priest/holy	60	6540	12761	gear	7.7	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.045:1.26
+R	priest/holy	60	7047	0	gear	15.950000000000001	spi:5:spi:1.3:6.5,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.045:1.17
+R	priest/holy	60	11187	0	gear	0.18	armor:4:armor:0.045:0.18
 R	priest/holy	60	11288	0	ranged	177.0	sp:2:sp:1:2,rdps:17.5:rdps:10:175
 R	priest/holy	60	11994	0	gear	0.0	
-R	priest/holy	60	11994	12718	gear	3.9000000000000004	int:3:int:0.81:2.43,sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12719	gear	5.069999999999999	spi:3:spi:1.2:3.6,sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12720	gear	6.029999999999999	int:3:int:0.81:2.43,spi:3:spi:1.2:3.6
-R	priest/holy	60	11994	12721	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12722	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12723	gear	2.43	int:3:int:0.81:2.43
-R	priest/holy	60	11994	12724	gear	2.43	int:3:int:0.81:2.43
-R	priest/holy	60	11994	12725	gear	3.5999999999999996	spi:3:spi:1.2:3.6
-R	priest/holy	60	11994	12726	gear	3.5999999999999996	spi:3:spi:1.2:3.6
+R	priest/holy	60	11994	12718	gear	3.96	int:3:int:0.93:2.79,sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12719	gear	5.07	spi:3:spi:1.3:3.9,sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12720	gear	6.69	int:3:int:0.93:2.79,spi:3:spi:1.3:3.9
+R	priest/holy	60	11994	12721	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12722	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12723	gear	2.79	int:3:int:0.93:2.79
+R	priest/holy	60	11994	12724	gear	2.79	int:3:int:0.93:2.79
+R	priest/holy	60	11994	12725	gear	3.9000000000000004	spi:3:spi:1.3:3.9
+R	priest/holy	60	11994	12726	gear	3.9000000000000004	spi:3:spi:1.3:3.9
 R	priest/holy	60	11994	12727	gear	0.0	
 R	priest/holy	60	11994	12728	gear	0.0	
-R	priest/holy	60	11994	12729	gear	4.050000000000001	int:5:int:0.81:4.05
-R	priest/holy	60	11994	12730	gear	6.0	spi:5:spi:1.2:6
-R	priest/holy	60	11994	12731	gear	2.45	sta:5:sta:0.49:2.45
+R	priest/holy	60	11994	12729	gear	4.65	int:5:int:0.93:4.65
+R	priest/holy	60	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	priest/holy	60	11994	12731	gear	1.9500000000000002	sta:5:sta:0.39:1.95
 R	priest/holy	60	11994	12732	gear	0.0	
 R	priest/holy	60	11994	12733	gear	0.0	
 R	priest/holy	60	11994	12737	gear	0.0	
-R	priest/holy	60	11994	12738	gear	4.2	mp5:2:mp5:2.1:4.2
+R	priest/holy	60	11994	12738	gear	4.0	mp5:2:mp5:2:4
 R	priest/holy	60	11994	12739	gear	0.0	
-R	priest/holy	60	11994	12740	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12741	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12742	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12743	gear	1.47	sta:3:sta:0.49:1.47
-R	priest/holy	60	11994	12744	gear	1.47	sta:3:sta:0.49:1.47
+R	priest/holy	60	11994	12740	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12741	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12742	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12743	gear	1.17	sta:3:sta:0.39:1.17
+R	priest/holy	60	11994	12744	gear	1.17	sta:3:sta:0.39:1.17
 R	priest/holy	60	13183	0	mh	0.0	
-R	priest/holy	60	14122	0	gear	0.756	armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12718	gear	3.356	int:2:int:0.81:1.62,sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12719	gear	4.136	spi:2:spi:1.2:2.4,sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12720	gear	4.776	int:2:int:0.81:1.62,spi:2:spi:1.2:2.4,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12729	gear	3.186	int:3:int:0.81:2.43,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12730	gear	4.356	spi:3:spi:1.2:3.6,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12731	gear	2.226	sta:3:sta:0.49:1.47,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12734	gear	4.756	sp:4:sp:1:4,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12735	gear	2.7560000000000002	spDmg:2:sp:1:2,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12740	gear	1.736	sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12741	gear	1.736	sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12742	gear	1.736	sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12743	gear	1.736	sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12744	gear	1.736	sta:2:sta:0.49:0.98,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12745	gear	3.8660000000000005	int:2:int:0.81:1.62,sta:1:sta:0.49:0.49,sp:1:sp:1:1,armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12756	gear	0.756	armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12757	gear	0.756	armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12758	gear	0.756	armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12759	gear	0.756	armor:14:armor:0.054:0.756
-R	priest/holy	60	14122	12761	gear	4.436	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.054:0.756
-R	priest/holy	60	14340	0	gear	14.062000000000001	sta:19:sta:0.49:9.31,armor:88:armor:0.054:4.752
-R	priest/holy	60	14673	0	gear	4.2860000000000005	sta:5:sta:0.49:2.45,armor:34:armor:0.054:1.836
-R	priest/holy	60	15945	0	oh	3.38	sta:2:sta:0.49:0.98,spi:2:spi:1.2:2.4
-R	priest/holy	60	21410	0	mh	83.21000000000001	int:11:int:0.81:8.91,sta:10:sta:0.49:4.9,mp5:4:mp5:2.1:8.4,spDmg:61:sp:1:61
-R	priest/holy	60	254111	0	gear	16.576	int:9:int:0.81:7.29,sta:13:sta:0.49:6.37,armor:54:armor:0.054:2.916
-R	priest/holy	60	272577	0	gear	57.19200000000001	int:18:int:0.81:14.58,sta:34:sta:0.49:16.66,crit:0.5:spellCrit:6.4:3.2,sp:18:sp:1:18,armor:88:armor:0.054:4.752
-R	priest/holy	60	280082	0	mh	121.35	int:15:int:0.81:12.15,hit:1.5:spellHit:12:18,spi:21:spi:1.2:25.2,sp:66:sp:1:66
-R	priest/discipline	12	1315	0	gear	10.9	sta:10:sta:0.58:5.8,spi:15:spi:0.34:5.1
+R	priest/holy	60	14122	0	gear	0.63	armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12718	gear	3.27	int:2:int:0.93:1.86,sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12719	gear	4.01	spi:2:spi:1.3:2.6,sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12720	gear	5.09	int:2:int:0.93:1.86,spi:2:spi:1.3:2.6,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12729	gear	3.42	int:3:int:0.93:2.79,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12730	gear	4.53	spi:3:spi:1.3:3.9,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12731	gear	1.7999999999999998	sta:3:sta:0.39:1.17,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12734	gear	4.63	sp:4:sp:1:4,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12735	gear	2.63	spDmg:2:sp:1:2,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12740	gear	1.4100000000000001	sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12741	gear	1.4100000000000001	sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12742	gear	1.4100000000000001	sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12743	gear	1.4100000000000001	sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12744	gear	1.4100000000000001	sta:2:sta:0.39:0.78,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12745	gear	3.88	int:2:int:0.93:1.86,sta:1:sta:0.39:0.39,sp:1:sp:1:1,armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12756	gear	0.63	armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12757	gear	0.63	armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12758	gear	0.63	armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12759	gear	0.63	armor:14:armor:0.045:0.63
+R	priest/holy	60	14122	12761	gear	4.3100000000000005	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.045:0.63
+R	priest/holy	60	14340	0	gear	11.370000000000001	sta:19:sta:0.39:7.41,armor:88:armor:0.045:3.96
+R	priest/holy	60	14673	0	gear	3.4800000000000004	sta:5:sta:0.39:1.95,armor:34:armor:0.045:1.53
+R	priest/holy	60	15945	0	oh	3.38	sta:2:sta:0.39:0.78,spi:2:spi:1.3:2.6
+R	priest/holy	60	21410	0	mh	83.13	int:11:int:0.93:10.23,sta:10:sta:0.39:3.9,mp5:4:mp5:2:8,spDmg:61:sp:1:61
+R	priest/holy	60	254111	0	gear	15.870000000000001	int:9:int:0.93:8.37,sta:13:sta:0.39:5.07,armor:54:armor:0.045:2.43
+R	priest/holy	60	272577	0	gear	55.21	int:18:int:0.93:16.74,sta:34:sta:0.39:13.26,crit:0.5:spellCrit:6.5:3.25,sp:18:sp:1:18,armor:88:armor:0.045:3.96
+R	priest/holy	60	280082	0	mh	126.75	int:15:int:0.93:13.95,hit:1.5:spellHit:13:19.5,spi:21:spi:1.3:27.3,sp:66:sp:1:66
+R	priest/discipline	12	1315	0	gear	7.300000000000001	sta:10:sta:0.28:2.8,spi:15:spi:0.3:4.5
 R	priest/discipline	12	2140	0	mh	0.0	
-R	priest/discipline	12	2140	12718	mh	0.76	int:1:int:0.18:0.18,sta:1:sta:0.58:0.58
-R	priest/discipline	12	2140	12917	mh	5.18	sp:5:sp:1:5,int:1:int:0.18:0.18
+R	priest/discipline	12	2140	12718	mh	0.41000000000000003	int:1:int:0.13:0.13,sta:1:sta:0.28:0.28
+R	priest/discipline	12	2140	12917	mh	5.13	sp:5:sp:1:5,int:1:int:0.13:0.13
 R	priest/discipline	12	2225	0	mh	0.0	
-R	priest/discipline	12	2614	0	gear	1.16	armor:29:armor:0.04:1.16
+R	priest/discipline	12	2614	0	gear	1.0439999999999998	armor:29:armor:0.036:1.044
 R	priest/discipline	12	3570	0	mh	0.0	
 R	priest/discipline	12	4023	0	mh	0.0	
 R	priest/discipline	12	5079	0	gear	0.0	
-R	priest/discipline	12	6540	0	gear	1.12	armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12718	gear	3.4	int:3:int:0.18:0.54,sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12719	gear	3.88	spi:3:spi:0.34:1.02,sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12720	gear	2.68	int:3:int:0.18:0.54,spi:3:spi:0.34:1.02,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12729	gear	2.02	int:5:int:0.18:0.9,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12730	gear	2.8200000000000003	spi:5:spi:0.34:1.7,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12731	gear	4.02	sta:5:sta:0.58:2.9,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12734	gear	7.12	sp:6:sp:1:6,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12735	gear	5.12	spDmg:4:sp:1:4,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12740	gear	2.86	sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12741	gear	2.86	sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12742	gear	2.86	sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12743	gear	2.86	sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12744	gear	2.86	sta:3:sta:0.58:1.74,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12745	gear	5.0	int:4:int:0.18:0.72,sta:2:sta:0.58:1.16,sp:2:sp:1:2,armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12756	gear	1.12	armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12757	gear	1.12	armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12758	gear	1.12	armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12759	gear	1.12	armor:28:armor:0.04:1.12
-R	priest/discipline	12	6540	12761	gear	7.42	spShadow:7:spShadow:0.9:6.3,armor:28:armor:0.04:1.12
-R	priest/discipline	12	7047	0	gear	10.84	spi:5:spi:0.34:1.7,spShadow:9:spShadow:0.9:8.1,armor:26:armor:0.04:1.04
-R	priest/discipline	12	11187	0	gear	0.16	armor:4:armor:0.04:0.16
-R	priest/discipline	12	11288	0	ranged	100.0	sp:2:sp:1:2,rdps:17.5:rdps:5.6:98
+R	priest/discipline	12	6540	0	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12718	gear	2.238	int:3:int:0.13:0.39,sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12719	gear	2.748	spi:3:spi:0.3:0.9,sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12720	gear	2.298	int:3:int:0.13:0.39,spi:3:spi:0.3:0.9,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12729	gear	1.658	int:5:int:0.13:0.65,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12730	gear	2.508	spi:5:spi:0.3:1.5,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12731	gear	2.4080000000000004	sta:5:sta:0.28:1.4,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12734	gear	7.008	sp:6:sp:1:6,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12735	gear	5.008	spDmg:4:sp:1:4,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12740	gear	1.848	sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12741	gear	1.848	sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12742	gear	1.848	sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12743	gear	1.848	sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12744	gear	1.848	sta:3:sta:0.28:0.84,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12745	gear	4.088	int:4:int:0.13:0.52,sta:2:sta:0.28:0.56,sp:2:sp:1:2,armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12756	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12757	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12758	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12759	gear	1.008	armor:28:armor:0.036:1.008
+R	priest/discipline	12	6540	12761	gear	7.378	spShadow:7:spShadow:0.91:6.37,armor:28:armor:0.036:1.008
+R	priest/discipline	12	7047	0	gear	10.626	spi:5:spi:0.3:1.5,spShadow:9:spShadow:0.91:8.19,armor:26:armor:0.036:0.936
+R	priest/discipline	12	11187	0	gear	0.144	armor:4:armor:0.036:0.144
+R	priest/discipline	12	11288	0	ranged	103.5	sp:2:sp:1:2,rdps:17.5:rdps:5.8:101.5
 R	priest/discipline	12	11994	0	gear	0.0	
-R	priest/discipline	12	11994	12718	gear	2.28	int:3:int:0.18:0.54,sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12719	gear	2.76	spi:3:spi:0.34:1.02,sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12720	gear	1.56	int:3:int:0.18:0.54,spi:3:spi:0.34:1.02
-R	priest/discipline	12	11994	12721	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12722	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12723	gear	0.54	int:3:int:0.18:0.54
-R	priest/discipline	12	11994	12724	gear	0.54	int:3:int:0.18:0.54
-R	priest/discipline	12	11994	12725	gear	1.02	spi:3:spi:0.34:1.02
-R	priest/discipline	12	11994	12726	gear	1.02	spi:3:spi:0.34:1.02
+R	priest/discipline	12	11994	12718	gear	1.23	int:3:int:0.13:0.39,sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12719	gear	1.74	spi:3:spi:0.3:0.9,sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12720	gear	1.29	int:3:int:0.13:0.39,spi:3:spi:0.3:0.9
+R	priest/discipline	12	11994	12721	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12722	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12723	gear	0.39	int:3:int:0.13:0.39
+R	priest/discipline	12	11994	12724	gear	0.39	int:3:int:0.13:0.39
+R	priest/discipline	12	11994	12725	gear	0.8999999999999999	spi:3:spi:0.3:0.9
+R	priest/discipline	12	11994	12726	gear	0.8999999999999999	spi:3:spi:0.3:0.9
 R	priest/discipline	12	11994	12727	gear	0.0	
 R	priest/discipline	12	11994	12728	gear	0.0	
-R	priest/discipline	12	11994	12729	gear	0.8999999999999999	int:5:int:0.18:0.9
-R	priest/discipline	12	11994	12730	gear	1.7000000000000002	spi:5:spi:0.34:1.7
-R	priest/discipline	12	11994	12731	gear	2.9	sta:5:sta:0.58:2.9
+R	priest/discipline	12	11994	12729	gear	0.65	int:5:int:0.13:0.65
+R	priest/discipline	12	11994	12730	gear	1.5	spi:5:spi:0.3:1.5
+R	priest/discipline	12	11994	12731	gear	1.4000000000000001	sta:5:sta:0.28:1.4
 R	priest/discipline	12	11994	12732	gear	0.0	
 R	priest/discipline	12	11994	12733	gear	0.0	
 R	priest/discipline	12	11994	12737	gear	0.0	
-R	priest/discipline	12	11994	12738	gear	0.46	mp5:2:mp5:0.23:0.46
+R	priest/discipline	12	11994	12738	gear	0.48	mp5:2:mp5:0.24:0.48
 R	priest/discipline	12	11994	12739	gear	0.0	
-R	priest/discipline	12	11994	12740	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12741	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12742	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12743	gear	1.7399999999999998	sta:3:sta:0.58:1.74
-R	priest/discipline	12	11994	12744	gear	1.7399999999999998	sta:3:sta:0.58:1.74
+R	priest/discipline	12	11994	12740	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12741	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12742	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12743	gear	0.8400000000000001	sta:3:sta:0.28:0.84
+R	priest/discipline	12	11994	12744	gear	0.8400000000000001	sta:3:sta:0.28:0.84
 R	priest/discipline	12	13183	0	mh	0.0	
-R	priest/discipline	12	14122	0	gear	0.56	armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12718	gear	2.08	int:2:int:0.18:0.36,sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12719	gear	2.4	spi:2:spi:0.34:0.68,sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12720	gear	1.6	int:2:int:0.18:0.36,spi:2:spi:0.34:0.68,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12729	gear	1.1	int:3:int:0.18:0.54,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12730	gear	1.58	spi:3:spi:0.34:1.02,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12731	gear	2.3	sta:3:sta:0.58:1.74,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12734	gear	4.5600000000000005	sp:4:sp:1:4,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12735	gear	2.56	spDmg:2:sp:1:2,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12740	gear	1.72	sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12741	gear	1.72	sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12742	gear	1.72	sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12743	gear	1.72	sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12744	gear	1.72	sta:2:sta:0.58:1.16,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12745	gear	2.5	int:2:int:0.18:0.36,sta:1:sta:0.58:0.58,sp:1:sp:1:1,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12756	gear	0.56	armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12757	gear	0.56	armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12758	gear	0.56	armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12759	gear	0.56	armor:14:armor:0.04:0.56
-R	priest/discipline	12	14122	12761	gear	4.16	spShadow:4:spShadow:0.9:3.6,armor:14:armor:0.04:0.56
-R	priest/discipline	12	14340	0	gear	14.54	sta:19:sta:0.58:11.02,armor:88:armor:0.04:3.52
-R	priest/discipline	12	14673	0	gear	4.26	sta:5:sta:0.58:2.9,armor:34:armor:0.04:1.36
-R	priest/discipline	12	15945	0	oh	1.8399999999999999	sta:2:sta:0.58:1.16,spi:2:spi:0.34:0.68
-R	priest/discipline	12	21410	0	mh	69.7	int:11:int:0.18:1.98,sta:10:sta:0.58:5.8,mp5:4:mp5:0.23:0.92,spDmg:61:sp:1:61
-R	priest/discipline	12	254111	0	gear	11.319999999999999	int:9:int:0.18:1.62,sta:13:sta:0.58:7.54,armor:54:armor:0.04:2.16
-R	priest/discipline	12	272577	0	gear	44.89	int:18:int:0.18:3.24,sta:34:sta:0.58:19.72,crit:0.5:spellCrit:0.82:0.41,sp:18:sp:1:18,armor:88:armor:0.04:3.52
-R	priest/discipline	12	280082	0	mh	78.39	int:15:int:0.18:2.7,hit:1.5:spellHit:1.7:2.55,spi:21:spi:0.34:7.14,sp:66:sp:1:66
-R	priest/discipline	25	1315	0	gear	18.5	sta:10:sta:0.77:7.7,spi:15:spi:0.72:10.8
+R	priest/discipline	12	14122	0	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12718	gear	1.324	int:2:int:0.13:0.26,sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12719	gear	1.6640000000000001	spi:2:spi:0.3:0.6,sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12720	gear	1.3639999999999999	int:2:int:0.13:0.26,spi:2:spi:0.3:0.6,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12729	gear	0.894	int:3:int:0.13:0.39,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12730	gear	1.404	spi:3:spi:0.3:0.9,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12731	gear	1.344	sta:3:sta:0.28:0.84,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12734	gear	4.504	sp:4:sp:1:4,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12735	gear	2.504	spDmg:2:sp:1:2,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12740	gear	1.064	sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12741	gear	1.064	sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12742	gear	1.064	sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12743	gear	1.064	sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12744	gear	1.064	sta:2:sta:0.28:0.56,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12745	gear	2.044	int:2:int:0.13:0.26,sta:1:sta:0.28:0.28,sp:1:sp:1:1,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12756	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12757	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12758	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12759	gear	0.504	armor:14:armor:0.036:0.504
+R	priest/discipline	12	14122	12761	gear	4.144	spShadow:4:spShadow:0.91:3.64,armor:14:armor:0.036:0.504
+R	priest/discipline	12	14340	0	gear	8.488	sta:19:sta:0.28:5.32,armor:88:armor:0.036:3.168
+R	priest/discipline	12	14673	0	gear	2.624	sta:5:sta:0.28:1.4,armor:34:armor:0.036:1.224
+R	priest/discipline	12	15945	0	oh	1.1600000000000001	sta:2:sta:0.28:0.56,spi:2:spi:0.3:0.6
+R	priest/discipline	12	21410	0	mh	66.19	int:11:int:0.13:1.43,sta:10:sta:0.28:2.8,mp5:4:mp5:0.24:0.96,spDmg:61:sp:1:61
+R	priest/discipline	12	254111	0	gear	6.7540000000000004	int:9:int:0.13:1.17,sta:13:sta:0.28:3.64,armor:54:armor:0.036:1.944
+R	priest/discipline	12	272577	0	gear	33.428000000000004	int:18:int:0.13:2.34,sta:34:sta:0.28:9.52,crit:0.5:spellCrit:0.8:0.4,sp:18:sp:1:18,armor:88:armor:0.036:3.168
+R	priest/discipline	12	280082	0	mh	77.1	int:15:int:0.13:1.95,hit:1.5:spellHit:1.9:2.85,spi:21:spi:0.3:6.3,sp:66:sp:1:66
+R	priest/discipline	25	1315	0	gear	14.5	sta:10:sta:0.37:3.7,spi:15:spi:0.72:10.8
 R	priest/discipline	25	2140	0	mh	0.0	
-R	priest/discipline	25	2140	12718	mh	1.4500000000000002	int:1:int:0.68:0.68,sta:1:sta:0.77:0.77
-R	priest/discipline	25	2140	12917	mh	5.68	sp:5:sp:1:5,int:1:int:0.68:0.68
+R	priest/discipline	25	2140	12718	mh	0.7	int:1:int:0.33:0.33,sta:1:sta:0.37:0.37
+R	priest/discipline	25	2140	12917	mh	5.33	sp:5:sp:1:5,int:1:int:0.33:0.33
 R	priest/discipline	25	2225	0	mh	0.0	
-R	priest/discipline	25	2614	0	gear	1.189	armor:29:armor:0.041:1.189
+R	priest/discipline	25	2614	0	gear	0.87	armor:29:armor:0.03:0.87
 R	priest/discipline	25	3570	0	mh	0.0	
 R	priest/discipline	25	4023	0	mh	0.0	
 R	priest/discipline	25	5079	0	gear	0.0	
-R	priest/discipline	25	6540	0	gear	1.1480000000000001	armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12718	gear	5.497999999999999	int:3:int:0.68:2.04,sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12719	gear	5.618	spi:3:spi:0.72:2.16,sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12720	gear	5.348000000000001	int:3:int:0.68:2.04,spi:3:spi:0.72:2.16,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12729	gear	4.548	int:5:int:0.68:3.4,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12730	gear	4.747999999999999	spi:5:spi:0.72:3.6,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12731	gear	4.998	sta:5:sta:0.77:3.85,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12734	gear	7.148	sp:6:sp:1:6,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12735	gear	5.148	spDmg:4:sp:1:4,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12740	gear	3.458	sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12741	gear	3.458	sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12742	gear	3.458	sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12743	gear	3.458	sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12744	gear	3.458	sta:3:sta:0.77:2.31,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12745	gear	7.4079999999999995	int:4:int:0.68:2.72,sta:2:sta:0.77:1.54,sp:2:sp:1:2,armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12756	gear	1.1480000000000001	armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12757	gear	1.1480000000000001	armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12758	gear	1.1480000000000001	armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12759	gear	1.1480000000000001	armor:28:armor:0.041:1.148
-R	priest/discipline	25	6540	12761	gear	7.448	spShadow:7:spShadow:0.9:6.3,armor:28:armor:0.041:1.148
-R	priest/discipline	25	7047	0	gear	12.766	spi:5:spi:0.72:3.6,spShadow:9:spShadow:0.9:8.1,armor:26:armor:0.041:1.066
-R	priest/discipline	25	11187	0	gear	0.164	armor:4:armor:0.041:0.164
-R	priest/discipline	25	11288	0	ranged	114.0	sp:2:sp:1:2,rdps:17.5:rdps:6.4:112
+R	priest/discipline	25	6540	0	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12718	gear	2.9399999999999995	int:3:int:0.33:0.99,sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12719	gear	4.11	spi:3:spi:0.72:2.16,sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12720	gear	3.99	int:3:int:0.33:0.99,spi:3:spi:0.72:2.16,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12729	gear	2.49	int:5:int:0.33:1.65,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12730	gear	4.4399999999999995	spi:5:spi:0.72:3.6,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12731	gear	2.69	sta:5:sta:0.37:1.85,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12734	gear	6.84	sp:6:sp:1:6,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12735	gear	4.84	spDmg:4:sp:1:4,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12740	gear	1.9499999999999997	sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12741	gear	1.9499999999999997	sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12742	gear	1.9499999999999997	sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12743	gear	1.9499999999999997	sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12744	gear	1.9499999999999997	sta:3:sta:0.37:1.11,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12745	gear	4.9	int:4:int:0.33:1.32,sta:2:sta:0.37:0.74,sp:2:sp:1:2,armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12756	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12757	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12758	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12759	gear	0.84	armor:28:armor:0.03:0.84
+R	priest/discipline	25	6540	12761	gear	7.28	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.03:0.84
+R	priest/discipline	25	7047	0	gear	12.66	spi:5:spi:0.72:3.6,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.03:0.78
+R	priest/discipline	25	11187	0	gear	0.12	armor:4:armor:0.03:0.12
+R	priest/discipline	25	11288	0	ranged	126.25	sp:2:sp:1:2,rdps:17.5:rdps:7.1:124.25
 R	priest/discipline	25	11994	0	gear	0.0	
-R	priest/discipline	25	11994	12718	gear	4.35	int:3:int:0.68:2.04,sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12719	gear	4.470000000000001	spi:3:spi:0.72:2.16,sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12720	gear	4.2	int:3:int:0.68:2.04,spi:3:spi:0.72:2.16
-R	priest/discipline	25	11994	12721	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12722	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12723	gear	2.04	int:3:int:0.68:2.04
-R	priest/discipline	25	11994	12724	gear	2.04	int:3:int:0.68:2.04
+R	priest/discipline	25	11994	12718	gear	2.0999999999999996	int:3:int:0.33:0.99,sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12719	gear	3.27	spi:3:spi:0.72:2.16,sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12720	gear	3.1500000000000004	int:3:int:0.33:0.99,spi:3:spi:0.72:2.16
+R	priest/discipline	25	11994	12721	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12722	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12723	gear	0.99	int:3:int:0.33:0.99
+R	priest/discipline	25	11994	12724	gear	0.99	int:3:int:0.33:0.99
 R	priest/discipline	25	11994	12725	gear	2.16	spi:3:spi:0.72:2.16
 R	priest/discipline	25	11994	12726	gear	2.16	spi:3:spi:0.72:2.16
 R	priest/discipline	25	11994	12727	gear	0.0	
 R	priest/discipline	25	11994	12728	gear	0.0	
-R	priest/discipline	25	11994	12729	gear	3.4000000000000004	int:5:int:0.68:3.4
+R	priest/discipline	25	11994	12729	gear	1.6500000000000001	int:5:int:0.33:1.65
 R	priest/discipline	25	11994	12730	gear	3.5999999999999996	spi:5:spi:0.72:3.6
-R	priest/discipline	25	11994	12731	gear	3.85	sta:5:sta:0.77:3.85
+R	priest/discipline	25	11994	12731	gear	1.85	sta:5:sta:0.37:1.85
 R	priest/discipline	25	11994	12732	gear	0.0	
 R	priest/discipline	25	11994	12733	gear	0.0	
 R	priest/discipline	25	11994	12737	gear	0.0	
-R	priest/discipline	25	11994	12738	gear	1.54	mp5:2:mp5:0.77:1.54
+R	priest/discipline	25	11994	12738	gear	1.38	mp5:2:mp5:0.69:1.38
 R	priest/discipline	25	11994	12739	gear	0.0	
-R	priest/discipline	25	11994	12740	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12741	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12742	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12743	gear	2.31	sta:3:sta:0.77:2.31
-R	priest/discipline	25	11994	12744	gear	2.31	sta:3:sta:0.77:2.31
+R	priest/discipline	25	11994	12740	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12741	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12742	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12743	gear	1.1099999999999999	sta:3:sta:0.37:1.11
+R	priest/discipline	25	11994	12744	gear	1.1099999999999999	sta:3:sta:0.37:1.11
 R	priest/discipline	25	13183	0	mh	0.0	
-R	priest/discipline	25	14122	0	gear	0.5740000000000001	armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12718	gear	3.474	int:2:int:0.68:1.36,sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12719	gear	3.5540000000000003	spi:2:spi:0.72:1.44,sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12720	gear	3.3739999999999997	int:2:int:0.68:1.36,spi:2:spi:0.72:1.44,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12729	gear	2.614	int:3:int:0.68:2.04,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12730	gear	2.734	spi:3:spi:0.72:2.16,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12731	gear	2.8840000000000003	sta:3:sta:0.77:2.31,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12734	gear	4.574	sp:4:sp:1:4,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12735	gear	2.574	spDmg:2:sp:1:2,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12740	gear	2.114	sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12741	gear	2.114	sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12742	gear	2.114	sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12743	gear	2.114	sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12744	gear	2.114	sta:2:sta:0.77:1.54,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12745	gear	3.7039999999999997	int:2:int:0.68:1.36,sta:1:sta:0.77:0.77,sp:1:sp:1:1,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12756	gear	0.5740000000000001	armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12757	gear	0.5740000000000001	armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12758	gear	0.5740000000000001	armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12759	gear	0.5740000000000001	armor:14:armor:0.041:0.574
-R	priest/discipline	25	14122	12761	gear	4.174	spShadow:4:spShadow:0.9:3.6,armor:14:armor:0.041:0.574
-R	priest/discipline	25	14340	0	gear	18.238	sta:19:sta:0.77:14.63,armor:88:armor:0.041:3.608
-R	priest/discipline	25	14673	0	gear	5.244	sta:5:sta:0.77:3.85,armor:34:armor:0.041:1.394
-R	priest/discipline	25	15945	0	oh	2.98	sta:2:sta:0.77:1.54,spi:2:spi:0.72:1.44
-R	priest/discipline	25	21410	0	mh	79.25999999999999	int:11:int:0.68:7.48,sta:10:sta:0.77:7.7,mp5:4:mp5:0.77:3.08,spDmg:61:sp:1:61
-R	priest/discipline	25	254111	0	gear	18.343999999999998	int:9:int:0.68:6.12,sta:13:sta:0.77:10.01,armor:54:armor:0.041:2.214
-R	priest/discipline	25	272577	0	gear	60.827999999999996	int:18:int:0.68:12.24,sta:34:sta:0.77:26.18,crit:0.5:spellCrit:1.6:0.8,sp:18:sp:1:18,armor:88:armor:0.041:3.608
-R	priest/discipline	25	280082	0	mh	96.87	int:15:int:0.68:10.2,hit:1.5:spellHit:3.7:5.55,spi:21:spi:0.72:15.12,sp:66:sp:1:66
-R	priest/discipline	34	1315	0	gear	27.0	sta:10:sta:0.6:6,spi:15:spi:1.4:21
+R	priest/discipline	25	14122	0	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12718	gear	1.8199999999999998	int:2:int:0.33:0.66,sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12719	gear	2.5999999999999996	spi:2:spi:0.72:1.44,sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12720	gear	2.52	int:2:int:0.33:0.66,spi:2:spi:0.72:1.44,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12729	gear	1.41	int:3:int:0.33:0.99,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12730	gear	2.58	spi:3:spi:0.72:2.16,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12731	gear	1.5299999999999998	sta:3:sta:0.37:1.11,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12734	gear	4.42	sp:4:sp:1:4,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12735	gear	2.42	spDmg:2:sp:1:2,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12740	gear	1.16	sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12741	gear	1.16	sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12742	gear	1.16	sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12743	gear	1.16	sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12744	gear	1.16	sta:2:sta:0.37:0.74,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12745	gear	2.45	int:2:int:0.33:0.66,sta:1:sta:0.37:0.37,sp:1:sp:1:1,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12756	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12757	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12758	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12759	gear	0.42	armor:14:armor:0.03:0.42
+R	priest/discipline	25	14122	12761	gear	4.1000000000000005	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.03:0.42
+R	priest/discipline	25	14340	0	gear	9.67	sta:19:sta:0.37:7.03,armor:88:armor:0.03:2.64
+R	priest/discipline	25	14673	0	gear	2.87	sta:5:sta:0.37:1.85,armor:34:armor:0.03:1.02
+R	priest/discipline	25	15945	0	oh	2.1799999999999997	sta:2:sta:0.37:0.74,spi:2:spi:0.72:1.44
+R	priest/discipline	25	21410	0	mh	71.09	int:11:int:0.33:3.63,sta:10:sta:0.37:3.7,mp5:4:mp5:0.69:2.76,spDmg:61:sp:1:61
+R	priest/discipline	25	254111	0	gear	9.399999999999999	int:9:int:0.33:2.97,sta:13:sta:0.37:4.81,armor:54:armor:0.03:1.62
+R	priest/discipline	25	272577	0	gear	39.96	int:18:int:0.33:5.94,sta:34:sta:0.37:12.58,crit:0.5:spellCrit:1.6:0.8,sp:18:sp:1:18,armor:88:armor:0.03:2.64
+R	priest/discipline	25	280082	0	mh	91.32	int:15:int:0.33:4.95,hit:1.5:spellHit:3.5:5.25,spi:21:spi:0.72:15.12,sp:66:sp:1:66
+R	priest/discipline	34	1315	0	gear	24.0	sta:10:sta:0.45:4.5,spi:15:spi:1.3:19.5
 R	priest/discipline	34	2140	0	mh	0.0	
-R	priest/discipline	34	2140	12718	mh	1.15	int:1:int:0.55:0.55,sta:1:sta:0.6:0.6
-R	priest/discipline	34	2140	12917	mh	5.55	sp:5:sp:1:5,int:1:int:0.55:0.55
+R	priest/discipline	34	2140	12718	mh	0.8400000000000001	int:1:int:0.39:0.39,sta:1:sta:0.45:0.45
+R	priest/discipline	34	2140	12917	mh	5.39	sp:5:sp:1:5,int:1:int:0.39:0.39
 R	priest/discipline	34	2225	0	mh	0.0	
-R	priest/discipline	34	2614	0	gear	0.9570000000000001	armor:29:armor:0.033:0.957
+R	priest/discipline	34	2614	0	gear	0.899	armor:29:armor:0.031:0.899
 R	priest/discipline	34	3570	0	mh	0.0	
 R	priest/discipline	34	4023	0	mh	0.0	
 R	priest/discipline	34	5079	0	gear	0.0	
-R	priest/discipline	34	6540	0	gear	0.924	armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12718	gear	4.3740000000000006	int:3:int:0.55:1.65,sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12719	gear	6.9239999999999995	spi:3:spi:1.4:4.2,sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12720	gear	6.774	int:3:int:0.55:1.65,spi:3:spi:1.4:4.2,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12729	gear	3.674	int:5:int:0.55:2.75,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12730	gear	7.924	spi:5:spi:1.4:7,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12731	gear	3.924	sta:5:sta:0.6:3,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12734	gear	6.924	sp:6:sp:1:6,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12735	gear	4.924	spDmg:4:sp:1:4,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12740	gear	2.7239999999999998	sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12741	gear	2.7239999999999998	sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12742	gear	2.7239999999999998	sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12743	gear	2.7239999999999998	sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12744	gear	2.7239999999999998	sta:3:sta:0.6:1.8,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12745	gear	6.324000000000001	int:4:int:0.55:2.2,sta:2:sta:0.6:1.2,sp:2:sp:1:2,armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12756	gear	0.924	armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12757	gear	0.924	armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12758	gear	0.924	armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12759	gear	0.924	armor:28:armor:0.033:0.924
-R	priest/discipline	34	6540	12761	gear	7.2940000000000005	spShadow:7:spShadow:0.91:6.37,armor:28:armor:0.033:0.924
-R	priest/discipline	34	7047	0	gear	16.048	spi:5:spi:1.4:7,spShadow:9:spShadow:0.91:8.19,armor:26:armor:0.033:0.858
-R	priest/discipline	34	11187	0	gear	0.132	armor:4:armor:0.033:0.132
-R	priest/discipline	34	11288	0	ranged	135.0	sp:2:sp:1:2,rdps:17.5:rdps:7.6:133
+R	priest/discipline	34	6540	0	gear	0.868	armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12718	gear	3.388	int:3:int:0.39:1.17,sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12719	gear	6.118	spi:3:spi:1.3:3.9,sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12720	gear	5.938000000000001	int:3:int:0.39:1.17,spi:3:spi:1.3:3.9,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12729	gear	2.818	int:5:int:0.39:1.95,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12730	gear	7.368	spi:5:spi:1.3:6.5,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12731	gear	3.118	sta:5:sta:0.45:2.25,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12734	gear	6.868	sp:6:sp:1:6,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12735	gear	4.868	spDmg:4:sp:1:4,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12740	gear	2.218	sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12741	gear	2.218	sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12742	gear	2.218	sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12743	gear	2.218	sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12744	gear	2.218	sta:3:sta:0.45:1.35,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12745	gear	5.328	int:4:int:0.39:1.56,sta:2:sta:0.45:0.9,sp:2:sp:1:2,armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12756	gear	0.868	armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12757	gear	0.868	armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12758	gear	0.868	armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12759	gear	0.868	armor:28:armor:0.031:0.868
+R	priest/discipline	34	6540	12761	gear	7.308000000000001	spShadow:7:spShadow:0.92:6.44,armor:28:armor:0.031:0.868
+R	priest/discipline	34	7047	0	gear	15.586000000000002	spi:5:spi:1.3:6.5,spShadow:9:spShadow:0.92:8.28,armor:26:armor:0.031:0.806
+R	priest/discipline	34	11187	0	gear	0.124	armor:4:armor:0.031:0.124
+R	priest/discipline	34	11288	0	ranged	138.5	sp:2:sp:1:2,rdps:17.5:rdps:7.8:136.5
 R	priest/discipline	34	11994	0	gear	0.0	
-R	priest/discipline	34	11994	12718	gear	3.45	int:3:int:0.55:1.65,sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12719	gear	5.999999999999999	spi:3:spi:1.4:4.2,sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12720	gear	5.85	int:3:int:0.55:1.65,spi:3:spi:1.4:4.2
-R	priest/discipline	34	11994	12721	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12722	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12723	gear	1.6500000000000001	int:3:int:0.55:1.65
-R	priest/discipline	34	11994	12724	gear	1.6500000000000001	int:3:int:0.55:1.65
-R	priest/discipline	34	11994	12725	gear	4.199999999999999	spi:3:spi:1.4:4.2
-R	priest/discipline	34	11994	12726	gear	4.199999999999999	spi:3:spi:1.4:4.2
+R	priest/discipline	34	11994	12718	gear	2.52	int:3:int:0.39:1.17,sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12719	gear	5.25	spi:3:spi:1.3:3.9,sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12720	gear	5.07	int:3:int:0.39:1.17,spi:3:spi:1.3:3.9
+R	priest/discipline	34	11994	12721	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12722	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12723	gear	1.17	int:3:int:0.39:1.17
+R	priest/discipline	34	11994	12724	gear	1.17	int:3:int:0.39:1.17
+R	priest/discipline	34	11994	12725	gear	3.9000000000000004	spi:3:spi:1.3:3.9
+R	priest/discipline	34	11994	12726	gear	3.9000000000000004	spi:3:spi:1.3:3.9
 R	priest/discipline	34	11994	12727	gear	0.0	
 R	priest/discipline	34	11994	12728	gear	0.0	
-R	priest/discipline	34	11994	12729	gear	2.75	int:5:int:0.55:2.75
-R	priest/discipline	34	11994	12730	gear	7.0	spi:5:spi:1.4:7
-R	priest/discipline	34	11994	12731	gear	3.0	sta:5:sta:0.6:3
+R	priest/discipline	34	11994	12729	gear	1.9500000000000002	int:5:int:0.39:1.95
+R	priest/discipline	34	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	priest/discipline	34	11994	12731	gear	2.25	sta:5:sta:0.45:2.25
 R	priest/discipline	34	11994	12732	gear	0.0	
 R	priest/discipline	34	11994	12733	gear	0.0	
 R	priest/discipline	34	11994	12737	gear	0.0	
-R	priest/discipline	34	11994	12738	gear	3.2	mp5:2:mp5:1.6:3.2
+R	priest/discipline	34	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
 R	priest/discipline	34	11994	12739	gear	0.0	
-R	priest/discipline	34	11994	12740	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12741	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12742	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12743	gear	1.7999999999999998	sta:3:sta:0.6:1.8
-R	priest/discipline	34	11994	12744	gear	1.7999999999999998	sta:3:sta:0.6:1.8
+R	priest/discipline	34	11994	12740	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12741	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12742	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12743	gear	1.35	sta:3:sta:0.45:1.35
+R	priest/discipline	34	11994	12744	gear	1.35	sta:3:sta:0.45:1.35
 R	priest/discipline	34	13183	0	mh	0.0	
-R	priest/discipline	34	14122	0	gear	0.462	armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12718	gear	2.762	int:2:int:0.55:1.1,sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12719	gear	4.462	spi:2:spi:1.4:2.8,sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12720	gear	4.362	int:2:int:0.55:1.1,spi:2:spi:1.4:2.8,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12729	gear	2.112	int:3:int:0.55:1.65,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12730	gear	4.661999999999999	spi:3:spi:1.4:4.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12731	gear	2.262	sta:3:sta:0.6:1.8,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12734	gear	4.462	sp:4:sp:1:4,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12735	gear	2.462	spDmg:2:sp:1:2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12740	gear	1.662	sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12741	gear	1.662	sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12742	gear	1.662	sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12743	gear	1.662	sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12744	gear	1.662	sta:2:sta:0.6:1.2,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12745	gear	3.1620000000000004	int:2:int:0.55:1.1,sta:1:sta:0.6:0.6,sp:1:sp:1:1,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12756	gear	0.462	armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12757	gear	0.462	armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12758	gear	0.462	armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12759	gear	0.462	armor:14:armor:0.033:0.462
-R	priest/discipline	34	14122	12761	gear	4.102	spShadow:4:spShadow:0.91:3.64,armor:14:armor:0.033:0.462
-R	priest/discipline	34	14340	0	gear	14.304	sta:19:sta:0.6:11.4,armor:88:armor:0.033:2.904
-R	priest/discipline	34	14673	0	gear	4.122	sta:5:sta:0.6:3,armor:34:armor:0.033:1.122
-R	priest/discipline	34	15945	0	oh	4.0	sta:2:sta:0.6:1.2,spi:2:spi:1.4:2.8
-R	priest/discipline	34	21410	0	mh	79.45	int:11:int:0.55:6.05,sta:10:sta:0.6:6,mp5:4:mp5:1.6:6.4,spDmg:61:sp:1:61
-R	priest/discipline	34	254111	0	gear	14.532	int:9:int:0.55:4.95,sta:13:sta:0.6:7.8,armor:54:armor:0.033:1.782
-R	priest/discipline	34	272577	0	gear	52.50399999999999	int:18:int:0.55:9.9,sta:34:sta:0.6:20.4,crit:0.5:spellCrit:2.6:1.3,sp:18:sp:1:18,armor:88:armor:0.033:2.904
-R	priest/discipline	34	280082	0	mh	112.8	int:15:int:0.55:8.25,hit:1.5:spellHit:6.1:9.15,spi:21:spi:1.4:29.4,sp:66:sp:1:66
-R	priest/discipline	45	1315	0	gear	20.799999999999997	sta:10:sta:0.94:9.4,spi:15:spi:0.76:11.4
+R	priest/discipline	34	14122	0	gear	0.434	armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12718	gear	2.1140000000000003	int:2:int:0.39:0.78,sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12719	gear	3.934	spi:2:spi:1.3:2.6,sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12720	gear	3.814	int:2:int:0.39:0.78,spi:2:spi:1.3:2.6,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12729	gear	1.6039999999999999	int:3:int:0.39:1.17,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12730	gear	4.3340000000000005	spi:3:spi:1.3:3.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12731	gear	1.784	sta:3:sta:0.45:1.35,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12734	gear	4.434	sp:4:sp:1:4,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12735	gear	2.434	spDmg:2:sp:1:2,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12740	gear	1.334	sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12741	gear	1.334	sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12742	gear	1.334	sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12743	gear	1.334	sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12744	gear	1.334	sta:2:sta:0.45:0.9,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12745	gear	2.664	int:2:int:0.39:0.78,sta:1:sta:0.45:0.45,sp:1:sp:1:1,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12756	gear	0.434	armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12757	gear	0.434	armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12758	gear	0.434	armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12759	gear	0.434	armor:14:armor:0.031:0.434
+R	priest/discipline	34	14122	12761	gear	4.114	spShadow:4:spShadow:0.92:3.68,armor:14:armor:0.031:0.434
+R	priest/discipline	34	14340	0	gear	11.278	sta:19:sta:0.45:8.55,armor:88:armor:0.031:2.728
+R	priest/discipline	34	14673	0	gear	3.3040000000000003	sta:5:sta:0.45:2.25,armor:34:armor:0.031:1.054
+R	priest/discipline	34	15945	0	oh	3.5	sta:2:sta:0.45:0.9,spi:2:spi:1.3:2.6
+R	priest/discipline	34	21410	0	mh	75.39	int:11:int:0.39:4.29,sta:10:sta:0.45:4.5,mp5:4:mp5:1.4:5.6,spDmg:61:sp:1:61
+R	priest/discipline	34	254111	0	gear	11.034	int:9:int:0.39:3.51,sta:13:sta:0.45:5.85,armor:54:armor:0.031:1.674
+R	priest/discipline	34	272577	0	gear	44.298	int:18:int:0.39:7.02,sta:34:sta:0.45:15.3,crit:0.5:spellCrit:2.5:1.25,sp:18:sp:1:18,armor:88:armor:0.031:2.728
+R	priest/discipline	34	280082	0	mh	107.85	int:15:int:0.39:5.85,hit:1.5:spellHit:5.8:8.7,spi:21:spi:1.3:27.3,sp:66:sp:1:66
+R	priest/discipline	45	1315	0	gear	19.599999999999998	sta:10:sta:0.52:5.2,spi:15:spi:0.96:14.4
 R	priest/discipline	45	2140	0	mh	0.0	
-R	priest/discipline	45	2140	12718	mh	1.6	int:1:int:0.66:0.66,sta:1:sta:0.94:0.94
-R	priest/discipline	45	2140	12917	mh	5.66	sp:5:sp:1:5,int:1:int:0.66:0.66
+R	priest/discipline	45	2140	12718	mh	1.1400000000000001	int:1:int:0.62:0.62,sta:1:sta:0.52:0.52
+R	priest/discipline	45	2140	12917	mh	5.62	sp:5:sp:1:5,int:1:int:0.62:0.62
 R	priest/discipline	45	2225	0	mh	0.0	
-R	priest/discipline	45	2614	0	gear	2.5229999999999997	armor:29:armor:0.087:2.523
+R	priest/discipline	45	2614	0	gear	1.131	armor:29:armor:0.039:1.131
 R	priest/discipline	45	3570	0	mh	0.0	
 R	priest/discipline	45	4023	0	mh	0.0	
 R	priest/discipline	45	5079	0	gear	0.0	
-R	priest/discipline	45	6540	0	gear	2.436	armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12718	gear	7.236	int:3:int:0.66:1.98,sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12719	gear	7.536	spi:3:spi:0.76:2.28,sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12720	gear	6.696	int:3:int:0.66:1.98,spi:3:spi:0.76:2.28,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12729	gear	5.736000000000001	int:5:int:0.66:3.3,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12730	gear	6.236	spi:5:spi:0.76:3.8,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12731	gear	7.135999999999999	sta:5:sta:0.94:4.7,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12734	gear	8.436	sp:6:sp:1:6,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12735	gear	6.436	spDmg:4:sp:1:4,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12740	gear	5.256	sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12741	gear	5.256	sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12742	gear	5.256	sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12743	gear	5.256	sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12744	gear	5.256	sta:3:sta:0.94:2.82,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12745	gear	8.956	int:4:int:0.66:2.64,sta:2:sta:0.94:1.88,sp:2:sp:1:2,armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12756	gear	2.436	armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12757	gear	2.436	armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12758	gear	2.436	armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12759	gear	2.436	armor:28:armor:0.087:2.436
-R	priest/discipline	45	6540	12761	gear	8.315999999999999	spShadow:7:spShadow:0.84:5.88,armor:28:armor:0.087:2.436
-R	priest/discipline	45	7047	0	gear	13.622	spi:5:spi:0.76:3.8,spShadow:9:spShadow:0.84:7.56,armor:26:armor:0.087:2.262
-R	priest/discipline	45	11187	0	gear	0.348	armor:4:armor:0.087:0.348
-R	priest/discipline	45	11288	0	ranged	147.25	sp:2:sp:1:2,rdps:17.5:rdps:8.3:145.25
+R	priest/discipline	45	6540	0	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12718	gear	4.5120000000000005	int:3:int:0.62:1.86,sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12719	gear	5.532	spi:3:spi:0.96:2.88,sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12720	gear	5.832000000000001	int:3:int:0.62:1.86,spi:3:spi:0.96:2.88,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12729	gear	4.192	int:5:int:0.62:3.1,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12730	gear	5.8919999999999995	spi:5:spi:0.96:4.8,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12731	gear	3.692	sta:5:sta:0.52:2.6,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12734	gear	7.0920000000000005	sp:6:sp:1:6,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12735	gear	5.0920000000000005	spDmg:4:sp:1:4,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12740	gear	2.652	sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12741	gear	2.652	sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12742	gear	2.652	sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12743	gear	2.652	sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12744	gear	2.652	sta:3:sta:0.52:1.56,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12745	gear	6.612	int:4:int:0.62:2.48,sta:2:sta:0.52:1.04,sp:2:sp:1:2,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12756	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12757	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12758	gear	1.092	armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12759	gear	3.0520000000000005	spHoly:7:spHoly:0.28:1.96,armor:28:armor:0.039:1.092
+R	priest/discipline	45	6540	12761	gear	6.3420000000000005	spShadow:7:spShadow:0.75:5.25,armor:28:armor:0.039:1.092
+R	priest/discipline	45	7047	0	gear	12.564	spi:5:spi:0.96:4.8,spShadow:9:spShadow:0.75:6.75,armor:26:armor:0.039:1.014
+R	priest/discipline	45	11187	0	gear	0.156	armor:4:armor:0.039:0.156
+R	priest/discipline	45	11288	0	ranged	114.0	sp:2:sp:1:2,rdps:17.5:rdps:6.4:112
 R	priest/discipline	45	11994	0	gear	0.0	
-R	priest/discipline	45	11994	12718	gear	4.8	int:3:int:0.66:1.98,sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12719	gear	5.1	spi:3:spi:0.76:2.28,sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12720	gear	4.26	int:3:int:0.66:1.98,spi:3:spi:0.76:2.28
-R	priest/discipline	45	11994	12721	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12722	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12723	gear	1.98	int:3:int:0.66:1.98
-R	priest/discipline	45	11994	12724	gear	1.98	int:3:int:0.66:1.98
-R	priest/discipline	45	11994	12725	gear	2.2800000000000002	spi:3:spi:0.76:2.28
-R	priest/discipline	45	11994	12726	gear	2.2800000000000002	spi:3:spi:0.76:2.28
+R	priest/discipline	45	11994	12718	gear	3.42	int:3:int:0.62:1.86,sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12719	gear	4.4399999999999995	spi:3:spi:0.96:2.88,sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12720	gear	4.74	int:3:int:0.62:1.86,spi:3:spi:0.96:2.88
+R	priest/discipline	45	11994	12721	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12722	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12723	gear	1.8599999999999999	int:3:int:0.62:1.86
+R	priest/discipline	45	11994	12724	gear	1.8599999999999999	int:3:int:0.62:1.86
+R	priest/discipline	45	11994	12725	gear	2.88	spi:3:spi:0.96:2.88
+R	priest/discipline	45	11994	12726	gear	2.88	spi:3:spi:0.96:2.88
 R	priest/discipline	45	11994	12727	gear	0.0	
 R	priest/discipline	45	11994	12728	gear	0.0	
-R	priest/discipline	45	11994	12729	gear	3.3000000000000003	int:5:int:0.66:3.3
-R	priest/discipline	45	11994	12730	gear	3.8	spi:5:spi:0.76:3.8
-R	priest/discipline	45	11994	12731	gear	4.699999999999999	sta:5:sta:0.94:4.7
+R	priest/discipline	45	11994	12729	gear	3.1	int:5:int:0.62:3.1
+R	priest/discipline	45	11994	12730	gear	4.8	spi:5:spi:0.96:4.8
+R	priest/discipline	45	11994	12731	gear	2.6	sta:5:sta:0.52:2.6
 R	priest/discipline	45	11994	12732	gear	0.0	
 R	priest/discipline	45	11994	12733	gear	0.0	
 R	priest/discipline	45	11994	12737	gear	0.0	
-R	priest/discipline	45	11994	12738	gear	0.0	
+R	priest/discipline	45	11994	12738	gear	2.4	mp5:2:mp5:1.2:2.4
 R	priest/discipline	45	11994	12739	gear	0.0	
-R	priest/discipline	45	11994	12740	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12741	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12742	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12743	gear	2.82	sta:3:sta:0.94:2.82
-R	priest/discipline	45	11994	12744	gear	2.82	sta:3:sta:0.94:2.82
+R	priest/discipline	45	11994	12740	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12741	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12742	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12743	gear	1.56	sta:3:sta:0.52:1.56
+R	priest/discipline	45	11994	12744	gear	1.56	sta:3:sta:0.52:1.56
 R	priest/discipline	45	13183	0	mh	0.0	
-R	priest/discipline	45	14122	0	gear	1.218	armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12718	gear	4.418	int:2:int:0.66:1.32,sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12719	gear	4.618	spi:2:spi:0.76:1.52,sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12720	gear	4.058	int:2:int:0.66:1.32,spi:2:spi:0.76:1.52,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12729	gear	3.198	int:3:int:0.66:1.98,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12730	gear	3.498	spi:3:spi:0.76:2.28,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12731	gear	4.038	sta:3:sta:0.94:2.82,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12734	gear	5.218	sp:4:sp:1:4,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12735	gear	3.218	spDmg:2:sp:1:2,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12740	gear	3.098	sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12741	gear	3.098	sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12742	gear	3.098	sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12743	gear	3.098	sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12744	gear	3.098	sta:2:sta:0.94:1.88,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12745	gear	4.478	int:2:int:0.66:1.32,sta:1:sta:0.94:0.94,sp:1:sp:1:1,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12756	gear	1.218	armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12757	gear	1.218	armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12758	gear	1.218	armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12759	gear	1.218	armor:14:armor:0.087:1.218
-R	priest/discipline	45	14122	12761	gear	4.577999999999999	spShadow:4:spShadow:0.84:3.36,armor:14:armor:0.087:1.218
-R	priest/discipline	45	14340	0	gear	25.516	sta:19:sta:0.94:17.86,armor:88:armor:0.087:7.656
-R	priest/discipline	45	14673	0	gear	7.6579999999999995	sta:5:sta:0.94:4.7,armor:34:armor:0.087:2.958
-R	priest/discipline	45	15945	0	oh	3.4	sta:2:sta:0.94:1.88,spi:2:spi:0.76:1.52
-R	priest/discipline	45	21410	0	mh	77.66	int:11:int:0.66:7.26,sta:10:sta:0.94:9.4,spDmg:61:sp:1:61
-R	priest/discipline	45	254111	0	gear	22.858	int:9:int:0.66:5.94,sta:13:sta:0.94:12.22,armor:54:armor:0.087:4.698
-R	priest/discipline	45	272577	0	gear	71.29599999999999	int:18:int:0.66:11.88,sta:34:sta:0.94:31.96,crit:0.5:spellCrit:3.6:1.8,sp:18:sp:1:18,armor:88:armor:0.087:7.656
-R	priest/discipline	45	280082	0	mh	100.56	int:15:int:0.66:9.9,hit:1.5:spellHit:5.8:8.7,spi:21:spi:0.76:15.96,sp:66:sp:1:66
-R	priest/discipline	55	1315	0	gear	20.6	sta:10:sta:0.56:5.6,spi:15:spi:1:15
+R	priest/discipline	45	14122	0	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12718	gear	2.8260000000000005	int:2:int:0.62:1.24,sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12719	gear	3.5060000000000002	spi:2:spi:0.96:1.92,sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12720	gear	3.7060000000000004	int:2:int:0.62:1.24,spi:2:spi:0.96:1.92,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12729	gear	2.4059999999999997	int:3:int:0.62:1.86,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12730	gear	3.426	spi:3:spi:0.96:2.88,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12731	gear	2.106	sta:3:sta:0.52:1.56,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12734	gear	4.546	sp:4:sp:1:4,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12735	gear	2.5460000000000003	spDmg:2:sp:1:2,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12740	gear	1.586	sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12741	gear	1.586	sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12742	gear	1.586	sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12743	gear	1.586	sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12744	gear	1.586	sta:2:sta:0.52:1.04,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12745	gear	3.306	int:2:int:0.62:1.24,sta:1:sta:0.52:0.52,sp:1:sp:1:1,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12756	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12757	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12758	gear	0.546	armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12759	gear	1.6660000000000001	spHoly:4:spHoly:0.28:1.12,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14122	12761	gear	3.5460000000000003	spShadow:4:spShadow:0.75:3,armor:14:armor:0.039:0.546
+R	priest/discipline	45	14340	0	gear	13.312000000000001	sta:19:sta:0.52:9.88,armor:88:armor:0.039:3.432
+R	priest/discipline	45	14673	0	gear	3.926	sta:5:sta:0.52:2.6,armor:34:armor:0.039:1.326
+R	priest/discipline	45	15945	0	oh	2.96	sta:2:sta:0.52:1.04,spi:2:spi:0.96:1.92
+R	priest/discipline	45	21410	0	mh	77.82	int:11:int:0.62:6.82,sta:10:sta:0.52:5.2,mp5:4:mp5:1.2:4.8,spDmg:61:sp:1:61
+R	priest/discipline	45	254111	0	gear	14.446	int:9:int:0.62:5.58,sta:13:sta:0.52:6.76,armor:54:armor:0.039:2.106
+R	priest/discipline	45	272577	0	gear	51.822	int:18:int:0.62:11.16,sta:34:sta:0.52:17.68,crit:0.5:spellCrit:3.1:1.55,sp:18:sp:1:18,armor:88:armor:0.039:3.432
+R	priest/discipline	45	280082	0	mh	103.26	int:15:int:0.62:9.3,hit:1.5:spellHit:5.2:7.8,spi:21:spi:0.96:20.16,sp:66:sp:1:66
+R	priest/discipline	55	1315	0	gear	21.9	sta:10:sta:0.24:2.4,spi:15:spi:1.3:19.5
 R	priest/discipline	55	2140	0	mh	0.0	
-R	priest/discipline	55	2140	12718	mh	1.17	int:1:int:0.61:0.61,sta:1:sta:0.56:0.56
-R	priest/discipline	55	2140	12917	mh	5.61	sp:5:sp:1:5,int:1:int:0.61:0.61
+R	priest/discipline	55	2140	12718	mh	0.78	int:1:int:0.54:0.54,sta:1:sta:0.24:0.24
+R	priest/discipline	55	2140	12917	mh	5.54	sp:5:sp:1:5,int:1:int:0.54:0.54
 R	priest/discipline	55	2225	0	mh	0.0	
-R	priest/discipline	55	2614	0	gear	1.305	armor:29:armor:0.045:1.305
+R	priest/discipline	55	2614	0	gear	0.8410000000000001	armor:29:armor:0.029:0.841
 R	priest/discipline	55	3570	0	mh	0.0	
 R	priest/discipline	55	4023	0	mh	0.0	
 R	priest/discipline	55	5079	0	gear	0.0	
-R	priest/discipline	55	6540	0	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12718	gear	4.7700000000000005	int:3:int:0.61:1.83,sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12719	gear	5.9399999999999995	spi:3:spi:1:3,sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12720	gear	6.09	int:3:int:0.61:1.83,spi:3:spi:1:3,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12729	gear	4.31	int:5:int:0.61:3.05,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12730	gear	6.26	spi:5:spi:1:5,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12731	gear	4.0600000000000005	sta:5:sta:0.56:2.8,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12734	gear	7.26	sp:6:sp:1:6,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12735	gear	5.26	spDmg:4:sp:1:4,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12740	gear	2.9400000000000004	sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12741	gear	2.9400000000000004	sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12742	gear	2.9400000000000004	sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12743	gear	2.9400000000000004	sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12744	gear	2.9400000000000004	sta:3:sta:0.56:1.68,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12745	gear	6.82	int:4:int:0.61:2.44,sta:2:sta:0.56:1.12,sp:2:sp:1:2,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12756	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12757	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12758	gear	1.26	armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12759	gear	2.17	spHoly:7:spHoly:0.13:0.91,armor:28:armor:0.045:1.26
-R	priest/discipline	55	6540	12761	gear	6.999999999999999	spShadow:7:spShadow:0.82:5.74,armor:28:armor:0.045:1.26
-R	priest/discipline	55	7047	0	gear	13.549999999999999	spi:5:spi:1:5,spShadow:9:spShadow:0.82:7.38,armor:26:armor:0.045:1.17
-R	priest/discipline	55	11187	0	gear	0.18	armor:4:armor:0.045:0.18
-R	priest/discipline	55	11288	0	ranged	156.0	sp:2:sp:1:2,rdps:17.5:rdps:8.8:154
+R	priest/discipline	55	6540	0	gear	0.812	armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12718	gear	3.152	int:3:int:0.54:1.62,sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12719	gear	5.432	spi:3:spi:1.3:3.9,sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12720	gear	6.332000000000001	int:3:int:0.54:1.62,spi:3:spi:1.3:3.9,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12729	gear	3.5120000000000005	int:5:int:0.54:2.7,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12730	gear	7.312	spi:5:spi:1.3:6.5,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12731	gear	2.012	sta:5:sta:0.24:1.2,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12734	gear	6.812	sp:6:sp:1:6,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12735	gear	4.812	spDmg:4:sp:1:4,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12740	gear	1.532	sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12741	gear	1.532	sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12742	gear	1.532	sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12743	gear	1.532	sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12744	gear	1.532	sta:3:sta:0.24:0.72,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12745	gear	5.452000000000001	int:4:int:0.54:2.16,sta:2:sta:0.24:0.48,sp:2:sp:1:2,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12756	gear	0.812	armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12757	gear	0.812	armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12758	gear	0.812	armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12759	gear	2.632	spHoly:7:spHoly:0.26:1.82,armor:28:armor:0.029:0.812
+R	priest/discipline	55	6540	12761	gear	5.782	spShadow:7:spShadow:0.71:4.97,armor:28:armor:0.029:0.812
+R	priest/discipline	55	7047	0	gear	13.644	spi:5:spi:1.3:6.5,spShadow:9:spShadow:0.71:6.39,armor:26:armor:0.029:0.754
+R	priest/discipline	55	11187	0	gear	0.116	armor:4:armor:0.029:0.116
+R	priest/discipline	55	11288	0	ranged	128.0	sp:2:sp:1:2,rdps:17.5:rdps:7.2:126
 R	priest/discipline	55	11994	0	gear	0.0	
-R	priest/discipline	55	11994	12718	gear	3.5100000000000002	int:3:int:0.61:1.83,sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12719	gear	4.68	spi:3:spi:1:3,sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12720	gear	4.83	int:3:int:0.61:1.83,spi:3:spi:1:3
-R	priest/discipline	55	11994	12721	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12722	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12723	gear	1.83	int:3:int:0.61:1.83
-R	priest/discipline	55	11994	12724	gear	1.83	int:3:int:0.61:1.83
-R	priest/discipline	55	11994	12725	gear	3.0	spi:3:spi:1:3
-R	priest/discipline	55	11994	12726	gear	3.0	spi:3:spi:1:3
+R	priest/discipline	55	11994	12718	gear	2.34	int:3:int:0.54:1.62,sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12719	gear	4.62	spi:3:spi:1.3:3.9,sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12720	gear	5.5200000000000005	int:3:int:0.54:1.62,spi:3:spi:1.3:3.9
+R	priest/discipline	55	11994	12721	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12722	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12723	gear	1.62	int:3:int:0.54:1.62
+R	priest/discipline	55	11994	12724	gear	1.62	int:3:int:0.54:1.62
+R	priest/discipline	55	11994	12725	gear	3.9000000000000004	spi:3:spi:1.3:3.9
+R	priest/discipline	55	11994	12726	gear	3.9000000000000004	spi:3:spi:1.3:3.9
 R	priest/discipline	55	11994	12727	gear	0.0	
 R	priest/discipline	55	11994	12728	gear	0.0	
-R	priest/discipline	55	11994	12729	gear	3.05	int:5:int:0.61:3.05
-R	priest/discipline	55	11994	12730	gear	5.0	spi:5:spi:1:5
-R	priest/discipline	55	11994	12731	gear	2.8000000000000003	sta:5:sta:0.56:2.8
+R	priest/discipline	55	11994	12729	gear	2.7	int:5:int:0.54:2.7
+R	priest/discipline	55	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	priest/discipline	55	11994	12731	gear	1.2	sta:5:sta:0.24:1.2
 R	priest/discipline	55	11994	12732	gear	0.0	
 R	priest/discipline	55	11994	12733	gear	0.0	
 R	priest/discipline	55	11994	12737	gear	0.0	
-R	priest/discipline	55	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
+R	priest/discipline	55	11994	12738	gear	5.0	mp5:2:mp5:2.5:5
 R	priest/discipline	55	11994	12739	gear	0.0	
-R	priest/discipline	55	11994	12740	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12741	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12742	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12743	gear	1.6800000000000002	sta:3:sta:0.56:1.68
-R	priest/discipline	55	11994	12744	gear	1.6800000000000002	sta:3:sta:0.56:1.68
+R	priest/discipline	55	11994	12740	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12741	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12742	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12743	gear	0.72	sta:3:sta:0.24:0.72
+R	priest/discipline	55	11994	12744	gear	0.72	sta:3:sta:0.24:0.72
 R	priest/discipline	55	13183	0	mh	0.0	
-R	priest/discipline	55	14122	0	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12718	gear	2.9699999999999998	int:2:int:0.61:1.22,sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12719	gear	3.75	spi:2:spi:1:2,sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12720	gear	3.8499999999999996	int:2:int:0.61:1.22,spi:2:spi:1:2,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12729	gear	2.46	int:3:int:0.61:1.83,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12730	gear	3.63	spi:3:spi:1:3,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12731	gear	2.31	sta:3:sta:0.56:1.68,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12734	gear	4.63	sp:4:sp:1:4,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12735	gear	2.63	spDmg:2:sp:1:2,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12740	gear	1.75	sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12741	gear	1.75	sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12742	gear	1.75	sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12743	gear	1.75	sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12744	gear	1.75	sta:2:sta:0.56:1.12,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12745	gear	3.41	int:2:int:0.61:1.22,sta:1:sta:0.56:0.56,sp:1:sp:1:1,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12756	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12757	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12758	gear	0.63	armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12759	gear	1.15	spHoly:4:spHoly:0.13:0.52,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14122	12761	gear	3.9099999999999997	spShadow:4:spShadow:0.82:3.28,armor:14:armor:0.045:0.63
-R	priest/discipline	55	14340	0	gear	14.600000000000001	sta:19:sta:0.56:10.64,armor:88:armor:0.045:3.96
-R	priest/discipline	55	14673	0	gear	4.33	sta:5:sta:0.56:2.8,armor:34:armor:0.045:1.53
-R	priest/discipline	55	15945	0	oh	3.12	sta:2:sta:0.56:1.12,spi:2:spi:1:2
-R	priest/discipline	55	21410	0	mh	80.11	int:11:int:0.61:6.71,sta:10:sta:0.56:5.6,mp5:4:mp5:1.7:6.8,spDmg:61:sp:1:61
-R	priest/discipline	55	254111	0	gear	15.200000000000001	int:9:int:0.61:5.49,sta:13:sta:0.56:7.28,armor:54:armor:0.045:2.43
-R	priest/discipline	55	272577	0	gear	54.28	int:18:int:0.61:10.98,sta:34:sta:0.56:19.04,crit:0.5:spellCrit:4.6:2.3,sp:18:sp:1:18,armor:88:armor:0.045:3.96
-R	priest/discipline	55	280082	0	mh	109.65	int:15:int:0.61:9.15,hit:1.5:spellHit:9:13.5,spi:21:spi:1:21,sp:66:sp:1:66
-R	priest/discipline	60	1315	0	gear	19.5	sta:10:sta:0.15:1.5,spi:15:spi:1.2:18
+R	priest/discipline	55	14122	0	gear	0.406	armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12718	gear	1.9660000000000002	int:2:int:0.54:1.08,sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12719	gear	3.486	spi:2:spi:1.3:2.6,sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12720	gear	4.086	int:2:int:0.54:1.08,spi:2:spi:1.3:2.6,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12729	gear	2.0260000000000002	int:3:int:0.54:1.62,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12730	gear	4.306	spi:3:spi:1.3:3.9,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12731	gear	1.126	sta:3:sta:0.24:0.72,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12734	gear	4.406	sp:4:sp:1:4,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12735	gear	2.406	spDmg:2:sp:1:2,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12740	gear	0.886	sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12741	gear	0.886	sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12742	gear	0.886	sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12743	gear	0.886	sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12744	gear	0.886	sta:2:sta:0.24:0.48,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12745	gear	2.7260000000000004	int:2:int:0.54:1.08,sta:1:sta:0.24:0.24,sp:1:sp:1:1,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12756	gear	0.406	armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12757	gear	0.406	armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12758	gear	0.406	armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12759	gear	1.4460000000000002	spHoly:4:spHoly:0.26:1.04,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14122	12761	gear	3.246	spShadow:4:spShadow:0.71:2.84,armor:14:armor:0.029:0.406
+R	priest/discipline	55	14340	0	gear	7.112	sta:19:sta:0.24:4.56,armor:88:armor:0.029:2.552
+R	priest/discipline	55	14673	0	gear	2.186	sta:5:sta:0.24:1.2,armor:34:armor:0.029:0.986
+R	priest/discipline	55	15945	0	oh	3.08	sta:2:sta:0.24:0.48,spi:2:spi:1.3:2.6
+R	priest/discipline	55	21410	0	mh	79.34	int:11:int:0.54:5.94,sta:10:sta:0.24:2.4,mp5:4:mp5:2.5:10,spDmg:61:sp:1:61
+R	priest/discipline	55	254111	0	gear	9.546000000000001	int:9:int:0.54:4.86,sta:13:sta:0.24:3.12,armor:54:armor:0.029:1.566
+R	priest/discipline	55	272577	0	gear	40.532000000000004	int:18:int:0.54:9.72,sta:34:sta:0.24:8.16,crit:0.5:spellCrit:4.2:2.1,sp:18:sp:1:18,armor:88:armor:0.029:2.552
+R	priest/discipline	55	280082	0	mh	112.35	int:15:int:0.54:8.1,hit:1.5:spellHit:7.3:10.95,spi:21:spi:1.3:27.3,sp:66:sp:1:66
+R	priest/discipline	60	1315	0	gear	18.1	sta:10:sta:0.16:1.6,spi:15:spi:1.1:16.5
 R	priest/discipline	60	2140	0	mh	0.0	
-R	priest/discipline	60	2140	12718	mh	0.48	int:1:int:0.33:0.33,sta:1:sta:0.15:0.15
-R	priest/discipline	60	2140	12917	mh	5.33	sp:5:sp:1:5,int:1:int:0.33:0.33
+R	priest/discipline	60	2140	12718	mh	0.65	int:1:int:0.49:0.49,sta:1:sta:0.16:0.16
+R	priest/discipline	60	2140	12917	mh	5.49	sp:5:sp:1:5,int:1:int:0.49:0.49
 R	priest/discipline	60	2225	0	mh	0.0	
-R	priest/discipline	60	2614	0	gear	0.6960000000000001	armor:29:armor:0.024:0.696
+R	priest/discipline	60	2614	0	gear	0.5219999999999999	armor:29:armor:0.018:0.522
 R	priest/discipline	60	3570	0	mh	0.0	
 R	priest/discipline	60	4023	0	mh	0.0	
 R	priest/discipline	60	5079	0	gear	0.0	
-R	priest/discipline	60	6540	0	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12718	gear	2.112	int:3:int:0.33:0.99,sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12719	gear	4.7219999999999995	spi:3:spi:1.2:3.6,sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12720	gear	5.262	int:3:int:0.33:0.99,spi:3:spi:1.2:3.6,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12729	gear	2.322	int:5:int:0.33:1.65,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12730	gear	6.672	spi:5:spi:1.2:6,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12731	gear	1.4220000000000002	sta:5:sta:0.15:0.75,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12734	gear	6.672	sp:6:sp:1:6,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12735	gear	4.672	spDmg:4:sp:1:4,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12740	gear	1.1219999999999999	sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12741	gear	1.1219999999999999	sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12742	gear	1.1219999999999999	sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12743	gear	1.1219999999999999	sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12744	gear	1.1219999999999999	sta:3:sta:0.15:0.45,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12745	gear	4.292	int:4:int:0.33:1.32,sta:2:sta:0.15:0.3,sp:2:sp:1:2,armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12756	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12757	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12758	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12759	gear	0.672	armor:28:armor:0.024:0.672
-R	priest/discipline	60	6540	12761	gear	7.462	spShadow:7:spShadow:0.97:6.79,armor:28:armor:0.024:0.672
-R	priest/discipline	60	7047	0	gear	15.354000000000001	spi:5:spi:1.2:6,spShadow:9:spShadow:0.97:8.73,armor:26:armor:0.024:0.624
-R	priest/discipline	60	11187	0	gear	0.096	armor:4:armor:0.024:0.096
-R	priest/discipline	60	11288	0	ranged	212.0	sp:2:sp:1:2,rdps:17.5:rdps:12:210
+R	priest/discipline	60	6540	0	gear	0.504	armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12718	gear	2.4539999999999997	int:3:int:0.49:1.47,sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12719	gear	4.284000000000001	spi:3:spi:1.1:3.3,sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12720	gear	5.274000000000001	int:3:int:0.49:1.47,spi:3:spi:1.1:3.3,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12729	gear	2.954	int:5:int:0.49:2.45,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12730	gear	6.004	spi:5:spi:1.1:5.5,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12731	gear	1.304	sta:5:sta:0.16:0.8,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12734	gear	6.504	sp:6:sp:1:6,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12735	gear	4.504	spDmg:4:sp:1:4,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12740	gear	0.984	sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12741	gear	0.984	sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12742	gear	0.984	sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12743	gear	0.984	sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12744	gear	0.984	sta:3:sta:0.16:0.48,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12745	gear	4.783999999999999	int:4:int:0.49:1.96,sta:2:sta:0.16:0.32,sp:2:sp:1:2,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12756	gear	0.504	armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12757	gear	0.504	armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12758	gear	0.504	armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12759	gear	1.974	spHoly:7:spHoly:0.21:1.47,armor:28:armor:0.018:0.504
+R	priest/discipline	60	6540	12761	gear	5.754	spShadow:7:spShadow:0.75:5.25,armor:28:armor:0.018:0.504
+R	priest/discipline	60	7047	0	gear	12.718	spi:5:spi:1.1:5.5,spShadow:9:spShadow:0.75:6.75,armor:26:armor:0.018:0.468
+R	priest/discipline	60	11187	0	gear	0.072	armor:4:armor:0.018:0.072
+R	priest/discipline	60	11288	0	ranged	143.75	sp:2:sp:1:2,rdps:17.5:rdps:8.1:141.75
 R	priest/discipline	60	11994	0	gear	0.0	
-R	priest/discipline	60	11994	12718	gear	1.44	int:3:int:0.33:0.99,sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12719	gear	4.05	spi:3:spi:1.2:3.6,sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12720	gear	4.59	int:3:int:0.33:0.99,spi:3:spi:1.2:3.6
-R	priest/discipline	60	11994	12721	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12722	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12723	gear	0.99	int:3:int:0.33:0.99
-R	priest/discipline	60	11994	12724	gear	0.99	int:3:int:0.33:0.99
-R	priest/discipline	60	11994	12725	gear	3.5999999999999996	spi:3:spi:1.2:3.6
-R	priest/discipline	60	11994	12726	gear	3.5999999999999996	spi:3:spi:1.2:3.6
+R	priest/discipline	60	11994	12718	gear	1.95	int:3:int:0.49:1.47,sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12719	gear	3.7800000000000002	spi:3:spi:1.1:3.3,sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12720	gear	4.7700000000000005	int:3:int:0.49:1.47,spi:3:spi:1.1:3.3
+R	priest/discipline	60	11994	12721	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12722	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12723	gear	1.47	int:3:int:0.49:1.47
+R	priest/discipline	60	11994	12724	gear	1.47	int:3:int:0.49:1.47
+R	priest/discipline	60	11994	12725	gear	3.3000000000000003	spi:3:spi:1.1:3.3
+R	priest/discipline	60	11994	12726	gear	3.3000000000000003	spi:3:spi:1.1:3.3
 R	priest/discipline	60	11994	12727	gear	0.0	
 R	priest/discipline	60	11994	12728	gear	0.0	
-R	priest/discipline	60	11994	12729	gear	1.6500000000000001	int:5:int:0.33:1.65
-R	priest/discipline	60	11994	12730	gear	6.0	spi:5:spi:1.2:6
-R	priest/discipline	60	11994	12731	gear	0.75	sta:5:sta:0.15:0.75
+R	priest/discipline	60	11994	12729	gear	2.45	int:5:int:0.49:2.45
+R	priest/discipline	60	11994	12730	gear	5.5	spi:5:spi:1.1:5.5
+R	priest/discipline	60	11994	12731	gear	0.8	sta:5:sta:0.16:0.8
 R	priest/discipline	60	11994	12732	gear	0.0	
 R	priest/discipline	60	11994	12733	gear	0.0	
 R	priest/discipline	60	11994	12737	gear	0.0	
-R	priest/discipline	60	11994	12738	gear	3.0	mp5:2:mp5:1.5:3
+R	priest/discipline	60	11994	12738	gear	2.4	mp5:2:mp5:1.2:2.4
 R	priest/discipline	60	11994	12739	gear	0.0	
-R	priest/discipline	60	11994	12740	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12741	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12742	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12743	gear	0.44999999999999996	sta:3:sta:0.15:0.45
-R	priest/discipline	60	11994	12744	gear	0.44999999999999996	sta:3:sta:0.15:0.45
+R	priest/discipline	60	11994	12740	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12741	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12742	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12743	gear	0.48	sta:3:sta:0.16:0.48
+R	priest/discipline	60	11994	12744	gear	0.48	sta:3:sta:0.16:0.48
 R	priest/discipline	60	13183	0	mh	0.0	
-R	priest/discipline	60	14122	0	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12718	gear	1.296	int:2:int:0.33:0.66,sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12719	gear	3.0359999999999996	spi:2:spi:1.2:2.4,sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12720	gear	3.396	int:2:int:0.33:0.66,spi:2:spi:1.2:2.4,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12729	gear	1.326	int:3:int:0.33:0.99,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12730	gear	3.9359999999999995	spi:3:spi:1.2:3.6,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12731	gear	0.786	sta:3:sta:0.15:0.45,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12734	gear	4.336	sp:4:sp:1:4,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12735	gear	2.336	spDmg:2:sp:1:2,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12740	gear	0.636	sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12741	gear	0.636	sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12742	gear	0.636	sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12743	gear	0.636	sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12744	gear	0.636	sta:2:sta:0.15:0.3,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12745	gear	2.146	int:2:int:0.33:0.66,sta:1:sta:0.15:0.15,sp:1:sp:1:1,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12756	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12757	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12758	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12759	gear	0.336	armor:14:armor:0.024:0.336
-R	priest/discipline	60	14122	12761	gear	4.216	spShadow:4:spShadow:0.97:3.88,armor:14:armor:0.024:0.336
-R	priest/discipline	60	14340	0	gear	4.962	sta:19:sta:0.15:2.85,armor:88:armor:0.024:2.112
-R	priest/discipline	60	14673	0	gear	1.566	sta:5:sta:0.15:0.75,armor:34:armor:0.024:0.816
-R	priest/discipline	60	15945	0	oh	2.6999999999999997	sta:2:sta:0.15:0.3,spi:2:spi:1.2:2.4
-R	priest/discipline	60	21410	0	mh	72.13	int:11:int:0.33:3.63,sta:10:sta:0.15:1.5,mp5:4:mp5:1.5:6,spDmg:61:sp:1:61
-R	priest/discipline	60	254111	0	gear	6.216	int:9:int:0.33:2.97,sta:13:sta:0.15:1.95,armor:54:armor:0.024:1.296
-R	priest/discipline	60	272577	0	gear	34.502	int:18:int:0.33:5.94,sta:34:sta:0.15:5.1,crit:0.5:spellCrit:6.7:3.35,sp:18:sp:1:18,armor:88:armor:0.024:2.112
-R	priest/discipline	60	280082	0	mh	114.15	int:15:int:0.33:4.95,hit:1.5:spellHit:12:18,spi:21:spi:1.2:25.2,sp:66:sp:1:66
+R	priest/discipline	60	14122	0	gear	0.252	armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12718	gear	1.552	int:2:int:0.49:0.98,sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12719	gear	2.7720000000000002	spi:2:spi:1.1:2.2,sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12720	gear	3.4320000000000004	int:2:int:0.49:0.98,spi:2:spi:1.1:2.2,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12729	gear	1.722	int:3:int:0.49:1.47,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12730	gear	3.5520000000000005	spi:3:spi:1.1:3.3,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12731	gear	0.732	sta:3:sta:0.16:0.48,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12734	gear	4.252	sp:4:sp:1:4,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12735	gear	2.252	spDmg:2:sp:1:2,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12740	gear	0.5720000000000001	sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12741	gear	0.5720000000000001	sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12742	gear	0.5720000000000001	sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12743	gear	0.5720000000000001	sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12744	gear	0.5720000000000001	sta:2:sta:0.16:0.32,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12745	gear	2.3919999999999995	int:2:int:0.49:0.98,sta:1:sta:0.16:0.16,sp:1:sp:1:1,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12756	gear	0.252	armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12757	gear	0.252	armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12758	gear	0.252	armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12759	gear	1.092	spHoly:4:spHoly:0.21:0.84,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14122	12761	gear	3.252	spShadow:4:spShadow:0.75:3,armor:14:armor:0.018:0.252
+R	priest/discipline	60	14340	0	gear	4.624	sta:19:sta:0.16:3.04,armor:88:armor:0.018:1.584
+R	priest/discipline	60	14673	0	gear	1.412	sta:5:sta:0.16:0.8,armor:34:armor:0.018:0.612
+R	priest/discipline	60	15945	0	oh	2.52	sta:2:sta:0.16:0.32,spi:2:spi:1.1:2.2
+R	priest/discipline	60	21410	0	mh	72.78999999999999	int:11:int:0.49:5.39,sta:10:sta:0.16:1.6,mp5:4:mp5:1.2:4.8,spDmg:61:sp:1:61
+R	priest/discipline	60	254111	0	gear	7.462	int:9:int:0.49:4.41,sta:13:sta:0.16:2.08,armor:54:armor:0.018:0.972
+R	priest/discipline	60	272577	0	gear	36.694	int:18:int:0.49:8.82,sta:34:sta:0.16:5.44,crit:0.5:spellCrit:5.7:2.85,sp:18:sp:1:18,armor:88:armor:0.018:1.584
+R	priest/discipline	60	280082	0	mh	110.25	int:15:int:0.49:7.35,hit:1.5:spellHit:9.2:13.8,spi:21:spi:1.1:23.1,sp:66:sp:1:66
 R	mage/frost	12	25	0	mh	0.0	
 R	mage/frost	12	1315	0	gear	8.75	sta:10:sta:0.53:5.3,spi:15:spi:0.23:3.45
 R	mage/frost	12	2140	0	mh	0.0	
@@ -14255,29 +14255,29 @@ R	paladin/holy	12	277235	0	gear	53.010000000000005	str:14:str:1:14,sta:10:sta:1.
 R	paladin/holy	12	282560	0	gear	51.206	int:10:int:0.31:3.1,sta:13:sta:1.7:22.1,sp:8:sp:1.6:12.8,armor:213:armor:0.062:13.206
 R	paladin/holy	12	286609	0	oh	115.27199999999999	spi:6:spi:0.86:5.16,armor:1776:armor:0.062:110.112
 R	paladin/holy	25	25	0	mh	7.455	dps:1.05:dps:7.1:7.455
-R	paladin/holy	25	1315	0	gear	27.0	sta:10:sta:1.2:12,spi:15:spi:1:15
-R	paladin/holy	25	1808	0	gear	3.256	armor:74:armor:0.044:3.256
+R	paladin/holy	25	1315	0	gear	28.5	sta:10:sta:1.2:12,spi:15:spi:1.1:16.5
+R	paladin/holy	25	1808	0	gear	3.182	armor:74:armor:0.043:3.182
 R	paladin/holy	25	1990	0	mh	175.441	dps:24.71:dps:7.1:175.441
-R	paladin/holy	25	1990	12718	mh	194.881	int:9:int:0.96:8.64,sta:9:sta:1.2:10.8,dps:24.71:dps:7.1:175.441
-R	paladin/holy	25	1990	12905	mh	194.25799999999998	int:11:int:0.96:10.56,sta:7:sta:1.2:8.4,sp:28:sp:1.6:44.8,dps:18.38:dps:7.1:130.498
-R	paladin/holy	25	2614	0	gear	1.276	armor:29:armor:0.044:1.276
-R	paladin/holy	25	3158	0	gear	1.144	armor:26:armor:0.044:1.144
+R	paladin/holy	25	1990	12718	mh	194.251	int:9:int:0.89:8.01,sta:9:sta:1.2:10.8,dps:24.71:dps:7.1:175.441
+R	paladin/holy	25	1990	12905	mh	193.488	int:11:int:0.89:9.79,sta:7:sta:1.2:8.4,sp:28:sp:1.6:44.8,dps:18.38:dps:7.1:130.498
+R	paladin/holy	25	2614	0	gear	1.2469999999999999	armor:29:armor:0.043:1.247
+R	paladin/holy	25	3158	0	gear	1.1179999999999999	armor:26:armor:0.043:1.118
 R	paladin/holy	25	3570	0	mh	59.651999999999994	str:2:str:1:2,dps:8.12:dps:7.1:57.652
-R	paladin/holy	25	4068	0	oh	53.172	sta:9:sta:1.2:10.8,armor:963:armor:0.044:42.372
+R	paladin/holy	25	4068	0	oh	52.208999999999996	sta:9:sta:1.2:10.8,armor:963:armor:0.043:41.409
 R	paladin/holy	25	4570	0	mh	71.0	dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12718	mh	77.48	int:3:int:0.96:2.88,sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12719	mh	77.6	spi:3:spi:1:3,sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12720	mh	76.88	int:3:int:0.96:2.88,spi:3:spi:1:3,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12718	mh	77.27	int:3:int:0.89:2.67,sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12719	mh	77.9	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12720	mh	76.97	int:3:int:0.89:2.67,spi:3:spi:1.1:3.3,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12721	mh	76.43	agi:3:agi:0.61:1.83,sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12722	mh	77.6	sta:3:sta:1.2:3.6,str:3:str:1:3,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12723	mh	76.88	int:3:int:0.96:2.88,str:3:str:1:3,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12724	mh	75.71	agi:3:agi:0.61:1.83,int:3:int:0.96:2.88,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12725	mh	77.0	spi:3:spi:1:3,str:3:str:1:3,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12726	mh	75.83	agi:3:agi:0.61:1.83,spi:3:spi:1:3,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12723	mh	76.67	int:3:int:0.89:2.67,str:3:str:1:3,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12724	mh	75.5	agi:3:agi:0.61:1.83,int:3:int:0.89:2.67,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12725	mh	77.3	spi:3:spi:1.1:3.3,str:3:str:1:3,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12726	mh	76.13	agi:3:agi:0.61:1.83,spi:3:spi:1.1:3.3,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12727	mh	75.83	agi:3:agi:0.61:1.83,str:3:str:1:3,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12728	mh	73.44	agi:4:agi:0.61:2.44,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12729	mh	74.84	int:4:int:0.96:3.84,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12730	mh	75.0	spi:4:spi:1:4,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12729	mh	74.56	int:4:int:0.89:3.56,dps:10:dps:7.1:71
+R	paladin/holy	25	4570	12730	mh	75.4	spi:4:spi:1.1:4.4,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12731	mh	75.8	sta:4:sta:1.2:4.8,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12732	mh	75.0	str:4:str:1:4,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12733	mh	75.0	ap:8:ap:0.5:4,dps:10:dps:7.1:71
@@ -14288,186 +14288,186 @@ R	paladin/holy	25	4570	12742	mh	74.6	sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12743	mh	74.6	sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12744	mh	74.6	sta:3:sta:1.2:3.6,dps:10:dps:7.1:71
 R	paladin/holy	25	4570	12759	mh	79.4	spHoly:6:spHoly:1.4:8.4,dps:10:dps:7.1:71
-R	paladin/holy	25	4570	12918	mh	70.458	sp:8:sp:1.6:12.8,int:4:int:0.96:3.84,dps:7.58:dps:7.1:53.818
-R	paladin/holy	25	4570	12919	mh	67.658	spDmg:5:spDmg:1.4:7,heal:15:heal:0.2:3,int:4:int:0.96:3.84,dps:7.58:dps:7.1:53.818
+R	paladin/holy	25	4570	12918	mh	70.178	sp:8:sp:1.6:12.8,int:4:int:0.89:3.56,dps:7.58:dps:7.1:53.818
+R	paladin/holy	25	4570	12919	mh	67.378	spDmg:5:spDmg:1.4:7,heal:15:heal:0.2:3,int:4:int:0.89:3.56,dps:7.58:dps:7.1:53.818
 R	paladin/holy	25	5079	0	gear	0.0	
-R	paladin/holy	25	6063	0	gear	2.42	armor:55:armor:0.044:2.42
-R	paladin/holy	25	6540	0	gear	1.232	armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12718	gear	7.712	int:3:int:0.96:2.88,sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12719	gear	7.832	spi:3:spi:1:3,sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12720	gear	7.112	int:3:int:0.96:2.88,spi:3:spi:1:3,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12729	gear	6.032	int:5:int:0.96:4.8,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12730	gear	6.232	spi:5:spi:1:5,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12731	gear	7.232	sta:5:sta:1.2:6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12734	gear	10.832	sp:6:sp:1.6:9.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12735	gear	9.032	heal:11:heal:0.2:2.2,spDmg:4:spDmg:1.4:5.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12740	gear	4.832	sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12741	gear	4.832	sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12742	gear	4.832	sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12743	gear	4.832	sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12744	gear	4.832	sta:3:sta:1.2:3.6,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12745	gear	10.672	int:4:int:0.96:3.84,sta:2:sta:1.2:2.4,sp:2:sp:1.6:3.2,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12756	gear	1.232	armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12757	gear	1.232	armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12758	gear	1.232	armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12759	gear	11.031999999999998	spHoly:7:spHoly:1.4:9.8,armor:28:armor:0.044:1.232
-R	paladin/holy	25	6540	12761	gear	1.232	armor:28:armor:0.044:1.232
-R	paladin/holy	25	6557	0	gear	2.1559999999999997	armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12718	gear	6.476	int:2:int:0.96:1.92,sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12719	gear	6.556	spi:2:spi:1:2,sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12720	gear	6.076	int:2:int:0.96:1.92,spi:2:spi:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12721	gear	5.776	agi:2:agi:0.61:1.22,sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12722	gear	6.556	sta:2:sta:1.2:2.4,str:2:str:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12723	gear	6.076	int:2:int:0.96:1.92,str:2:str:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12724	gear	5.295999999999999	agi:2:agi:0.61:1.22,int:2:int:0.96:1.92,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12725	gear	6.156	spi:2:spi:1:2,str:2:str:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12726	gear	5.3759999999999994	agi:2:agi:0.61:1.22,spi:2:spi:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12727	gear	5.3759999999999994	agi:2:agi:0.61:1.22,str:2:str:1:2,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12728	gear	3.9859999999999998	agi:3:agi:0.61:1.83,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12729	gear	5.036	int:3:int:0.96:2.88,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12730	gear	5.156	spi:3:spi:1:3,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12731	gear	5.755999999999999	sta:3:sta:1.2:3.6,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12732	gear	5.156	str:3:str:1:3,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12733	gear	5.156	ap:6:ap:0.5:3,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12734	gear	8.556000000000001	sp:4:sp:1.6:6.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12735	gear	6.356	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12736	gear	2.1559999999999997	armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12740	gear	4.555999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12741	gear	4.555999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12742	gear	4.555999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12743	gear	4.555999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12744	gear	4.555999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12756	gear	2.1559999999999997	armor:49:armor:0.044:2.156
-R	paladin/holy	25	6557	12760	gear	2.1559999999999997	armor:49:armor:0.044:2.156
-R	paladin/holy	25	7047	0	gear	6.144	spi:5:spi:1:5,armor:26:armor:0.044:1.144
-R	paladin/holy	25	7538	0	gear	11.572	armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12718	gear	39.652	int:13:int:0.96:12.48,sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12719	gear	40.172	spi:13:spi:1:13,sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12720	gear	37.052	int:13:int:0.96:12.48,spi:13:spi:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12721	gear	35.102000000000004	agi:13:agi:0.61:7.93,sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12722	gear	40.172	sta:13:sta:1.2:15.6,str:13:str:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12723	gear	37.052	int:13:int:0.96:12.48,str:13:str:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12724	gear	31.982	agi:13:agi:0.61:7.93,int:13:int:0.96:12.48,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12725	gear	37.572	spi:13:spi:1:13,str:13:str:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12726	gear	32.501999999999995	agi:13:agi:0.61:7.93,spi:13:spi:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12727	gear	32.501999999999995	agi:13:agi:0.61:7.93,str:13:str:1:13,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12728	gear	23.772	agi:20:agi:0.61:12.2,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12729	gear	30.772	int:20:int:0.96:19.2,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12730	gear	31.572	spi:20:spi:1:20,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12731	gear	35.572	sta:20:sta:1.2:24,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12732	gear	31.572	str:20:str:1:20,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12733	gear	31.572	ap:40:ap:0.5:20,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12734	gear	48.372	sp:23:sp:1.6:36.8,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12735	gear	41.372	heal:44:heal:0.2:8.8,spDmg:15:spDmg:1.4:21,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12740	gear	27.171999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12741	gear	27.171999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12742	gear	27.171999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12743	gear	27.171999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12744	gear	27.171999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12745	gear	46.772000000000006	int:15:int:0.96:14.4,sta:8:sta:1.2:9.6,sp:7:sp:1.6:11.2,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12746	gear	45.172	int:15:int:0.96:14.4,spi:8:spi:1:8,sp:7:sp:1.6:11.2,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12747	gear	48.772000000000006	spi:8:spi:1:8,sta:15:sta:1.2:18,sp:7:sp:1.6:11.2,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12748	gear	47.05200000000001	int:8:int:0.96:7.68,sta:15:sta:1.2:18,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12749	gear	43.772000000000006	int:15:int:0.96:14.4,spi:8:spi:1:8,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12750	gear	47.372	spi:8:spi:1:8,sta:15:sta:1.2:18,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12751	gear	41.232	agi:6:agi:0.61:3.66,ap:16:ap:0.5:8,sta:15:sta:1.2:18,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12752	gear	40.452	agi:8:agi:0.61:4.88,sta:15:sta:1.2:18,str:6:str:1:6,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12755	gear	48.772000000000006	sp:7:sp:1.6:11.2,sta:15:sta:1.2:18,str:8:str:1:8,armor:263:armor:0.044:11.572
-R	paladin/holy	25	7538	12760	gear	11.572	armor:263:armor:0.044:11.572
-R	paladin/holy	25	7922	0	gear	40.04	str:12:str:1:12,sta:12:sta:1.2:14.4,armor:310:armor:0.044:13.64
-R	paladin/holy	25	8192	0	gear	16.494	agi:11:agi:0.61:6.71,sta:5:sta:1.2:6,armor:86:armor:0.044:3.784
-R	paladin/holy	25	9458	0	oh	37.144	spi:3:spi:1:3,armor:776:armor:0.044:34.144
-R	paladin/holy	25	9834	0	gear	3.2119999999999997	armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12718	gear	16.171999999999997	int:6:int:0.96:5.76,sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12719	gear	16.412	spi:6:spi:1:6,sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12720	gear	14.972	int:6:int:0.96:5.76,spi:6:spi:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12721	gear	14.072	agi:6:agi:0.61:3.66,sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12722	gear	16.412	sta:6:sta:1.2:7.2,str:6:str:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12723	gear	14.972	int:6:int:0.96:5.76,str:6:str:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12724	gear	12.632	agi:6:agi:0.61:3.66,int:6:int:0.96:5.76,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12725	gear	15.212	spi:6:spi:1:6,str:6:str:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12726	gear	12.872	agi:6:agi:0.61:3.66,spi:6:spi:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12727	gear	12.872	agi:6:agi:0.61:3.66,str:6:str:1:6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12728	gear	8.702	agi:9:agi:0.61:5.49,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12729	gear	11.852	int:9:int:0.96:8.64,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12730	gear	12.212	spi:9:spi:1:9,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12731	gear	14.011999999999999	sta:9:sta:1.2:10.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12732	gear	12.212	str:9:str:1:9,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12733	gear	12.212	ap:18:ap:0.5:9,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12734	gear	20.812	sp:11:sp:1.6:17.6,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12735	gear	17.012	heal:20:heal:0.2:4,spDmg:7:spDmg:1.4:9.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12736	gear	3.2119999999999997	armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12740	gear	10.411999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12741	gear	10.411999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12742	gear	10.411999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12743	gear	10.411999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12744	gear	10.411999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12745	gear	19.532	int:7:int:0.96:6.72,sta:4:sta:1.2:4.8,sp:3:sp:1.6:4.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12746	gear	18.732	int:7:int:0.96:6.72,spi:4:spi:1:4,sp:3:sp:1.6:4.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12747	gear	20.412000000000003	spi:4:spi:1:4,sta:7:sta:1.2:8.4,sp:3:sp:1.6:4.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12748	gear	19.452	int:4:int:0.96:3.84,sta:7:sta:1.2:8.4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12749	gear	17.932	int:7:int:0.96:6.72,spi:4:spi:1:4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12750	gear	19.612000000000002	spi:4:spi:1:4,sta:7:sta:1.2:8.4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12751	gear	16.942	agi:3:agi:0.61:1.83,ap:7:ap:0.5:3.5,sta:7:sta:1.2:8.4,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12752	gear	17.052	agi:4:agi:0.61:2.44,sta:7:sta:1.2:8.4,str:3:str:1:3,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12753	gear	15.612	sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12755	gear	20.412000000000003	sp:3:sp:1.6:4.8,sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12756	gear	3.2119999999999997	armor:73:armor:0.044:3.212
-R	paladin/holy	25	9834	12760	gear	3.2119999999999997	armor:73:armor:0.044:3.212
-R	paladin/holy	25	10087	0	gear	12.232	armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12718	gear	31.671999999999997	int:9:int:0.96:8.64,sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12719	gear	32.032	spi:9:spi:1:9,sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12720	gear	29.872	int:9:int:0.96:8.64,spi:9:spi:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12721	gear	28.522	agi:9:agi:0.61:5.49,sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12722	gear	32.032	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12723	gear	29.872	int:9:int:0.96:8.64,str:9:str:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12724	gear	26.362000000000002	agi:9:agi:0.61:5.49,int:9:int:0.96:8.64,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12725	gear	30.232	spi:9:spi:1:9,str:9:str:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12726	gear	26.722	agi:9:agi:0.61:5.49,spi:9:spi:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12727	gear	26.722	agi:9:agi:0.61:5.49,str:9:str:1:9,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12728	gear	20.772	agi:14:agi:0.61:8.54,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12729	gear	25.671999999999997	int:14:int:0.96:13.44,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12730	gear	26.232	spi:14:spi:1:14,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12731	gear	29.032	sta:14:sta:1.2:16.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12732	gear	26.232	str:14:str:1:14,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12733	gear	26.232	ap:28:ap:0.5:14,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12734	gear	37.832	sp:16:sp:1.6:25.6,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12735	gear	32.432	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12736	gear	12.232	armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12740	gear	23.031999999999996	sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12741	gear	23.031999999999996	sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12742	gear	23.031999999999996	sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12743	gear	23.031999999999996	sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12744	gear	23.031999999999996	sta:9:sta:1.2:10.8,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12748	gear	36.19199999999999	int:6:int:0.96:5.76,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12749	gear	34.032	int:10:int:0.96:9.6,spi:6:spi:1:6,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12750	gear	36.432	spi:6:spi:1:6,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12752	gear	31.892	agi:6:agi:0.61:3.66,sta:10:sta:1.2:12,str:4:str:1:4,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12753	gear	30.232	sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12754	gear	32.232	sp:5:sp:1.6:8,sta:10:sta:1.2:12,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12755	gear	38.232	sp:5:sp:1.6:8,sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10087	12759	gear	40.232	spHoly:20:spHoly:1.4:28,armor:278:armor:0.044:12.232
-R	paladin/holy	25	10368	0	gear	71.672	str:15:str:1:15,sta:14:sta:1.2:16.8,spi:14:spi:1:14,armor:588:armor:0.044:25.872
-R	paladin/holy	25	11187	0	gear	0.176	armor:4:armor:0.044:0.176
+R	paladin/holy	25	6063	0	gear	2.3649999999999998	armor:55:armor:0.043:2.365
+R	paladin/holy	25	6540	0	gear	1.204	armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12718	gear	7.473999999999999	int:3:int:0.89:2.67,sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12719	gear	8.104000000000001	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12720	gear	7.174	int:3:int:0.89:2.67,spi:3:spi:1.1:3.3,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12729	gear	5.654	int:5:int:0.89:4.45,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12730	gear	6.704	spi:5:spi:1.1:5.5,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12731	gear	7.204	sta:5:sta:1.2:6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12734	gear	10.804000000000002	sp:6:sp:1.6:9.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12735	gear	9.004	heal:11:heal:0.2:2.2,spDmg:4:spDmg:1.4:5.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12740	gear	4.803999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12741	gear	4.803999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12742	gear	4.803999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12743	gear	4.803999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12744	gear	4.803999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12745	gear	10.364	int:4:int:0.89:3.56,sta:2:sta:1.2:2.4,sp:2:sp:1.6:3.2,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12756	gear	1.204	armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12757	gear	1.204	armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12758	gear	1.204	armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12759	gear	11.004	spHoly:7:spHoly:1.4:9.8,armor:28:armor:0.043:1.204
+R	paladin/holy	25	6540	12761	gear	1.204	armor:28:armor:0.043:1.204
+R	paladin/holy	25	6557	0	gear	2.1069999999999998	armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12718	gear	6.286999999999999	int:2:int:0.89:1.78,sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12719	gear	6.706999999999999	spi:2:spi:1.1:2.2,sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12720	gear	6.087	int:2:int:0.89:1.78,spi:2:spi:1.1:2.2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12721	gear	5.727	agi:2:agi:0.61:1.22,sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12722	gear	6.507	sta:2:sta:1.2:2.4,str:2:str:1:2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12723	gear	5.8870000000000005	int:2:int:0.89:1.78,str:2:str:1:2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12724	gear	5.106999999999999	agi:2:agi:0.61:1.22,int:2:int:0.89:1.78,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12725	gear	6.307	spi:2:spi:1.1:2.2,str:2:str:1:2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12726	gear	5.526999999999999	agi:2:agi:0.61:1.22,spi:2:spi:1.1:2.2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12727	gear	5.327	agi:2:agi:0.61:1.22,str:2:str:1:2,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12728	gear	3.937	agi:3:agi:0.61:1.83,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12729	gear	4.776999999999999	int:3:int:0.89:2.67,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12730	gear	5.407	spi:3:spi:1.1:3.3,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12731	gear	5.706999999999999	sta:3:sta:1.2:3.6,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12732	gear	5.106999999999999	str:3:str:1:3,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12733	gear	5.106999999999999	ap:6:ap:0.5:3,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12734	gear	8.507	sp:4:sp:1.6:6.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12735	gear	6.307	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12736	gear	2.1069999999999998	armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12740	gear	4.507	sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12741	gear	4.507	sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12742	gear	4.507	sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12743	gear	4.507	sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12744	gear	4.507	sta:2:sta:1.2:2.4,armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12756	gear	2.1069999999999998	armor:49:armor:0.043:2.107
+R	paladin/holy	25	6557	12760	gear	2.1069999999999998	armor:49:armor:0.043:2.107
+R	paladin/holy	25	7047	0	gear	6.618	spi:5:spi:1.1:5.5,armor:26:armor:0.043:1.118
+R	paladin/holy	25	7538	0	gear	11.309	armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12718	gear	38.479	int:13:int:0.89:11.57,sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12719	gear	41.208999999999996	spi:13:spi:1.1:14.3,sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12720	gear	37.179	int:13:int:0.89:11.57,spi:13:spi:1.1:14.3,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12721	gear	34.839	agi:13:agi:0.61:7.93,sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12722	gear	39.909	sta:13:sta:1.2:15.6,str:13:str:1:13,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12723	gear	35.879	int:13:int:0.89:11.57,str:13:str:1:13,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12724	gear	30.808999999999997	agi:13:agi:0.61:7.93,int:13:int:0.89:11.57,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12725	gear	38.609	spi:13:spi:1.1:14.3,str:13:str:1:13,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12726	gear	33.539	agi:13:agi:0.61:7.93,spi:13:spi:1.1:14.3,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12727	gear	32.239	agi:13:agi:0.61:7.93,str:13:str:1:13,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12728	gear	23.509	agi:20:agi:0.61:12.2,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12729	gear	29.109	int:20:int:0.89:17.8,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12730	gear	33.309	spi:20:spi:1.1:22,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12731	gear	35.309	sta:20:sta:1.2:24,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12732	gear	31.308999999999997	str:20:str:1:20,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12733	gear	31.308999999999997	ap:40:ap:0.5:20,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12734	gear	48.109	sp:23:sp:1.6:36.8,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12735	gear	41.109	heal:44:heal:0.2:8.8,spDmg:15:spDmg:1.4:21,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12740	gear	26.909	sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12741	gear	26.909	sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12742	gear	26.909	sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12743	gear	26.909	sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12744	gear	26.909	sta:13:sta:1.2:15.6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12745	gear	45.458999999999996	int:15:int:0.89:13.35,sta:8:sta:1.2:9.6,sp:7:sp:1.6:11.2,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12746	gear	44.659	int:15:int:0.89:13.35,spi:8:spi:1.1:8.8,sp:7:sp:1.6:11.2,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12747	gear	49.309	spi:8:spi:1.1:8.8,sta:15:sta:1.2:18,sp:7:sp:1.6:11.2,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12748	gear	46.229	int:8:int:0.89:7.12,sta:15:sta:1.2:18,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12749	gear	43.259	int:15:int:0.89:13.35,spi:8:spi:1.1:8.8,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12750	gear	47.909	spi:8:spi:1.1:8.8,sta:15:sta:1.2:18,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12751	gear	40.969	agi:6:agi:0.61:3.66,ap:16:ap:0.5:8,sta:15:sta:1.2:18,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12752	gear	40.189	agi:8:agi:0.61:4.88,sta:15:sta:1.2:18,str:6:str:1:6,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12755	gear	48.509	sp:7:sp:1.6:11.2,sta:15:sta:1.2:18,str:8:str:1:8,armor:263:armor:0.043:11.309
+R	paladin/holy	25	7538	12760	gear	11.309	armor:263:armor:0.043:11.309
+R	paladin/holy	25	7922	0	gear	39.73	str:12:str:1:12,sta:12:sta:1.2:14.4,armor:310:armor:0.043:13.33
+R	paladin/holy	25	8192	0	gear	16.408	agi:11:agi:0.61:6.71,sta:5:sta:1.2:6,armor:86:armor:0.043:3.698
+R	paladin/holy	25	9458	0	oh	36.66799999999999	spi:3:spi:1.1:3.3,armor:776:armor:0.043:33.368
+R	paladin/holy	25	9834	0	gear	3.139	armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12718	gear	15.678999999999998	int:6:int:0.89:5.34,sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12719	gear	16.939	spi:6:spi:1.1:6.6,sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12720	gear	15.079	int:6:int:0.89:5.34,spi:6:spi:1.1:6.6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12721	gear	13.998999999999999	agi:6:agi:0.61:3.66,sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12722	gear	16.339	sta:6:sta:1.2:7.2,str:6:str:1:6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12723	gear	14.479	int:6:int:0.89:5.34,str:6:str:1:6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12724	gear	12.139	agi:6:agi:0.61:3.66,int:6:int:0.89:5.34,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12725	gear	15.739	spi:6:spi:1.1:6.6,str:6:str:1:6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12726	gear	13.399000000000001	agi:6:agi:0.61:3.66,spi:6:spi:1.1:6.6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12727	gear	12.799	agi:6:agi:0.61:3.66,str:6:str:1:6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12728	gear	8.629	agi:9:agi:0.61:5.49,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12729	gear	11.149	int:9:int:0.89:8.01,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12730	gear	13.039	spi:9:spi:1.1:9.9,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12731	gear	13.938999999999998	sta:9:sta:1.2:10.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12732	gear	12.139	str:9:str:1:9,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12733	gear	12.139	ap:18:ap:0.5:9,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12734	gear	20.739	sp:11:sp:1.6:17.6,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12735	gear	16.939	heal:20:heal:0.2:4,spDmg:7:spDmg:1.4:9.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12736	gear	3.139	armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12740	gear	10.338999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12741	gear	10.338999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12742	gear	10.338999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12743	gear	10.338999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12744	gear	10.338999999999999	sta:6:sta:1.2:7.2,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12745	gear	18.969	int:7:int:0.89:6.23,sta:4:sta:1.2:4.8,sp:3:sp:1.6:4.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12746	gear	18.569000000000003	int:7:int:0.89:6.23,spi:4:spi:1.1:4.4,sp:3:sp:1.6:4.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12747	gear	20.739	spi:4:spi:1.1:4.4,sta:7:sta:1.2:8.4,sp:3:sp:1.6:4.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12748	gear	19.099	int:4:int:0.89:3.56,sta:7:sta:1.2:8.4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12749	gear	17.769000000000002	int:7:int:0.89:6.23,spi:4:spi:1.1:4.4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12750	gear	19.939	spi:4:spi:1.1:4.4,sta:7:sta:1.2:8.4,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12751	gear	16.869	agi:3:agi:0.61:1.83,ap:7:ap:0.5:3.5,sta:7:sta:1.2:8.4,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12752	gear	16.979	agi:4:agi:0.61:2.44,sta:7:sta:1.2:8.4,str:3:str:1:3,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12753	gear	15.539	sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12755	gear	20.339000000000002	sp:3:sp:1.6:4.8,sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12756	gear	3.139	armor:73:armor:0.043:3.139
+R	paladin/holy	25	9834	12760	gear	3.139	armor:73:armor:0.043:3.139
+R	paladin/holy	25	10087	0	gear	11.953999999999999	armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12718	gear	30.763999999999996	int:9:int:0.89:8.01,sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12719	gear	32.653999999999996	spi:9:spi:1.1:9.9,sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12720	gear	29.863999999999997	int:9:int:0.89:8.01,spi:9:spi:1.1:9.9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12721	gear	28.244	agi:9:agi:0.61:5.49,sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12722	gear	31.753999999999998	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12723	gear	28.964	int:9:int:0.89:8.01,str:9:str:1:9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12724	gear	25.454	agi:9:agi:0.61:5.49,int:9:int:0.89:8.01,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12725	gear	30.854	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12726	gear	27.344	agi:9:agi:0.61:5.49,spi:9:spi:1.1:9.9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12727	gear	26.444	agi:9:agi:0.61:5.49,str:9:str:1:9,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12728	gear	20.494	agi:14:agi:0.61:8.54,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12729	gear	24.414	int:14:int:0.89:12.46,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12730	gear	27.354	spi:14:spi:1.1:15.4,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12731	gear	28.753999999999998	sta:14:sta:1.2:16.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12732	gear	25.954	str:14:str:1:14,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12733	gear	25.954	ap:28:ap:0.5:14,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12734	gear	37.554	sp:16:sp:1.6:25.6,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12735	gear	32.153999999999996	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12736	gear	11.953999999999999	armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12740	gear	22.753999999999998	sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12741	gear	22.753999999999998	sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12742	gear	22.753999999999998	sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12743	gear	22.753999999999998	sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12744	gear	22.753999999999998	sta:9:sta:1.2:10.8,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12748	gear	35.494	int:6:int:0.89:5.34,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12749	gear	33.653999999999996	int:10:int:0.89:8.9,spi:6:spi:1.1:6.6,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12750	gear	36.754	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12752	gear	31.613999999999997	agi:6:agi:0.61:3.66,sta:10:sta:1.2:12,str:4:str:1:4,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12753	gear	29.954	sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12754	gear	31.954	sp:5:sp:1.6:8,sta:10:sta:1.2:12,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12755	gear	37.954	sp:5:sp:1.6:8,sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10087	12759	gear	39.954	spHoly:20:spHoly:1.4:28,armor:278:armor:0.043:11.954
+R	paladin/holy	25	10368	0	gear	72.48400000000001	str:15:str:1:15,sta:14:sta:1.2:16.8,spi:14:spi:1.1:15.4,armor:588:armor:0.043:25.284
+R	paladin/holy	25	11187	0	gear	0.172	armor:4:armor:0.043:0.172
 R	paladin/holy	25	11994	0	gear	0.0	
-R	paladin/holy	25	11994	12718	gear	6.4799999999999995	int:3:int:0.96:2.88,sta:3:sta:1.2:3.6
-R	paladin/holy	25	11994	12719	gear	6.6	spi:3:spi:1:3,sta:3:sta:1.2:3.6
-R	paladin/holy	25	11994	12720	gear	5.88	int:3:int:0.96:2.88,spi:3:spi:1:3
+R	paladin/holy	25	11994	12718	gear	6.27	int:3:int:0.89:2.67,sta:3:sta:1.2:3.6
+R	paladin/holy	25	11994	12719	gear	6.9	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6
+R	paladin/holy	25	11994	12720	gear	5.970000000000001	int:3:int:0.89:2.67,spi:3:spi:1.1:3.3
 R	paladin/holy	25	11994	12721	gear	5.43	agi:3:agi:0.61:1.83,sta:3:sta:1.2:3.6
 R	paladin/holy	25	11994	12722	gear	6.6	sta:3:sta:1.2:3.6,str:3:str:1:3
-R	paladin/holy	25	11994	12723	gear	5.88	int:3:int:0.96:2.88,str:3:str:1:3
-R	paladin/holy	25	11994	12724	gear	4.71	agi:3:agi:0.61:1.83,int:3:int:0.96:2.88
-R	paladin/holy	25	11994	12725	gear	6.0	spi:3:spi:1:3,str:3:str:1:3
-R	paladin/holy	25	11994	12726	gear	4.83	agi:3:agi:0.61:1.83,spi:3:spi:1:3
+R	paladin/holy	25	11994	12723	gear	5.67	int:3:int:0.89:2.67,str:3:str:1:3
+R	paladin/holy	25	11994	12724	gear	4.5	agi:3:agi:0.61:1.83,int:3:int:0.89:2.67
+R	paladin/holy	25	11994	12725	gear	6.300000000000001	spi:3:spi:1.1:3.3,str:3:str:1:3
+R	paladin/holy	25	11994	12726	gear	5.130000000000001	agi:3:agi:0.61:1.83,spi:3:spi:1.1:3.3
 R	paladin/holy	25	11994	12727	gear	4.83	agi:3:agi:0.61:1.83,str:3:str:1:3
 R	paladin/holy	25	11994	12728	gear	3.05	agi:5:agi:0.61:3.05
-R	paladin/holy	25	11994	12729	gear	4.8	int:5:int:0.96:4.8
-R	paladin/holy	25	11994	12730	gear	5.0	spi:5:spi:1:5
+R	paladin/holy	25	11994	12729	gear	4.45	int:5:int:0.89:4.45
+R	paladin/holy	25	11994	12730	gear	5.5	spi:5:spi:1.1:5.5
 R	paladin/holy	25	11994	12731	gear	6.0	sta:5:sta:1.2:6
 R	paladin/holy	25	11994	12732	gear	5.0	str:5:str:1:5
 R	paladin/holy	25	11994	12733	gear	5.0	ap:10:ap:0.5:5
 R	paladin/holy	25	11994	12737	gear	0.0	
-R	paladin/holy	25	11994	12738	gear	1.76	mp5:2:mp5:0.88:1.76
+R	paladin/holy	25	11994	12738	gear	1.74	mp5:2:mp5:0.87:1.74
 R	paladin/holy	25	11994	12739	gear	1.22	agi:2:agi:0.61:1.22
 R	paladin/holy	25	11994	12740	gear	3.5999999999999996	sta:3:sta:1.2:3.6
 R	paladin/holy	25	11994	12741	gear	3.5999999999999996	sta:3:sta:1.2:3.6
@@ -14476,77 +14476,77 @@ R	paladin/holy	25	11994	12743	gear	3.5999999999999996	sta:3:sta:1.2:3.6
 R	paladin/holy	25	11994	12744	gear	3.5999999999999996	sta:3:sta:1.2:3.6
 R	paladin/holy	25	12790	0	mh	382.12199999999996	dps:53.82:dps:7.1:382.122
 R	paladin/holy	25	13183	0	mh	280.23699999999997	dps:39.47:dps:7.1:280.237
-R	paladin/holy	25	14122	0	gear	0.616	armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12718	gear	4.936	int:2:int:0.96:1.92,sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12719	gear	5.016	spi:2:spi:1:2,sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12720	gear	4.536	int:2:int:0.96:1.92,spi:2:spi:1:2,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12729	gear	3.496	int:3:int:0.96:2.88,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12730	gear	3.616	spi:3:spi:1:3,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12731	gear	4.215999999999999	sta:3:sta:1.2:3.6,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12734	gear	7.016	sp:4:sp:1.6:6.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12735	gear	4.816	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12740	gear	3.016	sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12741	gear	3.016	sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12742	gear	3.016	sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12743	gear	3.016	sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12744	gear	3.016	sta:2:sta:1.2:2.4,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12745	gear	5.336	int:2:int:0.96:1.92,sta:1:sta:1.2:1.2,sp:1:sp:1.6:1.6,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12756	gear	0.616	armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12757	gear	0.616	armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12758	gear	0.616	armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12759	gear	6.215999999999999	spHoly:4:spHoly:1.4:5.6,armor:14:armor:0.044:0.616
-R	paladin/holy	25	14122	12761	gear	0.616	armor:14:armor:0.044:0.616
-R	paladin/holy	25	14340	0	gear	26.672	sta:19:sta:1.2:22.8,armor:88:armor:0.044:3.872
-R	paladin/holy	25	14673	0	gear	15.986	str:3:str:1:3,agi:9:agi:0.61:5.49,sta:5:sta:1.2:6,armor:34:armor:0.044:1.496
-R	paladin/holy	25	14964	0	oh	75.67999999999999	armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12718	oh	95.11999999999999	int:9:int:0.96:8.64,sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12719	oh	95.47999999999999	spi:9:spi:1:9,sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12720	oh	93.32	int:9:int:0.96:8.64,spi:9:spi:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12721	oh	91.97	agi:9:agi:0.61:5.49,sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12722	oh	95.47999999999999	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12723	oh	93.32	int:9:int:0.96:8.64,str:9:str:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12724	oh	89.80999999999999	agi:9:agi:0.61:5.49,int:9:int:0.96:8.64,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12725	oh	93.67999999999999	spi:9:spi:1:9,str:9:str:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12726	oh	90.16999999999999	agi:9:agi:0.61:5.49,spi:9:spi:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12727	oh	90.16999999999999	agi:9:agi:0.61:5.49,str:9:str:1:9,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12728	oh	84.22	agi:14:agi:0.61:8.54,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12729	oh	89.11999999999999	int:14:int:0.96:13.44,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12730	oh	89.67999999999999	spi:14:spi:1:14,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12731	oh	92.47999999999999	sta:14:sta:1.2:16.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12732	oh	89.67999999999999	str:14:str:1:14,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12733	oh	89.67999999999999	ap:28:ap:0.5:14,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12734	oh	101.28	sp:16:sp:1.6:25.6,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12735	oh	95.88	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12736	oh	75.67999999999999	armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12740	oh	86.47999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12741	oh	86.47999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12742	oh	86.47999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12743	oh	86.47999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12744	oh	86.47999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12745	oh	100.47999999999999	int:10:int:0.96:9.6,sta:6:sta:1.2:7.2,sp:5:sp:1.6:8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12746	oh	99.28	int:10:int:0.96:9.6,spi:6:spi:1:6,sp:5:sp:1.6:8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12747	oh	101.67999999999999	spi:6:spi:1:6,sta:10:sta:1.2:12,sp:5:sp:1.6:8,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12748	oh	99.63999999999999	int:6:int:0.96:5.76,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12749	oh	97.47999999999999	int:10:int:0.96:9.6,spi:6:spi:1:6,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12750	oh	99.88	spi:6:spi:1:6,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12753	oh	93.67999999999999	sta:10:sta:1.2:12,str:6:str:1:6,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12754	oh	95.67999999999999	sp:5:sp:1.6:8,sta:10:sta:1.2:12,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12759	oh	103.67999999999999	spHoly:20:spHoly:1.4:28,armor:1720:armor:0.044:75.68
-R	paladin/holy	25	14964	12760	oh	75.67999999999999	armor:1720:armor:0.044:75.68
+R	paladin/holy	25	14122	0	gear	0.602	armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12718	gear	4.782	int:2:int:0.89:1.78,sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12719	gear	5.202	spi:2:spi:1.1:2.2,sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12720	gear	4.582000000000001	int:2:int:0.89:1.78,spi:2:spi:1.1:2.2,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12729	gear	3.272	int:3:int:0.89:2.67,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12730	gear	3.902	spi:3:spi:1.1:3.3,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12731	gear	4.202	sta:3:sta:1.2:3.6,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12734	gear	7.002000000000001	sp:4:sp:1.6:6.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12735	gear	4.8020000000000005	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12740	gear	3.002	sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12741	gear	3.002	sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12742	gear	3.002	sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12743	gear	3.002	sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12744	gear	3.002	sta:2:sta:1.2:2.4,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12745	gear	5.182	int:2:int:0.89:1.78,sta:1:sta:1.2:1.2,sp:1:sp:1.6:1.6,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12756	gear	0.602	armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12757	gear	0.602	armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12758	gear	0.602	armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12759	gear	6.202	spHoly:4:spHoly:1.4:5.6,armor:14:armor:0.043:0.602
+R	paladin/holy	25	14122	12761	gear	0.602	armor:14:armor:0.043:0.602
+R	paladin/holy	25	14340	0	gear	26.584	sta:19:sta:1.2:22.8,armor:88:armor:0.043:3.784
+R	paladin/holy	25	14673	0	gear	15.952	str:3:str:1:3,agi:9:agi:0.61:5.49,sta:5:sta:1.2:6,armor:34:armor:0.043:1.462
+R	paladin/holy	25	14964	0	oh	73.96	armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12718	oh	92.77	int:9:int:0.89:8.01,sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12719	oh	94.66	spi:9:spi:1.1:9.9,sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12720	oh	91.86999999999999	int:9:int:0.89:8.01,spi:9:spi:1.1:9.9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12721	oh	90.25	agi:9:agi:0.61:5.49,sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12722	oh	93.75999999999999	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12723	oh	90.97	int:9:int:0.89:8.01,str:9:str:1:9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12724	oh	87.46	agi:9:agi:0.61:5.49,int:9:int:0.89:8.01,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12725	oh	92.85999999999999	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12726	oh	89.35	agi:9:agi:0.61:5.49,spi:9:spi:1.1:9.9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12727	oh	88.44999999999999	agi:9:agi:0.61:5.49,str:9:str:1:9,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12728	oh	82.5	agi:14:agi:0.61:8.54,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12729	oh	86.41999999999999	int:14:int:0.89:12.46,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12730	oh	89.36	spi:14:spi:1.1:15.4,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12731	oh	90.75999999999999	sta:14:sta:1.2:16.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12732	oh	87.96	str:14:str:1:14,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12733	oh	87.96	ap:28:ap:0.5:14,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12734	oh	99.56	sp:16:sp:1.6:25.6,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12735	oh	94.16	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12736	oh	73.96	armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12740	oh	84.75999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12741	oh	84.75999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12742	oh	84.75999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12743	oh	84.75999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12744	oh	84.75999999999999	sta:9:sta:1.2:10.8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12745	oh	98.06	int:10:int:0.89:8.9,sta:6:sta:1.2:7.2,sp:5:sp:1.6:8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12746	oh	97.46	int:10:int:0.89:8.9,spi:6:spi:1.1:6.6,sp:5:sp:1.6:8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12747	oh	100.56	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,sp:5:sp:1.6:8,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12748	oh	97.5	int:6:int:0.89:5.34,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12749	oh	95.66	int:10:int:0.89:8.9,spi:6:spi:1.1:6.6,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12750	oh	98.75999999999999	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12753	oh	91.96	sta:10:sta:1.2:12,str:6:str:1:6,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12754	oh	93.96	sp:5:sp:1.6:8,sta:10:sta:1.2:12,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12759	oh	101.96	spHoly:20:spHoly:1.4:28,armor:1720:armor:0.043:73.96
+R	paladin/holy	25	14964	12760	oh	73.96	armor:1720:armor:0.043:73.96
 R	paladin/holy	25	15235	0	mh	202.84699999999998	dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12718	mh	213.647	int:5:int:0.96:4.8,sta:5:sta:1.2:6,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12719	mh	213.84699999999998	spi:5:spi:1:5,sta:5:sta:1.2:6,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12720	mh	212.647	int:5:int:0.96:4.8,spi:5:spi:1:5,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12718	mh	213.29699999999997	int:5:int:0.89:4.45,sta:5:sta:1.2:6,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12719	mh	214.34699999999998	spi:5:spi:1.1:5.5,sta:5:sta:1.2:6,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12720	mh	212.79699999999997	int:5:int:0.89:4.45,spi:5:spi:1.1:5.5,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12721	mh	211.897	agi:5:agi:0.61:3.05,sta:5:sta:1.2:6,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12722	mh	213.84699999999998	sta:5:sta:1.2:6,str:5:str:1:5,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12723	mh	212.647	int:5:int:0.96:4.8,str:5:str:1:5,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12724	mh	210.69699999999997	agi:5:agi:0.61:3.05,int:5:int:0.96:4.8,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12725	mh	212.84699999999998	spi:5:spi:1:5,str:5:str:1:5,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12726	mh	210.897	agi:5:agi:0.61:3.05,spi:5:spi:1:5,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12723	mh	212.29699999999997	int:5:int:0.89:4.45,str:5:str:1:5,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12724	mh	210.34699999999998	agi:5:agi:0.61:3.05,int:5:int:0.89:4.45,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12725	mh	213.34699999999998	spi:5:spi:1.1:5.5,str:5:str:1:5,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12726	mh	211.397	agi:5:agi:0.61:3.05,spi:5:spi:1.1:5.5,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12727	mh	210.897	agi:5:agi:0.61:3.05,str:5:str:1:5,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12728	mh	207.72699999999998	agi:8:agi:0.61:4.88,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12729	mh	210.527	int:8:int:0.96:7.68,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12730	mh	210.84699999999998	spi:8:spi:1:8,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12729	mh	209.96699999999998	int:8:int:0.89:7.12,dps:28.57:dps:7.1:202.847
+R	paladin/holy	25	15235	12730	mh	211.647	spi:8:spi:1.1:8.8,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12731	mh	212.44699999999997	sta:8:sta:1.2:9.6,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12732	mh	210.84699999999998	str:8:str:1:8,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12733	mh	210.84699999999998	ap:16:ap:0.5:8,dps:28.57:dps:7.1:202.847
@@ -14561,1499 +14561,1499 @@ R	paladin/holy	25	15235	12752	mh	214.87699999999998	agi:3:agi:0.61:1.83,sta:6:st
 R	paladin/holy	25	15235	12753	mh	213.04699999999997	sta:6:sta:1.2:7.2,str:3:str:1:3,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12754	mh	214.84699999999998	sp:3:sp:1.6:4.8,sta:6:sta:1.2:7.2,dps:28.57:dps:7.1:202.847
 R	paladin/holy	25	15235	12759	mh	218.24699999999999	spHoly:11:spHoly:1.4:15.4,dps:28.57:dps:7.1:202.847
-R	paladin/holy	25	15235	12906	mh	206.615	int:6:int:0.96:5.76,sta:4:sta:1.2:4.8,sp:38:sp:1.6:60.8,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12908	mh	205.815	int:6:int:0.96:5.76,sp:38:sp:1.6:60.8,spi:4:spi:1:4,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12910	mh	207.255	sp:38:sp:1.6:60.8,spi:4:spi:1:4,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12912	mh	194.095	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,int:4:int:0.96:3.84,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12913	mh	192.815	int:6:int:0.96:5.76,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1:4,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12916	mh	194.255	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1:4,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12917	mh	203.735	sp:38:sp:1.6:60.8,int:8:int:0.96:7.68,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15235	12920	mh	190.73499999999999	int:8:int:0.96:7.68,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,dps:19.05:dps:7.1:135.255
-R	paladin/holy	25	15477	0	gear	4.444	armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12718	gear	6.604	int:1:int:0.96:0.96,sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12719	gear	6.644	spi:1:spi:1:1,sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12720	gear	6.404	int:1:int:0.96:0.96,spi:1:spi:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12721	gear	6.254	agi:1:agi:0.61:0.61,sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12722	gear	6.644	sta:1:sta:1.2:1.2,str:1:str:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12723	gear	6.404	int:1:int:0.96:0.96,str:1:str:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12724	gear	6.013999999999999	agi:1:agi:0.61:0.61,int:1:int:0.96:0.96,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12725	gear	6.444	spi:1:spi:1:1,str:1:str:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12726	gear	6.054	agi:1:agi:0.61:0.61,spi:1:spi:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12727	gear	6.054	agi:1:agi:0.61:0.61,str:1:str:1:1,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12728	gear	5.664	agi:2:agi:0.61:1.22,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12729	gear	6.364	int:2:int:0.96:1.92,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12730	gear	6.444	spi:2:spi:1:2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12731	gear	6.843999999999999	sta:2:sta:1.2:2.4,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12732	gear	6.444	str:2:str:1:2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12733	gear	6.444	ap:4:ap:0.5:2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12734	gear	7.644	sp:2:sp:1.6:3.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12735	gear	6.644	heal:4:heal:0.2:0.8,spDmg:1:spDmg:1.4:1.4,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12736	gear	4.444	armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12740	gear	5.644	sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12741	gear	5.644	sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12742	gear	5.644	sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12743	gear	5.644	sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12744	gear	5.644	sta:1:sta:1.2:1.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15477	12759	gear	8.643999999999998	spHoly:3:spHoly:1.4:4.2,armor:101:armor:0.044:4.444
-R	paladin/holy	25	15945	0	oh	4.4	sta:2:sta:1.2:2.4,spi:2:spi:1:2
-R	paladin/holy	25	16711	0	gear	29.299999999999997	agi:21:agi:0.61:12.81,sta:9:sta:1.2:10.8,hit:0.3:hit:2.1:0.63,armor:115:armor:0.044:5.06
-R	paladin/holy	25	18312	0	gear	99.66799999999999	str:13:str:1:13,sta:20:sta:1.2:24,int:12:int:0.96:11.52,sp:15:sp:1.6:24,armor:617:armor:0.044:27.148
-R	paladin/holy	25	18726	0	gear	21.212	sta:15:sta:1.2:18,armor:73:armor:0.044:3.212
+R	paladin/holy	25	15235	12906	mh	206.195	int:6:int:0.89:5.34,sta:4:sta:1.2:4.8,sp:38:sp:1.6:60.8,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12908	mh	205.79500000000002	int:6:int:0.89:5.34,sp:38:sp:1.6:60.8,spi:4:spi:1.1:4.4,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12910	mh	207.655	sp:38:sp:1.6:60.8,spi:4:spi:1.1:4.4,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12912	mh	193.815	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,int:4:int:0.89:3.56,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12913	mh	192.795	int:6:int:0.89:5.34,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1.1:4.4,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12916	mh	194.65499999999997	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1.1:4.4,sta:6:sta:1.2:7.2,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12917	mh	203.175	sp:38:sp:1.6:60.8,int:8:int:0.89:7.12,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15235	12920	mh	190.17499999999998	int:8:int:0.89:7.12,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,dps:19.05:dps:7.1:135.255
+R	paladin/holy	25	15477	0	gear	4.343	armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12718	gear	6.433	int:1:int:0.89:0.89,sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12719	gear	6.643	spi:1:spi:1.1:1.1,sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12720	gear	6.333	int:1:int:0.89:0.89,spi:1:spi:1.1:1.1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12721	gear	6.1530000000000005	agi:1:agi:0.61:0.61,sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12722	gear	6.543	sta:1:sta:1.2:1.2,str:1:str:1:1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12723	gear	6.2330000000000005	int:1:int:0.89:0.89,str:1:str:1:1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12724	gear	5.843	agi:1:agi:0.61:0.61,int:1:int:0.89:0.89,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12725	gear	6.443	spi:1:spi:1.1:1.1,str:1:str:1:1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12726	gear	6.053	agi:1:agi:0.61:0.61,spi:1:spi:1.1:1.1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12727	gear	5.952999999999999	agi:1:agi:0.61:0.61,str:1:str:1:1,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12728	gear	5.563	agi:2:agi:0.61:1.22,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12729	gear	6.123	int:2:int:0.89:1.78,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12730	gear	6.543	spi:2:spi:1.1:2.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12731	gear	6.743	sta:2:sta:1.2:2.4,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12732	gear	6.343	str:2:str:1:2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12733	gear	6.343	ap:4:ap:0.5:2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12734	gear	7.543	sp:2:sp:1.6:3.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12735	gear	6.543	heal:4:heal:0.2:0.8,spDmg:1:spDmg:1.4:1.4,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12736	gear	4.343	armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12740	gear	5.543	sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12741	gear	5.543	sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12742	gear	5.543	sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12743	gear	5.543	sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12744	gear	5.543	sta:1:sta:1.2:1.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15477	12759	gear	8.543	spHoly:3:spHoly:1.4:4.2,armor:101:armor:0.043:4.343
+R	paladin/holy	25	15945	0	oh	4.6	sta:2:sta:1.2:2.4,spi:2:spi:1.1:2.2
+R	paladin/holy	25	16711	0	gear	29.185	agi:21:agi:0.61:12.81,sta:9:sta:1.2:10.8,hit:0.3:hit:2.1:0.63,armor:115:armor:0.043:4.945
+R	paladin/holy	25	18312	0	gear	98.21100000000001	str:13:str:1:13,sta:20:sta:1.2:24,int:12:int:0.89:10.68,sp:15:sp:1.6:24,armor:617:armor:0.043:26.531
+R	paladin/holy	25	18726	0	gear	21.139	sta:15:sta:1.2:18,armor:73:armor:0.043:3.139
 R	paladin/holy	25	19557	0	mh	161.82999999999998	str:7:str:1:7,sta:3:sta:1.2:3.6,dps:21.3:dps:7.1:151.23
-R	paladin/holy	25	20129	0	gear	23.768	agi:6:agi:0.61:3.66,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.044:6.908
-R	paladin/holy	25	22270	0	gear	61.268	str:11:str:1:11,int:10:int:0.96:9.6,sta:10:sta:1.2:12,sp:7:sp:1.6:11.2,armor:397:armor:0.044:17.468
+R	paladin/holy	25	20129	0	gear	23.610999999999997	agi:6:agi:0.61:3.66,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.043:6.751
+R	paladin/holy	25	22270	0	gear	60.171	str:11:str:1:11,int:10:int:0.89:8.9,sta:10:sta:1.2:12,sp:7:sp:1.6:11.2,armor:397:armor:0.043:17.071
 R	paladin/holy	25	22400	0	ranged	0.0	
-R	paladin/holy	25	22967	0	gear	47.292	sta:25:sta:1.2:30,armor:393:armor:0.044:17.292
-R	paladin/holy	25	250491	0	gear	27.896	int:5:int:0.96:4.8,sta:4:sta:1.2:4.8,spDmg:5:spDmg:1.4:7,heal:16:heal:0.2:3.2,armor:184:armor:0.044:8.096
-R	paladin/holy	25	252507	0	gear	27.144	sta:10:sta:1.2:12,spDmg:6:spDmg:1.4:8.4,heal:17:heal:0.2:3.4,armor:76:armor:0.044:3.344
-R	paladin/holy	25	254111	0	gear	26.616000000000003	int:9:int:0.96:8.64,sta:13:sta:1.2:15.6,armor:54:armor:0.044:2.376
-R	paladin/holy	25	270033	0	gear	7.156	agi:4:agi:0.61:2.44,str:3:str:1:3,armor:39:armor:0.044:1.716
-R	paladin/holy	25	271956	0	gear	48.488	agi:27:agi:0.61:16.47,sta:12:sta:1.2:14.4,crit:1:crit:3.5:3.5,crit:1:spellCrit:0.39:0.39,armor:312:armor:0.044:13.728
-R	paladin/holy	25	272958	0	gear	79.64799999999998	int:27:int:0.96:25.92,sta:12:sta:1.2:14.4,sp:16:sp:1.6:25.6,armor:312:armor:0.044:13.728
-R	paladin/holy	25	276399	0	gear	79.148	sta:18:sta:1.2:21.6,mp5:7:mp5:0.88:6.16,heal:35:heal:0.2:7,spDmg:12:spDmg:1.4:16.8,armor:627:armor:0.044:27.588
-R	paladin/holy	25	277235	0	gear	41.62	str:14:str:1:14,sta:10:sta:1.2:12,armor:355:armor:0.044:15.62
-R	paladin/holy	25	282560	0	gear	47.372	int:10:int:0.96:9.6,sta:13:sta:1.2:15.6,sp:8:sp:1.6:12.8,armor:213:armor:0.044:9.372
-R	paladin/holy	25	286609	0	oh	84.14399999999999	spi:6:spi:1:6,armor:1776:armor:0.044:78.144
-R	paladin/holy	34	25	0	mh	7.14	dps:1.05:dps:6.8:7.14
-R	paladin/holy	34	1315	0	gear	28.0	sta:10:sta:1.3:13,spi:15:spi:1:15
-R	paladin/holy	34	1808	0	gear	3.9219999999999997	armor:74:armor:0.053:3.922
-R	paladin/holy	34	1990	0	mh	168.028	dps:24.71:dps:6.8:168.028
-R	paladin/holy	34	1990	12718	mh	189.628	int:9:int:1.1:9.9,sta:9:sta:1.3:11.7,dps:24.71:dps:6.8:168.028
-R	paladin/holy	34	1990	12905	mh	190.98399999999998	int:11:int:1.1:12.1,sta:7:sta:1.3:9.1,sp:28:sp:1.6:44.8,dps:18.38:dps:6.8:124.984
-R	paladin/holy	34	2614	0	gear	1.537	armor:29:armor:0.053:1.537
-R	paladin/holy	34	3158	0	gear	1.378	armor:26:armor:0.053:1.378
-R	paladin/holy	34	3570	0	mh	57.215999999999994	str:2:str:1:2,dps:8.12:dps:6.8:55.216
-R	paladin/holy	34	4068	0	oh	62.739000000000004	sta:9:sta:1.3:11.7,armor:963:armor:0.053:51.039
-R	paladin/holy	34	4570	0	mh	68.0	dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12718	mh	75.2	int:3:int:1.1:3.3,sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12719	mh	74.9	spi:3:spi:1:3,sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12720	mh	74.3	int:3:int:1.1:3.3,spi:3:spi:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12721	mh	73.85	agi:3:agi:0.65:1.95,sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12722	mh	74.9	sta:3:sta:1.3:3.9,str:3:str:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12723	mh	74.3	int:3:int:1.1:3.3,str:3:str:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12724	mh	73.25	agi:3:agi:0.65:1.95,int:3:int:1.1:3.3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12725	mh	74.0	spi:3:spi:1:3,str:3:str:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12726	mh	72.95	agi:3:agi:0.65:1.95,spi:3:spi:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12727	mh	72.95	agi:3:agi:0.65:1.95,str:3:str:1:3,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12728	mh	70.6	agi:4:agi:0.65:2.6,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12729	mh	72.4	int:4:int:1.1:4.4,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12730	mh	72.0	spi:4:spi:1:4,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12731	mh	73.2	sta:4:sta:1.3:5.2,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12732	mh	72.0	str:4:str:1:4,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12733	mh	72.0	ap:8:ap:0.5:4,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12736	mh	68.0	dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12740	mh	71.9	sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12741	mh	71.9	sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12742	mh	71.9	sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12743	mh	71.9	sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12744	mh	71.9	sta:3:sta:1.3:3.9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12759	mh	77.0	spHoly:6:spHoly:1.5:9,dps:10:dps:6.8:68
-R	paladin/holy	34	4570	12918	mh	68.744	sp:8:sp:1.6:12.8,int:4:int:1.1:4.4,dps:7.58:dps:6.8:51.544
-R	paladin/holy	34	4570	12919	mh	64.944	spDmg:5:spDmg:1.5:7.5,heal:15:heal:0.1:1.5,int:4:int:1.1:4.4,dps:7.58:dps:6.8:51.544
+R	paladin/holy	25	22967	0	gear	46.899	sta:25:sta:1.2:30,armor:393:armor:0.043:16.899
+R	paladin/holy	25	250491	0	gear	27.362	int:5:int:0.89:4.45,sta:4:sta:1.2:4.8,spDmg:5:spDmg:1.4:7,heal:16:heal:0.2:3.2,armor:184:armor:0.043:7.912
+R	paladin/holy	25	252507	0	gear	27.067999999999998	sta:10:sta:1.2:12,spDmg:6:spDmg:1.4:8.4,heal:17:heal:0.2:3.4,armor:76:armor:0.043:3.268
+R	paladin/holy	25	254111	0	gear	25.932	int:9:int:0.89:8.01,sta:13:sta:1.2:15.6,armor:54:armor:0.043:2.322
+R	paladin/holy	25	270033	0	gear	7.116999999999999	agi:4:agi:0.61:2.44,str:3:str:1:3,armor:39:armor:0.043:1.677
+R	paladin/holy	25	271956	0	gear	48.266	agi:27:agi:0.61:16.47,sta:12:sta:1.2:14.4,crit:1:crit:3.6:3.6,crit:1:spellCrit:0.38:0.38,armor:312:armor:0.043:13.416
+R	paladin/holy	25	272958	0	gear	77.446	int:27:int:0.89:24.03,sta:12:sta:1.2:14.4,sp:16:sp:1.6:25.6,armor:312:armor:0.043:13.416
+R	paladin/holy	25	276399	0	gear	78.451	sta:18:sta:1.2:21.6,mp5:7:mp5:0.87:6.09,heal:35:heal:0.2:7,spDmg:12:spDmg:1.4:16.8,armor:627:armor:0.043:26.961
+R	paladin/holy	25	277235	0	gear	41.265	str:14:str:1:14,sta:10:sta:1.2:12,armor:355:armor:0.043:15.265
+R	paladin/holy	25	282560	0	gear	46.458999999999996	int:10:int:0.89:8.9,sta:13:sta:1.2:15.6,sp:8:sp:1.6:12.8,armor:213:armor:0.043:9.159
+R	paladin/holy	25	286609	0	oh	82.96799999999999	spi:6:spi:1.1:6.6,armor:1776:armor:0.043:76.368
+R	paladin/holy	34	25	0	mh	7.245000000000001	dps:1.05:dps:6.9:7.245
+R	paladin/holy	34	1315	0	gear	25.5	sta:10:sta:0.75:7.5,spi:15:spi:1.2:18
+R	paladin/holy	34	1808	0	gear	2.738	armor:74:armor:0.037:2.738
+R	paladin/holy	34	1990	0	mh	170.49900000000002	dps:24.71:dps:6.9:170.499
+R	paladin/holy	34	1990	12718	mh	187.14900000000003	int:9:int:1.1:9.9,sta:9:sta:0.75:6.75,dps:24.71:dps:6.9:170.499
+R	paladin/holy	34	1990	12905	mh	188.972	int:11:int:1.1:12.1,sta:7:sta:0.75:5.25,sp:28:sp:1.6:44.8,dps:18.38:dps:6.9:126.822
+R	paladin/holy	34	2614	0	gear	1.073	armor:29:armor:0.037:1.073
+R	paladin/holy	34	3158	0	gear	0.962	armor:26:armor:0.037:0.962
+R	paladin/holy	34	3570	0	mh	58.028	str:2:str:1:2,dps:8.12:dps:6.9:56.028
+R	paladin/holy	34	4068	0	oh	42.381	sta:9:sta:0.75:6.75,armor:963:armor:0.037:35.631
+R	paladin/holy	34	4570	0	mh	69.0	dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12718	mh	74.55	int:3:int:1.1:3.3,sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12719	mh	74.85	spi:3:spi:1.2:3.6,sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12720	mh	75.9	int:3:int:1.1:3.3,spi:3:spi:1.2:3.6,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12721	mh	73.11	agi:3:agi:0.62:1.86,sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12722	mh	74.25	sta:3:sta:0.75:2.25,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12723	mh	75.3	int:3:int:1.1:3.3,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12724	mh	74.16	agi:3:agi:0.62:1.86,int:3:int:1.1:3.3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12725	mh	75.6	spi:3:spi:1.2:3.6,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12726	mh	74.46	agi:3:agi:0.62:1.86,spi:3:spi:1.2:3.6,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12727	mh	73.86	agi:3:agi:0.62:1.86,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12728	mh	71.48	agi:4:agi:0.62:2.48,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12729	mh	73.4	int:4:int:1.1:4.4,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12730	mh	73.8	spi:4:spi:1.2:4.8,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12731	mh	72.0	sta:4:sta:0.75:3,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12732	mh	73.0	str:4:str:1:4,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12733	mh	73.0	ap:8:ap:0.5:4,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12736	mh	69.0	dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12740	mh	71.25	sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12741	mh	71.25	sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12742	mh	71.25	sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12743	mh	71.25	sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12744	mh	71.25	sta:3:sta:0.75:2.25,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12759	mh	77.4	spHoly:6:spHoly:1.4:8.4,dps:10:dps:6.9:69
+R	paladin/holy	34	4570	12918	mh	69.50200000000001	sp:8:sp:1.6:12.8,int:4:int:1.1:4.4,dps:7.58:dps:6.9:52.302
+R	paladin/holy	34	4570	12919	mh	66.70200000000001	spDmg:5:spDmg:1.4:7,heal:15:heal:0.2:3,int:4:int:1.1:4.4,dps:7.58:dps:6.9:52.302
 R	paladin/holy	34	5079	0	gear	0.0	
-R	paladin/holy	34	6063	0	gear	2.915	armor:55:armor:0.053:2.915
-R	paladin/holy	34	6540	0	gear	1.484	armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12718	gear	8.684000000000001	int:3:int:1.1:3.3,sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12719	gear	8.384	spi:3:spi:1:3,sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12720	gear	7.784000000000001	int:3:int:1.1:3.3,spi:3:spi:1:3,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12729	gear	6.984	int:5:int:1.1:5.5,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12730	gear	6.484	spi:5:spi:1:5,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12731	gear	7.984	sta:5:sta:1.3:6.5,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12734	gear	11.084000000000001	sp:6:sp:1.6:9.6,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12735	gear	8.584	heal:11:heal:0.1:1.1,spDmg:4:spDmg:1.5:6,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12740	gear	5.384	sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12741	gear	5.384	sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12742	gear	5.384	sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12743	gear	5.384	sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12744	gear	5.384	sta:3:sta:1.3:3.9,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12745	gear	11.684	int:4:int:1.1:4.4,sta:2:sta:1.3:2.6,sp:2:sp:1.6:3.2,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12756	gear	1.484	armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12757	gear	1.484	armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12758	gear	1.484	armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12759	gear	11.984	spHoly:7:spHoly:1.5:10.5,armor:28:armor:0.053:1.484
-R	paladin/holy	34	6540	12761	gear	1.484	armor:28:armor:0.053:1.484
-R	paladin/holy	34	6557	0	gear	2.597	armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12718	gear	7.397	int:2:int:1.1:2.2,sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12719	gear	7.196999999999999	spi:2:spi:1:2,sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12720	gear	6.797000000000001	int:2:int:1.1:2.2,spi:2:spi:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12721	gear	6.497	agi:2:agi:0.65:1.3,sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12722	gear	7.196999999999999	sta:2:sta:1.3:2.6,str:2:str:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12723	gear	6.797000000000001	int:2:int:1.1:2.2,str:2:str:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12724	gear	6.0969999999999995	agi:2:agi:0.65:1.3,int:2:int:1.1:2.2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12725	gear	6.5969999999999995	spi:2:spi:1:2,str:2:str:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12726	gear	5.897	agi:2:agi:0.65:1.3,spi:2:spi:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12727	gear	5.897	agi:2:agi:0.65:1.3,str:2:str:1:2,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12728	gear	4.547000000000001	agi:3:agi:0.65:1.95,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12729	gear	5.897	int:3:int:1.1:3.3,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12730	gear	5.5969999999999995	spi:3:spi:1:3,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12731	gear	6.497	sta:3:sta:1.3:3.9,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12732	gear	5.5969999999999995	str:3:str:1:3,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12733	gear	5.5969999999999995	ap:6:ap:0.5:3,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12734	gear	8.997	sp:4:sp:1.6:6.4,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12735	gear	6.297000000000001	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.5:3,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12736	gear	2.597	armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12740	gear	5.197	sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12741	gear	5.197	sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12742	gear	5.197	sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12743	gear	5.197	sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12744	gear	5.197	sta:2:sta:1.3:2.6,armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12756	gear	2.597	armor:49:armor:0.053:2.597
-R	paladin/holy	34	6557	12760	gear	2.597	armor:49:armor:0.053:2.597
-R	paladin/holy	34	7047	0	gear	6.378	spi:5:spi:1:5,armor:26:armor:0.053:1.378
-R	paladin/holy	34	7538	0	gear	13.939	armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12718	gear	45.139	int:13:int:1.1:14.3,sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12719	gear	43.839	spi:13:spi:1:13,sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12720	gear	41.239000000000004	int:13:int:1.1:14.3,spi:13:spi:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12721	gear	39.289	agi:13:agi:0.65:8.45,sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12722	gear	43.839	sta:13:sta:1.3:16.9,str:13:str:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12723	gear	41.239000000000004	int:13:int:1.1:14.3,str:13:str:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12724	gear	36.689	agi:13:agi:0.65:8.45,int:13:int:1.1:14.3,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12725	gear	39.939	spi:13:spi:1:13,str:13:str:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12726	gear	35.389	agi:13:agi:0.65:8.45,spi:13:spi:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12727	gear	35.389	agi:13:agi:0.65:8.45,str:13:str:1:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12728	gear	26.939	agi:20:agi:0.65:13,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12729	gear	35.939	int:20:int:1.1:22,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12730	gear	33.939	spi:20:spi:1:20,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12731	gear	39.939	sta:20:sta:1.3:26,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12732	gear	33.939	str:20:str:1:20,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12733	gear	33.939	ap:40:ap:0.5:20,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12734	gear	50.739000000000004	sp:23:sp:1.6:36.8,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12735	gear	40.839	heal:44:heal:0.1:4.4,spDmg:15:spDmg:1.5:22.5,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12740	gear	30.839000000000002	sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12741	gear	30.839000000000002	sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12742	gear	30.839000000000002	sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12743	gear	30.839000000000002	sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12744	gear	30.839000000000002	sta:13:sta:1.3:16.9,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12745	gear	52.039	int:15:int:1.1:16.5,sta:8:sta:1.3:10.4,sp:7:sp:1.6:11.2,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12746	gear	49.639	int:15:int:1.1:16.5,spi:8:spi:1:8,sp:7:sp:1.6:11.2,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12747	gear	52.639	spi:8:spi:1:8,sta:15:sta:1.3:19.5,sp:7:sp:1.6:11.2,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12748	gear	51.139	int:8:int:1.1:8.8,sta:15:sta:1.3:19.5,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.5:7.5,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12749	gear	47.339	int:15:int:1.1:16.5,spi:8:spi:1:8,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.5:7.5,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12750	gear	50.339	spi:8:spi:1:8,sta:15:sta:1.3:19.5,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.5:7.5,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12751	gear	45.339	agi:6:agi:0.65:3.9,ap:16:ap:0.5:8,sta:15:sta:1.3:19.5,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12752	gear	44.638999999999996	agi:8:agi:0.65:5.2,sta:15:sta:1.3:19.5,str:6:str:1:6,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12755	gear	52.639	sp:7:sp:1.6:11.2,sta:15:sta:1.3:19.5,str:8:str:1:8,armor:263:armor:0.053:13.939
-R	paladin/holy	34	7538	12760	gear	13.939	armor:263:armor:0.053:13.939
-R	paladin/holy	34	7922	0	gear	44.03	str:12:str:1:12,sta:12:sta:1.3:15.6,armor:310:armor:0.053:16.43
-R	paladin/holy	34	8192	0	gear	18.208	agi:11:agi:0.65:7.15,sta:5:sta:1.3:6.5,armor:86:armor:0.053:4.558
-R	paladin/holy	34	9458	0	oh	44.128	spi:3:spi:1:3,armor:776:armor:0.053:41.128
-R	paladin/holy	34	9834	0	gear	3.8689999999999998	armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12718	gear	18.269000000000002	int:6:int:1.1:6.6,sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12719	gear	17.669	spi:6:spi:1:6,sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12720	gear	16.469	int:6:int:1.1:6.6,spi:6:spi:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12721	gear	15.569	agi:6:agi:0.65:3.9,sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12722	gear	17.669	sta:6:sta:1.3:7.8,str:6:str:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12723	gear	16.469	int:6:int:1.1:6.6,str:6:str:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12724	gear	14.369	agi:6:agi:0.65:3.9,int:6:int:1.1:6.6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12725	gear	15.869	spi:6:spi:1:6,str:6:str:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12726	gear	13.769	agi:6:agi:0.65:3.9,spi:6:spi:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12727	gear	13.769	agi:6:agi:0.65:3.9,str:6:str:1:6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12728	gear	9.719000000000001	agi:9:agi:0.65:5.85,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12729	gear	13.769	int:9:int:1.1:9.9,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12730	gear	12.869	spi:9:spi:1:9,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12731	gear	15.569	sta:9:sta:1.3:11.7,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12732	gear	12.869	str:9:str:1:9,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12733	gear	12.869	ap:18:ap:0.5:9,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12734	gear	21.469	sp:11:sp:1.6:17.6,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12735	gear	16.369	heal:20:heal:0.1:2,spDmg:7:spDmg:1.5:10.5,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12736	gear	3.8689999999999998	armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12740	gear	11.669	sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12741	gear	11.669	sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12742	gear	11.669	sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12743	gear	11.669	sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12744	gear	11.669	sta:6:sta:1.3:7.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12745	gear	21.569000000000003	int:7:int:1.1:7.7,sta:4:sta:1.3:5.2,sp:3:sp:1.6:4.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12746	gear	20.369	int:7:int:1.1:7.7,spi:4:spi:1:4,sp:3:sp:1.6:4.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12747	gear	21.769	spi:4:spi:1:4,sta:7:sta:1.3:9.1,sp:3:sp:1.6:4.8,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12748	gear	20.969	int:4:int:1.1:4.4,sta:7:sta:1.3:9.1,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.5:3,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12749	gear	19.169	int:7:int:1.1:7.7,spi:4:spi:1:4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.5:3,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12750	gear	20.569	spi:4:spi:1:4,sta:7:sta:1.3:9.1,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.5:3,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12751	gear	18.419	agi:3:agi:0.65:1.95,ap:7:ap:0.5:3.5,sta:7:sta:1.3:9.1,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12752	gear	18.569	agi:4:agi:0.65:2.6,sta:7:sta:1.3:9.1,str:3:str:1:3,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12753	gear	16.969	sta:7:sta:1.3:9.1,str:4:str:1:4,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12755	gear	21.769	sp:3:sp:1.6:4.8,sta:7:sta:1.3:9.1,str:4:str:1:4,armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12756	gear	3.8689999999999998	armor:73:armor:0.053:3.869
-R	paladin/holy	34	9834	12760	gear	3.8689999999999998	armor:73:armor:0.053:3.869
-R	paladin/holy	34	10087	0	gear	14.734	armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12718	gear	36.334	int:9:int:1.1:9.9,sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12719	gear	35.434000000000005	spi:9:spi:1:9,sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12720	gear	33.634	int:9:int:1.1:9.9,spi:9:spi:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12721	gear	32.284	agi:9:agi:0.65:5.85,sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12722	gear	35.434000000000005	sta:9:sta:1.3:11.7,str:9:str:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12723	gear	33.634	int:9:int:1.1:9.9,str:9:str:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12724	gear	30.484	agi:9:agi:0.65:5.85,int:9:int:1.1:9.9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12725	gear	32.734	spi:9:spi:1:9,str:9:str:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12726	gear	29.584000000000003	agi:9:agi:0.65:5.85,spi:9:spi:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12727	gear	29.584000000000003	agi:9:agi:0.65:5.85,str:9:str:1:9,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12728	gear	23.834	agi:14:agi:0.65:9.1,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12729	gear	30.134	int:14:int:1.1:15.4,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12730	gear	28.734	spi:14:spi:1:14,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12731	gear	32.934	sta:14:sta:1.3:18.2,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12732	gear	28.734	str:14:str:1:14,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12733	gear	28.734	ap:28:ap:0.5:14,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12734	gear	40.334	sp:16:sp:1.6:25.6,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12735	gear	32.834	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.5:15,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12736	gear	14.734	armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12740	gear	26.434	sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12741	gear	26.434	sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12742	gear	26.434	sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12743	gear	26.434	sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12744	gear	26.434	sta:9:sta:1.3:11.7,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12748	gear	39.834	int:6:int:1.1:6.6,sta:10:sta:1.3:13,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12749	gear	37.234	int:10:int:1.1:11,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12750	gear	39.234	spi:6:spi:1:6,sta:10:sta:1.3:13,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12752	gear	35.634	agi:6:agi:0.65:3.9,sta:10:sta:1.3:13,str:4:str:1:4,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12753	gear	33.734	sta:10:sta:1.3:13,str:6:str:1:6,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12754	gear	35.734	sp:5:sp:1.6:8,sta:10:sta:1.3:13,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12755	gear	41.734	sp:5:sp:1.6:8,sta:10:sta:1.3:13,str:6:str:1:6,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10087	12759	gear	44.734	spHoly:20:spHoly:1.5:30,armor:278:armor:0.053:14.734
-R	paladin/holy	34	10368	0	gear	78.364	str:15:str:1:15,sta:14:sta:1.3:18.2,spi:14:spi:1:14,armor:588:armor:0.053:31.164
-R	paladin/holy	34	11187	0	gear	0.212	armor:4:armor:0.053:0.212
+R	paladin/holy	34	6063	0	gear	2.0349999999999997	armor:55:armor:0.037:2.035
+R	paladin/holy	34	6540	0	gear	1.036	armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12718	gear	6.586	int:3:int:1.1:3.3,sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12719	gear	6.885999999999999	spi:3:spi:1.2:3.6,sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12720	gear	7.936	int:3:int:1.1:3.3,spi:3:spi:1.2:3.6,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12729	gear	6.536	int:5:int:1.1:5.5,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12730	gear	7.036	spi:5:spi:1.2:6,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12731	gear	4.786	sta:5:sta:0.75:3.75,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12734	gear	10.636000000000001	sp:6:sp:1.6:9.6,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12735	gear	8.836	heal:11:heal:0.2:2.2,spDmg:4:spDmg:1.4:5.6,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12740	gear	3.286	sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12741	gear	3.286	sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12742	gear	3.286	sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12743	gear	3.286	sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12744	gear	3.286	sta:3:sta:0.75:2.25,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12745	gear	10.136000000000001	int:4:int:1.1:4.4,sta:2:sta:0.75:1.5,sp:2:sp:1.6:3.2,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12756	gear	1.036	armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12757	gear	1.036	armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12758	gear	1.036	armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12759	gear	10.835999999999999	spHoly:7:spHoly:1.4:9.8,armor:28:armor:0.037:1.036
+R	paladin/holy	34	6540	12761	gear	1.036	armor:28:armor:0.037:1.036
+R	paladin/holy	34	6557	0	gear	1.813	armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12718	gear	5.513	int:2:int:1.1:2.2,sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12719	gear	5.713	spi:2:spi:1.2:2.4,sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12720	gear	6.412999999999999	int:2:int:1.1:2.2,spi:2:spi:1.2:2.4,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12721	gear	4.553	agi:2:agi:0.62:1.24,sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12722	gear	5.313	sta:2:sta:0.75:1.5,str:2:str:1:2,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12723	gear	6.013	int:2:int:1.1:2.2,str:2:str:1:2,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12724	gear	5.253	agi:2:agi:0.62:1.24,int:2:int:1.1:2.2,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12725	gear	6.213	spi:2:spi:1.2:2.4,str:2:str:1:2,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12726	gear	5.452999999999999	agi:2:agi:0.62:1.24,spi:2:spi:1.2:2.4,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12727	gear	5.053	agi:2:agi:0.62:1.24,str:2:str:1:2,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12728	gear	3.673	agi:3:agi:0.62:1.86,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12729	gear	5.113	int:3:int:1.1:3.3,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12730	gear	5.412999999999999	spi:3:spi:1.2:3.6,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12731	gear	4.063	sta:3:sta:0.75:2.25,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12732	gear	4.813	str:3:str:1:3,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12733	gear	4.813	ap:6:ap:0.5:3,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12734	gear	8.213000000000001	sp:4:sp:1.6:6.4,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12735	gear	6.013	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12736	gear	1.813	armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12740	gear	3.3129999999999997	sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12741	gear	3.3129999999999997	sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12742	gear	3.3129999999999997	sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12743	gear	3.3129999999999997	sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12744	gear	3.3129999999999997	sta:2:sta:0.75:1.5,armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12756	gear	1.813	armor:49:armor:0.037:1.813
+R	paladin/holy	34	6557	12760	gear	1.813	armor:49:armor:0.037:1.813
+R	paladin/holy	34	7047	0	gear	6.962	spi:5:spi:1.2:6,armor:26:armor:0.037:0.962
+R	paladin/holy	34	7538	0	gear	9.731	armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12718	gear	33.781	int:13:int:1.1:14.3,sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12719	gear	35.081	spi:13:spi:1.2:15.6,sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12720	gear	39.631	int:13:int:1.1:14.3,spi:13:spi:1.2:15.6,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12721	gear	27.541000000000004	agi:13:agi:0.62:8.06,sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12722	gear	32.481	sta:13:sta:0.75:9.75,str:13:str:1:13,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12723	gear	37.031	int:13:int:1.1:14.3,str:13:str:1:13,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12724	gear	32.091	agi:13:agi:0.62:8.06,int:13:int:1.1:14.3,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12725	gear	38.331	spi:13:spi:1.2:15.6,str:13:str:1:13,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12726	gear	33.391	agi:13:agi:0.62:8.06,spi:13:spi:1.2:15.6,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12727	gear	30.791000000000004	agi:13:agi:0.62:8.06,str:13:str:1:13,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12728	gear	22.131	agi:20:agi:0.62:12.4,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12729	gear	31.731	int:20:int:1.1:22,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12730	gear	33.731	spi:20:spi:1.2:24,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12731	gear	24.731	sta:20:sta:0.75:15,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12732	gear	29.731	str:20:str:1:20,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12733	gear	29.731	ap:40:ap:0.5:20,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12734	gear	46.531000000000006	sp:23:sp:1.6:36.8,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12735	gear	39.531	heal:44:heal:0.2:8.8,spDmg:15:spDmg:1.4:21,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12740	gear	19.481	sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12741	gear	19.481	sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12742	gear	19.481	sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12743	gear	19.481	sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12744	gear	19.481	sta:13:sta:0.75:9.75,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12745	gear	43.431000000000004	int:15:int:1.1:16.5,sta:8:sta:0.75:6,sp:7:sp:1.6:11.2,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12746	gear	47.031000000000006	int:15:int:1.1:16.5,spi:8:spi:1.2:9.6,sp:7:sp:1.6:11.2,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12747	gear	41.781000000000006	spi:8:spi:1.2:9.6,sta:15:sta:0.75:11.25,sp:7:sp:1.6:11.2,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12748	gear	39.581	int:8:int:1.1:8.8,sta:15:sta:0.75:11.25,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12749	gear	45.63100000000001	int:15:int:1.1:16.5,spi:8:spi:1.2:9.6,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12750	gear	40.381	spi:8:spi:1.2:9.6,sta:15:sta:0.75:11.25,heal:14:heal:0.2:2.8,spDmg:5:spDmg:1.4:7,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12751	gear	32.701	agi:6:agi:0.62:3.72,ap:16:ap:0.5:8,sta:15:sta:0.75:11.25,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12752	gear	31.941000000000003	agi:8:agi:0.62:4.96,sta:15:sta:0.75:11.25,str:6:str:1:6,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12755	gear	40.181000000000004	sp:7:sp:1.6:11.2,sta:15:sta:0.75:11.25,str:8:str:1:8,armor:263:armor:0.037:9.731
+R	paladin/holy	34	7538	12760	gear	9.731	armor:263:armor:0.037:9.731
+R	paladin/holy	34	7922	0	gear	32.47	str:12:str:1:12,sta:12:sta:0.75:9,armor:310:armor:0.037:11.47
+R	paladin/holy	34	8192	0	gear	13.752	agi:11:agi:0.62:6.82,sta:5:sta:0.75:3.75,armor:86:armor:0.037:3.182
+R	paladin/holy	34	9458	0	oh	32.312	spi:3:spi:1.2:3.6,armor:776:armor:0.037:28.712
+R	paladin/holy	34	9834	0	gear	2.701	armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12718	gear	13.801000000000002	int:6:int:1.1:6.6,sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12719	gear	14.401	spi:6:spi:1.2:7.2,sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12720	gear	16.501	int:6:int:1.1:6.6,spi:6:spi:1.2:7.2,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12721	gear	10.921	agi:6:agi:0.62:3.72,sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12722	gear	13.201	sta:6:sta:0.75:4.5,str:6:str:1:6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12723	gear	15.301000000000002	int:6:int:1.1:6.6,str:6:str:1:6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12724	gear	13.021	agi:6:agi:0.62:3.72,int:6:int:1.1:6.6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12725	gear	15.901	spi:6:spi:1.2:7.2,str:6:str:1:6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12726	gear	13.620999999999999	agi:6:agi:0.62:3.72,spi:6:spi:1.2:7.2,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12727	gear	12.421	agi:6:agi:0.62:3.72,str:6:str:1:6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12728	gear	8.281	agi:9:agi:0.62:5.58,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12729	gear	12.601	int:9:int:1.1:9.9,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12730	gear	13.501	spi:9:spi:1.2:10.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12731	gear	9.451	sta:9:sta:0.75:6.75,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12732	gear	11.701	str:9:str:1:9,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12733	gear	11.701	ap:18:ap:0.5:9,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12734	gear	20.301000000000002	sp:11:sp:1.6:17.6,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12735	gear	16.500999999999998	heal:20:heal:0.2:4,spDmg:7:spDmg:1.4:9.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12736	gear	2.701	armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12740	gear	7.2010000000000005	sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12741	gear	7.2010000000000005	sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12742	gear	7.2010000000000005	sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12743	gear	7.2010000000000005	sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12744	gear	7.2010000000000005	sta:6:sta:0.75:4.5,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12745	gear	18.201	int:7:int:1.1:7.7,sta:4:sta:0.75:3,sp:3:sp:1.6:4.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12746	gear	20.001	int:7:int:1.1:7.7,spi:4:spi:1.2:4.8,sp:3:sp:1.6:4.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12747	gear	17.551000000000002	spi:4:spi:1.2:4.8,sta:7:sta:0.75:5.25,sp:3:sp:1.6:4.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12748	gear	16.351000000000003	int:4:int:1.1:4.4,sta:7:sta:0.75:5.25,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12749	gear	19.201	int:7:int:1.1:7.7,spi:4:spi:1.2:4.8,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12750	gear	16.751	spi:4:spi:1.2:4.8,sta:7:sta:0.75:5.25,heal:6:heal:0.2:1.2,spDmg:2:spDmg:1.4:2.8,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12751	gear	13.311	agi:3:agi:0.62:1.86,ap:7:ap:0.5:3.5,sta:7:sta:0.75:5.25,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12752	gear	13.431000000000001	agi:4:agi:0.62:2.48,sta:7:sta:0.75:5.25,str:3:str:1:3,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12753	gear	11.951	sta:7:sta:0.75:5.25,str:4:str:1:4,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12755	gear	16.751	sp:3:sp:1.6:4.8,sta:7:sta:0.75:5.25,str:4:str:1:4,armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12756	gear	2.701	armor:73:armor:0.037:2.701
+R	paladin/holy	34	9834	12760	gear	2.701	armor:73:armor:0.037:2.701
+R	paladin/holy	34	10087	0	gear	10.286	armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12718	gear	26.936	int:9:int:1.1:9.9,sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12719	gear	27.836	spi:9:spi:1.2:10.8,sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12720	gear	30.985999999999997	int:9:int:1.1:9.9,spi:9:spi:1.2:10.8,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12721	gear	22.616	agi:9:agi:0.62:5.58,sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12722	gear	26.036	sta:9:sta:0.75:6.75,str:9:str:1:9,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12723	gear	29.186	int:9:int:1.1:9.9,str:9:str:1:9,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12724	gear	25.766	agi:9:agi:0.62:5.58,int:9:int:1.1:9.9,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12725	gear	30.086	spi:9:spi:1.2:10.8,str:9:str:1:9,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12726	gear	26.665999999999997	agi:9:agi:0.62:5.58,spi:9:spi:1.2:10.8,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12727	gear	24.866	agi:9:agi:0.62:5.58,str:9:str:1:9,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12728	gear	18.966	agi:14:agi:0.62:8.68,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12729	gear	25.686	int:14:int:1.1:15.4,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12730	gear	27.086	spi:14:spi:1.2:16.8,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12731	gear	20.786	sta:14:sta:0.75:10.5,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12732	gear	24.286	str:14:str:1:14,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12733	gear	24.286	ap:28:ap:0.5:14,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12734	gear	35.886	sp:16:sp:1.6:25.6,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12735	gear	30.485999999999997	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12736	gear	10.286	armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12740	gear	17.036	sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12741	gear	17.036	sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12742	gear	17.036	sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12743	gear	17.036	sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12744	gear	17.036	sta:9:sta:0.75:6.75,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12748	gear	30.586	int:6:int:1.1:6.6,sta:10:sta:0.75:7.5,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12749	gear	34.686	int:10:int:1.1:11,spi:6:spi:1.2:7.2,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12750	gear	31.186	spi:6:spi:1.2:7.2,sta:10:sta:0.75:7.5,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12752	gear	25.506	agi:6:agi:0.62:3.72,sta:10:sta:0.75:7.5,str:4:str:1:4,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12753	gear	23.786	sta:10:sta:0.75:7.5,str:6:str:1:6,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12754	gear	25.786	sp:5:sp:1.6:8,sta:10:sta:0.75:7.5,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12755	gear	31.786	sp:5:sp:1.6:8,sta:10:sta:0.75:7.5,str:6:str:1:6,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10087	12759	gear	38.286	spHoly:20:spHoly:1.4:28,armor:278:armor:0.037:10.286
+R	paladin/holy	34	10368	0	gear	64.056	str:15:str:1:15,sta:14:sta:0.75:10.5,spi:14:spi:1.2:16.8,armor:588:armor:0.037:21.756
+R	paladin/holy	34	11187	0	gear	0.148	armor:4:armor:0.037:0.148
 R	paladin/holy	34	11994	0	gear	0.0	
-R	paladin/holy	34	11994	12718	gear	7.200000000000001	int:3:int:1.1:3.3,sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12719	gear	6.9	spi:3:spi:1:3,sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12720	gear	6.300000000000001	int:3:int:1.1:3.3,spi:3:spi:1:3
-R	paladin/holy	34	11994	12721	gear	5.8500000000000005	agi:3:agi:0.65:1.95,sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12722	gear	6.9	sta:3:sta:1.3:3.9,str:3:str:1:3
+R	paladin/holy	34	11994	12718	gear	5.550000000000001	int:3:int:1.1:3.3,sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12719	gear	5.85	spi:3:spi:1.2:3.6,sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12720	gear	6.9	int:3:int:1.1:3.3,spi:3:spi:1.2:3.6
+R	paladin/holy	34	11994	12721	gear	4.109999999999999	agi:3:agi:0.62:1.86,sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12722	gear	5.25	sta:3:sta:0.75:2.25,str:3:str:1:3
 R	paladin/holy	34	11994	12723	gear	6.300000000000001	int:3:int:1.1:3.3,str:3:str:1:3
-R	paladin/holy	34	11994	12724	gear	5.25	agi:3:agi:0.65:1.95,int:3:int:1.1:3.3
-R	paladin/holy	34	11994	12725	gear	6.0	spi:3:spi:1:3,str:3:str:1:3
-R	paladin/holy	34	11994	12726	gear	4.95	agi:3:agi:0.65:1.95,spi:3:spi:1:3
-R	paladin/holy	34	11994	12727	gear	4.95	agi:3:agi:0.65:1.95,str:3:str:1:3
-R	paladin/holy	34	11994	12728	gear	3.25	agi:5:agi:0.65:3.25
+R	paladin/holy	34	11994	12724	gear	5.16	agi:3:agi:0.62:1.86,int:3:int:1.1:3.3
+R	paladin/holy	34	11994	12725	gear	6.6	spi:3:spi:1.2:3.6,str:3:str:1:3
+R	paladin/holy	34	11994	12726	gear	5.459999999999999	agi:3:agi:0.62:1.86,spi:3:spi:1.2:3.6
+R	paladin/holy	34	11994	12727	gear	4.859999999999999	agi:3:agi:0.62:1.86,str:3:str:1:3
+R	paladin/holy	34	11994	12728	gear	3.1	agi:5:agi:0.62:3.1
 R	paladin/holy	34	11994	12729	gear	5.5	int:5:int:1.1:5.5
-R	paladin/holy	34	11994	12730	gear	5.0	spi:5:spi:1:5
-R	paladin/holy	34	11994	12731	gear	6.5	sta:5:sta:1.3:6.5
+R	paladin/holy	34	11994	12730	gear	6.0	spi:5:spi:1.2:6
+R	paladin/holy	34	11994	12731	gear	3.75	sta:5:sta:0.75:3.75
 R	paladin/holy	34	11994	12732	gear	5.0	str:5:str:1:5
 R	paladin/holy	34	11994	12733	gear	5.0	ap:10:ap:0.5:5
 R	paladin/holy	34	11994	12737	gear	0.0	
 R	paladin/holy	34	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
-R	paladin/holy	34	11994	12739	gear	1.3	agi:2:agi:0.65:1.3
-R	paladin/holy	34	11994	12740	gear	3.9000000000000004	sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12741	gear	3.9000000000000004	sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12742	gear	3.9000000000000004	sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12743	gear	3.9000000000000004	sta:3:sta:1.3:3.9
-R	paladin/holy	34	11994	12744	gear	3.9000000000000004	sta:3:sta:1.3:3.9
-R	paladin/holy	34	12790	0	mh	365.976	dps:53.82:dps:6.8:365.976
-R	paladin/holy	34	13183	0	mh	268.39599999999996	dps:39.47:dps:6.8:268.396
-R	paladin/holy	34	14122	0	gear	0.742	armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12718	gear	5.542000000000001	int:2:int:1.1:2.2,sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12719	gear	5.342	spi:2:spi:1:2,sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12720	gear	4.942	int:2:int:1.1:2.2,spi:2:spi:1:2,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12729	gear	4.042	int:3:int:1.1:3.3,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12730	gear	3.742	spi:3:spi:1:3,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12731	gear	4.642	sta:3:sta:1.3:3.9,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12734	gear	7.142	sp:4:sp:1.6:6.4,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12735	gear	4.442	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.5:3,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12740	gear	3.342	sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12741	gear	3.342	sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12742	gear	3.342	sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12743	gear	3.342	sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12744	gear	3.342	sta:2:sta:1.3:2.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12745	gear	5.842	int:2:int:1.1:2.2,sta:1:sta:1.3:1.3,sp:1:sp:1.6:1.6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12756	gear	0.742	armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12757	gear	0.742	armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12758	gear	0.742	armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12759	gear	6.742	spHoly:4:spHoly:1.5:6,armor:14:armor:0.053:0.742
-R	paladin/holy	34	14122	12761	gear	0.742	armor:14:armor:0.053:0.742
-R	paladin/holy	34	14340	0	gear	29.363999999999997	sta:19:sta:1.3:24.7,armor:88:armor:0.053:4.664
-R	paladin/holy	34	14673	0	gear	17.152	str:3:str:1:3,agi:9:agi:0.65:5.85,sta:5:sta:1.3:6.5,armor:34:armor:0.053:1.802
-R	paladin/holy	34	14964	0	oh	91.16	armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12718	oh	112.75999999999999	int:9:int:1.1:9.9,sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12719	oh	111.86	spi:9:spi:1:9,sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12720	oh	110.06	int:9:int:1.1:9.9,spi:9:spi:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12721	oh	108.71	agi:9:agi:0.65:5.85,sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12722	oh	111.86	sta:9:sta:1.3:11.7,str:9:str:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12723	oh	110.06	int:9:int:1.1:9.9,str:9:str:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12724	oh	106.91	agi:9:agi:0.65:5.85,int:9:int:1.1:9.9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12725	oh	109.16	spi:9:spi:1:9,str:9:str:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12726	oh	106.00999999999999	agi:9:agi:0.65:5.85,spi:9:spi:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12727	oh	106.00999999999999	agi:9:agi:0.65:5.85,str:9:str:1:9,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12728	oh	100.25999999999999	agi:14:agi:0.65:9.1,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12729	oh	106.56	int:14:int:1.1:15.4,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12730	oh	105.16	spi:14:spi:1:14,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12731	oh	109.36	sta:14:sta:1.3:18.2,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12732	oh	105.16	str:14:str:1:14,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12733	oh	105.16	ap:28:ap:0.5:14,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12734	oh	116.75999999999999	sp:16:sp:1.6:25.6,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12735	oh	109.25999999999999	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.5:15,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12736	oh	91.16	armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12740	oh	102.86	sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12741	oh	102.86	sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12742	oh	102.86	sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12743	oh	102.86	sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12744	oh	102.86	sta:9:sta:1.3:11.7,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12745	oh	117.96	int:10:int:1.1:11,sta:6:sta:1.3:7.8,sp:5:sp:1.6:8,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12746	oh	116.16	int:10:int:1.1:11,spi:6:spi:1:6,sp:5:sp:1.6:8,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12747	oh	118.16	spi:6:spi:1:6,sta:10:sta:1.3:13,sp:5:sp:1.6:8,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12748	oh	116.25999999999999	int:6:int:1.1:6.6,sta:10:sta:1.3:13,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12749	oh	113.66	int:10:int:1.1:11,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12750	oh	115.66	spi:6:spi:1:6,sta:10:sta:1.3:13,heal:10:heal:0.1:1,spDmg:3:spDmg:1.5:4.5,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12753	oh	110.16	sta:10:sta:1.3:13,str:6:str:1:6,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12754	oh	112.16	sp:5:sp:1.6:8,sta:10:sta:1.3:13,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12759	oh	121.16	spHoly:20:spHoly:1.5:30,armor:1720:armor:0.053:91.16
-R	paladin/holy	34	14964	12760	oh	91.16	armor:1720:armor:0.053:91.16
-R	paladin/holy	34	15235	0	mh	194.276	dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12718	mh	206.276	int:5:int:1.1:5.5,sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12719	mh	205.776	spi:5:spi:1:5,sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12720	mh	204.776	int:5:int:1.1:5.5,spi:5:spi:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12721	mh	204.026	agi:5:agi:0.65:3.25,sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12722	mh	205.776	sta:5:sta:1.3:6.5,str:5:str:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12723	mh	204.776	int:5:int:1.1:5.5,str:5:str:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12724	mh	203.026	agi:5:agi:0.65:3.25,int:5:int:1.1:5.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12725	mh	204.276	spi:5:spi:1:5,str:5:str:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12726	mh	202.526	agi:5:agi:0.65:3.25,spi:5:spi:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12727	mh	202.526	agi:5:agi:0.65:3.25,str:5:str:1:5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12728	mh	199.476	agi:8:agi:0.65:5.2,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12729	mh	203.07600000000002	int:8:int:1.1:8.8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12730	mh	202.276	spi:8:spi:1:8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12731	mh	204.67600000000002	sta:8:sta:1.3:10.4,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12732	mh	202.276	str:8:str:1:8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12733	mh	202.276	ap:16:ap:0.5:8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12736	mh	194.276	dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12740	mh	200.776	sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12741	mh	200.776	sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12742	mh	200.776	sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12743	mh	200.776	sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12744	mh	200.776	sta:5:sta:1.3:6.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12751	mh	207.526	agi:3:agi:0.65:1.95,ap:7:ap:0.5:3.5,sta:6:sta:1.3:7.8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12752	mh	207.026	agi:3:agi:0.65:1.95,sta:6:sta:1.3:7.8,str:3:str:1:3,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12753	mh	205.07600000000002	sta:6:sta:1.3:7.8,str:3:str:1:3,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12754	mh	206.876	sp:3:sp:1.6:4.8,sta:6:sta:1.3:7.8,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12759	mh	210.776	spHoly:11:spHoly:1.5:16.5,dps:28.57:dps:6.8:194.276
-R	paladin/holy	34	15235	12906	mh	202.14	int:6:int:1.1:6.6,sta:4:sta:1.3:5.2,sp:38:sp:1.6:60.8,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12908	mh	200.94	int:6:int:1.1:6.6,sp:38:sp:1.6:60.8,spi:4:spi:1:4,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12910	mh	202.14	sp:38:sp:1.6:60.8,spi:4:spi:1:4,sta:6:sta:1.3:7.8,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12912	mh	184.83999999999997	spDmg:24:spDmg:1.5:36,heal:71:heal:0.1:7.1,int:4:int:1.1:4.4,sta:6:sta:1.3:7.8,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12913	mh	183.24	int:6:int:1.1:6.6,spDmg:24:spDmg:1.5:36,heal:71:heal:0.1:7.1,spi:4:spi:1:4,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12916	mh	184.44	spDmg:24:spDmg:1.5:36,heal:71:heal:0.1:7.1,spi:4:spi:1:4,sta:6:sta:1.3:7.8,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12917	mh	199.14	sp:38:sp:1.6:60.8,int:8:int:1.1:8.8,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15235	12920	mh	181.44	int:8:int:1.1:8.8,spDmg:24:spDmg:1.5:36,heal:71:heal:0.1:7.1,dps:19.05:dps:6.8:129.54
-R	paladin/holy	34	15477	0	gear	5.353	armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12718	gear	7.753	int:1:int:1.1:1.1,sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12719	gear	7.653	spi:1:spi:1:1,sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12720	gear	7.452999999999999	int:1:int:1.1:1.1,spi:1:spi:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12721	gear	7.303	agi:1:agi:0.65:0.65,sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12722	gear	7.653	sta:1:sta:1.3:1.3,str:1:str:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12723	gear	7.452999999999999	int:1:int:1.1:1.1,str:1:str:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12724	gear	7.103	agi:1:agi:0.65:0.65,int:1:int:1.1:1.1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12725	gear	7.353	spi:1:spi:1:1,str:1:str:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12726	gear	7.003	agi:1:agi:0.65:0.65,spi:1:spi:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12727	gear	7.003	agi:1:agi:0.65:0.65,str:1:str:1:1,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12728	gear	6.653	agi:2:agi:0.65:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12729	gear	7.553	int:2:int:1.1:2.2,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12730	gear	7.353	spi:2:spi:1:2,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12731	gear	7.952999999999999	sta:2:sta:1.3:2.6,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12732	gear	7.353	str:2:str:1:2,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12733	gear	7.353	ap:4:ap:0.5:2,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12734	gear	8.553	sp:2:sp:1.6:3.2,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12735	gear	7.253	heal:4:heal:0.1:0.4,spDmg:1:spDmg:1.5:1.5,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12736	gear	5.353	armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12740	gear	6.653	sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12741	gear	6.653	sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12742	gear	6.653	sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12743	gear	6.653	sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12744	gear	6.653	sta:1:sta:1.3:1.3,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15477	12759	gear	9.853	spHoly:3:spHoly:1.5:4.5,armor:101:armor:0.053:5.353
-R	paladin/holy	34	15945	0	oh	4.6	sta:2:sta:1.3:2.6,spi:2:spi:1:2
-R	paladin/holy	34	16711	0	gear	32.315000000000005	agi:21:agi:0.65:13.65,sta:9:sta:1.3:11.7,hit:0.3:hit:2.9:0.87,armor:115:armor:0.053:6.095
-R	paladin/holy	34	18312	0	gear	108.90100000000001	str:13:str:1:13,sta:20:sta:1.3:26,int:12:int:1.1:13.2,sp:15:sp:1.6:24,armor:617:armor:0.053:32.701
-R	paladin/holy	34	18726	0	gear	23.369	sta:15:sta:1.3:19.5,armor:73:armor:0.053:3.869
-R	paladin/holy	34	19557	0	mh	155.74	str:7:str:1:7,sta:3:sta:1.3:3.9,dps:21.3:dps:6.8:144.84
-R	paladin/holy	34	20129	0	gear	26.021	agi:6:agi:0.65:3.9,str:6:str:1:6,sta:6:sta:1.3:7.8,armor:157:armor:0.053:8.321
-R	paladin/holy	34	22270	0	gear	67.241	str:11:str:1:11,int:10:int:1.1:11,sta:10:sta:1.3:13,sp:7:sp:1.6:11.2,armor:397:armor:0.053:21.041
+R	paladin/holy	34	11994	12739	gear	1.24	agi:2:agi:0.62:1.24
+R	paladin/holy	34	11994	12740	gear	2.25	sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12741	gear	2.25	sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12742	gear	2.25	sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12743	gear	2.25	sta:3:sta:0.75:2.25
+R	paladin/holy	34	11994	12744	gear	2.25	sta:3:sta:0.75:2.25
+R	paladin/holy	34	12790	0	mh	371.358	dps:53.82:dps:6.9:371.358
+R	paladin/holy	34	13183	0	mh	272.343	dps:39.47:dps:6.9:272.343
+R	paladin/holy	34	14122	0	gear	0.518	armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12718	gear	4.218	int:2:int:1.1:2.2,sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12719	gear	4.418	spi:2:spi:1.2:2.4,sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12720	gear	5.117999999999999	int:2:int:1.1:2.2,spi:2:spi:1.2:2.4,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12729	gear	3.8180000000000005	int:3:int:1.1:3.3,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12730	gear	4.117999999999999	spi:3:spi:1.2:3.6,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12731	gear	2.768	sta:3:sta:0.75:2.25,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12734	gear	6.918	sp:4:sp:1.6:6.4,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12735	gear	4.718	heal:7:heal:0.2:1.4,spDmg:2:spDmg:1.4:2.8,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12740	gear	2.018	sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12741	gear	2.018	sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12742	gear	2.018	sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12743	gear	2.018	sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12744	gear	2.018	sta:2:sta:0.75:1.5,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12745	gear	5.0680000000000005	int:2:int:1.1:2.2,sta:1:sta:0.75:0.75,sp:1:sp:1.6:1.6,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12756	gear	0.518	armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12757	gear	0.518	armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12758	gear	0.518	armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12759	gear	6.117999999999999	spHoly:4:spHoly:1.4:5.6,armor:14:armor:0.037:0.518
+R	paladin/holy	34	14122	12761	gear	0.518	armor:14:armor:0.037:0.518
+R	paladin/holy	34	14340	0	gear	17.506	sta:19:sta:0.75:14.25,armor:88:armor:0.037:3.256
+R	paladin/holy	34	14673	0	gear	13.588000000000001	str:3:str:1:3,agi:9:agi:0.62:5.58,sta:5:sta:0.75:3.75,armor:34:armor:0.037:1.258
+R	paladin/holy	34	14964	0	oh	63.63999999999999	armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12718	oh	80.28999999999999	int:9:int:1.1:9.9,sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12719	oh	81.19	spi:9:spi:1.2:10.8,sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12720	oh	84.33999999999999	int:9:int:1.1:9.9,spi:9:spi:1.2:10.8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12721	oh	75.97	agi:9:agi:0.62:5.58,sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12722	oh	79.38999999999999	sta:9:sta:0.75:6.75,str:9:str:1:9,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12723	oh	82.53999999999999	int:9:int:1.1:9.9,str:9:str:1:9,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12724	oh	79.11999999999999	agi:9:agi:0.62:5.58,int:9:int:1.1:9.9,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12725	oh	83.44	spi:9:spi:1.2:10.8,str:9:str:1:9,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12726	oh	80.02	agi:9:agi:0.62:5.58,spi:9:spi:1.2:10.8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12727	oh	78.22	agi:9:agi:0.62:5.58,str:9:str:1:9,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12728	oh	72.32	agi:14:agi:0.62:8.68,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12729	oh	79.03999999999999	int:14:int:1.1:15.4,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12730	oh	80.44	spi:14:spi:1.2:16.8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12731	oh	74.13999999999999	sta:14:sta:0.75:10.5,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12732	oh	77.63999999999999	str:14:str:1:14,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12733	oh	77.63999999999999	ap:28:ap:0.5:14,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12734	oh	89.24	sp:16:sp:1.6:25.6,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12735	oh	83.83999999999999	heal:31:heal:0.2:6.2,spDmg:10:spDmg:1.4:14,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12736	oh	63.63999999999999	armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12740	oh	70.38999999999999	sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12741	oh	70.38999999999999	sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12742	oh	70.38999999999999	sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12743	oh	70.38999999999999	sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12744	oh	70.38999999999999	sta:9:sta:0.75:6.75,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12745	oh	87.13999999999999	int:10:int:1.1:11,sta:6:sta:0.75:4.5,sp:5:sp:1.6:8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12746	oh	89.83999999999999	int:10:int:1.1:11,spi:6:spi:1.2:7.2,sp:5:sp:1.6:8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12747	oh	86.33999999999999	spi:6:spi:1.2:7.2,sta:10:sta:0.75:7.5,sp:5:sp:1.6:8,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12748	oh	83.94	int:6:int:1.1:6.6,sta:10:sta:0.75:7.5,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12749	oh	88.03999999999999	int:10:int:1.1:11,spi:6:spi:1.2:7.2,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12750	oh	84.53999999999999	spi:6:spi:1.2:7.2,sta:10:sta:0.75:7.5,heal:10:heal:0.2:2,spDmg:3:spDmg:1.4:4.2,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12753	oh	77.13999999999999	sta:10:sta:0.75:7.5,str:6:str:1:6,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12754	oh	79.13999999999999	sp:5:sp:1.6:8,sta:10:sta:0.75:7.5,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12759	oh	91.63999999999999	spHoly:20:spHoly:1.4:28,armor:1720:armor:0.037:63.64
+R	paladin/holy	34	14964	12760	oh	63.63999999999999	armor:1720:armor:0.037:63.64
+R	paladin/holy	34	15235	0	mh	197.133	dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12718	mh	206.383	int:5:int:1.1:5.5,sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12719	mh	206.883	spi:5:spi:1.2:6,sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12720	mh	208.633	int:5:int:1.1:5.5,spi:5:spi:1.2:6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12721	mh	203.983	agi:5:agi:0.62:3.1,sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12722	mh	205.883	sta:5:sta:0.75:3.75,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12723	mh	207.633	int:5:int:1.1:5.5,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12724	mh	205.733	agi:5:agi:0.62:3.1,int:5:int:1.1:5.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12725	mh	208.133	spi:5:spi:1.2:6,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12726	mh	206.233	agi:5:agi:0.62:3.1,spi:5:spi:1.2:6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12727	mh	205.233	agi:5:agi:0.62:3.1,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12728	mh	202.09300000000002	agi:8:agi:0.62:4.96,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12729	mh	205.93300000000002	int:8:int:1.1:8.8,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12730	mh	206.733	spi:8:spi:1.2:9.6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12731	mh	203.133	sta:8:sta:0.75:6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12732	mh	205.133	str:8:str:1:8,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12733	mh	205.133	ap:16:ap:0.5:8,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12736	mh	197.133	dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12740	mh	200.883	sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12741	mh	200.883	sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12742	mh	200.883	sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12743	mh	200.883	sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12744	mh	200.883	sta:5:sta:0.75:3.75,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12751	mh	206.993	agi:3:agi:0.62:1.86,ap:7:ap:0.5:3.5,sta:6:sta:0.75:4.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12752	mh	206.493	agi:3:agi:0.62:1.86,sta:6:sta:0.75:4.5,str:3:str:1:3,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12753	mh	204.633	sta:6:sta:0.75:4.5,str:3:str:1:3,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12754	mh	206.43300000000002	sp:3:sp:1.6:4.8,sta:6:sta:0.75:4.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12759	mh	212.53300000000002	spHoly:11:spHoly:1.4:15.4,dps:28.57:dps:6.9:197.133
+R	paladin/holy	34	15235	12906	mh	201.84500000000003	int:6:int:1.1:6.6,sta:4:sta:0.75:3,sp:38:sp:1.6:60.8,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12908	mh	203.64500000000004	int:6:int:1.1:6.6,sp:38:sp:1.6:60.8,spi:4:spi:1.2:4.8,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12910	mh	201.54500000000002	sp:38:sp:1.6:60.8,spi:4:spi:1.2:4.8,sta:6:sta:0.75:4.5,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12912	mh	188.145	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,int:4:int:1.1:4.4,sta:6:sta:0.75:4.5,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12913	mh	190.645	int:6:int:1.1:6.6,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1.2:4.8,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12916	mh	188.54500000000002	spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,spi:4:spi:1.2:4.8,sta:6:sta:0.75:4.5,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12917	mh	201.04500000000002	sp:38:sp:1.6:60.8,int:8:int:1.1:8.8,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15235	12920	mh	188.04500000000002	int:8:int:1.1:8.8,spDmg:24:spDmg:1.4:33.6,heal:71:heal:0.2:14.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	34	15477	0	gear	3.7369999999999997	armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12718	gear	5.587	int:1:int:1.1:1.1,sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12719	gear	5.686999999999999	spi:1:spi:1.2:1.2,sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12720	gear	6.036999999999999	int:1:int:1.1:1.1,spi:1:spi:1.2:1.2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12721	gear	5.106999999999999	agi:1:agi:0.62:0.62,sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12722	gear	5.487	sta:1:sta:0.75:0.75,str:1:str:1:1,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12723	gear	5.837	int:1:int:1.1:1.1,str:1:str:1:1,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12724	gear	5.457	agi:1:agi:0.62:0.62,int:1:int:1.1:1.1,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12725	gear	5.936999999999999	spi:1:spi:1.2:1.2,str:1:str:1:1,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12726	gear	5.5569999999999995	agi:1:agi:0.62:0.62,spi:1:spi:1.2:1.2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12727	gear	5.356999999999999	agi:1:agi:0.62:0.62,str:1:str:1:1,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12728	gear	4.976999999999999	agi:2:agi:0.62:1.24,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12729	gear	5.936999999999999	int:2:int:1.1:2.2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12730	gear	6.137	spi:2:spi:1.2:2.4,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12731	gear	5.237	sta:2:sta:0.75:1.5,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12732	gear	5.737	str:2:str:1:2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12733	gear	5.737	ap:4:ap:0.5:2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12734	gear	6.936999999999999	sp:2:sp:1.6:3.2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12735	gear	5.936999999999999	heal:4:heal:0.2:0.8,spDmg:1:spDmg:1.4:1.4,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12736	gear	3.7369999999999997	armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12740	gear	4.487	sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12741	gear	4.487	sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12742	gear	4.487	sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12743	gear	4.487	sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12744	gear	4.487	sta:1:sta:0.75:0.75,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15477	12759	gear	7.936999999999999	spHoly:3:spHoly:1.4:4.2,armor:101:armor:0.037:3.737
+R	paladin/holy	34	15945	0	oh	3.9	sta:2:sta:0.75:1.5,spi:2:spi:1.2:2.4
+R	paladin/holy	34	16711	0	gear	24.924999999999997	agi:21:agi:0.62:13.02,sta:9:sta:0.75:6.75,hit:0.3:hit:3:0.9,armor:115:armor:0.037:4.255
+R	paladin/holy	34	18312	0	gear	88.029	str:13:str:1:13,sta:20:sta:0.75:15,int:12:int:1.1:13.2,sp:15:sp:1.6:24,armor:617:armor:0.037:22.829
+R	paladin/holy	34	18726	0	gear	13.951	sta:15:sta:0.75:11.25,armor:73:armor:0.037:2.701
+R	paladin/holy	34	19557	0	mh	156.22	str:7:str:1:7,sta:3:sta:0.75:2.25,dps:21.3:dps:6.9:146.97
+R	paladin/holy	34	20129	0	gear	20.028999999999996	agi:6:agi:0.62:3.72,str:6:str:1:6,sta:6:sta:0.75:4.5,armor:157:armor:0.037:5.809
+R	paladin/holy	34	22270	0	gear	55.389	str:11:str:1:11,int:10:int:1.1:11,sta:10:sta:0.75:7.5,sp:7:sp:1.6:11.2,armor:397:armor:0.037:14.689
 R	paladin/holy	34	22400	0	ranged	0.0	
-R	paladin/holy	34	22967	0	gear	53.329	sta:25:sta:1.3:32.5,armor:393:armor:0.053:20.829
-R	paladin/holy	34	250491	0	gear	29.552	int:5:int:1.1:5.5,sta:4:sta:1.3:5.2,spDmg:5:spDmg:1.5:7.5,heal:16:heal:0.1:1.6,armor:184:armor:0.053:9.752
-R	paladin/holy	34	252507	0	gear	27.727999999999998	sta:10:sta:1.3:13,spDmg:6:spDmg:1.5:9,heal:17:heal:0.1:1.7,armor:76:armor:0.053:4.028
-R	paladin/holy	34	254111	0	gear	29.662000000000006	int:9:int:1.1:9.9,sta:13:sta:1.3:16.9,armor:54:armor:0.053:2.862
-R	paladin/holy	34	270033	0	gear	7.667	agi:4:agi:0.65:2.6,str:3:str:1:3,armor:39:armor:0.053:2.067
-R	paladin/holy	34	271956	0	gear	55.126000000000005	agi:27:agi:0.65:17.55,sta:12:sta:1.3:15.6,crit:1:crit:4.9:4.9,crit:1:spellCrit:0.54:0.54,armor:312:armor:0.053:16.536
-R	paladin/holy	34	272958	0	gear	87.436	int:27:int:1.1:29.7,sta:12:sta:1.3:15.6,sp:16:sp:1.6:25.6,armor:312:armor:0.053:16.536
-R	paladin/holy	34	276399	0	gear	87.93100000000001	sta:18:sta:1.3:23.4,mp5:7:mp5:1.4:9.8,heal:35:heal:0.1:3.5,spDmg:12:spDmg:1.5:18,armor:627:armor:0.053:33.231
-R	paladin/holy	34	277235	0	gear	45.815	str:14:str:1:14,sta:10:sta:1.3:13,armor:355:armor:0.053:18.815
-R	paladin/holy	34	282560	0	gear	51.989000000000004	int:10:int:1.1:11,sta:13:sta:1.3:16.9,sp:8:sp:1.6:12.8,armor:213:armor:0.053:11.289
-R	paladin/holy	34	286609	0	oh	100.128	spi:6:spi:1:6,armor:1776:armor:0.053:94.128
+R	paladin/holy	34	22967	0	gear	33.291	sta:25:sta:0.75:18.75,armor:393:armor:0.037:14.541
+R	paladin/holy	34	250491	0	gear	25.508	int:5:int:1.1:5.5,sta:4:sta:0.75:3,spDmg:5:spDmg:1.4:7,heal:16:heal:0.2:3.2,armor:184:armor:0.037:6.808
+R	paladin/holy	34	252507	0	gear	22.112	sta:10:sta:0.75:7.5,spDmg:6:spDmg:1.4:8.4,heal:17:heal:0.2:3.4,armor:76:armor:0.037:2.812
+R	paladin/holy	34	254111	0	gear	21.648	int:9:int:1.1:9.9,sta:13:sta:0.75:9.75,armor:54:armor:0.037:1.998
+R	paladin/holy	34	270033	0	gear	6.923	agi:4:agi:0.62:2.48,str:3:str:1:3,armor:39:armor:0.037:1.443
+R	paladin/holy	34	271956	0	gear	42.99399999999999	agi:27:agi:0.62:16.74,sta:12:sta:0.75:9,crit:1:crit:5.1:5.1,crit:1:spellCrit:0.61:0.61,armor:312:armor:0.037:11.544
+R	paladin/holy	34	272958	0	gear	75.84400000000001	int:27:int:1.1:29.7,sta:12:sta:0.75:9,sp:16:sp:1.6:25.6,armor:312:armor:0.037:11.544
+R	paladin/holy	34	276399	0	gear	70.29899999999999	sta:18:sta:0.75:13.5,mp5:7:mp5:1.4:9.8,heal:35:heal:0.2:7,spDmg:12:spDmg:1.4:16.8,armor:627:armor:0.037:23.199
+R	paladin/holy	34	277235	0	gear	34.635	str:14:str:1:14,sta:10:sta:0.75:7.5,armor:355:armor:0.037:13.135
+R	paladin/holy	34	282560	0	gear	41.431	int:10:int:1.1:11,sta:13:sta:0.75:9.75,sp:8:sp:1.6:12.8,armor:213:armor:0.037:7.881
+R	paladin/holy	34	286609	0	oh	72.912	spi:6:spi:1.2:7.2,armor:1776:armor:0.037:65.712
 R	paladin/holy	45	25	0	mh	7.245000000000001	dps:1.05:dps:6.9:7.245
-R	paladin/holy	45	1315	0	gear	41.0	sta:10:sta:2.6:26,spi:15:spi:1:15
-R	paladin/holy	45	1808	0	gear	5.254	armor:74:armor:0.071:5.254
+R	paladin/holy	45	1315	0	gear	36.5	sta:10:sta:1.7:17,spi:15:spi:1.3:19.5
+R	paladin/holy	45	1808	0	gear	4.07	armor:74:armor:0.055:4.07
 R	paladin/holy	45	1990	0	mh	170.49900000000002	dps:24.71:dps:6.9:170.499
-R	paladin/holy	45	1990	12718	mh	210.09900000000002	int:9:int:1.8:16.2,sta:9:sta:2.6:23.4,dps:24.71:dps:6.9:170.499
-R	paladin/holy	45	1990	12905	mh	223.622	int:11:int:1.8:19.8,sta:7:sta:2.6:18.2,sp:28:sp:2.1:58.8,dps:18.38:dps:6.9:126.822
-R	paladin/holy	45	2614	0	gear	2.0589999999999997	armor:29:armor:0.071:2.059
-R	paladin/holy	45	3158	0	gear	1.8459999999999999	armor:26:armor:0.071:1.846
+R	paladin/holy	45	1990	12718	mh	201.09900000000002	int:9:int:1.7:15.3,sta:9:sta:1.7:15.3,dps:24.71:dps:6.9:170.499
+R	paladin/holy	45	1990	12905	mh	216.222	int:11:int:1.7:18.7,sta:7:sta:1.7:11.9,sp:28:sp:2.1:58.8,dps:18.38:dps:6.9:126.822
+R	paladin/holy	45	2614	0	gear	1.595	armor:29:armor:0.055:1.595
+R	paladin/holy	45	3158	0	gear	1.43	armor:26:armor:0.055:1.43
 R	paladin/holy	45	3570	0	mh	58.028	str:2:str:1:2,dps:8.12:dps:6.9:56.028
-R	paladin/holy	45	4068	0	oh	91.773	sta:9:sta:2.6:23.4,armor:963:armor:0.071:68.373
+R	paladin/holy	45	4068	0	oh	68.265	sta:9:sta:1.7:15.3,armor:963:armor:0.055:52.965
 R	paladin/holy	45	4570	0	mh	69.0	dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12718	mh	82.2	int:3:int:1.8:5.4,sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12719	mh	79.8	spi:3:spi:1:3,sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12720	mh	77.4	int:3:int:1.8:5.4,spi:3:spi:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12721	mh	79.62	agi:3:agi:0.94:2.82,sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12722	mh	79.8	sta:3:sta:2.6:7.8,str:3:str:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12723	mh	77.4	int:3:int:1.8:5.4,str:3:str:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12724	mh	77.22	agi:3:agi:0.94:2.82,int:3:int:1.8:5.4,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12725	mh	75.0	spi:3:spi:1:3,str:3:str:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12726	mh	74.82	agi:3:agi:0.94:2.82,spi:3:spi:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12727	mh	74.82	agi:3:agi:0.94:2.82,str:3:str:1:3,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12728	mh	72.76	agi:4:agi:0.94:3.76,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12729	mh	76.2	int:4:int:1.8:7.2,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12730	mh	73.0	spi:4:spi:1:4,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12731	mh	79.4	sta:4:sta:2.6:10.4,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12718	mh	79.2	int:3:int:1.7:5.1,sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12719	mh	78.0	spi:3:spi:1.3:3.9,sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12720	mh	78.0	int:3:int:1.7:5.1,spi:3:spi:1.3:3.9,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12721	mh	76.44	agi:3:agi:0.78:2.34,sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12722	mh	77.1	sta:3:sta:1.7:5.1,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12723	mh	77.1	int:3:int:1.7:5.1,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12724	mh	76.44	agi:3:agi:0.78:2.34,int:3:int:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12725	mh	75.9	spi:3:spi:1.3:3.9,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12726	mh	75.24	agi:3:agi:0.78:2.34,spi:3:spi:1.3:3.9,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12727	mh	74.34	agi:3:agi:0.78:2.34,str:3:str:1:3,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12728	mh	72.12	agi:4:agi:0.78:3.12,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12729	mh	75.8	int:4:int:1.7:6.8,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12730	mh	74.2	spi:4:spi:1.3:5.2,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12731	mh	75.8	sta:4:sta:1.7:6.8,dps:10:dps:6.9:69
 R	paladin/holy	45	4570	12732	mh	73.0	str:4:str:1:4,dps:10:dps:6.9:69
 R	paladin/holy	45	4570	12733	mh	73.0	ap:8:ap:0.5:4,dps:10:dps:6.9:69
 R	paladin/holy	45	4570	12736	mh	69.0	dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12740	mh	76.8	sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12741	mh	76.8	sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12742	mh	76.8	sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12743	mh	76.8	sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12744	mh	76.8	sta:3:sta:2.6:7.8,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12740	mh	74.1	sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12741	mh	74.1	sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12742	mh	74.1	sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12743	mh	74.1	sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
+R	paladin/holy	45	4570	12744	mh	74.1	sta:3:sta:1.7:5.1,dps:10:dps:6.9:69
 R	paladin/holy	45	4570	12759	mh	81.0	spHoly:6:spHoly:2:12,dps:10:dps:6.9:69
-R	paladin/holy	45	4570	12918	mh	76.302	sp:8:sp:2.1:16.8,int:4:int:1.8:7.2,dps:7.58:dps:6.9:52.302
-R	paladin/holy	45	4570	12919	mh	71.00200000000001	spDmg:5:spDmg:2:10,heal:15:heal:0.1:1.5,int:4:int:1.8:7.2,dps:7.58:dps:6.9:52.302
+R	paladin/holy	45	4570	12918	mh	75.90200000000002	sp:8:sp:2.1:16.8,int:4:int:1.7:6.8,dps:7.58:dps:6.9:52.302
+R	paladin/holy	45	4570	12919	mh	70.602	spDmg:5:spDmg:2:10,heal:15:heal:0.1:1.5,int:4:int:1.7:6.8,dps:7.58:dps:6.9:52.302
 R	paladin/holy	45	5079	0	gear	0.0	
-R	paladin/holy	45	6063	0	gear	3.905	armor:55:armor:0.071:3.905
-R	paladin/holy	45	6540	0	gear	1.9879999999999998	armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12718	gear	15.188	int:3:int:1.8:5.4,sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12719	gear	12.788	spi:3:spi:1:3,sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12720	gear	10.388	int:3:int:1.8:5.4,spi:3:spi:1:3,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12729	gear	10.988	int:5:int:1.8:9,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12730	gear	6.9879999999999995	spi:5:spi:1:5,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12731	gear	14.988	sta:5:sta:2.6:13,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12734	gear	14.588000000000001	sp:6:sp:2.1:12.6,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12735	gear	11.088	heal:11:heal:0.1:1.1,spDmg:4:spDmg:2:8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12740	gear	9.788	sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12741	gear	9.788	sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12742	gear	9.788	sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12743	gear	9.788	sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12744	gear	9.788	sta:3:sta:2.6:7.8,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12745	gear	18.588	int:4:int:1.8:7.2,sta:2:sta:2.6:5.2,sp:2:sp:2.1:4.2,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12756	gear	1.9879999999999998	armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12757	gear	1.9879999999999998	armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12758	gear	1.9879999999999998	armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12759	gear	15.988	spHoly:7:spHoly:2:14,armor:28:armor:0.071:1.988
-R	paladin/holy	45	6540	12761	gear	1.9879999999999998	armor:28:armor:0.071:1.988
-R	paladin/holy	45	6557	0	gear	3.4789999999999996	armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12718	gear	12.279	int:2:int:1.8:3.6,sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12719	gear	10.679	spi:2:spi:1:2,sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12720	gear	9.078999999999999	int:2:int:1.8:3.6,spi:2:spi:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12721	gear	10.559	agi:2:agi:0.94:1.88,sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12722	gear	10.679	sta:2:sta:2.6:5.2,str:2:str:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12723	gear	9.078999999999999	int:2:int:1.8:3.6,str:2:str:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12724	gear	8.959	agi:2:agi:0.94:1.88,int:2:int:1.8:3.6,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12725	gear	7.478999999999999	spi:2:spi:1:2,str:2:str:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12726	gear	7.359	agi:2:agi:0.94:1.88,spi:2:spi:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12727	gear	7.359	agi:2:agi:0.94:1.88,str:2:str:1:2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12728	gear	6.2989999999999995	agi:3:agi:0.94:2.82,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12729	gear	8.879	int:3:int:1.8:5.4,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12730	gear	6.478999999999999	spi:3:spi:1:3,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12731	gear	11.279	sta:3:sta:2.6:7.8,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12732	gear	6.478999999999999	str:3:str:1:3,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12733	gear	6.478999999999999	ap:6:ap:0.5:3,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12734	gear	11.879	sp:4:sp:2.1:8.4,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12735	gear	8.179	heal:7:heal:0.1:0.7,spDmg:2:spDmg:2:4,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12736	gear	3.4789999999999996	armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12740	gear	8.679	sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12741	gear	8.679	sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12742	gear	8.679	sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12743	gear	8.679	sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12744	gear	8.679	sta:2:sta:2.6:5.2,armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12756	gear	3.4789999999999996	armor:49:armor:0.071:3.479
-R	paladin/holy	45	6557	12760	gear	3.4789999999999996	armor:49:armor:0.071:3.479
-R	paladin/holy	45	7047	0	gear	6.846	spi:5:spi:1:5,armor:26:armor:0.071:1.846
-R	paladin/holy	45	7538	0	gear	18.673	armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12718	gear	75.873	int:13:int:1.8:23.4,sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12719	gear	65.473	spi:13:spi:1:13,sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12720	gear	55.07300000000001	int:13:int:1.8:23.4,spi:13:spi:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12721	gear	64.693	agi:13:agi:0.94:12.22,sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12722	gear	65.473	sta:13:sta:2.6:33.8,str:13:str:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12723	gear	55.07300000000001	int:13:int:1.8:23.4,str:13:str:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12724	gear	54.293000000000006	agi:13:agi:0.94:12.22,int:13:int:1.8:23.4,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12725	gear	44.673	spi:13:spi:1:13,str:13:str:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12726	gear	43.893	agi:13:agi:0.94:12.22,spi:13:spi:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12727	gear	43.893	agi:13:agi:0.94:12.22,str:13:str:1:13,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12728	gear	37.473	agi:20:agi:0.94:18.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12729	gear	54.673	int:20:int:1.8:36,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12730	gear	38.673	spi:20:spi:1:20,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12731	gear	70.673	sta:20:sta:2.6:52,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12732	gear	38.673	str:20:str:1:20,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12733	gear	38.673	ap:40:ap:0.5:20,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12734	gear	66.973	sp:23:sp:2.1:48.3,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12735	gear	53.07299999999999	heal:44:heal:0.1:4.4,spDmg:15:spDmg:2:30,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12740	gear	52.473	sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12741	gear	52.473	sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12742	gear	52.473	sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12743	gear	52.473	sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12744	gear	52.473	sta:13:sta:2.6:33.8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12745	gear	81.173	int:15:int:1.8:27,sta:8:sta:2.6:20.8,sp:7:sp:2.1:14.7,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12746	gear	68.373	int:15:int:1.8:27,spi:8:spi:1:8,sp:7:sp:2.1:14.7,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12747	gear	80.373	spi:8:spi:1:8,sta:15:sta:2.6:39,sp:7:sp:2.1:14.7,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12748	gear	83.473	int:8:int:1.8:14.4,sta:15:sta:2.6:39,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12749	gear	65.073	int:15:int:1.8:27,spi:8:spi:1:8,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12750	gear	77.073	spi:8:spi:1:8,sta:15:sta:2.6:39,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12751	gear	71.313	agi:6:agi:0.94:5.64,ap:16:ap:0.5:8,sta:15:sta:2.6:39,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12752	gear	71.193	agi:8:agi:0.94:7.52,sta:15:sta:2.6:39,str:6:str:1:6,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12755	gear	80.373	sp:7:sp:2.1:14.7,sta:15:sta:2.6:39,str:8:str:1:8,armor:263:armor:0.071:18.673
-R	paladin/holy	45	7538	12760	gear	18.673	armor:263:armor:0.071:18.673
-R	paladin/holy	45	7922	0	gear	65.21000000000001	str:12:str:1:12,sta:12:sta:2.6:31.2,armor:310:armor:0.071:22.01
-R	paladin/holy	45	8192	0	gear	29.445999999999998	agi:11:agi:0.94:10.34,sta:5:sta:2.6:13,armor:86:armor:0.071:6.106
-R	paladin/holy	45	9458	0	oh	58.096	spi:3:spi:1:3,armor:776:armor:0.071:55.096
-R	paladin/holy	45	9834	0	gear	5.183	armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12718	gear	31.583000000000002	int:6:int:1.8:10.8,sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12719	gear	26.783	spi:6:spi:1:6,sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12720	gear	21.983	int:6:int:1.8:10.8,spi:6:spi:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12721	gear	26.423000000000002	agi:6:agi:0.94:5.64,sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12722	gear	26.783	sta:6:sta:2.6:15.6,str:6:str:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12723	gear	21.983	int:6:int:1.8:10.8,str:6:str:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12724	gear	21.623	agi:6:agi:0.94:5.64,int:6:int:1.8:10.8,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12725	gear	17.183	spi:6:spi:1:6,str:6:str:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12726	gear	16.823	agi:6:agi:0.94:5.64,spi:6:spi:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12727	gear	16.823	agi:6:agi:0.94:5.64,str:6:str:1:6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12728	gear	13.642999999999999	agi:9:agi:0.94:8.46,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12729	gear	21.383	int:9:int:1.8:16.2,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12730	gear	14.183	spi:9:spi:1:9,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12731	gear	28.583000000000002	sta:9:sta:2.6:23.4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12732	gear	14.183	str:9:str:1:9,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12733	gear	14.183	ap:18:ap:0.5:9,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12734	gear	28.283	sp:11:sp:2.1:23.1,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12735	gear	21.183	heal:20:heal:0.1:2,spDmg:7:spDmg:2:14,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12736	gear	5.183	armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12740	gear	20.783	sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12741	gear	20.783	sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12742	gear	20.783	sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12743	gear	20.783	sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12744	gear	20.783	sta:6:sta:2.6:15.6,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12745	gear	34.483000000000004	int:7:int:1.8:12.6,sta:4:sta:2.6:10.4,sp:3:sp:2.1:6.3,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12746	gear	28.083000000000002	int:7:int:1.8:12.6,spi:4:spi:1:4,sp:3:sp:2.1:6.3,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12747	gear	33.683	spi:4:spi:1:4,sta:7:sta:2.6:18.2,sp:3:sp:2.1:6.3,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12748	gear	35.183	int:4:int:1.8:7.2,sta:7:sta:2.6:18.2,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12749	gear	26.383000000000003	int:7:int:1.8:12.6,spi:4:spi:1:4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12750	gear	31.983	spi:4:spi:1:4,sta:7:sta:2.6:18.2,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12751	gear	29.703	agi:3:agi:0.94:2.82,ap:7:ap:0.5:3.5,sta:7:sta:2.6:18.2,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12752	gear	30.143	agi:4:agi:0.94:3.76,sta:7:sta:2.6:18.2,str:3:str:1:3,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12753	gear	27.383	sta:7:sta:2.6:18.2,str:4:str:1:4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12755	gear	33.683	sp:3:sp:2.1:6.3,sta:7:sta:2.6:18.2,str:4:str:1:4,armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12756	gear	5.183	armor:73:armor:0.071:5.183
-R	paladin/holy	45	9834	12760	gear	5.183	armor:73:armor:0.071:5.183
-R	paladin/holy	45	10087	0	gear	19.738	armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12718	gear	59.338	int:9:int:1.8:16.2,sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12719	gear	52.138000000000005	spi:9:spi:1:9,sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12720	gear	44.938	int:9:int:1.8:16.2,spi:9:spi:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12721	gear	51.598	agi:9:agi:0.94:8.46,sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12722	gear	52.138000000000005	sta:9:sta:2.6:23.4,str:9:str:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12723	gear	44.938	int:9:int:1.8:16.2,str:9:str:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12724	gear	44.397999999999996	agi:9:agi:0.94:8.46,int:9:int:1.8:16.2,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12725	gear	37.738	spi:9:spi:1:9,str:9:str:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12726	gear	37.198	agi:9:agi:0.94:8.46,spi:9:spi:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12727	gear	37.198	agi:9:agi:0.94:8.46,str:9:str:1:9,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12728	gear	32.897999999999996	agi:14:agi:0.94:13.16,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12729	gear	44.938	int:14:int:1.8:25.2,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12730	gear	33.738	spi:14:spi:1:14,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12731	gear	56.138	sta:14:sta:2.6:36.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12732	gear	33.738	str:14:str:1:14,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12733	gear	33.738	ap:28:ap:0.5:14,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12734	gear	53.338	sp:16:sp:2.1:33.6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12735	gear	42.838	heal:31:heal:0.1:3.1,spDmg:10:spDmg:2:20,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12736	gear	19.738	armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12740	gear	43.138000000000005	sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12741	gear	43.138000000000005	sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12742	gear	43.138000000000005	sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12743	gear	43.138000000000005	sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12744	gear	43.138000000000005	sta:9:sta:2.6:23.4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12748	gear	63.538	int:6:int:1.8:10.8,sta:10:sta:2.6:26,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12749	gear	50.738	int:10:int:1.8:18,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12750	gear	58.738	spi:6:spi:1:6,sta:10:sta:2.6:26,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12752	gear	55.378	agi:6:agi:0.94:5.64,sta:10:sta:2.6:26,str:4:str:1:4,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12753	gear	51.738	sta:10:sta:2.6:26,str:6:str:1:6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12754	gear	56.238	sp:5:sp:2.1:10.5,sta:10:sta:2.6:26,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12755	gear	62.238	sp:5:sp:2.1:10.5,sta:10:sta:2.6:26,str:6:str:1:6,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10087	12759	gear	59.738	spHoly:20:spHoly:2:40,armor:278:armor:0.071:19.738
-R	paladin/holy	45	10368	0	gear	107.148	str:15:str:1:15,sta:14:sta:2.6:36.4,spi:14:spi:1:14,armor:588:armor:0.071:41.748
-R	paladin/holy	45	11187	0	gear	0.284	armor:4:armor:0.071:0.284
+R	paladin/holy	45	6063	0	gear	3.025	armor:55:armor:0.055:3.025
+R	paladin/holy	45	6540	0	gear	1.54	armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12718	gear	11.739999999999998	int:3:int:1.7:5.1,sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12719	gear	10.54	spi:3:spi:1.3:3.9,sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12720	gear	10.54	int:3:int:1.7:5.1,spi:3:spi:1.3:3.9,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12729	gear	10.04	int:5:int:1.7:8.5,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12730	gear	8.04	spi:5:spi:1.3:6.5,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12731	gear	10.04	sta:5:sta:1.7:8.5,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12734	gear	14.14	sp:6:sp:2.1:12.6,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12735	gear	10.64	heal:11:heal:0.1:1.1,spDmg:4:spDmg:2:8,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12740	gear	6.64	sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12741	gear	6.64	sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12742	gear	6.64	sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12743	gear	6.64	sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12744	gear	6.64	sta:3:sta:1.7:5.1,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12745	gear	15.939999999999998	int:4:int:1.7:6.8,sta:2:sta:1.7:3.4,sp:2:sp:2.1:4.2,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12756	gear	1.54	armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12757	gear	1.54	armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12758	gear	1.54	armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12759	gear	15.54	spHoly:7:spHoly:2:14,armor:28:armor:0.055:1.54
+R	paladin/holy	45	6540	12761	gear	1.54	armor:28:armor:0.055:1.54
+R	paladin/holy	45	6557	0	gear	2.695	armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12718	gear	9.495	int:2:int:1.7:3.4,sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12719	gear	8.695	spi:2:spi:1.3:2.6,sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12720	gear	8.695	int:2:int:1.7:3.4,spi:2:spi:1.3:2.6,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12721	gear	7.654999999999999	agi:2:agi:0.78:1.56,sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12722	gear	8.095	sta:2:sta:1.7:3.4,str:2:str:1:2,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12723	gear	8.095	int:2:int:1.7:3.4,str:2:str:1:2,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12724	gear	7.654999999999999	agi:2:agi:0.78:1.56,int:2:int:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12725	gear	7.295	spi:2:spi:1.3:2.6,str:2:str:1:2,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12726	gear	6.855	agi:2:agi:0.78:1.56,spi:2:spi:1.3:2.6,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12727	gear	6.255	agi:2:agi:0.78:1.56,str:2:str:1:2,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12728	gear	5.035	agi:3:agi:0.78:2.34,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12729	gear	7.795	int:3:int:1.7:5.1,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12730	gear	6.595000000000001	spi:3:spi:1.3:3.9,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12731	gear	7.795	sta:3:sta:1.7:5.1,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12732	gear	5.695	str:3:str:1:3,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12733	gear	5.695	ap:6:ap:0.5:3,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12734	gear	11.095	sp:4:sp:2.1:8.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12735	gear	7.395	heal:7:heal:0.1:0.7,spDmg:2:spDmg:2:4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12736	gear	2.695	armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12740	gear	6.095	sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12741	gear	6.095	sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12742	gear	6.095	sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12743	gear	6.095	sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12744	gear	6.095	sta:2:sta:1.7:3.4,armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12756	gear	2.695	armor:49:armor:0.055:2.695
+R	paladin/holy	45	6557	12760	gear	2.695	armor:49:armor:0.055:2.695
+R	paladin/holy	45	7047	0	gear	7.93	spi:5:spi:1.3:6.5,armor:26:armor:0.055:1.43
+R	paladin/holy	45	7538	0	gear	14.465	armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12718	gear	58.66499999999999	int:13:int:1.7:22.1,sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12719	gear	53.465	spi:13:spi:1.3:16.9,sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12720	gear	53.465	int:13:int:1.7:22.1,spi:13:spi:1.3:16.9,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12721	gear	46.705	agi:13:agi:0.78:10.14,sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12722	gear	49.565	sta:13:sta:1.7:22.1,str:13:str:1:13,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12723	gear	49.565	int:13:int:1.7:22.1,str:13:str:1:13,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12724	gear	46.705	agi:13:agi:0.78:10.14,int:13:int:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12725	gear	44.365	spi:13:spi:1.3:16.9,str:13:str:1:13,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12726	gear	41.505	agi:13:agi:0.78:10.14,spi:13:spi:1.3:16.9,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12727	gear	37.605000000000004	agi:13:agi:0.78:10.14,str:13:str:1:13,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12728	gear	30.065	agi:20:agi:0.78:15.6,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12729	gear	48.465	int:20:int:1.7:34,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12730	gear	40.465	spi:20:spi:1.3:26,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12731	gear	48.465	sta:20:sta:1.7:34,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12732	gear	34.465	str:20:str:1:20,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12733	gear	34.465	ap:40:ap:0.5:20,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12734	gear	62.765	sp:23:sp:2.1:48.3,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12735	gear	48.864999999999995	heal:44:heal:0.1:4.4,spDmg:15:spDmg:2:30,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12740	gear	36.565	sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12741	gear	36.565	sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12742	gear	36.565	sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12743	gear	36.565	sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12744	gear	36.565	sta:13:sta:1.7:22.1,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12745	gear	68.265	int:15:int:1.7:25.5,sta:8:sta:1.7:13.6,sp:7:sp:2.1:14.7,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12746	gear	65.065	int:15:int:1.7:25.5,spi:8:spi:1.3:10.4,sp:7:sp:2.1:14.7,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12747	gear	65.065	spi:8:spi:1.3:10.4,sta:15:sta:1.7:25.5,sp:7:sp:2.1:14.7,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12748	gear	64.965	int:8:int:1.7:13.6,sta:15:sta:1.7:25.5,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12749	gear	61.765	int:15:int:1.7:25.5,spi:8:spi:1.3:10.4,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12750	gear	61.765	spi:8:spi:1.3:10.4,sta:15:sta:1.7:25.5,heal:14:heal:0.1:1.4,spDmg:5:spDmg:2:10,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12751	gear	52.644999999999996	agi:6:agi:0.78:4.68,ap:16:ap:0.5:8,sta:15:sta:1.7:25.5,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12752	gear	52.205	agi:8:agi:0.78:6.24,sta:15:sta:1.7:25.5,str:6:str:1:6,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12755	gear	62.665000000000006	sp:7:sp:2.1:14.7,sta:15:sta:1.7:25.5,str:8:str:1:8,armor:263:armor:0.055:14.465
+R	paladin/holy	45	7538	12760	gear	14.465	armor:263:armor:0.055:14.465
+R	paladin/holy	45	7922	0	gear	49.45	str:12:str:1:12,sta:12:sta:1.7:20.4,armor:310:armor:0.055:17.05
+R	paladin/holy	45	8192	0	gear	21.81	agi:11:agi:0.78:8.58,sta:5:sta:1.7:8.5,armor:86:armor:0.055:4.73
+R	paladin/holy	45	9458	0	oh	46.58	spi:3:spi:1.3:3.9,armor:776:armor:0.055:42.68
+R	paladin/holy	45	9834	0	gear	4.015	armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12718	gear	24.415	int:6:int:1.7:10.2,sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12719	gear	22.015	spi:6:spi:1.3:7.8,sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12720	gear	22.015	int:6:int:1.7:10.2,spi:6:spi:1.3:7.8,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12721	gear	18.895	agi:6:agi:0.78:4.68,sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12722	gear	20.215	sta:6:sta:1.7:10.2,str:6:str:1:6,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12723	gear	20.215	int:6:int:1.7:10.2,str:6:str:1:6,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12724	gear	18.895	agi:6:agi:0.78:4.68,int:6:int:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12725	gear	17.815	spi:6:spi:1.3:7.8,str:6:str:1:6,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12726	gear	16.495	agi:6:agi:0.78:4.68,spi:6:spi:1.3:7.8,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12727	gear	14.695	agi:6:agi:0.78:4.68,str:6:str:1:6,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12728	gear	11.035	agi:9:agi:0.78:7.02,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12729	gear	19.314999999999998	int:9:int:1.7:15.3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12730	gear	15.715	spi:9:spi:1.3:11.7,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12731	gear	19.314999999999998	sta:9:sta:1.7:15.3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12732	gear	13.015	str:9:str:1:9,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12733	gear	13.015	ap:18:ap:0.5:9,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12734	gear	27.115000000000002	sp:11:sp:2.1:23.1,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12735	gear	20.015	heal:20:heal:0.1:2,spDmg:7:spDmg:2:14,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12736	gear	4.015	armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12740	gear	14.215	sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12741	gear	14.215	sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12742	gear	14.215	sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12743	gear	14.215	sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12744	gear	14.215	sta:6:sta:1.7:10.2,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12745	gear	29.015	int:7:int:1.7:11.9,sta:4:sta:1.7:6.8,sp:3:sp:2.1:6.3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12746	gear	27.415000000000003	int:7:int:1.7:11.9,spi:4:spi:1.3:5.2,sp:3:sp:2.1:6.3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12747	gear	27.415000000000003	spi:4:spi:1.3:5.2,sta:7:sta:1.7:11.9,sp:3:sp:2.1:6.3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12748	gear	27.315	int:4:int:1.7:6.8,sta:7:sta:1.7:11.9,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12749	gear	25.715000000000003	int:7:int:1.7:11.9,spi:4:spi:1.3:5.2,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12750	gear	25.715000000000003	spi:4:spi:1.3:5.2,sta:7:sta:1.7:11.9,heal:6:heal:0.1:0.6,spDmg:2:spDmg:2:4,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12751	gear	21.755000000000003	agi:3:agi:0.78:2.34,ap:7:ap:0.5:3.5,sta:7:sta:1.7:11.9,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12752	gear	22.035	agi:4:agi:0.78:3.12,sta:7:sta:1.7:11.9,str:3:str:1:3,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12753	gear	19.915	sta:7:sta:1.7:11.9,str:4:str:1:4,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12755	gear	26.215000000000003	sp:3:sp:2.1:6.3,sta:7:sta:1.7:11.9,str:4:str:1:4,armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12756	gear	4.015	armor:73:armor:0.055:4.015
+R	paladin/holy	45	9834	12760	gear	4.015	armor:73:armor:0.055:4.015
+R	paladin/holy	45	10087	0	gear	15.290000000000001	armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12718	gear	45.89	int:9:int:1.7:15.3,sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12719	gear	42.29	spi:9:spi:1.3:11.7,sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12720	gear	42.29	int:9:int:1.7:15.3,spi:9:spi:1.3:11.7,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12721	gear	37.61	agi:9:agi:0.78:7.02,sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12722	gear	39.589999999999996	sta:9:sta:1.7:15.3,str:9:str:1:9,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12723	gear	39.589999999999996	int:9:int:1.7:15.3,str:9:str:1:9,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12724	gear	37.61	agi:9:agi:0.78:7.02,int:9:int:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12725	gear	35.99	spi:9:spi:1.3:11.7,str:9:str:1:9,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12726	gear	34.010000000000005	agi:9:agi:0.78:7.02,spi:9:spi:1.3:11.7,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12727	gear	31.310000000000002	agi:9:agi:0.78:7.02,str:9:str:1:9,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12728	gear	26.21	agi:14:agi:0.78:10.92,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12729	gear	39.09	int:14:int:1.7:23.8,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12730	gear	33.49	spi:14:spi:1.3:18.2,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12731	gear	39.09	sta:14:sta:1.7:23.8,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12732	gear	29.29	str:14:str:1:14,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12733	gear	29.29	ap:28:ap:0.5:14,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12734	gear	48.89	sp:16:sp:2.1:33.6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12735	gear	38.39	heal:31:heal:0.1:3.1,spDmg:10:spDmg:2:20,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12736	gear	15.290000000000001	armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12740	gear	30.59	sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12741	gear	30.59	sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12742	gear	30.59	sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12743	gear	30.59	sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12744	gear	30.59	sta:9:sta:1.7:15.3,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12748	gear	49.49	int:6:int:1.7:10.2,sta:10:sta:1.7:17,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12749	gear	47.09	int:10:int:1.7:17,spi:6:spi:1.3:7.8,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12750	gear	47.09	spi:6:spi:1.3:7.8,sta:10:sta:1.7:17,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12752	gear	40.97	agi:6:agi:0.78:4.68,sta:10:sta:1.7:17,str:4:str:1:4,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12753	gear	38.29	sta:10:sta:1.7:17,str:6:str:1:6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12754	gear	42.79	sp:5:sp:2.1:10.5,sta:10:sta:1.7:17,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12755	gear	48.79	sp:5:sp:2.1:10.5,sta:10:sta:1.7:17,str:6:str:1:6,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10087	12759	gear	55.29	spHoly:20:spHoly:2:40,armor:278:armor:0.055:15.29
+R	paladin/holy	45	10368	0	gear	89.34	str:15:str:1:15,sta:14:sta:1.7:23.8,spi:14:spi:1.3:18.2,armor:588:armor:0.055:32.34
+R	paladin/holy	45	11187	0	gear	0.22	armor:4:armor:0.055:0.22
 R	paladin/holy	45	11994	0	gear	0.0	
-R	paladin/holy	45	11994	12718	gear	13.200000000000001	int:3:int:1.8:5.4,sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12719	gear	10.8	spi:3:spi:1:3,sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12720	gear	8.4	int:3:int:1.8:5.4,spi:3:spi:1:3
-R	paladin/holy	45	11994	12721	gear	10.620000000000001	agi:3:agi:0.94:2.82,sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12722	gear	10.8	sta:3:sta:2.6:7.8,str:3:str:1:3
-R	paladin/holy	45	11994	12723	gear	8.4	int:3:int:1.8:5.4,str:3:str:1:3
-R	paladin/holy	45	11994	12724	gear	8.22	agi:3:agi:0.94:2.82,int:3:int:1.8:5.4
-R	paladin/holy	45	11994	12725	gear	6.0	spi:3:spi:1:3,str:3:str:1:3
-R	paladin/holy	45	11994	12726	gear	5.82	agi:3:agi:0.94:2.82,spi:3:spi:1:3
-R	paladin/holy	45	11994	12727	gear	5.82	agi:3:agi:0.94:2.82,str:3:str:1:3
-R	paladin/holy	45	11994	12728	gear	4.699999999999999	agi:5:agi:0.94:4.7
-R	paladin/holy	45	11994	12729	gear	9.0	int:5:int:1.8:9
-R	paladin/holy	45	11994	12730	gear	5.0	spi:5:spi:1:5
-R	paladin/holy	45	11994	12731	gear	13.0	sta:5:sta:2.6:13
+R	paladin/holy	45	11994	12718	gear	10.2	int:3:int:1.7:5.1,sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12719	gear	9.0	spi:3:spi:1.3:3.9,sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12720	gear	9.0	int:3:int:1.7:5.1,spi:3:spi:1.3:3.9
+R	paladin/holy	45	11994	12721	gear	7.4399999999999995	agi:3:agi:0.78:2.34,sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12722	gear	8.1	sta:3:sta:1.7:5.1,str:3:str:1:3
+R	paladin/holy	45	11994	12723	gear	8.1	int:3:int:1.7:5.1,str:3:str:1:3
+R	paladin/holy	45	11994	12724	gear	7.4399999999999995	agi:3:agi:0.78:2.34,int:3:int:1.7:5.1
+R	paladin/holy	45	11994	12725	gear	6.9	spi:3:spi:1.3:3.9,str:3:str:1:3
+R	paladin/holy	45	11994	12726	gear	6.24	agi:3:agi:0.78:2.34,spi:3:spi:1.3:3.9
+R	paladin/holy	45	11994	12727	gear	5.34	agi:3:agi:0.78:2.34,str:3:str:1:3
+R	paladin/holy	45	11994	12728	gear	3.9000000000000004	agi:5:agi:0.78:3.9
+R	paladin/holy	45	11994	12729	gear	8.5	int:5:int:1.7:8.5
+R	paladin/holy	45	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	paladin/holy	45	11994	12731	gear	8.5	sta:5:sta:1.7:8.5
 R	paladin/holy	45	11994	12732	gear	5.0	str:5:str:1:5
 R	paladin/holy	45	11994	12733	gear	5.0	ap:10:ap:0.5:5
 R	paladin/holy	45	11994	12737	gear	0.0	
-R	paladin/holy	45	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
-R	paladin/holy	45	11994	12739	gear	1.88	agi:2:agi:0.94:1.88
-R	paladin/holy	45	11994	12740	gear	7.800000000000001	sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12741	gear	7.800000000000001	sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12742	gear	7.800000000000001	sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12743	gear	7.800000000000001	sta:3:sta:2.6:7.8
-R	paladin/holy	45	11994	12744	gear	7.800000000000001	sta:3:sta:2.6:7.8
+R	paladin/holy	45	11994	12738	gear	4.6	mp5:2:mp5:2.3:4.6
+R	paladin/holy	45	11994	12739	gear	1.56	agi:2:agi:0.78:1.56
+R	paladin/holy	45	11994	12740	gear	5.1	sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12741	gear	5.1	sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12742	gear	5.1	sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12743	gear	5.1	sta:3:sta:1.7:5.1
+R	paladin/holy	45	11994	12744	gear	5.1	sta:3:sta:1.7:5.1
 R	paladin/holy	45	12790	0	mh	371.358	dps:53.82:dps:6.9:371.358
 R	paladin/holy	45	13183	0	mh	272.343	dps:39.47:dps:6.9:272.343
-R	paladin/holy	45	14122	0	gear	0.9939999999999999	armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12718	gear	9.794	int:2:int:1.8:3.6,sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12719	gear	8.194	spi:2:spi:1:2,sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12720	gear	6.593999999999999	int:2:int:1.8:3.6,spi:2:spi:1:2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12729	gear	6.394	int:3:int:1.8:5.4,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12730	gear	3.9939999999999998	spi:3:spi:1:3,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12731	gear	8.794	sta:3:sta:2.6:7.8,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12734	gear	9.394	sp:4:sp:2.1:8.4,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12735	gear	5.694	heal:7:heal:0.1:0.7,spDmg:2:spDmg:2:4,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12740	gear	6.194	sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12741	gear	6.194	sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12742	gear	6.194	sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12743	gear	6.194	sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12744	gear	6.194	sta:2:sta:2.6:5.2,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12745	gear	9.294	int:2:int:1.8:3.6,sta:1:sta:2.6:2.6,sp:1:sp:2.1:2.1,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12756	gear	0.9939999999999999	armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12757	gear	0.9939999999999999	armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12758	gear	0.9939999999999999	armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12759	gear	8.994	spHoly:4:spHoly:2:8,armor:14:armor:0.071:0.994
-R	paladin/holy	45	14122	12761	gear	0.9939999999999999	armor:14:armor:0.071:0.994
-R	paladin/holy	45	14340	0	gear	55.647999999999996	sta:19:sta:2.6:49.4,armor:88:armor:0.071:6.248
-R	paladin/holy	45	14673	0	gear	26.874000000000002	str:3:str:1:3,agi:9:agi:0.94:8.46,sta:5:sta:2.6:13,armor:34:armor:0.071:2.414
-R	paladin/holy	45	14964	0	oh	122.11999999999999	armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12718	oh	161.72	int:9:int:1.8:16.2,sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12719	oh	154.51999999999998	spi:9:spi:1:9,sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12720	oh	147.32	int:9:int:1.8:16.2,spi:9:spi:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12721	oh	153.98	agi:9:agi:0.94:8.46,sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12722	oh	154.51999999999998	sta:9:sta:2.6:23.4,str:9:str:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12723	oh	147.32	int:9:int:1.8:16.2,str:9:str:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12724	oh	146.77999999999997	agi:9:agi:0.94:8.46,int:9:int:1.8:16.2,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12725	oh	140.12	spi:9:spi:1:9,str:9:str:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12726	oh	139.57999999999998	agi:9:agi:0.94:8.46,spi:9:spi:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12727	oh	139.57999999999998	agi:9:agi:0.94:8.46,str:9:str:1:9,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12728	oh	135.28	agi:14:agi:0.94:13.16,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12729	oh	147.32	int:14:int:1.8:25.2,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12730	oh	136.12	spi:14:spi:1:14,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12731	oh	158.51999999999998	sta:14:sta:2.6:36.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12732	oh	136.12	str:14:str:1:14,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12733	oh	136.12	ap:28:ap:0.5:14,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12734	oh	155.72	sp:16:sp:2.1:33.6,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12735	oh	145.22	heal:31:heal:0.1:3.1,spDmg:10:spDmg:2:20,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12736	oh	122.11999999999999	armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12740	oh	145.51999999999998	sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12741	oh	145.51999999999998	sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12742	oh	145.51999999999998	sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12743	oh	145.51999999999998	sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12744	oh	145.51999999999998	sta:9:sta:2.6:23.4,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12745	oh	166.22	int:10:int:1.8:18,sta:6:sta:2.6:15.6,sp:5:sp:2.1:10.5,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12746	oh	156.62	int:10:int:1.8:18,spi:6:spi:1:6,sp:5:sp:2.1:10.5,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12747	oh	164.62	spi:6:spi:1:6,sta:10:sta:2.6:26,sp:5:sp:2.1:10.5,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12748	oh	165.92	int:6:int:1.8:10.8,sta:10:sta:2.6:26,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12749	oh	153.12	int:10:int:1.8:18,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12750	oh	161.12	spi:6:spi:1:6,sta:10:sta:2.6:26,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12753	oh	154.12	sta:10:sta:2.6:26,str:6:str:1:6,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12754	oh	158.62	sp:5:sp:2.1:10.5,sta:10:sta:2.6:26,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12759	oh	162.12	spHoly:20:spHoly:2:40,armor:1720:armor:0.071:122.12
-R	paladin/holy	45	14964	12760	oh	122.11999999999999	armor:1720:armor:0.071:122.12
+R	paladin/holy	45	14122	0	gear	0.77	armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12718	gear	7.57	int:2:int:1.7:3.4,sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12719	gear	6.77	spi:2:spi:1.3:2.6,sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12720	gear	6.77	int:2:int:1.7:3.4,spi:2:spi:1.3:2.6,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12729	gear	5.869999999999999	int:3:int:1.7:5.1,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12730	gear	4.67	spi:3:spi:1.3:3.9,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12731	gear	5.869999999999999	sta:3:sta:1.7:5.1,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12734	gear	9.17	sp:4:sp:2.1:8.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12735	gear	5.470000000000001	heal:7:heal:0.1:0.7,spDmg:2:spDmg:2:4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12740	gear	4.17	sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12741	gear	4.17	sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12742	gear	4.17	sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12743	gear	4.17	sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12744	gear	4.17	sta:2:sta:1.7:3.4,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12745	gear	7.969999999999999	int:2:int:1.7:3.4,sta:1:sta:1.7:1.7,sp:1:sp:2.1:2.1,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12756	gear	0.77	armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12757	gear	0.77	armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12758	gear	0.77	armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12759	gear	8.77	spHoly:4:spHoly:2:8,armor:14:armor:0.055:0.77
+R	paladin/holy	45	14122	12761	gear	0.77	armor:14:armor:0.055:0.77
+R	paladin/holy	45	14340	0	gear	37.14	sta:19:sta:1.7:32.3,armor:88:armor:0.055:4.84
+R	paladin/holy	45	14673	0	gear	20.39	str:3:str:1:3,agi:9:agi:0.78:7.02,sta:5:sta:1.7:8.5,armor:34:armor:0.055:1.87
+R	paladin/holy	45	14964	0	oh	94.6	armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12718	oh	125.19999999999999	int:9:int:1.7:15.3,sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12719	oh	121.6	spi:9:spi:1.3:11.7,sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12720	oh	121.6	int:9:int:1.7:15.3,spi:9:spi:1.3:11.7,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12721	oh	116.91999999999999	agi:9:agi:0.78:7.02,sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12722	oh	118.89999999999999	sta:9:sta:1.7:15.3,str:9:str:1:9,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12723	oh	118.89999999999999	int:9:int:1.7:15.3,str:9:str:1:9,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12724	oh	116.91999999999999	agi:9:agi:0.78:7.02,int:9:int:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12725	oh	115.3	spi:9:spi:1.3:11.7,str:9:str:1:9,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12726	oh	113.32	agi:9:agi:0.78:7.02,spi:9:spi:1.3:11.7,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12727	oh	110.61999999999999	agi:9:agi:0.78:7.02,str:9:str:1:9,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12728	oh	105.52	agi:14:agi:0.78:10.92,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12729	oh	118.39999999999999	int:14:int:1.7:23.8,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12730	oh	112.8	spi:14:spi:1.3:18.2,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12731	oh	118.39999999999999	sta:14:sta:1.7:23.8,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12732	oh	108.6	str:14:str:1:14,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12733	oh	108.6	ap:28:ap:0.5:14,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12734	oh	128.2	sp:16:sp:2.1:33.6,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12735	oh	117.69999999999999	heal:31:heal:0.1:3.1,spDmg:10:spDmg:2:20,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12736	oh	94.6	armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12740	oh	109.89999999999999	sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12741	oh	109.89999999999999	sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12742	oh	109.89999999999999	sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12743	oh	109.89999999999999	sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12744	oh	109.89999999999999	sta:9:sta:1.7:15.3,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12745	oh	132.3	int:10:int:1.7:17,sta:6:sta:1.7:10.2,sp:5:sp:2.1:10.5,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12746	oh	129.89999999999998	int:10:int:1.7:17,spi:6:spi:1.3:7.8,sp:5:sp:2.1:10.5,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12747	oh	129.89999999999998	spi:6:spi:1.3:7.8,sta:10:sta:1.7:17,sp:5:sp:2.1:10.5,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12748	oh	128.8	int:6:int:1.7:10.2,sta:10:sta:1.7:17,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12749	oh	126.39999999999999	int:10:int:1.7:17,spi:6:spi:1.3:7.8,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12750	oh	126.39999999999999	spi:6:spi:1.3:7.8,sta:10:sta:1.7:17,heal:10:heal:0.1:1,spDmg:3:spDmg:2:6,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12753	oh	117.6	sta:10:sta:1.7:17,str:6:str:1:6,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12754	oh	122.1	sp:5:sp:2.1:10.5,sta:10:sta:1.7:17,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12759	oh	134.6	spHoly:20:spHoly:2:40,armor:1720:armor:0.055:94.6
+R	paladin/holy	45	14964	12760	oh	94.6	armor:1720:armor:0.055:94.6
 R	paladin/holy	45	15235	0	mh	197.133	dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12718	mh	219.133	int:5:int:1.8:9,sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12719	mh	215.133	spi:5:spi:1:5,sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12720	mh	211.133	int:5:int:1.8:9,spi:5:spi:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12721	mh	214.833	agi:5:agi:0.94:4.7,sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12722	mh	215.133	sta:5:sta:2.6:13,str:5:str:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12723	mh	211.133	int:5:int:1.8:9,str:5:str:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12724	mh	210.833	agi:5:agi:0.94:4.7,int:5:int:1.8:9,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12725	mh	207.133	spi:5:spi:1:5,str:5:str:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12726	mh	206.833	agi:5:agi:0.94:4.7,spi:5:spi:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12727	mh	206.833	agi:5:agi:0.94:4.7,str:5:str:1:5,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12728	mh	204.65300000000002	agi:8:agi:0.94:7.52,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12729	mh	211.53300000000002	int:8:int:1.8:14.4,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12730	mh	205.133	spi:8:spi:1:8,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12731	mh	217.93300000000002	sta:8:sta:2.6:20.8,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12718	mh	214.133	int:5:int:1.7:8.5,sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12719	mh	212.133	spi:5:spi:1.3:6.5,sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12720	mh	212.133	int:5:int:1.7:8.5,spi:5:spi:1.3:6.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12721	mh	209.53300000000002	agi:5:agi:0.78:3.9,sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12722	mh	210.633	sta:5:sta:1.7:8.5,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12723	mh	210.633	int:5:int:1.7:8.5,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12724	mh	209.53300000000002	agi:5:agi:0.78:3.9,int:5:int:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12725	mh	208.633	spi:5:spi:1.3:6.5,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12726	mh	207.53300000000002	agi:5:agi:0.78:3.9,spi:5:spi:1.3:6.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12727	mh	206.03300000000002	agi:5:agi:0.78:3.9,str:5:str:1:5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12728	mh	203.37300000000002	agi:8:agi:0.78:6.24,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12729	mh	210.733	int:8:int:1.7:13.6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12730	mh	207.53300000000002	spi:8:spi:1.3:10.4,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12731	mh	210.733	sta:8:sta:1.7:13.6,dps:28.57:dps:6.9:197.133
 R	paladin/holy	45	15235	12732	mh	205.133	str:8:str:1:8,dps:28.57:dps:6.9:197.133
 R	paladin/holy	45	15235	12733	mh	205.133	ap:16:ap:0.5:8,dps:28.57:dps:6.9:197.133
 R	paladin/holy	45	15235	12736	mh	197.133	dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12740	mh	210.133	sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12741	mh	210.133	sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12742	mh	210.133	sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12743	mh	210.133	sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12744	mh	210.133	sta:5:sta:2.6:13,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12751	mh	219.053	agi:3:agi:0.94:2.82,ap:7:ap:0.5:3.5,sta:6:sta:2.6:15.6,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12752	mh	218.553	agi:3:agi:0.94:2.82,sta:6:sta:2.6:15.6,str:3:str:1:3,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12753	mh	215.733	sta:6:sta:2.6:15.6,str:3:str:1:3,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12754	mh	219.03300000000002	sp:3:sp:2.1:6.3,sta:6:sta:2.6:15.6,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12740	mh	205.633	sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12741	mh	205.633	sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12742	mh	205.633	sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12743	mh	205.633	sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12744	mh	205.633	sta:5:sta:1.7:8.5,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12751	mh	213.173	agi:3:agi:0.78:2.34,ap:7:ap:0.5:3.5,sta:6:sta:1.7:10.2,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12752	mh	212.673	agi:3:agi:0.78:2.34,sta:6:sta:1.7:10.2,str:3:str:1:3,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12753	mh	210.333	sta:6:sta:1.7:10.2,str:3:str:1:3,dps:28.57:dps:6.9:197.133
+R	paladin/holy	45	15235	12754	mh	213.633	sp:3:sp:2.1:6.3,sta:6:sta:1.7:10.2,dps:28.57:dps:6.9:197.133
 R	paladin/holy	45	15235	12759	mh	219.133	spHoly:11:spHoly:2:22,dps:28.57:dps:6.9:197.133
-R	paladin/holy	45	15235	12906	mh	232.44500000000002	int:6:int:1.8:10.8,sta:4:sta:2.6:10.4,sp:38:sp:2.1:79.8,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12908	mh	226.04500000000002	int:6:int:1.8:10.8,sp:38:sp:2.1:79.8,spi:4:spi:1:4,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12910	mh	230.84500000000003	sp:38:sp:2.1:79.8,spi:4:spi:1:4,sta:6:sta:2.6:15.6,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12912	mh	209.34500000000003	spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,int:4:int:1.8:7.2,sta:6:sta:2.6:15.6,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12913	mh	201.34500000000003	int:6:int:1.8:10.8,spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,spi:4:spi:1:4,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12916	mh	206.14500000000004	spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,spi:4:spi:1:4,sta:6:sta:2.6:15.6,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12917	mh	225.64500000000004	sp:38:sp:2.1:79.8,int:8:int:1.8:14.4,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15235	12920	mh	200.94500000000002	int:8:int:1.8:14.4,spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,dps:19.05:dps:6.9:131.445
-R	paladin/holy	45	15477	0	gear	7.170999999999999	armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12718	gear	11.571	int:1:int:1.8:1.8,sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12719	gear	10.770999999999999	spi:1:spi:1:1,sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12720	gear	9.971	int:1:int:1.8:1.8,spi:1:spi:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12721	gear	10.710999999999999	agi:1:agi:0.94:0.94,sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12722	gear	10.770999999999999	sta:1:sta:2.6:2.6,str:1:str:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12723	gear	9.971	int:1:int:1.8:1.8,str:1:str:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12724	gear	9.911	agi:1:agi:0.94:0.94,int:1:int:1.8:1.8,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12725	gear	9.171	spi:1:spi:1:1,str:1:str:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12726	gear	9.110999999999999	agi:1:agi:0.94:0.94,spi:1:spi:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12727	gear	9.110999999999999	agi:1:agi:0.94:0.94,str:1:str:1:1,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12728	gear	9.050999999999998	agi:2:agi:0.94:1.88,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12729	gear	10.770999999999999	int:2:int:1.8:3.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12730	gear	9.171	spi:2:spi:1:2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12731	gear	12.370999999999999	sta:2:sta:2.6:5.2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12732	gear	9.171	str:2:str:1:2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12733	gear	9.171	ap:4:ap:0.5:2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12734	gear	11.370999999999999	sp:2:sp:2.1:4.2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12735	gear	9.571	heal:4:heal:0.1:0.4,spDmg:1:spDmg:2:2,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12736	gear	7.170999999999999	armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12740	gear	9.770999999999999	sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12741	gear	9.770999999999999	sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12742	gear	9.770999999999999	sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12743	gear	9.770999999999999	sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12744	gear	9.770999999999999	sta:1:sta:2.6:2.6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15477	12759	gear	13.171	spHoly:3:spHoly:2:6,armor:101:armor:0.071:7.171
-R	paladin/holy	45	15945	0	oh	7.2	sta:2:sta:2.6:5.2,spi:2:spi:1:2
-R	paladin/holy	45	16711	0	gear	52.775	agi:21:agi:0.94:19.74,sta:9:sta:2.6:23.4,hit:0.3:hit:4.9:1.47,armor:115:armor:0.071:8.165
-R	paladin/holy	45	18312	0	gear	161.90699999999998	str:13:str:1:13,sta:20:sta:2.6:52,int:12:int:1.8:21.6,sp:15:sp:2.1:31.5,armor:617:armor:0.071:43.807
-R	paladin/holy	45	18726	0	gear	44.183	sta:15:sta:2.6:39,armor:73:armor:0.071:5.183
-R	paladin/holy	45	19557	0	mh	161.77	str:7:str:1:7,sta:3:sta:2.6:7.8,dps:21.3:dps:6.9:146.97
-R	paladin/holy	45	20129	0	gear	38.387	agi:6:agi:0.94:5.64,str:6:str:1:6,sta:6:sta:2.6:15.6,armor:157:armor:0.071:11.147
-R	paladin/holy	45	22270	0	gear	97.887	str:11:str:1:11,int:10:int:1.8:18,sta:10:sta:2.6:26,sp:7:sp:2.1:14.7,armor:397:armor:0.071:28.187
+R	paladin/holy	45	15235	12906	mh	228.245	int:6:int:1.7:10.2,sta:4:sta:1.7:6.8,sp:38:sp:2.1:79.8,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12908	mh	226.64500000000004	int:6:int:1.7:10.2,sp:38:sp:2.1:79.8,spi:4:spi:1.3:5.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12910	mh	226.64500000000004	sp:38:sp:2.1:79.8,spi:4:spi:1.3:5.2,sta:6:sta:1.7:10.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12912	mh	203.54500000000002	spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,int:4:int:1.7:6.8,sta:6:sta:1.7:10.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12913	mh	201.94500000000002	int:6:int:1.7:10.2,spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,spi:4:spi:1.3:5.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12916	mh	201.94500000000002	spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,spi:4:spi:1.3:5.2,sta:6:sta:1.7:10.2,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12917	mh	224.84500000000003	sp:38:sp:2.1:79.8,int:8:int:1.7:13.6,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15235	12920	mh	200.14500000000004	int:8:int:1.7:13.6,spDmg:24:spDmg:2:48,heal:71:heal:0.1:7.1,dps:19.05:dps:6.9:131.445
+R	paladin/holy	45	15477	0	gear	5.555	armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12718	gear	8.955	int:1:int:1.7:1.7,sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12719	gear	8.555	spi:1:spi:1.3:1.3,sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12720	gear	8.555	int:1:int:1.7:1.7,spi:1:spi:1.3:1.3,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12721	gear	8.035	agi:1:agi:0.78:0.78,sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12722	gear	8.254999999999999	sta:1:sta:1.7:1.7,str:1:str:1:1,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12723	gear	8.254999999999999	int:1:int:1.7:1.7,str:1:str:1:1,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12724	gear	8.035	agi:1:agi:0.78:0.78,int:1:int:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12725	gear	7.8549999999999995	spi:1:spi:1.3:1.3,str:1:str:1:1,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12726	gear	7.635	agi:1:agi:0.78:0.78,spi:1:spi:1.3:1.3,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12727	gear	7.335	agi:1:agi:0.78:0.78,str:1:str:1:1,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12728	gear	7.115	agi:2:agi:0.78:1.56,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12729	gear	8.955	int:2:int:1.7:3.4,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12730	gear	8.155	spi:2:spi:1.3:2.6,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12731	gear	8.955	sta:2:sta:1.7:3.4,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12732	gear	7.555	str:2:str:1:2,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12733	gear	7.555	ap:4:ap:0.5:2,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12734	gear	9.754999999999999	sp:2:sp:2.1:4.2,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12735	gear	7.955	heal:4:heal:0.1:0.4,spDmg:1:spDmg:2:2,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12736	gear	5.555	armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12740	gear	7.255	sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12741	gear	7.255	sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12742	gear	7.255	sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12743	gear	7.255	sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12744	gear	7.255	sta:1:sta:1.7:1.7,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15477	12759	gear	11.555	spHoly:3:spHoly:2:6,armor:101:armor:0.055:5.555
+R	paladin/holy	45	15945	0	oh	6.0	sta:2:sta:1.7:3.4,spi:2:spi:1.3:2.6
+R	paladin/holy	45	16711	0	gear	39.475	agi:21:agi:0.78:16.38,sta:9:sta:1.7:15.3,hit:0.3:hit:4.9:1.47,armor:115:armor:0.055:6.325
+R	paladin/holy	45	18312	0	gear	132.835	str:13:str:1:13,sta:20:sta:1.7:34,int:12:int:1.7:20.4,sp:15:sp:2.1:31.5,armor:617:armor:0.055:33.935
+R	paladin/holy	45	18726	0	gear	29.515	sta:15:sta:1.7:25.5,armor:73:armor:0.055:4.015
+R	paladin/holy	45	19557	0	mh	159.07	str:7:str:1:7,sta:3:sta:1.7:5.1,dps:21.3:dps:6.9:146.97
+R	paladin/holy	45	20129	0	gear	29.515	agi:6:agi:0.78:4.68,str:6:str:1:6,sta:6:sta:1.7:10.2,armor:157:armor:0.055:8.635
+R	paladin/holy	45	22270	0	gear	81.535	str:11:str:1:11,int:10:int:1.7:17,sta:10:sta:1.7:17,sp:7:sp:2.1:14.7,armor:397:armor:0.055:21.835
 R	paladin/holy	45	22400	0	ranged	0.0	
-R	paladin/holy	45	22967	0	gear	92.90299999999999	sta:25:sta:2.6:65,armor:393:armor:0.071:27.903
-R	paladin/holy	45	250491	0	gear	44.064	int:5:int:1.8:9,sta:4:sta:2.6:10.4,spDmg:5:spDmg:2:10,heal:16:heal:0.1:1.6,armor:184:armor:0.071:13.064
-R	paladin/holy	45	252507	0	gear	45.096000000000004	sta:10:sta:2.6:26,spDmg:6:spDmg:2:12,heal:17:heal:0.1:1.7,armor:76:armor:0.071:5.396
-R	paladin/holy	45	254111	0	gear	53.834	int:9:int:1.8:16.2,sta:13:sta:2.6:33.8,armor:54:armor:0.071:3.834
-R	paladin/holy	45	270033	0	gear	9.529	agi:4:agi:0.94:3.76,str:3:str:1:3,armor:39:armor:0.071:2.769
-R	paladin/holy	45	271956	0	gear	87.142	agi:27:agi:0.94:25.38,sta:12:sta:2.6:31.2,crit:1:crit:7.5:7.5,crit:1:spellCrit:0.91:0.91,armor:312:armor:0.071:22.152
-R	paladin/holy	45	272958	0	gear	135.552	int:27:int:1.8:48.6,sta:12:sta:2.6:31.2,sp:16:sp:2.1:33.6,armor:312:armor:0.071:22.152
-R	paladin/holy	45	276399	0	gear	128.617	sta:18:sta:2.6:46.8,mp5:7:mp5:1.4:9.8,heal:35:heal:0.1:3.5,spDmg:12:spDmg:2:24,armor:627:armor:0.071:44.517
-R	paladin/holy	45	277235	0	gear	65.205	str:14:str:1:14,sta:10:sta:2.6:26,armor:355:armor:0.071:25.205
-R	paladin/holy	45	282560	0	gear	83.72300000000001	int:10:int:1.8:18,sta:13:sta:2.6:33.8,sp:8:sp:2.1:16.8,armor:213:armor:0.071:15.123
-R	paladin/holy	45	286609	0	oh	132.096	spi:6:spi:1:6,armor:1776:armor:0.071:126.096
+R	paladin/holy	45	22967	0	gear	64.115	sta:25:sta:1.7:42.5,armor:393:armor:0.055:21.615
+R	paladin/holy	45	250491	0	gear	37.02	int:5:int:1.7:8.5,sta:4:sta:1.7:6.8,spDmg:5:spDmg:2:10,heal:16:heal:0.1:1.6,armor:184:armor:0.055:10.12
+R	paladin/holy	45	252507	0	gear	34.879999999999995	sta:10:sta:1.7:17,spDmg:6:spDmg:2:12,heal:17:heal:0.1:1.7,armor:76:armor:0.055:4.18
+R	paladin/holy	45	254111	0	gear	40.37	int:9:int:1.7:15.3,sta:13:sta:1.7:22.1,armor:54:armor:0.055:2.97
+R	paladin/holy	45	270033	0	gear	8.265	agi:4:agi:0.78:3.12,str:3:str:1:3,armor:39:armor:0.055:2.145
+R	paladin/holy	45	271956	0	gear	67.32000000000001	agi:27:agi:0.78:21.06,sta:12:sta:1.7:20.4,crit:1:crit:7.5:7.5,crit:1:spellCrit:1.2:1.2,armor:312:armor:0.055:17.16
+R	paladin/holy	45	272958	0	gear	117.06	int:27:int:1.7:45.9,sta:12:sta:1.7:20.4,sp:16:sp:2.1:33.6,armor:312:armor:0.055:17.16
+R	paladin/holy	45	276399	0	gear	108.68499999999999	sta:18:sta:1.7:30.6,mp5:7:mp5:2.3:16.1,heal:35:heal:0.1:3.5,spDmg:12:spDmg:2:24,armor:627:armor:0.055:34.485
+R	paladin/holy	45	277235	0	gear	50.525	str:14:str:1:14,sta:10:sta:1.7:17,armor:355:armor:0.055:19.525
+R	paladin/holy	45	282560	0	gear	67.615	int:10:int:1.7:17,sta:13:sta:1.7:22.1,sp:8:sp:2.1:16.8,armor:213:armor:0.055:11.715
+R	paladin/holy	45	286609	0	oh	105.48	spi:6:spi:1.3:7.8,armor:1776:armor:0.055:97.68
 R	paladin/holy	55	25	0	mh	7.3500000000000005	dps:1.05:dps:7:7.35
-R	paladin/holy	55	1315	0	gear	39.55	sta:10:sta:2.5:25,spi:15:spi:0.97:14.55
-R	paladin/holy	55	1808	0	gear	5.401999999999999	armor:74:armor:0.073:5.402
+R	paladin/holy	55	1315	0	gear	27.0	sta:10:sta:1.2:12,spi:15:spi:1:15
+R	paladin/holy	55	1808	0	gear	2.96	armor:74:armor:0.04:2.96
 R	paladin/holy	55	1990	0	mh	172.97	dps:24.71:dps:7:172.97
-R	paladin/holy	55	1990	12718	mh	213.47	int:9:int:2:18,sta:9:sta:2.5:22.5,dps:24.71:dps:7:172.97
-R	paladin/holy	55	1990	12905	mh	224.16	int:11:int:2:22,sta:7:sta:2.5:17.5,sp:28:sp:2:56,dps:18.38:dps:7:128.66
-R	paladin/holy	55	2614	0	gear	2.117	armor:29:armor:0.073:2.117
-R	paladin/holy	55	3158	0	gear	1.898	armor:26:armor:0.073:1.898
+R	paladin/holy	55	1990	12718	mh	203.57	int:9:int:2.2:19.8,sta:9:sta:1.2:10.8,dps:24.71:dps:7:172.97
+R	paladin/holy	55	1990	12905	mh	217.26	int:11:int:2.2:24.2,sta:7:sta:1.2:8.4,sp:28:sp:2:56,dps:18.38:dps:7:128.66
+R	paladin/holy	55	2614	0	gear	1.16	armor:29:armor:0.04:1.16
+R	paladin/holy	55	3158	0	gear	1.04	armor:26:armor:0.04:1.04
 R	paladin/holy	55	3570	0	mh	58.839999999999996	str:2:str:1:2,dps:8.12:dps:7:56.84
-R	paladin/holy	55	4068	0	oh	92.79899999999999	sta:9:sta:2.5:22.5,armor:963:armor:0.073:70.299
+R	paladin/holy	55	4068	0	oh	49.32	sta:9:sta:1.2:10.8,armor:963:armor:0.04:38.52
 R	paladin/holy	55	4570	0	mh	70.0	dps:10:dps:7:70
-R	paladin/holy	55	4570	12718	mh	83.5	int:3:int:2:6,sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12719	mh	80.41	spi:3:spi:0.97:2.91,sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12720	mh	78.91	int:3:int:2:6,spi:3:spi:0.97:2.91,dps:10:dps:7:70
-R	paladin/holy	55	4570	12721	mh	80.5	agi:3:agi:1:3,sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12722	mh	80.5	sta:3:sta:2.5:7.5,str:3:str:1:3,dps:10:dps:7:70
-R	paladin/holy	55	4570	12723	mh	79.0	int:3:int:2:6,str:3:str:1:3,dps:10:dps:7:70
-R	paladin/holy	55	4570	12724	mh	79.0	agi:3:agi:1:3,int:3:int:2:6,dps:10:dps:7:70
-R	paladin/holy	55	4570	12725	mh	75.91	spi:3:spi:0.97:2.91,str:3:str:1:3,dps:10:dps:7:70
-R	paladin/holy	55	4570	12726	mh	75.91	agi:3:agi:1:3,spi:3:spi:0.97:2.91,dps:10:dps:7:70
-R	paladin/holy	55	4570	12727	mh	76.0	agi:3:agi:1:3,str:3:str:1:3,dps:10:dps:7:70
-R	paladin/holy	55	4570	12728	mh	74.0	agi:4:agi:1:4,dps:10:dps:7:70
-R	paladin/holy	55	4570	12729	mh	78.0	int:4:int:2:8,dps:10:dps:7:70
-R	paladin/holy	55	4570	12730	mh	73.88	spi:4:spi:0.97:3.88,dps:10:dps:7:70
-R	paladin/holy	55	4570	12731	mh	80.0	sta:4:sta:2.5:10,dps:10:dps:7:70
+R	paladin/holy	55	4570	12718	mh	80.2	int:3:int:2.2:6.6,sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12719	mh	76.6	spi:3:spi:1:3,sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12720	mh	79.6	int:3:int:2.2:6.6,spi:3:spi:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12721	mh	75.85	agi:3:agi:0.75:2.25,sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12722	mh	76.6	sta:3:sta:1.2:3.6,str:3:str:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12723	mh	79.6	int:3:int:2.2:6.6,str:3:str:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12724	mh	78.85	agi:3:agi:0.75:2.25,int:3:int:2.2:6.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12725	mh	76.0	spi:3:spi:1:3,str:3:str:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12726	mh	75.25	agi:3:agi:0.75:2.25,spi:3:spi:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12727	mh	75.25	agi:3:agi:0.75:2.25,str:3:str:1:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12728	mh	73.0	agi:4:agi:0.75:3,dps:10:dps:7:70
+R	paladin/holy	55	4570	12729	mh	78.8	int:4:int:2.2:8.8,dps:10:dps:7:70
+R	paladin/holy	55	4570	12730	mh	74.0	spi:4:spi:1:4,dps:10:dps:7:70
+R	paladin/holy	55	4570	12731	mh	74.8	sta:4:sta:1.2:4.8,dps:10:dps:7:70
 R	paladin/holy	55	4570	12732	mh	74.0	str:4:str:1:4,dps:10:dps:7:70
 R	paladin/holy	55	4570	12733	mh	74.0	ap:8:ap:0.5:4,dps:10:dps:7:70
 R	paladin/holy	55	4570	12736	mh	70.0	dps:10:dps:7:70
-R	paladin/holy	55	4570	12740	mh	77.5	sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12741	mh	77.5	sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12742	mh	77.5	sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12743	mh	77.5	sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12744	mh	77.5	sta:3:sta:2.5:7.5,dps:10:dps:7:70
-R	paladin/holy	55	4570	12759	mh	82.0	spHoly:6:spHoly:2:12,dps:10:dps:7:70
-R	paladin/holy	55	4570	12918	mh	77.06	sp:8:sp:2:16,int:4:int:2:8,dps:7.58:dps:7:53.06
-R	paladin/holy	55	4570	12919	mh	71.06	spDmg:5:spDmg:2:10,int:4:int:2:8,dps:7.58:dps:7:53.06
+R	paladin/holy	55	4570	12740	mh	73.6	sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12741	mh	73.6	sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12742	mh	73.6	sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12743	mh	73.6	sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12744	mh	73.6	sta:3:sta:1.2:3.6,dps:10:dps:7:70
+R	paladin/holy	55	4570	12759	mh	81.4	spHoly:6:spHoly:1.9:11.4,dps:10:dps:7:70
+R	paladin/holy	55	4570	12918	mh	77.86	sp:8:sp:2:16,int:4:int:2.2:8.8,dps:7.58:dps:7:53.06
+R	paladin/holy	55	4570	12919	mh	72.86	spDmg:5:spDmg:1.9:9.5,heal:15:heal:0.1:1.5,int:4:int:2.2:8.8,dps:7.58:dps:7:53.06
 R	paladin/holy	55	5079	0	gear	0.0	
-R	paladin/holy	55	6063	0	gear	4.015	armor:55:armor:0.073:4.015
-R	paladin/holy	55	6540	0	gear	2.044	armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12718	gear	15.544	int:3:int:2:6,sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12719	gear	12.454	spi:3:spi:0.97:2.91,sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12720	gear	10.954	int:3:int:2:6,spi:3:spi:0.97:2.91,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12729	gear	12.044	int:5:int:2:10,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12730	gear	6.894	spi:5:spi:0.97:4.85,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12731	gear	14.544	sta:5:sta:2.5:12.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12734	gear	14.044	sp:6:sp:2:12,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12735	gear	10.044	spDmg:4:spDmg:2:8,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12740	gear	9.544	sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12741	gear	9.544	sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12742	gear	9.544	sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12743	gear	9.544	sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12744	gear	9.544	sta:3:sta:2.5:7.5,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12745	gear	19.044	int:4:int:2:8,sta:2:sta:2.5:5,sp:2:sp:2:4,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12756	gear	2.044	armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12757	gear	2.044	armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12758	gear	2.044	armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12759	gear	16.044	spHoly:7:spHoly:2:14,armor:28:armor:0.073:2.044
-R	paladin/holy	55	6540	12761	gear	2.044	armor:28:armor:0.073:2.044
-R	paladin/holy	55	6557	0	gear	3.577	armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12718	gear	12.577	int:2:int:2:4,sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12719	gear	10.517	spi:2:spi:0.97:1.94,sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12720	gear	9.517	int:2:int:2:4,spi:2:spi:0.97:1.94,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12721	gear	10.577	agi:2:agi:1:2,sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12722	gear	10.577	sta:2:sta:2.5:5,str:2:str:1:2,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12723	gear	9.577	int:2:int:2:4,str:2:str:1:2,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12724	gear	9.577	agi:2:agi:1:2,int:2:int:2:4,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12725	gear	7.5169999999999995	spi:2:spi:0.97:1.94,str:2:str:1:2,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12726	gear	7.5169999999999995	agi:2:agi:1:2,spi:2:spi:0.97:1.94,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12727	gear	7.577	agi:2:agi:1:2,str:2:str:1:2,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12728	gear	6.577	agi:3:agi:1:3,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12729	gear	9.577	int:3:int:2:6,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12730	gear	6.487	spi:3:spi:0.97:2.91,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12731	gear	11.077	sta:3:sta:2.5:7.5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12732	gear	6.577	str:3:str:1:3,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12733	gear	6.577	ap:6:ap:0.5:3,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12734	gear	11.577	sp:4:sp:2:8,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12735	gear	7.577	spDmg:2:spDmg:2:4,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12736	gear	3.577	armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12740	gear	8.577	sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12741	gear	8.577	sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12742	gear	8.577	sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12743	gear	8.577	sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12744	gear	8.577	sta:2:sta:2.5:5,armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12756	gear	3.577	armor:49:armor:0.073:3.577
-R	paladin/holy	55	6557	12760	gear	3.577	armor:49:armor:0.073:3.577
-R	paladin/holy	55	7047	0	gear	6.747999999999999	spi:5:spi:0.97:4.85,armor:26:armor:0.073:1.898
-R	paladin/holy	55	7538	0	gear	19.198999999999998	armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12718	gear	77.699	int:13:int:2:26,sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12719	gear	64.309	spi:13:spi:0.97:12.61,sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12720	gear	57.809	int:13:int:2:26,spi:13:spi:0.97:12.61,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12721	gear	64.699	agi:13:agi:1:13,sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12722	gear	64.699	sta:13:sta:2.5:32.5,str:13:str:1:13,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12723	gear	58.199	int:13:int:2:26,str:13:str:1:13,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12724	gear	58.199	agi:13:agi:1:13,int:13:int:2:26,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12725	gear	44.809	spi:13:spi:0.97:12.61,str:13:str:1:13,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12726	gear	44.809	agi:13:agi:1:13,spi:13:spi:0.97:12.61,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12727	gear	45.199	agi:13:agi:1:13,str:13:str:1:13,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12728	gear	39.199	agi:20:agi:1:20,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12729	gear	59.199	int:20:int:2:40,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12730	gear	38.599	spi:20:spi:0.97:19.4,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12731	gear	69.199	sta:20:sta:2.5:50,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12732	gear	39.199	str:20:str:1:20,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12733	gear	39.199	ap:40:ap:0.5:20,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12734	gear	65.199	sp:23:sp:2:46,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12735	gear	49.199	spDmg:15:spDmg:2:30,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12740	gear	51.699	sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12741	gear	51.699	sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12742	gear	51.699	sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12743	gear	51.699	sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12744	gear	51.699	sta:13:sta:2.5:32.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12745	gear	83.199	int:15:int:2:30,sta:8:sta:2.5:20,sp:7:sp:2:14,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12746	gear	70.959	int:15:int:2:30,spi:8:spi:0.97:7.76,sp:7:sp:2:14,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12747	gear	78.459	spi:8:spi:0.97:7.76,sta:15:sta:2.5:37.5,sp:7:sp:2:14,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12748	gear	82.699	int:8:int:2:16,sta:15:sta:2.5:37.5,spDmg:5:spDmg:2:10,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12749	gear	66.959	int:15:int:2:30,spi:8:spi:0.97:7.76,spDmg:5:spDmg:2:10,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12750	gear	74.459	spi:8:spi:0.97:7.76,sta:15:sta:2.5:37.5,spDmg:5:spDmg:2:10,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12751	gear	70.699	agi:6:agi:1:6,ap:16:ap:0.5:8,sta:15:sta:2.5:37.5,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12752	gear	70.699	agi:8:agi:1:8,sta:15:sta:2.5:37.5,str:6:str:1:6,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12755	gear	78.699	sp:7:sp:2:14,sta:15:sta:2.5:37.5,str:8:str:1:8,armor:263:armor:0.073:19.199
-R	paladin/holy	55	7538	12760	gear	19.198999999999998	armor:263:armor:0.073:19.199
-R	paladin/holy	55	7922	0	gear	64.63	str:12:str:1:12,sta:12:sta:2.5:30,armor:310:armor:0.073:22.63
-R	paladin/holy	55	8192	0	gear	29.778	agi:11:agi:1:11,sta:5:sta:2.5:12.5,armor:86:armor:0.073:6.278
-R	paladin/holy	55	9458	0	oh	59.55799999999999	spi:3:spi:0.97:2.91,armor:776:armor:0.073:56.648
-R	paladin/holy	55	9834	0	gear	5.329	armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12718	gear	32.329	int:6:int:2:12,sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12719	gear	26.149	spi:6:spi:0.97:5.82,sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12720	gear	23.149	int:6:int:2:12,spi:6:spi:0.97:5.82,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12721	gear	26.329	agi:6:agi:1:6,sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12722	gear	26.329	sta:6:sta:2.5:15,str:6:str:1:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12723	gear	23.329	int:6:int:2:12,str:6:str:1:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12724	gear	23.329	agi:6:agi:1:6,int:6:int:2:12,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12725	gear	17.149	spi:6:spi:0.97:5.82,str:6:str:1:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12726	gear	17.149	agi:6:agi:1:6,spi:6:spi:0.97:5.82,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12727	gear	17.329	agi:6:agi:1:6,str:6:str:1:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12728	gear	14.329	agi:9:agi:1:9,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12729	gear	23.329	int:9:int:2:18,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12730	gear	14.059000000000001	spi:9:spi:0.97:8.73,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12731	gear	27.829	sta:9:sta:2.5:22.5,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12732	gear	14.329	str:9:str:1:9,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12733	gear	14.329	ap:18:ap:0.5:9,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12734	gear	27.329	sp:11:sp:2:22,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12735	gear	19.329	spDmg:7:spDmg:2:14,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12736	gear	5.329	armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12740	gear	20.329	sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12741	gear	20.329	sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12742	gear	20.329	sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12743	gear	20.329	sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12744	gear	20.329	sta:6:sta:2.5:15,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12745	gear	35.329	int:7:int:2:14,sta:4:sta:2.5:10,sp:3:sp:2:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12746	gear	29.209	int:7:int:2:14,spi:4:spi:0.97:3.88,sp:3:sp:2:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12747	gear	32.708999999999996	spi:4:spi:0.97:3.88,sta:7:sta:2.5:17.5,sp:3:sp:2:6,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12748	gear	34.829	int:4:int:2:8,sta:7:sta:2.5:17.5,spDmg:2:spDmg:2:4,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12749	gear	27.209	int:7:int:2:14,spi:4:spi:0.97:3.88,spDmg:2:spDmg:2:4,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12750	gear	30.709	spi:4:spi:0.97:3.88,sta:7:sta:2.5:17.5,spDmg:2:spDmg:2:4,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12751	gear	29.329	agi:3:agi:1:3,ap:7:ap:0.5:3.5,sta:7:sta:2.5:17.5,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12752	gear	29.829	agi:4:agi:1:4,sta:7:sta:2.5:17.5,str:3:str:1:3,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12753	gear	26.829	sta:7:sta:2.5:17.5,str:4:str:1:4,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12755	gear	32.829	sp:3:sp:2:6,sta:7:sta:2.5:17.5,str:4:str:1:4,armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12756	gear	5.329	armor:73:armor:0.073:5.329
-R	paladin/holy	55	9834	12760	gear	5.329	armor:73:armor:0.073:5.329
-R	paladin/holy	55	10087	0	gear	20.294	armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12718	gear	60.794	int:9:int:2:18,sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12719	gear	51.524	spi:9:spi:0.97:8.73,sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12720	gear	47.024	int:9:int:2:18,spi:9:spi:0.97:8.73,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12721	gear	51.794	agi:9:agi:1:9,sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12722	gear	51.794	sta:9:sta:2.5:22.5,str:9:str:1:9,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12723	gear	47.294	int:9:int:2:18,str:9:str:1:9,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12724	gear	47.294	agi:9:agi:1:9,int:9:int:2:18,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12725	gear	38.024	spi:9:spi:0.97:8.73,str:9:str:1:9,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12726	gear	38.024	agi:9:agi:1:9,spi:9:spi:0.97:8.73,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12727	gear	38.294	agi:9:agi:1:9,str:9:str:1:9,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12728	gear	34.294	agi:14:agi:1:14,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12729	gear	48.294	int:14:int:2:28,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12730	gear	33.874	spi:14:spi:0.97:13.58,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12731	gear	55.294	sta:14:sta:2.5:35,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12732	gear	34.294	str:14:str:1:14,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12733	gear	34.294	ap:28:ap:0.5:14,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12734	gear	52.294	sp:16:sp:2:32,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12735	gear	40.294	spDmg:10:spDmg:2:20,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12736	gear	20.294	armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12740	gear	42.794	sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12741	gear	42.794	sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12742	gear	42.794	sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12743	gear	42.794	sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12744	gear	42.794	sta:9:sta:2.5:22.5,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12748	gear	63.294	int:6:int:2:12,sta:10:sta:2.5:25,spDmg:3:spDmg:2:6,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12749	gear	52.114000000000004	int:10:int:2:20,spi:6:spi:0.97:5.82,spDmg:3:spDmg:2:6,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12750	gear	57.114000000000004	spi:6:spi:0.97:5.82,sta:10:sta:2.5:25,spDmg:3:spDmg:2:6,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12752	gear	55.294	agi:6:agi:1:6,sta:10:sta:2.5:25,str:4:str:1:4,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12753	gear	51.294	sta:10:sta:2.5:25,str:6:str:1:6,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12754	gear	55.294	sp:5:sp:2:10,sta:10:sta:2.5:25,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12755	gear	61.294	sp:5:sp:2:10,sta:10:sta:2.5:25,str:6:str:1:6,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10087	12759	gear	60.294	spHoly:20:spHoly:2:40,armor:278:armor:0.073:20.294
-R	paladin/holy	55	10368	0	gear	106.50399999999999	str:15:str:1:15,sta:14:sta:2.5:35,spi:14:spi:0.97:13.58,armor:588:armor:0.073:42.924
-R	paladin/holy	55	11187	0	gear	0.292	armor:4:armor:0.073:0.292
+R	paladin/holy	55	6063	0	gear	2.2	armor:55:armor:0.04:2.2
+R	paladin/holy	55	6540	0	gear	1.12	armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12718	gear	11.32	int:3:int:2.2:6.6,sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12719	gear	7.72	spi:3:spi:1:3,sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12720	gear	10.720000000000002	int:3:int:2.2:6.6,spi:3:spi:1:3,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12729	gear	12.120000000000001	int:5:int:2.2:11,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12730	gear	6.12	spi:5:spi:1:5,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12731	gear	7.12	sta:5:sta:1.2:6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12734	gear	13.120000000000001	sp:6:sp:2:12,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12735	gear	9.82	heal:11:heal:0.1:1.1,spDmg:4:spDmg:1.9:7.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12740	gear	4.72	sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12741	gear	4.72	sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12742	gear	4.72	sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12743	gear	4.72	sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12744	gear	4.72	sta:3:sta:1.2:3.6,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12745	gear	16.32	int:4:int:2.2:8.8,sta:2:sta:1.2:2.4,sp:2:sp:2:4,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12756	gear	1.12	armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12757	gear	1.12	armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12758	gear	1.12	armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12759	gear	14.419999999999998	spHoly:7:spHoly:1.9:13.3,armor:28:armor:0.04:1.12
+R	paladin/holy	55	6540	12761	gear	1.12	armor:28:armor:0.04:1.12
+R	paladin/holy	55	6557	0	gear	1.96	armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12718	gear	8.760000000000002	int:2:int:2.2:4.4,sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12719	gear	6.36	spi:2:spi:1:2,sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12720	gear	8.36	int:2:int:2.2:4.4,spi:2:spi:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12721	gear	5.859999999999999	agi:2:agi:0.75:1.5,sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12722	gear	6.36	sta:2:sta:1.2:2.4,str:2:str:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12723	gear	8.36	int:2:int:2.2:4.4,str:2:str:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12724	gear	7.86	agi:2:agi:0.75:1.5,int:2:int:2.2:4.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12725	gear	5.96	spi:2:spi:1:2,str:2:str:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12726	gear	5.46	agi:2:agi:0.75:1.5,spi:2:spi:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12727	gear	5.46	agi:2:agi:0.75:1.5,str:2:str:1:2,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12728	gear	4.21	agi:3:agi:0.75:2.25,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12729	gear	8.56	int:3:int:2.2:6.6,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12730	gear	4.96	spi:3:spi:1:3,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12731	gear	5.56	sta:3:sta:1.2:3.6,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12732	gear	4.96	str:3:str:1:3,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12733	gear	4.96	ap:6:ap:0.5:3,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12734	gear	9.96	sp:4:sp:2:8,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12735	gear	6.46	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.9:3.8,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12736	gear	1.96	armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12740	gear	4.359999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12741	gear	4.359999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12742	gear	4.359999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12743	gear	4.359999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12744	gear	4.359999999999999	sta:2:sta:1.2:2.4,armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12756	gear	1.96	armor:49:armor:0.04:1.96
+R	paladin/holy	55	6557	12760	gear	1.96	armor:49:armor:0.04:1.96
+R	paladin/holy	55	7047	0	gear	6.04	spi:5:spi:1:5,armor:26:armor:0.04:1.04
+R	paladin/holy	55	7538	0	gear	10.52	armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12718	gear	54.72	int:13:int:2.2:28.6,sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12719	gear	39.120000000000005	spi:13:spi:1:13,sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12720	gear	52.120000000000005	int:13:int:2.2:28.6,spi:13:spi:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12721	gear	35.870000000000005	agi:13:agi:0.75:9.75,sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12722	gear	39.120000000000005	sta:13:sta:1.2:15.6,str:13:str:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12723	gear	52.120000000000005	int:13:int:2.2:28.6,str:13:str:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12724	gear	48.870000000000005	agi:13:agi:0.75:9.75,int:13:int:2.2:28.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12725	gear	36.519999999999996	spi:13:spi:1:13,str:13:str:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12726	gear	33.269999999999996	agi:13:agi:0.75:9.75,spi:13:spi:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12727	gear	33.269999999999996	agi:13:agi:0.75:9.75,str:13:str:1:13,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12728	gear	25.52	agi:20:agi:0.75:15,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12729	gear	54.519999999999996	int:20:int:2.2:44,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12730	gear	30.52	spi:20:spi:1:20,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12731	gear	34.519999999999996	sta:20:sta:1.2:24,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12732	gear	30.52	str:20:str:1:20,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12733	gear	30.52	ap:40:ap:0.5:20,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12734	gear	56.519999999999996	sp:23:sp:2:46,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12735	gear	43.42	heal:44:heal:0.1:4.4,spDmg:15:spDmg:1.9:28.5,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12740	gear	26.119999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12741	gear	26.119999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12742	gear	26.119999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12743	gear	26.119999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12744	gear	26.119999999999997	sta:13:sta:1.2:15.6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12745	gear	67.12	int:15:int:2.2:33,sta:8:sta:1.2:9.6,sp:7:sp:2:14,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12746	gear	65.52	int:15:int:2.2:33,spi:8:spi:1:8,sp:7:sp:2:14,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12747	gear	50.519999999999996	spi:8:spi:1:8,sta:15:sta:1.2:18,sp:7:sp:2:14,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12748	gear	57.019999999999996	int:8:int:2.2:17.6,sta:15:sta:1.2:18,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12749	gear	62.42	int:15:int:2.2:33,spi:8:spi:1:8,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12750	gear	47.42	spi:8:spi:1:8,sta:15:sta:1.2:18,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12751	gear	41.019999999999996	agi:6:agi:0.75:4.5,ap:16:ap:0.5:8,sta:15:sta:1.2:18,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12752	gear	40.519999999999996	agi:8:agi:0.75:6,sta:15:sta:1.2:18,str:6:str:1:6,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12755	gear	50.519999999999996	sp:7:sp:2:14,sta:15:sta:1.2:18,str:8:str:1:8,armor:263:armor:0.04:10.52
+R	paladin/holy	55	7538	12760	gear	10.52	armor:263:armor:0.04:10.52
+R	paladin/holy	55	7922	0	gear	38.8	str:12:str:1:12,sta:12:sta:1.2:14.4,armor:310:armor:0.04:12.4
+R	paladin/holy	55	8192	0	gear	17.69	agi:11:agi:0.75:8.25,sta:5:sta:1.2:6,armor:86:armor:0.04:3.44
+R	paladin/holy	55	9458	0	oh	34.04	spi:3:spi:1:3,armor:776:armor:0.04:31.04
+R	paladin/holy	55	9834	0	gear	2.92	armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12718	gear	23.32	int:6:int:2.2:13.2,sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12719	gear	16.119999999999997	spi:6:spi:1:6,sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12720	gear	22.120000000000005	int:6:int:2.2:13.2,spi:6:spi:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12721	gear	14.62	agi:6:agi:0.75:4.5,sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12722	gear	16.119999999999997	sta:6:sta:1.2:7.2,str:6:str:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12723	gear	22.120000000000005	int:6:int:2.2:13.2,str:6:str:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12724	gear	20.620000000000005	agi:6:agi:0.75:4.5,int:6:int:2.2:13.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12725	gear	14.92	spi:6:spi:1:6,str:6:str:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12726	gear	13.42	agi:6:agi:0.75:4.5,spi:6:spi:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12727	gear	13.42	agi:6:agi:0.75:4.5,str:6:str:1:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12728	gear	9.67	agi:9:agi:0.75:6.75,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12729	gear	22.72	int:9:int:2.2:19.8,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12730	gear	11.92	spi:9:spi:1:9,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12731	gear	13.719999999999999	sta:9:sta:1.2:10.8,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12732	gear	11.92	str:9:str:1:9,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12733	gear	11.92	ap:18:ap:0.5:9,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12734	gear	24.92	sp:11:sp:2:22,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12735	gear	18.22	heal:20:heal:0.1:2,spDmg:7:spDmg:1.9:13.3,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12736	gear	2.92	armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12740	gear	10.12	sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12741	gear	10.12	sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12742	gear	10.12	sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12743	gear	10.12	sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12744	gear	10.12	sta:6:sta:1.2:7.2,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12745	gear	29.120000000000005	int:7:int:2.2:15.4,sta:4:sta:1.2:4.8,sp:3:sp:2:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12746	gear	28.32	int:7:int:2.2:15.4,spi:4:spi:1:4,sp:3:sp:2:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12747	gear	21.32	spi:4:spi:1:4,sta:7:sta:1.2:8.4,sp:3:sp:2:6,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12748	gear	24.520000000000003	int:4:int:2.2:8.8,sta:7:sta:1.2:8.4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12749	gear	26.720000000000006	int:7:int:2.2:15.4,spi:4:spi:1:4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12750	gear	19.72	spi:4:spi:1:4,sta:7:sta:1.2:8.4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12751	gear	17.07	agi:3:agi:0.75:2.25,ap:7:ap:0.5:3.5,sta:7:sta:1.2:8.4,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12752	gear	17.32	agi:4:agi:0.75:3,sta:7:sta:1.2:8.4,str:3:str:1:3,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12753	gear	15.32	sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12755	gear	21.32	sp:3:sp:2:6,sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12756	gear	2.92	armor:73:armor:0.04:2.92
+R	paladin/holy	55	9834	12760	gear	2.92	armor:73:armor:0.04:2.92
+R	paladin/holy	55	10087	0	gear	11.120000000000001	armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12718	gear	41.72	int:9:int:2.2:19.8,sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12719	gear	30.919999999999998	spi:9:spi:1:9,sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12720	gear	39.92	int:9:int:2.2:19.8,spi:9:spi:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12721	gear	28.669999999999998	agi:9:agi:0.75:6.75,sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12722	gear	30.919999999999998	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12723	gear	39.92	int:9:int:2.2:19.8,str:9:str:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12724	gear	37.67	agi:9:agi:0.75:6.75,int:9:int:2.2:19.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12725	gear	29.12	spi:9:spi:1:9,str:9:str:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12726	gear	26.87	agi:9:agi:0.75:6.75,spi:9:spi:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12727	gear	26.87	agi:9:agi:0.75:6.75,str:9:str:1:9,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12728	gear	21.62	agi:14:agi:0.75:10.5,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12729	gear	41.92	int:14:int:2.2:30.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12730	gear	25.12	spi:14:spi:1:14,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12731	gear	27.92	sta:14:sta:1.2:16.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12732	gear	25.12	str:14:str:1:14,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12733	gear	25.12	ap:28:ap:0.5:14,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12734	gear	43.120000000000005	sp:16:sp:2:32,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12735	gear	33.22	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.9:19,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12736	gear	11.120000000000001	armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12740	gear	21.92	sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12741	gear	21.92	sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12742	gear	21.92	sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12743	gear	21.92	sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12744	gear	21.92	sta:9:sta:1.2:10.8,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12748	gear	43.02	int:6:int:2.2:13.2,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12749	gear	45.82000000000001	int:10:int:2.2:22,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12750	gear	35.82	spi:6:spi:1:6,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12752	gear	31.62	agi:6:agi:0.75:4.5,sta:10:sta:1.2:12,str:4:str:1:4,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12753	gear	29.12	sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12754	gear	33.120000000000005	sp:5:sp:2:10,sta:10:sta:1.2:12,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12755	gear	39.120000000000005	sp:5:sp:2:10,sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10087	12759	gear	49.120000000000005	spHoly:20:spHoly:1.9:38,armor:278:armor:0.04:11.12
+R	paladin/holy	55	10368	0	gear	69.32	str:15:str:1:15,sta:14:sta:1.2:16.8,spi:14:spi:1:14,armor:588:armor:0.04:23.52
+R	paladin/holy	55	11187	0	gear	0.16	armor:4:armor:0.04:0.16
 R	paladin/holy	55	11994	0	gear	0.0	
-R	paladin/holy	55	11994	12718	gear	13.5	int:3:int:2:6,sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12719	gear	10.41	spi:3:spi:0.97:2.91,sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12720	gear	8.91	int:3:int:2:6,spi:3:spi:0.97:2.91
-R	paladin/holy	55	11994	12721	gear	10.5	agi:3:agi:1:3,sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12722	gear	10.5	sta:3:sta:2.5:7.5,str:3:str:1:3
-R	paladin/holy	55	11994	12723	gear	9.0	int:3:int:2:6,str:3:str:1:3
-R	paladin/holy	55	11994	12724	gear	9.0	agi:3:agi:1:3,int:3:int:2:6
-R	paladin/holy	55	11994	12725	gear	5.91	spi:3:spi:0.97:2.91,str:3:str:1:3
-R	paladin/holy	55	11994	12726	gear	5.91	agi:3:agi:1:3,spi:3:spi:0.97:2.91
-R	paladin/holy	55	11994	12727	gear	6.0	agi:3:agi:1:3,str:3:str:1:3
-R	paladin/holy	55	11994	12728	gear	5.0	agi:5:agi:1:5
-R	paladin/holy	55	11994	12729	gear	10.0	int:5:int:2:10
-R	paladin/holy	55	11994	12730	gear	4.85	spi:5:spi:0.97:4.85
-R	paladin/holy	55	11994	12731	gear	12.5	sta:5:sta:2.5:12.5
+R	paladin/holy	55	11994	12718	gear	10.2	int:3:int:2.2:6.6,sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12719	gear	6.6	spi:3:spi:1:3,sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12720	gear	9.600000000000001	int:3:int:2.2:6.6,spi:3:spi:1:3
+R	paladin/holy	55	11994	12721	gear	5.85	agi:3:agi:0.75:2.25,sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12722	gear	6.6	sta:3:sta:1.2:3.6,str:3:str:1:3
+R	paladin/holy	55	11994	12723	gear	9.600000000000001	int:3:int:2.2:6.6,str:3:str:1:3
+R	paladin/holy	55	11994	12724	gear	8.850000000000001	agi:3:agi:0.75:2.25,int:3:int:2.2:6.6
+R	paladin/holy	55	11994	12725	gear	6.0	spi:3:spi:1:3,str:3:str:1:3
+R	paladin/holy	55	11994	12726	gear	5.25	agi:3:agi:0.75:2.25,spi:3:spi:1:3
+R	paladin/holy	55	11994	12727	gear	5.25	agi:3:agi:0.75:2.25,str:3:str:1:3
+R	paladin/holy	55	11994	12728	gear	3.75	agi:5:agi:0.75:3.75
+R	paladin/holy	55	11994	12729	gear	11.0	int:5:int:2.2:11
+R	paladin/holy	55	11994	12730	gear	5.0	spi:5:spi:1:5
+R	paladin/holy	55	11994	12731	gear	6.0	sta:5:sta:1.2:6
 R	paladin/holy	55	11994	12732	gear	5.0	str:5:str:1:5
 R	paladin/holy	55	11994	12733	gear	5.0	ap:10:ap:0.5:5
 R	paladin/holy	55	11994	12737	gear	0.0	
 R	paladin/holy	55	11994	12738	gear	4.2	mp5:2:mp5:2.1:4.2
-R	paladin/holy	55	11994	12739	gear	2.0	agi:2:agi:1:2
-R	paladin/holy	55	11994	12740	gear	7.5	sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12741	gear	7.5	sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12742	gear	7.5	sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12743	gear	7.5	sta:3:sta:2.5:7.5
-R	paladin/holy	55	11994	12744	gear	7.5	sta:3:sta:2.5:7.5
+R	paladin/holy	55	11994	12739	gear	1.5	agi:2:agi:0.75:1.5
+R	paladin/holy	55	11994	12740	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12741	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12742	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12743	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	55	11994	12744	gear	3.5999999999999996	sta:3:sta:1.2:3.6
 R	paladin/holy	55	12790	0	mh	376.74	dps:53.82:dps:7:376.74
 R	paladin/holy	55	13183	0	mh	276.28999999999996	dps:39.47:dps:7:276.29
-R	paladin/holy	55	14122	0	gear	1.022	armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12718	gear	10.022	int:2:int:2:4,sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12719	gear	7.962	spi:2:spi:0.97:1.94,sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12720	gear	6.962	int:2:int:2:4,spi:2:spi:0.97:1.94,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12729	gear	7.022	int:3:int:2:6,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12730	gear	3.9320000000000004	spi:3:spi:0.97:2.91,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12731	gear	8.522	sta:3:sta:2.5:7.5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12734	gear	9.022	sp:4:sp:2:8,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12735	gear	5.022	spDmg:2:spDmg:2:4,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12740	gear	6.022	sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12741	gear	6.022	sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12742	gear	6.022	sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12743	gear	6.022	sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12744	gear	6.022	sta:2:sta:2.5:5,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12745	gear	9.522	int:2:int:2:4,sta:1:sta:2.5:2.5,sp:1:sp:2:2,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12756	gear	1.022	armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12757	gear	1.022	armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12758	gear	1.022	armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12759	gear	9.022	spHoly:4:spHoly:2:8,armor:14:armor:0.073:1.022
-R	paladin/holy	55	14122	12761	gear	1.022	armor:14:armor:0.073:1.022
-R	paladin/holy	55	14340	0	gear	53.924	sta:19:sta:2.5:47.5,armor:88:armor:0.073:6.424
-R	paladin/holy	55	14673	0	gear	26.982	str:3:str:1:3,agi:9:agi:1:9,sta:5:sta:2.5:12.5,armor:34:armor:0.073:2.482
-R	paladin/holy	55	14964	0	oh	125.55999999999999	armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12718	oh	166.06	int:9:int:2:18,sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12719	oh	156.79	spi:9:spi:0.97:8.73,sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12720	oh	152.29	int:9:int:2:18,spi:9:spi:0.97:8.73,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12721	oh	157.06	agi:9:agi:1:9,sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12722	oh	157.06	sta:9:sta:2.5:22.5,str:9:str:1:9,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12723	oh	152.56	int:9:int:2:18,str:9:str:1:9,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12724	oh	152.56	agi:9:agi:1:9,int:9:int:2:18,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12725	oh	143.29	spi:9:spi:0.97:8.73,str:9:str:1:9,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12726	oh	143.29	agi:9:agi:1:9,spi:9:spi:0.97:8.73,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12727	oh	143.56	agi:9:agi:1:9,str:9:str:1:9,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12728	oh	139.56	agi:14:agi:1:14,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12729	oh	153.56	int:14:int:2:28,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12730	oh	139.14	spi:14:spi:0.97:13.58,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12731	oh	160.56	sta:14:sta:2.5:35,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12732	oh	139.56	str:14:str:1:14,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12733	oh	139.56	ap:28:ap:0.5:14,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12734	oh	157.56	sp:16:sp:2:32,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12735	oh	145.56	spDmg:10:spDmg:2:20,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12736	oh	125.55999999999999	armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12740	oh	148.06	sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12741	oh	148.06	sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12742	oh	148.06	sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12743	oh	148.06	sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12744	oh	148.06	sta:9:sta:2.5:22.5,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12745	oh	170.56	int:10:int:2:20,sta:6:sta:2.5:15,sp:5:sp:2:10,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12746	oh	161.38	int:10:int:2:20,spi:6:spi:0.97:5.82,sp:5:sp:2:10,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12747	oh	166.38	spi:6:spi:0.97:5.82,sta:10:sta:2.5:25,sp:5:sp:2:10,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12748	oh	168.56	int:6:int:2:12,sta:10:sta:2.5:25,spDmg:3:spDmg:2:6,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12749	oh	157.38	int:10:int:2:20,spi:6:spi:0.97:5.82,spDmg:3:spDmg:2:6,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12750	oh	162.38	spi:6:spi:0.97:5.82,sta:10:sta:2.5:25,spDmg:3:spDmg:2:6,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12753	oh	156.56	sta:10:sta:2.5:25,str:6:str:1:6,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12754	oh	160.56	sp:5:sp:2:10,sta:10:sta:2.5:25,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12759	oh	165.56	spHoly:20:spHoly:2:40,armor:1720:armor:0.073:125.56
-R	paladin/holy	55	14964	12760	oh	125.55999999999999	armor:1720:armor:0.073:125.56
+R	paladin/holy	55	14122	0	gear	0.56	armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12718	gear	7.360000000000001	int:2:int:2.2:4.4,sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12719	gear	4.960000000000001	spi:2:spi:1:2,sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12720	gear	6.960000000000001	int:2:int:2.2:4.4,spi:2:spi:1:2,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12729	gear	7.16	int:3:int:2.2:6.6,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12730	gear	3.56	spi:3:spi:1:3,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12731	gear	4.16	sta:3:sta:1.2:3.6,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12734	gear	8.56	sp:4:sp:2:8,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12735	gear	5.0600000000000005	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.9:3.8,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12740	gear	2.96	sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12741	gear	2.96	sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12742	gear	2.96	sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12743	gear	2.96	sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12744	gear	2.96	sta:2:sta:1.2:2.4,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12745	gear	8.16	int:2:int:2.2:4.4,sta:1:sta:1.2:1.2,sp:1:sp:2:2,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12756	gear	0.56	armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12757	gear	0.56	armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12758	gear	0.56	armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12759	gear	8.16	spHoly:4:spHoly:1.9:7.6,armor:14:armor:0.04:0.56
+R	paladin/holy	55	14122	12761	gear	0.56	armor:14:armor:0.04:0.56
+R	paladin/holy	55	14340	0	gear	26.32	sta:19:sta:1.2:22.8,armor:88:armor:0.04:3.52
+R	paladin/holy	55	14673	0	gear	17.11	str:3:str:1:3,agi:9:agi:0.75:6.75,sta:5:sta:1.2:6,armor:34:armor:0.04:1.36
+R	paladin/holy	55	14964	0	oh	68.8	armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12718	oh	99.4	int:9:int:2.2:19.8,sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12719	oh	88.6	spi:9:spi:1:9,sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12720	oh	97.6	int:9:int:2.2:19.8,spi:9:spi:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12721	oh	86.35	agi:9:agi:0.75:6.75,sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12722	oh	88.6	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12723	oh	97.6	int:9:int:2.2:19.8,str:9:str:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12724	oh	95.35	agi:9:agi:0.75:6.75,int:9:int:2.2:19.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12725	oh	86.8	spi:9:spi:1:9,str:9:str:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12726	oh	84.55	agi:9:agi:0.75:6.75,spi:9:spi:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12727	oh	84.55	agi:9:agi:0.75:6.75,str:9:str:1:9,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12728	oh	79.3	agi:14:agi:0.75:10.5,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12729	oh	99.6	int:14:int:2.2:30.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12730	oh	82.8	spi:14:spi:1:14,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12731	oh	85.6	sta:14:sta:1.2:16.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12732	oh	82.8	str:14:str:1:14,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12733	oh	82.8	ap:28:ap:0.5:14,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12734	oh	100.8	sp:16:sp:2:32,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12735	oh	90.9	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.9:19,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12736	oh	68.8	armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12740	oh	79.6	sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12741	oh	79.6	sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12742	oh	79.6	sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12743	oh	79.6	sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12744	oh	79.6	sta:9:sta:1.2:10.8,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12745	oh	108.0	int:10:int:2.2:22,sta:6:sta:1.2:7.2,sp:5:sp:2:10,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12746	oh	106.8	int:10:int:2.2:22,spi:6:spi:1:6,sp:5:sp:2:10,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12747	oh	96.8	spi:6:spi:1:6,sta:10:sta:1.2:12,sp:5:sp:2:10,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12748	oh	100.7	int:6:int:2.2:13.2,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12749	oh	103.5	int:10:int:2.2:22,spi:6:spi:1:6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12750	oh	93.5	spi:6:spi:1:6,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12753	oh	86.8	sta:10:sta:1.2:12,str:6:str:1:6,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12754	oh	90.8	sp:5:sp:2:10,sta:10:sta:1.2:12,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12759	oh	106.8	spHoly:20:spHoly:1.9:38,armor:1720:armor:0.04:68.8
+R	paladin/holy	55	14964	12760	oh	68.8	armor:1720:armor:0.04:68.8
 R	paladin/holy	55	15235	0	mh	199.99	dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12718	mh	222.49	int:5:int:2:10,sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12719	mh	217.34	spi:5:spi:0.97:4.85,sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12720	mh	214.84	int:5:int:2:10,spi:5:spi:0.97:4.85,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12721	mh	217.49	agi:5:agi:1:5,sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12722	mh	217.49	sta:5:sta:2.5:12.5,str:5:str:1:5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12723	mh	214.99	int:5:int:2:10,str:5:str:1:5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12724	mh	214.99	agi:5:agi:1:5,int:5:int:2:10,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12725	mh	209.84	spi:5:spi:0.97:4.85,str:5:str:1:5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12726	mh	209.84	agi:5:agi:1:5,spi:5:spi:0.97:4.85,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12727	mh	209.99	agi:5:agi:1:5,str:5:str:1:5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12728	mh	207.99	agi:8:agi:1:8,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12729	mh	215.99	int:8:int:2:16,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12730	mh	207.75	spi:8:spi:0.97:7.76,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12731	mh	219.99	sta:8:sta:2.5:20,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12718	mh	216.99	int:5:int:2.2:11,sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12719	mh	210.99	spi:5:spi:1:5,sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12720	mh	215.99	int:5:int:2.2:11,spi:5:spi:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12721	mh	209.74	agi:5:agi:0.75:3.75,sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12722	mh	210.99	sta:5:sta:1.2:6,str:5:str:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12723	mh	215.99	int:5:int:2.2:11,str:5:str:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12724	mh	214.74	agi:5:agi:0.75:3.75,int:5:int:2.2:11,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12725	mh	209.99	spi:5:spi:1:5,str:5:str:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12726	mh	208.74	agi:5:agi:0.75:3.75,spi:5:spi:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12727	mh	208.74	agi:5:agi:0.75:3.75,str:5:str:1:5,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12728	mh	205.99	agi:8:agi:0.75:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12729	mh	217.59	int:8:int:2.2:17.6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12730	mh	207.99	spi:8:spi:1:8,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12731	mh	209.59	sta:8:sta:1.2:9.6,dps:28.57:dps:7:199.99
 R	paladin/holy	55	15235	12732	mh	207.99	str:8:str:1:8,dps:28.57:dps:7:199.99
 R	paladin/holy	55	15235	12733	mh	207.99	ap:16:ap:0.5:8,dps:28.57:dps:7:199.99
 R	paladin/holy	55	15235	12736	mh	199.99	dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12740	mh	212.49	sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12741	mh	212.49	sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12742	mh	212.49	sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12743	mh	212.49	sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12744	mh	212.49	sta:5:sta:2.5:12.5,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12751	mh	221.49	agi:3:agi:1:3,ap:7:ap:0.5:3.5,sta:6:sta:2.5:15,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12752	mh	220.99	agi:3:agi:1:3,sta:6:sta:2.5:15,str:3:str:1:3,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12753	mh	217.99	sta:6:sta:2.5:15,str:3:str:1:3,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12754	mh	220.99	sp:3:sp:2:6,sta:6:sta:2.5:15,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12759	mh	221.99	spHoly:11:spHoly:2:22,dps:28.57:dps:7:199.99
-R	paladin/holy	55	15235	12906	mh	231.35	int:6:int:2:12,sta:4:sta:2.5:10,sp:38:sp:2:76,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12908	mh	225.23	int:6:int:2:12,sp:38:sp:2:76,spi:4:spi:0.97:3.88,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12910	mh	228.23	sp:38:sp:2:76,spi:4:spi:0.97:3.88,sta:6:sta:2.5:15,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12912	mh	204.35	spDmg:24:spDmg:2:48,int:4:int:2:8,sta:6:sta:2.5:15,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12913	mh	197.23	int:6:int:2:12,spDmg:24:spDmg:2:48,spi:4:spi:0.97:3.88,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12916	mh	200.23	spDmg:24:spDmg:2:48,spi:4:spi:0.97:3.88,sta:6:sta:2.5:15,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12917	mh	225.35	sp:38:sp:2:76,int:8:int:2:16,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15235	12920	mh	197.35	int:8:int:2:16,spDmg:24:spDmg:2:48,dps:19.05:dps:7:133.35
-R	paladin/holy	55	15477	0	gear	7.372999999999999	armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12718	gear	11.873	int:1:int:2:2,sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12719	gear	10.843	spi:1:spi:0.97:0.97,sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12720	gear	10.343	int:1:int:2:2,spi:1:spi:0.97:0.97,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12721	gear	10.873	agi:1:agi:1:1,sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12722	gear	10.873	sta:1:sta:2.5:2.5,str:1:str:1:1,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12723	gear	10.373	int:1:int:2:2,str:1:str:1:1,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12724	gear	10.373	agi:1:agi:1:1,int:1:int:2:2,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12725	gear	9.343	spi:1:spi:0.97:0.97,str:1:str:1:1,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12726	gear	9.343	agi:1:agi:1:1,spi:1:spi:0.97:0.97,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12727	gear	9.373	agi:1:agi:1:1,str:1:str:1:1,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12728	gear	9.373	agi:2:agi:1:2,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12729	gear	11.373	int:2:int:2:4,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12730	gear	9.312999999999999	spi:2:spi:0.97:1.94,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12731	gear	12.373	sta:2:sta:2.5:5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12732	gear	9.373	str:2:str:1:2,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12733	gear	9.373	ap:4:ap:0.5:2,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12734	gear	11.373	sp:2:sp:2:4,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12735	gear	9.373	spDmg:1:spDmg:2:2,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12736	gear	7.372999999999999	armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12740	gear	9.873	sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12741	gear	9.873	sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12742	gear	9.873	sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12743	gear	9.873	sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12744	gear	9.873	sta:1:sta:2.5:2.5,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15477	12759	gear	13.373	spHoly:3:spHoly:2:6,armor:101:armor:0.073:7.373
-R	paladin/holy	55	15945	0	oh	6.9399999999999995	sta:2:sta:2.5:5,spi:2:spi:0.97:1.94
-R	paladin/holy	55	16711	0	gear	53.724999999999994	agi:21:agi:1:21,sta:9:sta:2.5:22.5,hit:0.3:hit:6.1:1.83,armor:115:armor:0.073:8.395
-R	paladin/holy	55	18312	0	gear	162.041	str:13:str:1:13,sta:20:sta:2.5:50,int:12:int:2:24,sp:15:sp:2:30,armor:617:armor:0.073:45.041
-R	paladin/holy	55	18726	0	gear	42.829	sta:15:sta:2.5:37.5,armor:73:armor:0.073:5.329
-R	paladin/holy	55	19557	0	mh	163.6	str:7:str:1:7,sta:3:sta:2.5:7.5,dps:21.3:dps:7:149.1
-R	paladin/holy	55	20129	0	gear	38.461	agi:6:agi:1:6,str:6:str:1:6,sta:6:sta:2.5:15,armor:157:armor:0.073:11.461
-R	paladin/holy	55	22270	0	gear	98.981	str:11:str:1:11,int:10:int:2:20,sta:10:sta:2.5:25,sp:7:sp:2:14,armor:397:armor:0.073:28.981
+R	paladin/holy	55	15235	12740	mh	205.99	sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12741	mh	205.99	sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12742	mh	205.99	sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12743	mh	205.99	sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12744	mh	205.99	sta:5:sta:1.2:6,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12751	mh	212.94	agi:3:agi:0.75:2.25,ap:7:ap:0.5:3.5,sta:6:sta:1.2:7.2,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12752	mh	212.44	agi:3:agi:0.75:2.25,sta:6:sta:1.2:7.2,str:3:str:1:3,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12753	mh	210.19	sta:6:sta:1.2:7.2,str:3:str:1:3,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12754	mh	213.19	sp:3:sp:2:6,sta:6:sta:1.2:7.2,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12759	mh	220.89000000000001	spHoly:11:spHoly:1.9:20.9,dps:28.57:dps:7:199.99
+R	paladin/holy	55	15235	12906	mh	227.35	int:6:int:2.2:13.2,sta:4:sta:1.2:4.8,sp:38:sp:2:76,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12908	mh	226.55	int:6:int:2.2:13.2,sp:38:sp:2:76,spi:4:spi:1:4,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12910	mh	220.55	sp:38:sp:2:76,spi:4:spi:1:4,sta:6:sta:1.2:7.2,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12912	mh	202.05	spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,int:4:int:2.2:8.8,sta:6:sta:1.2:7.2,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12913	mh	203.25	int:6:int:2.2:13.2,spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,spi:4:spi:1:4,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12916	mh	197.25	spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,spi:4:spi:1:4,sta:6:sta:1.2:7.2,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12917	mh	226.95	sp:38:sp:2:76,int:8:int:2.2:17.6,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15235	12920	mh	203.64999999999998	int:8:int:2.2:17.6,spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,dps:19.05:dps:7:133.35
+R	paladin/holy	55	15477	0	gear	4.04	armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12718	gear	7.44	int:1:int:2.2:2.2,sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12719	gear	6.24	spi:1:spi:1:1,sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12720	gear	7.24	int:1:int:2.2:2.2,spi:1:spi:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12721	gear	5.99	agi:1:agi:0.75:0.75,sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12722	gear	6.24	sta:1:sta:1.2:1.2,str:1:str:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12723	gear	7.24	int:1:int:2.2:2.2,str:1:str:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12724	gear	6.99	agi:1:agi:0.75:0.75,int:1:int:2.2:2.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12725	gear	6.04	spi:1:spi:1:1,str:1:str:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12726	gear	5.79	agi:1:agi:0.75:0.75,spi:1:spi:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12727	gear	5.79	agi:1:agi:0.75:0.75,str:1:str:1:1,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12728	gear	5.54	agi:2:agi:0.75:1.5,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12729	gear	8.440000000000001	int:2:int:2.2:4.4,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12730	gear	6.04	spi:2:spi:1:2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12731	gear	6.4399999999999995	sta:2:sta:1.2:2.4,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12732	gear	6.04	str:2:str:1:2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12733	gear	6.04	ap:4:ap:0.5:2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12734	gear	8.04	sp:2:sp:2:4,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12735	gear	6.34	heal:4:heal:0.1:0.4,spDmg:1:spDmg:1.9:1.9,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12736	gear	4.04	armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12740	gear	5.24	sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12741	gear	5.24	sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12742	gear	5.24	sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12743	gear	5.24	sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12744	gear	5.24	sta:1:sta:1.2:1.2,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15477	12759	gear	9.739999999999998	spHoly:3:spHoly:1.9:5.7,armor:101:armor:0.04:4.04
+R	paladin/holy	55	15945	0	oh	4.4	sta:2:sta:1.2:2.4,spi:2:spi:1:2
+R	paladin/holy	55	16711	0	gear	32.949999999999996	agi:21:agi:0.75:15.75,sta:9:sta:1.2:10.8,hit:0.3:hit:6:1.8,armor:115:armor:0.04:4.6
+R	paladin/holy	55	18312	0	gear	118.08000000000001	str:13:str:1:13,sta:20:sta:1.2:24,int:12:int:2.2:26.4,sp:15:sp:2:30,armor:617:armor:0.04:24.68
+R	paladin/holy	55	18726	0	gear	20.92	sta:15:sta:1.2:18,armor:73:armor:0.04:2.92
+R	paladin/holy	55	19557	0	mh	159.7	str:7:str:1:7,sta:3:sta:1.2:3.6,dps:21.3:dps:7:149.1
+R	paladin/holy	55	20129	0	gear	23.98	agi:6:agi:0.75:4.5,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.04:6.28
+R	paladin/holy	55	22270	0	gear	74.88	str:11:str:1:11,int:10:int:2.2:22,sta:10:sta:1.2:12,sp:7:sp:2:14,armor:397:armor:0.04:15.88
 R	paladin/holy	55	22400	0	ranged	0.0	
-R	paladin/holy	55	22967	0	gear	91.189	sta:25:sta:2.5:62.5,armor:393:armor:0.073:28.689
-R	paladin/holy	55	250491	0	gear	43.432	int:5:int:2:10,sta:4:sta:2.5:10,spDmg:5:spDmg:2:10,armor:184:armor:0.073:13.432
-R	paladin/holy	55	252507	0	gear	42.548	sta:10:sta:2.5:25,spDmg:6:spDmg:2:12,armor:76:armor:0.073:5.548
-R	paladin/holy	55	254111	0	gear	54.442	int:9:int:2:18,sta:13:sta:2.5:32.5,armor:54:armor:0.073:3.942
-R	paladin/holy	55	270033	0	gear	9.847	agi:4:agi:1:4,str:3:str:1:3,armor:39:armor:0.073:2.847
-R	paladin/holy	55	271956	0	gear	90.776	agi:27:agi:1:27,sta:12:sta:2.5:30,crit:1:crit:9.6:9.6,crit:1:spellCrit:1.4:1.4,armor:312:armor:0.073:22.776
-R	paladin/holy	55	272958	0	gear	138.776	int:27:int:2:54,sta:12:sta:2.5:30,sp:16:sp:2:32,armor:312:armor:0.073:22.776
-R	paladin/holy	55	276399	0	gear	129.471	sta:18:sta:2.5:45,mp5:7:mp5:2.1:14.7,spDmg:12:spDmg:2:24,armor:627:armor:0.073:45.771
-R	paladin/holy	55	277235	0	gear	64.91499999999999	str:14:str:1:14,sta:10:sta:2.5:25,armor:355:armor:0.073:25.915
-R	paladin/holy	55	282560	0	gear	84.049	int:10:int:2:20,sta:13:sta:2.5:32.5,sp:8:sp:2:16,armor:213:armor:0.073:15.549
-R	paladin/holy	55	286609	0	oh	135.468	spi:6:spi:0.97:5.82,armor:1776:armor:0.073:129.648
+R	paladin/holy	55	22967	0	gear	45.72	sta:25:sta:1.2:30,armor:393:armor:0.04:15.72
+R	paladin/holy	55	250491	0	gear	34.260000000000005	int:5:int:2.2:11,sta:4:sta:1.2:4.8,spDmg:5:spDmg:1.9:9.5,heal:16:heal:0.1:1.6,armor:184:armor:0.04:7.36
+R	paladin/holy	55	252507	0	gear	28.139999999999997	sta:10:sta:1.2:12,spDmg:6:spDmg:1.9:11.4,heal:17:heal:0.1:1.7,armor:76:armor:0.04:3.04
+R	paladin/holy	55	254111	0	gear	37.56	int:9:int:2.2:19.8,sta:13:sta:1.2:15.6,armor:54:armor:0.04:2.16
+R	paladin/holy	55	270033	0	gear	7.5600000000000005	agi:4:agi:0.75:3,str:3:str:1:3,armor:39:armor:0.04:1.56
+R	paladin/holy	55	271956	0	gear	57.92999999999999	agi:27:agi:0.75:20.25,sta:12:sta:1.2:14.4,crit:1:crit:9.2:9.2,crit:1:spellCrit:1.6:1.6,armor:312:armor:0.04:12.48
+R	paladin/holy	55	272958	0	gear	118.28000000000002	int:27:int:2.2:59.4,sta:12:sta:1.2:14.4,sp:16:sp:2:32,armor:312:armor:0.04:12.48
+R	paladin/holy	55	276399	0	gear	87.67999999999999	sta:18:sta:1.2:21.6,mp5:7:mp5:2.1:14.7,heal:35:heal:0.1:3.5,spDmg:12:spDmg:1.9:22.8,armor:627:armor:0.04:25.08
+R	paladin/holy	55	277235	0	gear	40.2	str:14:str:1:14,sta:10:sta:1.2:12,armor:355:armor:0.04:14.2
+R	paladin/holy	55	282560	0	gear	62.120000000000005	int:10:int:2.2:22,sta:13:sta:1.2:15.6,sp:8:sp:2:16,armor:213:armor:0.04:8.52
+R	paladin/holy	55	286609	0	oh	77.04	spi:6:spi:1:6,armor:1776:armor:0.04:71.04
 R	paladin/holy	60	25	0	mh	7.035	dps:1.05:dps:6.7:7.035
-R	paladin/holy	60	1315	0	gear	36.5	sta:10:sta:2:20,spi:15:spi:1.1:16.5
-R	paladin/holy	60	1808	0	gear	4.292	armor:74:armor:0.058:4.292
+R	paladin/holy	60	1315	0	gear	28.5	sta:10:sta:1.2:12,spi:15:spi:1.1:16.5
+R	paladin/holy	60	1808	0	gear	3.0340000000000003	armor:74:armor:0.041:3.034
 R	paladin/holy	60	1990	0	mh	165.55700000000002	dps:24.71:dps:6.7:165.557
-R	paladin/holy	60	1990	12718	mh	205.157	int:9:int:2.4:21.6,sta:9:sta:2:18,dps:24.71:dps:6.7:165.557
-R	paladin/holy	60	1990	12905	mh	222.346	int:11:int:2.4:26.4,sta:7:sta:2:14,sp:28:sp:2.1:58.8,dps:18.38:dps:6.7:123.146
-R	paladin/holy	60	2614	0	gear	1.6820000000000002	armor:29:armor:0.058:1.682
-R	paladin/holy	60	3158	0	gear	1.508	armor:26:armor:0.058:1.508
+R	paladin/holy	60	1990	12718	mh	197.95700000000002	int:9:int:2.4:21.6,sta:9:sta:1.2:10.8,dps:24.71:dps:6.7:165.557
+R	paladin/holy	60	1990	12905	mh	213.946	int:11:int:2.4:26.4,sta:7:sta:1.2:8.4,sp:28:sp:2:56,dps:18.38:dps:6.7:123.146
+R	paladin/holy	60	2614	0	gear	1.189	armor:29:armor:0.041:1.189
+R	paladin/holy	60	3158	0	gear	1.066	armor:26:armor:0.041:1.066
 R	paladin/holy	60	3570	0	mh	56.403999999999996	str:2:str:1:2,dps:8.12:dps:6.7:54.404
-R	paladin/holy	60	4068	0	oh	73.85400000000001	sta:9:sta:2:18,armor:963:armor:0.058:55.854
+R	paladin/holy	60	4068	0	oh	50.283	sta:9:sta:1.2:10.8,armor:963:armor:0.041:39.483
 R	paladin/holy	60	4570	0	mh	67.0	dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12718	mh	80.2	int:3:int:2.4:7.2,sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12719	mh	76.3	spi:3:spi:1.1:3.3,sta:3:sta:2:6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12718	mh	77.8	int:3:int:2.4:7.2,sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12719	mh	73.9	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12720	mh	77.5	int:3:int:2.4:7.2,spi:3:spi:1.1:3.3,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12721	mh	75.88	agi:3:agi:0.96:2.88,sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12722	mh	76.0	sta:3:sta:2:6,str:3:str:1:3,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12721	mh	72.91	agi:3:agi:0.77:2.31,sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12722	mh	73.6	sta:3:sta:1.2:3.6,str:3:str:1:3,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12723	mh	77.2	int:3:int:2.4:7.2,str:3:str:1:3,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12724	mh	77.08	agi:3:agi:0.96:2.88,int:3:int:2.4:7.2,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12724	mh	76.51	agi:3:agi:0.77:2.31,int:3:int:2.4:7.2,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12725	mh	73.3	spi:3:spi:1.1:3.3,str:3:str:1:3,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12726	mh	73.18	agi:3:agi:0.96:2.88,spi:3:spi:1.1:3.3,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12727	mh	72.88	agi:3:agi:0.96:2.88,str:3:str:1:3,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12728	mh	70.84	agi:4:agi:0.96:3.84,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12726	mh	72.61	agi:3:agi:0.77:2.31,spi:3:spi:1.1:3.3,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12727	mh	72.31	agi:3:agi:0.77:2.31,str:3:str:1:3,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12728	mh	70.08	agi:4:agi:0.77:3.08,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12729	mh	76.6	int:4:int:2.4:9.6,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12730	mh	71.4	spi:4:spi:1.1:4.4,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12731	mh	75.0	sta:4:sta:2:8,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12731	mh	71.8	sta:4:sta:1.2:4.8,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12732	mh	71.0	str:4:str:1:4,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12733	mh	71.0	ap:8:ap:0.5:4,dps:10:dps:6.7:67
 R	paladin/holy	60	4570	12736	mh	67.0	dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12740	mh	73.0	sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12741	mh	73.0	sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12742	mh	73.0	sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12743	mh	73.0	sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12744	mh	73.0	sta:3:sta:2:6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12759	mh	79.6	spHoly:6:spHoly:2.1:12.6,dps:10:dps:6.7:67
-R	paladin/holy	60	4570	12918	mh	77.186	sp:8:sp:2.1:16.8,int:4:int:2.4:9.6,dps:7.58:dps:6.7:50.786
-R	paladin/holy	60	4570	12919	mh	70.886	spDmg:5:spDmg:2.1:10.5,int:4:int:2.4:9.6,dps:7.58:dps:6.7:50.786
+R	paladin/holy	60	4570	12740	mh	70.6	sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12741	mh	70.6	sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12742	mh	70.6	sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12743	mh	70.6	sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12744	mh	70.6	sta:3:sta:1.2:3.6,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12759	mh	78.4	spHoly:6:spHoly:1.9:11.4,dps:10:dps:6.7:67
+R	paladin/holy	60	4570	12918	mh	76.386	sp:8:sp:2:16,int:4:int:2.4:9.6,dps:7.58:dps:6.7:50.786
+R	paladin/holy	60	4570	12919	mh	71.386	spDmg:5:spDmg:1.9:9.5,heal:15:heal:0.1:1.5,int:4:int:2.4:9.6,dps:7.58:dps:6.7:50.786
 R	paladin/holy	60	5079	0	gear	0.0	
-R	paladin/holy	60	6063	0	gear	3.19	armor:55:armor:0.058:3.19
-R	paladin/holy	60	6540	0	gear	1.624	armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12718	gear	14.824	int:3:int:2.4:7.2,sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12719	gear	10.924000000000001	spi:3:spi:1.1:3.3,sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12720	gear	12.124	int:3:int:2.4:7.2,spi:3:spi:1.1:3.3,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12729	gear	13.624	int:5:int:2.4:12,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12730	gear	7.1240000000000006	spi:5:spi:1.1:5.5,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12731	gear	11.624	sta:5:sta:2:10,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12734	gear	14.224000000000002	sp:6:sp:2.1:12.6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12735	gear	10.024000000000001	spDmg:4:spDmg:2.1:8.4,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12740	gear	7.6240000000000006	sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12741	gear	7.6240000000000006	sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12742	gear	7.6240000000000006	sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12743	gear	7.6240000000000006	sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12744	gear	7.6240000000000006	sta:3:sta:2:6,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12745	gear	19.424	int:4:int:2.4:9.6,sta:2:sta:2:4,sp:2:sp:2.1:4.2,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12756	gear	1.624	armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12757	gear	1.624	armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12758	gear	1.624	armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12759	gear	16.324	spHoly:7:spHoly:2.1:14.7,armor:28:armor:0.058:1.624
-R	paladin/holy	60	6540	12761	gear	1.624	armor:28:armor:0.058:1.624
-R	paladin/holy	60	6557	0	gear	2.842	armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12718	gear	11.642000000000001	int:2:int:2.4:4.8,sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12719	gear	9.042	spi:2:spi:1.1:2.2,sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12720	gear	9.842	int:2:int:2.4:4.8,spi:2:spi:1.1:2.2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12721	gear	8.762	agi:2:agi:0.96:1.92,sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12722	gear	8.842	sta:2:sta:2:4,str:2:str:1:2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12723	gear	9.642	int:2:int:2.4:4.8,str:2:str:1:2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12724	gear	9.562	agi:2:agi:0.96:1.92,int:2:int:2.4:4.8,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12725	gear	7.042	spi:2:spi:1.1:2.2,str:2:str:1:2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12726	gear	6.962	agi:2:agi:0.96:1.92,spi:2:spi:1.1:2.2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12727	gear	6.7620000000000005	agi:2:agi:0.96:1.92,str:2:str:1:2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12728	gear	5.7219999999999995	agi:3:agi:0.96:2.88,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12729	gear	10.042	int:3:int:2.4:7.2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12730	gear	6.142	spi:3:spi:1.1:3.3,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12731	gear	8.842	sta:3:sta:2:6,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12732	gear	5.8420000000000005	str:3:str:1:3,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12733	gear	5.8420000000000005	ap:6:ap:0.5:3,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12734	gear	11.242	sp:4:sp:2.1:8.4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12735	gear	7.042	spDmg:2:spDmg:2.1:4.2,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12736	gear	2.842	armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12740	gear	6.8420000000000005	sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12741	gear	6.8420000000000005	sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12742	gear	6.8420000000000005	sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12743	gear	6.8420000000000005	sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12744	gear	6.8420000000000005	sta:2:sta:2:4,armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12756	gear	2.842	armor:49:armor:0.058:2.842
-R	paladin/holy	60	6557	12760	gear	2.842	armor:49:armor:0.058:2.842
-R	paladin/holy	60	7047	0	gear	7.008	spi:5:spi:1.1:5.5,armor:26:armor:0.058:1.508
-R	paladin/holy	60	7538	0	gear	15.254000000000001	armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12718	gear	72.45400000000001	int:13:int:2.4:31.2,sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12719	gear	55.554	spi:13:spi:1.1:14.3,sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12720	gear	60.754000000000005	int:13:int:2.4:31.2,spi:13:spi:1.1:14.3,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12721	gear	53.73400000000001	agi:13:agi:0.96:12.48,sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12722	gear	54.254000000000005	sta:13:sta:2:26,str:13:str:1:13,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12723	gear	59.45400000000001	int:13:int:2.4:31.2,str:13:str:1:13,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12724	gear	58.934	agi:13:agi:0.96:12.48,int:13:int:2.4:31.2,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12725	gear	42.554	spi:13:spi:1.1:14.3,str:13:str:1:13,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12726	gear	42.034000000000006	agi:13:agi:0.96:12.48,spi:13:spi:1.1:14.3,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12727	gear	40.734	agi:13:agi:0.96:12.48,str:13:str:1:13,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12728	gear	34.454	agi:20:agi:0.96:19.2,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12729	gear	63.254000000000005	int:20:int:2.4:48,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12730	gear	37.254000000000005	spi:20:spi:1.1:22,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12731	gear	55.254000000000005	sta:20:sta:2:40,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12732	gear	35.254000000000005	str:20:str:1:20,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12733	gear	35.254000000000005	ap:40:ap:0.5:20,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12734	gear	63.554	sp:23:sp:2.1:48.3,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12735	gear	46.754000000000005	spDmg:15:spDmg:2.1:31.5,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12740	gear	41.254000000000005	sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12741	gear	41.254000000000005	sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12742	gear	41.254000000000005	sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12743	gear	41.254000000000005	sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12744	gear	41.254000000000005	sta:13:sta:2:26,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12745	gear	81.95400000000001	int:15:int:2.4:36,sta:8:sta:2:16,sp:7:sp:2.1:14.7,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12746	gear	74.754	int:15:int:2.4:36,spi:8:spi:1.1:8.8,sp:7:sp:2.1:14.7,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12747	gear	68.754	spi:8:spi:1.1:8.8,sta:15:sta:2:30,sp:7:sp:2.1:14.7,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12748	gear	74.95400000000001	int:8:int:2.4:19.2,sta:15:sta:2:30,spDmg:5:spDmg:2.1:10.5,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12749	gear	70.554	int:15:int:2.4:36,spi:8:spi:1.1:8.8,spDmg:5:spDmg:2.1:10.5,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12750	gear	64.554	spi:8:spi:1.1:8.8,sta:15:sta:2:30,spDmg:5:spDmg:2.1:10.5,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12751	gear	59.013999999999996	agi:6:agi:0.96:5.76,ap:16:ap:0.5:8,sta:15:sta:2:30,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12752	gear	58.934	agi:8:agi:0.96:7.68,sta:15:sta:2:30,str:6:str:1:6,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12755	gear	67.95400000000001	sp:7:sp:2.1:14.7,sta:15:sta:2:30,str:8:str:1:8,armor:263:armor:0.058:15.254
-R	paladin/holy	60	7538	12760	gear	15.254000000000001	armor:263:armor:0.058:15.254
-R	paladin/holy	60	7922	0	gear	53.980000000000004	str:12:str:1:12,sta:12:sta:2:24,armor:310:armor:0.058:17.98
-R	paladin/holy	60	8192	0	gear	25.548	agi:11:agi:0.96:10.56,sta:5:sta:2:10,armor:86:armor:0.058:4.988
-R	paladin/holy	60	9458	0	oh	48.308	spi:3:spi:1.1:3.3,armor:776:armor:0.058:45.008
-R	paladin/holy	60	9834	0	gear	4.234	armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12718	gear	30.634	int:6:int:2.4:14.4,sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12719	gear	22.834000000000003	spi:6:spi:1.1:6.6,sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12720	gear	25.234	int:6:int:2.4:14.4,spi:6:spi:1.1:6.6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12721	gear	21.994	agi:6:agi:0.96:5.76,sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12722	gear	22.234	sta:6:sta:2:12,str:6:str:1:6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12723	gear	24.634	int:6:int:2.4:14.4,str:6:str:1:6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12724	gear	24.394	agi:6:agi:0.96:5.76,int:6:int:2.4:14.4,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12725	gear	16.834000000000003	spi:6:spi:1.1:6.6,str:6:str:1:6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12726	gear	16.594	agi:6:agi:0.96:5.76,spi:6:spi:1.1:6.6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12727	gear	15.994	agi:6:agi:0.96:5.76,str:6:str:1:6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12728	gear	12.874	agi:9:agi:0.96:8.64,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12729	gear	25.833999999999996	int:9:int:2.4:21.6,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12730	gear	14.134	spi:9:spi:1.1:9.9,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12731	gear	22.234	sta:9:sta:2:18,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12732	gear	13.234	str:9:str:1:9,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12733	gear	13.234	ap:18:ap:0.5:9,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12734	gear	27.334000000000003	sp:11:sp:2.1:23.1,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12735	gear	18.934	spDmg:7:spDmg:2.1:14.7,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12736	gear	4.234	armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12740	gear	16.234	sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12741	gear	16.234	sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12742	gear	16.234	sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12743	gear	16.234	sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12744	gear	16.234	sta:6:sta:2:12,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12745	gear	35.334	int:7:int:2.4:16.8,sta:4:sta:2:8,sp:3:sp:2.1:6.3,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12746	gear	31.734	int:7:int:2.4:16.8,spi:4:spi:1.1:4.4,sp:3:sp:2.1:6.3,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12747	gear	28.933999999999997	spi:4:spi:1.1:4.4,sta:7:sta:2:14,sp:3:sp:2.1:6.3,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12748	gear	32.034	int:4:int:2.4:9.6,sta:7:sta:2:14,spDmg:2:spDmg:2.1:4.2,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12749	gear	29.634	int:7:int:2.4:16.8,spi:4:spi:1.1:4.4,spDmg:2:spDmg:2.1:4.2,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12750	gear	26.833999999999996	spi:4:spi:1.1:4.4,sta:7:sta:2:14,spDmg:2:spDmg:2.1:4.2,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12751	gear	24.613999999999997	agi:3:agi:0.96:2.88,ap:7:ap:0.5:3.5,sta:7:sta:2:14,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12752	gear	25.073999999999998	agi:4:agi:0.96:3.84,sta:7:sta:2:14,str:3:str:1:3,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12753	gear	22.234	sta:7:sta:2:14,str:4:str:1:4,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12755	gear	28.534	sp:3:sp:2.1:6.3,sta:7:sta:2:14,str:4:str:1:4,armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12756	gear	4.234	armor:73:armor:0.058:4.234
-R	paladin/holy	60	9834	12760	gear	4.234	armor:73:armor:0.058:4.234
-R	paladin/holy	60	10087	0	gear	16.124000000000002	armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12718	gear	55.724	int:9:int:2.4:21.6,sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12719	gear	44.024	spi:9:spi:1.1:9.9,sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12720	gear	47.624	int:9:int:2.4:21.6,spi:9:spi:1.1:9.9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12721	gear	42.764	agi:9:agi:0.96:8.64,sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12722	gear	43.124	sta:9:sta:2:18,str:9:str:1:9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12723	gear	46.724000000000004	int:9:int:2.4:21.6,str:9:str:1:9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12724	gear	46.364000000000004	agi:9:agi:0.96:8.64,int:9:int:2.4:21.6,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12725	gear	35.024	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12726	gear	34.664	agi:9:agi:0.96:8.64,spi:9:spi:1.1:9.9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12727	gear	33.764	agi:9:agi:0.96:8.64,str:9:str:1:9,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12728	gear	29.564	agi:14:agi:0.96:13.44,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12729	gear	49.724000000000004	int:14:int:2.4:33.6,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12730	gear	31.524000000000004	spi:14:spi:1.1:15.4,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12731	gear	44.124	sta:14:sta:2:28,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12732	gear	30.124000000000002	str:14:str:1:14,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12733	gear	30.124000000000002	ap:28:ap:0.5:14,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12734	gear	49.724000000000004	sp:16:sp:2.1:33.6,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12735	gear	37.124	spDmg:10:spDmg:2.1:21,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12736	gear	16.124000000000002	armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12740	gear	34.124	sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12741	gear	34.124	sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12742	gear	34.124	sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12743	gear	34.124	sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12744	gear	34.124	sta:9:sta:2:18,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12748	gear	56.824000000000005	int:6:int:2.4:14.4,sta:10:sta:2:20,spDmg:3:spDmg:2.1:6.3,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12749	gear	53.02400000000001	int:10:int:2.4:24,spi:6:spi:1.1:6.6,spDmg:3:spDmg:2.1:6.3,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12750	gear	49.02400000000001	spi:6:spi:1.1:6.6,sta:10:sta:2:20,spDmg:3:spDmg:2.1:6.3,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12752	gear	45.884	agi:6:agi:0.96:5.76,sta:10:sta:2:20,str:4:str:1:4,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12753	gear	42.124	sta:10:sta:2:20,str:6:str:1:6,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12754	gear	46.624	sp:5:sp:2.1:10.5,sta:10:sta:2:20,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12755	gear	52.624	sp:5:sp:2.1:10.5,sta:10:sta:2:20,str:6:str:1:6,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10087	12759	gear	58.124	spHoly:20:spHoly:2.1:42,armor:278:armor:0.058:16.124
-R	paladin/holy	60	10368	0	gear	92.504	str:15:str:1:15,sta:14:sta:2:28,spi:14:spi:1.1:15.4,armor:588:armor:0.058:34.104
-R	paladin/holy	60	11187	0	gear	0.232	armor:4:armor:0.058:0.232
+R	paladin/holy	60	6063	0	gear	2.255	armor:55:armor:0.041:2.255
+R	paladin/holy	60	6540	0	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12718	gear	11.947999999999999	int:3:int:2.4:7.2,sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12719	gear	8.048	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12720	gear	11.648	int:3:int:2.4:7.2,spi:3:spi:1.1:3.3,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12729	gear	13.148	int:5:int:2.4:12,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12730	gear	6.648	spi:5:spi:1.1:5.5,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12731	gear	7.148	sta:5:sta:1.2:6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12734	gear	13.148	sp:6:sp:2:12,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12735	gear	9.847999999999999	heal:11:heal:0.1:1.1,spDmg:4:spDmg:1.9:7.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12740	gear	4.747999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12741	gear	4.747999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12742	gear	4.747999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12743	gear	4.747999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12744	gear	4.747999999999999	sta:3:sta:1.2:3.6,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12745	gear	17.148	int:4:int:2.4:9.6,sta:2:sta:1.2:2.4,sp:2:sp:2:4,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12756	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12757	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12758	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12759	gear	14.447999999999999	spHoly:7:spHoly:1.9:13.3,armor:28:armor:0.041:1.148
+R	paladin/holy	60	6540	12761	gear	1.1480000000000001	armor:28:armor:0.041:1.148
+R	paladin/holy	60	6557	0	gear	2.009	armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12718	gear	9.209	int:2:int:2.4:4.8,sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12719	gear	6.609	spi:2:spi:1.1:2.2,sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12720	gear	9.009	int:2:int:2.4:4.8,spi:2:spi:1.1:2.2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12721	gear	5.949	agi:2:agi:0.77:1.54,sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12722	gear	6.409000000000001	sta:2:sta:1.2:2.4,str:2:str:1:2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12723	gear	8.809	int:2:int:2.4:4.8,str:2:str:1:2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12724	gear	8.349	agi:2:agi:0.77:1.54,int:2:int:2.4:4.8,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12725	gear	6.209	spi:2:spi:1.1:2.2,str:2:str:1:2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12726	gear	5.7490000000000006	agi:2:agi:0.77:1.54,spi:2:spi:1.1:2.2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12727	gear	5.5489999999999995	agi:2:agi:0.77:1.54,str:2:str:1:2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12728	gear	4.319	agi:3:agi:0.77:2.31,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12729	gear	9.209	int:3:int:2.4:7.2,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12730	gear	5.309	spi:3:spi:1.1:3.3,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12731	gear	5.609	sta:3:sta:1.2:3.6,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12732	gear	5.009	str:3:str:1:3,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12733	gear	5.009	ap:6:ap:0.5:3,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12734	gear	10.009	sp:4:sp:2:8,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12735	gear	6.509	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.9:3.8,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12736	gear	2.009	armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12740	gear	4.409	sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12741	gear	4.409	sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12742	gear	4.409	sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12743	gear	4.409	sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12744	gear	4.409	sta:2:sta:1.2:2.4,armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12756	gear	2.009	armor:49:armor:0.041:2.009
+R	paladin/holy	60	6557	12760	gear	2.009	armor:49:armor:0.041:2.009
+R	paladin/holy	60	7047	0	gear	6.566	spi:5:spi:1.1:5.5,armor:26:armor:0.041:1.066
+R	paladin/holy	60	7538	0	gear	10.783000000000001	armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12718	gear	57.583	int:13:int:2.4:31.2,sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12719	gear	40.683	spi:13:spi:1.1:14.3,sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12720	gear	56.283	int:13:int:2.4:31.2,spi:13:spi:1.1:14.3,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12721	gear	36.393	agi:13:agi:0.77:10.01,sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12722	gear	39.383	sta:13:sta:1.2:15.6,str:13:str:1:13,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12723	gear	54.983000000000004	int:13:int:2.4:31.2,str:13:str:1:13,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12724	gear	51.993	agi:13:agi:0.77:10.01,int:13:int:2.4:31.2,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12725	gear	38.083	spi:13:spi:1.1:14.3,str:13:str:1:13,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12726	gear	35.093	agi:13:agi:0.77:10.01,spi:13:spi:1.1:14.3,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12727	gear	33.793	agi:13:agi:0.77:10.01,str:13:str:1:13,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12728	gear	26.183	agi:20:agi:0.77:15.4,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12729	gear	58.783	int:20:int:2.4:48,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12730	gear	32.783	spi:20:spi:1.1:22,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12731	gear	34.783	sta:20:sta:1.2:24,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12732	gear	30.783	str:20:str:1:20,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12733	gear	30.783	ap:40:ap:0.5:20,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12734	gear	56.783	sp:23:sp:2:46,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12735	gear	43.683	heal:44:heal:0.1:4.4,spDmg:15:spDmg:1.9:28.5,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12740	gear	26.383000000000003	sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12741	gear	26.383000000000003	sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12742	gear	26.383000000000003	sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12743	gear	26.383000000000003	sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12744	gear	26.383000000000003	sta:13:sta:1.2:15.6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12745	gear	70.38300000000001	int:15:int:2.4:36,sta:8:sta:1.2:9.6,sp:7:sp:2:14,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12746	gear	69.583	int:15:int:2.4:36,spi:8:spi:1.1:8.8,sp:7:sp:2:14,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12747	gear	51.583	spi:8:spi:1.1:8.8,sta:15:sta:1.2:18,sp:7:sp:2:14,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12748	gear	58.883	int:8:int:2.4:19.2,sta:15:sta:1.2:18,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12749	gear	66.483	int:15:int:2.4:36,spi:8:spi:1.1:8.8,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12750	gear	48.483000000000004	spi:8:spi:1.1:8.8,sta:15:sta:1.2:18,heal:14:heal:0.1:1.4,spDmg:5:spDmg:1.9:9.5,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12751	gear	41.403000000000006	agi:6:agi:0.77:4.62,ap:16:ap:0.5:8,sta:15:sta:1.2:18,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12752	gear	40.943	agi:8:agi:0.77:6.16,sta:15:sta:1.2:18,str:6:str:1:6,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12755	gear	50.783	sp:7:sp:2:14,sta:15:sta:1.2:18,str:8:str:1:8,armor:263:armor:0.041:10.783
+R	paladin/holy	60	7538	12760	gear	10.783000000000001	armor:263:armor:0.041:10.783
+R	paladin/holy	60	7922	0	gear	39.11	str:12:str:1:12,sta:12:sta:1.2:14.4,armor:310:armor:0.041:12.71
+R	paladin/holy	60	8192	0	gear	17.996000000000002	agi:11:agi:0.77:8.47,sta:5:sta:1.2:6,armor:86:armor:0.041:3.526
+R	paladin/holy	60	9458	0	oh	35.116	spi:3:spi:1.1:3.3,armor:776:armor:0.041:31.816
+R	paladin/holy	60	9834	0	gear	2.9930000000000003	armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12718	gear	24.592999999999996	int:6:int:2.4:14.4,sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12719	gear	16.793	spi:6:spi:1.1:6.6,sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12720	gear	23.993000000000002	int:6:int:2.4:14.4,spi:6:spi:1.1:6.6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12721	gear	14.813	agi:6:agi:0.77:4.62,sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12722	gear	16.192999999999998	sta:6:sta:1.2:7.2,str:6:str:1:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12723	gear	23.393	int:6:int:2.4:14.4,str:6:str:1:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12724	gear	22.012999999999998	agi:6:agi:0.77:4.62,int:6:int:2.4:14.4,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12725	gear	15.593000000000002	spi:6:spi:1.1:6.6,str:6:str:1:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12726	gear	14.213000000000001	agi:6:agi:0.77:4.62,spi:6:spi:1.1:6.6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12727	gear	13.613000000000001	agi:6:agi:0.77:4.62,str:6:str:1:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12728	gear	9.923	agi:9:agi:0.77:6.93,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12729	gear	24.592999999999996	int:9:int:2.4:21.6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12730	gear	12.893	spi:9:spi:1.1:9.9,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12731	gear	13.793	sta:9:sta:1.2:10.8,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12732	gear	11.993	str:9:str:1:9,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12733	gear	11.993	ap:18:ap:0.5:9,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12734	gear	24.993000000000002	sp:11:sp:2:22,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12735	gear	18.293	heal:20:heal:0.1:2,spDmg:7:spDmg:1.9:13.3,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12736	gear	2.9930000000000003	armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12740	gear	10.193	sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12741	gear	10.193	sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12742	gear	10.193	sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12743	gear	10.193	sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12744	gear	10.193	sta:6:sta:1.2:7.2,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12745	gear	30.593000000000004	int:7:int:2.4:16.8,sta:4:sta:1.2:4.8,sp:3:sp:2:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12746	gear	30.193000000000005	int:7:int:2.4:16.8,spi:4:spi:1.1:4.4,sp:3:sp:2:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12747	gear	21.793	spi:4:spi:1.1:4.4,sta:7:sta:1.2:8.4,sp:3:sp:2:6,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12748	gear	25.393	int:4:int:2.4:9.6,sta:7:sta:1.2:8.4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12749	gear	28.593000000000004	int:7:int:2.4:16.8,spi:4:spi:1.1:4.4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12750	gear	20.192999999999998	spi:4:spi:1.1:4.4,sta:7:sta:1.2:8.4,heal:6:heal:0.1:0.6,spDmg:2:spDmg:1.9:3.8,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12751	gear	17.203000000000003	agi:3:agi:0.77:2.31,ap:7:ap:0.5:3.5,sta:7:sta:1.2:8.4,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12752	gear	17.473	agi:4:agi:0.77:3.08,sta:7:sta:1.2:8.4,str:3:str:1:3,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12753	gear	15.393	sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12755	gear	21.393	sp:3:sp:2:6,sta:7:sta:1.2:8.4,str:4:str:1:4,armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12756	gear	2.9930000000000003	armor:73:armor:0.041:2.993
+R	paladin/holy	60	9834	12760	gear	2.9930000000000003	armor:73:armor:0.041:2.993
+R	paladin/holy	60	10087	0	gear	11.398	armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12718	gear	43.798	int:9:int:2.4:21.6,sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12719	gear	32.098	spi:9:spi:1.1:9.9,sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12720	gear	42.897999999999996	int:9:int:2.4:21.6,spi:9:spi:1.1:9.9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12721	gear	29.127999999999997	agi:9:agi:0.77:6.93,sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12722	gear	31.197999999999997	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12723	gear	41.998	int:9:int:2.4:21.6,str:9:str:1:9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12724	gear	39.928	agi:9:agi:0.77:6.93,int:9:int:2.4:21.6,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12725	gear	30.298	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12726	gear	28.227999999999998	agi:9:agi:0.77:6.93,spi:9:spi:1.1:9.9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12727	gear	27.328	agi:9:agi:0.77:6.93,str:9:str:1:9,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12728	gear	22.178	agi:14:agi:0.77:10.78,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12729	gear	44.998000000000005	int:14:int:2.4:33.6,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12730	gear	26.798000000000002	spi:14:spi:1.1:15.4,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12731	gear	28.198	sta:14:sta:1.2:16.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12732	gear	25.398	str:14:str:1:14,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12733	gear	25.398	ap:28:ap:0.5:14,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12734	gear	43.397999999999996	sp:16:sp:2:32,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12735	gear	33.498000000000005	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.9:19,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12736	gear	11.398	armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12740	gear	22.198	sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12741	gear	22.198	sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12742	gear	22.198	sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12743	gear	22.198	sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12744	gear	22.198	sta:9:sta:1.2:10.8,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12748	gear	44.49799999999999	int:6:int:2.4:14.4,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12749	gear	48.69799999999999	int:10:int:2.4:24,spi:6:spi:1.1:6.6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12750	gear	36.698	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12752	gear	32.018	agi:6:agi:0.77:4.62,sta:10:sta:1.2:12,str:4:str:1:4,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12753	gear	29.398	sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12754	gear	33.397999999999996	sp:5:sp:2:10,sta:10:sta:1.2:12,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12755	gear	39.397999999999996	sp:5:sp:2:10,sta:10:sta:1.2:12,str:6:str:1:6,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10087	12759	gear	49.397999999999996	spHoly:20:spHoly:1.9:38,armor:278:armor:0.041:11.398
+R	paladin/holy	60	10368	0	gear	71.308	str:15:str:1:15,sta:14:sta:1.2:16.8,spi:14:spi:1.1:15.4,armor:588:armor:0.041:24.108
+R	paladin/holy	60	11187	0	gear	0.164	armor:4:armor:0.041:0.164
 R	paladin/holy	60	11994	0	gear	0.0	
-R	paladin/holy	60	11994	12718	gear	13.2	int:3:int:2.4:7.2,sta:3:sta:2:6
-R	paladin/holy	60	11994	12719	gear	9.3	spi:3:spi:1.1:3.3,sta:3:sta:2:6
+R	paladin/holy	60	11994	12718	gear	10.799999999999999	int:3:int:2.4:7.2,sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12719	gear	6.9	spi:3:spi:1.1:3.3,sta:3:sta:1.2:3.6
 R	paladin/holy	60	11994	12720	gear	10.5	int:3:int:2.4:7.2,spi:3:spi:1.1:3.3
-R	paladin/holy	60	11994	12721	gear	8.879999999999999	agi:3:agi:0.96:2.88,sta:3:sta:2:6
-R	paladin/holy	60	11994	12722	gear	9.0	sta:3:sta:2:6,str:3:str:1:3
+R	paladin/holy	60	11994	12721	gear	5.91	agi:3:agi:0.77:2.31,sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12722	gear	6.6	sta:3:sta:1.2:3.6,str:3:str:1:3
 R	paladin/holy	60	11994	12723	gear	10.2	int:3:int:2.4:7.2,str:3:str:1:3
-R	paladin/holy	60	11994	12724	gear	10.079999999999998	agi:3:agi:0.96:2.88,int:3:int:2.4:7.2
+R	paladin/holy	60	11994	12724	gear	9.51	agi:3:agi:0.77:2.31,int:3:int:2.4:7.2
 R	paladin/holy	60	11994	12725	gear	6.300000000000001	spi:3:spi:1.1:3.3,str:3:str:1:3
-R	paladin/holy	60	11994	12726	gear	6.18	agi:3:agi:0.96:2.88,spi:3:spi:1.1:3.3
-R	paladin/holy	60	11994	12727	gear	5.88	agi:3:agi:0.96:2.88,str:3:str:1:3
-R	paladin/holy	60	11994	12728	gear	4.8	agi:5:agi:0.96:4.8
+R	paladin/holy	60	11994	12726	gear	5.61	agi:3:agi:0.77:2.31,spi:3:spi:1.1:3.3
+R	paladin/holy	60	11994	12727	gear	5.3100000000000005	agi:3:agi:0.77:2.31,str:3:str:1:3
+R	paladin/holy	60	11994	12728	gear	3.85	agi:5:agi:0.77:3.85
 R	paladin/holy	60	11994	12729	gear	12.0	int:5:int:2.4:12
 R	paladin/holy	60	11994	12730	gear	5.5	spi:5:spi:1.1:5.5
-R	paladin/holy	60	11994	12731	gear	10.0	sta:5:sta:2:10
+R	paladin/holy	60	11994	12731	gear	6.0	sta:5:sta:1.2:6
 R	paladin/holy	60	11994	12732	gear	5.0	str:5:str:1:5
 R	paladin/holy	60	11994	12733	gear	5.0	ap:10:ap:0.5:5
 R	paladin/holy	60	11994	12737	gear	0.0	
-R	paladin/holy	60	11994	12738	gear	4.4	mp5:2:mp5:2.2:4.4
-R	paladin/holy	60	11994	12739	gear	1.92	agi:2:agi:0.96:1.92
-R	paladin/holy	60	11994	12740	gear	6.0	sta:3:sta:2:6
-R	paladin/holy	60	11994	12741	gear	6.0	sta:3:sta:2:6
-R	paladin/holy	60	11994	12742	gear	6.0	sta:3:sta:2:6
-R	paladin/holy	60	11994	12743	gear	6.0	sta:3:sta:2:6
-R	paladin/holy	60	11994	12744	gear	6.0	sta:3:sta:2:6
+R	paladin/holy	60	11994	12738	gear	4.2	mp5:2:mp5:2.1:4.2
+R	paladin/holy	60	11994	12739	gear	1.54	agi:2:agi:0.77:1.54
+R	paladin/holy	60	11994	12740	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12741	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12742	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12743	gear	3.5999999999999996	sta:3:sta:1.2:3.6
+R	paladin/holy	60	11994	12744	gear	3.5999999999999996	sta:3:sta:1.2:3.6
 R	paladin/holy	60	12790	0	mh	360.594	dps:53.82:dps:6.7:360.594
 R	paladin/holy	60	13183	0	mh	264.449	dps:39.47:dps:6.7:264.449
-R	paladin/holy	60	14122	0	gear	0.812	armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12718	gear	9.612	int:2:int:2.4:4.8,sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12719	gear	7.0120000000000005	spi:2:spi:1.1:2.2,sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12720	gear	7.812	int:2:int:2.4:4.8,spi:2:spi:1.1:2.2,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12729	gear	8.011999999999999	int:3:int:2.4:7.2,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12730	gear	4.112	spi:3:spi:1.1:3.3,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12731	gear	6.812	sta:3:sta:2:6,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12734	gear	9.212	sp:4:sp:2.1:8.4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12735	gear	5.0120000000000005	spDmg:2:spDmg:2.1:4.2,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12740	gear	4.812	sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12741	gear	4.812	sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12742	gear	4.812	sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12743	gear	4.812	sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12744	gear	4.812	sta:2:sta:2:4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12745	gear	9.712	int:2:int:2.4:4.8,sta:1:sta:2:2,sp:1:sp:2.1:2.1,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12756	gear	0.812	armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12757	gear	0.812	armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12758	gear	0.812	armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12759	gear	9.212	spHoly:4:spHoly:2.1:8.4,armor:14:armor:0.058:0.812
-R	paladin/holy	60	14122	12761	gear	0.812	armor:14:armor:0.058:0.812
-R	paladin/holy	60	14340	0	gear	43.104	sta:19:sta:2:38,armor:88:armor:0.058:5.104
-R	paladin/holy	60	14673	0	gear	23.612000000000002	str:3:str:1:3,agi:9:agi:0.96:8.64,sta:5:sta:2:10,armor:34:armor:0.058:1.972
-R	paladin/holy	60	14964	0	oh	99.76	armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12718	oh	139.36	int:9:int:2.4:21.6,sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12719	oh	127.66	spi:9:spi:1.1:9.9,sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12720	oh	131.26	int:9:int:2.4:21.6,spi:9:spi:1.1:9.9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12721	oh	126.4	agi:9:agi:0.96:8.64,sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12722	oh	126.76	sta:9:sta:2:18,str:9:str:1:9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12723	oh	130.36	int:9:int:2.4:21.6,str:9:str:1:9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12724	oh	130.0	agi:9:agi:0.96:8.64,int:9:int:2.4:21.6,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12725	oh	118.66	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12726	oh	118.30000000000001	agi:9:agi:0.96:8.64,spi:9:spi:1.1:9.9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12727	oh	117.4	agi:9:agi:0.96:8.64,str:9:str:1:9,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12728	oh	113.2	agi:14:agi:0.96:13.44,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12729	oh	133.36	int:14:int:2.4:33.6,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12730	oh	115.16000000000001	spi:14:spi:1.1:15.4,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12731	oh	127.76	sta:14:sta:2:28,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12732	oh	113.76	str:14:str:1:14,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12733	oh	113.76	ap:28:ap:0.5:14,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12734	oh	133.36	sp:16:sp:2.1:33.6,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12735	oh	120.76	spDmg:10:spDmg:2.1:21,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12736	oh	99.76	armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12740	oh	117.76	sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12741	oh	117.76	sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12742	oh	117.76	sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12743	oh	117.76	sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12744	oh	117.76	sta:9:sta:2:18,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12745	oh	146.26	int:10:int:2.4:24,sta:6:sta:2:12,sp:5:sp:2.1:10.5,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12746	oh	140.86	int:10:int:2.4:24,spi:6:spi:1.1:6.6,sp:5:sp:2.1:10.5,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12747	oh	136.86	spi:6:spi:1.1:6.6,sta:10:sta:2:20,sp:5:sp:2.1:10.5,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12748	oh	140.46	int:6:int:2.4:14.4,sta:10:sta:2:20,spDmg:3:spDmg:2.1:6.3,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12749	oh	136.66000000000003	int:10:int:2.4:24,spi:6:spi:1.1:6.6,spDmg:3:spDmg:2.1:6.3,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12750	oh	132.66000000000003	spi:6:spi:1.1:6.6,sta:10:sta:2:20,spDmg:3:spDmg:2.1:6.3,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12753	oh	125.76	sta:10:sta:2:20,str:6:str:1:6,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12754	oh	130.26	sp:5:sp:2.1:10.5,sta:10:sta:2:20,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12759	oh	141.76	spHoly:20:spHoly:2.1:42,armor:1720:armor:0.058:99.76
-R	paladin/holy	60	14964	12760	oh	99.76	armor:1720:armor:0.058:99.76
+R	paladin/holy	60	14122	0	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12718	gear	7.773999999999999	int:2:int:2.4:4.8,sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12719	gear	5.1739999999999995	spi:2:spi:1.1:2.2,sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12720	gear	7.574	int:2:int:2.4:4.8,spi:2:spi:1.1:2.2,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12729	gear	7.773999999999999	int:3:int:2.4:7.2,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12730	gear	3.8740000000000006	spi:3:spi:1.1:3.3,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12731	gear	4.1739999999999995	sta:3:sta:1.2:3.6,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12734	gear	8.574	sp:4:sp:2:8,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12735	gear	5.074	heal:7:heal:0.1:0.7,spDmg:2:spDmg:1.9:3.8,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12740	gear	2.974	sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12741	gear	2.974	sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12742	gear	2.974	sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12743	gear	2.974	sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12744	gear	2.974	sta:2:sta:1.2:2.4,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12745	gear	8.574	int:2:int:2.4:4.8,sta:1:sta:1.2:1.2,sp:1:sp:2:2,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12756	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12757	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12758	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12759	gear	8.174	spHoly:4:spHoly:1.9:7.6,armor:14:armor:0.041:0.574
+R	paladin/holy	60	14122	12761	gear	0.5740000000000001	armor:14:armor:0.041:0.574
+R	paladin/holy	60	14340	0	gear	26.408	sta:19:sta:1.2:22.8,armor:88:armor:0.041:3.608
+R	paladin/holy	60	14673	0	gear	17.323999999999998	str:3:str:1:3,agi:9:agi:0.77:6.93,sta:5:sta:1.2:6,armor:34:armor:0.041:1.394
+R	paladin/holy	60	14964	0	oh	70.52	armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12718	oh	102.91999999999999	int:9:int:2.4:21.6,sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12719	oh	91.22	spi:9:spi:1.1:9.9,sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12720	oh	102.02	int:9:int:2.4:21.6,spi:9:spi:1.1:9.9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12721	oh	88.25	agi:9:agi:0.77:6.93,sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12722	oh	90.32	sta:9:sta:1.2:10.8,str:9:str:1:9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12723	oh	101.11999999999999	int:9:int:2.4:21.6,str:9:str:1:9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12724	oh	99.05	agi:9:agi:0.77:6.93,int:9:int:2.4:21.6,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12725	oh	89.41999999999999	spi:9:spi:1.1:9.9,str:9:str:1:9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12726	oh	87.35	agi:9:agi:0.77:6.93,spi:9:spi:1.1:9.9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12727	oh	86.44999999999999	agi:9:agi:0.77:6.93,str:9:str:1:9,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12728	oh	81.3	agi:14:agi:0.77:10.78,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12729	oh	104.12	int:14:int:2.4:33.6,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12730	oh	85.92	spi:14:spi:1.1:15.4,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12731	oh	87.32	sta:14:sta:1.2:16.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12732	oh	84.52	str:14:str:1:14,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12733	oh	84.52	ap:28:ap:0.5:14,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12734	oh	102.52	sp:16:sp:2:32,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12735	oh	92.62	heal:31:heal:0.1:3.1,spDmg:10:spDmg:1.9:19,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12736	oh	70.52	armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12740	oh	81.32	sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12741	oh	81.32	sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12742	oh	81.32	sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12743	oh	81.32	sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12744	oh	81.32	sta:9:sta:1.2:10.8,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12745	oh	111.72	int:10:int:2.4:24,sta:6:sta:1.2:7.2,sp:5:sp:2:10,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12746	oh	111.12	int:10:int:2.4:24,spi:6:spi:1.1:6.6,sp:5:sp:2:10,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12747	oh	99.12	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,sp:5:sp:2:10,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12748	oh	103.61999999999999	int:6:int:2.4:14.4,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12749	oh	107.82	int:10:int:2.4:24,spi:6:spi:1.1:6.6,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12750	oh	95.82	spi:6:spi:1.1:6.6,sta:10:sta:1.2:12,heal:10:heal:0.1:1,spDmg:3:spDmg:1.9:5.7,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12753	oh	88.52	sta:10:sta:1.2:12,str:6:str:1:6,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12754	oh	92.52	sp:5:sp:2:10,sta:10:sta:1.2:12,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12759	oh	108.52	spHoly:20:spHoly:1.9:38,armor:1720:armor:0.041:70.52
+R	paladin/holy	60	14964	12760	oh	70.52	armor:1720:armor:0.041:70.52
 R	paladin/holy	60	15235	0	mh	191.419	dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12718	mh	213.419	int:5:int:2.4:12,sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12719	mh	206.919	spi:5:spi:1.1:5.5,sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12718	mh	209.419	int:5:int:2.4:12,sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12719	mh	202.919	spi:5:spi:1.1:5.5,sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12720	mh	208.919	int:5:int:2.4:12,spi:5:spi:1.1:5.5,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12721	mh	206.21900000000002	agi:5:agi:0.96:4.8,sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12722	mh	206.419	sta:5:sta:2:10,str:5:str:1:5,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12721	mh	201.269	agi:5:agi:0.77:3.85,sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12722	mh	202.419	sta:5:sta:1.2:6,str:5:str:1:5,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12723	mh	208.419	int:5:int:2.4:12,str:5:str:1:5,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12724	mh	208.21900000000002	agi:5:agi:0.96:4.8,int:5:int:2.4:12,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12724	mh	207.269	agi:5:agi:0.77:3.85,int:5:int:2.4:12,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12725	mh	201.919	spi:5:spi:1.1:5.5,str:5:str:1:5,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12726	mh	201.71900000000002	agi:5:agi:0.96:4.8,spi:5:spi:1.1:5.5,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12727	mh	201.21900000000002	agi:5:agi:0.96:4.8,str:5:str:1:5,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12728	mh	199.09900000000002	agi:8:agi:0.96:7.68,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12726	mh	200.769	agi:5:agi:0.77:3.85,spi:5:spi:1.1:5.5,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12727	mh	200.269	agi:5:agi:0.77:3.85,str:5:str:1:5,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12728	mh	197.579	agi:8:agi:0.77:6.16,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12729	mh	210.619	int:8:int:2.4:19.2,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12730	mh	200.21900000000002	spi:8:spi:1.1:8.8,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12731	mh	207.419	sta:8:sta:2:16,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12731	mh	201.019	sta:8:sta:1.2:9.6,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12732	mh	199.419	str:8:str:1:8,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12733	mh	199.419	ap:16:ap:0.5:8,dps:28.57:dps:6.7:191.419
 R	paladin/holy	60	15235	12736	mh	191.419	dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12740	mh	201.419	sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12741	mh	201.419	sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12742	mh	201.419	sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12743	mh	201.419	sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12744	mh	201.419	sta:5:sta:2:10,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12751	mh	209.799	agi:3:agi:0.96:2.88,ap:7:ap:0.5:3.5,sta:6:sta:2:12,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12752	mh	209.299	agi:3:agi:0.96:2.88,sta:6:sta:2:12,str:3:str:1:3,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12753	mh	206.419	sta:6:sta:2:12,str:3:str:1:3,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12754	mh	209.71900000000002	sp:3:sp:2.1:6.3,sta:6:sta:2:12,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12759	mh	214.519	spHoly:11:spHoly:2.1:23.1,dps:28.57:dps:6.7:191.419
-R	paladin/holy	60	15235	12906	mh	229.83499999999998	int:6:int:2.4:14.4,sta:4:sta:2:8,sp:38:sp:2.1:79.8,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12908	mh	226.235	int:6:int:2.4:14.4,sp:38:sp:2.1:79.8,spi:4:spi:1.1:4.4,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12910	mh	223.835	sp:38:sp:2.1:79.8,spi:4:spi:1.1:4.4,sta:6:sta:2:12,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12912	mh	199.635	spDmg:24:spDmg:2.1:50.4,int:4:int:2.4:9.6,sta:6:sta:2:12,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12913	mh	196.83500000000004	int:6:int:2.4:14.4,spDmg:24:spDmg:2.1:50.4,spi:4:spi:1.1:4.4,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12916	mh	194.435	spDmg:24:spDmg:2.1:50.4,spi:4:spi:1.1:4.4,sta:6:sta:2:12,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12917	mh	226.635	sp:38:sp:2.1:79.8,int:8:int:2.4:19.2,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15235	12920	mh	197.235	int:8:int:2.4:19.2,spDmg:24:spDmg:2.1:50.4,dps:19.05:dps:6.7:127.635
-R	paladin/holy	60	15477	0	gear	5.8580000000000005	armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12718	gear	10.258000000000001	int:1:int:2.4:2.4,sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12719	gear	8.958	spi:1:spi:1.1:1.1,sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12720	gear	9.358	int:1:int:2.4:2.4,spi:1:spi:1.1:1.1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12721	gear	8.818000000000001	agi:1:agi:0.96:0.96,sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12722	gear	8.858	sta:1:sta:2:2,str:1:str:1:1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12723	gear	9.258000000000001	int:1:int:2.4:2.4,str:1:str:1:1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12724	gear	9.218	agi:1:agi:0.96:0.96,int:1:int:2.4:2.4,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12725	gear	7.958	spi:1:spi:1.1:1.1,str:1:str:1:1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12726	gear	7.918000000000001	agi:1:agi:0.96:0.96,spi:1:spi:1.1:1.1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12727	gear	7.8180000000000005	agi:1:agi:0.96:0.96,str:1:str:1:1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12728	gear	7.7780000000000005	agi:2:agi:0.96:1.92,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12729	gear	10.658000000000001	int:2:int:2.4:4.8,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12730	gear	8.058	spi:2:spi:1.1:2.2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12731	gear	9.858	sta:2:sta:2:4,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12732	gear	7.8580000000000005	str:2:str:1:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12733	gear	7.8580000000000005	ap:4:ap:0.5:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12734	gear	10.058	sp:2:sp:2.1:4.2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12735	gear	7.958	spDmg:1:spDmg:2.1:2.1,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12736	gear	5.8580000000000005	armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12740	gear	7.8580000000000005	sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12741	gear	7.8580000000000005	sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12742	gear	7.8580000000000005	sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12743	gear	7.8580000000000005	sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12744	gear	7.8580000000000005	sta:1:sta:2:2,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15477	12759	gear	12.158000000000001	spHoly:3:spHoly:2.1:6.3,armor:101:armor:0.058:5.858
-R	paladin/holy	60	15945	0	oh	6.2	sta:2:sta:2:4,spi:2:spi:1.1:2.2
-R	paladin/holy	60	16711	0	gear	46.839999999999996	agi:21:agi:0.96:20.16,sta:9:sta:2:18,hit:0.3:hit:6.7:2.01,armor:115:armor:0.058:6.67
-R	paladin/holy	60	18312	0	gear	149.086	str:13:str:1:13,sta:20:sta:2:40,int:12:int:2.4:28.8,sp:15:sp:2.1:31.5,armor:617:armor:0.058:35.786
-R	paladin/holy	60	18726	0	gear	34.234	sta:15:sta:2:30,armor:73:armor:0.058:4.234
-R	paladin/holy	60	19557	0	mh	155.71	str:7:str:1:7,sta:3:sta:2:6,dps:21.3:dps:6.7:142.71
-R	paladin/holy	60	20129	0	gear	32.866	agi:6:agi:0.96:5.76,str:6:str:1:6,sta:6:sta:2:12,armor:157:armor:0.058:9.106
-R	paladin/holy	60	22270	0	gear	92.726	str:11:str:1:11,int:10:int:2.4:24,sta:10:sta:2:20,sp:7:sp:2.1:14.7,armor:397:armor:0.058:23.026
+R	paladin/holy	60	15235	12740	mh	197.419	sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12741	mh	197.419	sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12742	mh	197.419	sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12743	mh	197.419	sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12744	mh	197.419	sta:5:sta:1.2:6,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12751	mh	204.429	agi:3:agi:0.77:2.31,ap:7:ap:0.5:3.5,sta:6:sta:1.2:7.2,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12752	mh	203.929	agi:3:agi:0.77:2.31,sta:6:sta:1.2:7.2,str:3:str:1:3,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12753	mh	201.619	sta:6:sta:1.2:7.2,str:3:str:1:3,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12754	mh	204.619	sp:3:sp:2:6,sta:6:sta:1.2:7.2,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12759	mh	212.31900000000002	spHoly:11:spHoly:1.9:20.9,dps:28.57:dps:6.7:191.419
+R	paladin/holy	60	15235	12906	mh	222.835	int:6:int:2.4:14.4,sta:4:sta:1.2:4.8,sp:38:sp:2:76,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12908	mh	222.435	int:6:int:2.4:14.4,sp:38:sp:2:76,spi:4:spi:1.1:4.4,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12910	mh	215.235	sp:38:sp:2:76,spi:4:spi:1.1:4.4,sta:6:sta:1.2:7.2,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12912	mh	197.135	spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,int:4:int:2.4:9.6,sta:6:sta:1.2:7.2,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12913	mh	199.135	int:6:int:2.4:14.4,spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,spi:4:spi:1.1:4.4,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12916	mh	191.935	spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,spi:4:spi:1.1:4.4,sta:6:sta:1.2:7.2,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12917	mh	222.835	sp:38:sp:2:76,int:8:int:2.4:19.2,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15235	12920	mh	199.535	int:8:int:2.4:19.2,spDmg:24:spDmg:1.9:45.6,heal:71:heal:0.1:7.1,dps:19.05:dps:6.7:127.635
+R	paladin/holy	60	15477	0	gear	4.141	armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12718	gear	7.741	int:1:int:2.4:2.4,sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12719	gear	6.441	spi:1:spi:1.1:1.1,sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12720	gear	7.641	int:1:int:2.4:2.4,spi:1:spi:1.1:1.1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12721	gear	6.111	agi:1:agi:0.77:0.77,sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12722	gear	6.341	sta:1:sta:1.2:1.2,str:1:str:1:1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12723	gear	7.541	int:1:int:2.4:2.4,str:1:str:1:1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12724	gear	7.311	agi:1:agi:0.77:0.77,int:1:int:2.4:2.4,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12725	gear	6.241	spi:1:spi:1.1:1.1,str:1:str:1:1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12726	gear	6.011	agi:1:agi:0.77:0.77,spi:1:spi:1.1:1.1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12727	gear	5.911	agi:1:agi:0.77:0.77,str:1:str:1:1,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12728	gear	5.681	agi:2:agi:0.77:1.54,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12729	gear	8.940999999999999	int:2:int:2.4:4.8,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12730	gear	6.341	spi:2:spi:1.1:2.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12731	gear	6.541	sta:2:sta:1.2:2.4,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12732	gear	6.141	str:2:str:1:2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12733	gear	6.141	ap:4:ap:0.5:2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12734	gear	8.141	sp:2:sp:2:4,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12735	gear	6.441	heal:4:heal:0.1:0.4,spDmg:1:spDmg:1.9:1.9,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12736	gear	4.141	armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12740	gear	5.341	sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12741	gear	5.341	sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12742	gear	5.341	sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12743	gear	5.341	sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12744	gear	5.341	sta:1:sta:1.2:1.2,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15477	12759	gear	9.841	spHoly:3:spHoly:1.9:5.7,armor:101:armor:0.041:4.141
+R	paladin/holy	60	15945	0	oh	4.6	sta:2:sta:1.2:2.4,spi:2:spi:1.1:2.2
+R	paladin/holy	60	16711	0	gear	33.635	agi:21:agi:0.77:16.17,sta:9:sta:1.2:10.8,hit:0.3:hit:6.5:1.95,armor:115:armor:0.041:4.715
+R	paladin/holy	60	18312	0	gear	121.097	str:13:str:1:13,sta:20:sta:1.2:24,int:12:int:2.4:28.8,sp:15:sp:2:30,armor:617:armor:0.041:25.297
+R	paladin/holy	60	18726	0	gear	20.993000000000002	sta:15:sta:1.2:18,armor:73:armor:0.041:2.993
+R	paladin/holy	60	19557	0	mh	153.31	str:7:str:1:7,sta:3:sta:1.2:3.6,dps:21.3:dps:6.7:142.71
+R	paladin/holy	60	20129	0	gear	24.257	agi:6:agi:0.77:4.62,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.041:6.437
+R	paladin/holy	60	22270	0	gear	77.277	str:11:str:1:11,int:10:int:2.4:24,sta:10:sta:1.2:12,sp:7:sp:2:14,armor:397:armor:0.041:16.277
 R	paladin/holy	60	22400	0	ranged	0.0	
-R	paladin/holy	60	22967	0	gear	72.794	sta:25:sta:2:50,armor:393:armor:0.058:22.794
-R	paladin/holy	60	250491	0	gear	41.172	int:5:int:2.4:12,sta:4:sta:2:8,spDmg:5:spDmg:2.1:10.5,armor:184:armor:0.058:10.672
-R	paladin/holy	60	252507	0	gear	37.008	sta:10:sta:2:20,spDmg:6:spDmg:2.1:12.6,armor:76:armor:0.058:4.408
-R	paladin/holy	60	254111	0	gear	50.73199999999999	int:9:int:2.4:21.6,sta:13:sta:2:26,armor:54:armor:0.058:3.132
-R	paladin/holy	60	270033	0	gear	9.102	agi:4:agi:0.96:3.84,str:3:str:1:3,armor:39:armor:0.058:2.262
-R	paladin/holy	60	271956	0	gear	81.816	agi:27:agi:0.96:25.92,sta:12:sta:2:24,crit:1:crit:12:12,crit:1:spellCrit:1.8:1.8,armor:312:armor:0.058:18.096
-R	paladin/holy	60	272958	0	gear	140.496	int:27:int:2.4:64.8,sta:12:sta:2:24,sp:16:sp:2.1:33.6,armor:312:armor:0.058:18.096
-R	paladin/holy	60	276399	0	gear	112.96600000000001	sta:18:sta:2:36,mp5:7:mp5:2.2:15.4,spDmg:12:spDmg:2.1:25.2,armor:627:armor:0.058:36.366
-R	paladin/holy	60	277235	0	gear	54.59	str:14:str:1:14,sta:10:sta:2:20,armor:355:armor:0.058:20.59
-R	paladin/holy	60	282560	0	gear	79.154	int:10:int:2.4:24,sta:13:sta:2:26,sp:8:sp:2.1:16.8,armor:213:armor:0.058:12.354
-R	paladin/holy	60	286609	0	oh	109.608	spi:6:spi:1.1:6.6,armor:1776:armor:0.058:103.008
+R	paladin/holy	60	22967	0	gear	46.113	sta:25:sta:1.2:30,armor:393:armor:0.041:16.113
+R	paladin/holy	60	250491	0	gear	35.444	int:5:int:2.4:12,sta:4:sta:1.2:4.8,spDmg:5:spDmg:1.9:9.5,heal:16:heal:0.1:1.6,armor:184:armor:0.041:7.544
+R	paladin/holy	60	252507	0	gear	28.215999999999998	sta:10:sta:1.2:12,spDmg:6:spDmg:1.9:11.4,heal:17:heal:0.1:1.7,armor:76:armor:0.041:3.116
+R	paladin/holy	60	254111	0	gear	39.413999999999994	int:9:int:2.4:21.6,sta:13:sta:1.2:15.6,armor:54:armor:0.041:2.214
+R	paladin/holy	60	270033	0	gear	7.679	agi:4:agi:0.77:3.08,str:3:str:1:3,armor:39:armor:0.041:1.599
+R	paladin/holy	60	271956	0	gear	60.482	agi:27:agi:0.77:20.79,sta:12:sta:1.2:14.4,crit:1:crit:11:11,crit:1:spellCrit:1.5:1.5,armor:312:armor:0.041:12.792
+R	paladin/holy	60	272958	0	gear	123.99199999999999	int:27:int:2.4:64.8,sta:12:sta:1.2:14.4,sp:16:sp:2:32,armor:312:armor:0.041:12.792
+R	paladin/holy	60	276399	0	gear	88.30699999999999	sta:18:sta:1.2:21.6,mp5:7:mp5:2.1:14.7,heal:35:heal:0.1:3.5,spDmg:12:spDmg:1.9:22.8,armor:627:armor:0.041:25.707
+R	paladin/holy	60	277235	0	gear	40.555	str:14:str:1:14,sta:10:sta:1.2:12,armor:355:armor:0.041:14.555
+R	paladin/holy	60	282560	0	gear	64.333	int:10:int:2.4:24,sta:13:sta:1.2:15.6,sp:8:sp:2:16,armor:213:armor:0.041:8.733
+R	paladin/holy	60	286609	0	oh	79.416	spi:6:spi:1.1:6.6,armor:1776:armor:0.041:72.816
 R	paladin/retribution	12	25	0	mh	4.545000000000002	dps:1.05:dps:6.9:7.245,speed:-0.6:speed:4.5:-2.7
 R	paladin/retribution	12	1315	0	gear	28.9	sta:10:sta:1.6:16,spi:15:spi:0.86:12.9
 R	paladin/retribution	12	1808	0	gear	4.514	armor:74:armor:0.061:4.514
@@ -34522,384 +34522,384 @@ R	hunter/survival	60	272958	0	gear	15.204	int:27:int:0.42:11.34,sta:12:sta:0.14:
 R	hunter/survival	60	274646	0	ranged	80.898	agi:5:agi:1:5,rdps:24.62:rdps:2.9:71.398,rspeed:0.3:rspeed:15:4.5
 R	hunter/survival	60	280082	0	mh	63.54	int:15:int:0.42:6.3,hit:1.5:hit:5.8:8.7,spi:21:spi:0.24:5.04,dps:36.25:dps:1.2:43.5
 R	hunter/survival	60	282560	0	gear	7.511000000000001	int:10:int:0.42:4.2,sta:13:sta:0.14:1.82,armor:213:armor:0.007:1.491
-B	priest/shadow	12	1315	gear	0	12.15
-B	priest/shadow	12	2140	mh	12917	5.67
+B	priest/shadow	12	1315	gear	0	7.85
+B	priest/shadow	12	2140	mh	12917	5.64
 B	priest/shadow	12	2225	mh	0	0.0
-B	priest/shadow	12	2614	gear	0	1.334
+B	priest/shadow	12	2614	gear	0	1.218
 B	priest/shadow	12	3570	mh	0	0.0
 B	priest/shadow	12	4023	mh	0	0.0
 B	priest/shadow	12	5079	gear	0	0.0
-B	priest/shadow	12	6540	gear	12761	8.288
-B	priest/shadow	12	7047	gear	0	12.145999999999999
-B	priest/shadow	12	11187	gear	0	0.184
-B	priest/shadow	12	11288	ranged	0	115.95
-B	priest/shadow	12	11994	gear	12731	3.15
+B	priest/shadow	12	6540	gear	12761	8.176
+B	priest/shadow	12	7047	gear	0	11.942
+B	priest/shadow	12	11187	gear	0	0.168
+B	priest/shadow	12	11288	ranged	0	110.7
+B	priest/shadow	12	11994	gear	12730	1.85
 B	priest/shadow	12	13183	mh	0	0.0
-B	priest/shadow	12	14122	gear	12734	5.0440000000000005
-B	priest/shadow	12	14340	gear	0	16.018
-B	priest/shadow	12	14673	gear	0	4.714
-B	priest/shadow	12	15945	oh	0	2.04
-B	priest/shadow	12	21410	mh	0	76.11000000000001
-B	priest/shadow	12	254111	gear	0	12.203999999999999
-B	priest/shadow	12	272577	gear	0	48.758
-B	priest/shadow	12	280082	mh	0	86.34
-B	priest/shadow	25	1315	gear	0	18.3
-B	priest/shadow	25	2140	mh	12917	6.43
+B	priest/shadow	12	14122	gear	12734	4.988
+B	priest/shadow	12	14340	gear	0	8.066
+B	priest/shadow	12	14673	gear	0	2.5780000000000003
+B	priest/shadow	12	15945	oh	0	1.2
+B	priest/shadow	12	21410	mh	0	71.66000000000001
+B	priest/shadow	12	254111	gear	0	6.518000000000001
+B	priest/shadow	12	272577	gear	0	34.271
+B	priest/shadow	12	280082	mh	0	85.62
+B	priest/shadow	25	1315	gear	0	14.05
+B	priest/shadow	25	2140	mh	12917	5.97
 B	priest/shadow	25	2225	mh	0	0.0
-B	priest/shadow	25	2614	gear	0	1.305
+B	priest/shadow	25	2614	gear	0	1.189
 B	priest/shadow	25	3570	mh	0	0.0
 B	priest/shadow	25	4023	mh	0	0.0
 B	priest/shadow	25	5079	gear	0	0.0
-B	priest/shadow	25	6540	gear	12745	8.860000000000001
-B	priest/shadow	25	7047	gear	0	13.47
-B	priest/shadow	25	11187	gear	0	0.18
-B	priest/shadow	25	11288	ranged	0	121.2
-B	priest/shadow	25	11994	gear	12718	5.3100000000000005
+B	priest/shadow	25	6540	gear	12761	8.148
+B	priest/shadow	25	7047	gear	0	12.716000000000001
+B	priest/shadow	25	11187	gear	0	0.164
+B	priest/shadow	25	11288	ranged	0	122.95
+B	priest/shadow	25	11994	gear	12719	3.42
 B	priest/shadow	25	13183	mh	0	0.0
-B	priest/shadow	25	14122	gear	12734	5.03
-B	priest/shadow	25	14340	gear	0	19.919999999999998
-B	priest/shadow	25	14673	gear	0	5.73
-B	priest/shadow	25	15945	oh	0	3.0
-B	priest/shadow	25	21410	mh	0	88.97000000000001
-B	priest/shadow	25	254111	gear	0	21.72
-B	priest/shadow	25	272577	gear	0	69.91
-B	priest/shadow	25	280082	mh	0	106.11000000000001
-B	priest/shadow	34	1315	gear	0	21.0
-B	priest/shadow	34	2140	mh	12917	5.32
+B	priest/shadow	25	14122	gear	12734	4.974
+B	priest/shadow	25	14340	gear	0	15.198
+B	priest/shadow	25	14673	gear	0	4.444
+B	priest/shadow	25	15945	oh	0	2.2800000000000002
+B	priest/shadow	25	21410	mh	0	80.33000000000001
+B	priest/shadow	25	254111	gear	0	14.374
+B	priest/shadow	25	272577	gear	0	53.45799999999999
+B	priest/shadow	25	280082	mh	0	96.33000000000001
+B	priest/shadow	34	1315	gear	0	20.3
+B	priest/shadow	34	2140	mh	12917	5.34
 B	priest/shadow	34	2225	mh	0	0.0
-B	priest/shadow	34	2614	gear	0	0.754
+B	priest/shadow	34	2614	gear	0	0.6960000000000001
 B	priest/shadow	34	3570	mh	0	0.0
 B	priest/shadow	34	4023	mh	0	0.0
 B	priest/shadow	34	5079	gear	0	0.0
-B	priest/shadow	34	6540	gear	12761	7.728
-B	priest/shadow	34	7047	gear	0	14.676
-B	priest/shadow	34	11187	gear	0	0.104
-B	priest/shadow	34	11288	ranged	0	114.0
-B	priest/shadow	34	11994	gear	12730	5.0
+B	priest/shadow	34	6540	gear	12761	7.672
+B	priest/shadow	34	7047	gear	0	15.124
+B	priest/shadow	34	11187	gear	0	0.096
+B	priest/shadow	34	11288	ranged	0	115.75
+B	priest/shadow	34	11994	gear	12730	5.5
 B	priest/shadow	34	13183	mh	0	0.0
-B	priest/shadow	34	14122	gear	12734	4.364
-B	priest/shadow	34	14340	gear	0	13.688
-B	priest/shadow	34	14673	gear	0	3.884
-B	priest/shadow	34	15945	oh	0	3.2
-B	priest/shadow	34	21410	mh	0	74.52
-B	priest/shadow	34	254111	gear	0	12.084
-B	priest/shadow	34	272577	gear	0	47.49799999999999
-B	priest/shadow	34	280082	mh	0	102.3
-B	priest/shadow	45	1315	gear	0	14.25
-B	priest/shadow	45	2140	mh	12917	5.7
+B	priest/shadow	34	14122	gear	12734	4.336
+B	priest/shadow	34	14340	gear	0	9.332
+B	priest/shadow	34	14673	gear	0	2.716
+B	priest/shadow	34	15945	oh	0	2.96
+B	priest/shadow	34	21410	mh	0	73.34
+B	priest/shadow	34	254111	gear	0	9.296
+B	priest/shadow	34	272577	gear	0	40.202000000000005
+B	priest/shadow	34	280082	mh	0	105.0
+B	priest/shadow	45	1315	gear	0	14.05
+B	priest/shadow	45	2140	mh	12917	5.67
 B	priest/shadow	45	2225	mh	0	0.0
 B	priest/shadow	45	2614	gear	0	0.6960000000000001
 B	priest/shadow	45	3570	mh	0	0.0
 B	priest/shadow	45	4023	mh	0	0.0
 B	priest/shadow	45	5079	gear	0	0.0
 B	priest/shadow	45	6540	gear	12761	7.672
-B	priest/shadow	45	7047	gear	0	13.974
+B	priest/shadow	45	7047	gear	0	13.874
 B	priest/shadow	45	11187	gear	0	0.096
-B	priest/shadow	45	11288	ranged	0	12.674999999999999
-B	priest/shadow	45	11994	gear	12720	4.709999999999999
+B	priest/shadow	45	11288	ranged	0	17.049999999999997
+B	priest/shadow	45	11994	gear	12720	4.5600000000000005
 B	priest/shadow	45	13183	mh	0	0.0
 B	priest/shadow	45	14122	gear	12734	4.336
-B	priest/shadow	45	14340	gear	0	4.3919999999999995
-B	priest/shadow	45	14673	gear	0	1.416
-B	priest/shadow	45	15945	oh	0	1.98
-B	priest/shadow	45	21410	mh	0	72.86
-B	priest/shadow	45	254111	gear	0	9.155999999999999
-B	priest/shadow	45	272577	gear	0	39.192
-B	priest/shadow	45	280082	mh	0	97.17
-B	priest/shadow	55	1315	gear	0	15.24
-B	priest/shadow	55	2140	mh	12917	5.66
+B	priest/shadow	45	14340	gear	0	4.582000000000001
+B	priest/shadow	45	14673	gear	0	1.4660000000000002
+B	priest/shadow	45	15945	oh	0	1.96
+B	priest/shadow	45	21410	mh	0	72.87
+B	priest/shadow	45	254111	gear	0	9.016
+B	priest/shadow	45	272577	gear	0	38.942
+B	priest/shadow	45	280082	mh	0	96.45
+B	priest/shadow	55	1315	gear	0	14.38
+B	priest/shadow	55	2140	mh	12917	5.59
 B	priest/shadow	55	2225	mh	0	0.0
 B	priest/shadow	55	2614	gear	0	0.24650000000000002
 B	priest/shadow	55	3570	mh	0	0.0
 B	priest/shadow	55	4023	mh	0	0.0
 B	priest/shadow	55	5079	gear	0	0.0
 B	priest/shadow	55	6540	gear	12761	7.238
-B	priest/shadow	55	7047	gear	0	13.971
+B	priest/shadow	55	7047	gear	0	13.821000000000002
 B	priest/shadow	55	11187	gear	0	0.034
-B	priest/shadow	55	11288	ranged	0	14.424999999999999
-B	priest/shadow	55	11994	gear	12720	4.83
+B	priest/shadow	55	11288	ranged	0	15.125
+B	priest/shadow	55	11994	gear	12730	4.6000000000000005
 B	priest/shadow	55	13183	mh	0	0.0
 B	priest/shadow	55	14122	gear	12734	4.119
-B	priest/shadow	55	14340	gear	0	2.629
-B	priest/shadow	55	14673	gear	0	0.784
-B	priest/shadow	55	15945	oh	0	2.098
-B	priest/shadow	55	21410	mh	0	73.65
-B	priest/shadow	55	254111	gear	0	7.686
-B	priest/shadow	55	272577	gear	0	36.744
-B	priest/shadow	55	280082	mh	0	98.85
-B	priest/shadow	60	1315	gear	0	21.77
-B	priest/shadow	60	2140	mh	12917	5.61
+B	priest/shadow	55	14340	gear	0	1.85
+B	priest/shadow	55	14673	gear	0	0.5790000000000001
+B	priest/shadow	55	15945	oh	0	1.9560000000000002
+B	priest/shadow	55	21410	mh	0	72.47
+B	priest/shadow	55	254111	gear	0	6.523
+B	priest/shadow	55	272577	gear	0	34.089999999999996
+B	priest/shadow	55	280082	mh	0	97.17
+B	priest/shadow	60	1315	gear	0	21.27
+B	priest/shadow	60	2140	mh	12917	5.5600000000000005
 B	priest/shadow	60	2225	mh	0	0.0
-B	priest/shadow	60	2614	gear	0	0.377
+B	priest/shadow	60	2614	gear	0	0.319
 B	priest/shadow	60	3570	mh	0	0.0
 B	priest/shadow	60	4023	mh	0	0.0
 B	priest/shadow	60	5079	gear	0	0.0
-B	priest/shadow	60	6540	gear	12730	7.364
-B	priest/shadow	60	7047	gear	0	16.338
-B	priest/shadow	60	11187	gear	0	0.052
-B	priest/shadow	60	11288	ranged	0	12.325
+B	priest/shadow	60	6540	gear	12730	7.308
+B	priest/shadow	60	7047	gear	0	16.286
+B	priest/shadow	60	11187	gear	0	0.044
+B	priest/shadow	60	11288	ranged	0	11.975
 B	priest/shadow	60	11994	gear	12730	7.0
 B	priest/shadow	60	13183	mh	0	0.0
-B	priest/shadow	60	14122	gear	12730	4.382
-B	priest/shadow	60	14340	gear	0	2.607
-B	priest/shadow	60	14673	gear	0	0.827
-B	priest/shadow	60	15945	oh	0	2.9539999999999997
-B	priest/shadow	60	21410	mh	0	74.48
-B	priest/shadow	60	254111	gear	0	7.193
-B	priest/shadow	60	272577	gear	0	36.692
-B	priest/shadow	60	280082	mh	0	108.15
-B	priest/holy	12	1315	gear	0	11.700000000000001
-B	priest/holy	12	2140	mh	12917	5.32
+B	priest/shadow	60	14122	gear	12730	4.353999999999999
+B	priest/shadow	60	14340	gear	0	1.4809999999999999
+B	priest/shadow	60	14673	gear	0	0.509
+B	priest/shadow	60	15945	oh	0	2.8539999999999996
+B	priest/shadow	60	21410	mh	0	73.43
+B	priest/shadow	60	254111	gear	0	5.985000000000001
+B	priest/shadow	60	272577	gear	0	33.916
+B	priest/shadow	60	280082	mh	0	107.4
+B	priest/holy	12	1315	gear	0	7.5
+B	priest/holy	12	2140	mh	12917	5.19
 B	priest/holy	12	2225	mh	0	0.0
-B	priest/holy	12	2614	gear	0	1.2469999999999999
+B	priest/holy	12	2614	gear	0	1.0439999999999998
 B	priest/holy	12	3570	mh	0	0.0
 B	priest/holy	12	4023	mh	0	0.0
 B	priest/holy	12	5079	gear	0	0.0
-B	priest/holy	12	6540	gear	12761	7.364
-B	priest/holy	12	7047	gear	0	10.338000000000001
-B	priest/holy	12	11187	gear	0	0.172
-B	priest/holy	12	11288	ranged	0	94.75
-B	priest/holy	12	11994	gear	12731	3.9000000000000004
+B	priest/holy	12	6540	gear	12761	7.308
+B	priest/holy	12	7047	gear	0	10.636
+B	priest/holy	12	11187	gear	0	0.144
+B	priest/holy	12	11288	ranged	0	98.25
+B	priest/holy	12	11994	gear	12719	1.77
 B	priest/holy	12	13183	mh	0	0.0
-B	priest/holy	12	14122	gear	12734	4.602
-B	priest/holy	12	14340	gear	0	18.604
-B	priest/holy	12	14673	gear	0	5.362
-B	priest/holy	12	15945	oh	0	2.08
-B	priest/holy	12	21410	mh	0	73.84
-B	priest/holy	12	254111	gear	0	15.341999999999999
-B	priest/holy	12	272577	gear	0	54.454
-B	priest/holy	12	280082	mh	0	78.96000000000001
-B	priest/holy	25	1315	gear	0	18.5
-B	priest/holy	25	2140	mh	12917	5.97
+B	priest/holy	12	14122	gear	12734	4.504
+B	priest/holy	12	14340	gear	0	8.298
+B	priest/holy	12	14673	gear	0	2.574
+B	priest/holy	12	15945	oh	0	1.1800000000000002
+B	priest/holy	12	21410	mh	0	67.03
+B	priest/holy	12	254111	gear	0	7.164000000000001
+B	priest/holy	12	272577	gear	0	34.178
+B	priest/holy	12	280082	mh	0	78.27
+B	priest/holy	25	1315	gear	0	12.8
+B	priest/holy	25	2140	mh	12917	5.4
 B	priest/holy	25	2225	mh	0	0.0
-B	priest/holy	25	2614	gear	0	1.653
+B	priest/holy	25	2614	gear	0	0.87
 B	priest/holy	25	3570	mh	0	0.0
 B	priest/holy	25	4023	mh	0	0.0
 B	priest/holy	25	5079	gear	0	0.0
-B	priest/holy	25	6540	gear	12745	9.676
-B	priest/holy	25	7047	gear	0	11.902
-B	priest/holy	25	11187	gear	0	0.228
-B	priest/holy	25	11288	ranged	0	112.25
-B	priest/holy	25	11994	gear	12718	6.210000000000001
+B	priest/holy	25	6540	gear	12761	7.28
+B	priest/holy	25	7047	gear	0	11.56
+B	priest/holy	25	11187	gear	0	0.12
+B	priest/holy	25	11288	ranged	0	135.0
+B	priest/holy	25	11994	gear	12719	3.09
 B	priest/holy	25	13183	mh	0	0.0
-B	priest/holy	25	14122	gear	12718	4.938000000000001
-B	priest/holy	25	14340	gear	0	25.916000000000004
-B	priest/holy	25	14673	gear	0	7.438000000000001
-B	priest/holy	25	15945	oh	0	3.2
-B	priest/holy	25	21410	mh	0	85.95
-B	priest/holy	25	254111	gear	0	26.108
-B	priest/holy	25	272577	gear	0	78.62600000000002
-B	priest/holy	25	280082	mh	0	96.9
-B	priest/holy	34	1315	gear	0	24.25
-B	priest/holy	34	2140	mh	12917	6.7
+B	priest/holy	25	14122	gear	12734	4.42
+B	priest/holy	25	14340	gear	0	12.71
+B	priest/holy	25	14673	gear	0	3.6700000000000004
+B	priest/holy	25	15945	oh	0	2.06
+B	priest/holy	25	21410	mh	0	73.14
+B	priest/holy	25	254111	gear	0	12.11
+B	priest/holy	25	272577	gear	0	46.66
+B	priest/holy	25	280082	mh	0	88.2
+B	priest/holy	34	1315	gear	0	18.75
+B	priest/holy	34	2140	mh	12917	5.84
 B	priest/holy	34	2225	mh	0	0.0
-B	priest/holy	34	2614	gear	0	1.334
+B	priest/holy	34	2614	gear	0	1.131
 B	priest/holy	34	3570	mh	0	0.0
 B	priest/holy	34	4023	mh	0	0.0
 B	priest/holy	34	5079	gear	0	0.0
-B	priest/holy	34	6540	gear	12745	12.088000000000001
-B	priest/holy	34	7047	gear	0	14.316
-B	priest/holy	34	11187	gear	0	0.184
-B	priest/holy	34	11288	ranged	0	156.0
-B	priest/holy	34	11994	gear	12729	8.5
+B	priest/holy	34	6540	gear	12745	8.012
+B	priest/holy	34	7047	gear	0	13.213999999999999
+B	priest/holy	34	11187	gear	0	0.156
+B	priest/holy	34	11288	ranged	0	154.25
+B	priest/holy	34	11994	gear	12718	4.859999999999999
 B	priest/holy	34	13183	mh	0	0.0
-B	priest/holy	34	14122	gear	12718	6.0440000000000005
-B	priest/holy	34	14340	gear	0	23.048000000000002
-B	priest/holy	34	14673	gear	0	6.564
-B	priest/holy	34	15945	oh	0	3.9
-B	priest/holy	34	21410	mh	0	96.5
-B	priest/holy	34	254111	gear	0	30.784
-B	priest/holy	34	272577	gear	0	87.99799999999999
-B	priest/holy	34	280082	mh	0	123.15
-B	priest/holy	45	1315	gear	0	21.95
-B	priest/holy	45	2140	mh	12917	5.97
+B	priest/holy	34	14122	gear	12734	4.546
+B	priest/holy	34	14340	gear	0	18.252
+B	priest/holy	34	14673	gear	0	5.226000000000001
+B	priest/holy	34	15945	oh	0	3.02
+B	priest/holy	34	21410	mh	0	81.28
+B	priest/holy	34	254111	gear	0	19.805999999999997
+B	priest/holy	34	272577	gear	0	64.472
+B	priest/holy	34	280082	mh	0	103.83
+B	priest/holy	45	1315	gear	0	18.65
+B	priest/holy	45	2140	mh	12917	6.1
 B	priest/holy	45	2225	mh	0	0.0
-B	priest/holy	45	2614	gear	0	1.7109999999999999
+B	priest/holy	45	2614	gear	0	1.827
 B	priest/holy	45	3570	mh	0	0.0
 B	priest/holy	45	4023	mh	0	0.0
 B	priest/holy	45	5079	gear	0	0.0
-B	priest/holy	45	6540	gear	12745	9.431999999999999
-B	priest/holy	45	7047	gear	0	13.963999999999999
-B	priest/holy	45	11187	gear	0	0.236
-B	priest/holy	45	11288	ranged	0	136.75
-B	priest/holy	45	11994	gear	12718	5.76
+B	priest/holy	45	6540	gear	12745	9.344
+B	priest/holy	45	7047	gear	0	13.178
+B	priest/holy	45	11187	gear	0	0.252
+B	priest/holy	45	11288	ranged	0	164.75
+B	priest/holy	45	11994	gear	12720	5.85
 B	priest/holy	45	13183	mh	0	0.0
-B	priest/holy	45	14122	gear	12734	4.826
-B	priest/holy	45	14340	gear	0	23.242
-B	priest/holy	45	14673	gear	0	6.756
-B	priest/holy	45	15945	oh	0	3.5599999999999996
-B	priest/holy	45	21410	mh	0	86.77000000000001
-B	priest/holy	45	254111	gear	0	24.266
-B	priest/holy	45	272577	gear	0	74.55199999999999
-B	priest/holy	45	280082	mh	0	107.43
-B	priest/holy	55	1315	gear	0	22.5
-B	priest/holy	55	2140	mh	12917	6.2
+B	priest/holy	45	14122	gear	12734	4.882
+B	priest/holy	45	14340	gear	0	16.753999999999998
+B	priest/holy	45	14673	gear	0	5.092
+B	priest/holy	45	15945	oh	0	2.88
+B	priest/holy	45	21410	mh	0	84.2
+B	priest/holy	45	254111	gear	0	20.972
+B	priest/holy	45	272577	gear	0	65.054
+B	priest/holy	45	280082	mh	0	110.7
+B	priest/holy	55	1315	gear	0	19.7
+B	priest/holy	55	2140	mh	12917	6.1
 B	priest/holy	55	2225	mh	0	0.0
-B	priest/holy	55	2614	gear	0	2.407
+B	priest/holy	55	2614	gear	0	2.0589999999999997
 B	priest/holy	55	3570	mh	0	0.0
 B	priest/holy	55	4023	mh	0	0.0
 B	priest/holy	55	5079	gear	0	0.0
-B	priest/holy	55	6540	gear	12745	10.863999999999999
-B	priest/holy	55	7047	gear	0	15.038000000000002
-B	priest/holy	55	11187	gear	0	0.332
-B	priest/holy	55	11288	ranged	0	150.75
-B	priest/holy	55	11994	gear	12720	6.359999999999999
+B	priest/holy	55	6540	gear	12745	9.568
+B	priest/holy	55	7047	gear	0	14.276
+B	priest/holy	55	11187	gear	0	0.284
+B	priest/holy	55	11288	ranged	0	171.75
+B	priest/holy	55	11994	gear	12720	6.0600000000000005
 B	priest/holy	55	13183	mh	0	0.0
-B	priest/holy	55	14122	gear	12745	5.4319999999999995
-B	priest/holy	55	14340	gear	0	23.834000000000003
-B	priest/holy	55	14673	gear	0	7.172
-B	priest/holy	55	15945	oh	0	3.58
-B	priest/holy	55	21410	mh	0	87.7
-B	priest/holy	55	254111	gear	0	26.592
-B	priest/holy	55	272577	gear	0	78.984
-B	priest/holy	55	280082	mh	0	117.42
-B	priest/holy	60	1315	gear	0	22.9
-B	priest/holy	60	2140	mh	12917	5.8100000000000005
+B	priest/holy	55	14122	gear	12720	5.034
+B	priest/holy	55	14340	gear	0	17.458
+B	priest/holy	55	14673	gear	0	5.363999999999999
+B	priest/holy	55	15945	oh	0	3.02
+B	priest/holy	55	21410	mh	0	84.6
+B	priest/holy	55	254111	gear	0	21.404
+B	priest/holy	55	272577	gear	0	66.408
+B	priest/holy	55	280082	mh	0	118.32
+B	priest/holy	60	1315	gear	0	23.4
+B	priest/holy	60	2140	mh	12917	5.93
 B	priest/holy	60	2225	mh	0	0.0
-B	priest/holy	60	2614	gear	0	1.566
+B	priest/holy	60	2614	gear	0	1.305
 B	priest/holy	60	3570	mh	0	0.0
 B	priest/holy	60	4023	mh	0	0.0
 B	priest/holy	60	5079	gear	0	0.0
-B	priest/holy	60	6540	gear	12761	7.952
-B	priest/holy	60	7047	gear	0	15.684000000000001
-B	priest/holy	60	11187	gear	0	0.216
+B	priest/holy	60	6540	gear	12720	7.95
+B	priest/holy	60	7047	gear	0	15.950000000000001
+B	priest/holy	60	11187	gear	0	0.18
 B	priest/holy	60	11288	ranged	0	177.0
-B	priest/holy	60	11994	gear	12720	6.029999999999999
+B	priest/holy	60	11994	gear	12720	6.69
 B	priest/holy	60	13183	mh	0	0.0
-B	priest/holy	60	14122	gear	12720	4.776
-B	priest/holy	60	14340	gear	0	14.062000000000001
-B	priest/holy	60	14673	gear	0	4.2860000000000005
+B	priest/holy	60	14122	gear	12720	5.09
+B	priest/holy	60	14340	gear	0	11.370000000000001
+B	priest/holy	60	14673	gear	0	3.4800000000000004
 B	priest/holy	60	15945	oh	0	3.38
-B	priest/holy	60	21410	mh	0	83.21000000000001
-B	priest/holy	60	254111	gear	0	16.576
-B	priest/holy	60	272577	gear	0	57.19200000000001
-B	priest/holy	60	280082	mh	0	121.35
-B	priest/discipline	12	1315	gear	0	10.9
-B	priest/discipline	12	2140	mh	12917	5.18
+B	priest/holy	60	21410	mh	0	83.13
+B	priest/holy	60	254111	gear	0	15.870000000000001
+B	priest/holy	60	272577	gear	0	55.21
+B	priest/holy	60	280082	mh	0	126.75
+B	priest/discipline	12	1315	gear	0	7.300000000000001
+B	priest/discipline	12	2140	mh	12917	5.13
 B	priest/discipline	12	2225	mh	0	0.0
-B	priest/discipline	12	2614	gear	0	1.16
+B	priest/discipline	12	2614	gear	0	1.0439999999999998
 B	priest/discipline	12	3570	mh	0	0.0
 B	priest/discipline	12	4023	mh	0	0.0
 B	priest/discipline	12	5079	gear	0	0.0
-B	priest/discipline	12	6540	gear	12761	7.42
-B	priest/discipline	12	7047	gear	0	10.84
-B	priest/discipline	12	11187	gear	0	0.16
-B	priest/discipline	12	11288	ranged	0	100.0
-B	priest/discipline	12	11994	gear	12731	2.9
+B	priest/discipline	12	6540	gear	12761	7.378
+B	priest/discipline	12	7047	gear	0	10.626
+B	priest/discipline	12	11187	gear	0	0.144
+B	priest/discipline	12	11288	ranged	0	103.5
+B	priest/discipline	12	11994	gear	12719	1.74
 B	priest/discipline	12	13183	mh	0	0.0
-B	priest/discipline	12	14122	gear	12734	4.5600000000000005
-B	priest/discipline	12	14340	gear	0	14.54
-B	priest/discipline	12	14673	gear	0	4.26
-B	priest/discipline	12	15945	oh	0	1.8399999999999999
-B	priest/discipline	12	21410	mh	0	69.7
-B	priest/discipline	12	254111	gear	0	11.319999999999999
-B	priest/discipline	12	272577	gear	0	44.89
-B	priest/discipline	12	280082	mh	0	78.39
-B	priest/discipline	25	1315	gear	0	18.5
-B	priest/discipline	25	2140	mh	12917	5.68
+B	priest/discipline	12	14122	gear	12734	4.504
+B	priest/discipline	12	14340	gear	0	8.488
+B	priest/discipline	12	14673	gear	0	2.624
+B	priest/discipline	12	15945	oh	0	1.1600000000000001
+B	priest/discipline	12	21410	mh	0	66.19
+B	priest/discipline	12	254111	gear	0	6.7540000000000004
+B	priest/discipline	12	272577	gear	0	33.428000000000004
+B	priest/discipline	12	280082	mh	0	77.1
+B	priest/discipline	25	1315	gear	0	14.5
+B	priest/discipline	25	2140	mh	12917	5.33
 B	priest/discipline	25	2225	mh	0	0.0
-B	priest/discipline	25	2614	gear	0	1.189
+B	priest/discipline	25	2614	gear	0	0.87
 B	priest/discipline	25	3570	mh	0	0.0
 B	priest/discipline	25	4023	mh	0	0.0
 B	priest/discipline	25	5079	gear	0	0.0
-B	priest/discipline	25	6540	gear	12761	7.448
-B	priest/discipline	25	7047	gear	0	12.766
-B	priest/discipline	25	11187	gear	0	0.164
-B	priest/discipline	25	11288	ranged	0	114.0
-B	priest/discipline	25	11994	gear	12719	4.470000000000001
+B	priest/discipline	25	6540	gear	12761	7.28
+B	priest/discipline	25	7047	gear	0	12.66
+B	priest/discipline	25	11187	gear	0	0.12
+B	priest/discipline	25	11288	ranged	0	126.25
+B	priest/discipline	25	11994	gear	12730	3.5999999999999996
 B	priest/discipline	25	13183	mh	0	0.0
-B	priest/discipline	25	14122	gear	12734	4.574
-B	priest/discipline	25	14340	gear	0	18.238
-B	priest/discipline	25	14673	gear	0	5.244
-B	priest/discipline	25	15945	oh	0	2.98
-B	priest/discipline	25	21410	mh	0	79.25999999999999
-B	priest/discipline	25	254111	gear	0	18.343999999999998
-B	priest/discipline	25	272577	gear	0	60.827999999999996
-B	priest/discipline	25	280082	mh	0	96.87
-B	priest/discipline	34	1315	gear	0	27.0
-B	priest/discipline	34	2140	mh	12917	5.55
+B	priest/discipline	25	14122	gear	12734	4.42
+B	priest/discipline	25	14340	gear	0	9.67
+B	priest/discipline	25	14673	gear	0	2.87
+B	priest/discipline	25	15945	oh	0	2.1799999999999997
+B	priest/discipline	25	21410	mh	0	71.09
+B	priest/discipline	25	254111	gear	0	9.399999999999999
+B	priest/discipline	25	272577	gear	0	39.96
+B	priest/discipline	25	280082	mh	0	91.32
+B	priest/discipline	34	1315	gear	0	24.0
+B	priest/discipline	34	2140	mh	12917	5.39
 B	priest/discipline	34	2225	mh	0	0.0
-B	priest/discipline	34	2614	gear	0	0.9570000000000001
+B	priest/discipline	34	2614	gear	0	0.899
 B	priest/discipline	34	3570	mh	0	0.0
 B	priest/discipline	34	4023	mh	0	0.0
 B	priest/discipline	34	5079	gear	0	0.0
-B	priest/discipline	34	6540	gear	12730	7.924
-B	priest/discipline	34	7047	gear	0	16.048
-B	priest/discipline	34	11187	gear	0	0.132
-B	priest/discipline	34	11288	ranged	0	135.0
-B	priest/discipline	34	11994	gear	12730	7.0
+B	priest/discipline	34	6540	gear	12730	7.368
+B	priest/discipline	34	7047	gear	0	15.586000000000002
+B	priest/discipline	34	11187	gear	0	0.124
+B	priest/discipline	34	11288	ranged	0	138.5
+B	priest/discipline	34	11994	gear	12730	6.5
 B	priest/discipline	34	13183	mh	0	0.0
-B	priest/discipline	34	14122	gear	12730	4.661999999999999
-B	priest/discipline	34	14340	gear	0	14.304
-B	priest/discipline	34	14673	gear	0	4.122
-B	priest/discipline	34	15945	oh	0	4.0
-B	priest/discipline	34	21410	mh	0	79.45
-B	priest/discipline	34	254111	gear	0	14.532
-B	priest/discipline	34	272577	gear	0	52.50399999999999
-B	priest/discipline	34	280082	mh	0	112.8
-B	priest/discipline	45	1315	gear	0	20.799999999999997
-B	priest/discipline	45	2140	mh	12917	5.66
+B	priest/discipline	34	14122	gear	12734	4.434
+B	priest/discipline	34	14340	gear	0	11.278
+B	priest/discipline	34	14673	gear	0	3.3040000000000003
+B	priest/discipline	34	15945	oh	0	3.5
+B	priest/discipline	34	21410	mh	0	75.39
+B	priest/discipline	34	254111	gear	0	11.034
+B	priest/discipline	34	272577	gear	0	44.298
+B	priest/discipline	34	280082	mh	0	107.85
+B	priest/discipline	45	1315	gear	0	19.599999999999998
+B	priest/discipline	45	2140	mh	12917	5.62
 B	priest/discipline	45	2225	mh	0	0.0
-B	priest/discipline	45	2614	gear	0	2.5229999999999997
+B	priest/discipline	45	2614	gear	0	1.131
 B	priest/discipline	45	3570	mh	0	0.0
 B	priest/discipline	45	4023	mh	0	0.0
 B	priest/discipline	45	5079	gear	0	0.0
-B	priest/discipline	45	6540	gear	12745	8.956
-B	priest/discipline	45	7047	gear	0	13.622
-B	priest/discipline	45	11187	gear	0	0.348
-B	priest/discipline	45	11288	ranged	0	147.25
-B	priest/discipline	45	11994	gear	12719	5.1
+B	priest/discipline	45	6540	gear	12734	7.0920000000000005
+B	priest/discipline	45	7047	gear	0	12.564
+B	priest/discipline	45	11187	gear	0	0.156
+B	priest/discipline	45	11288	ranged	0	114.0
+B	priest/discipline	45	11994	gear	12730	4.8
 B	priest/discipline	45	13183	mh	0	0.0
-B	priest/discipline	45	14122	gear	12734	5.218
-B	priest/discipline	45	14340	gear	0	25.516
-B	priest/discipline	45	14673	gear	0	7.6579999999999995
-B	priest/discipline	45	15945	oh	0	3.4
-B	priest/discipline	45	21410	mh	0	77.66
-B	priest/discipline	45	254111	gear	0	22.858
-B	priest/discipline	45	272577	gear	0	71.29599999999999
-B	priest/discipline	45	280082	mh	0	100.56
-B	priest/discipline	55	1315	gear	0	20.6
-B	priest/discipline	55	2140	mh	12917	5.61
+B	priest/discipline	45	14122	gear	12734	4.546
+B	priest/discipline	45	14340	gear	0	13.312000000000001
+B	priest/discipline	45	14673	gear	0	3.926
+B	priest/discipline	45	15945	oh	0	2.96
+B	priest/discipline	45	21410	mh	0	77.82
+B	priest/discipline	45	254111	gear	0	14.446
+B	priest/discipline	45	272577	gear	0	51.822
+B	priest/discipline	45	280082	mh	0	103.26
+B	priest/discipline	55	1315	gear	0	21.9
+B	priest/discipline	55	2140	mh	12917	5.54
 B	priest/discipline	55	2225	mh	0	0.0
-B	priest/discipline	55	2614	gear	0	1.305
+B	priest/discipline	55	2614	gear	0	0.8410000000000001
 B	priest/discipline	55	3570	mh	0	0.0
 B	priest/discipline	55	4023	mh	0	0.0
 B	priest/discipline	55	5079	gear	0	0.0
-B	priest/discipline	55	6540	gear	12734	7.26
-B	priest/discipline	55	7047	gear	0	13.549999999999999
-B	priest/discipline	55	11187	gear	0	0.18
-B	priest/discipline	55	11288	ranged	0	156.0
-B	priest/discipline	55	11994	gear	12730	5.0
+B	priest/discipline	55	6540	gear	12730	7.312
+B	priest/discipline	55	7047	gear	0	13.644
+B	priest/discipline	55	11187	gear	0	0.116
+B	priest/discipline	55	11288	ranged	0	128.0
+B	priest/discipline	55	11994	gear	12730	6.5
 B	priest/discipline	55	13183	mh	0	0.0
-B	priest/discipline	55	14122	gear	12734	4.63
-B	priest/discipline	55	14340	gear	0	14.600000000000001
-B	priest/discipline	55	14673	gear	0	4.33
-B	priest/discipline	55	15945	oh	0	3.12
-B	priest/discipline	55	21410	mh	0	80.11
-B	priest/discipline	55	254111	gear	0	15.200000000000001
-B	priest/discipline	55	272577	gear	0	54.28
-B	priest/discipline	55	280082	mh	0	109.65
-B	priest/discipline	60	1315	gear	0	19.5
-B	priest/discipline	60	2140	mh	12917	5.33
+B	priest/discipline	55	14122	gear	12734	4.406
+B	priest/discipline	55	14340	gear	0	7.112
+B	priest/discipline	55	14673	gear	0	2.186
+B	priest/discipline	55	15945	oh	0	3.08
+B	priest/discipline	55	21410	mh	0	79.34
+B	priest/discipline	55	254111	gear	0	9.546000000000001
+B	priest/discipline	55	272577	gear	0	40.532000000000004
+B	priest/discipline	55	280082	mh	0	112.35
+B	priest/discipline	60	1315	gear	0	18.1
+B	priest/discipline	60	2140	mh	12917	5.49
 B	priest/discipline	60	2225	mh	0	0.0
-B	priest/discipline	60	2614	gear	0	0.6960000000000001
+B	priest/discipline	60	2614	gear	0	0.5219999999999999
 B	priest/discipline	60	3570	mh	0	0.0
 B	priest/discipline	60	4023	mh	0	0.0
 B	priest/discipline	60	5079	gear	0	0.0
-B	priest/discipline	60	6540	gear	12761	7.462
-B	priest/discipline	60	7047	gear	0	15.354000000000001
-B	priest/discipline	60	11187	gear	0	0.096
-B	priest/discipline	60	11288	ranged	0	212.0
-B	priest/discipline	60	11994	gear	12730	6.0
+B	priest/discipline	60	6540	gear	12734	6.504
+B	priest/discipline	60	7047	gear	0	12.718
+B	priest/discipline	60	11187	gear	0	0.072
+B	priest/discipline	60	11288	ranged	0	143.75
+B	priest/discipline	60	11994	gear	12730	5.5
 B	priest/discipline	60	13183	mh	0	0.0
-B	priest/discipline	60	14122	gear	12734	4.336
-B	priest/discipline	60	14340	gear	0	4.962
-B	priest/discipline	60	14673	gear	0	1.566
-B	priest/discipline	60	15945	oh	0	2.6999999999999997
-B	priest/discipline	60	21410	mh	0	72.13
-B	priest/discipline	60	254111	gear	0	6.216
-B	priest/discipline	60	272577	gear	0	34.502
-B	priest/discipline	60	280082	mh	0	114.15
+B	priest/discipline	60	14122	gear	12734	4.252
+B	priest/discipline	60	14340	gear	0	4.624
+B	priest/discipline	60	14673	gear	0	1.412
+B	priest/discipline	60	15945	oh	0	2.52
+B	priest/discipline	60	21410	mh	0	72.78999999999999
+B	priest/discipline	60	254111	gear	0	7.462
+B	priest/discipline	60	272577	gear	0	36.694
+B	priest/discipline	60	280082	mh	0	110.25
 B	mage/frost	12	25	mh	0	0.0
 B	mage/frost	12	1315	gear	0	8.75
 B	mage/frost	12	2140	mh	12917	5.6
@@ -36985,255 +36985,255 @@ B	paladin/holy	12	277235	gear	0	53.010000000000005
 B	paladin/holy	12	282560	gear	0	51.206
 B	paladin/holy	12	286609	oh	0	115.27199999999999
 B	paladin/holy	25	25	mh	0	7.455
-B	paladin/holy	25	1315	gear	0	27.0
-B	paladin/holy	25	1808	gear	0	3.256
+B	paladin/holy	25	1315	gear	0	28.5
+B	paladin/holy	25	1808	gear	0	3.182
 B	paladin/holy	25	1990	mh	12759	203.441
-B	paladin/holy	25	2614	gear	0	1.276
-B	paladin/holy	25	3158	gear	0	1.144
+B	paladin/holy	25	2614	gear	0	1.2469999999999999
+B	paladin/holy	25	3158	gear	0	1.1179999999999999
 B	paladin/holy	25	3570	mh	0	59.651999999999994
-B	paladin/holy	25	4068	oh	0	53.172
+B	paladin/holy	25	4068	oh	0	52.208999999999996
 B	paladin/holy	25	4570	mh	12759	79.4
 B	paladin/holy	25	5079	gear	0	0.0
-B	paladin/holy	25	6063	gear	0	2.42
-B	paladin/holy	25	6540	gear	12759	11.031999999999998
-B	paladin/holy	25	6557	gear	12734	8.556000000000001
-B	paladin/holy	25	7047	gear	0	6.144
-B	paladin/holy	25	7538	gear	12747	48.772000000000006
-B	paladin/holy	25	7922	gear	0	40.04
-B	paladin/holy	25	8192	gear	0	16.494
-B	paladin/holy	25	9458	oh	0	37.144
-B	paladin/holy	25	9834	gear	12734	20.812
-B	paladin/holy	25	10087	gear	12759	40.232
-B	paladin/holy	25	10368	gear	0	71.672
-B	paladin/holy	25	11187	gear	0	0.176
-B	paladin/holy	25	11994	gear	12719	6.6
+B	paladin/holy	25	6063	gear	0	2.3649999999999998
+B	paladin/holy	25	6540	gear	12759	11.004
+B	paladin/holy	25	6557	gear	12734	8.507
+B	paladin/holy	25	7047	gear	0	6.618
+B	paladin/holy	25	7538	gear	12747	49.309
+B	paladin/holy	25	7922	gear	0	39.73
+B	paladin/holy	25	8192	gear	0	16.408
+B	paladin/holy	25	9458	oh	0	36.66799999999999
+B	paladin/holy	25	9834	gear	12734	20.739
+B	paladin/holy	25	10087	gear	12759	39.954
+B	paladin/holy	25	10368	gear	0	72.48400000000001
+B	paladin/holy	25	11187	gear	0	0.172
+B	paladin/holy	25	11994	gear	12719	6.9
 B	paladin/holy	25	12790	mh	0	382.12199999999996
 B	paladin/holy	25	13183	mh	0	280.23699999999997
-B	paladin/holy	25	14122	gear	12734	7.016
-B	paladin/holy	25	14340	gear	0	26.672
-B	paladin/holy	25	14673	gear	0	15.986
-B	paladin/holy	25	14964	oh	12759	103.67999999999999
+B	paladin/holy	25	14122	gear	12734	7.002000000000001
+B	paladin/holy	25	14340	gear	0	26.584
+B	paladin/holy	25	14673	gear	0	15.952
+B	paladin/holy	25	14964	oh	12759	101.96
 B	paladin/holy	25	15235	mh	12759	218.24699999999999
-B	paladin/holy	25	15477	gear	12759	8.643999999999998
-B	paladin/holy	25	15945	oh	0	4.4
-B	paladin/holy	25	16711	gear	0	29.299999999999997
-B	paladin/holy	25	18312	gear	0	99.66799999999999
-B	paladin/holy	25	18726	gear	0	21.212
+B	paladin/holy	25	15477	gear	12759	8.543
+B	paladin/holy	25	15945	oh	0	4.6
+B	paladin/holy	25	16711	gear	0	29.185
+B	paladin/holy	25	18312	gear	0	98.21100000000001
+B	paladin/holy	25	18726	gear	0	21.139
 B	paladin/holy	25	19557	mh	0	161.82999999999998
-B	paladin/holy	25	20129	gear	0	23.768
-B	paladin/holy	25	22270	gear	0	61.268
+B	paladin/holy	25	20129	gear	0	23.610999999999997
+B	paladin/holy	25	22270	gear	0	60.171
 B	paladin/holy	25	22400	ranged	0	0.0
-B	paladin/holy	25	22967	gear	0	47.292
-B	paladin/holy	25	250491	gear	0	27.896
-B	paladin/holy	25	252507	gear	0	27.144
-B	paladin/holy	25	254111	gear	0	26.616000000000003
-B	paladin/holy	25	270033	gear	0	7.156
-B	paladin/holy	25	271956	gear	0	48.488
-B	paladin/holy	25	272958	gear	0	79.64799999999998
-B	paladin/holy	25	276399	gear	0	79.148
-B	paladin/holy	25	277235	gear	0	41.62
-B	paladin/holy	25	282560	gear	0	47.372
-B	paladin/holy	25	286609	oh	0	84.14399999999999
-B	paladin/holy	34	25	mh	0	7.14
-B	paladin/holy	34	1315	gear	0	28.0
-B	paladin/holy	34	1808	gear	0	3.9219999999999997
-B	paladin/holy	34	1990	mh	12759	198.028
-B	paladin/holy	34	2614	gear	0	1.537
-B	paladin/holy	34	3158	gear	0	1.378
-B	paladin/holy	34	3570	mh	0	57.215999999999994
-B	paladin/holy	34	4068	oh	0	62.739000000000004
-B	paladin/holy	34	4570	mh	12759	77.0
+B	paladin/holy	25	22967	gear	0	46.899
+B	paladin/holy	25	250491	gear	0	27.362
+B	paladin/holy	25	252507	gear	0	27.067999999999998
+B	paladin/holy	25	254111	gear	0	25.932
+B	paladin/holy	25	270033	gear	0	7.116999999999999
+B	paladin/holy	25	271956	gear	0	48.266
+B	paladin/holy	25	272958	gear	0	77.446
+B	paladin/holy	25	276399	gear	0	78.451
+B	paladin/holy	25	277235	gear	0	41.265
+B	paladin/holy	25	282560	gear	0	46.458999999999996
+B	paladin/holy	25	286609	oh	0	82.96799999999999
+B	paladin/holy	34	25	mh	0	7.245000000000001
+B	paladin/holy	34	1315	gear	0	25.5
+B	paladin/holy	34	1808	gear	0	2.738
+B	paladin/holy	34	1990	mh	12759	198.49900000000002
+B	paladin/holy	34	2614	gear	0	1.073
+B	paladin/holy	34	3158	gear	0	0.962
+B	paladin/holy	34	3570	mh	0	58.028
+B	paladin/holy	34	4068	oh	0	42.381
+B	paladin/holy	34	4570	mh	12759	77.4
 B	paladin/holy	34	5079	gear	0	0.0
-B	paladin/holy	34	6063	gear	0	2.915
-B	paladin/holy	34	6540	gear	12759	11.984
-B	paladin/holy	34	6557	gear	12734	8.997
-B	paladin/holy	34	7047	gear	0	6.378
-B	paladin/holy	34	7538	gear	12747	52.639
-B	paladin/holy	34	7922	gear	0	44.03
-B	paladin/holy	34	8192	gear	0	18.208
-B	paladin/holy	34	9458	oh	0	44.128
-B	paladin/holy	34	9834	gear	12747	21.769
-B	paladin/holy	34	10087	gear	12759	44.734
-B	paladin/holy	34	10368	gear	0	78.364
-B	paladin/holy	34	11187	gear	0	0.212
-B	paladin/holy	34	11994	gear	12718	7.200000000000001
-B	paladin/holy	34	12790	mh	0	365.976
-B	paladin/holy	34	13183	mh	0	268.39599999999996
-B	paladin/holy	34	14122	gear	12734	7.142
-B	paladin/holy	34	14340	gear	0	29.363999999999997
-B	paladin/holy	34	14673	gear	0	17.152
-B	paladin/holy	34	14964	oh	12759	121.16
-B	paladin/holy	34	15235	mh	12759	210.776
-B	paladin/holy	34	15477	gear	12759	9.853
-B	paladin/holy	34	15945	oh	0	4.6
-B	paladin/holy	34	16711	gear	0	32.315000000000005
-B	paladin/holy	34	18312	gear	0	108.90100000000001
-B	paladin/holy	34	18726	gear	0	23.369
-B	paladin/holy	34	19557	mh	0	155.74
-B	paladin/holy	34	20129	gear	0	26.021
-B	paladin/holy	34	22270	gear	0	67.241
+B	paladin/holy	34	6063	gear	0	2.0349999999999997
+B	paladin/holy	34	6540	gear	12759	10.835999999999999
+B	paladin/holy	34	6557	gear	12734	8.213000000000001
+B	paladin/holy	34	7047	gear	0	6.962
+B	paladin/holy	34	7538	gear	12746	47.031000000000006
+B	paladin/holy	34	7922	gear	0	32.47
+B	paladin/holy	34	8192	gear	0	13.752
+B	paladin/holy	34	9458	oh	0	32.312
+B	paladin/holy	34	9834	gear	12734	20.301000000000002
+B	paladin/holy	34	10087	gear	12759	38.286
+B	paladin/holy	34	10368	gear	0	64.056
+B	paladin/holy	34	11187	gear	0	0.148
+B	paladin/holy	34	11994	gear	12720	6.9
+B	paladin/holy	34	12790	mh	0	371.358
+B	paladin/holy	34	13183	mh	0	272.343
+B	paladin/holy	34	14122	gear	12734	6.918
+B	paladin/holy	34	14340	gear	0	17.506
+B	paladin/holy	34	14673	gear	0	13.588000000000001
+B	paladin/holy	34	14964	oh	12759	91.63999999999999
+B	paladin/holy	34	15235	mh	12759	212.53300000000002
+B	paladin/holy	34	15477	gear	12759	7.936999999999999
+B	paladin/holy	34	15945	oh	0	3.9
+B	paladin/holy	34	16711	gear	0	24.924999999999997
+B	paladin/holy	34	18312	gear	0	88.029
+B	paladin/holy	34	18726	gear	0	13.951
+B	paladin/holy	34	19557	mh	0	156.22
+B	paladin/holy	34	20129	gear	0	20.028999999999996
+B	paladin/holy	34	22270	gear	0	55.389
 B	paladin/holy	34	22400	ranged	0	0.0
-B	paladin/holy	34	22967	gear	0	53.329
-B	paladin/holy	34	250491	gear	0	29.552
-B	paladin/holy	34	252507	gear	0	27.727999999999998
-B	paladin/holy	34	254111	gear	0	29.662000000000006
-B	paladin/holy	34	270033	gear	0	7.667
-B	paladin/holy	34	271956	gear	0	55.126000000000005
-B	paladin/holy	34	272958	gear	0	87.436
-B	paladin/holy	34	276399	gear	0	87.93100000000001
-B	paladin/holy	34	277235	gear	0	45.815
-B	paladin/holy	34	282560	gear	0	51.989000000000004
-B	paladin/holy	34	286609	oh	0	100.128
+B	paladin/holy	34	22967	gear	0	33.291
+B	paladin/holy	34	250491	gear	0	25.508
+B	paladin/holy	34	252507	gear	0	22.112
+B	paladin/holy	34	254111	gear	0	21.648
+B	paladin/holy	34	270033	gear	0	6.923
+B	paladin/holy	34	271956	gear	0	42.99399999999999
+B	paladin/holy	34	272958	gear	0	75.84400000000001
+B	paladin/holy	34	276399	gear	0	70.29899999999999
+B	paladin/holy	34	277235	gear	0	34.635
+B	paladin/holy	34	282560	gear	0	41.431
+B	paladin/holy	34	286609	oh	0	72.912
 B	paladin/holy	45	25	mh	0	7.245000000000001
-B	paladin/holy	45	1315	gear	0	41.0
-B	paladin/holy	45	1808	gear	0	5.254
-B	paladin/holy	45	1990	mh	12905	223.622
-B	paladin/holy	45	2614	gear	0	2.0589999999999997
-B	paladin/holy	45	3158	gear	0	1.8459999999999999
+B	paladin/holy	45	1315	gear	0	36.5
+B	paladin/holy	45	1808	gear	0	4.07
+B	paladin/holy	45	1990	mh	12905	216.222
+B	paladin/holy	45	2614	gear	0	1.595
+B	paladin/holy	45	3158	gear	0	1.43
 B	paladin/holy	45	3570	mh	0	58.028
-B	paladin/holy	45	4068	oh	0	91.773
-B	paladin/holy	45	4570	mh	12718	82.2
+B	paladin/holy	45	4068	oh	0	68.265
+B	paladin/holy	45	4570	mh	12759	81.0
 B	paladin/holy	45	5079	gear	0	0.0
-B	paladin/holy	45	6063	gear	0	3.905
-B	paladin/holy	45	6540	gear	12745	18.588
-B	paladin/holy	45	6557	gear	12718	12.279
-B	paladin/holy	45	7047	gear	0	6.846
-B	paladin/holy	45	7538	gear	12748	83.473
-B	paladin/holy	45	7922	gear	0	65.21000000000001
-B	paladin/holy	45	8192	gear	0	29.445999999999998
-B	paladin/holy	45	9458	oh	0	58.096
-B	paladin/holy	45	9834	gear	12748	35.183
-B	paladin/holy	45	10087	gear	12748	63.538
-B	paladin/holy	45	10368	gear	0	107.148
-B	paladin/holy	45	11187	gear	0	0.284
-B	paladin/holy	45	11994	gear	12718	13.200000000000001
+B	paladin/holy	45	6063	gear	0	3.025
+B	paladin/holy	45	6540	gear	12745	15.939999999999998
+B	paladin/holy	45	6557	gear	12734	11.095
+B	paladin/holy	45	7047	gear	0	7.93
+B	paladin/holy	45	7538	gear	12745	68.265
+B	paladin/holy	45	7922	gear	0	49.45
+B	paladin/holy	45	8192	gear	0	21.81
+B	paladin/holy	45	9458	oh	0	46.58
+B	paladin/holy	45	9834	gear	12745	29.015
+B	paladin/holy	45	10087	gear	12759	55.29
+B	paladin/holy	45	10368	gear	0	89.34
+B	paladin/holy	45	11187	gear	0	0.22
+B	paladin/holy	45	11994	gear	12718	10.2
 B	paladin/holy	45	12790	mh	0	371.358
 B	paladin/holy	45	13183	mh	0	272.343
-B	paladin/holy	45	14122	gear	12718	9.794
-B	paladin/holy	45	14340	gear	0	55.647999999999996
-B	paladin/holy	45	14673	gear	0	26.874000000000002
-B	paladin/holy	45	14964	oh	12745	166.22
-B	paladin/holy	45	15235	mh	12906	232.44500000000002
-B	paladin/holy	45	15477	gear	12759	13.171
-B	paladin/holy	45	15945	oh	0	7.2
-B	paladin/holy	45	16711	gear	0	52.775
-B	paladin/holy	45	18312	gear	0	161.90699999999998
-B	paladin/holy	45	18726	gear	0	44.183
-B	paladin/holy	45	19557	mh	0	161.77
-B	paladin/holy	45	20129	gear	0	38.387
-B	paladin/holy	45	22270	gear	0	97.887
+B	paladin/holy	45	14122	gear	12734	9.17
+B	paladin/holy	45	14340	gear	0	37.14
+B	paladin/holy	45	14673	gear	0	20.39
+B	paladin/holy	45	14964	oh	12759	134.6
+B	paladin/holy	45	15235	mh	12906	228.245
+B	paladin/holy	45	15477	gear	12759	11.555
+B	paladin/holy	45	15945	oh	0	6.0
+B	paladin/holy	45	16711	gear	0	39.475
+B	paladin/holy	45	18312	gear	0	132.835
+B	paladin/holy	45	18726	gear	0	29.515
+B	paladin/holy	45	19557	mh	0	159.07
+B	paladin/holy	45	20129	gear	0	29.515
+B	paladin/holy	45	22270	gear	0	81.535
 B	paladin/holy	45	22400	ranged	0	0.0
-B	paladin/holy	45	22967	gear	0	92.90299999999999
-B	paladin/holy	45	250491	gear	0	44.064
-B	paladin/holy	45	252507	gear	0	45.096000000000004
-B	paladin/holy	45	254111	gear	0	53.834
-B	paladin/holy	45	270033	gear	0	9.529
-B	paladin/holy	45	271956	gear	0	87.142
-B	paladin/holy	45	272958	gear	0	135.552
-B	paladin/holy	45	276399	gear	0	128.617
-B	paladin/holy	45	277235	gear	0	65.205
-B	paladin/holy	45	282560	gear	0	83.72300000000001
-B	paladin/holy	45	286609	oh	0	132.096
+B	paladin/holy	45	22967	gear	0	64.115
+B	paladin/holy	45	250491	gear	0	37.02
+B	paladin/holy	45	252507	gear	0	34.879999999999995
+B	paladin/holy	45	254111	gear	0	40.37
+B	paladin/holy	45	270033	gear	0	8.265
+B	paladin/holy	45	271956	gear	0	67.32000000000001
+B	paladin/holy	45	272958	gear	0	117.06
+B	paladin/holy	45	276399	gear	0	108.68499999999999
+B	paladin/holy	45	277235	gear	0	50.525
+B	paladin/holy	45	282560	gear	0	67.615
+B	paladin/holy	45	286609	oh	0	105.48
 B	paladin/holy	55	25	mh	0	7.3500000000000005
-B	paladin/holy	55	1315	gear	0	39.55
-B	paladin/holy	55	1808	gear	0	5.401999999999999
-B	paladin/holy	55	1990	mh	12905	224.16
-B	paladin/holy	55	2614	gear	0	2.117
-B	paladin/holy	55	3158	gear	0	1.898
+B	paladin/holy	55	1315	gear	0	27.0
+B	paladin/holy	55	1808	gear	0	2.96
+B	paladin/holy	55	1990	mh	12905	217.26
+B	paladin/holy	55	2614	gear	0	1.16
+B	paladin/holy	55	3158	gear	0	1.04
 B	paladin/holy	55	3570	mh	0	58.839999999999996
-B	paladin/holy	55	4068	oh	0	92.79899999999999
-B	paladin/holy	55	4570	mh	12718	83.5
+B	paladin/holy	55	4068	oh	0	49.32
+B	paladin/holy	55	4570	mh	12759	81.4
 B	paladin/holy	55	5079	gear	0	0.0
-B	paladin/holy	55	6063	gear	0	4.015
-B	paladin/holy	55	6540	gear	12745	19.044
-B	paladin/holy	55	6557	gear	12718	12.577
-B	paladin/holy	55	7047	gear	0	6.747999999999999
-B	paladin/holy	55	7538	gear	12745	83.199
-B	paladin/holy	55	7922	gear	0	64.63
-B	paladin/holy	55	8192	gear	0	29.778
-B	paladin/holy	55	9458	oh	0	59.55799999999999
-B	paladin/holy	55	9834	gear	12745	35.329
-B	paladin/holy	55	10087	gear	12748	63.294
-B	paladin/holy	55	10368	gear	0	106.50399999999999
-B	paladin/holy	55	11187	gear	0	0.292
-B	paladin/holy	55	11994	gear	12718	13.5
+B	paladin/holy	55	6063	gear	0	2.2
+B	paladin/holy	55	6540	gear	12745	16.32
+B	paladin/holy	55	6557	gear	12734	9.96
+B	paladin/holy	55	7047	gear	0	6.04
+B	paladin/holy	55	7538	gear	12745	67.12
+B	paladin/holy	55	7922	gear	0	38.8
+B	paladin/holy	55	8192	gear	0	17.69
+B	paladin/holy	55	9458	oh	0	34.04
+B	paladin/holy	55	9834	gear	12745	29.120000000000005
+B	paladin/holy	55	10087	gear	12759	49.120000000000005
+B	paladin/holy	55	10368	gear	0	69.32
+B	paladin/holy	55	11187	gear	0	0.16
+B	paladin/holy	55	11994	gear	12729	11.0
 B	paladin/holy	55	12790	mh	0	376.74
 B	paladin/holy	55	13183	mh	0	276.28999999999996
-B	paladin/holy	55	14122	gear	12718	10.022
-B	paladin/holy	55	14340	gear	0	53.924
-B	paladin/holy	55	14673	gear	0	26.982
-B	paladin/holy	55	14964	oh	12745	170.56
-B	paladin/holy	55	15235	mh	12906	231.35
-B	paladin/holy	55	15477	gear	12759	13.373
-B	paladin/holy	55	15945	oh	0	6.9399999999999995
-B	paladin/holy	55	16711	gear	0	53.724999999999994
-B	paladin/holy	55	18312	gear	0	162.041
-B	paladin/holy	55	18726	gear	0	42.829
-B	paladin/holy	55	19557	mh	0	163.6
-B	paladin/holy	55	20129	gear	0	38.461
-B	paladin/holy	55	22270	gear	0	98.981
+B	paladin/holy	55	14122	gear	12734	8.56
+B	paladin/holy	55	14340	gear	0	26.32
+B	paladin/holy	55	14673	gear	0	17.11
+B	paladin/holy	55	14964	oh	12745	108.0
+B	paladin/holy	55	15235	mh	12906	227.35
+B	paladin/holy	55	15477	gear	12759	9.739999999999998
+B	paladin/holy	55	15945	oh	0	4.4
+B	paladin/holy	55	16711	gear	0	32.949999999999996
+B	paladin/holy	55	18312	gear	0	118.08000000000001
+B	paladin/holy	55	18726	gear	0	20.92
+B	paladin/holy	55	19557	mh	0	159.7
+B	paladin/holy	55	20129	gear	0	23.98
+B	paladin/holy	55	22270	gear	0	74.88
 B	paladin/holy	55	22400	ranged	0	0.0
-B	paladin/holy	55	22967	gear	0	91.189
-B	paladin/holy	55	250491	gear	0	43.432
-B	paladin/holy	55	252507	gear	0	42.548
-B	paladin/holy	55	254111	gear	0	54.442
-B	paladin/holy	55	270033	gear	0	9.847
-B	paladin/holy	55	271956	gear	0	90.776
-B	paladin/holy	55	272958	gear	0	138.776
-B	paladin/holy	55	276399	gear	0	129.471
-B	paladin/holy	55	277235	gear	0	64.91499999999999
-B	paladin/holy	55	282560	gear	0	84.049
-B	paladin/holy	55	286609	oh	0	135.468
+B	paladin/holy	55	22967	gear	0	45.72
+B	paladin/holy	55	250491	gear	0	34.260000000000005
+B	paladin/holy	55	252507	gear	0	28.139999999999997
+B	paladin/holy	55	254111	gear	0	37.56
+B	paladin/holy	55	270033	gear	0	7.5600000000000005
+B	paladin/holy	55	271956	gear	0	57.92999999999999
+B	paladin/holy	55	272958	gear	0	118.28000000000002
+B	paladin/holy	55	276399	gear	0	87.67999999999999
+B	paladin/holy	55	277235	gear	0	40.2
+B	paladin/holy	55	282560	gear	0	62.120000000000005
+B	paladin/holy	55	286609	oh	0	77.04
 B	paladin/holy	60	25	mh	0	7.035
-B	paladin/holy	60	1315	gear	0	36.5
-B	paladin/holy	60	1808	gear	0	4.292
-B	paladin/holy	60	1990	mh	12905	222.346
-B	paladin/holy	60	2614	gear	0	1.6820000000000002
-B	paladin/holy	60	3158	gear	0	1.508
+B	paladin/holy	60	1315	gear	0	28.5
+B	paladin/holy	60	1808	gear	0	3.0340000000000003
+B	paladin/holy	60	1990	mh	12905	213.946
+B	paladin/holy	60	2614	gear	0	1.189
+B	paladin/holy	60	3158	gear	0	1.066
 B	paladin/holy	60	3570	mh	0	56.403999999999996
-B	paladin/holy	60	4068	oh	0	73.85400000000001
-B	paladin/holy	60	4570	mh	12718	80.2
+B	paladin/holy	60	4068	oh	0	50.283
+B	paladin/holy	60	4570	mh	12759	78.4
 B	paladin/holy	60	5079	gear	0	0.0
-B	paladin/holy	60	6063	gear	0	3.19
-B	paladin/holy	60	6540	gear	12745	19.424
-B	paladin/holy	60	6557	gear	12718	11.642000000000001
-B	paladin/holy	60	7047	gear	0	7.008
-B	paladin/holy	60	7538	gear	12745	81.95400000000001
-B	paladin/holy	60	7922	gear	0	53.980000000000004
-B	paladin/holy	60	8192	gear	0	25.548
-B	paladin/holy	60	9458	oh	0	48.308
-B	paladin/holy	60	9834	gear	12745	35.334
-B	paladin/holy	60	10087	gear	12759	58.124
-B	paladin/holy	60	10368	gear	0	92.504
-B	paladin/holy	60	11187	gear	0	0.232
-B	paladin/holy	60	11994	gear	12718	13.2
+B	paladin/holy	60	6063	gear	0	2.255
+B	paladin/holy	60	6540	gear	12745	17.148
+B	paladin/holy	60	6557	gear	12734	10.009
+B	paladin/holy	60	7047	gear	0	6.566
+B	paladin/holy	60	7538	gear	12745	70.38300000000001
+B	paladin/holy	60	7922	gear	0	39.11
+B	paladin/holy	60	8192	gear	0	17.996000000000002
+B	paladin/holy	60	9458	oh	0	35.116
+B	paladin/holy	60	9834	gear	12745	30.593000000000004
+B	paladin/holy	60	10087	gear	12759	49.397999999999996
+B	paladin/holy	60	10368	gear	0	71.308
+B	paladin/holy	60	11187	gear	0	0.164
+B	paladin/holy	60	11994	gear	12729	12.0
 B	paladin/holy	60	12790	mh	0	360.594
 B	paladin/holy	60	13183	mh	0	264.449
-B	paladin/holy	60	14122	gear	12745	9.712
-B	paladin/holy	60	14340	gear	0	43.104
-B	paladin/holy	60	14673	gear	0	23.612000000000002
-B	paladin/holy	60	14964	oh	12745	146.26
-B	paladin/holy	60	15235	mh	12906	229.83499999999998
-B	paladin/holy	60	15477	gear	12759	12.158000000000001
-B	paladin/holy	60	15945	oh	0	6.2
-B	paladin/holy	60	16711	gear	0	46.839999999999996
-B	paladin/holy	60	18312	gear	0	149.086
-B	paladin/holy	60	18726	gear	0	34.234
-B	paladin/holy	60	19557	mh	0	155.71
-B	paladin/holy	60	20129	gear	0	32.866
-B	paladin/holy	60	22270	gear	0	92.726
+B	paladin/holy	60	14122	gear	12734	8.574
+B	paladin/holy	60	14340	gear	0	26.408
+B	paladin/holy	60	14673	gear	0	17.323999999999998
+B	paladin/holy	60	14964	oh	12745	111.72
+B	paladin/holy	60	15235	mh	12906	222.835
+B	paladin/holy	60	15477	gear	12759	9.841
+B	paladin/holy	60	15945	oh	0	4.6
+B	paladin/holy	60	16711	gear	0	33.635
+B	paladin/holy	60	18312	gear	0	121.097
+B	paladin/holy	60	18726	gear	0	20.993000000000002
+B	paladin/holy	60	19557	mh	0	153.31
+B	paladin/holy	60	20129	gear	0	24.257
+B	paladin/holy	60	22270	gear	0	77.277
 B	paladin/holy	60	22400	ranged	0	0.0
-B	paladin/holy	60	22967	gear	0	72.794
-B	paladin/holy	60	250491	gear	0	41.172
-B	paladin/holy	60	252507	gear	0	37.008
-B	paladin/holy	60	254111	gear	0	50.73199999999999
-B	paladin/holy	60	270033	gear	0	9.102
-B	paladin/holy	60	271956	gear	0	81.816
-B	paladin/holy	60	272958	gear	0	140.496
-B	paladin/holy	60	276399	gear	0	112.96600000000001
-B	paladin/holy	60	277235	gear	0	54.59
-B	paladin/holy	60	282560	gear	0	79.154
-B	paladin/holy	60	286609	oh	0	109.608
+B	paladin/holy	60	22967	gear	0	46.113
+B	paladin/holy	60	250491	gear	0	35.444
+B	paladin/holy	60	252507	gear	0	28.215999999999998
+B	paladin/holy	60	254111	gear	0	39.413999999999994
+B	paladin/holy	60	270033	gear	0	7.679
+B	paladin/holy	60	271956	gear	0	60.482
+B	paladin/holy	60	272958	gear	0	123.99199999999999
+B	paladin/holy	60	276399	gear	0	88.30699999999999
+B	paladin/holy	60	277235	gear	0	40.555
+B	paladin/holy	60	282560	gear	0	64.333
+B	paladin/holy	60	286609	oh	0	79.416
 B	paladin/retribution	12	25	mh	0	4.545000000000002
 B	paladin/retribution	12	1315	gear	0	28.9
 B	paladin/retribution	12	1808	gear	0	4.514
@@ -40156,95 +40156,96 @@ B	hunter/survival	60	272958	gear	0	15.204
 B	hunter/survival	60	274646	ranged	0	80.898
 B	hunter/survival	60	280082	mh	0	63.54
 B	hunter/survival	60	282560	gear	0	7.511000000000001
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6505	0	0	0	27.2	388.6
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	251534	0	0	0	25.5	364.3
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	1484	0	0	0	24.63	351.9
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	5201	0	0	0	24.44	349.1
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	271216	0	0	0	21.44	432.3
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	2169	0	0	0	19.24	387.9
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	271095	0	0	0	15.52	312.9
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	15444	0	0	0	13.82	197.4
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	276888	0	0	0	13.76	277.4
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	3452	0	0	0	12.81	183.0
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	270228	0	0	0	12.8	182.9
-G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6631	0	0	0	12.71	181.6
-G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15912	12761	0	0	3.96	194.1
-G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	273137	0	0	0	3.15	154.4
-G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	7554	12734	0	0	2.36	115.7
-G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15933	12761	0	0	0.96	47.1
-G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15970	12761	0	0	0.96	47.1
-G	priest/shadow	30	mainhand:1484	mainhand	6691	0	273052	0	28.04	87.1
-G	priest/shadow	30	mainhand:1484	mainhand	273053	0	273052	0	19.44	60.4
-G	priest/shadow	30	mainhand:1484	mainhand	249393	0	0	0	19.4	60.2
-G	priest/shadow	30	mainhand:1484	mainhand	3414	0	273052	0	16.68	51.8
-G	priest/shadow	30	mainhand:1484	mainhand	9457	0	273052	0	14.24	44.2
-G	priest/shadow	30	mainhand:1484	mainhand	2567	0	273052	0	14.08	43.7
-G	priest/shadow	30	mainhand:1484	mainhand	2549	0	0	0	13.8	42.9
-G	priest/shadow	30	mainhand:1484	mainhand	274158	0	0	0	13.4	41.6
-G	priest/shadow	30	mainhand:1484	mainhand	273040	0	0	0	12.2	37.9
-G	priest/shadow	30	mainhand:1484	mainhand	249392	0	0	0	11.92	37.0
-G	priest/shadow	30	mainhand:1484	mainhand	2271	0	0	0	11.2	34.8
-G	priest/shadow	30	mainhand:1484	mainhand	1155	0	0	0	10.8	33.5
-G	priest/shadow	30	mainhand:1484	offhand	273052	0	6691	0	28.04	87.1
-G	priest/shadow	30	mainhand:1484	offhand	273027	0	6691	0	27.08	84.1
-G	priest/shadow	30	mainhand:1484	offhand	7609	12761	6691	0	26.4	82.0
-G	priest/shadow	30	mainhand:1484	offhand	13031	0	6691	0	25.4	78.9
-G	priest/shadow	30	mainhand:1484	offhand	15934	12761	6691	0	25.4	78.9
-G	priest/shadow	30	mainhand:1484	offhand	15935	12761	6691	0	25.4	78.9
-G	priest/shadow	30	mainhand:1484	offhand	249395	0	6691	0	25.4	78.9
-G	priest/shadow	30	mainhand:1484	offhand	9800	12761	6691	0	24.4	75.8
-G	priest/shadow	30	mainhand:1484	offhand	249394	0	6691	0	24.32	75.5
-G	priest/shadow	30	mainhand:1484	offhand	7558	12761	6691	0	22.4	69.6
-G	priest/shadow	30	mainhand:1484	offhand	15928	0	6691	0	22.2	68.9
-G	priest/shadow	30	mainhand:1484	offhand	274743	0	6691	0	22.0	68.3
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	7713	0	0	0	65.65	831.0
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	7714	0	0	0	56.45	1411.2
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	249392	0	0	0	55.8	706.3
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	249393	0	0	0	47.55	601.9
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	6691	0	0	0	45.8	1145.0
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	274158	0	0	0	45.6	577.2
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	3185	12905	0	0	42.1	532.9
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	273040	0	0	0	42.1	532.9
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	2549	0	0	0	41.51	525.4
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	1207	12906	0	0	41.5	1037.5
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	2271	0	0	0	38.6	488.6
-G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	285350	0	0	0	37.65	476.6
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	273027	0	0	0	14.9	382.1
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	16887	0	0	0	13.7	351.3
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	249394	0	0	0	13.3	341.0
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	7609	12745	0	0	12.3	315.4
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15918	12745	0	0	12.3	315.4
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15929	0	0	0	11.15	285.9
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	273052	0	0	0	11.1	284.6
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15934	12745	0	0	10.6	271.8
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15935	12745	0	0	10.6	271.8
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	7685	0	0	0	10.1	259.0
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	274743	0	0	0	9.35	239.7
-G	priest/holy	34	mainhand:7736,offhand:15945	offhand	9393	0	0	0	7.9	202.6
-G	priest/discipline	34	mainhand:7736	mainhand	7713	0	0	0	63.3	2637.5
-G	priest/discipline	34	mainhand:7736	mainhand	249393	0	0	0	53.6	2233.3
-G	priest/discipline	34	mainhand:7736	mainhand	7714	0	0	0	50.2	2091.7
-G	priest/discipline	34	mainhand:7736	mainhand	6691	0	0	0	46.8	1950.0
-G	priest/discipline	34	mainhand:7736	mainhand	6689	0	0	0	46.6	1941.7
-G	priest/discipline	34	mainhand:7736	mainhand	274158	0	0	0	46.2	1925.0
-G	priest/discipline	34	mainhand:7736	mainhand	1155	0	0	0	45.0	1875.0
-G	priest/discipline	34	mainhand:7736	mainhand	2271	0	0	0	45.0	1875.0
-G	priest/discipline	34	mainhand:7736	mainhand	249392	0	0	0	44.25	1843.8
-G	priest/discipline	34	mainhand:7736	mainhand	285350	0	0	0	43.6	1816.7
-G	priest/discipline	34	mainhand:7736	mainhand	273040	0	0	0	42.0	1750.0
-G	priest/discipline	34	mainhand:7736	mainhand	2549	0	0	0	40.27	1677.9
-G	priest/discipline	34	mainhand:7736	offhand	273052	0	0	0	16.3	
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	251534	0	0	0	26.19	428.6
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6505	0	0	0	25.08	410.5
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	1484	0	0	0	22.97	375.9
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	5201	0	0	0	22.13	362.2
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	271216	0	0	0	21.49	437.7
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	2169	0	0	0	19.29	392.9
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	271095	0	0	0	15.45	314.7
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	15444	0	0	0	14.53	237.8
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	276888	0	0	0	13.71	279.2
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	270228	0	0	0	13.69	224.1
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6631	0	0	0	12.7	207.9
+G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	16894	0	0	0	10.91	178.6
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15912	12761	0	0	4.8	400.0
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	7554	12734	0	0	3.2	266.7
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	273137	0	0	0	2.79	232.5
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15933	12761	0	0	1.8	150.0
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	15970	12761	0	0	1.8	150.0
+G	priest/shadow	18	mainhand:277247,offhand:15945	offhand	1172	0	0	0	0.28	23.3
+G	priest/shadow	30	mainhand:1484	mainhand	6691	0	273052	0	29.18	94.2
+G	priest/shadow	30	mainhand:1484	mainhand	273053	0	273052	0	20.4	65.8
+G	priest/shadow	30	mainhand:1484	mainhand	249393	0	0	0	19.3	62.3
+G	priest/shadow	30	mainhand:1484	mainhand	3414	0	273052	0	17.46	56.4
+G	priest/shadow	30	mainhand:1484	mainhand	2567	0	273052	0	16.68	53.8
+G	priest/shadow	30	mainhand:1484	mainhand	9457	0	273052	0	16.34	52.7
+G	priest/shadow	30	mainhand:1484	mainhand	274158	0	0	0	13.2	42.6
+G	priest/shadow	30	mainhand:1484	mainhand	1155	0	0	0	13.12	42.3
+G	priest/shadow	30	mainhand:1484	mainhand	6689	0	0	0	11.9	38.4
+G	priest/shadow	30	mainhand:1484	mainhand	2549	0	0	0	11.72	37.8
+G	priest/shadow	30	mainhand:1484	mainhand	2271	0	0	0	11.44	36.9
+G	priest/shadow	30	mainhand:1484	mainhand	865	12910	273052	0	11.32	36.5
+G	priest/shadow	30	mainhand:1484	offhand	273052	0	6691	0	29.18	94.2
+G	priest/shadow	30	mainhand:1484	offhand	7609	12761	6691	0	26.7	86.2
+G	priest/shadow	30	mainhand:1484	offhand	273027	0	6691	0	26.58	85.8
+G	priest/shadow	30	mainhand:1484	offhand	249395	0	6691	0	26.3	84.9
+G	priest/shadow	30	mainhand:1484	offhand	13031	0	6691	0	26.1	84.2
+G	priest/shadow	30	mainhand:1484	offhand	15934	12761	6691	0	25.7	83.0
+G	priest/shadow	30	mainhand:1484	offhand	15935	12761	6691	0	25.7	83.0
+G	priest/shadow	30	mainhand:1484	offhand	249394	0	6691	0	24.74	79.9
+G	priest/shadow	30	mainhand:1484	offhand	9800	12761	6691	0	24.7	79.7
+G	priest/shadow	30	mainhand:1484	offhand	274743	0	6691	0	22.9	73.9
+G	priest/shadow	30	mainhand:1484	offhand	7558	12761	6691	0	22.7	73.3
+G	priest/shadow	30	mainhand:1484	offhand	15928	0	6691	0	22.34	72.1
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	7713	0	0	0	58.61	954.6
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	7714	0	0	0	49.79	1595.8
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	249392	0	0	0	45.68	744.0
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	6691	0	0	0	44.48	1425.6
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	249393	0	0	0	44.47	724.3
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	273040	0	0	0	40.78	664.2
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	2549	0	0	0	40.71	663.0
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	274158	0	0	0	40.49	659.4
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	1207	12906	0	0	37.2	1192.3
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	273053	0	0	0	36.78	1178.8
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	2271	0	0	0	36.18	589.3
+G	priest/holy	34	mainhand:7736,offhand:15945	mainhand	285350	0	0	0	35.45	577.4
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	273027	0	0	0	11.46	379.5
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	7685	0	0	0	10.98	363.6
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	249394	0	0	0	9.02	298.7
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	273052	0	0	0	8.5	281.5
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	9393	0	0	0	7.9	261.6
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	1992	0	0	0	7.43	246.0
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	7609	12761	0	0	7.43	246.0
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15918	12761	0	0	7.43	246.0
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	16887	0	0	0	6.82	225.8
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15934	12745	0	0	6.52	215.9
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15935	12745	0	0	6.52	215.9
+G	priest/holy	34	mainhand:7736,offhand:15945	offhand	15929	0	0	0	5.77	191.1
+G	priest/discipline	34	mainhand:7736	mainhand	7713	0	0	0	60.64	3368.9
+G	priest/discipline	34	mainhand:7736	mainhand	249393	0	0	0	51.45	2858.3
+G	priest/discipline	34	mainhand:7736	mainhand	7714	0	0	0	49.22	2734.4
+G	priest/discipline	34	mainhand:7736	mainhand	6691	0	0	0	46.1	2561.1
+G	priest/discipline	34	mainhand:7736	mainhand	6689	0	0	0	44.7	2483.3
+G	priest/discipline	34	mainhand:7736	mainhand	1155	0	0	0	44.5	2472.2
+G	priest/discipline	34	mainhand:7736	mainhand	274158	0	0	0	44.15	2452.8
+G	priest/discipline	34	mainhand:7736	mainhand	2271	0	0	0	43.25	2402.8
+G	priest/discipline	34	mainhand:7736	mainhand	285350	0	0	0	41.95	2330.6
+G	priest/discipline	34	mainhand:7736	mainhand	249392	0	0	0	41.44	2302.2
+G	priest/discipline	34	mainhand:7736	mainhand	273040	0	0	0	40.5	2250.0
+G	priest/discipline	34	mainhand:7736	mainhand	2549	0	0	0	38.99	2166.1
+G	priest/discipline	34	mainhand:7736	offhand	273052	0	0	0	15.18	
 G	priest/discipline	34	mainhand:7736	offhand	7685	0	0	0	14.0	
-G	priest/discipline	34	mainhand:7736	offhand	9393	0	0	0	13.6	
-G	priest/discipline	34	mainhand:7736	offhand	273027	0	0	0	12.6	
-G	priest/discipline	34	mainhand:7736	offhand	249395	0	0	0	12.4	
-G	priest/discipline	34	mainhand:7736	offhand	7609	12730	0	0	11.2	
-G	priest/discipline	34	mainhand:7736	offhand	15918	12730	0	0	11.2	
-G	priest/discipline	34	mainhand:7736	offhand	13031	0	0	0	11.06	
-G	priest/discipline	34	mainhand:7736	offhand	249394	0	0	0	10.3	
-G	priest/discipline	34	mainhand:7736	offhand	15934	12747	0	0	10.2	
-G	priest/discipline	34	mainhand:7736	offhand	15935	12747	0	0	10.2	
-G	priest/discipline	34	mainhand:7736	offhand	1992	0	0	0	10.01	
+G	priest/discipline	34	mainhand:7736	offhand	9393	0	0	0	13.2	
+G	priest/discipline	34	mainhand:7736	offhand	249395	0	0	0	11.8	
+G	priest/discipline	34	mainhand:7736	offhand	273027	0	0	0	11.36	
+G	priest/discipline	34	mainhand:7736	offhand	13031	0	0	0	10.72	
+G	priest/discipline	34	mainhand:7736	offhand	7609	12730	0	0	10.4	
+G	priest/discipline	34	mainhand:7736	offhand	15918	12730	0	0	10.4	
+G	priest/discipline	34	mainhand:7736	offhand	1992	0	0	0	10.12	
+G	priest/discipline	34	mainhand:7736	offhand	249394	0	0	0	9.34	
+G	priest/discipline	34	mainhand:7736	offhand	15934	12761	0	0	9.2	
+G	priest/discipline	34	mainhand:7736	offhand	15935	12761	0	0	9.2	
 G	mage/frost	18	mainhand:1219,offhand:7554	mainhand	6505	0	0	0	31.95	3014.2
 G	mage/frost	18	mainhand:1219,offhand:7554	mainhand	251534	0	0	0	29.84	2815.1
 G	mage/frost	18	mainhand:1219,offhand:7554	mainhand	5201	0	0	0	29.58	2790.6
@@ -40431,18 +40432,18 @@ G	shaman/restoration	25	mainhand:1484	mainhand	251534	0	0	0	68.64	61.1
 G	shaman/restoration	25	mainhand:1484	mainhand	6905	0	0	0	67.99	60.5
 G	shaman/restoration	25	mainhand:1484	mainhand	3415	0	0	0	67.92	60.5
 G	shaman/restoration	25	mainhand:1484	mainhand	273817	0	0	0	67.19	59.8
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	276203	0	0	0	141.74	71.0
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	7723	0	0	0	141.5	70.9
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	275001	0	0	0	140.91	70.6
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	13058	0	0	0	130.16	65.2
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	11265	0	0	0	119.11	59.7
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	13042	0	0	0	109.43	54.8
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	279885	0	0	0	107.26	53.8
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	9383	0	0	0	106.25	53.2
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	271800	0	0	0	104.02	52.1
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	1982	0	0	0	100.11	50.2
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	279480	0	0	0	98.59	49.4
-G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	271926	0	0	0	98.06	49.1
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	7723	0	0	0	138.95	73.9
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	275001	0	0	0	138.01	73.4
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	276203	0	0	0	133.79	71.2
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	13058	0	0	0	126.81	67.5
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	1982	0	0	0	111.76	59.5
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	13042	0	0	0	110.58	58.8
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	279480	0	0	0	110.23	58.7
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	11265	0	0	0	109.16	58.1
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	870	0	0	0	105.99	56.4
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	279885	0	0	0	105.41	56.1
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	271926	0	0	0	105.21	56.0
+G	paladin/holy	40	mainhand:1207,offhand:7465	mainhand	272081	0	0	0	105.21	56.0
 G	druid/balance	30	mainhand:865,offhand:4837	mainhand	249392	0	0	0	42.03	6368.2
 G	druid/balance	30	mainhand:865,offhand:4837	mainhand	273040	0	0	0	39.68	6012.1
 G	druid/balance	30	mainhand:865,offhand:4837	mainhand	274158	0	0	0	38.25	5795.5
@@ -40563,12 +40564,12 @@ W	890	1	0
 W	776	1	0
 W	791	1	0
 W	873	1	0
-S	priest/shadow	21	mainhand:5306	2h	27.8	2567:0	274743:0	2271:0	2271:0	27.8	0:0	0.0	1
-S	priest/shadow	21	mainhand:2271	current	0.0	2567:0	274743:0	2271:0	0:0	0.0	0:0	0.0	1
-S	priest/shadow	30	mainhand:5306	pair	42.24	6691:0	273052:0	249393:0	6691:0	29.6	273052:0	12.64	0
-S	priest/shadow	18	mainhand:277247,offhand:15945	2h	27.2	271216:0	15912:12761	6505:0	6505:0	27.2	0:0	0.0	1
-S	priest/shadow	21	mainhand:22379,offhand:15945	pair	4.95	2567:0	274743:0	2271:0	0:0	0.0	274743:0	4.95	0
-S	priest/holy	34	mainhand:7736,offhand:15945	pair	71.35	7714:0	273027:0	7713:0	7714:0	56.45	273027:0	14.9	0
+S	priest/shadow	21	mainhand:5306	2h	25.21	2567:0	7558:12761	2271:0	2271:0	25.21	0:0	0.0	1
+S	priest/shadow	21	mainhand:2271	current	0.0	2567:0	7558:12761	2271:0	0:0	0.0	0:0	0.0	1
+S	priest/shadow	30	mainhand:5306	pair	41.56	6691:0	273052:0	249393:0	6691:0	28.08	273052:0	13.48	0
+S	priest/shadow	18	mainhand:277247,offhand:15945	pair	26.29	271216:0	15912:12761	251534:0	271216:0	21.49	15912:12761	4.8	0
+S	priest/shadow	21	mainhand:22379,offhand:15945	pair	4.72	2567:0	7558:12761	2271:0	0:0	0.0	7558:12761	4.72	0
+S	priest/holy	34	mainhand:7736,offhand:15945	pair	61.25	7714:0	273027:0	7713:0	7714:0	49.79	273027:0	11.46	0
 S	mage/frost	21	mainhand:5306	pair	24.77	2567:0	7558:12758	2271:0	2567:0	17.77	7558:12758	7.0	0
 S	mage/frost	18	mainhand:1219,offhand:7554	2h	31.95	2169:0	2879:0	6505:0	6505:0	31.95	0:0	0.0	1
 S	mage/fire	30	mainhand:3413,offhand:4837	pair	55.74	6691:0	273027:0	273040:0	6691:0	44.14	273027:0	11.6	0
@@ -40577,7 +40578,7 @@ S	warlock/affliction	21	mainhand:5306	pair	26.8	2567:0	6898:0	15109:0	2567:0	17.
 S	warlock/destruction	30	mainhand:3413,offhand:4837	pair	48.31	6691:0	7609:12734	249393:0	6691:0	41.95	7609:12734	6.36	0
 S	shaman/elemental	40	mainhand:7736,offhand:4068	2h	61.49	0:0	0:0	873:0	873:0	61.49	0:0	0.0	1
 S	shaman/restoration	25	mainhand:1484	2h	100.99	0:0	0:0	1155:0	1155:0	100.99	0:0	0.0	1
-S	paladin/holy	40	mainhand:1207,offhand:7465	2h	141.74	0:0	0:0	276203:0	276203:0	141.74	0:0	0.0	1
+S	paladin/holy	40	mainhand:1207,offhand:7465	2h	138.95	0:0	0:0	7723:0	7723:0	138.95	0:0	0.0	1
 S	druid/balance	30	mainhand:865,offhand:4837	2h	42.03	0:0	0:0	249392:0	249392:0	42.03	0:0	0.0	1
 S	druid/restoration	34	mainhand:7736	2h	53.66	0:0	0:0	7713:0	7713:0	53.66	0:0	0.0	1
 S	rogue/combat	30	mainhand:6738,offhand:15242	pair	63.36	13033:0	16886:0	0:0	13033:0	43.72	16886:0	19.63	0
