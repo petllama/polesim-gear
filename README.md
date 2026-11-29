@@ -6,7 +6,7 @@ each upgrade. In testing.
 
 **Download:** the latest zip is on the [Releases page](https://github.com/petllama/polesim-gear/releases/latest).
 Unzip it into `World of Warcraft/_forever_/Interface/AddOns/` (a new install needs a game restart; an
-update needs `/reload`, unless its notes say it adds files: 0.7.7 adds two and 0.7.9 one, so restart the
+update needs `/reload`, unless its notes say it adds files: 0.7.7 adds two, 0.7.9 one and 0.7.24 two, so restart the
 game when updating to them).
 
 **Supported classes and specs** (weights from PoleSim's simulation of each spec leveling):
