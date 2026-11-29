@@ -69,7 +69,8 @@ for li, L in ipairs(levels) do
 	local errors = {}
 	local function note(where, e) errors[#errors + 1] = where .. ": " .. tostring(e) end
 	-- 2. the addon with the window fixture, the real Codex kept, level L, the client's Minimap
-	local okLoad, fx = pcall(F.load, { codex = false, level = L, minimap = true, cls = run.cls, spec = run.spec })
+	local owned = {} -- OWNED="5306,..." (filled below): weapons in the bags (weapon swap base)
+	local okLoad, fx = pcall(F.load, { codex = false, level = L, minimap = true, cls = run.cls, spec = run.spec, owned = owned })
 	if not okLoad then
 		note("load", fx)
 		print(format("level %d: the addon did not load", L))
@@ -98,6 +99,11 @@ for li, L in ipairs(levels) do
 				local role = slot == 17 and "oh" or (slot == 16 and "mh" or (ns.Equip.ROLE_OF_SLOT[slot] or "gear"))
 				fx.worn[slot] = { inst = inst, score = ns.Score.Score(inst, c.w, c.cls, role) }
 			end
+		end
+		for id in (os.getenv("OWNED") or ""):gmatch("%d+") do
+			local inst = ns.Score.Instance(ns.Items.Get(tonumber(id)))
+			inst.link = "item:" .. id
+			owned[#owned + 1] = inst
 		end
 		-- 3. errors reported to the client's handler
 		_G.geterrorhandler = function() return function(e) note("handler", e) end end
@@ -152,7 +158,8 @@ for li, L in ipairs(levels) do
 			for _, e in ipairs(ns.View.PlanEntries(Win.state.model, c.worn, (function() local s = Win.St() s.show = "all" return s end)())) do
 				if e.def and (e.def.key == "mainhand" or e.def.key == "offhand") then
 					local r = ns.TabPlan.PlanRow(e)
-					print(format("  weapons: %-9s worn %-22s %5.1f -> %s", e.def.label, e.worn and e.worn.inst.name or "-",
+					print(format("  weapons: %-9s worn %-22s %5.1f -> %s", e.def.label,
+					e.worn and ((e.worn.inst.name or "?") .. (e.worn.bag and " (in bags)" or "")) or "-",
 						e.worn and e.worn.score or 0, r and format("%s %+.1f (score %.1f)%s", r.c.inst.name, r.gain, r.c.score,
 						r.note and ("  [" .. r.note .. "]") or "") or (e.entry and e.entry.twoHander and "uses the two-hander" or "nothing")))
 				end
