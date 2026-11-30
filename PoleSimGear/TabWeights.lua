@@ -110,7 +110,7 @@ end
 local function radios(p, ctx)
 	if #p.radios > 0 then return end
 	local keys = { { "auto", "Automatic (talents)" } }
-	for _, k in ipairs(ns.Spec.Keys(ctx.cls)) do keys[#keys + 1] = { k, S.Title(k) } end
+	for _, k in ipairs(ns.Spec.Keys(ctx.cls)) do keys[#keys + 1] = { k, ns.Spec.Title(ctx.cls, k) } end
 	for i, k in ipairs(keys) do
 		local b = S.Radio(p, k[2], function()
 			if not ns.char then return end
@@ -147,7 +147,7 @@ function Tab.Refresh(p)
 	radios(p, ctx)
 	local chosen = ns.char and ns.char.spec or "auto"
 	for _, b in ipairs(p.radios) do b:Set(b.spec == chosen) end
-	p.specSub:SetText(format("Now: %s, %s", S.Title(ctx.spec),
+	p.specSub:SetText(format("Now: %s, %s", ns.Spec.Title(ctx.cls, ctx.spec),
 		ctx.specSource == "chosen" and "your choice" or (ctx.specSource == "talents" and "from your talents" or "the default (talents not read yet)")))
 	local i = math.min(view.band or mine, #bands)
 	local b = bands[i]

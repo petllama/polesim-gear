@@ -46,7 +46,8 @@ end
 -- "paladin"), spec (default: the class's), unsupportedSpec (a detected spec with no weights, e.g. "feral":
 -- Context.Get is nil and SpecUnsupported says so),
 -- level (default 20), codex = false (keep
--- the caller's _G.Polestar, e.g. the real one), minimap = true (a client Minimap: the button is made) }
+-- the caller's _G.Polestar, e.g. the real one), minimap = true (a client Minimap: the button is made),
+-- setup = function(ns) (edits the data before anything reads it, e.g. a spec's fixture bands) }
 -- -> fixture
 function F.load(opts)
 	opts = opts or {}
@@ -55,6 +56,7 @@ function F.load(opts)
 		_G.Polestar = { Codex = F.codex(), Compat = { IsQuestCompleted = function(q) return (opts.done or {})[q] == true end } }
 	end
 	local ns = T.addon(F.files())
+	if opts.setup then opts.setup(ns) end
 	local W = require("wow")
 	W.level = L
 	U.install()

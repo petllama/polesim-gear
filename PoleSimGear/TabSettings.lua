@@ -189,7 +189,7 @@ end
 function Tab.SpecList()
 	local out = { { value = "auto", text = "Automatic (talents)" } }
 	local cls = ns.Context.ClassKey()
-	for _, k in ipairs(cls and ns.Spec.Keys(cls) or {}) do out[#out + 1] = { value = k, text = S.Title(k) } end
+	for _, k in ipairs(cls and ns.Spec.Keys(cls) or {}) do out[#out + 1] = { value = k, text = ns.Spec.Title(cls, k) } end
 	return out
 end
 function Tab.SetSpec(v)

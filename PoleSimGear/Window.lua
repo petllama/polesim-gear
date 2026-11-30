@@ -527,7 +527,7 @@ function Win.UpdateHeader(f, ctx)
 	local tc = CLASS_ICON_TCOORDS and CLASS_ICON_TCOORDS[file or ""]
 	if tc then h.classIcon:SetTexCoord(tc[1], tc[2], tc[3], tc[4]) end
 	h.who:SetText(format("Level %d %s", ctx.level, className or ""))
-	h.spec:SetText(S.Title(ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)"))
+	h.spec:SetText(ns.Spec.Title(ctx.cls, ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)"))
 	-- gear score = the items really worn (ctx.equipped), not the owned weapons the upgrades are compared
 	-- with (weapon swap): it describes the character as it stands
 	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.equipped or ctx.worn)))
@@ -742,7 +742,7 @@ function Win.UpdateBottom(f, ctx)
 		f.wTitle:SetText("Stat weights"); f.wSub:SetText("")
 		return
 	end
-	f.wTitle:SetText("Stat weights (" .. S.Title(ctx.spec) .. ")")
+	f.wTitle:SetText("Stat weights (" .. ns.Spec.Title(ctx.cls, ctx.spec) .. ")")
 	for i, w in ipairs(ns.View.WeightRows(ctx.w, 4)) do
 		f.wCells[i].name:SetText(S.STAT_SHORT[w.key] or w.label)
 		f.wCells[i].value:SetText(format("%.2f", w.value))

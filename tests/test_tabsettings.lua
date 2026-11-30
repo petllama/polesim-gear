@@ -45,7 +45,7 @@ return {
 		local items = U.menu(p.spec)
 		local texts = {}
 		for i, it in ipairs(items) do texts[i] = it.text end
-		T.eq(table.concat(texts, ","), "Automatic (talents),Balance,Feral,Restoration")
+		T.eq(table.concat(texts, ","), "Automatic (talents),Balance,Feral (cat),Restoration" .. (ns.Spec.Supported("druid", "bear") and ",Feral (tank)" or "")) -- + the bear tank once its data ships (test_bear)
 		T.eq(items[1].isSelected(), true)
 		local fired
 		ns.On("STATE", function(event) fired = event end)
