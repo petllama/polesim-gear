@@ -528,7 +528,9 @@ function Win.UpdateHeader(f, ctx)
 	if tc then h.classIcon:SetTexCoord(tc[1], tc[2], tc[3], tc[4]) end
 	h.who:SetText(format("Level %d %s", ctx.level, className or ""))
 	h.spec:SetText(S.Title(ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)"))
-	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.worn)))
+	-- gear score = the items really worn (ctx.equipped), not the owned weapons the upgrades are compared
+	-- with (weapon swap): it describes the character as it stands
+	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.equipped or ctx.worn)))
 	if state.model then
 		local done, total = ns.View.Progress(state.model, ctx.worn, Win.St())
 		h.fill:SetShown(done > 0)
@@ -610,6 +612,17 @@ function Win.SlotPlanLine(slot)
 	if entry.isPick then return "Your pick: " .. what, C.pick[1], C.pick[2], C.pick[3] end
 	return "Suggested upgrade: " .. what, C.green[1], C.green[2], C.green[3]
 end
+-- Weapon swap (Settings "Compare weapons with the best weapon I own"): for a weapon slot whose
+-- comparison base comes from the bags -> "Weapons are compared with <set> ...", else nil.
+function Win.OwnedLine(slot)
+	if slot ~= 16 and slot ~= 17 then return nil end
+	local ctx = ns.Context.Get()
+	local text = ctx and ns.Equip.OwnedText(ctx.worn)
+	if not text then return nil end
+	return "Weapon upgrades are compared with " .. text .. ", the best weapons you own (Settings: "
+		.. Win.OWNED_SWITCH .. ")"
+end
+Win.OWNED_SWITCH = "Compare weapons with the best weapon I own (bags included)"
 -- While the auction house is open with scan results (AH.lua, session only): the scan's best upgrade
 -- for the equipped slot's plan slot when it gains more than the plan -> "AH: <item> +N (<price>)" | nil
 function Win.AHLine(slot)
@@ -656,6 +669,8 @@ function Win.CreateBottom(f)
 			GameTooltip:SetInventoryItem("player", self.slot)
 			local line, r, g, bl = Win.SlotPlanLine(self.slot)
 			if line then GameTooltip:AddLine(line, r, g, bl, true) end
+			local owned = Win.OwnedLine(self.slot)
+			if owned then GameTooltip:AddLine(owned, 0.6, 0.6, 0.6, true) end
 			local ah = Win.AHLine(self.slot)
 			if ah then GameTooltip:AddLine(ah, C.gold[1], C.gold[2], C.gold[3], true) end
 			GameTooltip:AddLine("Click: this slot's upgrades", 0.6, 0.6, 0.6)
@@ -867,10 +882,13 @@ function Win.RowLines(r, ctx, band, hint, extra)
 		local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
 		GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), 0.7, 0.7, 0.7, 0.7, 0.7, 0.7)
 	end
-	GameTooltip:AddDoubleLine("Gain over what you wear", format("%+.2f", r.gain) .. (r.base and r.base > 0.01
+	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
+	local vsOwned = weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
+	GameTooltip:AddDoubleLine(vsOwned and "Gain over your best weapons" or "Gain over what you wear", format("%+.2f", r.gain) .. (r.base and r.base > 0.01
 		and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), 1, 1, 1, 0.3, 1, 0.3)
 	if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), 0.6, 0.6, 0.6, true) end
 	if r.note then GameTooltip:AddLine(r.note, 0.6, 0.6, 0.6, true) end
+	if vsOwned then GameTooltip:AddLine("compared with " .. vsOwned .. " (Settings: " .. Win.OWNED_SWITCH .. ")", 0.6, 0.6, 0.6, true) end
 	local pick = ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick and pick == ns.Browser.KeyOf(r.c.inst) then GameTooltip:AddLine("Your pick for " .. r.slot.label, 1, 0.82, 0) end
 	if ns.Wishlist.Has(r.c.inst) then GameTooltip:AddLine("|A:auctionhouse-icon-favorite:12:12|a On your wishlist", 1, 0.82, 0) end
@@ -948,7 +966,7 @@ function Win.PlanLabel(btn, d, slotList)
 		btn.tip = "Click: back to the suggestion"
 	elseif not pick and suggested then
 		btn.label:SetText("Suggested")
-		btn.tip = near and "An upgrade from an upcoming guide quest within 2 levels: the plan unless you pick another"
+		btn.tip = near and "An upgrade from an upcoming guide quest within 2 levels, at least half as good as the best: the plan unless you pick another"
 			or "The best upgrade: the plan unless you pick another"
 	else
 		btn.label:SetText("Set as plan")

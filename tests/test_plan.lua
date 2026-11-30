@@ -74,8 +74,8 @@ return {
 			for _, s in ipairs(srcs) do kinds[s.kind] = true end
 			return { c = { id = id, inst = { id = id, name = "I" .. id }, kinds = kinds, sources = srcs, rl = q and q.rl or 18 }, gain = gain, at = at }
 		end
-		local bis = r(1, 9) -- a dungeon drop
-		local craft = r(2, 8, nil, nil, "crafted")
+		local bis = r(1, 7) -- a dungeon drop (the quests' 4 are over half of it: Plan.NEAR_SHARE)
+		local craft = r(2, 6, nil, nil, "crafted")
 		local quest = r(3, 4, { level = 21, route = 12 })
 		local rows = { bis, craft, quest }
 		-- near quest beats a higher dungeon/craft BiS
@@ -121,6 +121,40 @@ return {
 		-- the player's pick wins over both; betterBy vs the overall best
 		e = P.Resolve(rows, "2:0", 20)
 		T.eq(e.plan.c.id, 2); T.eq(e.isPick, true); T.near(e.betterBy, 1, 1e-9)
+	end,
+	-- A near quest replaces the best only when it gains at least half as much (Plan.NEAR_SHARE 0.5):
+	-- the Feral report (Spellshifter Rod +5.9 near quest over the BiS mace +124.7) keeps the BiS, the
+	-- quest staying a hint (nearAlt); 60% and exactly 50% still prefer the quest.
+	near_quest_half_as_good = function()
+		local ns = load({})
+		local P = ns.Plan
+		T.eq(P.NEAR_SHARE, 0.5)
+		local function r(id, gain, q)
+			local s = q and { kind = "quest", ok = true, questId = 500 + id, level = 20, route = { ahead = 5, guide = "G" } }
+				or { kind = "dungeon", ok = true }
+			return { c = { id = id, inst = { id = id, name = "I" .. id }, kinds = { [s.kind] = true }, sources = { s }, rl = 18 }, gain = gain }
+		end
+		local mace, rod = r(1, 124.7), r(2, 5.9, true)
+		local e = P.Resolve({ mace, rod }, nil, 20)
+		T.eq(e.suggestion.c.id, 1, "+5.9 vs +124.7: BiS stays"); T.eq(e.plan.c.id, 1); T.eq(e.near, nil)
+		T.eq(e.nearAlt.c.id, 2, "the quest is kept as a hint")
+		e = P.Resolve({ r(1, 10), r(3, 6, true) }, nil, 20)
+		T.eq(e.suggestion.c.id, 3, "60%: the quest"); T.eq(e.near, true); T.eq(e.nearAlt, nil)
+		e = P.Resolve({ r(1, 10), r(4, 5, true) }, nil, 20)
+		T.eq(e.suggestion.c.id, 4, "exactly half: the quest")
+		e = P.Resolve({ r(1, 10), r(5, 4.99, true) }, nil, 20)
+		T.eq(e.suggestion.c.id, 1, "just under half: BiS")
+		-- a tie at the top (the near quest equals the best): the quest
+		e = P.Resolve({ r(1, 10), r(6, 10, true) }, nil, 20)
+		T.eq(e.suggestion.c.id, 6); T.eq(e.near, true)
+		-- the best is itself the near quest
+		e = P.Resolve({ r(7, 10, true), r(1, 3) }, nil, 20)
+		T.eq(e.suggestion.c.id, 7); T.eq(e.nearAlt, nil)
+		-- a pick wins whatever the share; the setting off (no level): no hint either
+		e = P.Resolve({ mace, rod }, "2:0", 20)
+		T.eq(e.plan.c.id, 2); T.eq(e.isPick, true)
+		e = P.Resolve({ mace, rod }, nil, nil)
+		T.eq(e.nearAlt, nil)
 	end,
 	why = function()
 		local ns = load({})

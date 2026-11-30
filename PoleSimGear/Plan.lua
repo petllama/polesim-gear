@@ -50,6 +50,10 @@ end
 
 Plan.NEAR_LEVELS = 2 -- "within 2 levels": quest level and wear level <= the player's level + 2
 Plan.NEAR_TIE = 0.05 -- near quests whose gains differ less than this: the fewest steps ahead wins
+-- A near quest replaces the best overall only when it is at least half as good (gain >= NEAR_SHARE x the
+-- best row's gain; user rule): a +5.9 quest weapon never hides a +124.7 BiS. Under that it stays a hint
+-- (Resolve's nearAlt: the row tooltip names it).
+Plan.NEAR_SHARE = 0.5
 
 -- A row's quest source that makes it a "near quest" at this level: available (ok: not done, class,
 -- faction), on the player's Polestar route (s.route: an upcoming turn-in), quest level (else the
@@ -84,14 +88,25 @@ function Plan.NearQuest(rows, level)
 	return top
 end
 
+-- Whether a near-quest row is good enough to replace the best row: at least NEAR_SHARE of its gain
+-- (equal counts; the best itself always is).
+function Plan.NearEnough(near, best)
+	if not (near and best) or near == best then return near ~= nil end
+	return near.gain >= Plan.NEAR_SHARE * best.gain - 1e-9
+end
+
 -- rows: the slot's upgrade rows as shown (Browser.SlotRows: filters + look ahead), best first;
 -- pick: Plan.Get's "id:bonus" | nil; level (optional): the player's level, to prefer an upgrade from an
--- upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion; nil = the best overall.
+-- upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion when it is at least half as
+-- good as the best (Plan.NearEnough); nil = the best overall.
 -- -> { suggestion = row|nil, best = rows[1], near (the suggestion is a near quest), plan = row|nil,
--- isPick, betterBy = best gain - pick gain (when > 0), missing = { id, bonus } (a pick not in rows) }
+-- isPick, betterBy = best gain - pick gain (when > 0), missing = { id, bonus } (a pick not in rows),
+-- nearAlt = the near-quest row that was under half of the best (a hint only) }
 function Plan.Resolve(rows, pick, level)
 	local near = level and Plan.NearQuest(rows, level)
-	local e = { suggestion = near or rows[1], best = rows[1], near = near and true or nil, isPick = pick ~= nil }
+	local alt
+	if near and not Plan.NearEnough(near, rows[1]) then near, alt = nil, near end
+	local e = { suggestion = near or rows[1], best = rows[1], near = near and true or nil, isPick = pick ~= nil, nearAlt = alt }
 	if not pick then
 		e.plan = e.suggestion
 		return e
@@ -118,6 +133,14 @@ function Plan.Why(model, key, pick, ahead, filters)
 		end
 	end
 	local r = find(model.now[key]) or find((model.coming or {})[key]) or find((model.under2h or {})[key])
+	if not r and (key == "mainhand" or key == "offhand") then
+		-- weapon swap: the pick is the owned weapon in the bags the weapons are compared with
+		local ctx = ns.Context and ns.Context.Get()
+		for _, slot in ipairs({ 16, 17 }) do
+			local e = ctx and ctx.worn and ctx.worn[slot]
+			if e and e.bag and ns.Browser.KeyOf(e.inst) == pick then return "in your bags: your best weapon, the base of the comparisons" end
+		end
+	end
 	if not r then return "not available now (quest done, retired, or no longer an upgrade)" end
 	if r.at and r.at > model.level + (ahead or 0) then
 		return string.format("needs level %d (look ahead +%d)", r.at, r.at - model.level)
@@ -158,7 +181,10 @@ function Plan.ClearWorn(worn)
 end
 
 -- Equipping a picked item (any score change: Context fires SCORES_CHANGED after STATE) clears its pick.
+-- Worn means really worn (ctx.equipped): a picked weapon that is only the owned base in the bags (weapon
+-- swap) stays picked until it is put on.
 ns.On("SCORES_CHANGED", function()
 	local ctx = ns.Context and ns.Context.Get()
-	if ctx and ctx.worn then Plan.ClearWorn(ctx.worn) end
+	local worn = ctx and (ctx.equipped or ctx.worn)
+	if worn then Plan.ClearWorn(worn) end
 end)

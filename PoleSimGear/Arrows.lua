@@ -32,6 +32,22 @@ function Arrows.Verdict(link)
 	return up, gain, hit[2], wait and true or false
 end
 
+-- The equip prompt's verdict: as Verdict, except for the owned weapon the weapons are compared with
+-- (weapon swap: a weapon in the bags better than the one worn is the base, so not an upgrade over itself
+-- and it gets no arrow): asked whether to wear it, it is compared with the best set WITHOUT it
+-- (Context.BaseWithout), so a new better weapon still asks.
+function Arrows.EquipVerdict(link)
+	local up, gain, cmp, wait = Arrows.Verdict(link)
+	if up or not (cmp and cmp.owned) then return up, gain, cmp, wait end
+	local ctx = ns.Context.Get()
+	local hit = ctx and ns.Tooltip.Lookup(link, ctx)
+	local base = hit and ns.Context.BaseWithout and ns.Context.BaseWithout(link)
+	if not base then return up, gain, cmp, wait end
+	local c = ns.Equip.Compare(hit[1], ctx.w, ctx.cls, base, ctx.canDw, ctx.rules)
+	local up2, gain2 = Arrows.IsUpgrade(hit[1], ctx, c)
+	return up2, gain2, c, wait
+end
+
 -- By item id (auction house browse rows: no link). Random-suffix items get no arrow there: the row
 -- stands for every suffix; each auction's own row in the item list has its link.
 function Arrows.VerdictByID(id)

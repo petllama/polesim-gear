@@ -7,6 +7,9 @@ ns.Context = Context
 local SLOTS = { 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 }
 -- The spec (key, source) is kept apart: only talents, entering the world or the player's choice change it.
 local current, worn, spec, pendingItems = nil, {}, nil, {}
+-- Weapon swap (Options ownedBase): the weapons in the bags (Live instances; nil = not read since the last
+-- STATE) and the comparison base per band (Equip.OwnedBase over the worn items)
+local owned, bases = nil, {}
 local none = false -- Get found no weights or no band: kept like current (until STATE)
 local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, PLAYER_TALENT_UPDATE = true,
 	PLAYER_ENTERING_WORLD = true, SPEC = true }
@@ -20,6 +23,7 @@ ns.On("STATE", function(event, arg)
 	if event == "PLAYER_ENTERING_WORLD" then ns.level, retries = nil, 0 end
 	if SPEC_EVENTS[event] then spec = nil end
 	current, worn, pendingItems, none = nil, {}, {}, false
+	owned, bases = nil, {}
 	ns.Score.ClearCache()
 	ns.Fire("SCORES_CHANGED")
 end)
@@ -99,6 +103,108 @@ function Context.WornAt(cls, band)
 	return out
 end
 
+-- The weapons in the bags (bank not read: only open at a banker): Live instances with their link, of
+-- the equip locations a weapon set uses (Equip.OwnedBase). An item the client has not loaded yet is
+-- read again when it has (GET_ITEM_INFO_RECEIVED -> STATE, as for worn items).
+local WEAPON_INV = { [13] = true, [14] = true, [17] = true, [21] = true, [22] = true, [23] = true }
+function Context.ReadOwned()
+	local out = {}
+	local C = C_Container
+	if not (C and C.GetContainerNumSlots and C.GetContainerItemInfo) then return out end
+	local last = NUM_BAG_SLOTS or (Constants and Constants.InventoryConstants and Constants.InventoryConstants.NumBagSlots) or 4
+	local instant = C_Item and C_Item.GetItemInfoInstant
+	for bag = 0, last do
+		for slot = 1, C.GetContainerNumSlots(bag) or 0 do
+			local info = C.GetContainerItemInfo(bag, slot)
+			local link = type(info) == "table" and info.hyperlink
+			if type(link) == "string" then
+				local maybe = true
+				if instant then -- cheap: works uncached, no stats read for non-weapons
+					local ok, _, _, _, loc = pcall(instant, link)
+					maybe = not ok or type(loc) ~= "string" or WEAPON_INV[ns.Live.EQUIP_LOC[loc] or 0] == true
+				end
+				if maybe then
+					local inst, pending = ns.Live.Instance(link)
+					if inst and WEAPON_INV[inst.inv] then
+						out[#out + 1] = inst
+					elseif pending then
+						local id = tonumber(link:match("item:(%d+)"))
+						if id then pendingItems[id] = true end
+					end
+				end
+			end
+		end
+	end
+	return out
+end
+function Context.Owned()
+	if not owned then owned = Context.ReadOwned() end
+	return owned
+end
+
+-- Equip.OwnedBase's options for a band at the character's level (items usable NOW, whatever band).
+local function ownedOpts(cls, band, canDw, rules, level)
+	local B = ns.Browser
+	return { w = band.w, cls = cls, level = level, rules = rules,
+		mhInvs = B.Invs({ key = "mainhand" }, band.style, canDw), ohInvs = B.Invs({ key = "offhand" }, band.style, canDw) }
+end
+-- The items every comparison is made against at this band: the worn items, with the weapons replaced
+-- by the best weapon set owned (bags included) while the option ownedBase is on (default). The gear
+-- score and the plan's "worn" (progress, a pick cleared once worn) keep the worn items (ctx.equipped).
+function Context.BaseAt(cls, band, canDw, rules)
+	local equipped = Context.WornAt(cls, band)
+	if not (ns.Options and ns.Options.Get("ownedBase")) or not ns.Browser then return equipped end
+	local hit = bases[band]
+	if hit then return hit end
+	local b = ns.Equip.OwnedBase(equipped, Context.Owned(), ownedOpts(cls, band, canDw, rules, Context.Level()))
+	bases[band] = b
+	return b
+end
+-- What a base's weapons are, as one string ("" = nothing in the weapon slots): a change rebuilds.
+function Context.BaseKey(base)
+	local parts = {}
+	for _, slot in ipairs({ 16, 17 }) do
+		local e = base and base[slot]
+		parts[#parts + 1] = e and (e.inst.id .. ":" .. (e.inst.bonus or 0) .. (e.bag and "b" or "w")) or "-"
+	end
+	return table.concat(parts, "/")
+end
+-- The base without one item of the bags (link): what the item itself is compared with when it is the
+-- owned base (the equip prompt asks to wear a new weapon even though it became the base). -> worn table | nil
+function Context.BaseWithout(link)
+	local ctx = Context.Get()
+	if not ctx then return nil end
+	if not (ns.Options and ns.Options.Get("ownedBase")) then return ctx.worn end
+	local list, skipped = {}, false
+	for _, inst in ipairs(Context.Owned()) do
+		if not skipped and inst.link == link then skipped = true else list[#list + 1] = inst end
+	end
+	return ns.Equip.OwnedBase(ctx.equipped, list, ownedOpts(ctx.cls, ctx.band, ctx.canDw, ctx.rules, ctx.level))
+end
+
+-- Bags change: once they settle (OWNED_DELAY s after the last BAG_UPDATE_DELAYED, one check per burst),
+-- read the weapons again; only a change of the owned base's weapons rescores (STATE), not every loot.
+Context.OWNED_DELAY = 1
+local ownedQueued = false
+function Context.CheckOwned()
+	ownedQueued = false
+	if not current then owned, bases = nil, {} return end -- read fresh by the next Get
+	local fresh = Context.ReadOwned()
+	local b = ns.Equip.OwnedBase(current.equipped, fresh,
+		ownedOpts(current.cls, current.band, current.canDw, current.rules, current.level))
+	owned = fresh
+	if Context.BaseKey(b) ~= current.baseKey then ns.Fire("STATE", "OWNED_WEAPONS") end
+end
+ns.RegisterEvent("BAG_UPDATE_DELAYED", function()
+	if ownedQueued or not (ns.Options and ns.Options.Get("ownedBase")) then return end
+	if not (C_Timer and C_Timer.After) then return end
+	ownedQueued = true
+	C_Timer.After(Context.OWNED_DELAY, Context.CheckOwned)
+end)
+ns.On("OPTIONS", function(key)
+	if key == "ownedBase" then ns.Fire("STATE", "OWNED_BASE") end
+end)
+
 function Context.RetrySpec(cls)
 	if retryQueued or retries >= RETRY_MAX or not (C_Timer and C_Timer.After) then return end
 	retryQueued = true
@@ -124,7 +230,9 @@ function Context.RaceBit(raceID, raceFile, faction)
 	return nil
 end
 
--- -> { cls, spec, specSource, level, band, lo, ref, w, worn, faction, classBit, raceBit } | nil (no weights)
+-- -> { cls, spec, specSource, level, band, lo, ref, w, worn, equipped, baseKey, faction, classBit, raceBit } | nil
+-- (no weights). worn = what every comparison is made against (Context.BaseAt: the weapons may be the best
+-- owned set from the bags, entries with bag = true); equipped = the items really worn.
 function Context.Get()
 	if current then return current end
 	if none then return nil end
@@ -156,7 +264,9 @@ function Context.Get()
 		classBit = ns.DATA.proficiency[cls].bit, raceBit = Context.RaceBit(raceID, raceFile, factionName),
 		canDw = Context.CanDw(cls, level, band), rules = sd.rules,
 	}
-	current.worn = Context.WornAt(cls, band)
+	current.equipped = Context.WornAt(cls, band)
+	current.worn = Context.BaseAt(cls, band, current.canDw, sd.rules)
+	current.baseKey = Context.BaseKey(current.worn)
 	return current
 end
 
@@ -166,6 +276,8 @@ function Context.At(level)
 	if not ctx then return nil end
 	local band, lo = ns.Bands.For(ctx.cls, ctx.spec, level)
 	if not band then return nil end
-	return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w, worn = Context.WornAt(ctx.cls, band),
-		canDw = Context.CanDw(ctx.cls, level, band), rules = ctx.rules }
+	local canDw = Context.CanDw(ctx.cls, level, band)
+	return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w,
+		worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules), equipped = Context.WornAt(ctx.cls, band),
+		canDw = canDw, rules = ctx.rules }
 end

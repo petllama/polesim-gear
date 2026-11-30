@@ -15,21 +15,27 @@ local function minimapShown()
 	return not (type(db.minimap) == "table" and db.minimap.hide)
 end
 
--- { label, get, set(on) }
+Tab.PREFER_QUEST = "Prefer upcoming guide quests (within 2 levels, when at least half as good)"
+-- { label, get, set(on), tip (optional hover text) }
 Tab.SWITCHES = {
 	{ "Minimap button", minimapShown, function(on) if ns.Minimap then ns.Minimap.SetHidden(not on) end end },
 	{ "Score line in item tooltips", function() return ns.Options.Get("tooltip") end, function(on) ns.Options.Set("tooltip", on) end },
 	{ "Upgrade arrows on bags, merchants, mail and the auction house", function() return ns.Options.Get("arrows") end,
 		function(on) ns.Options.Set("arrows", on) end },
 	{ "Mark the best quest reward", function() return ns.Options.Get("rewardMark") end, function(on) ns.Options.Set("rewardMark", on) end },
-	{ "Prefer upgrades from upcoming guide quests (within 2 levels)", function() return ns.Options.Get("preferQuest") end,
-		function(on) ns.Options.Set("preferQuest", on) end },
+	{ Tab.PREFER_QUEST, function() return ns.Options.Get("preferQuest") end,
+		function(on) ns.Options.Set("preferQuest", on) end,
+		"A slot's suggestion is an upgrade from a quest coming up on your Polestar guide (quest and item within 2 levels of yours) instead of the best overall, when it gains at least half as much as the best." },
+	-- weapon swap (Context.BaseAt, Options ownedBase, on by default)
+	{ ns.Window.OWNED_SWITCH, function() return ns.Options.Get("ownedBase") end, function(on) ns.Options.Set("ownedBase", on) end,
+		"For players who swap weapons (a healing staff out of form, a mace in forms): weapon upgrades, arrows and tooltips are compared with the best weapon set you own, worn or in your bags (not the bank), instead of only the one you wear. Gear score and progress still count what you wear." },
 	{ "Ask to equip upgrades I pick up", function() return ns.Options.Get("askEquip") end, function(on) ns.Options.Set("askEquip", on) end },
 	-- Update.lua: off = leave the channel, send nothing
 	{ "Update notices (joins a hidden PoleSimGear channel)", function() return ns.Options.Get("shareVersion") end,
 		function(on) ns.Options.Set("shareVersion", on) end },
 }
-local ROW = 24
+local ROW = 22 -- (22 since the weapon swap switch: the left column still fits the default window height)
+Tab.SWITCH_W = 520 -- the left column's switches: box + label (the right column starts at 590)
 
 -- the minimum gain choices: { { value, text } }
 function Tab.MinGainList()
@@ -46,9 +52,10 @@ function Tab.Create(parent)
 			sw[3](on)
 			ns.Window.Refresh()
 		end)
-		b:SetSize(420, 20)
+		b:SetSize(Tab.SWITCH_W, 20)
 		b:SetPoint("TOPLEFT", 16, -12 - (i - 1) * ROW)
 		b.get = sw[2]
+		b.tip = sw[4]
 		p.checks[i] = b
 	end
 	local y = -12 - #Tab.SWITCHES * ROW - 4

@@ -254,6 +254,15 @@ function Style.Check(parent, label, onToggle)
 		self.tick:SetShown(self.on)
 	end
 	b:SetScript("OnClick", function(self) onToggle(not self.on) end)
+	-- b.tip (optional): what the switch does, on hover
+	b:SetScript("OnEnter", function(self)
+		if not self.tip then return end
+		GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+		GameTooltip:AddLine(self.label:GetText() or "", 1, 1, 1, true)
+		GameTooltip:AddLine(self.tip, 0.8, 0.8, 0.8, true)
+		GameTooltip:Show()
+	end)
+	b:SetScript("OnLeave", function() GameTooltip_Hide() end)
 	b:Set(false)
 	return b
 end

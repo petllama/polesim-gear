@@ -124,7 +124,7 @@ local function consider(e, force)
 	if not Prompt.Active() then return end
 	if (asked[e.key] and not force) or never(e.link) then return end
 	for _, q in ipairs(queue) do if q.key == e.key then return end end
-	local up, gain, cmp, wait = ns.Arrows.Verdict(e.link)
+	local up, gain, cmp, wait = ns.Arrows.EquipVerdict(e.link)
 	if not up then
 		if wait and e.id then
 			waiting[e.id] = waiting[e.id] or {}
@@ -239,7 +239,7 @@ local function recheck()
 	if #queue == 0 then return end
 	local keep = {}
 	for _, q in ipairs(queue) do
-		local up, gain, cmp = ns.Arrows.Verdict(q.link)
+		local up, gain, cmp = ns.Arrows.EquipVerdict(q.link)
 		if up or q == equipping then
 			if up then
 				q.gain, q.slot = gain, cmp and cmp.slot or q.slot

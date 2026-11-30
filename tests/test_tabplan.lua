@@ -148,7 +148,8 @@ return {
 			local rows = ns.Browser.SlotRows(ns.Window.state.model, def.key, 0, ns.Options.View().filters)
 			for i = 2, #rows do
 				local s = rows[i].c.sources[1]
-				if s.kind == "quest" and rows[1].gain - rows[i].gain > 0.1 and not rows[1].c.kinds.quest then key, list, q = def.key, rows, rows[i] break end
+				if s.kind == "quest" and rows[1].gain - rows[i].gain > 0.1 and rows[i].gain >= 0.5 * rows[1].gain
+					and not rows[1].c.kinds.quest then key, list, q = def.key, rows, rows[i] break end
 			end
 			if key then break end
 		end
@@ -185,6 +186,17 @@ return {
 			if r.d and r.d.c then labels[r.d.c.id] = U.ownText(r.action) end
 		end
 		T.eq(labels[q.c.id], "Suggested"); T.eq(labels[list[1].c.id], "Set as plan")
+		-- under half of the BiS's gain (Plan.NEAR_SHARE): BiS is the plan, the quest a tooltip hint
+		local gain = q.gain
+		q.gain = 0.3 * list[1].gain
+		ns.Window.SetTab("plan")
+		x = row()
+		T.eq(x.e.entry.plan, list[1]); T.eq(x.e.entry.near, nil); T.eq(x.e.entry.nearAlt, q)
+		T.ok(not x.plan.sub.text:find("near quest", 1, true), x.plan.sub.text)
+		x.scripts.OnEnter(x)
+		tip = table.concat(U.tip.lines, "\n")
+		T.ok(tip:find("Upcoming guide quest: " .. q.c.inst.name, 1, true), tip)
+		q.gain = gain
 		-- the setting off: BiS as before
 		ns.Options.Set("preferQuest", false)
 		ns.Window.SetTab("plan")

@@ -83,8 +83,9 @@ Wishlist). At the bottom: your equipped gear, with a dot on each slot that has a
 upgrade, gold: your pick; hover a slot for the item and its gain), and the stat weights in use.
 
 - **Gear Plan:** one row per slot: your pick, else the suggestion: the best upgrade from an upcoming
-  quest of your Polestar guide within 2 levels ("near quest", with the best overall's "BiS +N"; Settings
-  can turn this off), else the best upgrade, with its gain and source. Click a
+  quest of your Polestar guide within 2 levels when it gains at least half as much as the best overall
+  ("near quest", with the best overall's "BiS +N"; a smaller one is only named in the row's tooltip;
+  Settings can turn this off), else the best upgrade, with its gain and source. Click a
   row for that slot's upgrades; right-click: back to the suggestion, wishlist, open the quest in Polestar;
   Shift-click a quest-sourced row: the quest in Polestar's Lookup. BoP crafts of a profession you can't
   take up any more (you have two others) are not suggested. Hover: the game's item tooltip (with
@@ -101,9 +102,22 @@ upgrade, gold: your pick; hover a slot for the item and its gain), and the stat 
   Polestar's data, AH from Auctionator, TSM, the addon's own scans, or "from materials" for a bolt or bar
   priced from what it is made of) and how many you have. Auction prices need Auctionator or TSM.
 - **Weights:** your band's weights (step through the other bands) and the spec switch.
-- **Settings:** minimap button, tooltip score line, upgrade arrows, the quest reward mark, preferring upcoming guide quests, the look
-  ahead a new character starts with, the equip prompt (on/off, minimum gain, the never list),
+- **Settings:** minimap button, tooltip score line, upgrade arrows, the quest reward mark, preferring upcoming guide quests,
+  comparing weapons with the best weapon you own (see below), the look ahead a new character starts with, the equip prompt (on/off, minimum gain, the never list),
   Polestar's gear-score question, and the spec (Automatic, or one of your class's specs with weights).
+
+## Weapon swapping
+
+For players who carry more than one weapon set (a Feral druid fighting with a mace in forms and healing
+with a staff out of form): with Settings > "Compare weapons with the best weapon I own (bags included)"
+(on by default) the main hand, off hand and two-hander upgrades are compared with the best weapon set you
+own, worn or in your bags (not the bank), scored for your spec and level by the same rules as worn items.
+So wearing the healing staff no longer turns every mace into an upgrade "over the staff": the Gear Plan's
+Current item shows the owned weapon marked "in bags" (hover says why), and Slot Upgrades, Sources, the
+item tooltips ("compared with ... (in bags)"), the bag arrows and the auction house scan all use it. The
+owned weapon itself gets no arrow; if it is new in your bags, the equip prompt still asks to wear it
+(compared with what you had before it). The gear score in the header and the progress count what you
+really wear. Untick the switch to compare with your worn weapons only.
 
 ## Equip prompt
 
