@@ -1,7 +1,8 @@
 -- PoleSim's Feral bear tank ("bear", website 'Feral Druid (tank)'): a hand-picked druid spec (Spec.EXTRA).
 -- It has the same Feral tree as the cat build, so the talents always name "feral"; only Settings > Spec
 -- or /psg spec selects it, and the choice sticks. Lit up by its data (like every melee spec, once its
--- bands carry weaponModel); the shipped data has no bear yet, so these tests add a fixture copy.
+-- bands carry weaponModel); shipped since 0.7.24. The tests remove the shipped bear to check the
+-- no-weights path and add a fixture copy (Feral's bands, Stamina doubled) to tell the two specs apart.
 local T = require("t")
 local F = require("winfix")
 local FILES = { "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua", "Score.lua", "Bands.lua",
@@ -39,7 +40,11 @@ return {
 		local S = ns.Spec
 		T.eq(table.concat(S.ORDER.druid, ","), "balance,feral,restoration", "the columns are unchanged")
 		T.eq(table.concat(S.EXTRA.druid, ","), "bear")
-		T.eq(ns.DATA.specs.druid.bear, nil, "no bear in the shipped data yet")
+		local shipped = ns.DATA.specs.druid.bear
+		T.ok(shipped and shipped.weaponModel and shipped.uncertain, "the bear ships with weapon-model bands, marked uncertain")
+		T.eq(shipped.ref, "str")
+		T.eq(table.concat(S.Keys("druid"), ","), "balance,feral,restoration,bear", "shipped: offered after the columns")
+		ns.DATA.specs.druid.bear = nil -- an older data file without it
 		T.eq(table.concat(S.Keys("druid"), ","), "balance,feral,restoration", "no weights: not offered")
 		T.ok(not S.Supported("druid", "bear"))
 		withBear(ns)
@@ -76,6 +81,7 @@ return {
 		ns.Context = { ClassKey = function() return "druid" end, SpecUnsupported = function() return nil end }
 		local said
 		ns.Print = function(...) said = table.concat({ ... }, " ") end
+		ns.DATA.specs.druid.bear = nil -- an older data file without it
 		SlashCmdList.POLESIMGEAR("spec bear")
 		T.eq(ns.char.spec, "auto", "no bear weights: not chosen")
 		withBear(ns)

@@ -48,7 +48,7 @@ return {
 		rows = U.rows(p.list, 400)
 		local neg, pos = 0, 0
 		for _, r in ipairs(rows) do
-			if r.d and r.d.c then if r.d.gain > 0 then pos = pos + 1 else neg = neg + 1 end end
+			if r.d and r.d.c then if r.d.gain > 1e-6 then pos = pos + 1 else neg = neg + 1 end end -- the addon's upgrade threshold (Browser, CountText): a pair can tie the staff to 1e-14
 		end
 		T.ok(neg > 0 and pos > 0, "losing pairs listed under All gear: " .. neg .. " / " .. pos)
 		T.ok(p.count.text:match("^" .. pos .. " upgrade"), p.count.text .. " / " .. pos)

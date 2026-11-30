@@ -18,9 +18,9 @@ end
 -- The website's armory.score for these items (forever/web/armory.py, band files of the 2026-11 run):
 -- python3 -c 'A.score(A.instance(d, id), A.bands_for(spec, level)[0]["weights"], cls, role)'
 local WEBSITE = {
-	{ "warlock/affliction", 20, 11288, "ranged", 65.2 },      -- Greater Magic Wand
-	{ "warlock/destruction", 20, 6540, "gear", 0.126 },       -- Willow Pants (armor only)
-	{ "shaman/elemental", 40, 4007, "gear", 5.376 },          -- Overlinked Chain Armor (mail at 40)
+	{ "warlock/affliction", 20, 11288, "ranged", 59.95 },     -- Greater Magic Wand
+	{ "warlock/destruction", 20, 6540, "gear", 0.084 },       -- Willow Pants (armor only)
+	{ "shaman/elemental", 40, 4007, "gear", 7.168 },          -- Overlinked Chain Armor (mail at 40)
 	{ "paladin/holy", 40, 7922, "gear", 49.45 },              -- Steel Plate Helm (plate at 40)
 	{ "paladin/holy", 40, 4068, "oh", 68.265 },               -- Chief Brigadier Shield
 	{ "druid/balance", 60, 23197, "ranged", 0 },              -- Idol of the Moon: no stats (its effect isn't scored)
