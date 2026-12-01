@@ -168,7 +168,7 @@ return {
 		ns.Print = function(m) said = m end
 		_G.Polestar.Nav.API.Navigate = function() return false end
 		rows[1].way:Click()
-		T.eq(said, "Polestar could not set the waypoint")
+		T.eq(said, "Could not set the waypoint")
 		fx.done()
 	end,
 }

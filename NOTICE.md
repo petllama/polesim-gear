@@ -1,7 +1,7 @@
 # PoleSim Gear: credits and licences
 
-PoleSim Gear is free software under the GNU General Public License v3.0 only (LICENSE), like
-Polestar, which it requires and reads at runtime.
+PoleSim Gear is free software under the GNU General Public License v3.0 only (LICENSE). Polestar
+is optional: when installed, PoleSim Gear integrates with its Codex, guide route, Lookup and Nav API.
 
 - **Weights and scoring:** PoleSim (https://github.com/petllama/wowsims-forever, MIT), a leveling
   simulator built on wowsims (https://github.com/wowsims/forever, MIT). `PoleSimGear/Data/Weights.lua`
@@ -20,8 +20,13 @@ Polestar, which it requires and reads at runtime.
   (Polestar's Codex vendors, Auctionator, TradeSkillMaster); none are shipped.
 - **Combat rating conversion** (hit 10, crit 14 ... rating per 1%): the client's CombatRatings table
   as wowsims/forever (MIT) extracted it.
-- **Where items come from:** read in game from Polestar's Codex and active guide (Polestar, GPL-3.0;
-  its data credits are in Polestar_Codex/LICENSE-DATA.txt). Nothing of it is copied into this addon.
+- **Where items come from** (`PoleSimGear/Data/Sources.lua`, GPL-3.0): when Polestar is installed,
+  read live from Polestar's Codex and active guide (Polestar, GPL-3.0). Standalone, read from
+  `Data/Sources.lua`, derived from Polestar's open database **forever-db** (GPL-3.0; credits:
+  EG Link output CC BY 4.0, CMaNGOS classic-db GPL-3.0, VMaNGOS via pfQuest / Factoruide GPL-2.0+,
+  ForeverTDB GPL-2.0, pfQuest MIT, Forever client tables) and open-only `Polestar_Codex` sources
+  (QuestieDB-only, web-only and RareScanner-only sources are excluded). Optional `LibForeverData`
+  enrichment is read at runtime if installed.
 - **LibDeflate** 1.0.2 (`PoleSimGear/Libs/LibDeflate/`, unmodified, from
   https://github.com/SafeteeWoW/LibDeflate): (C) 2018-2020 Haoqian He, zlib License (its text is in
   `Libs/LibDeflate/LICENSE.txt`). It compresses the recorder's export.

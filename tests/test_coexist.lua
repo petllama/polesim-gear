@@ -198,4 +198,13 @@ return {
 		T.eq(shown[#shown], KEY, "asked again now")
 		done()
 	end,
+	standalone_slash = function()
+		local ns = T.addon(FILES)
+		_G.Polestar = nil
+		local said
+		ns.Print = function(m) said = m end
+		T.eq(ns.Coexist.PolestarInstalled(), false)
+		SlashCmdList.POLESIMGEAR("polestar")
+		T.eq(said, "Polestar is not installed.")
+	end,
 }

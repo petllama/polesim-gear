@@ -1,10 +1,11 @@
--- "Waypoint" on a source: Polestar's documented Nav API (Polestar.Nav.API, version 1: Navigate(owner,
--- uiMapID, x, y, title), x and y 0-1). Without it, or another version (its calls may differ), no button.
+-- "Waypoint" on a source: Polestar's documented Nav API first (Polestar.Nav.API, version 1:
+-- Navigate(owner, uiMapID, x, y, title), x and y 0-1), falling back to TomTom (when installed),
+-- then Blizzard's native user map pin (C_Map.SetUserWaypoint + C_SuperTrack).
 local ADDON, ns = ...
 local Waypoint = {}
 ns.Waypoint = Waypoint
 
-local function api()
+local function polestarNav()
 	local P = _G.Polestar
 	local N = type(P) == "table" and P.Nav
 	local A = type(N) == "table" and N.API
@@ -12,9 +13,39 @@ local function api()
 	return nil
 end
 
-function Waypoint.Available() return api() ~= nil end
+local function tomtom()
+	local T = _G.TomTom
+	if type(T) == "table" and type(T.AddWaypoint) == "function" then return T end
+	return nil
+end
 
--- Codex reads are Polestar internals: guarded (an error or a non-table is no answer).
+local function blizzardMap()
+	local M = _G.C_Map
+	local U = _G.UiMapPoint
+	if type(M) == "table" and type(M.SetUserWaypoint) == "function"
+		and type(U) == "table" and type(U.CreateFromCoordinates) == "function" then
+		return M, U
+	end
+	return nil
+end
+
+function Waypoint.Provider()
+	if polestarNav() then return "polestar" end
+	if tomtom() then return "tomtom" end
+	if blizzardMap() then return "blizzard" end
+	return nil
+end
+
+function Waypoint.Available() return Waypoint.Provider() ~= nil end
+
+local TIPS = {
+	polestar = "Polestar's arrow to this place",
+	tomtom = "TomTom waypoint to this place",
+	blizzard = "Map pin to this place",
+}
+function Waypoint.Tip() return TIPS[Waypoint.Provider()] end
+
+-- Codex reads are guarded (an error or a non-table is no answer).
 local function call(codex, name, arg)
 	local fn = codex[name]
 	if type(fn) ~= "function" or arg == nil then return nil end
@@ -22,7 +53,7 @@ local function call(codex, name, arg)
 	return ok and type(v) == "table" and v or nil
 end
 
--- Codex places are percent (0-100); the Nav API takes 0-1.
+-- Codex places are percent (0-100); Nav API, TomTom and UiMapPoint all take 0-1.
 local function spot(p, title)
 	if not (p and p.map and p.x and p.y) then return nil end
 	return { map = p.map, x = p.x / 100, y = p.y / 100, title = title }
@@ -46,16 +77,43 @@ function Waypoint.SpotOf(src, codex)
 end
 
 function Waypoint.Go(s)
-	local A = api()
-	if not (A and s) then return false end
-	local ok, res = pcall(A.Navigate, ADDON, s.map, s.x, s.y, s.title)
-	return ok and res == true
+	if not s then return false end
+	local A = polestarNav()
+	if A then
+		local ok, res = pcall(A.Navigate, ADDON, s.map, s.x, s.y, s.title)
+		return ok and res == true
+	end
+	local T = tomtom()
+	if T then
+		local ok, uid = pcall(T.AddWaypoint, T, s.map, s.x, s.y, {
+			title = s.title or ADDON, persistent = false, minimap = true, world = true,
+		})
+		return ok and uid ~= nil and uid ~= false
+	end
+	local M, U = blizzardMap()
+	if M then
+		if type(M.CanSetUserWaypointOnMap) == "function" then
+			local okCan, can = pcall(M.CanSetUserWaypointOnMap, s.map)
+			if not (okCan and can) then return false end
+		end
+		local okPt, pt = pcall(U.CreateFromCoordinates, s.map, s.x, s.y)
+		if not (okPt and pt) then return false end
+		local okSet = pcall(M.SetUserWaypoint, pt)
+		if not okSet then return false end
+		local ST = _G.C_SuperTrack
+		if type(ST) == "table" and type(ST.SetSuperTrackedUserWaypoint) == "function" then
+			pcall(ST.SetSuperTrackedUserWaypoint, true)
+		end
+		ns.Print(string.format("Map pin set: %s (%.1f, %.1f)", s.title or "Waypoint", s.x * 100, s.y * 100))
+		return true
+	end
+	return false
 end
 
 -- Quest details in Polestar's Lookup (the Codex pages: sources, chain, "Guide me"). Shift-click on a
 -- quest-sourced row (window rows never link to chat, so Shift is free) or the right-click menu.
 -- Polestar.Lookup.Show(query, kind, id) is not in its documented API: read at call time, guarded; a
--- Polestar without it gets one chat line. With Lookup turned off Polestar prints its own message.
+-- Polestar without it gets one chat line. Without Polestar installed, hints and menus stay hidden.
 local Lookup = {}
 ns.Lookup = Lookup
 Lookup.HINT = "Shift-click: quest details in Polestar"
@@ -67,6 +125,7 @@ local function show()
 	local fn = type(L) == "table" and L.Show
 	return type(fn) == "function" and fn or nil
 end
+function Lookup.PolestarInstalled() return type(_G.Polestar) == "table" end
 function Lookup.Available() return show() ~= nil end
 
 -- the modifier that opens the quest (Shift)
@@ -100,16 +159,17 @@ function Lookup.OpenQuest(questId)
 	return false
 end
 
--- A row click: with the modifier and a quest -> opened (true: the click is used); else false
+-- A row click: with Polestar installed, the modifier and a quest -> opened (true: the click is used); else false
 function Lookup.Click(questId, button)
+	if not Lookup.PolestarInstalled() then return false end
 	if not questId or (button and button ~= "LeftButton") or not Lookup.Modifier() then return false end
 	Lookup.OpenQuest(questId)
 	return true
 end
 
--- the right-click menu entry for a quest source | nil
+-- the right-click menu entry for a quest source | nil (hidden when Polestar is not installed)
 function Lookup.MenuItem(src)
-	if not (src and src.questId) then return nil end
+	if not (Lookup.PolestarInstalled() and src and src.questId) then return nil end
 	return { text = "Open quest in Polestar: " .. (src.title or ("quest " .. src.questId)),
 		onClick = function() Lookup.OpenQuest(src.questId) end }
 end

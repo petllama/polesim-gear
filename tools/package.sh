@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Zip PoleSimGear for GitHub and CurseForge: PoleSimGear-<version>.zip with only the PoleSimGear folder at
-# the zip's root; README.md (Polestar is required), LICENSE and NOTICE.md are copied into that folder. Only tracked files, as committed (git archive of HEAD): the
+# the zip's root; README.md, LICENSE and NOTICE.md are copied into that folder. Only tracked files, as committed (git archive of HEAD): the
 # working tree must be clean. The version is the TOC's. The zip is written outside the repository
 # (PSG_DIST, default ~/.hermes/cache/scratch/polesim-gear-dist). Nothing is published.
 set -euo pipefail

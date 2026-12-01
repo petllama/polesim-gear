@@ -115,7 +115,7 @@ function Tab.QuestTooltip(owner, q)
 	for _, t in ipairs(questTags(q)) do GameTooltip:AddLine(t, 1, 1, 1, true) end
 	if q.route then GameTooltip:AddLine(ns.Route.Line(q.route), 0.3, 0.8, 1, true) end
 	GameTooltip:AddLine("Its rewards that are upgrades are listed below.", 0.6, 0.6, 0.6, true)
-	if q.questId then GameTooltip:AddLine(ns.Lookup.HINT, 0.6, 0.6, 0.6, true) end
+	if q.questId and ns.Lookup.PolestarInstalled() then GameTooltip:AddLine(ns.Lookup.HINT, 0.6, 0.6, 0.6, true) end
 	GameTooltip:Show()
 end
 
@@ -154,9 +154,9 @@ local function makeDetail(row)
 	row.delta:SetJustifyH("RIGHT")
 	row.action = S.Button(row, "", 70, 18, function() ns.Window.PlanAction(row.d) end, S.ACTION)
 	row.way = S.Button(row, "Waypoint", 64, 18, function(self)
-		if not ns.Waypoint.Go(self.spot) then ns.Print("Polestar could not set the waypoint") end
+		if not ns.Waypoint.Go(self.spot) then ns.Print("Could not set the waypoint") end
 	end, S.ACTION)
-	row.way.tip = "Polestar's arrow to this place"
+	row.way.tip = ns.Waypoint.Tip() or "Set a waypoint to this place"
 	row:SetScript("OnEnter", function(self)
 		S.Hover(self, true)
 		if self.d and self.d.c then
@@ -194,6 +194,7 @@ local function initDetail(row, d)
 	row.title:SetShown(not item)
 	local spot = spotFor(d)
 	row.way.spot = spot
+	row.way.tip = ns.Waypoint.Tip() or "Set a waypoint to this place"
 	row.way:SetShown(spot ~= nil)
 	local tags = d.quest and questTags(d.quest) or {}
 	row.title:ClearAllPoints()

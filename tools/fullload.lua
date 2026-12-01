@@ -31,35 +31,46 @@ local TOP = tonumber(os.getenv("TOP") or "")
 -- names from the Codex; prints N rows of each Crafting place with their materials cost and the Materials
 -- block of Spidersilk Boots (4320) or the first crafted row. Vendor prices are the real Codex's.
 local MATS = tonumber(os.getenv("MATS") or "")
+local STANDALONE = os.getenv("STANDALONE") == "1"
 local VISIBLE = 12 -- rows a list shows at once
 
--- 1. Polestar's Codex standalone (Lookup/Codex.lua + the Polestar_Codex pack), loaded once
-local P = { Fire = function() end, Compat = { GetPlayerFaction = function() return "Horde" end, GetItemName = function() end } }
-P.Data = { Pack = function(name)
-	for line in io.lines(AD .. name .. "/" .. name .. ".toc") do
-		line = line:gsub("\r", "")
-		if line:match("%.lua$") and not line:match("^#") then assert(loadfile(AD .. name .. "/" .. line))(name, P) end
-	end
-	return true
-end }
-_G.Polestar = P
-assert(loadfile(AD .. "Polestar/Lookup/Codex.lua"))("Polestar", P)
-P.Compat.IsQuestCompleted = function() return false end
-assert(P.Codex.Load(), "Polestar_Codex did not load")
--- Polestar's Nav API (docs/API.md, version 1) as a recorder: waypoints are checked against real places
+-- 1. Polestar's Codex standalone (Lookup/Codex.lua + the Polestar_Codex pack), loaded once (skipped when STANDALONE=1)
+local P, bus, route
 local navs = {}
-P.Nav = { API = { version = 1, Navigate = function(owner, map, x, y, title)
-	navs[#navs + 1] = { owner, map, x, y, title }
-	return type(map) == "number" and x >= 0 and x <= 1 and y >= 0 and y <= 1
-end } }
+local function fire(msg, ...) for _, fn in ipairs((bus and bus[msg]) or {}) do fn(...) end end
+if not STANDALONE then
+	P = { Fire = function() end, Compat = { GetPlayerFaction = function() return "Horde" end, GetItemName = function() end } }
+	P.Data = { Pack = function(name)
+		for line in io.lines(AD .. name .. "/" .. name .. ".toc") do
+			line = line:gsub("\r", "")
+			if line:match("%.lua$") and not line:match("^#") then assert(loadfile(AD .. name .. "/" .. line))(name, P) end
+		end
+		return true
+	end }
+	_G.Polestar = P
+	assert(loadfile(AD .. "Polestar/Lookup/Codex.lua"))("Polestar", P)
+	P.Compat.IsQuestCompleted = function() return false end
+	assert(P.Codex.Load(), "Polestar_Codex did not load")
+	-- Polestar's Nav API (docs/API.md, version 1) as a recorder: waypoints are checked against real places
+	P.Nav = { API = { version = 1, Navigate = function(owner, map, x, y, title)
+		navs[#navs + 1] = { owner, map, x, y, title }
+		return type(map) == "number" and x >= 0 and x <= 1 and y >= 0 and y <= 1
+	end } }
 
--- Polestar's guide engine as a fake: one active guide (100 steps) whose turn-ins are filled from the
--- model's quest sources in the visiting pass; the bus (Polestar.On) records handlers to fire STEP_CHANGED.
-local bus, route = {}, { guide = { id = "fake/guide", title = "Fake Guide", steps = {} }, live = 75 }
-P.On = function(msg, fn) bus[msg] = bus[msg] or {}; table.insert(bus[msg], fn) end
-local function fire(msg, ...) for _, fn in ipairs(bus[msg] or {}) do fn(...) end end
-P.Engine = { GetGuide = function() return route.guide end, GetLiveStep = function() return route.live end,
-	TabLiveSteps = function() return { { guide = route.guide, live = route.live } } end }
+	-- Polestar's guide engine as a fake: one active guide (100 steps) whose turn-ins are filled from the
+	-- model's quest sources in the visiting pass; the bus (Polestar.On) records handlers to fire STEP_CHANGED.
+	bus, route = {}, { guide = { id = "fake/guide", title = "Fake Guide", steps = {} }, live = 75 }
+	P.On = function(msg, fn) bus[msg] = bus[msg] or {}; table.insert(bus[msg], fn) end
+	P.Engine = { GetGuide = function() return route.guide end, GetLiveStep = function() return route.live end,
+		TabLiveSteps = function() return { { guide = route.guide, live = route.live } } end }
+else
+	-- Standalone mode: no Polestar; record TomTom waypoints to verify standalone waypoint coords
+	_G.Polestar = nil
+	_G.TomTom = { AddWaypoint = function(_, map, x, y, opts)
+		navs[#navs + 1] = { "PoleSimGear", map, x, y, opts and opts.title }
+		return type(map) == "number" and x >= 0 and x <= 1 and y >= 0 and y <= 1 and "uid" or nil
+	end }
+end
 
 local F = require("winfix")
 _G.debugprofilestop = function() return clock() * 1000 end
@@ -88,7 +99,8 @@ for li, L in ipairs(levels) do
 				return 10 + (id * 37) % 500
 			end } } }
 			_G.GetItemInfo = function(id)
-				local ok, it = pcall(P.Codex.Item, id)
+				local C = P and P.Codex or ns.LocalCodex
+				local ok, it = pcall(C.Item, id)
 				return ok and type(it) == "table" and it.name or nil
 			end
 		end
@@ -327,8 +339,8 @@ for li, L in ipairs(levels) do
 		-- Sources: every kind, every place, hovers and waypoints
 		-- the Polestar route: quests of the model turned in at steps 76.. of the fake guide, live step 75;
 		-- a step change (STEP_CHANGED) moves every count down by one, in place (no rebuild)
-		local routeInfo = "none"
-		step("route", function()
+		local routeInfo = STANDALONE and "skipped (standalone)" or "none"
+		if not STANDALONE then step("route", function()
 			local qs, seen = {}, {}
 			for _, def in ipairs(ns.Browser.SLOTS) do
 				for _, r in ipairs(Win.state.model.now[def.key] or {}) do
@@ -366,7 +378,7 @@ for li, L in ipairs(levels) do
 			if s.route and after ~= ahead - 1 then error(("ahead %s -> %s"):format(ahead, tostring(after))) end
 			routeInfo = ("%d quests, %d sources tagged; %q -> %q; tooltip %q"):format(#qs, n, ns.Route.Tag({ active = true, ahead = ahead }),
 				s.route and ns.Route.Tag(s.route) or "passed", line)
-		end)
+		end) end
 		step("sources", Win.SetTab, "sources")
 		local src = Win.Panel("sources")
 		local TS = ns.TabSources

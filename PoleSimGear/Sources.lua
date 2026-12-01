@@ -1,15 +1,29 @@
--- Where an upgrade comes from, read at runtime from Polestar's Codex (never copied into this addon:
--- it holds QuestieDB-derived facts). Five kinds: quest rewards, dungeon drops, crafted items (with the
--- website's gates), vendors (faction-gated) and BoE / World (world drops by level, open-world mob drops).
+-- Where an upgrade comes from: read live from Polestar's Codex when installed, else from our bundled
+-- open-source LocalCodex (Data/Sources.lua, GPL-3.0). Five kinds: quest rewards, dungeon drops, crafted
+-- items (with the website's gates), vendors (faction-gated) and BoE / World (world drops by level,
+-- open-world mob drops).
 local ADDON, ns = ...
 local Sources = {}
 ns.Sources = Sources
 
 -- Polestar.Codex is a Polestar internal (not in docs/API.md): guarded, nil when it is missing.
-function Sources.Codex()
+function Sources.PolestarCodex()
 	local P = _G.Polestar
 	local C = type(P) == "table" and P.Codex
 	if type(C) == "table" and type(C.Item) == "function" and type(C.Quest) == "function" then return C end
+	return nil
+end
+
+-- Live Polestar Codex when available (and loaded, if it exposes IsLoaded), else our bundled LocalCodex.
+function Sources.Codex()
+	local C = Sources.PolestarCodex()
+	if C then
+		if type(C.IsLoaded) ~= "function" then return C end
+		local ok, loaded = pcall(C.IsLoaded)
+		if ok and loaded then return C end
+	end
+	local L = ns.LocalCodex
+	if type(L) == "table" and type(L.IsLoaded) == "function" and L.IsLoaded() then return L end
 	return nil
 end
 

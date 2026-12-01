@@ -7,6 +7,10 @@ local ADDON, ns = ...
 local Coexist = {}
 ns.Coexist = Coexist
 
+function Coexist.PolestarInstalled()
+	return type(_G.Polestar) == "table"
+end
+
 function Coexist.PolestarGearOn()
 	local P = _G.Polestar
 	local G = type(P) == "table" and P.Gear
@@ -115,6 +119,10 @@ end)
 
 -- Forget the answer and ask again now (the Settings tab and /psg polestar).
 function Coexist.AskAgain()
+	if not Coexist.PolestarInstalled() then
+		ns.Print("Polestar is not installed.")
+		return
+	end
 	if ns.db then ns.db.askedPolestarGear = nil end
 	askedThisSession = false
 	if not Coexist.PolestarGearOn() then ns.Print("Polestar's gear scores are off: nothing to ask.") end

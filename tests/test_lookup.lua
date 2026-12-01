@@ -221,4 +221,26 @@ return {
 		h.restore()
 		fx.done()
 	end,
+	-- Standalone (no Polestar): no Polestar Lookup hint, no right-click menu item, Shift-click does not swallow or print
+	standalone_hidden = function()
+		_G.Polestar = nil
+		local fx = F.load({ codex = false, level = 20, cls = "priest", spec = "shadow" })
+		local ns, U = fx.ns, fx.U
+		local h = harness(ns)
+		fx.open()
+		local p = fx.tab("sources")
+		ns.TabSources.view.kind = "quest"
+		ns.Window.Refresh()
+		local header
+		for _, r in ipairs(U.rows(p.detail)) do if r.d and r.d.quest then header = r break end end
+		assert(header, "quest header in standalone Sources")
+		header.scripts.OnEnter(header)
+		T.ok(not tipText(U):find(ns.Lookup.HINT, 1, true), "no Polestar hint standalone")
+		T.eq(ns.Lookup.MenuItem({ questId = header.d.quest.questId, title = "Q" }), nil, "no Polestar menu item standalone")
+		h.shift = true
+		T.eq(ns.Lookup.Click(header.d.quest.questId, "LeftButton"), false, "Shift-click ignored standalone")
+		T.eq(#h.printed, 0, "no update-Polestar chat spam standalone")
+		h.restore()
+		fx.done()
+	end,
 }

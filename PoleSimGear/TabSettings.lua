@@ -16,7 +16,7 @@ local function minimapShown()
 end
 
 Tab.PREFER_QUEST = "Prefer upcoming guide quests (within 2 levels, when at least half as good)"
--- { label, get, set(on), tip (optional hover text) }
+-- { label, get, set(on), tip (optional hover text), polestar (true: only shown when Polestar is installed) }
 Tab.SWITCHES = {
 	{ "Minimap button", minimapShown, function(on) if ns.Minimap then ns.Minimap.SetHidden(not on) end end },
 	{ "Score line in item tooltips", function() return ns.Options.Get("tooltip") end, function(on) ns.Options.Set("tooltip", on) end },
@@ -25,7 +25,8 @@ Tab.SWITCHES = {
 	{ "Mark the best quest reward", function() return ns.Options.Get("rewardMark") end, function(on) ns.Options.Set("rewardMark", on) end },
 	{ Tab.PREFER_QUEST, function() return ns.Options.Get("preferQuest") end,
 		function(on) ns.Options.Set("preferQuest", on) end,
-		"A slot's suggestion is an upgrade from a quest coming up on your Polestar guide (quest and item within 2 levels of yours) instead of the best overall, when it gains at least half as much as the best." },
+		"A slot's suggestion is an upgrade from a quest coming up on your Polestar guide (quest and item within 2 levels of yours) instead of the best overall, when it gains at least half as much as the best.",
+		true },
 	-- weapon swap (Context.BaseAt, Options ownedBase, on by default)
 	{ ns.Window.OWNED_SWITCH, function() return ns.Options.Get("ownedBase") end, function(on) ns.Options.Set("ownedBase", on) end,
 		"For players who swap weapons (a healing staff out of form, a mace in forms): weapon upgrades, arrows and tooltips are compared with the best weapon set you own, worn or in your bags (not the bank), instead of only the one you wear. Gear score and progress still count what you wear." },
@@ -44,6 +45,44 @@ function Tab.MinGainList()
 	return out
 end
 
+local function layoutLeft(p, hasPolestar)
+	local shown = 0
+	for _, b in ipairs(p.checks) do
+		local vis = (not b.polestar) or hasPolestar
+		b:SetShown(vis)
+		if vis then
+			b:ClearAllPoints()
+			b:SetPoint("TOPLEFT", 16, -12 - shown * ROW)
+			shown = shown + 1
+		end
+	end
+	local y = -12 - shown * ROW - 4
+	p.aheadLabel:ClearAllPoints(); p.aheadLabel:SetPoint("TOPLEFT", 16, y)
+	p.ahead:ClearAllPoints(); p.ahead:SetPoint("TOPLEFT", 240, y + 5)
+	y = y - 30
+	p.minGainLabel:ClearAllPoints(); p.minGainLabel:SetPoint("TOPLEFT", 16, y)
+	p.minGain:ClearAllPoints(); p.minGain:SetPoint("TOPLEFT", 240, y + 5)
+	p.never:ClearAllPoints(); p.never:SetPoint("TOPLEFT", 400, y)
+	p.clearNever:ClearAllPoints(); p.clearNever:SetPoint("TOPLEFT", 520, y + 4)
+	y = y - 22
+	p.promptNote:ClearAllPoints(); p.promptNote:SetPoint("TOPLEFT", 16, y)
+	p.polestarTitle:SetShown(hasPolestar)
+	p.answer:SetShown(hasPolestar)
+	p.ask:SetShown(hasPolestar)
+	if hasPolestar then
+		y = y - 22
+		p.polestarTitle:ClearAllPoints(); p.polestarTitle:SetPoint("TOPLEFT", 16, y)
+		p.answer:ClearAllPoints(); p.answer:SetPoint("TOPLEFT", 16, y - 18)
+		p.ask:ClearAllPoints(); p.ask:SetPoint("TOPLEFT", 440, y - 14)
+		y = y - 50
+	else
+		y = y - 28
+	end
+	p.specLabel:ClearAllPoints(); p.specLabel:SetPoint("TOPLEFT", 16, y)
+	p.spec:ClearAllPoints(); p.spec:SetPoint("TOPLEFT", 240, y + 5)
+	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 22)
+end
+
 function Tab.Create(parent)
 	local p = CreateFrame("Frame", nil, parent)
 	p.checks = {}
@@ -53,60 +92,47 @@ function Tab.Create(parent)
 			ns.Window.Refresh()
 		end)
 		b:SetSize(Tab.SWITCH_W, 20)
-		b:SetPoint("TOPLEFT", 16, -12 - (i - 1) * ROW)
 		b.get = sw[2]
 		b.tip = sw[4]
+		b.polestar = sw[5] == true
 		p.checks[i] = b
 	end
-	local y = -12 - #Tab.SWITCHES * ROW - 4
 	local l = S.Text(p, 12, C.text)
-	l:SetPoint("TOPLEFT", 16, y)
 	l:SetText("Look ahead for a new character")
+	p.aheadLabel = l
 	p.ahead = S.Dropdown(p, 146, 24, ns.Window.AheadList, function(a) return ns.Options.Get("ahead") == a end,
 		function(a) ns.Options.Set("ahead", a) ns.Window.Refresh() end)
-	p.ahead:SetPoint("TOPLEFT", 240, y + 5)
 	-- the upgrade prompt: minimum gain, the never list, and Polestar's own prompt
-	y = y - 30
 	local g = S.Text(p, 12, C.text)
-	g:SetPoint("TOPLEFT", 16, y)
 	g:SetText("Minimum gain to ask to equip")
+	p.minGainLabel = g
 	p.minGain = S.Dropdown(p, 146, 24, Tab.MinGainList, function(v) return ns.Options.Get("askMinPct") == v end,
 		function(v) ns.Options.Set("askMinPct", v) ns.Window.Refresh() end)
-	p.minGain:SetPoint("TOPLEFT", 240, y + 5)
 	p.never = S.Text(p, 11, C.label)
-	p.never:SetPoint("TOPLEFT", 400, y)
 	p.clearNever = S.Button(p, "Clear", 50, 20, function()
 		ns.Prompt.ClearNever()
 		ns.Window.Refresh()
 	end, S.ACTION)
-	p.clearNever:SetPoint("TOPLEFT", 520, y + 4)
 	p.clearNever.tip = "Ask again about the items you right-clicked Never for"
-	y = y - 22
 	p.promptNote = S.Text(p, 11, C.label)
-	p.promptNote:SetPoint("TOPLEFT", 16, y)
-	y = y - 22
 	local t = S.Text(p, 13, C.white)
-	t:SetPoint("TOPLEFT", 16, y)
 	t:SetText("Polestar's gear scores")
+	p.polestarTitle = t
 	p.answer = S.Text(p, 12, C.label)
-	p.answer:SetPoint("TOPLEFT", 16, y - 18)
 	p.answer:SetWidth(420)
 	p.ask = S.Button(p, "Ask again", 90, 20, function()
 		if ns.Coexist then ns.Coexist.AskAgain() end
 		ns.Window.Refresh()
 	end, S.ACTION)
-	p.ask:SetPoint("TOPLEFT", 440, y - 14)
 	-- the spec (as the Weights tab and /psg spec)
-	y = y - 50
 	local sl = S.Text(p, 12, C.text)
-	sl:SetPoint("TOPLEFT", 16, y)
 	sl:SetText("Spec")
+	p.specLabel = sl
 	p.spec = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return ((ns.char and ns.char.spec) or "auto") == v end, Tab.SetSpec)
-	p.spec:SetPoint("TOPLEFT", 240, y + 5)
 	p.healer = S.Text(p, 11, C.label)
-	p.healer:SetPoint("TOPLEFT", 16, y - 22)
 	p.healer:SetWidth(560)
 	p.healer:SetText(Tab.HEALER_NOTE)
+	layoutLeft(p, ns.Coexist and ns.Coexist.PolestarInstalled() or false)
 	-- recording for PoleSim (Record.lua): the account-wide answer and asking to upload (right column)
 	local X, CW = 590, 230
 	local rt = S.Text(p, 13, C.white)
@@ -223,9 +249,11 @@ function Tab.AnswerText()
 end
 
 function Tab.Refresh(p)
+	local hasPolestar = ns.Coexist and ns.Coexist.PolestarInstalled() or false
+	layoutLeft(p, hasPolestar)
 	for _, b in ipairs(p.checks) do b:Set(b.get()) end
 	p.ahead:Update()
-	p.answer:SetText(Tab.AnswerText())
+	p.answer:SetText(hasPolestar and Tab.AnswerText() or "")
 	local n = ns.Prompt.NeverCount()
 	p.never:SetText(Tab.NeverText(n))
 	p.clearNever:SetShown(n > 0)

@@ -140,14 +140,17 @@ return {
 		fx.settle()
 		rows = U.rows(p.list)
 		T.eq(#rows, total, "every upgrade listed (look ahead 0)"); T.ok(not rows[#rows].d.showAll)
+		local savedSources = ns.DATA.sources
+		ns.DATA.sources = nil
 		_G.Polestar.Codex.Load = function() return false end
 		ns.Window.OpenSlot("legs")
 		rows = U.rows(p.list)
 		last = rows[#rows]
 		if last.d.showAll then
 			last.scripts.OnClick(last)
-			T.ok(U.rows(p.list)[#U.rows(p.list)].d.header:find("could not be loaded", 1, true))
+			T.ok(U.rows(p.list)[#U.rows(p.list)].d.header:find("not available", 1, true))
 		end
+		ns.DATA.sources = savedSources
 		fx.done()
 	end,
 }

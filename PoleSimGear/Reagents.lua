@@ -49,8 +49,7 @@ end
 
 -- price sources --------------------------------------------------------------------------------------------
 local function vendorPrice(id)
-	local P = _G.Polestar
-	local codex = type(P) == "table" and P.Codex
+	local codex = ns.Sources and ns.Sources.Codex and ns.Sources.Codex()
 	if type(codex) ~= "table" or type(codex.Item) ~= "function" then return nil end
 	local ok, it = pcall(codex.Item, id)
 	if not ok or type(it) ~= "table" or type(it.sources) ~= "table" then return nil end

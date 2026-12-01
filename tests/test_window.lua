@@ -36,12 +36,22 @@ return {
 	env_needs_the_codex = function()
 		local fx = F.load()
 		local ns = fx.ns
+		-- With LocalCodex bundled, missing/unloaded Polestar falls back to LocalCodex cleanly
 		_G.Polestar = nil
-		T.eq(ns.Window.Env(), nil, "no Polestar")
+		local e = ns.Window.Env()
+		T.ok(e and e.codex == ns.LocalCodex, "no Polestar -> LocalCodex fallback")
 		_G.Polestar = { Codex = { Item = function() end, Quest = function() end, Load = function() return false, "disabled" end } }
-		T.eq(ns.Window.Env(), nil, "pack not loadable")
+		e = ns.Window.Env()
+		T.ok(e and e.codex == ns.LocalCodex, "disabled Polestar_Codex -> LocalCodex fallback")
 		_G.Polestar.Codex.Load = function() error("changed upstream") end
-		T.eq(ns.Window.Env(), nil, "Load errors")
+		e = ns.Window.Env()
+		T.ok(e and e.codex == ns.LocalCodex, "Load errors -> LocalCodex fallback")
+		-- When neither Polestar.Codex nor bundled Data/Sources.lua is available, Env returns nil
+		local saved = ns.DATA.sources
+		ns.DATA.sources = nil
+		_G.Polestar = nil
+		T.eq(ns.Window.Env(), nil, "no sources at all")
+		ns.DATA.sources = saved
 		fx.done()
 	end,
 	env_keeps_picks_and_stars = function()

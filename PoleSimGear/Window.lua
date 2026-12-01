@@ -23,15 +23,18 @@ local state = { model = nil, building = nil, stale = true, why = nil, groups = n
 Win.state = state
 local frame
 
--- (codex() and the body of Env: the 0.1.0 browser window's, unchanged, plus keep)
+-- Prefer live Polestar.Codex when Polestar + Polestar_Codex load cleanly; else fall back to our
+-- bundled LocalCodex (Data/Sources.lua) so the planner works 100% standalone without Polestar.
 local function codex()
-	local C = ns.Sources.Codex()
-	if not C then return nil, "Polestar's Codex is not available: is Polestar enabled?" end
-	if type(C.Load) == "function" then
+	local C = ns.Sources.PolestarCodex and ns.Sources.PolestarCodex()
+	if C then
+		if type(C.Load) ~= "function" then return C end
 		local ok, loaded = pcall(C.Load)
-		if not (ok and loaded) then return nil, "Polestar's Codex could not be loaded: is Polestar_Codex enabled?" end
+		if ok and loaded then return C end
 	end
-	return C
+	local L = ns.LocalCodex
+	if type(L) == "table" and type(L.IsLoaded) == "function" and L.IsLoaded() then return L end
+	return nil, "Item source data is not available."
 end
 
 
@@ -150,6 +153,7 @@ local function release()
 		if def and def.release then def.release(p) end
 	end
 	ns.Items.ReleaseIndex()
+	if ns.LocalCodex and ns.LocalCodex.Release then ns.LocalCodex.Release() end
 	ns.Route.Reset()
 end
 
@@ -916,9 +920,9 @@ function Win.RowLines(r, ctx, band, hint, extra)
 	elseif hint then GameTooltip:AddLine(hint, 0.6, 0.6, 0.6, true) end
 end
 
--- A row's click hints: hint, plus the Shift-click line when the row has a quest to open in Polestar
+-- A row's click hints: hint, plus the Shift-click line when Polestar is installed and the row has a quest
 function Win.Hints(hint, questSrc)
-	if not questSrc then return hint end
+	if not (questSrc and ns.Lookup and ns.Lookup.PolestarInstalled()) then return hint end
 	local out = {}
 	if hint then out[1] = hint end
 	out[#out + 1] = ns.Lookup.HINT

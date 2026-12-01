@@ -12,7 +12,7 @@ Environment:
                     version name can exist under several flavours.
 
 The changelog is the version's notes from tools/release-notes.sh (the "**X over Y:**" paragraph of
-docs/CHECKLIST.md), sent as Markdown. Polestar is declared as a required dependency.
+docs/CHECKLIST.md), sent as Markdown. Polestar is declared as an optional dependency.
 --dry-run resolves the game version ids and prints the metadata without uploading.
 """
 import json
@@ -28,7 +28,7 @@ from typing import NoReturn
 API = "https://wow.curseforge.com/api"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOC = os.path.join(ROOT, "PoleSimGear", "PoleSimGear.toc")
-RELATIONS = {"projects": [{"slug": "polestar", "type": "requiredDependency"}]}
+RELATIONS = {"projects": [{"slug": "polestar", "type": "optionalDependency"}]}
 
 
 def die(msg) -> NoReturn:

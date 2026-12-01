@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 DEST="${WOW_ADDONS:-/mnt/games/BattleNet/World of Warcraft/_forever_/Interface/AddOns}"
 BAK="${POLESIMGEAR_BACKUP:-$HOME/.cache/polesim-gear/PoleSimGear.bak}"
-[ -d "$DEST/Polestar" ] || { echo "no Polestar in $DEST" >&2; exit 1; }
+[ -d "$DEST" ] || { echo "no AddOns folder at $DEST" >&2; exit 1; }
 mapfile -t FILES < <(git ls-files PoleSimGear)
 [ "${#FILES[@]}" -gt 0 ] || { echo "no tracked files under PoleSimGear" >&2; exit 1; }
 for f in "${FILES[@]}"; do

@@ -2,7 +2,9 @@
 
 **PoleSim Gear** scores your gear for **leveling** in WoW: Forever. Its stat weights come from PoleSim, a combat simulator that levels every spec from 10 to 60 and measures what actually makes you kill faster: the weights change with your level, so a Spirit or wand point is worth what it is worth *at your level*, not at 60.
 
-It is a companion to **Polestar** (required): it reads Polestar's item and quest data to tell you where each upgrade comes from, and points Polestar's arrow at it.
+**Works standalone** — no other addon is required. All five window tabs (Gear Plan, Slot Upgrades, Sources, Weights, Settings), tooltips, upgrade arrows, quest reward marks, the equip prompt, and the auction house scanner work out of the box, with waypoints via TomTom or Blizzard's built-in map pin.
+
+**Optional Polestar integration:** if you also use **Polestar**, PoleSim Gear automatically adds route tags ("in 12 steps") and near-quest suggestions from your active guide, Shift-click quest lookup in Polestar, Polestar navigation arrows, equip-prompt docking above the guide window, and live Codex reads.
 
 ## What you get
 
