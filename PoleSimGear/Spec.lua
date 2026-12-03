@@ -75,13 +75,53 @@ function Spec.ColumnsByX(xs, n)
 	end
 end
 
--- -> spec key | nil, points per column (for /psg spec)
-function Spec.Detect(cls)
+-- Dual spec (Forever, level 40): how many spec groups the character has (1 without dual spec).
+function Spec.Groups()
+	if type(GetNumSpecGroups) ~= "function" then return 1 end
+	local ok, n = pcall(GetNumSpecGroups)
+	return ok and type(n) == "number" and n > 1 and n or 1
+end
+
+-- The spec group in use (1 or 2; 1 without the API).
+function Spec.ActiveGroup()
+	local S = C_SpecializationInfo
+	if not (S and S.GetActiveSpecGroup) then return 1 end
+	local ok, g = pcall(S.GetActiveSpecGroup)
+	return ok and (g == 1 or g == 2) and g or 1
+end
+
+-- group -> the talent config to read: nil = the active config (C_ClassTalents.GetActiveConfigID),
+-- else the group's own config (C_SpecializationInfo.GetCombatConfigIDForSpecGroup) | nil
+local function configOf(group)
+	if group then
+		local S = C_SpecializationInfo
+		if not (S and S.GetCombatConfigIDForSpecGroup) then return nil end
+		local ok, cfg = pcall(S.GetCombatConfigIDForSpecGroup, group)
+		return ok and cfg or nil
+	end
+	local ok, cfg = pcall(C_ClassTalents.GetActiveConfigID)
+	return ok and cfg or nil
+end
+
+-- The player's choice for a group (Settings, /psg spec): group 1 = char.spec, group 2 = char.spec2.
+function Spec.Chosen(group)
+	local char = ns.char
+	if not char then return nil end
+	if group == 2 then return char.spec2 end
+	return char.spec
+end
+function Spec.SetChosen(group, v)
+	if not ns.char then return end
+	if group == 2 then ns.char.spec2 = v else ns.char.spec = v end
+end
+
+-- cls, group (nil = the active config) -> spec key | nil, points per column (for /psg spec)
+function Spec.Detect(cls, group)
 	if not Spec.ORDER[cls] then return nil end -- columns of this class unknown: the default
 	local CT, Tr = C_ClassTalents, C_Traits
 	if not (CT and CT.GetActiveConfigID and Tr and Tr.GetConfigInfo and Tr.GetTreeNodes and Tr.GetNodeInfo) then return nil end
-	local ok, cfg = pcall(CT.GetActiveConfigID)
-	if not (ok and cfg) then return nil end
+	local cfg = configOf(group)
+	if not cfg then return nil end
 	local ok2, info = pcall(Tr.GetConfigInfo, cfg)
 	local tree = ok2 and info and info.treeIDs and info.treeIDs[1]
 	if not tree then return nil end
@@ -150,13 +190,27 @@ function Spec.Keys(cls)
 	return out
 end
 
--- -> spec key, "chosen" | "talents" | "default"
-function Spec.Current(cls)
-	local o = ns.char and ns.char.spec
+-- cls, group (nil = the active group) -> spec key, "chosen" | "talents" | "default". The inactive group
+-- gets no default: nil when it has neither a choice nor talent points.
+function Spec.Current(cls, group)
+	local active = Spec.ActiveGroup()
+	group = group or active
+	local o = Spec.Chosen(group)
 	if o and o ~= "auto" and Spec.Supported(cls, o) then return o, "chosen" end
-	local key = Spec.Detect(cls)
+	local key = Spec.Detect(cls, group ~= active and group or nil)
 	if key then return key, "talents" end
+	if group ~= active then return nil end
 	return Spec.DEFAULT[cls] or Spec.Keys(cls)[1], "default"
+end
+
+-- The inactive group's spec when the character has dual spec and it differs from the active one and has
+-- weights -> key, source, group | nil
+function Spec.Other(cls)
+	if Spec.Groups() < 2 then return nil end
+	local g = 3 - Spec.ActiveGroup()
+	local key, source = Spec.Current(cls, g)
+	if not key or not Spec.Supported(cls, key) or key == Spec.Current(cls) then return nil end
+	return key, source, g
 end
 
 ns.Slash("spec", function(arg)
@@ -164,7 +218,7 @@ ns.Slash("spec", function(arg)
 	if not cls then return ns.Print(ns.Context and ns.Context.Unsupported and ns.Context.Unsupported() or "no weights for this class yet") end
 	arg = (arg or ""):lower()
 	if arg == "auto" or Spec.Supported(cls, arg) then
-		ns.char.spec = arg
+		Spec.SetChosen(Spec.ActiveGroup(), arg)
 		ns.Fire("STATE", "SPEC")
 	end
 	local key, source = Spec.Current(cls)
@@ -174,6 +228,8 @@ ns.Slash("spec", function(arg)
 	ns.Print("spec " .. tostring(key) .. " (" .. source .. ")" ..
 		(#shown > 0 and ("; talent points " .. table.concat(shown, "/")) or "") ..
 		". /psg spec auto|" .. table.concat(keys, "|"))
+	local other = Spec.Other(cls)
+	if other then ns.Print("other spec " .. other .. " (spec " .. (3 - Spec.ActiveGroup()) .. ")") end
 	local why = ns.Context and ns.Context.SpecUnsupported and ns.Context.SpecUnsupported()
 	if why then ns.Print(why) end
 end)

@@ -12,7 +12,8 @@ local current, worn, spec, pendingItems = nil, {}, nil, {}
 local owned, bases = nil, {}
 local none = false -- Get found no weights or no band: kept like current (until STATE)
 local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, PLAYER_TALENT_UPDATE = true,
-	PLAYER_ENTERING_WORLD = true, SPEC = true }
+	PLAYER_ENTERING_WORLD = true, SPEC = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
+	ACTIVE_TALENT_GROUP_CHANGED = true }
 -- Right after login the talents may not be readable yet (Detect finds no points): the default spec is
 -- then read again after a short wait, a few times, instead of being kept until the talents change.
 local RETRY_DELAY, RETRY_MAX = 2, 5

@@ -76,7 +76,7 @@ end)
 
 -- Everything that changes scores: level, talents, equipment, entering the world. Context listens.
 for _, e in ipairs({ "PLAYER_LEVEL_UP", "TRAIT_CONFIG_UPDATED", "CHARACTER_POINTS_CHANGED", "PLAYER_TALENT_UPDATE",
-	"PLAYER_ENTERING_WORLD" }) do
+	"PLAYER_ENTERING_WORLD", "ACTIVE_PLAYER_SPECIALIZATION_CHANGED", "ACTIVE_TALENT_GROUP_CHANGED" }) do
 	ns.RegisterEvent(e, function(...) ns.Fire("STATE", e, ...) end)
 end
 -- A gear swap changes several slots at once: one STATE on the next frame.
