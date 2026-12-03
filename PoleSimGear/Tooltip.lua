@@ -64,14 +64,18 @@ local drawn = setmetatable({}, { __mode = "k" }) -- tooltip -> the item link our
 -- The hover path's results per link ({ inst, cmp }, or false: nothing to show), kept until scores
 -- change; a pending item, or one built from the shipped table while the client had no stats yet
 -- (inst.fromTable), is not kept. Bounded: emptied when it reaches CACHE_MAX links.
+-- The other spec (dual spec, ctx.other) has its own cache: one link, two answers.
 local CACHE_MAX = 500
-local cache, cached = {}, 0
-ns.On("SCORES_CHANGED", function() cache, cached = {}, 0 end)
+local caches = {}
+local function fresh() caches = { [false] = { t = {}, n = 0 }, [true] = { t = {}, n = 0 } } end
+fresh()
+ns.On("SCORES_CHANGED", fresh)
 
 -- link, ctx -> { inst, cmp } | false, waiting (true: the client has not got the item, or its stats, yet).
 -- Shared with the upgrade arrows and the reward pick (one read and one comparison per link).
 local function lookup(link, ctx)
-	local hit = cache[link]
+	local c = caches[ctx.other == true]
+	local hit = c.t[link]
 	if hit ~= nil then return hit end
 	local inst, pending = ns.Live.Instance(link)
 	if pending then return false, true end
@@ -79,11 +83,27 @@ local function lookup(link, ctx)
 		and ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules)
 	hit = cmp and { inst, cmp } or false
 	if inst and inst.fromTable then return hit, true end -- the client's stats may come by the next read
-	if cached >= CACHE_MAX then cache, cached = {}, 0 end
-	cache[link], cached = hit, cached + 1
+	if c.n >= CACHE_MAX then c.t, c.n = {}, 0 end
+	c.t[link], c.n = hit, c.n + 1
 	return hit
 end
 Tooltip.Lookup = lookup
+
+-- The other spec's line (dual spec): cmp (Equip.Compare against the other spec's owned base), o
+-- (Context.Other) -> { "<Spec> (other spec)", gain text, left color, right color }
+local BLUE = { 0.4, 0.7, 1 }
+function Tooltip.OtherLine(cmp, o)
+	local right, color
+	if cmp.equipped then
+		right, color = "you have it", GREY
+	elseif cmp.blocked then
+		right, color = "not for " .. ns.Spec.Title(o.cls, o.spec), RED
+	else
+		right = format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or "")
+		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
+	end
+	return { ns.Spec.Title(o.cls, o.spec) .. " (other spec)", right, BLUE, color }
+end
 
 -- The score lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown for any
 -- starred item whether or not it is scored and whatever the switch says (one line).
@@ -95,7 +115,11 @@ local function scoreLines(tooltip, link)
 	if not hit then return end
 	local inst, cmp = hit[1], hit[2]
 	local labelled = ns.Coexist and ns.Coexist.Label() or false
-	for _, l in ipairs(Tooltip.Lines(cmp, inst, ctx, IsShiftKeyDown(), labelled)) do
+	local lines = Tooltip.Lines(cmp, inst, ctx, IsShiftKeyDown(), labelled)
+	local o = ns.Context.Other and ns.Context.Other()
+	local ohit = o and lookup(link, o)
+	if ohit then table.insert(lines, 3, Tooltip.OtherLine(ohit[2], o)) end
+	for _, l in ipairs(lines) do
 		local a, b = l[3] or GREY, l[4] or GREY
 		if l[2] then
 			tooltip:AddDoubleLine(l[1], l[2], a[1], a[2], a[3], b[1], b[2], b[3])
