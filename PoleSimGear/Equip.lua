@@ -198,3 +198,57 @@ function Equip.OwnedText(base)
 	if a and b then return name(a) .. " + " .. name(b) end
 	return name(a or b)
 end
+
+-- Dual spec: the items the OTHER spec is compared with: per slot the best item the character owns for
+-- that spec's weights, worn or in the bags (bag = true); rings and trinkets the best two (never one item
+-- twice, never two copies of a unique item); weapons by the weapon-set rule (Equip.OwnedBase).
+-- worn: slot -> { inst, score }; owned: Live instances from the bags; o: as OwnedBase's. -> a new table,
+-- or worn itself when nothing owned is better.
+local PAIR_SLOTS = { [11] = { 11, 12 }, [12] = { 13, 14 } } -- ring, trinket inventory types -> their slots
+function Equip.BestOwned(worn, owned, o)
+	if not owned or #owned == 0 then return worn end
+	local S = ns.Score
+	local out, changed = {}, false
+	for k, v in pairs(worn) do out[k] = v end
+	local function usable(inst, role)
+		return Equip.CanUse(inst, o.cls, o.level) and (inst.rl or 0) <= o.level and not Equip.RuleWhy(o.rules, role, inst)
+	end
+	local pairsOf = { [11] = {}, [12] = {} }
+	for inv, slots in pairs(PAIR_SLOTS) do
+		for _, slot in ipairs(slots) do
+			if worn[slot] then pairsOf[inv][#pairsOf[inv] + 1] = worn[slot] end
+		end
+	end
+	for _, inst in ipairs(owned) do
+		local slot = SLOT_OF_INV[inst.inv]
+		if PAIR_SLOTS[inst.inv] then
+			if usable(inst, "gear") then
+				local list = pairsOf[inst.inv]
+				list[#list + 1] = { inst = inst, score = S.Score(inst, o.w, o.cls, "gear"), bag = true }
+			end
+		elseif slot then
+			local role = Equip.ROLE_OF_SLOT[slot] or "gear"
+			if usable(inst, role) then
+				local s = S.Score(inst, o.w, o.cls, role)
+				if s > ((out[slot] and out[slot].score) or 0) + 1e-6 then
+					out[slot], changed = { inst = inst, score = s, bag = true }, true
+				end
+			end
+		end
+	end
+	for inv, slots in pairs(PAIR_SLOTS) do
+		local list = pairsOf[inv]
+		table.sort(list, function(a, b) return a.score > b.score + 1e-9 or (math.abs(a.score - b.score) <= 1e-9 and not a.bag and b.bag) end)
+		local first, second = list[1], nil
+		for i = 2, #list do
+			local e = list[i]
+			if e.inst ~= first.inst and not (e.inst.unique and e.inst.id == first.inst.id) then second = e break end
+		end
+		if first and (first ~= worn[slots[1]] or second ~= worn[slots[2]]) then
+			out[slots[1]], out[slots[2]], changed = first, second, true
+		end
+	end
+	local b = Equip.OwnedBase(out, owned, o)
+	if b ~= out then return b end
+	return changed and out or worn
+end
