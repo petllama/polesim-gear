@@ -107,8 +107,9 @@ end
 -- The weapons in the bags (bank not read: only open at a banker): Live instances with their link, of
 -- the equip locations a weapon set uses (Equip.OwnedBase). An item the client has not loaded yet is
 -- read again when it has (GET_ITEM_INFO_RECEIVED -> STATE, as for worn items).
+-- all: every gear item, not only weapons (the other spec's base, dual spec)
 local WEAPON_INV = { [13] = true, [14] = true, [17] = true, [21] = true, [22] = true, [23] = true }
-function Context.ReadOwned()
+function Context.ReadOwned(all)
 	local out = {}
 	local C = C_Container
 	if not (C and C.GetContainerNumSlots and C.GetContainerItemInfo) then return out end
@@ -122,11 +123,11 @@ function Context.ReadOwned()
 				local maybe = true
 				if instant then -- cheap: works uncached, no stats read for non-weapons
 					local ok, _, _, _, loc = pcall(instant, link)
-					maybe = not ok or type(loc) ~= "string" or WEAPON_INV[ns.Live.EQUIP_LOC[loc] or 0] == true
+					maybe = not ok or type(loc) ~= "string" or (all and ns.Live.EQUIP_LOC[loc] ~= nil) or WEAPON_INV[ns.Live.EQUIP_LOC[loc] or 0] == true
 				end
 				if maybe then
 					local inst, pending = ns.Live.Instance(link)
-					if inst and WEAPON_INV[inst.inv] then
+					if inst and (all or WEAPON_INV[inst.inv]) then
 						out[#out + 1] = inst
 					elseif pending then
 						local id = tonumber(link:match("item:(%d+)"))
@@ -271,13 +272,75 @@ function Context.Get()
 	return current
 end
 
--- The band's weights and worn scores at another level (the browser's "coming up").
-function Context.At(level)
+-- Dual spec ---------------------------------------------------------------------------------------------
+-- The other spec (Spec.Other: the inactive group's spec) scored at the character's level, compared with
+-- the best items the character owns for it, worn or in the bags (Equip.BestOwned): its gear usually sits in
+-- the bags. Built on demand, kept until STATE (like Get). -> a context like Get's plus other = true, group | nil
+local other, otherNone, ownedAll = nil, false, nil
+local viewOther = false
+ns.On("STATE", function() other, otherNone, ownedAll = nil, false, nil end)
+ns.On("DB_READY", function() other, otherNone = nil, false end)
+
+-- Every gear item in the bags (Context.ReadOwned(true)), read once until STATE.
+function Context.OwnedAll()
+	if not ownedAll then ownedAll = Context.ReadOwned(true) end
+	return ownedAll
+end
+
+-- The other spec's base at a band: the best owned items (Context.Level(): items usable now).
+local function otherBase(cls, band, canDw, rules)
+	return ns.Equip.BestOwned(Context.WornAt(cls, band), Context.OwnedAll(), ownedOpts(cls, band, canDw, rules, Context.Level()))
+end
+
+function Context.Other()
+	if other then return other end
+	if otherNone then return nil end
 	local ctx = Context.Get()
+	local key, source, group
+	if ctx then key, source, group = ns.Spec.Other(ctx.cls) end
+	local band, lo, sd
+	if key then band, lo, sd = ns.Bands.For(ctx.cls, key, ctx.level) end
+	if not band then otherNone = true return nil end
+	local canDw = Context.CanDw(ctx.cls, ctx.level, band)
+	local base = otherBase(ctx.cls, band, canDw, sd.rules)
+	other = {
+		cls = ctx.cls, spec = key, specSource = source, group = group, other = true, level = ctx.level, band = band, lo = lo,
+		ref = sd.ref, w = band.w, faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit,
+		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
+	}
+	other.baseKey = Context.BaseKey(base)
+	return other
+end
+
+-- What the window shows: the other spec while the player switched to it (SetViewOther) and it exists, else
+-- the active spec. Tooltips, arrows, the prompt and the AH always use Get.
+function Context.View()
+	if viewOther then
+		local o = Context.Other()
+		if o then return o end
+	end
+	return Context.Get()
+end
+function Context.Viewing() return viewOther and Context.Other() ~= nil or false end
+function Context.SetViewOther(on)
+	viewOther = on and true or false
+	ns.Fire("VIEW_SPEC")
+end
+function Context.ViewAt(level) return Context.At(level, Context.View()) end
+
+-- The band's weights and worn scores at another level (the browser's "coming up") of a context: base =
+-- Get's (default) or Other's (the other spec: compared with the best items owned for it).
+function Context.At(level, base)
+	local ctx = base or Context.Get()
 	if not ctx then return nil end
 	local band, lo = ns.Bands.For(ctx.cls, ctx.spec, level)
 	if not band then return nil end
 	local canDw = Context.CanDw(ctx.cls, level, band)
+	if ctx.other then
+		local worn = otherBase(ctx.cls, band, canDw, ctx.rules)
+		return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w,
+			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules }
+	end
 	return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w,
 		worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules), equipped = Context.WornAt(ctx.cls, band),
 		canDw = canDw, rules = ctx.rules }
