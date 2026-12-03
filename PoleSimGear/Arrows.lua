@@ -45,6 +45,7 @@ end
 
 -- The other spec's verdict for a new item that may already be part of its owned base (the keep-it line):
 -- compared with the owned base WITHOUT it (Context.OtherWithout). -> isUpgrade, gain, cmp, waiting
+local PAIR = { [11] = 12, [12] = 11, [13] = 14, [14] = 13, [16] = 17, [17] = 16 }
 function Arrows.OtherEquipVerdict(link)
 	local o = ns.Context.Other and ns.Context.Other()
 	if not (o and type(link) == "string") then return false end
@@ -53,7 +54,19 @@ function Arrows.OtherEquipVerdict(link)
 	local cmp = hit[2]
 	if cmp.equipped and ns.Context.OtherWithout then
 		local base = ns.Context.OtherWithout(link)
-		if base then cmp = ns.Equip.Compare(hit[1], o.w, o.cls, base, o.canDw, o.rules) end
+		if base then
+			cmp = ns.Equip.Compare(hit[1], o.w, o.cls, base, o.canDw, o.rules)
+			-- a second physical copy of an item the set still has (two identical rings): it competes for the
+			-- pair's other slot; never for a unique item, a weapon only as a one-hander the character dual wields
+			local inst = hit[1]
+			local p = cmp.equipped and not inst.unique and PAIR[cmp.slot]
+			if p and (p == 16 or p == 17) and not (o.canDw and inst.inv == 13) then p = nil end
+			if p then
+				local s = ns.Score.Score(inst, o.w, o.cls, ns.Equip.ROLE_OF_SLOT[p] or "gear")
+				local b = base[p] and base[p].score or 0
+				cmp = { score = s, gain = s - b, base = b, slot = p }
+			end
+		end
 	end
 	local up, gain = Arrows.IsUpgrade(hit[1], o, cmp)
 	return up, gain, cmp, wait and true or false

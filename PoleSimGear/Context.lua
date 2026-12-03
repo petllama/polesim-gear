@@ -30,6 +30,9 @@ ns.On("STATE", function(event, arg)
 	current, worn, pendingItems, none = nil, {}, {}, false
 	owned, bases = nil, {}
 	other, otherNone, ownedAll = nil, false, nil
+	-- the window shows the other spec: check now that one still exists (Other clears the view when not), so
+	-- a spec that goes and comes back while nothing asked never brings the old view back
+	if viewOther then Context.Other() end
 	ns.Score.ClearCache()
 	ns.Fire("SCORES_CHANGED")
 end)
