@@ -28,10 +28,11 @@ end
 -- marks use the icon's corners (its arrow top-left, its coin top-right) and a ring around the icon;
 -- ours keeps clear of all three.
 local marks = {}
-local GREEN, GREY, GOLD = "|cff4cff4c", "|cffcccccc", "|cffffd100"
+local GREEN, GREY, GOLD, BLUE = "|cff4cff4c", "|cffcccccc", "|cffffd100", "|cff66b3ff"
 -- rl: the level the choice needs when above the character's (then no arrow and a "lvl N" note; the
--- gain in gold when it will be an upgrade, grey otherwise)
-local function mark(button, gain, upgrade, rl)
+-- gain in gold when it will be an upgrade, grey otherwise). other: the other spec's name (dual spec):
+-- arrow, gain and the name as the note in blue.
+local function mark(button, gain, upgrade, rl, other)
 	local m = marks[button]
 	if not m then
 		local icon = button.Icon or button
@@ -48,9 +49,18 @@ local function mark(button, gain, upgrade, rl)
 		marks[button] = m
 	end
 	m.arrow:SetShown(upgrade and not rl)
-	m.text:SetText((not upgrade and GREY or rl and GOLD or GREEN) .. string.format("%+.1f", gain) .. "|r")
-	m.note:SetText((rl or 0) > 0 and (GOLD .. "lvl " .. rl .. "|r") or "")
-	m.note:SetShown(rl and true or false)
+	if m.arrow.SetVertexColor then
+		if other then m.arrow:SetVertexColor(0.4, 0.7, 1) else m.arrow:SetVertexColor(1, 1, 1) end
+	end
+	if other then
+		m.text:SetText(BLUE .. string.format("%+.1f", gain) .. "|r")
+		m.note:SetText(BLUE .. other .. ((rl or 0) > 0 and (" lvl " .. rl) or "") .. "|r")
+		m.note:SetShown(true)
+	else
+		m.text:SetText((not upgrade and GREY or rl and GOLD or GREEN) .. string.format("%+.1f", gain) .. "|r")
+		m.note:SetText((rl or 0) > 0 and (GOLD .. "lvl " .. rl .. "|r") or "")
+		m.note:SetShown(rl and true or false)
+	end
 	m:Show()
 end
 function Rewards.MarkOf(button) return marks[button] end
@@ -114,12 +124,21 @@ function Rewards.Mark()
 	for _, c in ipairs(choices) do c.pending = nil end
 	if not pending then tries = 0 end
 	local best, upgrade = Rewards.Pick(choices)
-	if not best then return end
-	for _, b in pairs(frame.RewardButtons) do
-		if b.type == "choice" and b.objectType == "item" and b:IsShown() and b:GetID() == best then
-			mark(b, choices[best].gain, upgrade, choices[best].rl)
+	local function markAt(index, c, up, other)
+		for _, b in pairs(frame.RewardButtons) do
+			if b.type == "choice" and b.objectType == "item" and b:IsShown() and b:GetID() == index then
+				mark(b, c.gain, up, c.rl, other)
+			end
 		end
 	end
+	if best then markAt(best, choices[best], upgrade) end
+	-- dual spec: the other spec's best choice, when it is another one and an upgrade for that spec
+	local o = ns.Context.Other and ns.Context.Other()
+	if not o then return end
+	local oc = Rewards.Choices(o)
+	for _, c in ipairs(oc) do c.pending = nil end
+	local obest, oup = Rewards.Pick(oc)
+	if obest and oup and obest ~= best then markAt(obest, oc[obest], true, ns.Spec.Title(o.cls, o.spec)) end
 end
 
 -- One redraw on the next frame after the panel's layout or new data.
