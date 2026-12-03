@@ -1,4 +1,9 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.8.0 (section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.8.1 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+
+**0.8.1 over 0.8.0:** Dual spec (section Z): both specs' talents are read, the spec choice is kept per spec,
+tooltips get a blue line for the other spec, items only your other spec wants get a blue arrow, the quest reward pick
+marks the other spec's best choice, the window's spec card switches the window to the other spec (compared with the
+best items you own for it, bags included), and a spec swap rescores at once. No new files: `/reload` is enough.
 
 **0.8.0 over 0.7.24:** **FULL GAME RESTART needed** (new files `LocalCodex.lua` and `Data/Sources.lua`; `/reload` is not enough). Standalone mode: Polestar is now optional — PoleSim Gear bundles open GPL-3.0 item sources (`Data/Sources.lua` via `LocalCodex.lua`) and falls back to TomTom or native map pins for waypoints; when Polestar is installed, all Polestar integrations (route awareness, live Codex, quest Lookup, Polestar waypoints) activate automatically. Full v2 sim weights for all 28 leveling specs (wowsims-forever-v2 `2c5576515f`), rebuilt on the Nov 30 upstream engine with the December 1, 2026 WoW: Forever hotfixes (15 HP/Stamina above 20, +25% food/drinks/bandages/healing potions, +20% outdoor enemy damage, Frost Fingers of Frost once per Blizzard wave, Undead Touch of the Grave CC guard), the Nov 25 Balance Druid rework (51/51 talent mapping), and audited player-realistic leveling rotations across all 9 classes.
 
@@ -1312,6 +1317,27 @@ for auction prices of the materials."
 **X4. Names load.** On a fresh login hover a crafted row whose materials you have never seen: a material may
 read "item 4305 (loading)" for a moment and turns into its name without moving the mouse.
 
+## Z. Dual spec (0.8.1; `/reload` is enough)
+
+A character of level 40+ with dual spec bought and different talents in its two specs. `/console scriptErrors 1` first.
+
+- **Z1** Probe (paste as is): `/run local S,T=C_SpecializationInfo,C_Traits local c=S.GetCombatConfigIDForSpecGroup(3-S.GetActiveSpecGroup()) local n=0 for _,d in ipairs(T.GetTreeNodes(T.GetConfigInfo(c).treeIDs[1])) do n=n+(T.GetNodeInfo(c,d).ranksPurchased or 0) end print(c,n)`
+  Expected: a number (the other spec's talent config) and its talent points (not 0). Note both. An error or 0 means
+  the other spec's talents can't be read: Settings > Spec 2 then picks it by hand.
+- **Z2** `/psg spec`: the first line names the active spec, a second line `other spec <spec> (spec N)`.
+- **Z3** Hover an item the other spec values (a healing item for a damage spec): a blue `<Spec> (other spec)` line
+  with a gain; Shift still breaks down only the active spec.
+- **Z4** Bags: an item only the other spec wants has a BLUE arrow and blue gain; a normal upgrade keeps the green one.
+- **Z5** Window: the top-left card says `Active / Other` (shown spec in white). Click it: the card's second name turns
+  white, "Gear score" reads "Owned set", the Gear Plan and the weights card show the other spec; a gear plan pick made
+  there stays with that spec. Click again: back. Hover the card: what is shown and what a click does.
+- **Z6** Swap spec at the talent window: tooltips, arrows and the window follow the new active spec without `/reload`.
+- **Z7** Settings: "Spec N (active)" and "Spec M" dropdowns; a choice in the second one changes only the other spec.
+- **Z8** A quest turn-in with choices where the specs disagree: the other spec's pick gets a blue mark with its name.
+- **Z9** Loot (or buy) an item that is an upgrade only for the other spec: no equip card, one chat line
+  "... is an upgrade for your <Spec> spec (+N): keep it for when you switch."
+- **Z10** Recording on: swap specs, wait 5 s out of combat: a new character sheet (the next upload shows both specs).
+
 ## Probe results (B1, fill in)
 
 | Question | Answer |
@@ -1416,9 +1442,15 @@ read "item 4305 (loading)" for a moment and turns into its name without moving t
 | N14 | AH: last scan back on reopen (other character too), deal tag + tooltip, Deals sort | |
 | U1 | /psg export gear: line, paste on the website fills the character | |
 | V1-V3 | Update notices: hidden channel, older one sees one line + title line, off leaves the channel | |
+| Z1 | Dual spec probe: other config id, points (__, __) | |
+| Z2-Z10 | Dual spec: /psg spec, tooltip line, blue arrows, window switch, swap, Settings, reward mark, keep-it line, sheet | |
 | X1-X4 | Crafting materials: Codex cost units, Auctionator price, row cost tags, Materials tooltip vs the profession window, names load | |
 
 ## Known limits (tell me if they bother you)
+
+- Dual spec (0.8.1): the other spec is compared with the best items you own for it in your bags and on you;
+  the bank is not read. The auction house panel and the equip card score your active spec (Settings > Spec
+  changes it). Shift's "how?" breakdown is for the active spec only.
 
 - Crafting materials (0.7.24): prices are the cheapest of a vendor (Polestar's data, any vendor that sells it,
   an unlimited one before a limited one), Auctionator's or TSM's last seen auction price, and the addon's own

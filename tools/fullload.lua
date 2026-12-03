@@ -85,7 +85,7 @@ for li, L in ipairs(levels) do
 	local function note(where, e) errors[#errors + 1] = where .. ": " .. tostring(e) end
 	-- 2. the addon with the window fixture, the real Codex kept, level L, the client's Minimap
 	local owned = {} -- OWNED="5306,..." (filled below): weapons in the bags (weapon swap base)
-	local okLoad, fx = pcall(F.load, { codex = false, level = L, minimap = true, cls = run.cls, spec = run.spec, owned = owned })
+	local okLoad, fx = pcall(F.load, { codex = false, level = L, minimap = true, cls = run.cls, spec = run.spec, owned = owned, other = os.getenv("OTHER") })
 	if not okLoad then
 		note("load", fx)
 		print(format("level %d: the addon did not load", L))

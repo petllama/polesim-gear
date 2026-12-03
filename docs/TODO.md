@@ -57,6 +57,11 @@ drives these Polestar features, and they all run on its Gear module, which Fitz 
       polearm skill row from 20; PoleSim follows Classic: no) and whether shamans need the Enhancement
       talent for two-hand axes/maces (Classic did; PoleSim and Polestar allow them).
 
+## Dual spec (after 0.8.1 tests)
+
+- Sources tab counts (dungeons/zones with N upgrades) for either spec.
+- Gear export (`PSGG1:`) carrying both specs: a format change, needs the website's parser too.
+
 ## Data
 
 - [ ] Drop GM/test items from the shipped table in `forever/tools/gen_addon_data.py` (e.g. 24358

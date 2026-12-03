@@ -1,6 +1,6 @@
 # PoleSim Gear
 
-Version 0.7.24. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
+Version 0.8.1. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
 "how?" breakdown, upgrade arrows, the best quest reward, and a gear planner window with where to get
 each upgrade. In testing.
 
@@ -119,6 +119,21 @@ upgrade, gold: your pick; hover a slot for the item and its gain), and the stat 
 - **Settings:** minimap button, tooltip score line, upgrade arrows, the quest reward mark, preferring upcoming guide quests,
   comparing weapons with the best weapon you own (see below), the look ahead a new character starts with, the equip prompt (on/off, minimum gain, the never list),
   Polestar's gear-score question, and the spec (Automatic, or one of your class's specs with weights).
+
+## Dual spec
+
+Bought dual spec (level 40)? PoleSim Gear reads both specs' talents and keeps a Settings choice per spec
+("Spec 1" / "Spec 2"; the active one is marked). Your other spec's gear usually sits in your bags, so it is
+compared with the best items you own for it, worn or in the bags (the bank is not read).
+
+- Tooltips: a blue "<Spec> (other spec)" line with that spec's gain under the usual lines.
+- Bags, loot, merchant and mail: an item that is an upgrade only for your other spec gets a blue arrow and
+  gain (green stays for your active spec).
+- Quest rewards: the other spec's best choice gets a blue mark with its name when it differs.
+- The window: click the spec card at the top left ("Shadow / Holy") to see the Gear Plan, Slot Upgrades,
+  Sources and weights for the other spec; its gear plan picks are its own. Click again to go back.
+- Looting an upgrade for the other spec asks nothing, one chat line says to keep it.
+- Swapping specs rescores at once; with recording on, a swap writes a character sheet.
 
 ## Weapon swapping
 
