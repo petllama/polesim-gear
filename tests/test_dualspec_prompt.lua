@@ -75,6 +75,14 @@ return {
 		T.eq(#said, 1, "once per item")
 		done()
 	end,
+	-- The keep-it line is not about equipping: it comes with the equip card switched off too.
+	line_with_the_equip_card_off = function()
+		local fx, ns, said, loot, done = setup(true)
+		ns.Options.Set("askEquip", false)
+		loot(1, "item:107")
+		T.eq(#said, 1, said[1] or "no line")
+		done()
+	end,
 	no_other_spec_no_line = function()
 		local fx, ns, said, loot, done = setup(false)
 		loot(1, "item:107")
