@@ -55,7 +55,7 @@ local function setup(opts)
 		local it = B.items[key]
 		if not it then return nil end
 		return { id = tonumber(key:match("%d+")), link = link, name = it.name, inv = it.inv, c = it.inv == 13 and 2 or 4,
-			sc = it.inv == 13 and 4 or 1, cm = 0, rl = it.rl or 1, quality = 2, stats = { int = it.int }, armor = 0, dps = 0 }
+			sc = it.inv == 13 and 4 or 1, cm = 0, rl = it.rl or 1, quality = 2, stats = { sp = it.int }, armor = 0, dps = 0 }
 	end
 	function B.put(bag, slot, link, guid) B.bags[bag][slot] = { link = link, guid = guid or link .. "-" .. bag .. "-" .. slot } end
 	function B.take(bag, slot) local e = B.bags[bag][slot] B.bags[bag][slot] = nil return e end

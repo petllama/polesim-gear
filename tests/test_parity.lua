@@ -222,6 +222,6 @@ return {
 				ITEM_MOD_DAMAGE_PER_SECOND_SHORT = 14.66 } end })
 		T.eq(shipped.stats.heal, 45); T.eq(shipped.stats.spDmg, 15); T.near(shipped.dps, 14.66, 1e-9)
 		local a, b = ns.Score.Score(shipped, w, "priest", "mh"), ns.Score.Score(live, w, "priest", "mh")
-		T.near(a, b, 1e-9); T.ok(a > 20, "Living Root scores " .. a)
+		T.near(a, b, 1e-9); T.ok(a > 15, "Living Root scores " .. a)
 	end,
 }

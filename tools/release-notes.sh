@@ -13,4 +13,4 @@ notes=$(awk -v v="$v" '
 if [ -z "$notes" ]; then
 	notes="PoleSim Gear $v."
 fi
-printf '%s\n\nInstall: unzip into `World of Warcraft/_forever_/Interface/AddOns/` (a new install needs a game restart; an update needs `/reload`). Requires Polestar.\n' "$notes"
+printf '%s\n\nInstall: unzip into `World of Warcraft/_forever_/Interface/AddOns/` (a new install or an update adding new files needs a full game restart). Polestar is optional (works standalone with bundled item sources; Polestar integration activates automatically when installed).\n' "$notes"
