@@ -32,6 +32,17 @@ function Arrows.Verdict(link)
 	return up, gain, hit[2], wait and true or false
 end
 
+-- Dual spec: the same for the other spec (Context.Other, compared with the best items owned for it):
+-- link -> isUpgrade, gain, cmp | false (no other spec, no item, no upgrade)
+function Arrows.OtherVerdict(link)
+	local o = ns.Context.Other and ns.Context.Other()
+	if not (o and type(link) == "string") then return false end
+	local hit = ns.Tooltip.Lookup(link, o)
+	if not hit then return false end
+	local up, gain = Arrows.IsUpgrade(hit[1], o, hit[2])
+	return up, gain, hit[2]
+end
+
 -- The equip prompt's verdict: as Verdict, except for the owned weapon the weapons are compared with
 -- (weapon swap: a weapon in the bags better than the one worn is the base, so not an upgrade over itself
 -- and it gets no arrow): asked whether to wear it, it is compared with the best set WITHOUT it
@@ -60,8 +71,8 @@ local marks = setmetatable({}, { __mode = "k" })
 local gains = setmetatable({}, { __mode = "k" })
 -- Our arrow sits top-right (Polestar's own sits top-left, so both stay readable if the player keeps both).
 -- gain (optional): an upgrade's gain, in green at the icon's bottom as on quest rewards (no text for a
--- non-upgrade: no minus numbers).
-function Arrows.Mark(button, show, gain)
+-- non-upgrade: no minus numbers). other: an upgrade only for the other spec (dual spec): arrow and gain in blue.
+function Arrows.Mark(button, show, gain, other)
 	local t = marks[button]
 	if show and not t then
 		t = button:CreateTexture(nil, "OVERLAY", nil, 4)
@@ -70,6 +81,9 @@ function Arrows.Mark(button, show, gain)
 		marks[button] = t
 	end
 	if t then t:SetShown(show and true or false) end
+	if t and t.SetVertexColor then
+		if other then t:SetVertexColor(0.4, 0.7, 1) else t:SetVertexColor(1, 1, 1) end
+	end
 	local fs = gains[button]
 	local text = show and type(gain) == "number" and gain > 0
 	if text and not fs and button.CreateFontString then
@@ -78,7 +92,7 @@ function Arrows.Mark(button, show, gain)
 		gains[button] = fs
 	end
 	if fs then
-		if text then fs:SetText(string.format("|cff4cff4c%+.1f|r", gain)) end
+		if text then fs:SetText(string.format(other and "|cff66b3ff%+.1f|r" or "|cff4cff4c%+.1f|r", gain)) end
 		fs:SetShown(text and true or false)
 	end
 end
@@ -89,7 +103,12 @@ end
 local function paint(button, link, verdict)
 	if not link then return Arrows.Mark(button, false) end
 	local show, gain = (verdict or Arrows.Verdict)(link)
-	Arrows.Mark(button, show, gain)
+	local other = false
+	if not show and not verdict then -- the default verdict only: an upgrade for the other spec (blue)
+		show, gain = Arrows.OtherVerdict(link)
+		other = show and true or false
+	end
+	Arrows.Mark(button, show, gain, other)
 end
 function Arrows.Paint(button, link, verdict)
 	if ns.Options and ns.Options.Get("arrows") == false then pcall(Arrows.Mark, button, false) return end
