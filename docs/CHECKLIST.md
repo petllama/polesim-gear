@@ -1450,7 +1450,8 @@ A character of level 40+ with dual spec bought and different talents in its two 
 
 - Dual spec (0.8.1): the other spec is compared with the best items you own for it in your bags and on you;
   the bank is not read. The auction house panel and the equip card score your active spec (Settings > Spec
-  changes it). Shift's "how?" breakdown is for the active spec only.
+  changes it). Shift's "how?" breakdown is for the active spec only. The window's equipped strip keeps showing
+  what you wear while it shows the other spec (its badges compare with the other spec's owned set).
 
 - Crafting materials (0.7.24): prices are the cheapest of a vendor (Polestar's data, any vendor that sells it,
   an unlimited one before a limited one), Auctionator's or TSM's last seen auction price, and the addon's own
