@@ -119,6 +119,20 @@ function Prompt.Queue() return queue end
 
 local refresh -- (the card, below)
 
+-- Dual spec: a new item that is an upgrade only for the other spec asks nothing; one chat line per item
+-- (by its key) says to keep it.
+local hinted = {}
+function Prompt.OtherHint(e)
+	if hinted[e.key] then return end
+	local up, gain, cmp = ns.Arrows.OtherVerdict(e.link)
+	if not up or not Prompt.EnoughGain(gain, cmp and cmp.base, ns.Options.Get("askMinPct")) then return end
+	local o = ns.Context.Other()
+	if not o then return end
+	hinted[e.key] = true
+	ns.Print(string.format("%s is an upgrade for your %s spec (%+.1f): keep it for when you switch.", e.link,
+		ns.Spec.Title(o.cls, o.spec), gain))
+end
+
 -- One item: queued when it is an upgrade worth asking about; waits for item data when pending.
 local function consider(e, force)
 	if not Prompt.Active() then return end
@@ -129,6 +143,8 @@ local function consider(e, force)
 		if wait and e.id then
 			waiting[e.id] = waiting[e.id] or {}
 			waiting[e.id][e.key] = e
+		elseif not force then
+			Prompt.OtherHint(e)
 		end
 		return
 	end

@@ -1358,6 +1358,11 @@ ns.RegisterEvent("PLAYER_LEVEL_UP", function()
 	xpDue = now() + Record.LEVEL_DELAY
 	charDue = now() + Record.LEVEL_DELAY
 end)
+-- Dual spec: a swap gets its own sheet (talents, stats), as a level-up does.
+ns.RegisterEvent("ACTIVE_PLAYER_SPECIALIZATION_CHANGED", function()
+	if not sess then return end
+	charDue = now() + Record.LEVEL_DELAY
+end)
 ns.RegisterEvent("UNIT_AURA", onAura)
 ns.RegisterEvent("PLAYER_DEAD", onDead)
 ns.RegisterEvent("PLAYER_ALIVE", onAlive)
