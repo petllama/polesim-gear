@@ -47,7 +47,8 @@ end
 -- Context.Get is nil and SpecUnsupported says so),
 -- level (default 20), codex = false (keep
 -- the caller's _G.Polestar, e.g. the real one), minimap = true (a client Minimap: the button is made),
--- setup = function(ns) (edits the data before anything reads it, e.g. a spec's fixture bands) }
+-- setup = function(ns) (edits the data before anything reads it, e.g. a spec's fixture bands),
+-- other = a spec key (dual spec: Context.Other is that spec, group 2; its base = opts.otherWorn or worn) }
 -- -> fixture
 function F.load(opts)
 	opts = opts or {}
@@ -87,8 +88,21 @@ function F.load(opts)
 		return ns.Equip.OwnedBase(worn, opts.owned, { w = b.w, cls = cls, level = L, rules = s.rules,
 			mhInvs = ns.Browser.Invs({ key = "mainhand" }, b.style, dw), ohInvs = ns.Browser.Invs({ key = "offhand" }, b.style, dw) })
 	end
+	local viewOther, otherSpec = false, opts.other
+	local function otherCtx(L2)
+		local b, l, s = ns.Bands.For(cls, otherSpec, L2 or L)
+		local w2 = opts.otherWorn or worn
+		return { cls = cls, spec = otherSpec, specSource = "talents", group = 2, other = true, level = L2 or L, lo = l, band = b,
+			ref = s.ref, w = b.w, worn = w2, equipped = w2, faction = who[1], classBit = ns.DATA.proficiency[cls].bit,
+			raceBit = who[2], canDw = canDw(cls, L2 or L, b), rules = s.rules }
+	end
 	ns.Context = {
 		CanDw = canDw,
+		Other = function() return otherSpec and otherCtx() or nil end,
+		View = function() if viewOther and otherSpec then return otherCtx() end return ns.Context.Get() end,
+		Viewing = function() return viewOther and otherSpec ~= nil end,
+		SetViewOther = function(on) viewOther = on and true or false ns.Fire("VIEW_SPEC") end,
+		ViewAt = function(L2) if viewOther and otherSpec then return otherCtx(L2) end return ns.Context.At(L2) end,
 		ClassKey = function() return cls end,
 		Unsupported = function() return nil end,
 		SpecUnsupported = function()
