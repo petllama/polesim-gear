@@ -120,14 +120,23 @@ function Prompt.Queue() return queue end
 local refresh -- (the card, below)
 
 -- Dual spec: a new item that is an upgrade only for the other spec asks nothing; one chat line per item
--- (by its key) says to keep it.
-local hinted = {}
+-- (by its key) says to keep it, whatever the equip card's switch and minimum gain (they are about equipping).
+-- The item is compared with the other spec's owned set without itself (Arrows.OtherEquipVerdict); an item
+-- whose data is still loading is looked at again when it comes (GET_ITEM_INFO_RECEIVED).
+local hinted, hintWait = {}, {}
 function Prompt.OtherHint(e)
-	if hinted[e.key] then return end
-	local up, gain, cmp = ns.Arrows.OtherVerdict(e.link)
-	if not up or not Prompt.EnoughGain(gain, cmp and cmp.base, ns.Options.Get("askMinPct")) then return end
+	if hinted[e.key] or not (ns.Context.Other and ns.Context.Other()) then return end
+	local up, _, _, wait = ns.Arrows.EquipVerdict(e.link)
+	if up then return end -- an upgrade for the active spec: the card (or its green arrow) says so
+	local oup, gain, _, owait = ns.Arrows.OtherEquipVerdict(e.link)
+	if not oup then
+		if (wait or owait) and e.id then
+			hintWait[e.id] = hintWait[e.id] or {}
+			hintWait[e.id][e.key] = e
+		end
+		return
+	end
 	local o = ns.Context.Other()
-	if not o then return end
 	hinted[e.key] = true
 	ns.Print(string.format("%s is an upgrade for your %s spec (%+.1f): keep it for when you switch.", e.link,
 		ns.Spec.Title(o.cls, o.spec), gain))
@@ -143,8 +152,6 @@ local function consider(e, force)
 		if wait and e.id then
 			waiting[e.id] = waiting[e.id] or {}
 			waiting[e.id][e.key] = e
-		elseif not force then
-			Prompt.OtherHint(e)
 		end
 		return
 	end
@@ -163,7 +170,10 @@ function Prompt.Scan()
 	for key, e in pairs(now) do
 		if not known[key] then
 			known[key] = true
-			if not first and not baseline and isGear(e.link) then consider(e) end
+			if not first and not baseline and isGear(e.link) then
+				consider(e)
+				Prompt.OtherHint(e)
+			end
 		end
 	end
 	local keep = {}
@@ -433,6 +443,11 @@ ns.RegisterEvent("BAG_UPDATE_DELAYED", function()
 	end)
 end)
 ns.RegisterEvent("GET_ITEM_INFO_RECEIVED", function(id)
+	local hl = id and hintWait[id]
+	if hl then
+		hintWait[id] = nil
+		for _, e in pairs(hl) do Prompt.OtherHint(e) end
+	end
 	local list = id and waiting[id]
 	if not list then return end
 	waiting[id] = nil

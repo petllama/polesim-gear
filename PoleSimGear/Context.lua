@@ -11,6 +11,10 @@ local current, worn, spec, pendingItems = nil, {}, nil, {}
 -- STATE) and the comparison base per band (Equip.OwnedBase over the worn items)
 local owned, bases = nil, {}
 local none = false -- Get found no weights or no band: kept like current (until STATE)
+-- Dual spec: the other spec's context (Context.Other), its nothing-found mark, every gear item in the bags,
+-- and whether the window shows the other spec (cleared with everything else, before SCORES_CHANGED)
+local other, otherNone, ownedAll = nil, false, nil
+local viewOther = false
 local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, PLAYER_TALENT_UPDATE = true,
 	PLAYER_ENTERING_WORLD = true, SPEC = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
 	ACTIVE_TALENT_GROUP_CHANGED = true }
@@ -25,10 +29,11 @@ ns.On("STATE", function(event, arg)
 	if SPEC_EVENTS[event] then spec = nil end
 	current, worn, pendingItems, none = nil, {}, {}, false
 	owned, bases = nil, {}
+	other, otherNone, ownedAll = nil, false, nil
 	ns.Score.ClearCache()
 	ns.Fire("SCORES_CHANGED")
 end)
-ns.On("DB_READY", function() spec, current, none = nil, nil, false end) -- the saved spec choice is known now
+ns.On("DB_READY", function() spec, current, none, other, otherNone = nil, nil, false, nil, false end) -- the saved spec choice is known now
 
 -- A worn item the client had not loaded yet: score again once it has (this event fires for every
 -- item the client loads, so only for those).
@@ -171,6 +176,16 @@ function Context.BaseKey(base)
 	end
 	return table.concat(parts, "/")
 end
+-- Every slot of a base as one string (the other spec's owned set, dual spec): a change rescores.
+function Context.OwnedKey(base)
+	local parts = {}
+	for _, slot in ipairs(SLOTS) do
+		local e = base and base[slot]
+		parts[#parts + 1] = e and (e.inst.id .. ":" .. (e.inst.bonus or 0) .. (e.bag and "b" or "w")) or "-"
+	end
+	return table.concat(parts, "/")
+end
+
 -- The base without one item of the bags (link): what the item itself is compared with when it is the
 -- owned base (the equip prompt asks to wear a new weapon even though it became the base). -> worn table | nil
 function Context.BaseWithout(link)
@@ -190,6 +205,15 @@ Context.OWNED_DELAY = 1
 local ownedQueued = false
 function Context.CheckOwned()
 	ownedQueued = false
+	-- dual spec: the other spec's owned base covers every slot, so any gear change in the bags may move it
+	if other then
+		local fresh = Context.ReadOwned(true)
+		local b = ns.Equip.BestOwned(Context.WornAt(other.cls, other.band), fresh,
+			ownedOpts(other.cls, other.band, other.canDw, other.rules, Context.Level()))
+		if Context.OwnedKey(b) ~= Context.OwnedKey(other.worn) then return ns.Fire("STATE", "OWNED_GEAR") end
+		ownedAll = fresh
+	end
+	if not (ns.Options and ns.Options.Get("ownedBase")) then return end
 	if not current then owned, bases = nil, {} return end -- read fresh by the next Get
 	local fresh = Context.ReadOwned()
 	local b = ns.Equip.OwnedBase(current.equipped, fresh,
@@ -198,7 +222,7 @@ function Context.CheckOwned()
 	if Context.BaseKey(b) ~= current.baseKey then ns.Fire("STATE", "OWNED_WEAPONS") end
 end
 ns.RegisterEvent("BAG_UPDATE_DELAYED", function()
-	if ownedQueued or not (ns.Options and ns.Options.Get("ownedBase")) then return end
+	if ownedQueued or not (other or (ns.Options and ns.Options.Get("ownedBase"))) then return end
 	if not (C_Timer and C_Timer.After) then return end
 	ownedQueued = true
 	C_Timer.After(Context.OWNED_DELAY, Context.CheckOwned)
@@ -276,11 +300,6 @@ end
 -- The other spec (Spec.Other: the inactive group's spec) scored at the character's level, compared with
 -- the best items the character owns for it, worn or in the bags (Equip.BestOwned): its gear usually sits in
 -- the bags. Built on demand, kept until STATE (like Get). -> a context like Get's plus other = true, group | nil
-local other, otherNone, ownedAll = nil, false, nil
-local viewOther = false
-ns.On("STATE", function() other, otherNone, ownedAll = nil, false, nil end)
-ns.On("DB_READY", function() other, otherNone = nil, false end)
-
 -- Every gear item in the bags (Context.ReadOwned(true)), read once until STATE.
 function Context.OwnedAll()
 	if not ownedAll then ownedAll = Context.ReadOwned(true) end
@@ -300,7 +319,11 @@ function Context.Other()
 	if ctx then key, source, group = ns.Spec.Other(ctx.cls) end
 	local band, lo, sd
 	if key then band, lo, sd = ns.Bands.For(ctx.cls, key, ctx.level) end
-	if not band then otherNone = true return nil end
+	if not band then
+		otherNone = true
+		viewOther = false -- the other spec is gone: the window is back on the active spec for good
+		return nil
+	end
 	local canDw = Context.CanDw(ctx.cls, ctx.level, band)
 	local base = otherBase(ctx.cls, band, canDw, sd.rules)
 	other = {
@@ -310,6 +333,18 @@ function Context.Other()
 	}
 	other.baseKey = Context.BaseKey(base)
 	return other
+end
+
+-- The other spec's base without one item of the bags (link): what that item itself is compared with when it
+-- became part of the owned set (a new loot read into the bags). -> base | nil (no other spec)
+function Context.OtherWithout(link)
+	local o = Context.Other()
+	if not o then return nil end
+	local list, skipped = {}, false
+	for _, inst in ipairs(Context.OwnedAll()) do
+		if not skipped and inst.link == link then skipped = true else list[#list + 1] = inst end
+	end
+	return ns.Equip.BestOwned(Context.WornAt(o.cls, o.band), list, ownedOpts(o.cls, o.band, o.canDw, o.rules, Context.Level()))
 end
 
 -- What the window shows: the other spec while the player switched to it (SetViewOther) and it exists, else

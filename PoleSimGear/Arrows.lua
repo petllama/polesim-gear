@@ -43,6 +43,22 @@ function Arrows.OtherVerdict(link)
 	return up, gain, hit[2]
 end
 
+-- The other spec's verdict for a new item that may already be part of its owned base (the keep-it line):
+-- compared with the owned base WITHOUT it (Context.OtherWithout). -> isUpgrade, gain, cmp, waiting
+function Arrows.OtherEquipVerdict(link)
+	local o = ns.Context.Other and ns.Context.Other()
+	if not (o and type(link) == "string") then return false end
+	local hit, wait = ns.Tooltip.Lookup(link, o)
+	if not hit then return false, nil, nil, wait and true or false end
+	local cmp = hit[2]
+	if cmp.equipped and ns.Context.OtherWithout then
+		local base = ns.Context.OtherWithout(link)
+		if base then cmp = ns.Equip.Compare(hit[1], o.w, o.cls, base, o.canDw, o.rules) end
+	end
+	local up, gain = Arrows.IsUpgrade(hit[1], o, cmp)
+	return up, gain, cmp, wait and true or false
+end
+
 -- The equip prompt's verdict: as Verdict, except for the owned weapon the weapons are compared with
 -- (weapon swap: a weapon in the bags better than the one worn is the base, so not an upgrade over itself
 -- and it gets no arrow): asked whether to wear it, it is compared with the best set WITHOUT it
