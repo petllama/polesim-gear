@@ -12,7 +12,7 @@ Tab.view = view
 local BAR = 120 -- the longest bar (the top weight), Tab.Layout's
 
 local function bandsNow()
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not ctx then return nil end
 	local bands = ns.View.Bands(ctx.cls, ctx.spec)
 	return ctx, bands, ns.View.BandIndex(bands, ctx.level)
@@ -114,7 +114,8 @@ local function radios(p, ctx)
 	for i, k in ipairs(keys) do
 		local b = S.Radio(p, k[2], function()
 			if not ns.char then return end
-			ns.char.spec = k[1]
+			local c = ns.Context.View() -- dual spec: the choice of the spec the window shows
+			ns.Spec.SetChosen((c and c.group) or ns.Spec.ActiveGroup(), k[1])
 			view.band = nil
 			ns.Fire("STATE", "SPEC") -- as /psg spec: read the spec again, rescore, rebuild
 			ns.Window.Refresh()
@@ -145,7 +146,7 @@ function Tab.Refresh(p)
 		return S.SetList(p.list, {})
 	end
 	radios(p, ctx)
-	local chosen = ns.char and ns.char.spec or "auto"
+	local chosen = ns.Spec.Chosen(ctx.group or ns.Spec.ActiveGroup()) or "auto"
 	for _, b in ipairs(p.radios) do b:Set(b.spec == chosen) end
 	p.specSub:SetText(format("Now: %s, %s", ns.Spec.Title(ctx.cls, ctx.spec),
 		ctx.specSource == "chosen" and "your choice" or (ctx.specSource == "talents" and "from your talents" or "the default (talents not read yet)")))

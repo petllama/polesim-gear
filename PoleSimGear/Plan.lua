@@ -135,7 +135,7 @@ function Plan.Why(model, key, pick, ahead, filters)
 	local r = find(model.now[key]) or find((model.coming or {})[key]) or find((model.under2h or {})[key])
 	if not r and (key == "mainhand" or key == "offhand") then
 		-- weapon swap: the pick is the owned weapon in the bags the weapons are compared with
-		local ctx = ns.Context and ns.Context.Get()
+		local ctx = ns.Context and ns.Context.View()
 		for _, slot in ipairs({ 16, 17 }) do
 			local e = ctx and ctx.worn and ctx.worn[slot]
 			if e and e.bag and ns.Browser.KeyOf(e.inst) == pick then return "in your bags: your best weapon, the base of the comparisons" end

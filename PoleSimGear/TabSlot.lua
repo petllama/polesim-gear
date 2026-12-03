@@ -15,7 +15,7 @@ function Tab.Rows()
 	local key, v = st.slot, ns.Options.View()
 	-- weapons pair with the other hand's pick when there is one; All gear also lists the pairs that do
 	-- not beat a worn two-hander (negative)
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local other = key == "mainhand" and "offhand" or key == "offhand" and "mainhand" or nil
 	local opts = { partner = other and ctx and ns.Plan.Get(ctx.spec, other) or nil, all = v.show == "all" }
 	if st.all and st.all.key == key then

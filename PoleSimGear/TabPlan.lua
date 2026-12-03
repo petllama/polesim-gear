@@ -162,7 +162,7 @@ local function fill(row, e)
 	row.choose:SetShown(def ~= nil and (e.entry ~= nil or e.row ~= nil))
 	if e.row and def then
 		-- wishlist rows: "Plan" sets the item as the slot's plan ("Picked" once it is)
-		local ctx = ns.Context.Get()
+		local ctx = ns.Context.View()
 		local mine = ctx and ns.Plan.Get(ctx.spec, def.key) == ns.Browser.KeyOf(e.row.c.inst)
 		row.choose.label:SetText(mine and (S.Colour(C.pick) .. "Picked|r") or "Plan")
 		row.choose.tip = mine and "Your pick for this slot (click: back to the suggestion)" or "Set as plan for this slot"
@@ -227,7 +227,7 @@ end
 
 function Tab.Entries()
 	local st = ns.Window.state
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not st.model then
 		return { { empty = st.building and "Scoring items..." or (st.why or "Nothing to show") } }
 	end
@@ -299,7 +299,7 @@ end
 function Tab.CurrentTooltip(row, cell)
 	local e = row.e
 	if not (e and e.def and e.worn) then return end
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local slot = e.def.slot
 	if ctx and ctx.worn[slot] ~= e.worn and ctx.worn[slot + 1] == e.worn then slot = slot + 1 end
 	GameTooltip:SetOwner(cell, "ANCHOR_RIGHT")
@@ -333,7 +333,7 @@ function Tab.Click(row, button)
 	local q = Tab.QuestOf(e)
 	if q and ns.Lookup.Click(q.questId, button) then return end
 	if button ~= "RightButton" then return ns.Window.OpenSlot(e.def.key) end
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not ctx then return end
 	local r = planRow(e)
 	local inst = r and r.c.inst or (e.entry and e.entry.missing and ns.View.Inst(e.entry.missing.id, e.entry.missing.bonus))

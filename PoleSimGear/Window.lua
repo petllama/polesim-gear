@@ -58,7 +58,7 @@ function Win.ProfKey(profs)
 end
 
 function Win.Env()
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not ctx then
 		return nil, (ns.Context.SpecUnsupported and ns.Context.SpecUnsupported()) or "no weights for this character"
 	end
@@ -86,7 +86,7 @@ function Win.Env()
 		player = { faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit, completed = completed, profs = profs },
 		routeStep = ns.Route.StepOf, keep = Win.Keep(ctx.spec),
 		at = function(L)
-			local a = ns.Context.At(L)
+			local a = ns.Context.ViewAt(L)
 			if not a then return { w = {}, worn = {}, style = "any" } end
 			return { w = a.w, worn = a.worn, style = a.band.style, canDw = a.canDw }
 		end,
@@ -95,7 +95,7 @@ end
 
 -- The view state for View/Plan: { spec, filters, ahead, show }
 function Win.St()
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local v = ns.Options.View()
 	return { spec = ctx and ctx.spec, filters = v.filters, ahead = v.ahead, show = v.show,
 		preferQuest = ns.Options.Get("preferQuest") }
@@ -291,7 +291,7 @@ end
 -- This redraw's View.PlanEntries by show mode (the strip and the Gear Plan tab share one pass).
 local pass
 function Win.PlanEntries(show)
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not (ctx and state.model) then return nil end
 	if pass and pass[show] then return pass[show] end
 	local st = Win.St()
@@ -312,7 +312,7 @@ function Win.UpdateTitle(f)
 end
 
 local function redrawAll()
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	Win.UpdateTitle(frame)
 	if Win.UpdateHeader then Win.UpdateHeader(frame, ctx) end
 	if Win.UpdateLeft then Win.UpdateLeft(frame) end
@@ -404,7 +404,7 @@ function Win.AheadText(a, level)
 	return format("+%d level%s (%d)", a, a == 1 and "" or "s", math.min(60, level + a))
 end
 function Win.AheadList()
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local out = {}
 	for a = 0, ns.Options.AHEAD_MAX do out[#out + 1] = { value = a, text = Win.AheadText(a, ctx and ctx.level or 1) } end
 	return out
@@ -463,19 +463,35 @@ function Win.CreateHeader(f)
 	h.who:SetPoint("TOPLEFT", 60, -14)
 	h.spec = S.Text(c1, 13, C.sub)
 	h.spec:SetPoint("TOPLEFT", 60, -34)
+	h.spec:SetWidth(152)
+	-- dual spec: the card switches the window between the active spec and the other one
+	h.specCard = c1
+	c1:EnableMouse(true)
+	c1:SetScript("OnMouseUp", function() Win.ToggleSpecView() end)
+	c1:SetScript("OnEnter", function(self)
+		local line = Win.SpecViewTip()
+		if not line then return end
+		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+		GameTooltip:AddLine("Your two specs", 1, 1, 1)
+		GameTooltip:AddLine(line, 0.8, 0.8, 0.8, true)
+		GameTooltip:Show()
+	end)
+	c1:SetScript("OnLeave", GameTooltip_Hide)
 	local c2 = S.Panel(f, 240, -52, 112, 62)
 	local l2 = S.Text(c2, 11, C.label)
 	l2:SetPoint("TOP", 0, -6)
 	l2:SetText("Gear score")
+	h.scoreLabel = l2
 	h.score = S.Text(c2, 20, C.green)
 	h.score:SetPoint("TOP", 0, -26)
 	c2:EnableMouse(true)
 	c2:SetScript("OnEnter", function(self)
-		local ctx = ns.Context.Get()
+		local ctx = ns.Context.View()
 		if not ctx then return end
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
-		GameTooltip:AddLine("Gear score", 1, 1, 1)
-		GameTooltip:AddLine(format("The sum of what you wear, in points of %s (weights of levels %d-%d).",
+		GameTooltip:AddLine(ctx.other and "Owned set" or "Gear score", 1, 1, 1)
+		GameTooltip:AddLine(format(ctx.other and "The sum of your best items for %s, worn or in the bags, in points of %s (weights of levels %d-%d)."
+			or "%sThe sum of what you wear, in points of %s (weights of levels %d-%d).", ctx.other and ns.Spec.Title(ctx.cls, ctx.spec) or "",
 			ns.DATA.statLabels[ctx.ref] or ctx.ref, ctx.lo, ctx.band.upTo), 0.8, 0.8, 0.8, true)
 		GameTooltip:Show()
 	end)
@@ -513,6 +529,33 @@ function Win.CreateHeader(f)
 	h.ahead:SetPoint("TOPLEFT", 8, -28)
 end
 
+-- Dual spec: the header's spec line. One spec: "<Spec>" (+ " (auto)" unless chosen). Two: "<Active> / <Other>",
+-- the one the window shows in white, the other grey.
+local WHITE, DIM = "|cffffffff", "|cff8c8c8c"
+function Win.SpecText(ctx)
+	local o = ns.Context.Other and ns.Context.Other()
+	if not o then return ns.Spec.Title(ctx.cls, ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)") end
+	local active = ns.Context.Get()
+	local a, b = ns.Spec.Title(o.cls, active and active.spec or ctx.spec), ns.Spec.Title(o.cls, o.spec)
+	if ctx.other then return DIM .. a .. "|r / " .. WHITE .. b .. "|r" end
+	return WHITE .. a .. "|r / " .. DIM .. b .. "|r"
+end
+-- The spec card's hover line (nil without an other spec).
+function Win.SpecViewTip()
+	local o = ns.Context.Other and ns.Context.Other()
+	if not o then return nil end
+	local active = ns.Context.Get()
+	local a, b = ns.Spec.Title(o.cls, active and active.spec or ""), ns.Spec.Title(o.cls, o.spec)
+	if ns.Context.Viewing() then
+		return format("Showing %s (your other spec): compared with the best items you own for it, bags included. Click: back to %s.", b, a)
+	end
+	return format("Showing %s (the spec you are in). Click: show %s, your other spec.", a, b)
+end
+function Win.ToggleSpecView()
+	if not (ns.Context.Other and ns.Context.Other()) then return end
+	ns.Context.SetViewOther(not ns.Context.Viewing())
+end
+
 function Win.UpdateHeader(f, ctx)
 	local h = f.header
 	if not ctx then
@@ -531,7 +574,8 @@ function Win.UpdateHeader(f, ctx)
 	local tc = CLASS_ICON_TCOORDS and CLASS_ICON_TCOORDS[file or ""]
 	if tc then h.classIcon:SetTexCoord(tc[1], tc[2], tc[3], tc[4]) end
 	h.who:SetText(format("Level %d %s", ctx.level, className or ""))
-	h.spec:SetText(ns.Spec.Title(ctx.cls, ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)"))
+	h.spec:SetText(Win.SpecText(ctx))
+	if h.scoreLabel then h.scoreLabel:SetText(ctx.other and "Owned set" or "Gear score") end
 	-- gear score = the items really worn (ctx.equipped), not the owned weapons the upgrades are compared
 	-- with (weapon swap): it describes the character as it stands
 	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.equipped or ctx.worn)))
@@ -603,7 +647,7 @@ function Win.SlotPlanLine(slot)
 	local info = Win.badges and Win.badges[slot]
 	if not Win.badges then return nil end
 	if not info and slot == 17 and state.model then
-		local ctx = ns.Context.Get()
+		local ctx = ns.Context.View()
 		local st = Win.St()
 		local _, oh = ns.View.Weapons(state.model, ctx and ctx.worn or {}, st, st.ahead)
 		if oh.twoHander then return "Uses the two-hander: nothing to plan for the off hand", 0.6, 0.6, 0.6 end
@@ -620,7 +664,7 @@ end
 -- comparison base comes from the bags -> "Weapons are compared with <set> ...", else nil.
 function Win.OwnedLine(slot)
 	if slot ~= 16 and slot ~= 17 then return nil end
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local text = ctx and ns.Equip.OwnedText(ctx.worn)
 	if not text then return nil end
 	return "Weapon upgrades are compared with " .. text .. ", the best weapons you own (Settings: "
@@ -866,11 +910,11 @@ ns.RegisterEvent("ITEM_DATA_LOAD_RESULT", itemLoaded)
 -- on a pick; Sources: the place's other sources)
 function Win.RowTooltip(owner, r, hint, extra)
 	if not (r and r.c) then return end
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not ctx then return end
 	-- a coming level's band; none (no weights there): no "how?" rather than another band's weights
 	local band
-	if r.at then band = ns.Context.At(r.at) else band = ctx end
+	if r.at then band = ns.Context.ViewAt(r.at) else band = ctx end
 	local inst = r.c.inst
 	Win.ItemTip(owner, inst, function() Win.RowLines(r, ctx, band, hint, extra) end)
 end
@@ -938,7 +982,7 @@ function Win.SuggestedKey(key)
 	local e
 	if key == "mainhand" or key == "offhand" then
 		-- the weapon set's hand (an off hand under a two-hander set: none)
-		local ctx = ns.Context.Get()
+		local ctx = ns.Context.View()
 		local mh, oh = ns.View.Weapons(m, ctx and ctx.worn or {}, st, st.ahead)
 		e = key == "mainhand" and mh or oh
 		local r = e.isPick and e.suggestion or e.plan
@@ -952,7 +996,7 @@ end
 -- (the pick's own row says "Your pick", the Gear Plan's suggestion "Suggested") and its click.
 -- slotList: Slot Upgrades (marks the suggestion; its first row when there is no plan pass); Sources: no mark.
 function Win.PlanLabel(btn, d, slotList)
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local pick = ctx and ns.Plan.Get(ctx.spec, d.slot.key)
 	local key = ns.Browser.KeyOf(d.c.inst)
 	local suggested, near = false, nil
@@ -980,7 +1024,7 @@ end
 -- Set an upgrade row d ({ c, slot }) as the slot's plan, or back to the suggestion when it already is
 -- (Gear Plan's wishlist rows, Slot Upgrades, Sources).
 function Win.PlanAction(d)
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if not (d and d.c and ctx) then return end
 	if ns.Plan.Get(ctx.spec, d.slot.key) == ns.Browser.KeyOf(d.c.inst) then
 		ns.Plan.Clear(ctx.spec, d.slot.key)
@@ -1000,6 +1044,7 @@ local function rebuild()
 	if visible() then Win.Build() end
 end
 ns.On("SCORES_CHANGED", rebuild)
+ns.On("VIEW_SPEC", rebuild) -- dual spec: the window switched to the other spec (other weights and base)
 -- Polestar moved on (a step, a tab, a guide): each quest source's route is read again in place
 -- (Route.Upcoming, cached per quest) and the rows redrawn; the scores did not change, so no rebuild.
 local function reroute()
@@ -1064,7 +1109,7 @@ function Win.KeepPending()
 	local pending = state.pending
 	state.pending = nil
 	if not (pending and state.model) then return false end
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	local want = ctx and Win.Keep(ctx.spec) or {}
 	for k in pairs(pending) do
 		if want[k] and not state.keep[k] then
@@ -1079,7 +1124,7 @@ function Win.KeepPending()
 	return false
 end
 ns.On("PLAN_CHANGED", function(spec, key)
-	local ctx = ns.Context.Get()
+	local ctx = ns.Context.View()
 	if spec and key and ctx and spec == ctx.spec then return kept(ns.Plan.Get(spec, key)) end
 	redraw()
 end)

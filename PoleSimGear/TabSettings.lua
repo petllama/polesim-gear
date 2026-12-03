@@ -80,6 +80,18 @@ local function layoutLeft(p, hasPolestar)
 	end
 	p.specLabel:ClearAllPoints(); p.specLabel:SetPoint("TOPLEFT", 16, y)
 	p.spec:ClearAllPoints(); p.spec:SetPoint("TOPLEFT", 240, y + 5)
+	-- dual spec: one dropdown per spec group, the active group's first
+	local dual = ns.Spec.Groups() > 1
+	local g = ns.Spec.ActiveGroup()
+	p.specLabel:SetText(dual and string.format("Spec %d (active)", g) or "Spec")
+	p.spec2Label:SetShown(dual)
+	p.spec2:SetShown(dual)
+	if dual then
+		y = y - 30
+		p.spec2Label:SetText(string.format("Spec %d", 3 - g))
+		p.spec2Label:ClearAllPoints(); p.spec2Label:SetPoint("TOPLEFT", 16, y)
+		p.spec2:ClearAllPoints(); p.spec2:SetPoint("TOPLEFT", 240, y + 5)
+	end
 	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 22)
 end
 
@@ -128,7 +140,9 @@ function Tab.Create(parent)
 	local sl = S.Text(p, 12, C.text)
 	sl:SetText("Spec")
 	p.specLabel = sl
-	p.spec = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return ((ns.char and ns.char.spec) or "auto") == v end, Tab.SetSpec)
+	p.spec = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return (ns.Spec.Chosen(ns.Spec.ActiveGroup()) or "auto") == v end, Tab.SetSpec)
+	p.spec2Label = S.Text(p, 12, C.text)
+	p.spec2 = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return (ns.Spec.Chosen(3 - ns.Spec.ActiveGroup()) or "auto") == v end, Tab.SetSpec2)
 	p.healer = S.Text(p, 11, C.label)
 	p.healer:SetWidth(560)
 	p.healer:SetText(Tab.HEALER_NOTE)
@@ -218,13 +232,16 @@ function Tab.SpecList()
 	for _, k in ipairs(cls and ns.Spec.Keys(cls) or {}) do out[#out + 1] = { value = k, text = ns.Spec.Title(cls, k) } end
 	return out
 end
-function Tab.SetSpec(v)
+-- group: the spec group whose choice it is (default: the active one; dual spec)
+function Tab.SetSpec(v, group)
 	if not ns.char then return end
-	ns.char.spec = v
+	ns.Spec.SetChosen(group or ns.Spec.ActiveGroup(), v)
 	if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
 	ns.Fire("STATE", "SPEC") -- as /psg spec: read the spec again, rescore, rebuild
 	ns.Window.Refresh()
 end
+-- The other group's dropdown (dual spec).
+function Tab.SetSpec2(v) Tab.SetSpec(v, 3 - ns.Spec.ActiveGroup()) end
 -- (Restoration, Holy, Discipline: kill-sim weights, the website's)
 Tab.HEALER_NOTE = "Healer specs' weights are for leveling (killing while questing), not dungeon healing."
 
@@ -260,6 +277,7 @@ function Tab.Refresh(p)
 	p.promptNote:SetText(Tab.PromptNote())
 	p.minGain:Update()
 	p.spec:Update()
+	p.spec2:Update()
 	for _, b in ipairs(p.recChecks) do b:Set(b.get()) end
 	p.recEvery:Update()
 	p.recStatus:SetText(ns.Record.Status())
