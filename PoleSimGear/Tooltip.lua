@@ -90,8 +90,8 @@ local function lookup(link, ctx)
 end
 Tooltip.Lookup = lookup
 
--- The other spec's line (dual spec): cmp (Equip.Compare against the other spec's owned base), o
--- (Context.Other) -> { "<Spec> (other spec)", gain text, left color, right color }
+-- The other spec's line (dual spec / manual off-spec): cmp (Equip.Compare against the other spec's owned base), o
+-- (Context.Other) -> { "<Spec> (other spec|off-spec)", gain text, left color, right color }
 local BLUE = { 0.4, 0.7, 1 }
 function Tooltip.OtherLine(cmp, o)
 	local right, color
@@ -107,19 +107,366 @@ function Tooltip.OtherLine(cmp, o)
 	return { oname .. (o.group == "off" and " (off-spec)" or " (other spec)"), right, BLUE, color }
 end
 
--- The score lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown for any
--- starred item whether or not it is scored and whatever the switch says (one line).
+-- Visual tooltip cards (GameTooltip_InsertFrame) ---------------------------------------------------------
+-- Native classic WoW icons per spec (and per class for Dungeon Healing mode).
+local SPEC_ICON = {
+	["priest/discipline"] = "Interface\\Icons\\Spell_Holy_WordFortitude",
+	["priest/holy"] = "Interface\\Icons\\Spell_Holy_HolyBolt",
+	["priest/shadow"] = "Interface\\Icons\\Spell_Shadow_Shadowform",
+	["mage/arcane"] = "Interface\\Icons\\Spell_Holy_MagicalSentry",
+	["mage/fire"] = "Interface\\Icons\\Spell_Fire_FireBolt02",
+	["mage/frost"] = "Interface\\Icons\\Spell_Frost_FrostBolt02",
+	["warlock/affliction"] = "Interface\\Icons\\Spell_Shadow_DeathCoil",
+	["warlock/demonology"] = "Interface\\Icons\\Spell_Shadow_SummonVoidWalker",
+	["warlock/destruction"] = "Interface\\Icons\\Spell_Shadow_RainOfFire",
+	["druid/balance"] = "Interface\\Icons\\Spell_Nature_StarFall",
+	["druid/feral"] = "Interface\\Icons\\Ability_Druid_CatForm",
+	["druid/bear"] = "Interface\\Icons\\Ability_Racial_BearForm",
+	["druid/restoration"] = "Interface\\Icons\\Spell_Nature_HealingTouch",
+	["shaman/elemental"] = "Interface\\Icons\\Spell_Nature_Lightning",
+	["shaman/enhancement"] = "Interface\\Icons\\Spell_Nature_LightningShield",
+	["shaman/restoration"] = "Interface\\Icons\\Spell_Nature_MagicImmunity",
+	["paladin/holy"] = "Interface\\Icons\\Spell_Holy_HolyBolt",
+	["paladin/protection"] = "Interface\\Icons\\Spell_Holy_DevotionAura",
+	["paladin/retribution"] = "Interface\\Icons\\Spell_Holy_AuraOfLight",
+	["warrior/arms"] = "Interface\\Icons\\Ability_Warrior_SavageBlow",
+	["warrior/fury"] = "Interface\\Icons\\Ability_Warrior_InnerRage",
+	["warrior/protection"] = "Interface\\Icons\\Ability_Warrior_DefensiveStance",
+	["rogue/assassination"] = "Interface\\Icons\\Ability_Rogue_Eviscerate",
+	["rogue/combat"] = "Interface\\Icons\\Ability_BackStab",
+	["rogue/subtlety"] = "Interface\\Icons\\Ability_Stealth",
+	["hunter/beastmastery"] = "Interface\\Icons\\Ability_Hunter_BeastTaming",
+	["hunter/marksmanship"] = "Interface\\Icons\\Ability_Marksmanship",
+	["hunter/survival"] = "Interface\\Icons\\Ability_Hunter_SwiftStrike",
+}
+local HEAL_ICON = {
+	priest = "Interface\\Icons\\Spell_Holy_FlashHeal",
+	paladin = "Interface\\Icons\\Spell_Holy_HolyBolt",
+	shaman = "Interface\\Icons\\Spell_Nature_MagicImmunity",
+	druid = "Interface\\Icons\\Spell_Nature_HealingTouch",
+}
+local function specIcon(cls, spec, mode)
+	if mode == "dungeon_heal" and HEAL_ICON[cls] then return HEAL_ICON[cls] end
+	return SPEC_ICON[(cls or "") .. "/" .. (spec or "")] or "Interface\\Icons\\INV_Misc_QuestionMark"
+end
+Tooltip.SpecIcon = specIcon
+
+local function shortName(s, max)
+	if type(s) ~= "string" then return "" end
+	max = max or 22
+	if #s <= max then return s end
+	return s:sub(1, max - 3) .. "..."
+end
+
+-- What the item is compared against ("vs Catacomb Cloak", "vs both hands", "vs empty slot").
+function Tooltip.VsText(cmp, ctx)
+	if not cmp or cmp.equipped or cmp.blocked then return "" end
+	if cmp.note == "replaces main and off hand" then return "vs both hands" end
+	if cmp.vsOwned and ns.Equip and ns.Equip.OwnedText then
+		local t = ns.Equip.OwnedText(ctx.worn)
+		if t then return "vs " .. shortName(t, 24) end
+	end
+	local e = ctx and ctx.worn and cmp.slot and ctx.worn[cmp.slot]
+	if e and e.inst and e.inst.name then return "vs " .. shortName(e.inst.name, 22) end
+	return "vs empty slot"
+end
+
+local function makeBox(parent)
+	local b = CreateFrame("Frame", nil, parent)
+	b.bg = b:CreateTexture(nil, "BACKGROUND")
+	b.bg:SetAllPoints()
+	b.edges = {}
+	local pts = {
+		{ "TOPLEFT", "TOPRIGHT", 1, true },
+		{ "BOTTOMLEFT", "BOTTOMRIGHT", 1, true },
+		{ "TOPLEFT", "BOTTOMLEFT", 1, false },
+		{ "TOPRIGHT", "BOTTOMRIGHT", 1, false },
+	}
+	for i, p in ipairs(pts) do
+		local t = b:CreateTexture(nil, "BORDER")
+		t:SetPoint(p[1], b, p[1])
+		t:SetPoint(p[2], b, p[2])
+		if p[4] then t:SetHeight(p[3]) else t:SetWidth(p[3]) end
+		b.edges[i] = t
+	end
+	function b:SetTheme(bg, border)
+		self.bg:SetColorTexture(bg[1], bg[2], bg[3], bg[4] or 0.9)
+		for _, t in ipairs(self.edges) do t:SetColorTexture(border[1], border[2], border[3], border[4] or 1) end
+	end
+	return b
+end
+
+local function makeText(parent, template, size, r, g_, b)
+	local fs = parent:CreateFontString(nil, "OVERLAY", template or "GameFontHighlightSmall")
+	if fs.GetFont and fs.SetFont then
+		local f, _, fl = fs:GetFont()
+		if f then fs:SetFont(f, size, fl) end
+	end
+	if r then fs:SetTextColor(r, g_, b) end
+	return fs
+end
+
+local function setArrow(tex, dir, r, g_, b)
+	if not dir then tex:Hide() return end
+	if tex.SetAtlas then tex:SetAtlas("bags-greenarrow", false) end
+	if tex.SetRotation then
+		tex:SetRotation(dir == "down" and math.pi or 0)
+	end
+	if tex.SetVertexColor then tex:SetVertexColor(r, g_, b, 1) end
+	tex:Show()
+end
+
+local CARD_W = 296
+local THEME_UP = { { 0.07, 0.16, 0.10, 0.92 }, { 0.22, 0.80, 0.44, 0.95 } }
+local THEME_EQ = { { 0.08, 0.12, 0.18, 0.90 }, { 0.30, 0.55, 0.82, 0.85 } }
+local THEME_BAD = { { 0.16, 0.08, 0.08, 0.90 }, { 0.72, 0.28, 0.28, 0.90 } }
+local THEME_NEUTRAL = { { 0.10, 0.10, 0.13, 0.90 }, { 0.32, 0.33, 0.38, 0.85 } }
+local THEME_OFF_UP = { { 0.07, 0.13, 0.21, 0.92 }, { 0.32, 0.66, 1.00, 0.95 } }
+local THEME_OFF_EQ = { { 0.09, 0.11, 0.15, 0.88 }, { 0.28, 0.36, 0.48, 0.75 } }
+
+local cards = setmetatable({}, { __mode = "k" })
+local function getCard(tooltip)
+	local c = cards[tooltip]
+	if c then return c end
+	c = CreateFrame("Frame", nil, tooltip)
+	c:SetSize(CARD_W, 80)
+
+	-- Header divider + PoleSim Gear title + level band
+	c.div = c:CreateTexture(nil, "ARTWORK")
+	c.div:SetPoint("TOPLEFT", 0, -2)
+	c.div:SetPoint("TOPRIGHT", 0, -2)
+	c.div:SetHeight(1)
+	c.div:SetColorTexture(0.32, 0.32, 0.36, 0.7)
+
+	c.brandIcon = c:CreateTexture(nil, "ARTWORK")
+	c.brandIcon:SetSize(13, 13)
+	c.brandIcon:SetPoint("TOPLEFT", 2, -6)
+	c.brandIcon:SetTexture("Interface\\Icons\\INV_Misc_PocketWatch_01")
+	if c.brandIcon.SetTexCoord then c.brandIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+
+	c.brand = makeText(c, "GameFontNormal", 12, 1, 0.82, 0)
+	c.brand:SetPoint("LEFT", c.brandIcon, "RIGHT", 5, 0)
+	c.brand:SetText("PoleSim Gear")
+
+	c.bandTag = makeText(c, "GameFontHighlightSmall", 10, 0.65, 0.67, 0.72)
+	c.bandTag:SetPoint("TOPRIGHT", -2, -7)
+
+	-- Primary spec card
+	local m = makeBox(c)
+	c.main = m
+	m:SetPoint("TOPLEFT", 0, -23)
+	m:SetPoint("TOPRIGHT", 0, -23)
+	m:SetHeight(56)
+
+	m.icon = m:CreateTexture(nil, "ARTWORK")
+	m.icon:SetSize(16, 16)
+	m.icon:SetPoint("TOPLEFT", 8, -7)
+	if m.icon.SetTexCoord then m.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+
+	m.score = makeText(m, "GameFontHighlight", 13, 1, 1, 1)
+	m.score:SetPoint("TOPRIGHT", -8, -7)
+
+	m.spec = makeText(m, "GameFontNormal", 12, 0.96, 0.82, 0.45)
+	m.spec:SetPoint("LEFT", m.icon, "RIGHT", 6, 0)
+	m.spec:SetPoint("RIGHT", m.score, "LEFT", -8, 0)
+	if m.spec.SetJustifyH then m.spec:SetJustifyH("LEFT") end
+	if m.spec.SetWordWrap then m.spec:SetWordWrap(false) end
+
+	m.arrow = m:CreateTexture(nil, "ARTWORK")
+	m.arrow:SetSize(12, 12)
+	m.arrow:SetPoint("TOPLEFT", 10, -27)
+
+	m.delta = makeText(m, "GameFontNormal", 12, 0.3, 1, 0.45)
+	m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
+
+	m.vs = makeText(m, "GameFontHighlightSmall", 11, 0.74, 0.76, 0.80)
+	m.vs:SetPoint("TOPRIGHT", -8, -27)
+	m.vs:SetPoint("LEFT", m.delta, "RIGHT", 8, 0)
+	if m.vs.SetJustifyH then m.vs:SetJustifyH("RIGHT") end
+	if m.vs.SetWordWrap then m.vs:SetWordWrap(false) end
+
+	m.sub = makeText(m, "GameFontHighlightSmall", 10, 0.64, 0.66, 0.72)
+	m.sub:SetPoint("BOTTOMLEFT", 8, 6)
+
+	m.hint = makeText(m, "GameFontHighlightSmall", 10, 0.56, 0.58, 0.64)
+	m.hint:SetPoint("BOTTOMRIGHT", -8, 6)
+
+	-- Secondary compact off-spec / other-spec card
+	local o = makeBox(c)
+	c.off = o
+	o:SetPoint("TOPLEFT", m, "BOTTOMLEFT", 0, -4)
+	o:SetPoint("TOPRIGHT", m, "BOTTOMRIGHT", 0, -4)
+	o:SetHeight(24)
+
+	o.icon = o:CreateTexture(nil, "ARTWORK")
+	o.icon:SetSize(14, 14)
+	o.icon:SetPoint("LEFT", 8, 0)
+	if o.icon.SetTexCoord then o.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+
+	o.score = makeText(o, "GameFontHighlightSmall", 11, 0.95, 0.95, 0.98)
+	o.score:SetPoint("RIGHT", -8, 0)
+
+	o.delta = makeText(o, "GameFontNormalSmall", 11, 0.4, 0.78, 1)
+	o.delta:SetPoint("RIGHT", o.score, "LEFT", -8, 0)
+
+	o.arrow = o:CreateTexture(nil, "ARTWORK")
+	o.arrow:SetSize(10, 10)
+	o.arrow:SetPoint("RIGHT", o.delta, "LEFT", -3, 0)
+
+	o.spec = makeText(o, "GameFontNormalSmall", 11, 0.92, 0.80, 0.48)
+	o.spec:SetPoint("LEFT", o.icon, "RIGHT", 5, 0)
+	o.spec:SetPoint("RIGHT", o.arrow, "LEFT", -6, 0)
+	if o.spec.SetJustifyH then o.spec:SetJustifyH("LEFT") end
+	if o.spec.SetWordWrap then o.spec:SetWordWrap(false) end
+
+	cards[tooltip] = c
+	return c
+end
+
+local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
+	local c = getCard(tooltip)
+	c:SetWidth(CARD_W)
+	c.bandTag:SetText(format("Lvl %d-%d", ctx.lo, ctx.band.upTo))
+
+	local m = c.main
+	local specName = ns.Spec and ns.Spec.Display and ns.Spec.Display(ctx.cls, ctx.spec, ctx.mode) or title(ctx.spec)
+	m.icon:SetTexture(specIcon(ctx.cls, ctx.spec, ctx.mode))
+	m.spec:SetText(specName)
+	m.score:SetText(format("%.1f", cmp.score))
+
+	if cmp.equipped then
+		m:SetTheme(THEME_EQ[1], THEME_EQ[2])
+		setArrow(m.arrow, nil)
+		m.delta:ClearAllPoints()
+		m.delta:SetPoint("TOPLEFT", 8, -27)
+		m.delta:SetTextColor(0.45, 0.78, 1)
+		m.delta:SetText(cmp.owned and "Best you have (in bags)" or "Equipped")
+	elseif cmp.blocked then
+		m:SetTheme(THEME_BAD[1], THEME_BAD[2])
+		setArrow(m.arrow, nil)
+		m.delta:ClearAllPoints()
+		m.delta:SetPoint("TOPLEFT", 8, -27)
+		m.delta:SetTextColor(1, 0.42, 0.42)
+		m.delta:SetText("Not for " .. title(ctx.spec))
+	elseif cmp.gain > 1e-6 then
+		m:SetTheme(THEME_UP[1], THEME_UP[2])
+		setArrow(m.arrow, "up", 0.25, 0.98, 0.50)
+		m.delta:ClearAllPoints()
+		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
+		m.delta:SetTextColor(0.30, 1, 0.50)
+		m.delta:SetText(format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or ""))
+	elseif cmp.gain < -1e-6 then
+		m:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
+		setArrow(m.arrow, "down", 1, 0.38, 0.38)
+		m.delta:ClearAllPoints()
+		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
+		m.delta:SetTextColor(1, 0.44, 0.44)
+		m.delta:SetText(format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or ""))
+	else
+		m:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
+		setArrow(m.arrow, nil)
+		m.delta:ClearAllPoints()
+		m.delta:SetPoint("TOPLEFT", 8, -27)
+		m.delta:SetTextColor(0.70, 0.72, 0.76)
+		m.delta:SetText("Same score (0.0)")
+	end
+
+	m.vs:SetText(Tooltip.VsText(cmp, ctx))
+
+	-- Bottom sub-line: requires level / blocked reason / note / reference stat
+	if cmp.blocked then
+		m.sub:SetTextColor(1, 0.45, 0.45)
+		m.sub:SetText(shortName(cmp.blocked, 36))
+	elseif (inst.rl or 0) > ctx.level then
+		m.sub:SetTextColor(1, 0.82, 0)
+		m.sub:SetText(format("Requires level %d", inst.rl))
+	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
+		m.sub:SetTextColor(0.70, 0.72, 0.78)
+		m.sub:SetText(shortName(cmp.note, 34))
+	else
+		m.sub:SetTextColor(0.60, 0.62, 0.68)
+		m.sub:SetText("Points of " .. shortName(label(ctx.ref), 26))
+	end
+	m.hint:SetText(shift and "Shift: breakdown below" or "Shift: how?")
+
+	local totalH = 23 + 56
+	if ohit and o then
+		local ocmp = ohit[2]
+		local ob = c.off
+		ob:Show()
+		ob.icon:SetTexture(specIcon(o.cls, o.spec, o.mode))
+		local oname = ns.Spec and ns.Spec.Display and ns.Spec.Display(o.cls, o.spec, o.mode) or title(o.spec)
+		ob.spec:SetText(shortName(oname, 22))
+		ob.score:SetText(format("%.1f", ocmp.score))
+		if ocmp.equipped then
+			ob:SetTheme(THEME_OFF_EQ[1], THEME_OFF_EQ[2])
+			setArrow(ob.arrow, nil)
+			ob.delta:SetTextColor(0.45, 0.78, 1)
+			ob.delta:SetText("Best you have")
+		elseif ocmp.blocked then
+			ob:SetTheme(THEME_BAD[1], THEME_BAD[2])
+			setArrow(ob.arrow, nil)
+			ob.delta:SetTextColor(1, 0.42, 0.42)
+			ob.delta:SetText("Blocked")
+		elseif ocmp.gain > 1e-6 then
+			ob:SetTheme(THEME_OFF_UP[1], THEME_OFF_UP[2])
+			setArrow(ob.arrow, "up", 0.40, 0.82, 1)
+			ob.delta:SetTextColor(0.40, 0.85, 1)
+			ob.delta:SetText(format("%+.1f", ocmp.gain))
+		else
+			ob:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
+			setArrow(ob.arrow, ocmp.gain < -1e-6 and "down" or nil, 0.85, 0.42, 0.42)
+			ob.delta:SetTextColor(0.65, 0.67, 0.72)
+			ob.delta:SetText(format("%+.1f", ocmp.gain))
+		end
+		totalH = totalH + 4 + 24
+	else
+		c.off:Hide()
+	end
+
+	c:SetHeight(totalH + 2)
+	c:ClearAllPoints()
+	c:Show()
+	GameTooltip_InsertFrame(tooltip, c)
+	-- When Shift is held, add the exact stat-by-stat breakdown lines below the visual card
+	if shift then
+		local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
+		if inst.inv == 17 then role = "mh" end
+		local filled = inst.filled or {}
+		for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
+			local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
+			tooltip:AddDoubleLine(format("  %s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (item table)" or ""),
+				format("%.2f", p[5]), GREY[1], GREY[2], GREY[3], GREY[1], GREY[2], GREY[3])
+		end
+		if not cmp.equipped and not cmp.blocked then
+			tooltip:AddDoubleLine(cmp.vsOwned and "  minus best owned" or "  minus worn", format("%.2f", cmp.base),
+				GREY[1], GREY[2], GREY[3], GREY[1], GREY[2], GREY[3])
+			local dc = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
+			tooltip:AddDoubleLine("  gain", format("%+.2f", cmp.gain), GREY[1], GREY[2], GREY[3], dc[1], dc[2], dc[3])
+		end
+	end
+end
+
+-- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown
+-- for any starred item whether or not it is scored and whatever the switch says (one line).
 local function scoreLines(tooltip, link)
+	if cards[tooltip] then cards[tooltip]:Hide() end
 	if ns.Options and ns.Options.Get("tooltip") == false then return end
 	local ctx = ns.Context.Get()
 	if not ctx then return end
 	local hit = lookup(link, ctx)
 	if not hit then return end
 	local inst, cmp = hit[1], hit[2]
-	local labelled = ns.Coexist and ns.Coexist.Label() or false
-	local lines = Tooltip.Lines(cmp, inst, ctx, IsShiftKeyDown(), labelled)
 	local o = ns.Context.Other and ns.Context.Other()
 	local ohit = o and lookup(link, o)
+	local shift = IsShiftKeyDown()
+	if type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip.GetWidth then
+		renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
+		drawn[tooltip] = link
+		return
+	end
+	local labelled = ns.Coexist and ns.Coexist.Label() or false
+	local lines = Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	if ohit then table.insert(lines, 3, Tooltip.OtherLine(ohit[2], o)) end
 	for _, l in ipairs(lines) do
 		local a, b = l[3] or GREY, l[4] or GREY
@@ -214,6 +561,9 @@ ns.RegisterEvent("MODIFIER_STATE_CHANGED", Tooltip.OnModifier)
 
 for _, tooltip in ipairs({ GameTooltip or false, ItemRefTooltip or false }) do
 	if tooltip and tooltip.HookScript then
-		tooltip:HookScript("OnHide", function(self) drawn[self] = nil end)
+		tooltip:HookScript("OnHide", function(self)
+			drawn[self] = nil
+			if cards[self] then cards[self]:Hide() end
+		end)
 	end
 end

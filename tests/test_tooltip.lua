@@ -308,4 +308,45 @@ return {
 		ns.Options.Set("tooltip", true)
 		unclient()
 	end,
+	-- Visual tooltip card (GameTooltip_InsertFrame): primary card + vs worn item + compact off-spec row + Shift breakdown.
+	visual_card_insert = function()
+		local ns, GT = client()
+		local U = require("ui")
+		local oldCreate = _G.CreateFrame
+		_G.CreateFrame = function(kind, name, parent, template) return U.new(kind, parent, name, template) end
+		GT.GetWidth = function() return 300 end
+		local inserted = {}
+		_G.GameTooltip_InsertFrame = function(tip, frame) inserted[#inserted + 1] = { tip = tip, frame = frame } end
+		ns.Context.Get = function()
+			return { cls = "priest", spec = "shadow", mode = "questing", ref = "spShadow", lo = 30, band = { upTo = 39 }, level = 34,
+				w = { int = 0.5, spShadow = 1 }, worn = { [1] = { inst = { id = 99, name = "Catacomb Hood" }, score = 2.0 } } }
+		end
+		ns.Context.Other = function()
+			return { cls = "priest", spec = "shadow", mode = "dungeon_heal", group = "off", other = true, ref = "heal",
+				lo = 30, band = { upTo = 39 }, level = 34, w = { int = 2.4, heal = 1 }, worn = {} }
+		end
+		GT.lines = {}
+		ns.Tooltip.Add(GT, "cloth")
+		T.eq(#inserted, 1, "inserted visual card frame")
+		local c = inserted[1].frame
+		T.eq(c.main.spec.text, "Shadow")
+		T.eq(c.main.score.text, "5.0")
+		T.ok(c.main.delta.text:find("+3.0", 1, true), c.main.delta.text)
+		T.eq(c.main.vs.text, "vs Catacomb Hood")
+		T.eq(c.off:IsShown(), true, "off-spec compact card shown")
+		T.eq(c.off.score.text, "24.0")
+		T.ok(c.off.delta.text:find("+24.0", 1, true), c.off.delta.text)
+		-- Shift adds breakdown lines below the card
+		_G.IsShiftKeyDown = function() return true end
+		GT.lines = {}
+		ns.Tooltip.Add(GT, "cloth")
+		T.ok(#GT.lines >= 2, "shift breakdown added below card")
+		_G.IsShiftKeyDown = function() return false end
+		-- OnHide hides the card cleanly
+		GT.hooks.OnHide(GT)
+		T.eq(c:IsShown(), false)
+		_G.GameTooltip_InsertFrame = nil
+		_G.CreateFrame = oldCreate
+		unclient()
+	end,
 }
