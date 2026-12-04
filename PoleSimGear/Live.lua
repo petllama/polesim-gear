@@ -51,8 +51,8 @@ local FAMILY = { sp = "spell", spDmg = "spell", heal = "spell", spArcane = "spel
 
 local secret = issecretvalue or function() return false end
 
--- client stat table, shipped record (or nil) -> stats, armor, dps, filled ({ key = true } from the table)
-function Live.Stats(t, rec)
+-- client stat table, shipped record (or nil), optional random suffix bonus id -> stats, armor, dps, filled ({ key = true } from the table)
+function Live.Stats(t, rec, bonus)
 	local out, armor, dps, have, filled = {}, 0, 0, {}, {}
 	for k, v in pairs(t or {}) do
 		if type(v) == "number" and not secret(v) then
@@ -79,17 +79,27 @@ function Live.Stats(t, rec)
 			local f = FAMILY[k]
 			if f and not have[f] and out[k] == nil then out[k], filled[k] = v, true end
 		end
+		-- Random-suffix equip bonuses omitted by Forever's C_Item.GetItemStats (notably the school
+		-- spell damage of "of Arcane/Fiery/Frozen/Holy/Nature's/Shadow Wrath"): backfill from the
+		-- suffix table when that equip-bonus family was absent from the client's response.
+		if bonus and ns.Score and ns.Score.SuffixStats then
+			local _, sfx = ns.Score.SuffixStats(rec, bonus)
+			for k, v in pairs(sfx or {}) do
+				local f = FAMILY[k]
+				if f and not have[f] then out[k], filled[k] = (out[k] or 0) + v, true end
+			end
+		end
 	end
 	return out, armor, dps, filled
 end
 
 -- The link's random suffix: a bonus id in the link's bonus-ID list that is one of the item's known
--- suffixes, else the classic suffixID field when positive and known. Item string fields after
--- "item:": 1 itemID, 2 enchant, 3-6 gems, 7 suffixID, 8 uniqueID, 9 linkLevel, 10 specID,
--- 11 upgradeTypeID, 12 instanceDifficultyID, 13 numBonusIDs, then the bonus ids, then the upgrade
--- values (the field names of Blizzard's PTR reporter, Blizzard_PTRFeedback/Blizzard_Reports.lua).
--- Other fields (uniqueID, upgrade values) are never read as a suffix. -> bonus id | nil
-function Live.Bonus(link, rec)
+-- suffixes, else the classic suffixID field when positive and known, else (when a display name is
+-- given) the suffix whose name ends the item's name (Forever links can carry another suffix id).
+-- Item string fields after "item:": 1 itemID, 2 enchant, 3-6 gems, 7 suffixID, 8 uniqueID, 9 linkLevel,
+-- 10 specID, 11 upgradeTypeID, 12 instanceDifficultyID, 13 numBonusIDs, then the bonus ids, then the
+-- upgrade values (Blizzard_PTRFeedback/Blizzard_Reports.lua). -> bonus id | nil
+function Live.Bonus(link, rec, name)
 	if not (rec and rec.sfx and #rec.sfx > 0) or type(link) ~= "string" then return nil end
 	local fields = link:match("item:([%d:%-]+)")
 	if not fields then return nil end
@@ -106,6 +116,12 @@ function Live.Bonus(link, rec)
 	end
 	local sfx = f[7]
 	if sfx and sfx > 0 and known[sfx] then return sfx end
+	if type(name) == "string" and ns.DATA and ns.DATA.suffixes then
+		for _, b in ipairs(rec.sfx) do
+			local s = ns.DATA.suffixes[b]
+			if s and name:sub(-#s.n - 1) == " " .. s.n then return b end
+		end
+	end
 	return nil
 end
 
@@ -162,10 +178,11 @@ function Live.Instance(link, client)
 	local t = client.Stats(link)
 	local rec = ns.Items.Get(id)
 	if not t and not rec then return nil, "pending" end
-	local bonus = Live.Bonus(link, rec)
+	local name = Live.Name(link, cname, rec)
+	local bonus = Live.Bonus(link, rec, name)
 	local stats, armor, dps, filled, fromTable
 	if t then
-		stats, armor, dps, filled = Live.Stats(t, rec)
+		stats, armor, dps, filled = Live.Stats(t, rec, bonus)
 	else -- the client knows the item but gave no stats yet: the shipped facts, all of them from the table
 		local inst = ns.Score.Instance(rec, bonus)
 		stats, armor, dps, filled = inst.stats, inst.armor, inst.dps, {}
@@ -173,7 +190,7 @@ function Live.Instance(link, client)
 		fromTable = true -- callers do not keep it: the client's stats may come on the next read
 	end
 	return {
-		id = id, link = link, bonus = bonus, name = Live.Name(link, cname, rec), icon = Live.Icon(id, rec, icon), inv = inv, rl = minLevel or (rec and rec.rl) or 0, c = classID or (rec and rec.c),
+		id = id, link = link, bonus = bonus, name = name, icon = Live.Icon(id, rec, icon), inv = inv, rl = minLevel or (rec and rec.rl) or 0, c = classID or (rec and rec.c),
 		sc = subclassID or (rec and rec.sc), cm = rec and rec.cm or 0, unique = rec and rec.u or false,
 		quality = quality, stats = stats, armor = armor, dps = dps, weapon = dps > 0, filled = filled,
 		speed = rec and rec.speed, -- weapon speed: the shipped table's (suffixes never change it)

@@ -54,6 +54,38 @@ return {
 		s, _, _, filled = L.Stats({ ITEM_MOD_STAMINA_SHORT = 1 }, { s = { int = 5 } })
 		T.eq(s.int, nil, "base stats never come from the table"); T.eq(next(filled), nil)
 	end,
+	-- Forever's C_Item.GetItemStats omits school spell damage on "of ... Wrath" random suffixes
+	-- (e.g. Ivycloth Robe of Arcane Wrath, 9798, bonus 12756): Live.Instance must backfill the
+	-- suffix's spell damage from Score.SuffixStats so bags/tooltips match AH/Gear Plan scores.
+	fills_silent_wrath_suffix = function()
+		local ns = T.addon(FILES)
+		local client = {
+			Info = function() return "INVTYPE_ROBE", 24, 4, 1, 2, nil, "Ivycloth Robe of Arcane Wrath" end,
+			Stats = function() return { RESISTANCE0_NAME = 42 } end,
+		}
+		-- With bonus id in the link
+		local link = "|cff1eff00|Hitem:9798::::::::24::::1:12756::::|h[Ivycloth Robe of Arcane Wrath]|h|r"
+		local i = ns.Live.Instance(link, client)
+		local tbl = ns.Score.Instance(ns.Items.Get(9798), 12756)
+		T.eq(i.bonus, 12756)
+		T.eq(i.stats.spArcane, tbl.stats.spArcane, "backfilled Arcane spell damage from suffix table")
+		T.ok(i.filled.spArcane, "marked as filled from item table")
+		local w = ns.DATA.specs.mage.arcane.bands[2].w
+		T.near(ns.Score.Score(i, w, "mage", "gear"), ns.Score.Score(tbl, w, "mage", "gear"), 1e-9, "live score matches AH/table")
+		-- Even if Forever's link uses an unknown bonus id, the suffix name fallback resolves it
+		local link2 = "|cff1eff00|Hitem:9798::::::::24::::1:99999::::|h[Ivycloth Robe of Arcane Wrath]|h|r"
+		local i2 = ns.Live.Instance(link2, client)
+		T.eq(i2.bonus, 12756, "name fallback resolved of Arcane Wrath")
+		T.eq(i2.stats.spArcane, tbl.stats.spArcane)
+		-- If the client DOES report a spell stat, do not double-count from suffix
+		local clientWithSpell = {
+			Info = client.Info,
+			Stats = function() return { RESISTANCE0_NAME = 42, ITEM_MOD_ARCANE_SPELL_DAMAGE_DONE_SHORT = 18 } end,
+		}
+		local i3 = ns.Live.Instance(link, clientWithSpell)
+		T.eq(i3.stats.spArcane, 18, "client value wins when reported")
+		T.eq(i3.filled.spArcane, nil)
+	end,
 	-- The random suffix of a link: the field that is one of the item's known suffixes (armory.item_from_link).
 	bonus_from_link = function()
 		local ns = T.addon(FILES)
