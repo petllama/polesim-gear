@@ -132,6 +132,9 @@ compared with the best items you own for it, worn or in the bags (the bank is no
 - Quest rewards: the other spec's best choice gets a blue mark with its name when it differs.
 - The window: click the spec card at the top left ("Shadow / Holy") to see the Gear Plan, Slot Upgrades,
   Sources and weights for the other spec; its gear plan picks are its own. Click again to go back.
+- Auction house panel: the **Scored for** dropdown at the top right switches the AH list to your other spec
+  (or any supported spec for your class) without changing Settings > Spec, comparing against the best items
+  you own (bags included) and rescoring the current scan at once; resets to your active spec when the AH closes.
 - Looting an upgrade for the other spec asks nothing, one chat line says to keep it.
 - Swapping specs rescores at once; with recording on, a swap writes a character sheet.
 
@@ -189,9 +192,11 @@ website says so instead of guessing. The website's reader: PoleSim `forever/web/
 ## Auction house upgrades
 
 At the auction house a **PoleSim upgrades** button sits just right of the auction house's top-right
-corner; it shows or hides the panel below it (kept between sessions). Its header says which spec's
-weights it scores with, e.g. **Scored for: Retribution (chosen)** (chosen in Settings or `/psg spec`),
-`(talents)` (from your talent points) or `(default)` (no points yet). **Scan for upgrades** runs a few
+corner; it shows or hides the panel below it (kept between sessions). Its header has a **Scored for**
+dropdown showing the active spec (and your dual-spec other spec, plus the class's other specs; hover for
+whether the active spec came from your talents, Settings or the default): picking another spec rescores the
+AH panel for it at once (compared with the best items you own, bags included) without changing Settings >
+Spec, and resets to your active spec when the auction house closes. **Scan for upgrades** runs a few
 browse searches, one at a time and as fast as the auction house allows (a priest or mage: 6, cloth,
 neck/rings/trinkets/off hands and cloaks, then one per weapon type; more for classes with more armor
 types (leather, mail from 40 for a shaman, plate from 40 for a paladin, shields) and weapon types; usable items, common to epic, up to

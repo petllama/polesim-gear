@@ -410,13 +410,15 @@ return {
 		for _, r in ipairs(rows) do T.eq(r.d, nil, "a released row keeps no data") end
 		fx.cleanup()
 	end,
-	-- the panel says which spec's weights it scores with (a player thought the AH used Holy while Ret was
-	-- chosen): "Scored for: <Spec> (talents|chosen|default)", redrawn when scores change; fits the header
+	-- the header has a "Scored for" spec dropdown showing the active spec (and its source in the tooltip),
+	-- redrawn when scores change; fits the header with room for the longest spec label
 	spec_label_names_the_spec_and_where_it_comes_from = function()
 		local fx = setup({})
 		fx.loadAH()
-		local P = fx.ns.AHPanel
-		T.eq(P.frame.spec.text, "Scored for: Shadow (talents)")
+		local P, U = fx.ns.AHPanel, fx.U
+		T.eq(P.frame.specLabel.text, "Scored for")
+		T.eq(P.frame.spec.label.text, "Shadow (active)")
+		T.ok(P.frame.spec.tip:find("from your talents", 1, true), P.frame.spec.tip)
 		local get = fx.ns.Context.Get
 		fx.ns.Context.Get = function()
 			local c = get()
@@ -424,11 +426,13 @@ return {
 			return c
 		end
 		fx.ns.Fire("SCORES_CHANGED")
-		T.eq(P.frame.spec.text, "Scored for: Beastmastery (default)", "redrawn on a rescore")
-		T.eq(#fx.U.overflows(P.frame), 0, table.concat(fx.U.overflows(P.frame), "; "))
+		T.eq(P.frame.spec.label.text, "Beastmastery (active)", "redrawn on a rescore")
+		T.ok(P.frame.spec.tip:find("default", 1, true), P.frame.spec.tip)
+		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
+		T.ok(U.textWidth("Marksmanship (other spec)", 12) <= P.frame.spec.label.w, "longest dual-spec label fits")
 		fx.ns.Context.Get = function() return nil end
 		fx.ns.Fire("SCORES_CHANGED")
-		T.eq(P.frame.spec.text, "", "no weights: no label")
+		T.eq(P.frame.spec.label.text, "", "no weights: empty dropdown")
 		fx.ns.Context.Get = get
 		fx.cleanup()
 	end,

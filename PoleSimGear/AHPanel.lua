@@ -21,6 +21,7 @@ local C = S.C
 local format = string.format
 
 P.W = 500
+P.SPEC_W = 220 -- the Spec dropdown: "Marksmanship (other spec)" fits with room for the popup's radio dot
 P.SORT_X, P.SORT_W, P.SORT_STEP = 38, 44, 46 -- the sort buttons (4): "Value" fits
 P.SLOT_W = 130 -- the Slot dropdown: "Main hand (999)" fits
 P.SLOT_X = P.SORT_X + 4 * P.SORT_STEP
@@ -36,8 +37,9 @@ P.SORTS = { { "gain", "Gain", "Biggest gain first" }, { "value", "Value", "Most 
 P.DEAL = C.orange
 local sortBy = "gain"
 local slotFilter -- a Browser.SLOTS key, nil = all slots
+local topNext = false -- scroll back to the top once a spec switch finishes scoring
 
-local function ctxNow() return ns.Context.Get() end
+local function ctxNow() return ns.AH.Context() end
 
 -- the weapon-set row whose listings were opened last: the "Next: <partner>" button opens its partner's
 P.nextFor = nil
@@ -49,6 +51,8 @@ local function isPlan(r)
 	if not (ctx and r.slot) then return false end
 	local pick = ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick then return pick == r.key end
+	local v = ns.Context.View and ns.Context.View()
+	if not (v and v.spec == ctx.spec) then return false end
 	local ok, sk = pcall(ns.Window.SuggestedKey, r.slot.key)
 	return ok and sk == r.key or false
 end
@@ -102,8 +106,11 @@ function P.Tooltip(row)
 	local r = row.d
 	local ctx = ctxNow()
 	if not (r and ctx) then return end
-	local band = r.at and ns.Context.At(r.at) or ctx
+	local band = r.at and ns.Context.At(r.at, ctx) or ctx
 	local extra = { "Auction house: " .. S.Money(r.price) .. (r.quantity and r.quantity > 1 and format(" (cheapest of %d)", r.quantity) or " (cheapest)") }
+	if ctx.other then
+		extra[#extra + 1] = format("Scored for %s: compared with the best items you own for it, bags included", ns.Spec.Title(ctx.cls, ctx.spec))
+	end
 	if r.partner then
 		extra[#extra + 1] = format("Weapon set with %s (%s): %s together", r.partner.c.inst.name or "?", S.Money(r.partner.price), S.Money(r.setPrice or r.price))
 	end
@@ -221,12 +228,54 @@ function P.StatusText()
 	return format("Gear you can wear up to level %d (look ahead %d)", math.min(60, ctx.level + ahead), ahead)
 end
 
--- Which spec's weights the scan scores with: "Scored for: <Spec> (talents | chosen | default)", "" with no
--- weights. (A player took the AH for Holy weights while Retribution was chosen in Settings.)
-function P.SpecText()
+-- The Spec dropdown's choices: the active spec first, then the dual-spec other spec (when there is
+-- one), then the class's remaining supported specs. Picking another spec scores only this panel
+-- (non-active specs compare against the best items owned, bags included) and resets when the AH closes.
+function P.SpecList()
+	local cls = ns.Context.ClassKey()
+	if not cls then return {} end
+	local active = ns.Context.Get()
+	local other = ns.Context.Other and ns.Context.Other()
+	local aKey = active and active.spec
+	local oKey = other and other.spec
+	local out, added = {}, {}
+	if aKey then
+		out[#out + 1] = { value = aKey, text = ns.Spec.Title(cls, aKey) .. " (active)" }
+		added[aKey] = true
+	end
+	if oKey and not added[oKey] then
+		out[#out + 1] = { value = oKey, text = ns.Spec.Title(cls, oKey) .. " (other spec)" }
+		added[oKey] = true
+	end
+	for _, k in ipairs(ns.Spec.Keys(cls)) do
+		if not added[k] then
+			out[#out + 1] = { value = k, text = ns.Spec.Title(cls, k) }
+			added[k] = true
+		end
+	end
+	return out
+end
+function P.SpecTip()
 	local ctx = ctxNow()
-	if not (ctx and ctx.spec) then return "" end
-	return format("Scored for: %s (%s)", ns.Spec.Title(ctx.cls, ctx.spec), ctx.specSource or "talents")
+	if not (ctx and ctx.spec) then
+		return "Pick a spec to score this auction house view for it (only affects this panel; resets when the auction house closes)"
+	end
+	local title = ns.Spec.Title(ctx.cls, ctx.spec)
+	if ctx.other then
+		local other = ns.Context.Other and ns.Context.Other()
+		local who = (other and other.spec == ctx.spec) and (title .. " (your other spec)") or title
+		return format("Scoring for %s: compared with the best items you own for it, bags included. Only affects this panel; resets when the auction house closes.", who)
+	end
+	local src = ctx.specSource == "chosen" and "chosen in Settings"
+		or (ctx.specSource == "default" and "default" or "from your talents")
+	return format("Scoring for %s (your active spec, %s). Pick another spec to browse upgrades for it here (only affects this panel; resets when the auction house closes).", title, src)
+end
+function P.SetSpec(key)
+	P.SetNext(nil)
+	ns.Window.ReleaseItemTip()
+	topNext = true
+	ns.AH.SetSpec(key)
+	P.Refresh(true)
 end
 
 -- Rows per slot key in the results -> counts
@@ -267,7 +316,8 @@ function P.Refresh(top)
 	f.scan.tip = scanning and "Stop the scan (what it found so far stays)"
 		or "Search the auction house for gear you can wear (a few searches, one at a time); upgrades are listed here"
 	f.status:SetText(P.StatusText())
-	f.spec:SetText(P.SpecText())
+	f.spec:Update()
+	f.spec.tip = P.SpecTip()
 	for _, b in ipairs(f.sorts) do S.SetColours(b, b.key == sortBy and S.TAB_ON or S.TAB) end
 	local list = {}
 	for _, r in ipairs(ns.AH.Sort(ns.AH.Rows(), sortBy)) do
@@ -304,11 +354,14 @@ local function create(ahf)
 	f.title = S.Text(f, 14, C.title)
 	f.title:SetPoint("TOPLEFT", 10, -8)
 	f.title:SetText("PoleSim upgrades")
-	f.spec = S.Text(f, 11, C.label)
-	f.spec:SetPoint("TOPRIGHT", -10, -11)
-	f.spec:SetWidth(P.W - 170)
-	if f.spec.SetJustifyH then f.spec:SetJustifyH("RIGHT") end
-	f.spec.tip = "The spec whose weights score these items: Settings > Spec (or /psg spec) changes it"
+	f.spec = S.Dropdown(f, P.SPEC_W, 20, P.SpecList, function(v)
+		local ctx = ctxNow()
+		return ctx ~= nil and ctx.spec == v
+	end, P.SetSpec)
+	f.spec:SetPoint("TOPRIGHT", -10, -6)
+	f.specLabel = S.Text(f, 11, C.label)
+	f.specLabel:SetPoint("RIGHT", f.spec, "LEFT", -6, 0)
+	f.specLabel:SetText("Scored for")
 	f.scan = S.Button(f, "Scan for upgrades", 140, 22, function()
 		if ns.AH.Scanning() then return ns.AH.Cancel() end
 		P.SetNext(nil)
@@ -391,9 +444,12 @@ ns.On("AH_CHANGED", function()
 		ns.Window.ReleaseItemTip()
 		P.SetNext(nil)
 		slotFilter = nil -- the AH closed: all slots on the next visit
+		topNext = false
 		S.SetList(P.list, {})
 	end
-	P.Refresh()
+	local top = topNext and not ns.AH.Scanning()
+	if top then topNext = false end
+	P.Refresh(top)
 end)
 ns.On("WISHLIST_CHANGED", redraw)
 ns.On("PLAN_CHANGED", redraw)

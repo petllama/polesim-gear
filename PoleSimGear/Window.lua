@@ -676,7 +676,9 @@ Win.OWNED_SWITCH = "Compare weapons with the best weapon I own (bags included)"
 function Win.AHLine(slot)
 	local AH = ns.AH
 	local key = Win.SlotKeyOf(slot)
-	local r = AH and key and AH.BestFor(key)
+	local ctx = ns.Context.View()
+	if not (AH and key and ctx and (not AH.ScoredSpec or AH.ScoredSpec() == ctx.spec)) then return nil end
+	local r = AH.BestFor(key)
 	if not r then return nil end
 	local info = Win.badges and Win.badges[slot]
 	local plan = info and info.entry and info.entry.plan
@@ -931,8 +933,9 @@ function Win.RowLines(r, ctx, band, hint, extra)
 		GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), 0.7, 0.7, 0.7, 0.7, 0.7, 0.7)
 	end
 	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
-	local vsOwned = weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
-	GameTooltip:AddDoubleLine(vsOwned and "Gain over your best weapons" or "Gain over what you wear", format("%+.2f", r.gain) .. (r.base and r.base > 0.01
+	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
+	local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
+	GameTooltip:AddDoubleLine(gainLabel, format("%+.2f", r.gain) .. (r.base and r.base > 0.01
 		and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), 1, 1, 1, 0.3, 1, 0.3)
 	if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), 0.6, 0.6, 0.6, true) end
 	if r.note then GameTooltip:AddLine(r.note, 0.6, 0.6, 0.6, true) end

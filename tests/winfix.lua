@@ -89,16 +89,29 @@ function F.load(opts)
 			mhInvs = ns.Browser.Invs({ key = "mainhand" }, b.style, dw), ohInvs = ns.Browser.Invs({ key = "offhand" }, b.style, dw) })
 	end
 	local viewOther, otherSpec = false, opts.other
-	local function otherCtx(L2)
-		local b, l, s = ns.Bands.For(cls, otherSpec, L2 or L)
-		local w2 = opts.otherWorn or worn
-		return { cls = cls, spec = otherSpec, specSource = "talents", group = 2, other = true, level = L2 or L, lo = l, band = b,
+	local function specCtx(specKey, L2, extra)
+		local b, l, s = ns.Bands.For(cls, specKey, L2 or L)
+		if not b then return nil end
+		local w2 = (extra and extra.worn) or (specKey == otherSpec and opts.otherWorn) or worn
+		local c = { cls = cls, spec = specKey, specSource = (extra and extra.specSource) or "chosen",
+			group = extra and extra.group, other = true, level = L2 or L, lo = l, band = b,
 			ref = s.ref, w = b.w, worn = w2, equipped = w2, faction = who[1], classBit = ns.DATA.proficiency[cls].bit,
 			raceBit = who[2], canDw = canDw(cls, L2 or L, b), rules = s.rules }
+		return c
 	end
+	local function otherCtx(L2) return specCtx(otherSpec, L2, { specSource = "talents", group = 2 }) end
 	ns.Context = {
 		CanDw = canDw,
 		Other = function() return otherSpec and otherCtx() or nil end,
+		ForSpec = function(key)
+			local active = ns.Context.Get()
+			if not key or (active and key == active.spec) then return active end
+			local o = ns.Context.Other()
+			if o and key == o.spec then return o end
+			if not ns.Spec.Supported(cls, key) then return nil end
+			return specCtx(key, L)
+		end,
+		ClearForSpec = function() end,
 		View = function() if viewOther and otherSpec then return otherCtx() end return ns.Context.Get() end,
 		Viewing = function() return viewOther and otherSpec ~= nil end,
 		SetViewOther = function(on) viewOther = on and true or false ns.Fire("VIEW_SPEC") end,
@@ -122,9 +135,17 @@ function F.load(opts)
 				ref = sd.ref, w = band.w, worn = base(band, sd, canDw(cls, L, band)), equipped = worn, faction = who[1],
 				classBit = ns.DATA.proficiency[cls].bit, raceBit = who[2], canDw = canDw(cls, L, band), rules = sd.rules }
 		end,
-		At = function(L2)
-			local b, l = ns.Bands.For(cls, spec, L2)
-			return { band = b, lo = l, w = b.w, worn = base(b, sd, canDw(cls, L2, b)), equipped = worn, canDw = canDw(cls, L2, b), rules = sd.rules }
+		At = function(L2, c)
+			local use = c or ns.Context.Get()
+			local sk = use and use.spec or spec
+			local b, l, s = ns.Bands.For(cls, sk, L2)
+			if not b then return nil end
+			if use and use.other then
+				return { cls = cls, spec = sk, level = L2, band = b, lo = l, w = b.w, worn = use.worn, equipped = use.equipped,
+					canDw = canDw(cls, L2, b), rules = s.rules }
+			end
+			return { cls = cls, spec = sk, level = L2, band = b, lo = l, w = b.w, worn = base(b, s, canDw(cls, L2, b)),
+				equipped = worn, canDw = canDw(cls, L2, b), rules = s.rules }
 		end,
 		BaseWithout = function(link)
 			if not (opts.owned and ns.Options.Get("ownedBase")) then return worn end

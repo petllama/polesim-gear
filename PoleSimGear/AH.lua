@@ -292,7 +292,7 @@ function AH.Build(found, ctx, ahead, yield, opts)
 	local bands = {}
 	local function bandAt(L)
 		if L == ctx.level then return ctx end
-		if bands[L] == nil then bands[L] = ns.Context.At(L) or false end
+		if bands[L] == nil then bands[L] = ns.Context.At(L, ctx) or false end
 		return bands[L] or nil
 	end
 	local cands = {}
@@ -423,11 +423,26 @@ AH.MAX_PAGES = 40
 
 -- scan = { queries, i, pages, waiting ("ready" | "results"), token, failed, done, stopped (why) }
 -- found: "itemID:suffix:itemLevel" -> { itemKey, minPrice, totalQuantity, result }; rows: the upgrades
+-- specOverride: AH-only spec key chosen on the AH panel (nil = active spec; cleared on AH close)
+-- scoredSpec: the spec key that `rows` was scored for (nil until a scoring pass finishes)
 local scan, found, rows, counts, prices = nil, {}, {}, nil, nil
+local specOverride, scoredSpec = nil, nil
+local ahOpen, restorePending = false, false
 local sending = false -- our own SendBrowseQuery (the hook below tells it from another search)
 local hookedApi = nil
 
 local function changed() ns.Fire("AH_CHANGED") end
+
+-- The context the AH panel scores with: the chosen AH spec (Context.ForSpec: non-active specs compare
+-- against the best items owned, bags included), else the active spec (Context.Get).
+function AH.Context()
+	if specOverride and ns.Context and ns.Context.ForSpec then
+		return ns.Context.ForSpec(specOverride)
+	end
+	return ns.Context and ns.Context.Get() or nil
+end
+function AH.SpecOverride() return specOverride end
+function AH.ScoredSpec() return scoredSpec end
 
 function AH.Found() return found end
 
@@ -559,7 +574,7 @@ end
 local function score(s)
 	if s.scoring and s.scoring ~= true then s.scoring:Cancel() end
 	s.scoreToken = (s.scoreToken or 0) + 1
-	local tok, ctx, f = s.scoreToken, ns.Context.Get(), found
+	local tok, ctx, f = s.scoreToken, AH.Context(), found
 	local function current() return scan == s and s.scoreToken == tok end
 	local st = AH.Store()
 	local opts = { histAhead = s.histAhead, hist = st and st.hist, day = s.day }
@@ -567,7 +582,7 @@ local function score(s)
 	local h = ns.Browser.Start(nil, function(res)
 		if not current() then return end
 		s.scoring = nil
-		rows, counts, prices = res[1], res[2], res[3]
+		rows, counts, prices, scoredSpec = res[1], res[2], res[3], ctx and ctx.spec or nil
 		-- a live scan's prices go into the history once (after the rows' deals: today never counts);
 		-- a complete one becomes the saved scan
 		if not s.restored and not s.recorded and st then
@@ -658,7 +673,7 @@ function AH.Scan()
 	local api = _G.C_AuctionHouse
 	if not (api and api.SendBrowseQuery and api.GetBrowseResults) then return false, "no auction house API" end
 	if AH.Scanning() then return false, "already scanning" end
-	local ctx = ns.Context.Get()
+	local ctx = AH.Context()
 	if not ctx then return false, "no weights for this character" end
 	local ahead = ns.Options and ns.Options.View().ahead or 0
 	-- the searches reach PRICE_AHEAD levels at least (the price history); rows stay within `ahead`
@@ -667,7 +682,7 @@ function AH.Scan()
 	if #queries == 0 then return false, "nothing to search for" end
 	hook(api)
 	if scan and scan.scoring and scan.scoring ~= true then scan.scoring:Cancel() end
-	found, rows, counts, prices = {}, {}, nil, nil
+	found, rows, counts, prices, scoredSpec = {}, {}, nil, nil, nil
 	local now = AH.Now()
 	scan = { queries = queries, i = 0, pages = 0, failed = 0, searched = 0, level = ctx.level, ahead = ahead,
 		histAhead = histAhead, at = now, day = AH.Day(now) }
@@ -700,11 +715,12 @@ ns.RegisterEvent("AUCTION_HOUSE_THROTTLED_SYSTEM_READY", function()
 end)
 
 -- The auction house closing stops a scan and lets go of every result (a complete scan is saved).
-local ahOpen, restorePending = false, false
 function AH.Clear()
 	if scan and scan.scoring and scan.scoring ~= true then scan.scoring:Cancel() end
 	scan, found, rows, counts, prices = nil, {}, {}, nil, nil
+	specOverride, scoredSpec = nil, nil
 	ahOpen, restorePending = false, false
+	if ns.Context and ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
 	changed()
 end
 ns.RegisterEvent("AUCTION_HOUSE_CLOSED", AH.Clear)
@@ -718,9 +734,9 @@ function AH.Restore()
 	local st = AH.Store()
 	local f = st and loadScan(st.scan)
 	if not f then return false end
-	if not ns.Context.Get() then restorePending = true return false end
+	if not AH.Context() then restorePending = true return false end
 	local ahead = ns.Options and ns.Options.View().ahead or 0
-	found, rows, counts, prices = f, {}, nil, nil
+	found, rows, counts, prices, scoredSpec = f, {}, nil, nil, nil
 	scan = { restored = true, done = true, queries = {}, i = 0, pages = 0, failed = 0, searched = 0, ahead = ahead,
 		histAhead = ahead, at = st.scan.at or 0, day = st.scan.day or AH.Day(st.scan.at) }
 	score(scan)
@@ -732,9 +748,30 @@ ns.RegisterEvent("AUCTION_HOUSE_SHOW", function()
 	AH.Restore()
 end)
 
+-- Switch which spec the AH panel scores for (AH-only; nil or the active spec follows Context.Get).
+-- Re-scores the current or restored scan without re-searching the AH; resets when the AH closes.
+function AH.SetSpec(key)
+	local active = ns.Context and ns.Context.Get()
+	local nextOverride = (key and (not active or key ~= active.spec)) and key or nil
+	if nextOverride == specOverride then return end
+	specOverride = nextOverride
+	if ns.Context and ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
+	if restorePending and ahOpen and not scan then
+		if AH.Restore() then return end
+	elseif scan and scan.done and next(found) then
+		score(scan)
+	end
+	changed()
+end
+
 -- Scores changed (an item bought and equipped, a level, talents) or items turned out not to exist on
 -- the server (Items.MarkMissing: candidate() no longer gets them): the results are scored again.
 local function rescore()
+	local active = ns.Context and ns.Context.Get()
+	if specOverride and active and specOverride == active.spec then
+		specOverride = nil
+		if ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
+	end
 	if restorePending and ahOpen and not scan then AH.Restore() return end
 	if not (scan and scan.done and next(found)) then return end
 	if scan.restored then scan.ahead = ns.Options and ns.Options.View().ahead or 0 scan.histAhead = scan.ahead end

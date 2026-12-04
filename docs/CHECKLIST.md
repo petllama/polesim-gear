@@ -3,7 +3,8 @@
 **0.8.1 over 0.8.0:** Dual spec (section Z): both specs' talents are read, the spec choice is kept per spec,
 tooltips get a blue line for the other spec, items only your other spec wants get a blue arrow, the quest reward pick
 marks the other spec's best choice, the window's spec card switches the window to the other spec (compared with the
-best items you own for it, bags included), and a spec swap rescores at once. No new files: `/reload` is enough.
+best items you own for it, bags included), the auction house panel's **Scored for** dropdown switches what the AH scan
+scores for (other spec or any supported spec, AH-only, resets on close), and a spec swap rescores at once. No new files: `/reload` is enough.
 
 **0.8.0 over 0.7.24:** **FULL GAME RESTART needed** (new files `LocalCodex.lua` and `Data/Sources.lua`; `/reload` is not enough). Standalone mode: Polestar is now optional — PoleSim Gear bundles open GPL-3.0 item sources (`Data/Sources.lua` via `LocalCodex.lua`) and falls back to TomTom or native map pins for waypoints; when Polestar is installed, all Polestar integrations (route awareness, live Codex, quest Lookup, Polestar waypoints) activate automatically. Full v2 sim weights for all 28 leveling specs (wowsims-forever-v2 `2c5576515f`), rebuilt on the Nov 30 upstream engine with the December 1, 2026 WoW: Forever hotfixes (15 HP/Stamina above 20, +25% food/drinks/bandages/healing potions, +20% outdoor enemy damage, Frost Fingers of Frost once per Blizzard wave, Undead Touch of the Grave CC guard), the Nov 25 Balance Druid rework (51/51 talent mapping), and audited player-realistic leveling rotations across all 9 classes.
 
@@ -954,11 +955,13 @@ target frame's menu: no "blocked" message.
 does nothing; its tooltip says "Scan first". Scan: it stays faded while scanning, then turns on. Scan
 again: faded during the scan, your choice is back after it.
 
-**N13. Which spec scores the scan (0.7.7).** Open the auction house: the panel's header, right of
-"PoleSim upgrades", says "Scored for: <Spec> (talents)" (or "(chosen)" after picking a spec in Settings,
-"(default)" with no talent points), on one line, not cut. Settings > Spec: pick another spec: the line
-changes and the rows rescore. On a paladin with Retribution chosen the line says "Scored for:
-Retribution (chosen)".
+**N13. Spec dropdown on the AH panel (0.7.7, 0.8.1).** Open the auction house: the panel's header, right of
+"PoleSim upgrades", has **Scored for** and a spec dropdown showing `<Spec> (active)` (hover says whether it
+came from your talents, Settings or the default), on one line, not cut. Open it: your active spec, your
+dual-spec other spec (`<Spec> (other spec)`) if you have one, and your class's other specs. Pick another
+spec: the rows rescore at once without re-scanning (compared with your best owned items, bags included);
+Settings > Spec and tooltips stay on your active spec. Close and reopen the auction house: back to your
+active spec. Settings > Spec: pick another spec: the dropdown follows and the rows rescore.
 
 **N14. Kept results and deals (0.7.12).** Scan, close the auction house, open it again: the same rows
 are back without a search and the status says "Last scan N min ago: X upgrades (old prices)"; a row's
@@ -1449,9 +1452,11 @@ A character of level 40+ with dual spec bought and different talents in its two 
 ## Known limits (tell me if they bother you)
 
 - Dual spec (0.8.1): the other spec is compared with the best items you own for it in your bags and on you;
-  the bank is not read. The auction house panel and the equip card score your active spec (Settings > Spec
-  changes it). Shift's "how?" breakdown is for the active spec only. The window's equipped strip keeps showing
-  what you wear while it shows the other spec (its badges compare with the other spec's owned set).
+  the bank is not read. The equip card scores your active spec (Settings > Spec changes it); the auction house
+  panel starts on your active spec and its **Scored for** dropdown switches it to your other spec (or any
+  supported spec) for that visit. Shift's "how?" breakdown is for the active spec only. The window's equipped
+  strip keeps showing what you wear while it shows the other spec (its badges compare with the other spec's
+  owned set).
 
 - Crafting materials (0.7.24): prices are the cheapest of a vendor (Polestar's data, any vendor that sells it,
   an unlimited one before a limited one), Auctionator's or TSM's last seen auction price, and the addon's own
