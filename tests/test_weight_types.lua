@@ -89,4 +89,37 @@ return {
 		_G.C_AuctionHouse, _G.AuctionHouseFrame = nil, nil
 		fx.done()
 	end,
+
+	manual_offspec_without_dual_spec = function()
+		local fx = F.load({ cls = "priest", spec = "shadow", level = 34 })
+		local U, ns = fx.U, fx.ns
+		-- No dual spec (GetNumSpecGroups = 1)
+		_G.GetNumSpecGroups = function() return 1 end
+		fx.open()
+		local p = fx.tab("settings")
+		T.eq(p.offLabel:IsShown(), true)
+		T.eq(p.offSpec:IsShown(), true)
+		T.eq(p.offMode:IsShown(), true)
+		T.eq(p.offMode:IsEnabled(), false, "offMode disabled while Off-spec is None")
+		T.eq(ns.Spec.Other("priest"), nil, "no other spec when Off-spec is None")
+		-- Pick Off-spec = Shadow, then Off-spec Weight type = Dungeon Healing
+		for _, it in ipairs(U.menu(p.offSpec)) do if it.text == "Shadow" then it.select() end end
+		T.eq(ns.char.offSpec, "shadow")
+		-- Same spec + same questing mode -> still nil (no duplicate blue line)
+		T.eq(ns.Spec.Other("priest"), nil, "same spec and same mode does not duplicate")
+		T.eq(p.offMode:IsEnabled(), true, "offMode enabled once Off-spec is picked")
+		for _, it in ipairs(U.menu(p.offMode)) do if it.text == "Dungeon Healing" then it.select() end end
+		T.eq(ns.char.offMode, "dungeon_heal")
+		local okey, osrc, ogrp = ns.Spec.Other("priest")
+		T.eq(okey, "shadow"); T.eq(osrc, "chosen"); T.eq(ogrp, "off")
+		-- Tooltip line shows (off-spec)
+		local oline = ns.Tooltip.OtherLine({ gain = 14.2, base = 20 }, { cls = "priest", spec = "shadow", mode = "dungeon_heal", group = "off" })
+		T.eq(oline[1], "Shadow (Dungeon Heal) (off-spec)")
+		T.eq(#U.overflows(p), 0, table.concat(U.overflows(p), "; "))
+		-- Switching Off-spec back to None clears it
+		for _, it in ipairs(U.menu(p.offSpec)) do if it.text == "None" then it.select() end end
+		T.eq(ns.char.offSpec, nil)
+		T.eq(ns.Spec.Other("priest"), nil)
+		fx.done()
+	end,
 }

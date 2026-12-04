@@ -103,20 +103,28 @@ local function configOf(group)
 	return ok and cfg or nil
 end
 
--- The player's choice for a group (Settings, /psg spec): group 1 = char.spec, group 2 = char.spec2.
+-- The player's choice for a group (Settings, /psg spec): group 1 = char.spec, group 2 = char.spec2,
+-- group "off" = char.offSpec (manual off-spec without Dual Spec; nil or "none" = disabled).
 function Spec.Chosen(group)
 	local char = ns.char
 	if not char then return nil end
+	if group == "off" then return char.offSpec end
 	if group == 2 then return char.spec2 end
 	return char.spec
 end
 function Spec.SetChosen(group, v)
 	if not ns.char then return end
-	if group == 2 then ns.char.spec2 = v else ns.char.spec = v end
+	if group == "off" then
+		ns.char.offSpec = (v and v ~= "none" and v ~= "auto") and v or nil
+	elseif group == 2 then
+		ns.char.spec2 = v
+	else
+		ns.char.spec = v
+	end
 end
 
 -- Weight type (playstyle) per spec group: "questing" (default), "dungeon_heal", or "dungeon_dps".
--- Saved on PoleSimGearCharDB: group 1 = char.mode, group 2 = char.mode2.
+-- Saved on PoleSimGearCharDB: group 1 = char.mode, group 2 = char.mode2, group "off" = char.offMode.
 local MODE_SHORT = { dungeon_heal = "Dungeon Heal", dungeon_dps = "Dungeon DPS" }
 local MODE_ALIAS = {
 	quest = "questing", questing = "questing", open = "questing", solo = "questing",
@@ -125,13 +133,15 @@ local MODE_ALIAS = {
 }
 function Spec.Mode(group)
 	local char = ns.char
-	local m = char and (group == 2 and char.mode2 or char.mode) or nil
+	local m = char and (group == "off" and char.offMode or (group == 2 and char.mode2 or char.mode)) or nil
 	return (m == "dungeon_heal" or m == "dungeon_dps") and m or "questing"
 end
 function Spec.SetMode(group, v)
 	if not ns.char then return end
 	local m = MODE_ALIAS[(v or ""):lower()] or "questing"
-	if group == 2 then ns.char.mode2 = m else ns.char.mode = m end
+	if group == "off" then ns.char.offMode = m
+	elseif group == 2 then ns.char.mode2 = m
+	else ns.char.mode = m end
 end
 -- Effective mode for (cls, spec, group): falls back to "questing" if this spec lacks the chosen mode.
 function Spec.EffectiveMode(cls, specKey, group)
@@ -250,18 +260,49 @@ function Spec.Current(cls, group)
 	return Spec.DEFAULT[cls] or Spec.Keys(cls)[1], "default"
 end
 
--- The inactive group's spec when the character has dual spec and differs from the active one (by spec
--- or weight type) and has weights -> key, source, group | nil
+-- The secondary spec to track (blue tooltips, bag arrows, quest reward mark, loot keep-it line,
+-- clickable window spec card): with Dual Spec, the inactive talent group's spec; without Dual Spec,
+-- the player's chosen Off-spec in Settings (char.offSpec + char.offMode). Only active when it differs
+-- from the primary spec or weight type. -> key, source, group (1 | 2 | "off") | nil
 function Spec.Other(cls)
-	if Spec.Groups() < 2 then return nil end
 	local ag = Spec.ActiveGroup()
-	local g = 3 - ag
-	local key, source = Spec.Current(cls, g)
-	if not key or not Spec.Supported(cls, key) then return nil end
 	local akey = Spec.Current(cls, ag)
-	if key == akey and Spec.EffectiveMode(cls, key, g) == Spec.EffectiveMode(cls, akey, ag) then return nil end
-	return key, source, g
+	local amode = akey and Spec.EffectiveMode(cls, akey, ag) or "questing"
+	if Spec.Groups() >= 2 then
+		local g = 3 - ag
+		local key, source = Spec.Current(cls, g)
+		if not key or not Spec.Supported(cls, key) then return nil end
+		if key == akey and Spec.EffectiveMode(cls, key, g) == amode then return nil end
+		return key, source, g
+	end
+	local key = Spec.Chosen("off")
+	if not key or not Spec.Supported(cls, key) then return nil end
+	if key == akey and Spec.EffectiveMode(cls, key, "off") == amode then return nil end
+	return key, "chosen", "off"
 end
+
+ns.Slash("offspec", function(arg)
+	local cls = ns.Context and ns.Context.ClassKey()
+	if not cls then return ns.Print(ns.Context and ns.Context.Unsupported and ns.Context.Unsupported() or "no weights for this class yet") end
+	local parts = {}
+	for tok in (arg or ""):lower():gmatch("%S+") do parts[#parts + 1] = tok end
+	if parts[1] == "none" or parts[1] == "off" or parts[1] == "clear" then
+		Spec.SetChosen("off", nil)
+		ns.Fire("STATE", "SPEC")
+	elseif parts[1] and Spec.Supported(cls, parts[1]) then
+		Spec.SetChosen("off", parts[1])
+		if parts[2] then Spec.SetMode("off", parts[2]) end
+		ns.Fire("STATE", "SPEC")
+	end
+	local cur = Spec.Chosen("off")
+	local keys = Spec.Keys(cls)
+	if cur then
+		local m = Spec.EffectiveMode(cls, cur, "off")
+		ns.Print("off-spec " .. Spec.Display(cls, cur, m) .. ". /psg offspec none|" .. table.concat(keys, "|") .. " [questing|heal|dps]")
+	else
+		ns.Print("off-spec none. /psg offspec " .. table.concat(keys, "|") .. " [questing|heal|dps]")
+	end
+end)
 
 ns.Slash("mode", function(arg)
 	local cls = ns.Context and ns.Context.ClassKey()

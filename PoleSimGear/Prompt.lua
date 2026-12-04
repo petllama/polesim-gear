@@ -138,8 +138,9 @@ function Prompt.OtherHint(e)
 	end
 	local o = ns.Context.Other()
 	hinted[e.key] = true
+	local oname = ns.Spec.Display and ns.Spec.Display(o.cls, o.spec, o.mode) or ns.Spec.Title(o.cls, o.spec)
 	ns.Print(string.format("%s is an upgrade for your %s spec (%+.1f): keep it for when you switch.", e.link,
-		ns.Spec.Title(o.cls, o.spec), gain))
+		oname, gain))
 end
 
 -- One item: queued when it is an upgrade worth asking about; waits for item data when pending.

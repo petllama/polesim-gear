@@ -252,7 +252,8 @@ function P.SpecList()
 		added[aVal] = true
 	end
 	if oVal and not added[oVal] then
-		out[#out + 1] = { value = oVal, text = dispName(cls, other.spec, other.mode) .. " (other spec)" }
+		local tag = other.group == "off" and " (off-spec)" or " (other spec)"
+		out[#out + 1] = { value = oVal, text = dispName(cls, other.spec, other.mode) .. tag }
 		added[oVal] = true
 	end
 	for _, k in ipairs(ns.Spec.Keys(cls)) do

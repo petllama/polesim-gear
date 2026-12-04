@@ -138,7 +138,13 @@ function Rewards.Mark()
 	local oc = Rewards.Choices(o)
 	for _, c in ipairs(oc) do c.pending = nil end
 	local obest, oup = Rewards.Pick(oc)
-	if obest and oup and obest ~= best then markAt(obest, oc[obest], true, ns.Spec.Title(o.cls, o.spec)) end
+	if obest and oup and obest ~= best then
+		local olabel = ns.Spec.Title(o.cls, o.spec)
+		if o.spec == ctx.spec then
+			olabel = o.mode == "dungeon_heal" and "Heal" or (o.mode == "dungeon_dps" and "DPS" or olabel)
+		end
+		markAt(obest, oc[obest], true, olabel)
+	end
 end
 
 -- One redraw on the next frame after the panel's layout or new data.

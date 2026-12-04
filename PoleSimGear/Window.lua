@@ -558,10 +558,11 @@ function Win.SpecViewTip()
 	local active = ns.Context.Get()
 	local a = dispSpec(o.cls, active and active.spec or "", active and active.mode)
 	local b = dispSpec(o.cls, o.spec, o.mode)
+	local kind = o.group == "off" and "off-spec" or "other spec"
 	if ns.Context.Viewing() then
-		return format("Showing %s (your other spec): compared with the best items you own for it, bags included. Click: back to %s.", b, a)
+		return format("Showing %s (your %s): compared with the best items you own for it, bags included. Click: back to %s.", b, kind, a)
 	end
-	return format("Showing %s (the spec you are in). Click: show %s, your other spec.", a, b)
+	return format("Showing %s (the spec you are in). Click: show %s, your %s.", a, b, kind)
 end
 function Win.ToggleSpecView()
 	if not (ns.Context.Other and ns.Context.Other()) then return end

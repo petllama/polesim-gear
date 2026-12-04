@@ -104,7 +104,7 @@ function Tooltip.OtherLine(cmp, o)
 		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 	end
 	local oname = ns.Spec.Display and ns.Spec.Display(o.cls, o.spec, o.mode) or ns.Spec.Title(o.cls, o.spec)
-	return { oname .. " (other spec)", right, BLUE, color }
+	return { oname .. (o.group == "off" and " (off-spec)" or " (other spec)"), right, BLUE, color }
 end
 
 -- The score lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown for any

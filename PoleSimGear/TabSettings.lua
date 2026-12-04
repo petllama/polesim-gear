@@ -35,7 +35,7 @@ Tab.SWITCHES = {
 	{ "Update notices (joins a hidden PoleSimGear channel)", function() return ns.Options.Get("shareVersion") end,
 		function(on) ns.Options.Set("shareVersion", on) end },
 }
-local ROW = 22 -- (22 since the weapon swap switch: the left column still fits the default window height)
+local ROW = 20 -- fits switches + Polestar block + Spec + Off-spec/Spec2 + note inside default window height
 Tab.SWITCH_W = 520 -- the left column's switches: box + label (the right column starts at 590)
 
 -- the minimum gain choices: { { value, text } }
@@ -81,21 +81,28 @@ local function layoutLeft(p, hasPolestar)
 	p.specLabel:ClearAllPoints(); p.specLabel:SetPoint("TOPLEFT", 16, y)
 	p.spec:ClearAllPoints(); p.spec:SetPoint("TOPLEFT", 240, y + 5)
 	p.mode:ClearAllPoints(); p.mode:SetPoint("TOPLEFT", 394, y + 5)
-	-- dual spec: one Spec + Weight type row per spec group, the active group's first
+	-- dual spec: Spec 1 + Spec 2; without dual spec: Spec + manual Off-spec (works from level 1)
 	local dual = ns.Spec.Groups() > 1
 	local g = ns.Spec.ActiveGroup()
 	p.specLabel:SetText(dual and string.format("Spec %d (active)", g) or "Spec")
 	p.spec2Label:SetShown(dual)
 	p.spec2:SetShown(dual)
 	p.mode2:SetShown(dual)
+	p.offLabel:SetShown(not dual)
+	p.offSpec:SetShown(not dual)
+	p.offMode:SetShown(not dual)
+	y = y - 26
 	if dual then
-		y = y - 30
 		p.spec2Label:SetText(string.format("Spec %d", 3 - g))
 		p.spec2Label:ClearAllPoints(); p.spec2Label:SetPoint("TOPLEFT", 16, y)
 		p.spec2:ClearAllPoints(); p.spec2:SetPoint("TOPLEFT", 240, y + 5)
 		p.mode2:ClearAllPoints(); p.mode2:SetPoint("TOPLEFT", 394, y + 5)
+	else
+		p.offLabel:ClearAllPoints(); p.offLabel:SetPoint("TOPLEFT", 16, y)
+		p.offSpec:ClearAllPoints(); p.offSpec:SetPoint("TOPLEFT", 240, y + 5)
+		p.offMode:ClearAllPoints(); p.offMode:SetPoint("TOPLEFT", 394, y + 5)
 	end
-	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 24)
+	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 22)
 end
 
 function Tab.Create(parent)
@@ -150,6 +157,13 @@ function Tab.Create(parent)
 	p.spec2 = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return (ns.Spec.Chosen(3 - ns.Spec.ActiveGroup()) or "auto") == v end, Tab.SetSpec2)
 	p.mode2 = S.Dropdown(p, 174, 24, function() return Tab.ModeList(3 - ns.Spec.ActiveGroup()) end,
 		function(v) return Tab.CurrentMode(3 - ns.Spec.ActiveGroup()) == v end, Tab.SetMode2)
+	-- manual off-spec (shown when dual spec is not purchased): drives blue tooltips, arrows, quest rewards & window toggle
+	p.offLabel = S.Text(p, 12, C.text)
+	p.offLabel:SetText("Off-spec")
+	p.offSpec = S.Dropdown(p, 146, 24, Tab.OffSpecList, function(v) return (ns.Spec.Chosen("off") or "none") == v end, Tab.SetOffSpec)
+	p.offSpec.tip = "Optional second spec/role to track even without Dual Spec: adds a blue tooltip line, blue upgrade arrows, a second quest reward icon, and lets you flip the window spec card to it."
+	p.offMode = S.Dropdown(p, 174, 24, function() return Tab.ModeList("off") end,
+		function(v) return Tab.CurrentMode("off") == v end, Tab.SetOffMode)
 	p.healer = S.Text(p, 11, C.label)
 	p.healer:SetWidth(552)
 	p.healer:SetWordWrap(true)
@@ -251,18 +265,38 @@ end
 -- The other group's dropdown (dual spec).
 function Tab.SetSpec2(v) Tab.SetSpec(v, 3 - ns.Spec.ActiveGroup()) end
 
--- Weight type choices for a spec group: Open World Questing, plus Dungeon Healing / Dungeon DPS when available.
+-- Manual Off-spec dropdown (available without Dual Spec): None, then the class's supported specs.
+function Tab.OffSpecList()
+	local out = { { value = "none", text = "None" } }
+	local cls = ns.Context.ClassKey()
+	for _, k in ipairs(cls and ns.Spec.Keys(cls) or {}) do out[#out + 1] = { value = k, text = ns.Spec.Title(cls, k) } end
+	return out
+end
+function Tab.SetOffSpec(v)
+	if not ns.char then return end
+	ns.Spec.SetChosen("off", v)
+	if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+	ns.Fire("STATE", "SPEC")
+	ns.Window.Refresh()
+end
+function Tab.SetOffMode(v) Tab.SetMode(v, "off") end
+
+-- Weight type choices for a spec group (1, 2, or "off"): Open World Questing, Dungeon Healing, Dungeon DPS.
+local function specForGroup(cls, group)
+	if group == "off" then return ns.Spec.Chosen("off") end
+	return ns.Spec.Current(cls, group)
+end
 function Tab.CurrentMode(group)
 	local cls = ns.Context.ClassKey()
 	if not cls then return "questing" end
 	local g = group or ns.Spec.ActiveGroup()
-	local sk = ns.Spec.Current(cls, g)
+	local sk = specForGroup(cls, g)
 	return sk and ns.Spec.EffectiveMode(cls, sk, g) or "questing"
 end
 function Tab.ModeList(group)
 	local cls = ns.Context.ClassKey()
 	local g = group or ns.Spec.ActiveGroup()
-	local sk = cls and ns.Spec.Current(cls, g)
+	local sk = cls and specForGroup(cls, g)
 	local modes = (cls and sk and ns.Bands and ns.Bands.Modes(cls, sk)) or { "questing" }
 	local out = {}
 	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
@@ -271,7 +305,10 @@ end
 function Tab.ModeTip(group)
 	local cls = ns.Context.ClassKey()
 	local g = group or ns.Spec.ActiveGroup()
-	local sk = cls and ns.Spec.Current(cls, g)
+	local sk = cls and specForGroup(cls, g)
+	if group == "off" and not sk then
+		return "Pick an Off-spec first, then choose its weight type (e.g., Dungeon Healing)."
+	end
 	local m = Tab.CurrentMode(g)
 	local prof = cls and sk and ns.Bands and ns.Bands.Profile(cls, sk, m)
 	if prof and prof.summary then return prof.summary .. (prof.warning and (" " .. prof.warning) or "") end
@@ -321,15 +358,20 @@ function Tab.Refresh(p)
 	p.minGain:Update()
 	p.spec:Update()
 	p.spec2:Update()
+	p.offSpec:Update()
 	p.mode:Update()
 	p.mode2:Update()
+	p.offMode:Update()
 	local g = ns.Spec.ActiveGroup()
 	p.mode.tip = Tab.ModeTip(g)
 	p.mode2.tip = Tab.ModeTip(3 - g)
+	p.offMode.tip = Tab.ModeTip("off")
 	local m1 = Tab.ModeList(g)
 	S.SetEnabled(p.mode, #m1 > 1)
 	local m2 = Tab.ModeList(3 - g)
 	S.SetEnabled(p.mode2, #m2 > 1)
+	local moff = Tab.ModeList("off")
+	S.SetEnabled(p.offMode, ns.Spec.Chosen("off") ~= nil and #moff > 1)
 	p.healer:SetText(Tab.ModeTip(g) or Tab.HEALER_NOTE)
 	for _, b in ipairs(p.recChecks) do b:Set(b.get()) end
 	p.recEvery:Update()
