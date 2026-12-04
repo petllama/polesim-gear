@@ -14,7 +14,7 @@ local BAR = 120 -- the longest bar (the top weight), Tab.Layout's
 local function bandsNow()
 	local ctx = ns.Context.View()
 	if not ctx then return nil end
-	local bands = ns.View.Bands(ctx.cls, ctx.spec)
+	local bands = ns.View.Bands(ctx.cls, ctx.spec, ctx.mode)
 	return ctx, bands, ns.View.BandIndex(bands, ctx.level)
 end
 
@@ -65,7 +65,12 @@ function Tab.Create(parent)
 	p.radios = {}
 	p.specSub = S.Text(p, 10, C.label)
 	p.specSub:SetWidth(196)
-	-- the spec's notes (tanks: less certain; Prot Paladin's block/speed note), wrapped under the spec column
+	-- weight type dropdown (Open World Questing, Dungeon Healing, Dungeon DPS) above the weights list
+	p.mode = S.Dropdown(p, 168, 22, Tab.ModeList, function(v)
+		local c = ns.Context.View()
+		return ((c and c.mode) or "questing") == v
+	end, Tab.SetMode)
+	-- concise weight type note + spec notes, wrapped under the spec column (full explanation on dropdown hover)
 	p.note = S.Text(p, 10, C.label)
 	p.note:SetWidth(196)
 	p.note:SetWordWrap(true)
@@ -74,13 +79,32 @@ function Tab.Create(parent)
 	return p
 end
 
+function Tab.ModeList()
+	local c = ns.Context.View()
+	local modes = (c and ns.Bands and ns.Bands.Modes(c.cls, c.spec)) or { "questing" }
+	local out = {}
+	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
+	return out
+end
+
+function Tab.SetMode(m)
+	if not ns.char then return end
+	local c = ns.Context.View()
+	ns.Spec.SetMode((c and c.group) or ns.Spec.ActiveGroup(), m)
+	view.band = nil
+	ns.Fire("STATE", "MODE")
+	ns.Window.Refresh()
+end
+
 -- the list stretches down and (past 410 px) right with the bars; the spec column stays at its right
 function Tab.Layout(p, w, h)
 	local lw = math.max(410, w - 216)
 	p.lastH = h
 	S.PlaceList(p.list, 0, -66, lw, h - 66)
-	p.how:SetWidth(lw - 16)
-	p.how2:SetWidth(lw - 16)
+	local mw = 168
+	if p.mode then S.Place(p.mode, "TOPLEFT", lw - mw - 6, -37) end
+	p.how:SetWidth(lw - mw - 20)
+	p.how2:SetWidth(lw - mw - 20)
 	BAR = lw - 290
 	p.specX = lw + 10
 	S.Place(p.specTitle, "TOPLEFT", p.specX, -8)
@@ -97,10 +121,15 @@ function Tab.PlaceNote(p, h)
 	p.note:SetHeight(math.max(0, (h or S.CONTENT.h) - top - 8))
 end
 
--- the spec's notes for the Weights tab: "" | text
-function Tab.NoteText(sd)
+-- the spec & weight type notes for the Weights tab: "" | text (compact so it never overflows;
+-- full summary + warning is on the Weight type dropdown's hover tooltip and in Settings)
+function Tab.NoteText(sd, ctx)
 	if not sd then return "" end
 	local out = {}
+	local prof = (ctx and ctx.profile) or sd.profile
+	if not (sd.uncertain or sd.note) and prof and prof.warning then
+		out[#out + 1] = prof.warning
+	end
 	if sd.uncertain then out[#out + 1] = "Tank weights are less certain (Stamina, armor, avoidance)." end
 	if sd.note then out[#out + 1] = sd.note end
 	return table.concat(out, "\n\n")
@@ -150,15 +179,25 @@ function Tab.Refresh(p)
 	for _, b in ipairs(p.radios) do b:Set(b.spec == chosen) end
 	p.specSub:SetText(format("Now: %s, %s", ns.Spec.Title(ctx.cls, ctx.spec),
 		ctx.specSource == "chosen" and "your choice" or (ctx.specSource == "talents" and "from your talents" or "the default (talents not read yet)")))
+	local curMode = ctx.mode or "questing"
+	local modes = ns.Bands and ns.Bands.Modes(ctx.cls, ctx.spec) or { "questing" }
+	if p.mode then
+		p.mode:Update()
+		S.SetEnabled(p.mode, #modes > 1)
+		local prof = ns.Bands and ns.Bands.Profile(ctx.cls, ctx.spec, curMode)
+		p.mode.tip = prof and (prof.summary .. (prof.warning and ("\n" .. prof.warning) or "")) or nil
+	end
+	Tab.PlaceNote(p, p.lastH)
 	local i = math.min(view.band or mine, #bands)
 	local b = bands[i]
-	p.band:SetText(format("Levels %d-%d", b.lo, b.upTo) .. (i == mine and " (your band)" or ""))
+	local mshort = ns.Spec.ModeShort and ns.Spec.ModeShort(curMode)
+	p.band:SetText(format("Levels %d-%d", b.lo, b.upTo) .. (i == mine and " (your band)" or "") .. (mshort and (" - " .. mshort) or ""))
 	S.SetEnabled(p.prev, i > 1)
 	S.SetEnabled(p.next, i < #bands)
-	p.how:SetText("An item's score = its stats x these weights,")
-	local sd = ns.DATA.specs[ctx.cls] and ns.DATA.specs[ctx.cls][ctx.spec]
+	p.how:SetText("Score = stats x these weights,")
+	local sd = ns.Bands and ns.Bands.SpecData(ctx.cls, ctx.spec, curMode) or (ns.DATA.specs[ctx.cls] and ns.DATA.specs[ctx.cls][ctx.spec])
 	p.how2:SetText(format("in points of %s.", ns.DATA.statLabels[ctx.ref] or ctx.ref))
-	p.note:SetText(Tab.NoteText(sd))
+	p.note:SetText(Tab.NoteText(sd, ctx))
 	local rows = ns.View.WeightRows(b.w)
 	local max = rows[1] and rows[1].value or 1
 	for k, r in ipairs(rows) do

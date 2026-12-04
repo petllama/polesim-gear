@@ -37,6 +37,8 @@ local RATED = {
 	ITEM_MOD_HIT_SPELL_RATING_SHORT = { "spellHit", "hit" }, ITEM_MOD_CRIT_SPELL_RATING_SHORT = { "spellCrit", "crit" },
 	ITEM_MOD_DODGE_RATING_SHORT = { "dodge", "dodge" }, ITEM_MOD_PARRY_RATING_SHORT = { "parry", "parry" },
 	ITEM_MOD_BLOCK_RATING_SHORT = { "block", "block" }, ITEM_MOD_HASTE_RATING_SHORT = { "haste", "haste" },
+	ITEM_MOD_EXPERTISE_RATING_SHORT = { "expertise", "expertise" },
+	ITEM_MOD_ARMOR_PENETRATION_RATING_SHORT = { "armorPen", "armorPen" },
 }
 -- Equip-bonus families: a family the client reports is taken whole from the client; one it does not
 -- report comes from the shipped table (no double count of e.g. "sp" vs "spDmg").
@@ -44,6 +46,7 @@ local FAMILY = { sp = "spell", spDmg = "spell", heal = "spell", spArcane = "spel
 	spHoly = "spell", spNature = "spell", spShadow = "spell", ap = "attack", rap = "attack", apFeral = "attack",
 	hit = "rating", crit = "rating", mhit = "rating", mcrit = "rating", spellHit = "rating", spellCrit = "rating",
 	dodge = "rating", parry = "rating", block = "rating", defense = "rating", haste = "rating",
+	expertise = "rating", armorPen = "rating",
 	mp5 = "regen", hp5 = "regen", spellPen = "pen", blockValue = "blockValue" }
 
 local secret = issecretvalue or function() return false end

@@ -10,7 +10,7 @@ return {
 		local bands = ns.View.Bands("priest", "shadow")
 		local i = ns.View.BandIndex(bands, 20)
 		T.ok(U.texts(p):find(string.format("Levels %d%%-%d %%(your band%%)", bands[i].lo, bands[i].upTo)), U.texts(p))
-		T.ok(U.texts(p):find("An item's score = its stats x these weights", 1, true))
+		T.ok(U.texts(p):find("Score = stats x these weights", 1, true))
 		local rows = U.rows(p.list)
 		T.eq(#rows, #ns.View.WeightRows(bands[i].w))
 		T.ok(rows[1].value.text:match("^%d"), rows[1].value.text)
@@ -85,7 +85,9 @@ return {
 		end
 		local fx = F.load()
 		fx.open()
-		T.eq(fx.tab("weights").note.text, "", "a priest has no note")
+		local pnote = fx.tab("weights").note.text
+		T.ok(not pnote:find("Tank weights", 1, true), "a priest has no tank note")
+		T.ok(pnote:find("dungeon", 1, true), "a priest shows its weight-type warning: " .. pnote)
 		fx.done()
 	end,
 }

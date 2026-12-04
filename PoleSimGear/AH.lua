@@ -582,7 +582,8 @@ local function score(s)
 	local h = ns.Browser.Start(nil, function(res)
 		if not current() then return end
 		s.scoring = nil
-		rows, counts, prices, scoredSpec = res[1], res[2], res[3], ctx and ctx.spec or nil
+		rows, counts, prices, scoredSpec = res[1], res[2], res[3],
+			ctx and (ns.Spec and ns.Spec.MakeKey and ns.Spec.MakeKey(ctx.spec, ctx.mode) or ctx.spec) or nil
 		-- a live scan's prices go into the history once (after the rows' deals: today never counts);
 		-- a complete one becomes the saved scan
 		if not s.restored and not s.recorded and st then
@@ -748,11 +749,17 @@ ns.RegisterEvent("AUCTION_HOUSE_SHOW", function()
 	AH.Restore()
 end)
 
--- Switch which spec the AH panel scores for (AH-only; nil or the active spec follows Context.Get).
--- Re-scores the current or restored scan without re-searching the AH; resets when the AH closes.
+-- Switch which spec (or "spec:mode" weight type) the AH panel scores for (AH-only; nil or the active
+-- spec+mode follows Context.Get). Re-scores the current or restored scan without re-searching the AH;
+-- resets when the AH closes.
+local function activeKey(active)
+	if not active then return nil end
+	return ns.Spec and ns.Spec.MakeKey and ns.Spec.MakeKey(active.spec, active.mode) or active.spec
+end
 function AH.SetSpec(key)
 	local active = ns.Context and ns.Context.Get()
-	local nextOverride = (key and (not active or key ~= active.spec)) and key or nil
+	local aKey = activeKey(active)
+	local nextOverride = (key and (not aKey or key ~= aKey)) and key or nil
 	if nextOverride == specOverride then return end
 	specOverride = nextOverride
 	if ns.Context and ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
@@ -768,7 +775,8 @@ end
 -- the server (Items.MarkMissing: candidate() no longer gets them): the results are scored again.
 local function rescore()
 	local active = ns.Context and ns.Context.Get()
-	if specOverride and active and specOverride == active.spec then
+	local aKey = activeKey(active)
+	if specOverride and aKey and specOverride == aKey then
 		specOverride = nil
 		if ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
 	end

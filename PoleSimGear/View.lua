@@ -227,9 +227,10 @@ function View.WeightRows(w, n)
 	return out
 end
 
--- The spec's bands: { { lo, upTo, w, band }, ... } in level order.
-function View.Bands(cls, spec)
-	local sd = ns.DATA.specs[cls] and ns.DATA.specs[cls][spec]
+-- The spec's bands (for an optional weight type/mode): { { lo, upTo, w, band }, ... } in level order.
+function View.Bands(cls, spec, mode)
+	local sd = ns.Bands and ns.Bands.SpecData and ns.Bands.SpecData(cls, spec, mode)
+		or (ns.DATA.specs[cls] and ns.DATA.specs[cls][spec])
 	local out, lo = {}, 1
 	for _, b in ipairs(sd and sd.bands or {}) do
 		out[#out + 1] = { lo = lo, upTo = b.upTo, w = b.w, band = b }

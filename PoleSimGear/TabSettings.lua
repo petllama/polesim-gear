@@ -80,19 +80,22 @@ local function layoutLeft(p, hasPolestar)
 	end
 	p.specLabel:ClearAllPoints(); p.specLabel:SetPoint("TOPLEFT", 16, y)
 	p.spec:ClearAllPoints(); p.spec:SetPoint("TOPLEFT", 240, y + 5)
-	-- dual spec: one dropdown per spec group, the active group's first
+	p.mode:ClearAllPoints(); p.mode:SetPoint("TOPLEFT", 394, y + 5)
+	-- dual spec: one Spec + Weight type row per spec group, the active group's first
 	local dual = ns.Spec.Groups() > 1
 	local g = ns.Spec.ActiveGroup()
 	p.specLabel:SetText(dual and string.format("Spec %d (active)", g) or "Spec")
 	p.spec2Label:SetShown(dual)
 	p.spec2:SetShown(dual)
+	p.mode2:SetShown(dual)
 	if dual then
 		y = y - 30
 		p.spec2Label:SetText(string.format("Spec %d", 3 - g))
 		p.spec2Label:ClearAllPoints(); p.spec2Label:SetPoint("TOPLEFT", 16, y)
 		p.spec2:ClearAllPoints(); p.spec2:SetPoint("TOPLEFT", 240, y + 5)
+		p.mode2:ClearAllPoints(); p.mode2:SetPoint("TOPLEFT", 394, y + 5)
 	end
-	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 22)
+	p.healer:ClearAllPoints(); p.healer:SetPoint("TOPLEFT", 16, y - 24)
 end
 
 function Tab.Create(parent)
@@ -136,15 +139,20 @@ function Tab.Create(parent)
 		if ns.Coexist then ns.Coexist.AskAgain() end
 		ns.Window.Refresh()
 	end, S.ACTION)
-	-- the spec (as the Weights tab and /psg spec)
+	-- the spec + weight type (as the Weights tab, /psg spec and /psg mode)
 	local sl = S.Text(p, 12, C.text)
 	sl:SetText("Spec")
 	p.specLabel = sl
 	p.spec = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return (ns.Spec.Chosen(ns.Spec.ActiveGroup()) or "auto") == v end, Tab.SetSpec)
+	p.mode = S.Dropdown(p, 174, 24, function() return Tab.ModeList(ns.Spec.ActiveGroup()) end,
+		function(v) return Tab.CurrentMode(ns.Spec.ActiveGroup()) == v end, Tab.SetMode)
 	p.spec2Label = S.Text(p, 12, C.text)
 	p.spec2 = S.Dropdown(p, 146, 24, Tab.SpecList, function(v) return (ns.Spec.Chosen(3 - ns.Spec.ActiveGroup()) or "auto") == v end, Tab.SetSpec2)
+	p.mode2 = S.Dropdown(p, 174, 24, function() return Tab.ModeList(3 - ns.Spec.ActiveGroup()) end,
+		function(v) return Tab.CurrentMode(3 - ns.Spec.ActiveGroup()) == v end, Tab.SetMode2)
 	p.healer = S.Text(p, 11, C.label)
-	p.healer:SetWidth(560)
+	p.healer:SetWidth(552)
+	p.healer:SetWordWrap(true)
 	p.healer:SetText(Tab.HEALER_NOTE)
 	layoutLeft(p, ns.Coexist and ns.Coexist.PolestarInstalled() or false)
 	-- recording for PoleSim (Record.lua): the account-wide answer and asking to upload (right column)
@@ -242,8 +250,43 @@ function Tab.SetSpec(v, group)
 end
 -- The other group's dropdown (dual spec).
 function Tab.SetSpec2(v) Tab.SetSpec(v, 3 - ns.Spec.ActiveGroup()) end
--- (Restoration, Holy, Discipline: kill-sim weights, the website's)
-Tab.HEALER_NOTE = "Healer specs' weights are for leveling (killing while questing), not dungeon healing."
+
+-- Weight type choices for a spec group: Open World Questing, plus Dungeon Healing / Dungeon DPS when available.
+function Tab.CurrentMode(group)
+	local cls = ns.Context.ClassKey()
+	if not cls then return "questing" end
+	local g = group or ns.Spec.ActiveGroup()
+	local sk = ns.Spec.Current(cls, g)
+	return sk and ns.Spec.EffectiveMode(cls, sk, g) or "questing"
+end
+function Tab.ModeList(group)
+	local cls = ns.Context.ClassKey()
+	local g = group or ns.Spec.ActiveGroup()
+	local sk = cls and ns.Spec.Current(cls, g)
+	local modes = (cls and sk and ns.Bands and ns.Bands.Modes(cls, sk)) or { "questing" }
+	local out = {}
+	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
+	return out
+end
+function Tab.ModeTip(group)
+	local cls = ns.Context.ClassKey()
+	local g = group or ns.Spec.ActiveGroup()
+	local sk = cls and ns.Spec.Current(cls, g)
+	local m = Tab.CurrentMode(g)
+	local prof = cls and sk and ns.Bands and ns.Bands.Profile(cls, sk, m)
+	if prof and prof.summary then return prof.summary .. (prof.warning and (" " .. prof.warning) or "") end
+	return "Pick which weights to use: Open World Questing, Dungeon Healing, or Dungeon DPS."
+end
+function Tab.SetMode(v, group)
+	if not ns.char then return end
+	ns.Spec.SetMode(group or ns.Spec.ActiveGroup(), v)
+	if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+	ns.Fire("STATE", "MODE")
+	ns.Window.Refresh()
+end
+function Tab.SetMode2(v) Tab.SetMode(v, 3 - ns.Spec.ActiveGroup()) end
+
+Tab.HEALER_NOTE = "Pick a Weight type (Open World Questing, Dungeon Healing, or Dungeon DPS) per spec; hover or open Weights for details."
 
 -- The never list's count, and whose prompt asks (ours, or Polestar's while its Gear is on).
 function Tab.NeverText(n)
@@ -278,6 +321,16 @@ function Tab.Refresh(p)
 	p.minGain:Update()
 	p.spec:Update()
 	p.spec2:Update()
+	p.mode:Update()
+	p.mode2:Update()
+	local g = ns.Spec.ActiveGroup()
+	p.mode.tip = Tab.ModeTip(g)
+	p.mode2.tip = Tab.ModeTip(3 - g)
+	local m1 = Tab.ModeList(g)
+	S.SetEnabled(p.mode, #m1 > 1)
+	local m2 = Tab.ModeList(3 - g)
+	S.SetEnabled(p.mode2, #m2 > 1)
+	p.healer:SetText(Tab.ModeTip(g) or Tab.HEALER_NOTE)
 	for _, b in ipairs(p.recChecks) do b:Set(b.get()) end
 	p.recEvery:Update()
 	p.recStatus:SetText(ns.Record.Status())

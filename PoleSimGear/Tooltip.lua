@@ -27,7 +27,8 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 	end
 	lines[1] = { (labelled and "PoleSim score " or "Score ") .. format("%.1f", cmp.score), right, GOLD, color }
-	lines[2] = { format("%s, levels %d-%d: points of %s", title(ctx.spec), ctx.lo, ctx.band.upTo, label(ctx.ref)), nil, GREY }
+	local specName = ns.Spec and ns.Spec.Display and ns.Spec.Display(ctx.cls, ctx.spec, ctx.mode) or title(ctx.spec)
+	lines[2] = { format("%s, levels %d-%d: points of %s", specName, ctx.lo, ctx.band.upTo, label(ctx.ref)), nil, GREY }
 	if (inst.rl or 0) > ctx.level then lines[#lines + 1] = { format("requires level %d", inst.rl), nil, GREY } end
 	if cmp.note then lines[#lines + 1] = { cmp.note, nil, GREY } end
 	if cmp.owned then
@@ -102,7 +103,8 @@ function Tooltip.OtherLine(cmp, o)
 		right = format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or "")
 		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 	end
-	return { ns.Spec.Title(o.cls, o.spec) .. " (other spec)", right, BLUE, color }
+	local oname = ns.Spec.Display and ns.Spec.Display(o.cls, o.spec, o.mode) or ns.Spec.Title(o.cls, o.spec)
+	return { oname .. " (other spec)", right, BLUE, color }
 end
 
 -- The score lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown for any

@@ -1,5 +1,7 @@
 # In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.8.1 (section Z on a dual-spec character; section W in a dungeon group as a healer)
 
+**0.9.0 over 0.8.1:** Weight types (Open World Questing, Dungeon Healing, Dungeon DPS): every spec now lets you pick which weights to score with in Settings, the Weights tab, `/psg mode questing|heal|dps`, and the auction house panel's **Scored for** dropdown, with a plain-English summary and warning explaining what each profile is built for (e.g., Shadow Priest Open World Questing vs. Dungeon Healing or Dungeon DPS; Warrior/Rogue Dungeon DPS drops solo Spirit and Dodge). Includes 13 Dungeon Healing specs (Priest, Paladin, Shaman, Druid — main and off-spec healers, `heal = 1`, `sp = 1`, `spDmg = 0`, flat light `sta = 0.25`) and 20 high-precision (`2500 x 3`) Dungeon DPS specs (`sta` floor `0.20`), plus refreshed Forever item data with Expertise / Armor Penetration rating parsing and no unscored `"other"` drift. No new files: `/reload` is enough.
+
 **0.8.1 over 0.8.0:** Dual spec (section Z): both specs' talents are read, the spec choice is kept per spec,
 tooltips get a blue line for the other spec, items only your other spec wants get a blue arrow, the quest reward pick
 marks the other spec's best choice, the window's spec card switches the window to the other spec (compared with the

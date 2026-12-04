@@ -38,6 +38,13 @@ local function codex()
 end
 
 
+-- Plan storage key for a context: plain spec key for questing (backward compatible), "spec:mode" for
+-- dungeon weight types so Questing, Dungeon Healing, and Dungeon DPS keep independent gear plans.
+function Win.PlanKey(ctx)
+	if not ctx then return nil end
+	return ns.Spec and ns.Spec.MakeKey and ns.Spec.MakeKey(ctx.spec, ctx.mode) or ctx.spec
+end
+
 -- The items the build keeps whatever the trim: this spec's picks and the wishlist.
 function Win.Keep(spec)
 	local keep = {}
@@ -84,7 +91,7 @@ function Win.Env()
 		-- decoded on demand, nothing kept (Items.Peek; the index is released when the window closes)
 		items = { Get = Items.Peek, ByInv = Items.ByInv, Rl = Items.Rl },
 		player = { faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit, completed = completed, profs = profs },
-		routeStep = ns.Route.StepOf, keep = Win.Keep(ctx.spec),
+		routeStep = ns.Route.StepOf, keep = Win.Keep(Win.PlanKey(ctx)),
 		at = function(L)
 			local a = ns.Context.ViewAt(L)
 			if not a then return { w = {}, worn = {}, style = "any" } end
@@ -97,7 +104,7 @@ end
 function Win.St()
 	local ctx = ns.Context.View()
 	local v = ns.Options.View()
-	return { spec = ctx and ctx.spec, filters = v.filters, ahead = v.ahead, show = v.show,
+	return { spec = Win.PlanKey(ctx), filters = v.filters, ahead = v.ahead, show = v.show,
 		preferQuest = ns.Options.Get("preferQuest") }
 end
 
@@ -532,11 +539,15 @@ end
 -- Dual spec: the header's spec line. One spec: "<Spec>" (+ " (auto)" unless chosen). Two: "<Active> / <Other>",
 -- the one the window shows in white, the other grey.
 local WHITE, DIM = "|cffffffff", "|cff8c8c8c"
+local function dispSpec(cls, sp, md)
+	return ns.Spec.Display and ns.Spec.Display(cls, sp, md) or ns.Spec.Title(cls, sp)
+end
 function Win.SpecText(ctx)
 	local o = ns.Context.Other and ns.Context.Other()
-	if not o then return ns.Spec.Title(ctx.cls, ctx.spec) .. (ctx.specSource == "chosen" and "" or " (auto)") end
+	if not o then return dispSpec(ctx.cls, ctx.spec, ctx.mode) .. (ctx.specSource == "chosen" and "" or " (auto)") end
 	local active = ns.Context.Get()
-	local a, b = ns.Spec.Title(o.cls, active and active.spec or ctx.spec), ns.Spec.Title(o.cls, o.spec)
+	local a = dispSpec(o.cls, active and active.spec or ctx.spec, active and active.mode or ctx.mode)
+	local b = dispSpec(o.cls, o.spec, o.mode)
 	if ctx.other then return DIM .. a .. "|r / " .. WHITE .. b .. "|r" end
 	return WHITE .. a .. "|r / " .. DIM .. b .. "|r"
 end
@@ -545,7 +556,8 @@ function Win.SpecViewTip()
 	local o = ns.Context.Other and ns.Context.Other()
 	if not o then return nil end
 	local active = ns.Context.Get()
-	local a, b = ns.Spec.Title(o.cls, active and active.spec or ""), ns.Spec.Title(o.cls, o.spec)
+	local a = dispSpec(o.cls, active and active.spec or "", active and active.mode)
+	local b = dispSpec(o.cls, o.spec, o.mode)
 	if ns.Context.Viewing() then
 		return format("Showing %s (your other spec): compared with the best items you own for it, bags included. Click: back to %s.", b, a)
 	end

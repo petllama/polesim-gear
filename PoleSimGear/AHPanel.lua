@@ -228,24 +228,32 @@ function P.StatusText()
 	return format("Gear you can wear up to level %d (look ahead %d)", math.min(60, ctx.level + ahead), ahead)
 end
 
--- The Spec dropdown's choices: the active spec first, then the dual-spec other spec (when there is
--- one), then the class's remaining supported specs. Picking another spec scores only this panel
--- (non-active specs compare against the best items owned, bags included) and resets when the AH closes.
+-- The Spec dropdown's choices: the active spec+mode first, then the dual-spec other spec (when there
+-- is one), then the class's remaining supported specs, then the active spec's alternate weight types
+-- (e.g. Dungeon Heal / Dungeon DPS) for 1-click dungeon shopping. Picking another spec/mode scores only
+-- this panel (non-active choices compare against the best items owned, bags included) and resets on close.
+local function ctxKey(ctx)
+	if not (ctx and ctx.spec) then return nil end
+	return ns.Spec.MakeKey and ns.Spec.MakeKey(ctx.spec, ctx.mode) or ctx.spec
+end
+local function dispName(cls, sp, md)
+	return ns.Spec.Display and ns.Spec.Display(cls, sp, md) or ns.Spec.Title(cls, sp)
+end
 function P.SpecList()
 	local cls = ns.Context.ClassKey()
 	if not cls then return {} end
 	local active = ns.Context.Get()
 	local other = ns.Context.Other and ns.Context.Other()
-	local aKey = active and active.spec
-	local oKey = other and other.spec
+	local aVal = ctxKey(active)
+	local oVal = ctxKey(other)
 	local out, added = {}, {}
-	if aKey then
-		out[#out + 1] = { value = aKey, text = ns.Spec.Title(cls, aKey) .. " (active)" }
-		added[aKey] = true
+	if aVal then
+		out[#out + 1] = { value = aVal, text = dispName(cls, active.spec, active.mode) .. " (active)" }
+		added[aVal] = true
 	end
-	if oKey and not added[oKey] then
-		out[#out + 1] = { value = oKey, text = ns.Spec.Title(cls, oKey) .. " (other spec)" }
-		added[oKey] = true
+	if oVal and not added[oVal] then
+		out[#out + 1] = { value = oVal, text = dispName(cls, other.spec, other.mode) .. " (other spec)" }
+		added[oVal] = true
 	end
 	for _, k in ipairs(ns.Spec.Keys(cls)) do
 		if not added[k] then
@@ -253,22 +261,33 @@ function P.SpecList()
 			added[k] = true
 		end
 	end
+	if active and active.spec and ns.Bands and ns.Bands.Modes then
+		for _, m in ipairs(ns.Bands.Modes(cls, active.spec)) do
+			local v = ns.Spec.MakeKey(active.spec, m)
+			if v and not added[v] then
+				out[#out + 1] = { value = v, text = dispName(cls, active.spec, m) }
+				added[v] = true
+			end
+		end
+	end
 	return out
 end
 function P.SpecTip()
 	local ctx = ctxNow()
 	if not (ctx and ctx.spec) then
-		return "Pick a spec to score this auction house view for it (only affects this panel; resets when the auction house closes)"
+		return "Pick a spec or weight type to score this auction house view for it (only affects this panel; resets when the auction house closes)"
 	end
-	local title = ns.Spec.Title(ctx.cls, ctx.spec)
+	local title = dispName(ctx.cls, ctx.spec, ctx.mode)
+	local prof = ctx.profile or (ns.Bands and ns.Bands.Profile and ns.Bands.Profile(ctx.cls, ctx.spec, ctx.mode))
+	local extra = prof and prof.summary and ("\n" .. prof.summary .. (prof.warning and (" " .. prof.warning) or "")) or ""
 	if ctx.other then
 		local other = ns.Context.Other and ns.Context.Other()
-		local who = (other and other.spec == ctx.spec) and (title .. " (your other spec)") or title
-		return format("Scoring for %s: compared with the best items you own for it, bags included. Only affects this panel; resets when the auction house closes.", who)
+		local who = (other and ctxKey(other) == ctxKey(ctx)) and (title .. " (your other spec)") or title
+		return format("Scoring for %s: compared with the best items you own for it, bags included. Only affects this panel; resets when the auction house closes.%s", who, extra)
 	end
 	local src = ctx.specSource == "chosen" and "chosen in Settings"
 		or (ctx.specSource == "default" and "default" or "from your talents")
-	return format("Scoring for %s (your active spec, %s). Pick another spec to browse upgrades for it here (only affects this panel; resets when the auction house closes).", title, src)
+	return format("Scoring for %s (your active spec, %s). Pick another spec or dungeon weight type to browse upgrades for it here (only affects this panel; resets when the auction house closes).%s", title, src, extra)
 end
 function P.SetSpec(key)
 	P.SetNext(nil)
@@ -356,7 +375,7 @@ local function create(ahf)
 	f.title:SetText("PoleSim upgrades")
 	f.spec = S.Dropdown(f, P.SPEC_W, 20, P.SpecList, function(v)
 		local ctx = ctxNow()
-		return ctx ~= nil and ctx.spec == v
+		return ctx ~= nil and ctxKey(ctx) == v
 	end, P.SetSpec)
 	f.spec:SetPoint("TOPRIGHT", -10, -6)
 	f.specLabel = S.Text(f, 11, C.label)

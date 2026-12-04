@@ -115,6 +115,53 @@ function Spec.SetChosen(group, v)
 	if group == 2 then ns.char.spec2 = v else ns.char.spec = v end
 end
 
+-- Weight type (playstyle) per spec group: "questing" (default), "dungeon_heal", or "dungeon_dps".
+-- Saved on PoleSimGearCharDB: group 1 = char.mode, group 2 = char.mode2.
+local MODE_SHORT = { dungeon_heal = "Dungeon Heal", dungeon_dps = "Dungeon DPS" }
+local MODE_ALIAS = {
+	quest = "questing", questing = "questing", open = "questing", solo = "questing",
+	heal = "dungeon_heal", healing = "dungeon_heal", dungeon_heal = "dungeon_heal",
+	dps = "dungeon_dps", dungeon_dps = "dungeon_dps",
+}
+function Spec.Mode(group)
+	local char = ns.char
+	local m = char and (group == 2 and char.mode2 or char.mode) or nil
+	return (m == "dungeon_heal" or m == "dungeon_dps") and m or "questing"
+end
+function Spec.SetMode(group, v)
+	if not ns.char then return end
+	local m = MODE_ALIAS[(v or ""):lower()] or "questing"
+	if group == 2 then ns.char.mode2 = m else ns.char.mode = m end
+end
+-- Effective mode for (cls, spec, group): falls back to "questing" if this spec lacks the chosen mode.
+function Spec.EffectiveMode(cls, specKey, group)
+	local want = Spec.Mode(group or Spec.ActiveGroup())
+	if not (ns.Bands and ns.Bands.SpecData) then return "questing" end
+	local _, eff = ns.Bands.SpecData(cls, specKey, want)
+	return eff
+end
+function Spec.ModeLabel(mode)
+	return ns.Bands and ns.Bands.ModeLabel(mode) or "Open World Questing"
+end
+function Spec.ModeShort(mode) return MODE_SHORT[mode] end
+function Spec.Display(cls, key, mode)
+	local t = Spec.Title(cls, key)
+	local s = mode and MODE_SHORT[mode]
+	return s and (t .. " (" .. s .. ")") or t
+end
+-- Parse "spec:mode" (AH picker) or plain "spec" -> specKey, mode (or nil when unspecified)
+function Spec.ParseKey(k)
+	if type(k) ~= "string" then return nil, nil end
+	local sp, md = k:match("^([^:]+):(.+)$")
+	if sp then return sp, md end
+	return k, nil
+end
+function Spec.MakeKey(key, mode)
+	if not key then return nil end
+	if mode and mode ~= "questing" then return key .. ":" .. mode end
+	return key
+end
+
 -- cls, group (nil = the active config) -> spec key | nil, points per column (for /psg spec)
 function Spec.Detect(cls, group)
 	if not Spec.ORDER[cls] then return nil end -- columns of this class unknown: the default
@@ -203,15 +250,41 @@ function Spec.Current(cls, group)
 	return Spec.DEFAULT[cls] or Spec.Keys(cls)[1], "default"
 end
 
--- The inactive group's spec when the character has dual spec and it differs from the active one and has
--- weights -> key, source, group | nil
+-- The inactive group's spec when the character has dual spec and differs from the active one (by spec
+-- or weight type) and has weights -> key, source, group | nil
 function Spec.Other(cls)
 	if Spec.Groups() < 2 then return nil end
-	local g = 3 - Spec.ActiveGroup()
+	local ag = Spec.ActiveGroup()
+	local g = 3 - ag
 	local key, source = Spec.Current(cls, g)
-	if not key or not Spec.Supported(cls, key) or key == Spec.Current(cls) then return nil end
+	if not key or not Spec.Supported(cls, key) then return nil end
+	local akey = Spec.Current(cls, ag)
+	if key == akey and Spec.EffectiveMode(cls, key, g) == Spec.EffectiveMode(cls, akey, ag) then return nil end
 	return key, source, g
 end
+
+ns.Slash("mode", function(arg)
+	local cls = ns.Context and ns.Context.ClassKey()
+	if not cls then return ns.Print(ns.Context and ns.Context.Unsupported and ns.Context.Unsupported() or "no weights for this class yet") end
+	local g = Spec.ActiveGroup()
+	local key = Spec.Current(cls, g)
+	local avail = ns.Bands and ns.Bands.Modes(cls, key) or { "questing" }
+	local mapped = MODE_ALIAS[(arg or ""):lower()]
+	if mapped then
+		local ok = false
+		for _, m in ipairs(avail) do if m == mapped then ok = true break end end
+		if ok then
+			Spec.SetMode(g, mapped)
+			ns.Fire("STATE", "MODE")
+		else
+			ns.Print(Spec.Title(cls, key) .. " does not have " .. Spec.ModeLabel(mapped) .. " weights.")
+		end
+	end
+	local eff = Spec.EffectiveMode(cls, key, g)
+	local prof = ns.Bands and ns.Bands.Profile(cls, key, eff)
+	ns.Print("weight type: " .. Spec.ModeLabel(eff) .. " (" .. Spec.Title(cls, key) .. "). /psg mode " .. table.concat(avail, "|"))
+	if prof and prof.summary then ns.Print(prof.summary .. (prof.warning and (" " .. prof.warning) or "")) end
+end)
 
 ns.Slash("spec", function(arg)
 	local cls = ns.Context and ns.Context.ClassKey()

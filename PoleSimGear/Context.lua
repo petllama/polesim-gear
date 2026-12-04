@@ -17,7 +17,7 @@ local other, otherNone, ownedAll = nil, false, nil
 local forSpec = {} -- AH spec picker: contexts for other class specs, cleared on STATE / ClearForSpec
 local viewOther = false
 local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, PLAYER_TALENT_UPDATE = true,
-	PLAYER_ENTERING_WORLD = true, SPEC = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
+	PLAYER_ENTERING_WORLD = true, SPEC = true, MODE = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
 	ACTIVE_TALENT_GROUP_CHANGED = true }
 -- Right after login the talents may not be readable yet (Detect finds no points): the default spec is
 -- then read again after a short wait, a few times, instead of being kept until the talents change.
@@ -295,12 +295,17 @@ function Context.Get()
 		end
 		return nil
 	end
-	local band, lo, sd = ns.Bands.For(cls, key, level)
+	local group = ns.Spec.ActiveGroup()
+	local mode = ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(cls, key, group) or "questing"
+	local band, lo, sd = ns.Bands.For(cls, key, level, mode)
 	if not band then none = true return nil end
 	local _, raceFile, raceID = UnitRace("player")
 	local factionName = UnitFactionGroup("player")
 	current = {
-		cls = cls, spec = key, specSource = source, level = level, band = band, lo = lo, ref = sd.ref, w = band.w,
+		cls = cls, spec = key, specSource = source, group = group, mode = mode,
+		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(mode) or "Open World Questing",
+		profile = sd.profile,
+		level = level, band = band, lo = lo, ref = sd.ref, w = band.w,
 		faction = ({ Alliance = "A", Horde = "H" })[factionName or ""],
 		classBit = ns.DATA.proficiency[cls].bit, raceBit = Context.RaceBit(raceID, raceFile, factionName),
 		canDw = Context.CanDw(cls, level, band), rules = sd.rules,
@@ -332,8 +337,9 @@ function Context.Other()
 	local ctx = Context.Get()
 	local key, source, group
 	if ctx then key, source, group = ns.Spec.Other(ctx.cls) end
+	local mode = key and (ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(ctx.cls, key, group) or "questing") or "questing"
 	local band, lo, sd
-	if key then band, lo, sd = ns.Bands.For(ctx.cls, key, ctx.level) end
+	if key then band, lo, sd = ns.Bands.For(ctx.cls, key, ctx.level, mode) end
 	if not band then
 		otherNone = true
 		viewOther = false -- the other spec is gone: the window is back on the active spec for good
@@ -342,7 +348,10 @@ function Context.Other()
 	local canDw = Context.CanDw(ctx.cls, ctx.level, band)
 	local base = otherBase(ctx.cls, band, canDw, sd.rules)
 	other = {
-		cls = ctx.cls, spec = key, specSource = source, group = group, other = true, level = ctx.level, band = band, lo = lo,
+		cls = ctx.cls, spec = key, specSource = source, group = group, other = true, mode = mode,
+		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(mode) or "Open World Questing",
+		profile = sd.profile,
+		level = ctx.level, band = band, lo = lo,
 		ref = sd.ref, w = band.w, faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit,
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
 	}
@@ -350,20 +359,27 @@ function Context.Other()
 	return other
 end
 
--- Any supported spec of the character's class (the AH spec picker): nil or the active spec -> Get();
--- the dual-spec other spec -> Other(); any other supported spec -> built on demand (cached until STATE
--- or ClearForSpec), compared with the best items owned for it (worn or bags, other = true).
-function Context.ForSpec(key)
+-- Any supported spec (and optional weight type/mode) of the character's class (the AH spec picker):
+-- `key` may be "spec" or "spec:mode" (or `key, mode`). Matches active -> Get(); matches dual-spec
+-- other -> Other(); any other supported spec/mode -> built on demand (cached until STATE or
+-- ClearForSpec), compared with the best items owned for it (worn or bags, other = true).
+function Context.ForSpec(key, mode)
 	local active = Context.Get()
-	if not key or (active and key == active.spec) then return active end
+	if not key then return active end
+	local sk, sm = ns.Spec.ParseKey and ns.Spec.ParseKey(key) or key, nil
+	local wantMode = mode or sm
+	if active and sk == active.spec and (not wantMode or wantMode == (active.mode or "questing")) then return active end
 	local o = Context.Other()
-	if o and key == o.spec then return o end
-	if forSpec[key] ~= nil then return forSpec[key] or nil end
+	if o and sk == o.spec and (not wantMode or wantMode == (o.mode or "questing")) then return o end
+	local effMode = wantMode or "questing"
+	local cacheKey = sk .. ":" .. effMode
+	if forSpec[cacheKey] ~= nil then return forSpec[cacheKey] or nil end
 	local cls = Context.ClassKey()
-	if not (cls and ns.Spec.Supported(cls, key)) then forSpec[key] = false return nil end
+	if not (cls and ns.Spec.Supported(cls, sk)) then forSpec[cacheKey] = false return nil end
 	local level = Context.Level()
-	local band, lo, sd = ns.Bands.For(cls, key, level)
-	if not band then forSpec[key] = false return nil end
+	local band, lo, sd = ns.Bands.For(cls, sk, level, effMode)
+	if not band then forSpec[cacheKey] = false return nil end
+	local _, actualMode = ns.Bands.SpecData(cls, sk, effMode)
 	local canDw = Context.CanDw(cls, level, band)
 	local base = otherBase(cls, band, canDw, sd.rules)
 	local faction, classBit, raceBit
@@ -377,12 +393,15 @@ function Context.ForSpec(key)
 		raceBit = Context.RaceBit(raceID, raceFile, factionName)
 	end
 	local c = {
-		cls = cls, spec = key, specSource = "chosen", other = true, level = level, band = band, lo = lo,
+		cls = cls, spec = sk, specSource = "chosen", other = true, mode = actualMode,
+		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(actualMode) or "Open World Questing",
+		profile = sd.profile,
+		level = level, band = band, lo = lo,
 		ref = sd.ref, w = band.w, faction = faction, classBit = classBit, raceBit = raceBit,
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
 	}
 	c.baseKey = Context.BaseKey(base)
-	forSpec[key] = c
+	forSpec[cacheKey] = c
 	return c
 end
 function Context.ClearForSpec() forSpec = {} end
@@ -420,15 +439,15 @@ function Context.ViewAt(level) return Context.At(level, Context.View()) end
 function Context.At(level, base)
 	local ctx = base or Context.Get()
 	if not ctx then return nil end
-	local band, lo = ns.Bands.For(ctx.cls, ctx.spec, level)
+	local band, lo = ns.Bands.For(ctx.cls, ctx.spec, level, ctx.mode)
 	if not band then return nil end
 	local canDw = Context.CanDw(ctx.cls, level, band)
 	if ctx.other then
 		local worn = otherBase(ctx.cls, band, canDw, ctx.rules)
-		return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w,
+		return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
 			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules }
 	end
-	return { cls = ctx.cls, spec = ctx.spec, level = level, band = band, lo = lo, w = band.w,
+	return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
 		worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules), equipped = Context.WornAt(ctx.cls, band),
 		canDw = canDw, rules = ctx.rules }
 end

@@ -167,7 +167,7 @@ ns.DATA.items = [===[
 1166	Dented Buckler	1	5	1	14	4	6	inv_shield_09	55	0		0		0	0		0			
 1167	Small Targe	1	10	5	14	4	6	inv_shield_09	161	0		0		0	0		0			
 1168	Skullflame Shield	4	59	54	14	4	6	inv_shield_01	2256	0	resFire=10;resShadow=10	0		0	0		2			
-1169	Blackskull Shield	4	46	41	14	4	6	spell_shadow_grimward	1895	0	hp5=15;other=10;sta=5	0		0	0		2			
+1169	Blackskull Shield	4	46	41	14	4	6	spell_shadow_grimward	1895	0	expertise=1;hp5=15;sta=5	0		0	0		2			
 1171	Well-stitched Robe	1	10	0	20	4	1	inv_chest_cloth_24	18	0		0		0	0		1			
 1172	Grayson's Torch	2	21	0	23	4	0	inv_torch_lit	0	0	spi=4	0		0	0		1			
 1173	Weather-worn Boots	1	10	0	8	4	2	inv_boots_03	36	0		0		0	0		1			
@@ -285,7 +285,7 @@ ns.DATA.items = [===[
 1460	Shadowhide Two-handed Sword	2	20	15	17	2	8	inv_sword_46	0	13.1	sta=4;str=4	0		0	0		2		2.9	
 1461	Slayer's Battle Axe	2	25	20	17	2	1	inv_throwingaxe_06	0	16.9	agi=5;str=6	0		0	0		2		2.9	
 1462	Ring of the Shadow	2	25	20	11	4	0	inv_jewelry_ring_15	0	0	resShadow=5	0		0	0	1	2			
-1465	Tigerbane	2	38	33	13	2	15	inv_weapon_shortblade_15	0	20.53	ap=10;other=9	0		0	0		2		1.9	
+1465	Tigerbane	2	38	33	13	2	15	inv_weapon_shortblade_15	0	20.53	ap=10	0		0	0		2		1.9	
 1469	Scimitar of Atun	2	21	16	21	2	7	inv_sword_24	0	10.58	agi=3	0		0	0		2		2.6	
 1473	Riverside Staff	2	19	14	17	2	10	inv_staff_08	0	12.58	spi=6	0		0	0		2		3.1	
 1479	Salma's Oven Mitts	1	12	0	10	4	1	inv_gauntlets_06	13	0		0		0	0		1			
@@ -610,7 +610,7 @@ ns.DATA.items = [===[
 2166	Foreman's Leggings	2	20	15	7	4	3	inv_pants_03	147	0	agi=3;spi=3;sta=3	0		0	0		2			
 2167	Foreman's Gloves	2	20	15	10	4	2	inv_gauntlets_21	48	0	str=5	0		0	0		2			
 2168	Foreman's Boots	2	21	16	8	4	1	inv_boots_03	24	0	int=2;sta=4	0		0	0		2			
-2169	Buzzer Blade	3	21	16	21	2	15	inv_weapon_shortblade_05	0	9	other=9;sp=22	0		0	0		1		1.5	
+2169	Buzzer Blade	3	21	16	21	2	15	inv_weapon_shortblade_05	0	9	sp=22	0		0	0		1		1.5	
 2172	Rustic Belt	1	5	0	6	4	3	inv_belt_06	38	0		0		0	0		1			
 2173	Old Leather Belt	1	5	0	6	4	2	inv_belt_04	19	0		0		0	0		1			
 2175	Shadowhide Battle Axe	2	23	18	17	2	1	inv_throwingaxe_06	0	15.31	sta=3;str=6	0		0	0		2		3.2	
@@ -938,13 +938,13 @@ ns.DATA.items = [===[
 2904	Daryl's Hunting Rifle	2	16	0	26	2	3	inv_weapon_rifle_03	0	6.4	str=1	0		0	0		1		2.5	
 2905	Goat Fur Cloak	1	10	0	16	4	1	inv_misc_cape_11	9	0		0		0	0		1			
 2906	Darkshire Mail Leggings	2	28	0	7	4	3	inv_pants_03	168	0	spi=7;str=7	0		0	0		1			
-2907	Dwarven Tree Chopper	2	20	0	17	2	1	inv_throwingaxe_01	0	13.03	other=6	0		0	0		1		3.3	
+2907	Dwarven Tree Chopper	2	20	0	17	2	1	inv_throwingaxe_01	0	13.03	expertise=0.6	0		0	0		1		3.3	
 2908	Thornblade	2	20	0	13	2	15	inv_weapon_shortblade_15	0	10	agi=3	0		0	0		1		1.6	
 2910	Gold Militia Boots	2	25	0	8	4	3	inv_boots_01	126	0	sta=5;str=3	0		0	0		1			
 2911	Keller's Girdle	3	23	18	6	4	1	inv_belt_04	23	0	int=8;sta=3	0		0	0		2			
 2912	Claw of the Shadowmancer	3	32	27	13	2	15	inv_weapon_shortblade_16	0	20.53	int=2	0		0	0	1	2		1.9	
 2913	Silk Mantle of Gamn	2	28	0	3	4	1	inv_shoulder_05	31	0	int=6;spi=4	0		0	0		1			
-2915	Taran Icebreaker	4	52	47	17	2	5	inv_hammer_02	0	49.74	other=1;sta=14	0		0	0		2		3.8	
+2915	Taran Icebreaker	4	52	47	17	2	5	inv_hammer_02	0	49.74	sta=14	0		0	0		2		3.8	
 2916	Gold Lion Shield	2	34	0	14	4	6	inv_shield_02	645	0	spi=3;sta=5;str=2	0		0	0		1			
 2917	Tranquil Ring	2	34	0	11	4	0	inv_jewelry_ring_07	0	0	int=1;spi=7	0		0	0		1			
 2919	Relic of the Ancients	1	30	25	12	4	0	inv_jewelry_talisman_05	0	0		0		16	0	1	0			
@@ -1267,7 +1267,7 @@ ns.DATA.items = [===[
 3562	Belt of Vindication	3	29	0	6	4	2	inv_belt_05	57	0	agi=7;sta=3	0		0	0		1			
 3563	Seafarer's Pantaloons	2	24	19	7	4	1	inv_pants_02	33	0	spi=5;sta=5	0		0	0		2			
 3565	Beerstained Gloves	2	20	0	10	4	1	inv_gauntlets_05	21	0	sta=3;str=3	0		0	0		1			
-3566	Raptorbane Armor	2	29	0	5	4	2	inv_chest_leather_01	92	0	ap=16;other=15;sta=3	0		0	0		1			
+3566	Raptorbane Armor	2	29	0	5	4	2	inv_chest_leather_01	92	0	ap=16;sta=3	0		0	0		1			
 3567	Dwarven Fishing Pole	2	19	0	26	2	3	inv_weapon_rifle_01	0	7.37	str=2	0		0	0		1		1.9	
 3569	Vicar's Robe	2	26	21	20	4	1	inv_chest_cloth_42	40	0	heal=4;spDmg=1;spi=7;sta=3	0		0	0		2			
 3570	Bonegrinding Pestle	2	16	0	21	2	4	inv_mace_06	0	8.12	str=2	0		0	0		1		2.4	
@@ -1679,7 +1679,7 @@ ns.DATA.items = [===[
 4543	White Drakeskin Cap	2	40	0	1	4	2	inv_helmet_13	90	0	sp=13;spi=10	0		0	0		1			
 4545	Radiant Silver Bracers	2	40	0	9	4	1	inv_bracer_07	23	0	int=8;sp=4	0		0	0		1			
 4547	Gnomish Zapper	2	40	0	26	2	19	inv_wand_02	0	32.69	sp=3;sta=4	0		0	0		1		1.3	
-4548	Servomechanic Sledgehammer	2	41	0	17	2	5	inv_hammer_04	0	30.23	other=11	0		0	0		1		2.2	
+4548	Servomechanic Sledgehammer	2	41	0	17	2	5	inv_hammer_04	0	30.23	expertise=1	0		0	0		1		2.2	
 4549	Seafire Band	2	46	0	11	4	0	inv_jewelry_ring_04	0	0	agi=2;sta=10;str=2	0		0	0		1			
 4550	Coldwater Ring	2	46	0	11	4	0	inv_jewelry_ring_10	0	0	int=3;spi=9	0		0	0		1			
 4560	Fine Scimitar	1	6	1	13	2	7	inv_sword_24	0	2.37		0		0	0		0		1.9	
@@ -1779,7 +1779,7 @@ ns.DATA.items = [===[
 4766	Feral Blade	2	13	8	21	2	7	inv_sword_24	0	6.92	agi=1	0		0	0		2		2.6	
 4767	Coppercloth Gloves	2	15	10	10	4	1	inv_gauntlets_05	17	0	str=3	0		0	0		2			
 4768	Adept's Gloves	3	17	12	10	4	1	inv_gauntlets_05	21	0	int=5;sta=5	0		0	0		1			
-4771	Harvest Cloak	2	17	12	16	4	1	inv_misc_cape_10	15	0	other=4;spi=2	0		0	0		2			
+4771	Harvest Cloak	2	17	12	16	4	1	inv_misc_cape_10	15	0	spi=2	0		0	0		2			
 4772	Warm Cloak	2	13	8	16	4	1	inv_misc_cape_12	12	0	spi=1	0		0	0		1			
 4777	Ironwood Maul	2	18	13	17	2	5	inv_hammer_16	0	11.79	sta=5	0		0	0		2		2.8	
 4778	Heavy Spiked Mace	2	19	14	17	2	5	inv_mace_01	0	12.5	str=6	0		0	0		2		3.4	
@@ -2016,7 +2016,7 @@ ns.DATA.items = [===[
 5425	Runescale Girdle	2	21	16	6	4	3	inv_belt_03	96	0	str=5	0		0	0		2			
 5426	Serpent's Kiss	3	21	16	13	2	0	inv_axe_23	0	14		0		0	0		2		2.5	
 5443	Gold-plated Buckler	3	22	17	14	4	6	inv_shield_02	509	0	agi=2;sta=5	0		0	0		1			
-5444	Miner's Cape	3	22	17	16	4	1	inv_misc_cape_11	20	0	ap=4;other=8;sta=5	0		0	0		1			
+5444	Miner's Cape	3	22	17	16	4	1	inv_misc_cape_11	20	0	ap=4;sta=5	0		0	0		1			
 5458	Dirtwood Belt	1	10	0	6	4	1	inv_belt_04	10	0		0		0	0		1			
 5459	Defender Axe	2	13	0	21	2	0	inv_axe_01	10	6.96		0		0	0		1		2.3	
 5516	Threshadon Fang	0	16	11	13	2	15	inv_misc_bone_06	0	5		0		0	0		0		1.5	
@@ -2189,7 +2189,7 @@ ns.DATA.items = [===[
 6268	Pioneer Tunic	2	13	8	5	4	2	inv_shirt_06	65	0		3	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12756,12760	0	0		2			
 6269	Pioneer Trousers	2	12	7	7	4	2	inv_pants_05	54	0		2	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12756,12760	0	0		2			
 6282	Sacred Burial Trousers	2	32	0	7	4	1	inv_pants_01	39	0	int=5;spi=9;str=3	0		0	0		1			
-6314	Wolfmaster Cape	3	27	22	16	4	1	inv_misc_cape_10	22	0	ap=10;other=9;sta=3	0		0	0		1			
+6314	Wolfmaster Cape	3	27	22	16	4	1	inv_misc_cape_10	22	0	ap=10;sta=3	0		0	0		1			
 6315	Steelarrow Crossbow	2	27	22	26	2	18	inv_weapon_crossbow_01	0	10.88	agi=3	0		0	0		2		3.4	
 6318	Odo's Ley Staff	3	26	21	17	2	10	inv_staff_27	0	16.03	heal=52;spDmg=17;spi=12;sta=5	0		0	0		1		2.9	
 6319	Girdle of the Blindwatcher	3	26	21	6	4	2	inv_belt_03	54	0	sp=7;sta=5	0		0	0		1			
@@ -2423,7 +2423,7 @@ ns.DATA.items = [===[
 6692	Pronged Reaver	3	35	30	13	2	0	inv_axe_18	0	22.92	spi=5;str=5	0		0	0	1	1		2.4	
 6693	Agamaggan's Clutch	3	35	30	11	4	0	inv_misc_bone_05	0	0	spi=6;sta=5	0		0	0	1	1			
 6694	Heart of Agamaggan	3	35	30	14	4	6	inv_shield_02	757	0	heal=15;spDmg=5;sta=7	0		0	0		1			
-6695	Stygian Bone Amulet	3	34	29	2	4	0	inv_jewelry_necklace_04	0	0	other=12;sp=5;sta=4	0		0	0		1			
+6695	Stygian Bone Amulet	3	34	29	2	4	0	inv_jewelry_necklace_04	0	0	sp=5;sta=4	0		0	0		1			
 6696	Nightstalker Bow	3	34	29	15	2	2	inv_weapon_bow_12	0	17.06	agi=3;resShadow=5	0		0	0		1		1.7	
 6697	Batwing Mantle	3	34	29	3	4	1	inv_shoulder_05	38	0	agi=3;int=11;sp=6	0		0	0		1			
 6698	Stone of Pierce	6	1	1	11	4	0	inv_jewelry_ring_04	0	0		0		0	0		0			
@@ -2608,7 +2608,7 @@ ns.DATA.items = [===[
 7342	Silver Piffeny Band	1	30	0	11	4	0	inv_belt_33	0	0		0		0	0		0			
 7344	Torch of Holy Flame	2	33	0	23	4	0	inv_staff_05	0	0	spi=5	0		0	0		1			
 7348	Fletcher's Gloves	2	25	20	10	4	2	inv_gauntlets_05	53	0	crit=1;parry=-1	0		0	0		2			
-7349	Herbalist's Gloves	2	27	22	10	4	2	inv_gauntlets_18	55	0	other=5	0		0	0		2			
+7349	Herbalist's Gloves	2	27	22	10	4	2	inv_gauntlets_18	55	0		0		0	0		2			
 7350	Disciple's Bracers	1	10	5	9	4	1	inv_bracer_12	8	0		0		0	0		0			
 7351	Disciple's Boots	1	11	6	8	4	1	inv_boots_09	14	0		0		0	0		0			
 7352	Earthen Leather Shoulders	2	27	22	3	4	2	inv_shoulder_06	67	0	sta=7	0		0	0		2			
@@ -2716,7 +2716,7 @@ ns.DATA.items = [===[
 7495	Captain's Buckler	2	44	39	14	4	6	inv_shield_10	1380	0		10	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12753,12754,12759,12760	0	0		2			
 7496	Field Plate Shield	2	43	38	14	4	6	inv_shield_05	1257	0		10	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12753,12754,12759,12760	0	0		2			
 7497	Ivory Band	2	40	35	11	4	0	inv_jewelry_ring_07	0	0		9	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
-7506	Gnomish Universal Remote	2	25	0	12	4	0	inv_misc_pocketwatch_01	0	0	other=18	0		0	0	1	2			
+7506	Gnomish Universal Remote	2	25	0	12	4	0	inv_misc_pocketwatch_01	0	0		0		0	0	1	2			
 7507	Arcane Orb	2	10	0	23	4	0	inv_misc_orb_01	0	0	spi=1	0		128	0		1			
 7508	Ley Orb	2	10	0	23	4	0	inv_misc_orb_01	0	0	spi=1	0		128	0		1			
 7509	Manaweave Robe	2	20	0	20	4	1	inv_chest_cloth_36	34	0	int=6	0		128	0		1			
@@ -2774,7 +2774,7 @@ ns.DATA.items = [===[
 7611	Mistscape Stave	2	46	41	23	4	0	inv_staff_03	0	0	int=9;sta=3	0		0	0		2			
 7673	Talvash's Enhancing Necklace	3	46	0	2	4	0	inv_jewelry_necklace_02	0	0	int=1;sp=12;sta=10	0		0	0		1			
 7682	Torturing Poker	3	34	29	13	2	15	inv_spear_01	0	19.71		0		0	0	1	1		1.7	
-7683	Bloody Brass Knuckles	3	34	29	13	2	13	inv_gauntlets_11	0	21.88	ap=12;other=15	0		0	0		1		1.6	
+7683	Bloody Brass Knuckles	3	34	29	13	2	13	inv_gauntlets_11	0	21.88	ap=12	0		0	0		1		1.6	
 7684	Bloodmage Mantle	3	35	30	3	4	1	inv_shoulder_05	38	0	hp5=9;int=9;sp=9	0		0	0		1			
 7685	Orb of the Forgotten Seer	3	37	32	23	4	0	inv_misc_orb_02	0	0	sp=14	0		0	0		1			
 7686	Ironspine's Eye	3	35	30	11	4	0	inv_jewelry_ring_04	0	0	agi=9;str=4	0		0	0	1	1			
@@ -2803,7 +2803,7 @@ ns.DATA.items = [===[
 7728	Beguiler Robes	3	34	29	20	4	1	inv_chest_cloth_25	50	0	int=12;sp=9;spi=8	0		0	0		2			
 7729	Chesterfall Musket	3	33	28	26	2	3	inv_weapon_rifle_06	0	16.52	sta=6	0		0	0		2		2.3	
 7730	Cobalt Crusher	3	34	29	17	2	5	inv_hammer_04	0	28.91		0		0	0		2		3.2	
-7731	Ghostshard Talisman	3	35	30	2	4	0	inv_jewelry_necklace_06	0	0	ap=14;other=12;sta=9	0		0	0		1			
+7731	Ghostshard Talisman	3	35	30	2	4	0	inv_jewelry_necklace_06	0	0	ap=14;sta=9	0		0	0		1			
 7734	Six Demon Bag	3	51	46	12	4	0	inv_misc_bag_01	0	0		0		0	0	1	2			
 7736	Fight Club	3	39	34	13	2	4	inv_mace_11	0	26.59	sta=4;str=5	0		0	0		2		2.2	
 7738	Evergreen Gloves	2	18	0	10	4	1	inv_gauntlets_18	20	0	int=3;spi=2	0		0	0		1			
@@ -2818,7 +2818,7 @@ ns.DATA.items = [===[
 7753	Bloodspiller	3	32	27	17	2	1	inv_axe_10	0	26.67		0		0	0		2		2.7	
 7754	Harbinger Boots	3	30	25	8	4	2	inv_boots_05	71	0	spi=3;sta=11;str=2	0		0	0		2			
 7755	Flintrock Shoulders	3	38	33	3	4	2	inv_shoulder_13	88	0	agi=10;sta=10;str=5	0		0	0		2			
-7756	Dog Training Gloves	3	36	31	10	4	2	inv_gauntlets_07	71	0	ap=24;other=21	0		0	0		1			
+7756	Dog Training Gloves	3	36	31	10	4	2	inv_gauntlets_07	71	0	ap=24	0		0	0		1			
 7757	Windweaver Staff	3	37	32	17	2	10	inv_wand_07	0	24.19	spArcane=51;spellPen=3;sta=17	0		0	0		2		3.1	
 7758	Ruthless Shiv	3	39	34	17	2	6	inv_spear_08	0	34.81	ap=38;sta=8	0		0	0		2		2.7	
 7759	Archon Chestpiece	3	38	33	5	4	3	inv_chest_chain_11	245	0	sp=9;sta=12;str=12	0		0	0		2			
@@ -2864,7 +2864,7 @@ ns.DATA.items = [===[
 7948	Girdle of Thero-shan	2	32	0	6	4	2	inv_belt_22	54	0	agi=6;sta=6	0		8	0		1			
 7949	Leggings of Thero-shan	2	36	0	7	4	2	inv_pants_12	90	0	agi=10;ap=10;resFrost=11	0		8	0		1			
 7950	Armor of Thero-shan	2	42	0	5	4	2	inv_chest_leather_03	115	0	agi=7;hit=1	0		8	0		1			
-7951	Hands of Thero-shan	2	32	0	10	4	2	inv_gauntlets_15	60	0	other=4;resNature=8	0		8	0		1			
+7951	Hands of Thero-shan	2	32	0	10	4	2	inv_gauntlets_15	60	0	resNature=8	0		8	0		1			
 7952	Boots of Thero-shan	2	36	0	8	4	2	inv_boots_08	71	0	agi=10;sta=3	0		8	0		1			
 7953	Mask of Thero-shan	2	42	0	1	4	2	inv_helmet_41	93	0	agi=14	0		8	0		1			
 7954	The Shatterer	3	47	42	13	2	4	inv_hammer_18	0	31.67		0		0	0		2		2.4	
@@ -2876,7 +2876,7 @@ ns.DATA.items = [===[
 7960	Truesilver Champion	3	52	47	17	2	8	inv_sword_19	0	45		0		0	0		2		3.4	
 7961	Phantom Blade	3	49	44	13	2	7	inv_sword_40	0	32.5		0		0	0		2		1.6	
 7963	Steel Breastplate	2	40	35	5	4	3	inv_chest_plate05	231	0	block=2;sta=12	0		0	0		2			
-7996	Worn Fishing Hat	1	20	15	1	4	1	inv_helmet_31	26	0	other=5	0		0	0		0			
+7996	Worn Fishing Hat	1	20	15	1	4	1	inv_helmet_31	26	0		0		0	0		0			
 7997	Red Defias Mask	0	15	0	1	4	2	inv_misc_bandana_03	51	0		0		520	0		1			
 8006	The Ziggler	3	39	34	13	2	15	inv_weapon_shortblade_25	0	26.47		0		0	0		2		1.7	
 8071	Sizzle Stick	2	23	0	26	2	19	inv_staff_02	0	17.65	sp=2	0		0	0		1		1.7	
@@ -2946,7 +2946,7 @@ ns.DATA.items = [===[
 8177	Practice Sword	1	7	2	17	2	8	inv_sword_45	0	3.75		0		0	0		0		3.2	
 8178	Training Sword	2	10	5	17	2	8	inv_sword_45	0	7.14		1	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12740,12741,12742,12743,12744,12759,12919	0	0		2		3.5	5.14
 8179	Cadet's Bow	1	6	1	15	2	2	inv_weapon_bow_05	0	2.25		0		0	0		0		2	
-8180	Hunting Bow	2	11	6	15	2	2	inv_weapon_bow_03	0	4.62	other=3	0		0	0		2		2.6	
+8180	Hunting Bow	2	11	6	15	2	2	inv_weapon_bow_03	0	4.62		0		0	0		2		2.6	
 8181	Hunting Rifle	1	9	4	26	2	3	inv_weapon_rifle_04	0	2.96		0		0	0		0		2.7	
 8182	Pellet Rifle	1	7	2	26	2	3	inv_weapon_rifle_04	0	2.5		0		0	0		0		2.6	
 8183	Precision Bow	2	27	22	15	2	2	inv_weapon_bow_04	0	10.96	hit=0.3	0		0	0		2		2.6	
@@ -3099,7 +3099,7 @@ ns.DATA.items = [===[
 9362	Brilliant Gold Ring	2	31	0	11	4	0	inv_jewelry_ring_03	0	0	spi=4;sta=4	0		0	0	1	1			
 9366	Golden Scale Gauntlets	2	41	36	10	4	3	inv_gauntlets_29	146	0	sta=4;str=11	0		0	0		2			
 9372	Sul'thraze the Lasher	4	55	50	17	2	8	inv_sword_40	0	52.12		0		0	0	1	1		2.6	
-9375	Expert Goldminer's Helmet	3	40	35	1	4	2	inv_helmet_18	99	0	agi=7;other=12;sta=8	0		0	0		2			
+9375	Expert Goldminer's Helmet	3	40	35	1	4	2	inv_helmet_18	99	0	agi=7;expertise=1.1;sta=8	0		0	0		2			
 9378	Shovelphlange's Mining Axe	3	40	35	13	2	0	inv_pick_02	0	27.32	ap=11;str=7	0		0	0	1	2		2.8	
 9379	Sang'thraze the Deflector	3	50	45	13	2	7	inv_sword_45	0	33.24		0		0	0	1	1		1.7	
 9380	Jang'thraze the Protector	3	50	45	13	2	7	inv_sword_43	0	33.42		0		0	0	1	1		1.9	
@@ -3113,7 +3113,7 @@ ns.DATA.items = [===[
 9388	Revelosh's Armguards	3	42	37	9	4	3	inv_bracer_16	115	0		13	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12755,12760	0	0		1			
 9389	Revelosh's Spaulders	3	42	37	3	4	2	inv_shoulder_25	95	0		18	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12756,12760	0	0		1			
 9390	Revelosh's Gloves	3	42	37	10	4	1	inv_gauntlets_17	38	0		18	12718,12719,12720,12729,12730,12731,12734,12735,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12756,12757,12758,12759,12761	0	0		1			
-9391	The Shoveler	3	37	32	17	2	5	inv_misc_shovel_02	0	32.5	ap=20;other=15;sta=15	0		1	0		2		3.4	
+9391	The Shoveler	3	37	32	17	2	5	inv_misc_shovel_02	0	32.5	ap=20;sta=15	0		1	0		2		3.4	
 9392	Annealed Blade	3	40	35	13	2	7	inv_sword_26	0	27.22	sta=6;str=6	0		0	0		2		1.8	
 9393	Beacon of Hope	3	38	33	23	4	0	inv_misc_lantern_01	0	0	heal=22;spDmg=8;spi=4	0		0	0		2			
 9394	Horned Viking Helmet	3	42	40	1	4	4	inv_helmet_25	303	0	agi=10;sta=15	0		0	0		1			
@@ -3143,7 +3143,7 @@ ns.DATA.items = [===[
 9419	Galgann's Firehammer	3	47	42	21	2	4	inv_hammer_17	0	20.91	sp=54	0		0	0		1		2.2	
 9420	Adventurer's Pith Helmet	3	37	32	1	4	2	inv_helmet_15	94	0	agi=9;spi=7;sta=14	0		0	0		2			
 9422	Shadowforge Bushmaster	3	43	38	26	2	3	inv_musket_02	0	22.76	resShadow=8	0		0	0		2		2.9	
-9423	The Jackhammer	3	45	40	17	2	5	inv_hammer_07	0	39.6	other=3	0		0	0		2		2.5	
+9423	The Jackhammer	3	45	40	17	2	5	inv_hammer_07	0	39.6		0		0	0		2		2.5	
 9424	Ginn-su Sword	3	41	36	13	2	7	inv_sword_42	0	27.94	agi=8;str=4	0		0	0		2		1.7	
 9425	Pendulum of Doom	3	44	39	17	2	1	inv_weapon_halberd_08	0	38.88		0		0	0		1		4	
 9426	Monolithic Bow	3	41	36	15	2	2	inv_weapon_bow_01	0	21.85	agi=3;str=6	0		0	0		2		2.7	
@@ -3172,7 +3172,7 @@ ns.DATA.items = [===[
 9458	Thermaplugg's Central Core	3	36	31	14	4	6	inv_shield_10	776	0	spi=3	0		0	0		1			
 9459	Thermaplugg's Left Arm	3	36	31	17	2	1	inv_axe_03	0	31.3	int=4;sta=5;str=17	0		0	0		1		2.7	
 9461	Charged Gear	3	36	31	11	4	0	inv_misc_gear_01	0	0	resArcane=5;resNature=5	11	13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13026,13027,13063,13064,13089,13090,13091,13092,13093,13094,13095,13096,13097,13099,13100,13177,13178,13179,13180,13181,13182,13205	0	0		1			
-9465	Digmaster 5000	3	45	40	13	2	0	inv_pick_01	0	30.28	agi=4;other=4	0		0	0	1	2		1.8	
+9465	Digmaster 5000	3	45	40	13	2	0	inv_pick_01	0	30.28	agi=4	0		0	0	1	2		1.8	
 9467	Gahz'rilla Fang	3	48	43	13	2	15	inv_misc_monsterfang_01	0	32.22		0		0	0	1	1		1.8	
 9469	Gahz'rilla Scale Armor	3	48	43	5	4	3	inv_chest_chain_06	290	0	heal=33;spDmg=11;spi=16;sta=10	0		0	0		1			
 9470	Bad Mojo Mask	3	49	44	1	4	1	inv_banner_01	57	0	int=21;spShadow=20	0		0	0		1			
@@ -3858,7 +3858,7 @@ ns.DATA.items = [===[
 10510	Mithril Heavy-bore Rifle	2	44	39	26	2	3	inv_weapon_rifle_07	0	20.17	rap=14	0		0	0		2		2.9	
 10515	Torch of Retribution	1	1	0	17	4	0	inv_wand_04	0	0		0		0	0	1	4			
 10518	Parachute Cloak	2	45	0	16	4	1	inv_misc_cape_11	30	0	agi=8	0		0	0		2			
-10542	Goblin Mining Helmet	2	41	0	1	4	3	inv_helmet_25	190	0	other=5;sta=15	0		0	0		1			
+10542	Goblin Mining Helmet	2	41	0	1	4	3	inv_helmet_25	190	0	sta=15	0		0	0		1			
 10543	Goblin Construction Helmet	2	41	0	1	4	1	inv_helmet_60	44	0	resFire=15	0		0	0		1			
 10544	Thistlewood Maul	1	5	0	21	2	4	inv_hammer_16	0	1.84		0		0	0		1		1.9	
 10545	Gnomish Goggles	2	42	0	1	4	1	inv_helmet_47	45	0	agi=9;spi=9;sta=9	0		0	0		1			
@@ -3868,10 +3868,10 @@ ns.DATA.items = [===[
 10553	Foreman Vest	2	13	8	5	4	1	inv_shirt_05	25	0	str=3	0		0	0		2			
 10554	Foreman Pants	2	13	8	7	4	1	inv_pants_07	22	0	sta=2;str=2	0		0	0		2			
 10567	Quillshooter	3	38	33	15	2	2	inv_weapon_bow_01	0	20.18		0		0	0		2		2.8	
-10570	Manslayer	3	39	34	17	2	1	inv_axe_04	0	34.53	ap=30;other=27;sta=8	0		0	0		2		3.2	
+10570	Manslayer	3	39	34	17	2	1	inv_axe_04	0	34.53	ap=30;sta=8	0		0	0		2		3.2	
 10571	Ebony Boneclub	3	37	32	13	2	4	inv_misc_bone_10	0	25	resShadow=6;str=6	0		0	0		2		1.8	
 10572	Freezing Shard	3	39	34	26	2	19	inv_wand_01	0	35.77	spFrost=10	0		128	0		2		1.3	
-10573	Boneslasher	3	37	32	17	2	8	inv_sword_41	0	32.59	other=15;sta=7;str=16	0		0	0		2		2.7	
+10573	Boneslasher	3	37	32	17	2	8	inv_sword_41	0	32.59	sta=7;str=16	0		0	0		2		2.7	
 10574	Corpseshroud	3	40	35	1	4	1	inv_misc_cape_04	47	0	agi=5;int=19;sp=7	0		0	0		2			
 10576	Mithril Mechanical Dragonling	1	50	40	12	4	0	inv_misc_head_dragon_01	0	0		0		0	0	1	2			
 10577	Goblin Mortar	1	41	0	12	4	0	inv_musket_01	0	0		0		0	0	1	2			
@@ -3906,11 +3906,11 @@ ns.DATA.items = [===[
 10656	Barkmail Vest	1	5	0	5	4	3	inv_chest_chain	67	0		0		0	0		1			
 10657	Talbar Mantle	2	26	0	3	4	1	inv_shoulder_09	30	0	int=4;mp5=1;sta=2	0		0	0		1			
 10658	Quagmire Galoshes	2	25	0	8	4	3	inv_boots_07	126	0	int=4;sta=4	0		0	0		1			
-10659	Shard of the Splithooves	2	57	0	12	4	0	inv_misc_gem_diamond_02	0	0	hp5=6;mp5=6;other=21	0		0	0	1	1			
+10659	Shard of the Splithooves	2	57	0	12	4	0	inv_misc_gem_diamond_02	0	0	hp5=6;mp5=6	0		0	0	1	1			
 10686	Aegis of Battle	2	55	0	14	4	6	inv_shield_02	1691	0	agi=6;sta=10	0		0	0		1			
-10696	Enchanted Azsharite Felbane Sword	2	60	0	21	2	7	inv_weapon_shortblade_26	0	35.75	ap=18;other=15	0		0	0		1		2	
-10697	Enchanted Azsharite Felbane Dagger	2	60	0	13	2	15	inv_sword_31	0	35.67	ap=18;other=15	0		0	0		1		1.5	
-10698	Enchanted Azsharite Felbane Staff	2	60	0	17	2	10	inv_staff_13	0	46.61	ap=40;other=39	0		0	0		1		2.8	
+10696	Enchanted Azsharite Felbane Sword	2	60	0	21	2	7	inv_weapon_shortblade_26	0	35.75	ap=18	0		0	0		1		2	
+10697	Enchanted Azsharite Felbane Dagger	2	60	0	13	2	15	inv_sword_31	0	35.67	ap=18	0		0	0		1		1.5	
+10698	Enchanted Azsharite Felbane Staff	2	60	0	17	2	10	inv_staff_13	0	46.61	ap=40	0		0	0		1		2.8	
 10700	Encarmine Boots	2	45	0	8	4	1	inv_boots_02	41	0	int=8;spi=4;sta=8	0		0	0		1			
 10701	Boots of Zua'tec	2	45	0	8	4	3	inv_boots_plate_07	171	0	spi=2;sta=13	0		0	0		1			
 10702	Enormous Ogre Boots	2	43	0	8	4	2	inv_boots_wolf	81	0	sta=9;str=9	0		0	0		1			
@@ -3970,10 +3970,10 @@ ns.DATA.items = [===[
 10784	Atal'ai Breastplate	3	52	47	5	4	3	inv_chest_chain_05	311	0	ap=22	30	13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13089,13090,13091,13099,13100,13177,13178,13179,13180,13181,13182	0	0		1			
 10785	Atal'ai Leggings	2	52	47	7	4	2	inv_pants_07	120	0		22	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12756,12760	0	0		1			
 10786	Atal'ai Boots	2	52	47	8	4	3	inv_boots_01	195	0		17	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12755,12760	0	0		1			
-10787	Atal'ai Gloves	3	52	47	10	4	1	inv_bracer_18	47	0	other=14	22	13007,13008,13009,13010,13011,13012,13013,13020,13055,13056,13057,13058,13059,13060,13062,13089,13090,13091,13092,13093,13094,13095,13096,13097	0	0		1			
+10787	Atal'ai Gloves	3	52	47	10	4	1	inv_bracer_18	47	0		22	13007,13008,13009,13010,13011,13012,13013,13020,13055,13056,13057,13058,13059,13060,13062,13089,13090,13091,13092,13093,13094,13095,13096,13097	0	0		1			
 10788	Atal'ai Girdle	2	52	47	6	4	4	inv_belt_15	280	0		17	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12748,12749,12750,12752,12753,12754,12755,12759	0	0		1			
 10795	Drakeclaw Band	3	54	49	11	4	0	inv_jewelry_ring_04	0	0	defense=4	17	13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13025,13026,13027	0	0		1			
-10796	Drakestone	3	54	49	23	4	0	inv_misc_orb_03	0	0	other=11	17	13012,13013,13020,13055,13056,13057,13058,13059,13060,13061,13062,13089,13090,13091,13092,13093,13094,13095,13096,13097,13177,13178,13179,13180,13181	0	0		1			
+10796	Drakestone	3	54	49	23	4	0	inv_misc_orb_03	0	0		17	13012,13013,13020,13055,13056,13057,13058,13059,13060,13061,13062,13089,13090,13091,13092,13093,13094,13095,13096,13097,13177,13178,13179,13180,13181	0	0		1			
 10797	Firebreather	3	53	48	13	2	7	inv_sword_09	0	35.23		0		0	0		1		2.2	
 10798	Atal'alarion's Tusk Ring	3	51	46	6	4	4	inv_belt_15	302	0	hp5=8;sta=8;str=18	0		0	0		1			
 10799	Headspike	3	51	46	17	2	6	inv_spear_06	0	44.17	defense=7;sta=18;str=15	0		0	0		1		3	
@@ -3982,7 +3982,7 @@ ns.DATA.items = [===[
 10802	Wingveil Cloak	2	52	47	16	4	1	inv_misc_cape_02	34	0	heal=7;spDmg=2;spi=11	0		0	0		1			
 10803	Blade of the Wretched	3	54	49	21	2	7	inv_sword_38	0	35.71		0		0	0		1		2.1	
 10804	Fist of the Damned	3	54	49	13	2	4	inv_hammer_11	0	35.79	defense=2	0		0	0		1		1.9	
-10805	Eater of the Dead	3	54	49	21	2	0	inv_axe_12	0	35.91	ap=16;other=15	0		0	0		1		2.2	
+10805	Eater of the Dead	3	54	49	21	2	0	inv_axe_12	0	35.91	ap=16	0		0	0		1		2.2	
 10806	Vestments of the Atal'ai Prophet	3	55	50	5	4	1	inv_chest_cloth_38	78	0	sp=13;spellPen=3;spi=22	0		0	0		1			
 10807	Kilt of the Atal'ai Prophet	3	55	50	7	4	1	inv_pants_11	69	0	heal=9;int=18;spDmg=3;spi=18;sta=9	0		0	0		1			
 10808	Gloves of the Atal'ai Prophet	3	55	50	10	4	1	inv_gauntlets_17	49	0	heal=13;spDmg=4;spi=20;sta=6	0		0	0		1			
@@ -4005,7 +4005,7 @@ ns.DATA.items = [===[
 10845	Warrior's Embrace	3	54	49	5	4	4	inv_chest_plate08	567	0	agi=6;defense=8;dodge=1.5;sta=14	0		0	0		1			
 10846	Bloodshot Greaves	3	54	49	8	4	3	inv_boots_01	221	0	agi=6;int=13;sta=14;str=5	0		0	0		1			
 10847	Dragon's Call	4	57	52	13	2	7	inv_sword_38	0	41.4		0		0	0		1		2.5	
-10919	Apothecary Gloves	2	20	0	10	4	1	inv_gauntlets_06	21	0	other=2;sp=4	0		0	0		1			
+10919	Apothecary Gloves	2	20	0	10	4	1	inv_gauntlets_06	21	0	sp=4	0		0	0		1			
 11086	Jang'thraze the Protector	3	50	45	21	2	7	inv_sword_43	0	33.42		0		0	0	1	1		1.9	
 11118	Archaedic Stone	3	47	42	11	4	0	inv_stone_15	50	0		15	13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13026,13027,13063,13064,13089,13090,13091,13092,13093,13094,13095,13096,13097,13099,13100,13177,13178,13179,13180,13181,13182,13205	0	0	1	1			
 11120	Belgrom's Hammer	2	55	0	21	2	4	inv_hammer_10	0	32.86	str=10	0		0	0		1		2.8	
@@ -4058,8 +4058,8 @@ ns.DATA.items = [===[
 11625	Enthralled Sphere	3	53	48	23	4	0	inv_misc_orb_03	0	0	int=9;sp=6;spi=3	0		0	0		1			
 11626	Blackveil Cape	3	53	48	16	4	1	inv_misc_cape_18	38	0	agi=14;spi=4;str=6	0		0	0		1			
 11627	Fleetfoot Greaves	3	53	48	8	4	3	inv_boots_01	218	0	agi=19;int=6;sta=6	0		0	0		1			
-11628	Houndmaster's Bow	3	53	48	15	2	2	inv_weapon_bow_04	0	27.22	ap=12;other=12;str=3	0		0	0		1		1.8	
-11629	Houndmaster's Rifle	3	53	48	26	2	3	inv_weapon_rifle_07	0	27.39	agi=3;ap=12;other=12	0		0	0		1		2.3	
+11628	Houndmaster's Bow	3	53	48	15	2	2	inv_weapon_bow_04	0	27.22	ap=12;str=3	0		0	0		1		1.8	
+11629	Houndmaster's Rifle	3	53	48	26	2	3	inv_weapon_rifle_07	0	27.39	agi=3;ap=12	0		0	0		1		2.3	
 11631	Stoneshell Guard	3	52	47	14	4	6	inv_shield_02	1903	0	sta=9;str=7	0		0	0		1			
 11632	Earthslag Shoulders	3	52	47	3	4	4	inv_shoulder_26	410	0	int=8;sp=11;sta=8;str=13	0		0	0		1			
 11633	Spiderfang Carapace	3	54	49	5	4	4	inv_chest_plate02	567	0	int=13;sp=13;sta=14;str=14	0		0	0		1			
@@ -4085,7 +4085,7 @@ ns.DATA.items = [===[
 11731	Savage Gladiator Greaves	3	57	52	8	4	3	inv_boots_01	233	0	agi=15;sta=13;str=9	0		0	0		1			
 11735	Ragefury Eyepatch	3	57	52	1	4	2	inv_helmet_46	132	0	crit=2;sta=10;str=6	0		0	0		1			
 11744	Bloodfist	3	56	51	13	2	13	inv_gauntlets_11	0	36.67	ap=12;sta=6	0		0	0		1		1.5	
-11745	Fists of Phalanx	3	56	51	10	4	4	inv_gauntlets_22	367	0	ap=4;other=6;sta=9;str=20	0		0	0		1			
+11745	Fists of Phalanx	3	56	51	10	4	4	inv_gauntlets_22	367	0	ap=4;sta=9;str=20	0		0	0		1			
 11746	Golem Skull Helm	3	56	51	1	4	4	inv_helmet_23	477	0	defense=8;sta=18;str=18	0		0	0		1			
 11747	Flamestrider Robes	3	53	48	20	4	2	inv_chest_cloth_07	153	0	int=4;resFire=10;sp=20;spi=16;sta=5	0		0	0		1			
 11748	Pyric Caduceus	3	53	48	26	2	19	inv_staff_13	0	52.5	spFire=13;spi=3	0		0	0		1		1.8	
@@ -4162,8 +4162,8 @@ ns.DATA.items = [===[
 11902	Linken's Sword of Mastery	3	56	0	21	2	7	inv_sword_39	0	36.94		0		0	0		1		1.8	
 11904	Spirit of Aquementas	3	56	0	23	4	0	inv_ore_arcanite_02	0	0	sp=21	0		0	0		1			
 11905	Linken's Boomerang	2	56	0	12	4	0	inv_weapon_shortblade_10	0	0		0		0	0	1	1			
-11906	Beastsmasher	2	55	0	21	2	4	inv_hammer_23	0	32.86	ap=16;other=15	0		0	0		1		2.1	
-11907	Beastslayer	2	55	0	17	2	1	inv_axe_10	0	42.58	ap=36;other=36	0		0	0		1		3.3	
+11906	Beastsmasher	2	55	0	21	2	4	inv_hammer_23	0	32.86	ap=16	0		0	0		1		2.1	
+11907	Beastslayer	2	55	0	17	2	1	inv_axe_10	0	42.58	ap=36	0		0	0		1		3.3	
 11908	Archaeologist's Quarry Boots	2	55	0	8	4	1	inv_boots_05	49	0	agi=9;int=9;sta=10	0		0	0		1			
 11909	Excavator's Utility Belt	2	55	0	6	4	2	inv_belt_09	81	0	int=16;sta=4	0		0	0		1			
 11910	Bejeweled Legguards	2	55	0	7	4	4	inv_pants_04	459	0	dodge=1;spi=8;sta=15	0		0	0		1			
@@ -4230,7 +4230,7 @@ ns.DATA.items = [===[
 11997	Greenstone Circle	2	38	33	11	4	0	inv_jewelry_ring_08	0	0		8	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
 11998	Jet Loop	2	42	37	11	4	0	inv_jewelry_ring_01	0	0		10	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
 11999	Lodestone Hoop	2	46	41	11	4	0	inv_jewelry_ring_02	0	0		11	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
-12000	Limb Cleaver	2	55	0	17	2	1	inv_axe_02	0	42.71	other=9;sta=6;str=21	0		0	0		1		2.4	
+12000	Limb Cleaver	2	55	0	17	2	1	inv_axe_02	0	42.71	sta=6;str=21	0		0	0		1		2.4	
 12001	Onyx Ring	2	50	45	11	4	0	inv_jewelry_ring_01	0	0		12	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
 12002	Marble Circle	2	54	49	11	4	0	inv_jewelry_ring_04	0	0		13	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
 12004	Obsidian Band	2	58	53	11	4	0	inv_jewelry_ring_01	0	0		14	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12737,12738,12739,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755	0	0		2			
@@ -4287,12 +4287,12 @@ ns.DATA.items = [===[
 12057	Dragonscale Band	2	60	55	11	4	0	inv_jewelry_ring_14	0	0	spi=4;sta=13	0		0	0		2			
 12058	Demonic Bone Ring	2	64	59	11	4	0	inv_jewelry_ring_01	0	0	spi=5;sta=5;str=8	0		0	0		2			
 12059	Conqueror's Medallion	3	58	0	2	4	0	inv_jewelry_amulet_03	0	0	agi=5;spi=6;sta=11;str=10	0		0	0		1			
-12061	Blade of Reckoning	2	60	0	13	2	7	inv_sword_26	0	35.83	ap=15;other=12;sta=6	0		0	0		1		2.4	
-12062	Skilled Fighting Blade	2	60	0	13	2	15	inv_sword_21	0	35.71	other=1	0		0	0		1		1.4	
+12061	Blade of Reckoning	2	60	0	13	2	7	inv_sword_26	0	35.83	ap=15;sta=6	0		0	0		1		2.4	
+12062	Skilled Fighting Blade	2	60	0	13	2	15	inv_sword_21	0	35.71		0		0	0		1		1.4	
 12064	Gamemaster Hood	1	1	0	1	4	1	inv_helmet_29	2	0		0		0	0		1			
-12065	Ward of the Elements	2	60	0	12	4	0	inv_jewelry_talisman_02	0	0	other=7	0		0	0	1	1			
+12065	Ward of the Elements	2	60	0	12	4	0	inv_jewelry_talisman_02	0	0		0		0	0	1	1			
 12066	Shaleskin Cape	2	58	0	16	4	1	inv_misc_cape_02	38	0	agi=6;sta=11	0		0	0		1			
-12082	Wyrmhide Spaulders	2	58	0	3	4	2	inv_shoulder_16	113	0	ap=12;hit=1.5;other=18	0		0	0		1			
+12082	Wyrmhide Spaulders	2	58	0	3	4	2	inv_shoulder_16	113	0	ap=12;hit=1.5	0		0	0		1			
 12083	Valconian Sash	2	58	0	6	4	1	inv_belt_11	42	0	resFire=6;sp=17;sta=6	0		0	0		1			
 12102	Ring of the Aristocrat	2	54	0	11	4	0	inv_jewelry_ring_15	0	0	spi=6;sta=10	0		0	0		1			
 12103	Star of Mystaria	3	63	58	2	4	0	inv_jewelry_talisman_08	0	0	hit=1.3;int=7;spi=7;sta=7	0		0	0		1			
@@ -4314,7 +4314,7 @@ ns.DATA.items = [===[
 12249	Merciless Axe	2	31	26	17	2	1	inv_axe_17	0	21.09	str=12	0		0	0		2		3.2	
 12250	Midnight Axe	2	34	29	17	2	1	inv_axe_17	0	22.96		0		0	0		2		2.7	
 12251	Big Stick	2	37	32	17	2	10	inv_staff_21	0	25.67	str=15	0		0	0		2		3	
-12252	Staff of Protection	2	39	34	17	2	10	inv_staff_07	100	27.67	other=6	0		0	0		2		3	
+12252	Staff of Protection	2	39	34	17	2	10	inv_staff_07	100	27.67		0		0	0		2		3	
 12253	Brilliant Red Cloak	2	41	36	16	4	1	inv_misc_cape_18	27	0	sta=9	0		0	0		2			
 12254	Well Oiled Cloak	2	44	39	16	4	1	inv_misc_cape_04	29	0	sta=10	0		0	0		2			
 12255	Pale Leggings	2	46	41	7	4	1	inv_pants_01	53	0	int=13;spi=12	0		0	0		2			
@@ -4394,7 +4394,7 @@ ns.DATA.items = [===[
 12605	Serpentine Skuller	3	60	51	26	2	19	inv_misc_bone_elfskull_01	0	59.64	resShadow=9;spellPen=2	0		0	0		1		1.4	
 12606	Crystallized Girdle	3	61	56	6	4	2	inv_belt_10	97	0	int=19;sp=13;spi=6;sta=6	0		0	0		1			
 12608	Butcher's Apron	3	58	53	16	4	1	inv_misc_cape_18	41	0	heal=9;spDmg=3;spi=15;sta=7	0		0	0		1			
-12609	Polychromatic Visionwrap	3	61	56	5	4	1	inv_chest_cloth_17	87	0	other=20;sta=14	0		0	0		1			
+12609	Polychromatic Visionwrap	3	61	56	5	4	1	inv_chest_cloth_17	87	0	sta=14	0		0	0		1			
 12610	Runic Plate Shoulders	2	60	55	3	4	4	inv_shoulder_23	427	0	resFire=10;resNature=10;sta=14	0		0	0		2			
 12611	Runic Plate Boots	2	60	55	8	4	4	inv_boots_plate_01	392	0	resFire=10;resNature=10;sta=14	0		0	0		2			
 12612	Runic Plate Helm	2	61	56	1	4	4	inv_helmet_03	471	0	resFire=14;resNature=14;sta=19	0		0	0		2			
@@ -4422,13 +4422,13 @@ ns.DATA.items = [===[
 12641	Invulnerable Mail	4	63	57	5	4	3	inv_chest_chain_07	404	0	sta=20	0		0	0		2			
 12651	Blackcrow	3	59	54	26	2	18	inv_weapon_crossbow_04	0	30.31	agi=3;hit=0.9	0		0	0		1		3.2	
 12653	Riphook	3	59	54	15	2	2	inv_weapon_bow_08	0	30.23	ap=22	0		0	0		1		2.2	
-12709	Pip's Skinner	3	63	58	21	2	15	inv_sword_33	0	41.15	ap=20;other=40	0		0	0		1		1.3	
+12709	Pip's Skinner	3	63	58	21	2	15	inv_sword_33	0	41.15	ap=20	0		0	0		1		1.3	
 12764	Thorium Greatsword	2	52	47	17	2	8	inv_sword_22	0	40.42	str=22	0		0	0		2		3.6	
 12769	Bleakwood Hew	3	54	49	17	2	1	inv_axe_24	0	46.48	sta=5;str=11	0		0	0		2		2.7	
 12772	Inlaid Thorium Hammer	2	54	49	17	2	5	inv_hammer_09	0	41.83	str=23	0		0	0		2		3	
 12773	Ornate Thorium Handaxe	2	55	50	13	2	0	inv_axe_12	0	32.63	str=10	0		0	0		1		1.9	
 12774	Dawn's Edge	3	55	50	13	2	0	inv_axe_05	0	36.43	crit=1	0		0	0		2		2.1	
-12775	Huge Thorium Battleaxe	2	56	51	17	2	1	inv_weapon_halberd_11	0	43.43	other=2	0		0	0		2		3.5	
+12775	Huge Thorium Battleaxe	2	56	51	17	2	1	inv_weapon_halberd_11	0	43.43		0		0	0		2		3.5	
 12776	Enchanted Battlehammer	3	56	51	17	2	5	inv_hammer_05	0	48.29	hit=2;parry=1.4;resArcane=4	0		0	0		2		3.5	
 12777	Blazing Rapier	3	56	51	13	2	7	inv_sword_30	0	37.08		0		0	0		2		2.4	
 12781	Serenity	3	57	52	13	2	4	inv_mace_02	0	37.6		0		0	0	1	2		2.5	
@@ -4508,9 +4508,9 @@ ns.DATA.items = [===[
 13014	Axe of Rin'ji	3	53	48	13	2	0	inv_axe_21	0	35	agi=5;sta=11	0		0	0		2		1.9	
 13015	Serathil	3	61	56	13	2	0	inv_axe_08	100	40	str=9	0		0	0		2		1.9	
 13016	Killmaim	3	26	21	17	2	1	inv_axe_10	0	21.72		0		0	0		2		3.2	
-13017	Hellslayer Battle Axe	3	40	35	17	2	1	inv_axe_24	0	35.52	ap=34;other=33	0		0	0		2		2.9	
+13017	Hellslayer Battle Axe	3	40	35	17	2	1	inv_axe_24	0	35.52	ap=34	0		0	0		2		2.9	
 13018	Executioner's Cleaver	3	48	43	17	2	1	inv_axe_24	0	41.84	hit=1;str=23	0		0	0		2		3.8	
-13019	Harpyclaw Short Bow	3	32	27	15	2	2	inv_weapon_bow_11	0	16.11	int=4;other=12	0		0	0		2		1.8	
+13019	Harpyclaw Short Bow	3	32	27	15	2	2	inv_weapon_bow_11	0	16.11	int=4	0		0	0		2		1.8	
 13020	Skystriker Bow	3	39	34	15	2	2	inv_weapon_bow_11	0	20.71	agi=5;int=5	0		0	0		2		2.1	
 13021	Needle Threader	3	47	42	15	2	2	inv_weapon_bow_08	0	24.5	spi=4;sta=6	0		0	0		2		2	
 13022	Gryphonwing Long Bow	3	55	50	15	2	2	inv_weapon_bow_11	0	28.33	agi=8;sta=4	0		0	0		2		2.7	
@@ -4535,7 +4535,7 @@ ns.DATA.items = [===[
 13041	Guardian Blade	3	26	21	17	2	8	inv_sword_25	40	21.72	defense=9	0		0	0		2		2.9	
 13042	Sword of the Magistrate	3	41	36	17	2	8	inv_sword_41	0	36.52	spi=10;sta=15;str=8	0		0	0		2		3.3	
 13043	Blade of the Titans	3	49	44	17	2	8	inv_sword_07	0	42.58	sta=24;str=10	0		0	0		2		3.3	
-13044	Demonslayer	3	57	52	17	2	8	inv_sword_03	0	48.87	ap=52;other=48	0		0	0		2		3.1	
+13044	Demonslayer	3	57	52	17	2	8	inv_sword_03	0	48.87	ap=52	0		0	0		2		3.1	
 13045	Viscous Hammer	3	35	30	17	2	5	inv_mace_13	0	30.17	ap=34;sta=6;str=3	0		0	0		2		2.9	
 13046	Blanchard's Stout	3	50	45	17	2	5	inv_hammer_04	0	43.39	resFire=5;sta=15;str=20	0		0	0		2		3.1	
 13047	Twig of the World Tree	3	58	53	17	2	5	inv_mace_13	0	49.73	spi=12;sta=21;str=14	0		0	0		2		3.7	
@@ -4546,7 +4546,7 @@ ns.DATA.items = [===[
 13053	Doombringer	3	60	55	17	2	8	inv_sword_01	0	51.43		0		0	0		2		2.8	
 13054	Grim Reaper	3	40	35	17	2	6	inv_spear_02	0	35.65		0		0	0		2		3.1	
 13055	Bonechewer	3	48	43	17	2	6	inv_spear_06	0	41.96	sta=10;str=23	0		0	0		2		2.8	
-13056	Frenzied Striker	3	56	51	17	2	6	inv_spear_07	0	48.21	hit=2;other=1;parry=1	0		0	0		2		2.8	
+13056	Frenzied Striker	3	56	51	17	2	6	inv_spear_07	0	48.21	hit=2;parry=1	0		0	0		2		2.8	
 13057	Bloodpike	3	28	23	17	2	6	inv_spear_02	0	23.12		0		0	0		2		3.2	
 13058	Khoo's Point	3	44	39	17	2	6	inv_spear_02	0	38.8	spi=10;sta=20	0		0	0		2		2.5	
 13059	Stoneraven	3	52	47	17	2	6	inv_spear_07	0	44.85	agi=13;spi=9;sta=15;str=13	0		0	0		2		3.3	
@@ -4632,7 +4632,7 @@ ns.DATA.items = [===[
 13146	Shell Launcher Shotgun	3	58	53	26	2	3	inv_weapon_rifle_08	0	29.78		0		0	0		2		2.3	
 13161	Trindlehaven Staff	3	61	56	17	2	10	inv_staff_29	0	38.81	int=25;mp5=6;sp=70;sta=12	0		0	0		1		2.1	
 13162	Reiver Claws	3	61	56	10	4	4	inv_gauntlets_29	398	0	crit=1;sta=15;str=11	0		0	0		1			
-13163	Relentless Scythe	3	62	57	17	2	8	inv_sword_18	0	53.03	agi=9;other=10;parry=1;sta=11;str=20	0		0	0		1		3.3	
+13163	Relentless Scythe	3	62	57	17	2	8	inv_sword_18	0	53.03	agi=9;expertise=1;parry=1;sta=11;str=20	0		0	0		1		3.3	
 13164	Heart of the Scale	3	61	56	12	4	0	inv_misc_gem_bloodstone_01	0	0		0		0	0	1	1			
 13166	Slamshot Shoulders	3	60	55	3	4	4	inv_shoulder_23	470	0	ap=20;hit=0.5;sta=21	0		0	0		1			
 13167	Fist of Omokk	3	60	55	17	2	5	inv_hammer_04	0	51.36	sta=12;str=29	0		0	0		1		3.3	
@@ -4667,11 +4667,11 @@ ns.DATA.items = [===[
 13243	Argent Defender	3	62	0	14	4	6	inv_shield_05	2121	0	sta=11	0		0	0		1			
 13244	Gilded Gauntlets	3	60	55	10	4	3	inv_gauntlets_29	221	0	heal=22;int=10;mp5=4;spDmg=7;sta=14	0		0	0		1			
 13245	Kresh's Back	3	23	18	14	4	6	inv_shield_18	528	0	defense=5	0		0	0		1			
-13246	Argent Avenger	3	62	0	13	2	7	inv_sword_05	0	40.68	ap=14;other=12	0		0	0		1		2.2	
-13249	Argent Crusader	3	62	0	17	2	10	inv_staff_13	0	39.33	heal=135;int=30;other=11;spDmg=45;spi=10;sta=6	0		0	0		1		3	
+13246	Argent Avenger	3	62	0	13	2	7	inv_sword_05	0	40.68	ap=14	0		0	0		1		2.2	
+13249	Argent Crusader	3	62	0	17	2	10	inv_staff_13	0	39.33	heal=135;int=30;spDmg=45;spi=10;sta=6	0		0	0		1		3	
 13252	Cloudrunner Girdle	3	60	55	6	4	2	inv_belt_10	215	0	agi=14;str=13	0		0	0		1			
 13253	Hands of Power	3	60	55	10	4	1	inv_gauntlets_14	53	0	int=9;sp=23;spi=8	0		0	0		1			
-13255	Trueaim Gauntlets	3	59	54	10	4	3	inv_gauntlets_30	218	0	mhit=3;other=1	0		0	0		1			
+13255	Trueaim Gauntlets	3	59	54	10	4	3	inv_gauntlets_30	218	0	mhit=3	0		0	0		1			
 13257	Demonic Runed Spaulders	3	59	54	3	4	2	inv_shoulder_07	126	0	int=14;sta=12;str=12	0		0	0		1			
 13258	Slaghide Gauntlets	3	61	56	10	4	2	inv_gauntlets_22	207	0		26	13012,13013,13014,13015,13016,13017,13018,13019,13020,13021,13022,13023,13024,13026,13055,13056,13057,13061,13089,13090,13091,13092,13093,13094,13095,13096,13097,13099,13100,13103,13177,13178,13179,13180,13181	0	0		1			
 13259	Ribsteel Footguards	3	61	56	8	4	4	inv_boots_plate_08	438	0	agi=10;sta=19;str=10	0		0	0		1			
@@ -4736,7 +4736,7 @@ ns.DATA.items = [===[
 13473	Felstone Good Luck Charm	2	54	0	2	4	0	inv_jewelry_talisman_11	0	0	resShadow=13	0		0	0		1			
 13474	Farmer Dalson's Shotgun	2	56	0	26	2	3	inv_weapon_rifle_04	0	25.79	sta=8	0		0	0		1		1.9	
 13475	Dalson Family Wedding Ring	2	55	0	11	4	0	inv_jewelry_ring_03	0	0	sta=13	0		0	0		1			
-13498	Handcrafted Mastersmith Leggings	3	60	55	7	4	4	inv_pants_04	548	0	other=10;sta=12;str=25	0		0	0		1			
+13498	Handcrafted Mastersmith Leggings	3	60	55	7	4	4	inv_pants_04	548	0	expertise=1;sta=12;str=25	0		0	0		1			
 13502	Handcrafted Mastersmith Girdle	3	63	58	6	4	4	inv_belt_23	519	0	agi=10;sta=10;str=11	0		0	0		1			
 13503	Alchemist's Stone	2	50	45	12	4	0	inv_misc_orb_02	0	0	spi=4	0		0	0	1	1			
 13505	Runeblade of Baron Rivendare	4	63	58	17	2	8	inv_sword_17	0	59.44		0		0	0		1		3.6	
@@ -4794,10 +4794,10 @@ ns.DATA.items = [===[
 13951	Vigorsteel Vambraces	3	62	57	9	4	4	inv_bracer_18	283	0	agi=7;hit=0.3;sta=17	0		0	0		1			
 13952	Iceblade Hacker	3	62	57	21	2	0	inv_axe_03	0	20.25		0		0	0		1		2	
 13953	Silent Fang	3	62	57	21	2	7	inv_sword_41	0	40.62		0		0	0		1		1.6	
-13954	Verdant Footpads	3	62	57	8	4	2	inv_boots_08	120	0	heal=38;mp5=5;other=21;spDmg=12	0		0	0		1			
+13954	Verdant Footpads	3	62	57	8	4	2	inv_boots_08	120	0	heal=38;mp5=5;spDmg=12	0		0	0		1			
 13955	Stoneform Shoulders	3	61	56	3	4	4	inv_shoulder_25	658	0	defense=7	0		0	0		1			
 13956	Clutch of Andros	3	61	56	6	4	1	inv_belt_12	49	0	hit=1;int=19;sta=10	0		0	0		1			
-13957	Gargoyle Slashers	3	61	56	10	4	2	inv_gauntlets_09	107	0	crit=1;other=18;sta=12;str=10	0		0	0		1			
+13957	Gargoyle Slashers	3	61	56	10	4	2	inv_gauntlets_09	107	0	crit=1;sta=12;str=10	0		0	0		1			
 13958	Wyrmthalak's Shackles	3	60	0	9	4	1	inv_bracer_04	37	0	heal=20;spDmg=7;spi=15	0		0	0		1			
 13959	Omokk's Girth Restrainer	3	60	0	6	4	4	inv_belt_13	353	0	crit=1;sta=9;str=14	0		0	0		1			
 13960	Heart of the Fiend	3	61	56	2	4	0	inv_misc_orb_03	0	0	heal=22;spDmg=7;spi=10;sta=10	0		0	0		1			
@@ -5176,7 +5176,7 @@ ns.DATA.items = [===[
 14528	Rattlecage Buckler	3	62	57	14	4	6	inv_shield_02	2121	0	heal=15;int=12;resShadow=7;spDmg=5;sta=7	0		0	0		1			
 14531	Frightskull Shaft	3	59	54	17	2	5	inv_hammer_13	0	50.44		0		0	0		1		3.4	
 14536	Bonebrace Hauberk	3	61	56	5	4	3	inv_chest_chain_14	360	0	ap=56;int=15;spi=4	0		0	0		2			
-14537	Corpselight Greaves	3	62	57	8	4	4	inv_boots_plate_09	445	0	ap=14;other=18;resShadow=10;sta=20	0		0	0		1			
+14537	Corpselight Greaves	3	62	57	8	4	4	inv_boots_plate_09	445	0	ap=14;resShadow=10;sta=20	0		0	0		1			
 14538	Deadwalker Mantle	3	62	57	3	4	1	inv_shoulder_02	66	0	int=11;spShadow=17;sta=19	0		0	0		1			
 14539	Bone Ring Helm	3	62	57	1	4	2	inv_helmet_14	141	0	agi=5;defense=4;int=6;sta=30;str=6	0		0	0		1			
 14541	Barovian Family Sword	3	61	56	17	2	8	inv_sword_03	0	52.14		0		0	0		1		2.1	
@@ -5184,7 +5184,7 @@ ns.DATA.items = [===[
 14548	Royal Cap Spaulders	3	62	57	3	4	3	inv_shoulder_11	274	0	heal=26;spDmg=9;spi=13;sta=15	0		0	0		1			
 14549	Boots of Avoidance	4	45	40	8	4	4	inv_boots_plate_05	360	0	dodge=1.5;sta=11;str=6	0		0	0		2			
 14550	Bladebane Armguards	4	49	44	9	4	2	inv_bracer_09	69	0	agi=10;spi=8;sta=10;str=6	0		0	0		2			
-14551	Edgemaster's Handguards	4	49	44	10	4	3	inv_gauntlets_30	201	0	other=14	0		0	0		2			
+14551	Edgemaster's Handguards	4	49	44	10	4	3	inv_gauntlets_30	201	0	expertise=1	0		0	0		2			
 14552	Stockade Pauldrons	4	55	50	3	4	4	inv_shoulder_20	472	0	defense=10;sp=12;sta=20	0		0	0		2			
 14553	Sash of Mercy	4	61	56	6	4	2	inv_belt_09	105	0	heal=53;spDmg=18;spi=12;sta=14	0		0	0		2			
 14554	Cloudkeeper Legplates	4	62	57	7	4	4	inv_pants_04	617	0	agi=20;sta=20;str=20	0		0	0		2			
@@ -6138,8 +6138,8 @@ ns.DATA.items = [===[
 15707	Brantwood Sash	2	58	0	6	4	1	inv_belt_08	42	0	int=10;spi=10;sta=9	0		0	0		1			
 15708	Blight Leather Gloves	2	58	0	10	4	2	inv_gauntlets_25	94	0	agi=13;sta=8;str=8	0		0	0		1			
 15709	Gearforge Girdle	2	58	0	6	4	4	inv_belt_33	310	0	agi=4;sta=5;str=16	0		0	0		1			
-15782	Beaststalker Blade	2	60	0	13	2	7	inv_sword_33	0	35.91	ap=18;other=15	0		0	0		1		2.2	
-15783	Beasthunter Dagger	2	60	0	13	2	15	inv_weapon_shortblade_14	0	35.59	ap=18;other=15	0		0	0		1		1.7	
+15782	Beaststalker Blade	2	60	0	13	2	7	inv_sword_33	0	35.91	ap=18	0		0	0		1		2.2	
+15783	Beasthunter Dagger	2	60	0	13	2	15	inv_weapon_shortblade_14	0	35.59	ap=18	0		0	0		1		1.7	
 15784	Crystal Breeze Mantle	2	59	0	3	4	1	inv_shoulder_02	57	0	spi=13;sta=12	0		0	0		1			
 15786	Fernpulse Jerkin	2	59	0	5	4	2	inv_chest_leather_06	152	0	int=8;sp=26;sta=5	0		0	0		1			
 15787	Willow Band Hauberk	2	59	0	5	4	3	inv_chest_chain_16	317	0	agi=20;int=6;sta=10	0		0	0		1			
@@ -6178,7 +6178,7 @@ ns.DATA.items = [===[
 15857	Magebane Scion	3	60	0	23	4	0	inv_staff_11	0	0	resArcane=10;resFire=10;resFrost=10	0		0	0		1			
 15858	Freewind Gloves	2	59	0	10	4	1	inv_gauntlets_16	48	0	heal=20;mp5=2;spDmg=7;spi=14	0		0	0		1			
 15859	Seapost Girdle	2	59	0	6	4	3	inv_belt_23	179	0	sp=9;spi=13;sta=8	0		0	0		1			
-15860	Blinkstrike Armguards	2	60	0	9	4	4	inv_bracer_17	249	0	crit=0.5;other=1;str=4	0		0	0		1			
+15860	Blinkstrike Armguards	2	60	0	9	4	4	inv_bracer_17	249	0	crit=0.5;str=4	0		0	0		1			
 15861	Swiftfoot Treads	2	60	0	8	4	2	inv_boots_07	106	0	agi=14;sta=12;str=4	0		0	0		1			
 15862	Blitzcleaver	2	54	0	13	2	0	inv_weapon_halberd_06	0	32.05	ap=20	0		0	0		1		2.2	
 15863	Grave Scepter	2	54	0	21	2	4	inv_mace_07	0	21.56	int=8;sp=46;spi=5	0		0	0		1		1.6	
@@ -6284,7 +6284,7 @@ ns.DATA.items = [===[
 16608	Aquarius Belt	2	16	0	6	4	2	inv_belt_26	40	0	int=2;sta=2	0		1024	0		1			
 16622	Thornflinger	2	57	0	15	2	2	inv_weapon_bow_06	0	26.61	agi=8	0		0	0		1		2.8	
 16623	Opaline Medallion	2	57	0	2	4	0	inv_jewelry_necklace_08	0	0	int=13;sta=3	0		0	0		1			
-16658	Wildhunter Cloak	2	32	0	16	4	1	inv_misc_cape_10	22	0	ap=10;other=9;sta=2	0		0	0		1			
+16658	Wildhunter Cloak	2	32	0	16	4	1	inv_misc_cape_10	22	0	ap=10;sta=2	0		0	0		1			
 16659	Deftkin Belt	2	27	0	6	4	2	inv_belt_09	50	0	agi=4;ap=12;sta=3	0		0	0		1			
 16660	Driftmire Shield	2	27	0	14	4	6	inv_shield_16	528	0	int=3;sta=3;str=2	0		0	0		1			
 16661	Soft Willow Cape	2	27	0	16	4	1	inv_misc_cape_15	20	0	int=5	0		0	0		1			
@@ -6543,7 +6543,7 @@ ns.DATA.items = [===[
 18307	Riptide Shoes	3	58	53	8	4	1	inv_boots_05	57	0	int=9;resFrost=10;spFrost=24	0		0	0		1			
 18308	Clever Hat	3	58	53	1	4	2	inv_helmet_51	134	0	int=15;mp5=2;sta=6	0		0	0		1			
 18309	Gloves of Restoration	3	59	54	10	4	2	inv_gauntlets_20	105	0	heal=31;int=12;spDmg=10;sta=13	0		0	0		1			
-18310	Fiendish Machete	3	59	54	13	2	7	inv_sword_18	0	38.75	agi=5;ap=18;other=18	0		0	0		1		2.4	
+18310	Fiendish Machete	3	59	54	13	2	7	inv_sword_18	0	38.75	agi=5;ap=18	0		0	0		1		2.4	
 18311	Quel'dorai Channeling Rod	3	58	53	17	2	10	inv_staff_14	0	36.79	heal=124;int=18;mp5=8;spDmg=41;spi=8;sta=8	0		0	0		1		2.8	
 18312	Energized Chestplate	3	59	54	5	4	4	inv_chest_plate11	617	0	int=12;sp=15;sta=20;str=13	0		0	0		1			
 18313	Helm of Awareness	3	58	53	1	4	4	inv_helmet_19	493	0	dodge=2;sta=17	0		0	0		1			
@@ -6556,7 +6556,7 @@ ns.DATA.items = [===[
 18320	Demondash Spaulders	3	58	53	3	4	3	inv_shoulder_23	258	0	agi=14;sta=14;str=9	0		0	0		1			
 18321	Energetic Rod	3	59	54	21	2	4	inv_mace_13	0	25.87	int=5;sp=68	0		0	0		1		2.3	
 18322	Waterspout Boots	3	58	53	8	4	2	inv_boots_08	114	0	int=8;sp=22;spi=9	0		0	0		1			
-18323	Satyr's Bow	3	58	53	15	2	2	inv_weapon_bow_03	0	29.79	ap=4;hit=1;other=6	0		0	0		1		2.4	
+18323	Satyr's Bow	3	58	53	15	2	2	inv_weapon_bow_03	0	29.79	ap=4;hit=1	0		0	0		1		2.4	
 18324	Waveslicer	3	58	53	17	2	1	inv_axe_17	0	49.68	crit=1;str=23	0		0	0		1		3.1	
 18325	Felhide Cap	3	58	53	1	4	2	inv_helmet_31	134	0	agi=21;resArcane=8;resFire=10;resShadow=9;sta=14	0		0	0		1			
 18326	Razor Gauntlets	3	59	54	10	4	4	inv_gauntlets_31	386	0	str=9	0		0	0		1			
@@ -6569,7 +6569,7 @@ ns.DATA.items = [===[
 18343	Petrified Band	2	59	59	11	4	0	inv_jewelry_ring_14	0	0	resNature=10;sta=9	0		0	0		2			
 18344	Stonebark Gauntlets	3	59	54	10	4	2	inv_gauntlets_23	105	0	agi=14;resNature=15;sta=10	0		0	0		2			
 18345	Murmuring Ring	3	60	55	11	4	0	inv_jewelry_ring_15	0	0	int=13	0		0	0	1	1			
-18346	Threadbare Trousers	3	60	55	7	4	1	inv_pants_09	75	0	other=23;sp=23;sta=18	0		0	0		1			
+18346	Threadbare Trousers	3	60	55	7	4	1	inv_pants_09	75	0	sp=23;sta=18	0		0	0		1			
 18347	Well Balanced Axe	3	61	56	13	2	0	inv_axe_11	0	40	agi=11;sta=9	0		0	0		1		1.9	
 18348	Quel'Serrar	4	65	60	21	2	7	inv_sword_01	0	47.25	sta=11	0		3	0	1	1		2	
 18349	Gauntlets of Accuracy	3	61	56	10	4	3	inv_gauntlets_12	225	0	agi=15;hit=1;spi=13	0		0	0		1			
@@ -6605,9 +6605,9 @@ ns.DATA.items = [===[
 18389	Cloak of the Cosmos	3	62	57	16	4	1	inv_misc_cape_01	44	0	heal=20;int=14;spDmg=7;sta=7	0		0	0		1			
 18390	Tanglemoss Leggings	3	61	57	7	4	2	inv_pants_14	150	0	crit=1;heal=29;spDmg=10;spi=19;sta=12	0		0	0		1			
 18391	Eyestalk Cord	3	62	57	6	4	2	inv_belt_26	98	0	heal=31;int=18;spDmg=10;sta=9	0		0	0		1			
-18392	Distracting Dagger	3	62	57	22	2	15	inv_weapon_shortblade_05	0	40.77	agi=3;other=6	0		0	0		1		1.3	
+18392	Distracting Dagger	3	62	57	22	2	15	inv_weapon_shortblade_05	0	40.77	agi=3;expertise=0.5	0		0	0		1		1.3	
 18393	Warpwood Binding	3	61	56	6	4	3	inv_belt_34	202	0	agi=13;crit=1;int=6;sta=9	0		0	0		1			
-18394	Demon Howl Wristguards	3	62	57	9	4	3	inv_bracer_05	160	0	ap=10;other=12;sta=17	0		0	0		1			
+18394	Demon Howl Wristguards	3	62	57	9	4	3	inv_bracer_05	160	0	ap=10;sta=17	0		0	0		1			
 18395	Emerald Flame Ring	3	62	57	11	4	0	inv_jewelry_ring_11	0	0	heal=15;int=12;spDmg=5;spi=8;sta=7	0		0	0	1	1			
 18396	Mind Carver	3	62	57	21	2	7	inv_weapon_shortblade_22	0	27.25	sp=72	0		0	0		1		2	
 18397	Elder Magus Pendant	3	61	56	2	4	0	inv_jewelry_necklace_07	0	0	int=10;resArcane=10;sp=7;spi=7	0		0	0		1			
@@ -6625,7 +6625,7 @@ ns.DATA.items = [===[
 18410	Sprinter's Sword	2	57	0	17	2	8	inv_sword_28	0	44.29		0		0	0		1		2.8	
 18411	Spry Boots	2	57	0	8	4	2	inv_boots_06	102	0	agi=8;dodge=0.75	0		0	0		1			
 18413	Cloak of Warding	3	62	57	16	4	1	inv_misc_cape_06	214	0	defense=5	0		0	0		2			
-18420	Bonecrusher	3	63	0	17	2	5	inv_mace_02	0	53.83	crit=1;other=30;str=26	0		0	0		1		3	
+18420	Bonecrusher	3	63	0	17	2	5	inv_mace_02	0	53.83	crit=1;str=26	0		0	0		1		3	
 18421	Backwood Helm	3	63	0	1	4	3	inv_helmet_19	301	0	agi=19;crit=1;int=10;spi=10;sta=13	0		0	0		1			
 18424	Sedge Boots	3	63	0	8	4	2	inv_boots_05	121	0	heal=20;int=11;resNature=5;resShadow=5;spDmg=7;sta=18	0		0	0		1			
 18425	Kreeg's Mug	3	60	55	23	4	0	inv_drink_05	0	0	int=-20;spi=6;sta=10	0		0	0		1			
@@ -6637,7 +6637,7 @@ ns.DATA.items = [===[
 18462	Jagged Bone Fist	2	60	55	13	2	13	inv_gauntlets_13	0	35.83	sta=7;str=8	0		0	0		1		1.8	
 18463	Ogre Pocket Knife	2	60	55	13	2	7	inv_sword_04	0	35.83	ap=16;sta=5	0		0	0		1		2.4	
 18464	Gordok Nose Ring	2	60	55	11	4	0	inv_jewelry_ring_06	0	0	sta=12;str=8	0		0	0		1			
-18465	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	hit=1;other=45;resNature=15	0		8	0	1	1			
+18465	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	hit=1;resNature=15	0		8	0	1	1			
 18466	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	blockValue=30;resNature=15	0		1	0	1	1			
 18467	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	resNature=15;sp=18	0		256	0	1	1			
 18468	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	mp5=4;resNature=15;spArcane=21	0		128	0	1	1			
@@ -6645,17 +6645,17 @@ ns.DATA.items = [===[
 18470	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	heal=22;resNature=15;spDmg=7;spi=16	0		1024	0	1	1			
 18471	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	resNature=15;sp=18	0		64	0	1	1			
 18472	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	heal=22;mp5=9;resNature=15;spDmg=7	0		2	0	1	1			
-18473	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	agi=10;other=45;resNature=15	0		4	0	1	1			
+18473	Royal Seal of Eldre'Thalas	3	62	0	12	4	0	inv_jewelry_talisman_10	0	0	agi=10;resNature=15	0		4	0	1	1			
 18475	Oddly Magical Belt	2	60	55	6	4	1	inv_belt_07	44	0	sp=16;sta=13	0		0	0		1			
 18476	Mud Stained Boots	2	60	55	8	4	2	inv_boots_07	106	0	defense=4;sta=15;str=7	0		0	0		1			
 18477	Shaggy Leggings	2	60	55	7	4	2	inv_pants_14	135	0	int=19;mp5=4;sp=13	0		0	0		1			
 18478	Hyena Hide Jerkin	2	60	55	5	4	2	inv_chest_leather_06	154	0	agi=15;defense=7;sta=13	0		0	0		1			
 18479	Carrion Scorpid Helm	2	60	55	1	4	3	inv_helmet_11	262	0	hit=1;sp=18;sta=14	0		0	0		1			
 18480	Scarab Plate Helm	2	60	55	1	4	4	inv_helmet_23	463	0	heal=22;int=17;spDmg=7;sta=10	0		0	0		1			
-18481	Skullcracking Mace	2	60	55	17	2	5	inv_mace_05	0	46.56	agi=7;other=18;str=22	0		0	0		1		3.2	
+18481	Skullcracking Mace	2	60	55	17	2	5	inv_mace_05	0	46.56	agi=7;str=22	0		0	0		1		3.2	
 18482	Ogre Toothpick Shooter	2	60	55	15	2	2	inv_weapon_bow_05	0	27.95	agi=6;sta=5	0		0	0		1		2.2	
 18483	Mana Channeling Wand	3	61	56	26	2	19	inv_wand_05	0	60.94	mp5=2	0		0	0		1		1.6	
-18484	Cho'Rush's Blade	3	61	56	13	2	7	inv_weapon_shortblade_04	0	40	ap=20;other=30	0		0	0		1		2.4	
+18484	Cho'Rush's Blade	3	61	56	13	2	7	inv_weapon_shortblade_04	0	40	ap=20	0		0	0		1		2.4	
 18485	Observer's Shield	3	61	56	14	4	6	inv_shield_13	2089	0	hit=1;int=14;sta=7	0		0	0		1			
 18486	Mooncloth Robe	3	61	56	20	4	1	inv_chest_cloth_04	87	0	heal=26;int=25;spDmg=9;sta=12	0		0	0		2			
 18490	Insightful Hood	3	61	56	1	4	2	inv_helmet_41	139	0	crit=1;heal=24;int=15;spDmg=8;spi=9;sta=12	0		0	0		1			
@@ -6668,17 +6668,17 @@ ns.DATA.items = [===[
 18498	Hedgecutter	3	60	55	13	2	0	inv_axe_11	0	39.47	sta=11;str=5	0		0	0		1		1.9	
 18499	Barrier Shield	3	62	57	14	4	6	inv_shield_10	2121	0	block=2;blockValue=23	0		0	0		1			
 18500	Tarnished Elven Ring	3	61	56	11	4	0	inv_jewelry_ring_13	0	0	agi=10;hit=1;resArcane=10	0		0	0	1	1			
-18502	Monstrous Glaive	3	62	57	17	2	6	inv_weapon_halberd_09	0	53.1	ap=24;other=36;parry=1;sta=23	0		0	0		1		2.9	
+18502	Monstrous Glaive	3	62	57	17	2	6	inv_weapon_halberd_09	0	53.1	ap=24;parry=1;sta=23	0		0	0		1		2.9	
 18503	Kromcrush's Chestplate	3	62	57	5	4	4	inv_chest_chain_14	777	0	defense=10;sta=16;str=16	0		0	0		1			
 18504	Girdle of Insight	3	62	57	6	4	2	inv_belt_26	98	0	int=23;sp=15;sta=9	0		0	0		2			
-18505	Mugger's Belt	3	62	57	6	4	2	inv_belt_02	98	0	crit=1;other=1;sta=15	0		0	0		1			
+18505	Mugger's Belt	3	62	57	6	4	2	inv_belt_02	98	0	crit=1;sta=15	0		0	0		1			
 18506	Mongoose Boots	3	62	57	8	4	2	inv_boots_08	120	0	agi=23;sta=9	0		0	0		2			
 18507	Boots of the Full Moon	3	62	57	8	4	1	inv_boots_05	60	0	heal=26;int=12;spDmg=9;spi=11;sta=12	0		0	0		1			
 18508	Swift Flight Bracers	3	62	57	9	4	3	inv_bracer_05	160	0	rap=41;sta=7	0		0	0		2			
 18509	Chromatic Cloak	4	62	57	16	4	1	inv_misc_cape_02	48	0	crit=1;resFire=12;resShadow=12;sta=10	0		0	0		2			
 18510	Hide of the Wild	4	62	57	16	4	1	inv_misc_cape_01	48	0	heal=42;int=10;spDmg=14;sta=8	0		0	0		2			
 18511	Shifting Cloak	4	62	57	16	4	1	inv_misc_cape_20	48	0	agi=17;dodge=1;sta=8	0		0	0		2			
-18520	Barbarous Blade	3	63	58	17	2	8	inv_sword_11	0	53.91	ap=50;crit=1;other=33	0		0	0		1		3.2	
+18520	Barbarous Blade	3	63	58	17	2	8	inv_sword_11	0	53.91	ap=50;crit=1	0		0	0		1		3.2	
 18521	Grimy Metal Boots	3	63	58	8	4	4	inv_boots_plate_01	552	0	dodge=1;sta=7;str=17	0		0	0		1			
 18522	Band of the Ogre King	3	63	58	11	4	0	inv_jewelry_ring_32	0	0	sta=13;str=14	0		0	0	1	1			
 18523	Brightly Glowing Stone	3	63	58	23	4	0	inv_misc_orb_01	0	0	heal=29;spDmg=10;sta=14	0		0	0		1			
@@ -6732,7 +6732,7 @@ ns.DATA.items = [===[
 18691	Dark Advisor's Pendant	3	61	56	2	4	0	inv_jewelry_necklace_06	0	0	int=8;spShadow=20;sta=9	0		0	0		1			
 18692	Death Knight Sabatons	3	59	54	8	4	4	inv_boots_plate_08	424	0	int=11;sp=11;sta=11;str=11	0		0	0		1			
 18693	Shivery Handwraps	3	62	57	10	4	1	inv_gauntlets_16	55	0	int=12;spFrost=17;spi=9;sta=12	0		0	0		1			
-18694	Shadowy Mail Greaves	3	62	57	8	4	3	inv_boots_01	251	0	ap=14;other=18;resShadow=10;sta=20	0		0	0		1			
+18694	Shadowy Mail Greaves	3	62	57	8	4	3	inv_boots_01	251	0	ap=14;resShadow=10;sta=20	0		0	0		1			
 18695	Spellbound Tome	3	62	57	23	4	0	inv_misc_book_06	0	0	int=16;spellPen=2;sta=6	0		0	0		1			
 18696	Intricately Runed Shield	3	62	57	14	4	6	inv_shield_02	2121	0	blockValue=23;sp=6;sta=8	0		0	0		1			
 18697	Coldstone Slippers	3	55	50	8	4	1	inv_boots_fabric_01	54	0	int=14;mp5=4;spFrost=11;sta=9	0		0	0		2			
@@ -6747,7 +6747,7 @@ ns.DATA.items = [===[
 18711	Arena Bands	3	50	45	9	4	3	inv_bracer_03	131	0	ap=28;sta=6	0		0	0		2			
 18712	Arena Vambraces	3	50	45	9	4	4	inv_bracer_19	371	0	sta=6	0		0	0		2			
 18713	Rhok'delar, Longbow of the Ancient Keepers	4	75	60	15	2	2	inv_weapon_bow_01	0	43.97	crit=1;rap=17	0		4	0	1	1		2.9	
-18715	Lok'delar, Stave of the Ancient Keepers	4	75	60	17	2	10	inv_staff_21	0	73.28	crit=2;int=15;other=45;resNature=10;sta=26	0		4	0	1	1		3.2	
+18715	Lok'delar, Stave of the Ancient Keepers	4	75	60	17	2	10	inv_staff_21	0	73.28	crit=2;int=15;resNature=10;sta=26	0		4	0	1	1		3.2	
 18716	Ash Covered Boots	3	61	56	8	4	2	inv_boots_08	118	0	agi=13;defense=3;dodge=1;sta=13	0		0	0		1			
 18717	Hammer of the Grand Crusader	3	63	58	17	2	5	inv_hammer_06	0	40	heal=135;int=26;spDmg=45;spi=17;sta=10	0		0	0		1		2.7	
 18718	Grand Crusader's Helm	3	63	58	1	4	4	inv_helmet_10	534	0	resShadow=10;spHoly=17;spi=10;sta=16;str=16	0		0	0		1			
@@ -6764,7 +6764,7 @@ ns.DATA.items = [===[
 18734	Pale Moon Cloak	3	62	57	16	4	1	inv_misc_cape_11	44	0	hit=0.3;resShadow=10;sta=12;str=9	0		0	0		1			
 18735	Maleki's Footwraps	3	62	57	8	4	1	inv_boots_03	60	0	int=11;spShadow=17;sta=19	0		0	0		1			
 18736	Plaguehound Leggings	3	62	57	7	4	2	inv_pants_12	152	0	agi=30;hit=1;sta=9	0		0	0		2			
-18737	Bone Slicing Hatchet	3	62	57	13	2	0	inv_axe_11	0	40.59	agi=13;other=9;sta=5	0		0	0		1		1.7	
+18737	Bone Slicing Hatchet	3	62	57	13	2	0	inv_axe_11	0	40.59	agi=13;sta=5	0		0	0		1		1.7	
 18738	Carapace Spine Crossbow	3	61	56	26	2	18	inv_weapon_crossbow_04	0	31.21	agi=5;sta=9	0		0	0		1		3.3	
 18739	Chitinous Plate Legguards	3	61	56	7	4	4	inv_pants_04	557	0	int=20;mp5=5;spHoly=7;sta=20	0		0	0		1			
 18740	Thuzadin Sash	3	61	56	6	4	1	inv_belt_13	49	0	int=12;sp=12;spi=11;sta=11	0		0	0		1			
@@ -6777,7 +6777,7 @@ ns.DATA.items = [===[
 18755	Xorothian Firestick	3	62	57	26	2	3	inv_weapon_rifle_03	0	31.73	agi=4;resShadow=4;sta=4	0		0	0		1		2.6	
 18756	Dreadguard's Protector	3	62	57	14	4	6	inv_shield_17	2121	0	sta=5;str=18	0		0	0		1			
 18757	Diabolic Mantle	3	62	57	3	4	1	inv_shoulder_25	66	0	mp5=5;spFire=17;sta=16	0		0	0		1			
-18758	Specter's Blade	3	62	57	13	2	15	inv_weapon_shortblade_18	0	40.83	ap=24;other=21	0		0	0		1		1.8	
+18758	Specter's Blade	3	62	57	13	2	15	inv_weapon_shortblade_18	0	40.83	ap=24	0		0	0		1		1.8	
 18759	Malicious Axe	3	62	57	17	2	1	inv_axe_18	0	52.9	ap=28;sta=30	0		0	0		1		3.1	
 18760	Necromantic Band	3	62	57	11	4	0	inv_jewelry_ring_09	0	0	hp5=17;resShadow=15	0		0	0	1	1			
 18761	Oblivion's Touch	3	62	57	26	2	19	inv_wand_12	0	62.5	int=7;sp=9	0		0	0		1		1.8	
@@ -7086,8 +7086,8 @@ ns.DATA.items = [===[
 19957	Hazza'rah's Charm of Destruction	4	65	60	12	4	0	inv_jewelry_necklace_19	0	0		0		256	0	1	1			
 19958	Hazza'rah's Charm of Healing	4	65	60	12	4	0	inv_jewelry_necklace_19	0	0		0		16	0	1	1			
 19959	Hazza'rah's Charm of Magic	4	65	60	12	4	0	inv_jewelry_necklace_19	0	0		0		128	0	1	1			
-19969	Nat Pagle's Extreme Anglin' Boots	2	40	0	8	4	1	inv_boots_09	36	0	other=5;sta=12	0		0	0		1			
-19972	Lucky Fishing Hat	2	40	0	1	4	1	inv_helmet_50	43	0	other=5;sta=15	0		0	0		1			
+19969	Nat Pagle's Extreme Anglin' Boots	2	40	0	8	4	1	inv_boots_09	36	0	sta=12	0		0	0		1			
+19972	Lucky Fishing Hat	2	40	0	1	4	1	inv_helmet_50	43	0	sta=15	0		0	0		1			
 19979	Hook of the Master Angler	3	65	0	12	4	0	trade_fishing	0	0		0		0	0	1	1			
 19982	Duskbat Drape	3	52	0	16	4	1	inv_misc_cape_20	37	0	agi=14	0		0	0		1			
 19984	Ebon Mask	3	52	0	1	4	2	inv_helmet_30	122	0	ap=36;crit=1;sta=14	0		0	0		1			
@@ -7403,11 +7403,11 @@ ns.DATA.items = [===[
 20479	Spitfire Breastplate	3	62	57	5	4	3	inv_chest_leather_02	365	0	agi=16;int=16;sp=15;spi=15	0		0	0		2			
 20480	Spitfire Gauntlets	3	62	57	10	4	3	inv_gauntlets_11	228	0	agi=12;int=12;sp=11;spi=12	0		0	0		2			
 20481	Spitfire Bracers	3	62	57	9	4	3	inv_bracer_05	160	0	agi=9;int=9;sp=8;spi=9	0		0	0		2			
-20487	Lok'delar, Stave of the Ancient Keepers DEP	4	75	60	17	2	10	inv_staff_21	0	73.28	crit=2;int=15;other=45;resNature=10;sta=26	0		4	0	1	1		3.2	
+20487	Lok'delar, Stave of the Ancient Keepers DEP	4	75	60	17	2	10	inv_staff_21	0	73.28	crit=2;int=15;resNature=10;sta=26	0		4	0	1	1		3.2	
 20488	Rhok'delar, Longbow of the Ancient Keepers DEP	4	75	60	15	2	2	inv_weapon_bow_01	0	43.97	crit=1;rap=17	0		4	0	1	1		2.9	
 20502	Ironbark Shield	3	52	0	14	4	6	inv_shield_11	1803	0	crit=1;sta=6	0		0	0		1			
 20503	Enamored Water Spirit	3	52	0	12	4	0	inv_wand_01	0	0	mp5=4;resFrost=15	0		64	0	1	1			
-20504	Lightforged Blade	3	52	47	17	2	8	inv_sword_39	0	44.85	other=5;spHoly=17;sta=12;str=12	0		0	0		1		3.3	
+20504	Lightforged Blade	3	52	47	17	2	8	inv_sword_39	0	44.85	spHoly=17;sta=12;str=12	0		0	0		1		3.3	
 20505	Chivalrous Signet	3	52	0	11	4	0	inv_jewelry_ring_43	0	0	heal=18;int=7;spDmg=6;sta=7;str=7	0		0	0	1	1			
 20512	Sanctified Orb	3	52	0	12	4	0	inv_misc_gem_pearl_04	0	0	sp=15	0		2	0	1	1			
 20517	Razorsteel Shoulders	3	52	0	3	4	4	inv_shoulder_16	410	0	hit=1;sta=10;str=10	0		0	0		1			
@@ -7489,7 +7489,7 @@ ns.DATA.items = [===[
 21118	Talisman of Arathor	3	43	38	12	4	0	inv_jewelry_talisman_05	0	0	sta=8	0		0	0		1	509:4		
 21119	Talisman of Arathor	3	33	28	12	4	0	inv_jewelry_talisman_05	0	0	sta=6	0		0	0		1	509:4		
 21120	Defiler's Talisman	3	33	28	12	4	0	inv_jewelry_talisman_05	0	0	sta=6	0		0	0		1	510:4		
-21126	Death's Sting	4	84	60	13	2	15	inv_weapon_shortblade_33	0	66.39	ap=38;other=3;sta=10	0		0	0	1	1		1.8	
+21126	Death's Sting	4	84	60	13	2	15	inv_weapon_shortblade_33	0	66.39	ap=38;sta=10	0		0	0	1	1		1.8	
 21134	Dark Edge of Insanity	4	84	60	17	2	1	inv_axe_24	0	86.57	agi=19;sta=25;str=35	0		0	0	1	1		3.5	
 21135	Assassin's Throwing Axe	3	63	58	25	2	16	inv_throwingaxe_06	0	37.33	agi=11	0		0	0		1		3	
 21178	Gloves of Earthen Power	3	62	0	10	4	2	inv_gauntlets_18	109	0	int=9;sp=27	0		0	0		1			
@@ -7503,7 +7503,7 @@ ns.DATA.items = [===[
 21186	Rockfury Bracers	4	62	0	9	4	1	inv_bracer_12	42	0	hit=1;sp=27;sta=7	0		0	0		1			
 21187	Earthweave Cloak	3	62	0	16	4	1	inv_misc_cape_07	44	0	agi=15;hit=1	0		0	0		1			
 21188	Fist of Cenarius	4	66	60	17	2	5	inv_hammer_23	0	62.57	crit=2;sp=40	0		0	0		1		3.5	
-21189	Might of Cenarius	4	62	0	11	4	0	inv_jewelry_ring_41	0	0	hit=1;other=4;sta=8	0		0	0	1	1			
+21189	Might of Cenarius	4	62	0	11	4	0	inv_jewelry_ring_41	0	0	hit=1;sta=8	0		0	0	1	1			
 21190	Wrath of Cenarius	4	66	0	11	4	0	inv_jewelry_ring_40	0	0		0		0	0	1	1			
 21196	Signet Ring of the Bronze Dragonflight	4	60	60	11	4	0	inv_jewelry_ring_40	0	0	defense=5;sta=18;str=10	0		0	0	1	1	910:3		
 21197	Signet Ring of the Bronze Dragonflight	4	65	60	11	4	0	inv_jewelry_ring_40	0	0	defense=5;sta=19;str=11	0		0	0	1	1	910:4		
@@ -7630,7 +7630,7 @@ ns.DATA.items = [===[
 21530	Onyx Embedded Leggings	4	77	60	7	4	3	inv_pants_mail_04	427	0	agi=23;int=17;resShadow=30;sta=23	0		0	0		1			
 21531	Drake Tooth Necklace	4	77	60	2	4	0	inv_jewelry_necklace_22	0	0	heal=26;int=12;resNature=20;sta=7	0		0	0		1			
 21532	Drudge Boots	4	77	60	8	4	2	inv_boots_08	156	0	agi=17;resNature=20;sta=20;str=13	0		0	0		1			
-21563	Don Rodrigo's Band	4	60	60	11	4	0	inv_jewelry_ring_34	0	0	crit=1;spellPen=5;sta=6	0		912	0	1	1			
+21563	Don Rodrigo's Band	4	60	60	11	4	0	inv_jewelry_ring_34	0	0	crit=1;spellPen=5;sta=6	0		0	0	1	1			
 21565	Rune of Perfection	3	45	40	12	4	0	inv_misc_rune_05	0	0	sta=8	0		0	0		1			
 21566	Rune of Perfection	3	25	20	12	4	0	inv_misc_rune_05	0	0	sta=4	0		0	0		1			
 21567	Rune of Duty	3	45	40	12	4	0	inv_misc_rune_02	0	0	resArcane=3;resFire=3;resFrost=3;resHoly=3;resNature=3;resShadow=3;sta=8	0		0	0		1			
@@ -7781,10 +7781,10 @@ ns.DATA.items = [===[
 22150	Beads of Ogre Might	3	63	0	2	4	0	inv_jewelry_amulet_05	0	0	ap=24;hit=1;sta=7	0		0	0		1			
 22191	Obsidian Mail Tunic	4	72	60	5	4	3	inv_chest_chain_17	458	0	ap=76;crit=1	0		0	0		2			
 22194	Black Grasp of the Destroyer	4	70	60	10	4	3	inv_gauntlets_31	279	0	ap=28;crit=1	0		0	0		2			
-22195	Light Obsidian Belt	3	68	60	6	4	3	inv_belt_16	224	0	ap=32;crit=1;other=5	0		0	0		2			
+22195	Light Obsidian Belt	3	68	60	6	4	3	inv_belt_16	224	0	ap=32;crit=1	0		0	0		2			
 22196	Thick Obsidian Breastplate	4	72	60	5	4	4	inv_chest_chain_17	814	0	sta=16;str=38	0		0	0		2			
-22197	Heavy Obsidian Belt	3	68	60	6	4	4	inv_belt_16	397	0	other=5;str=25	0		0	0		2			
-22198	Jagged Obsidian Shield	4	70	60	14	4	6	inv_shield_22	2645	0	block=2;other=5	0		0	0		2			
+22197	Heavy Obsidian Belt	3	68	60	6	4	4	inv_belt_16	397	0	str=25	0		0	0		2			
+22198	Jagged Obsidian Shield	4	70	60	14	4	6	inv_shield_22	2645	0	block=2	0		0	0		2			
 22204	Wristguards of Renown	3	60	55	9	4	2	inv_bracer_10	74	0	agi=10;sta=10;str=9	0		0	0		1			
 22205	Black Steel Bindings	3	57	52	9	4	4	inv_bracer_14	261	0	agi=7;sta=10;str=10	0		0	0		1			
 22206	Bouquet of Red Roses	2	1	0	23	4	0	inv_rosebouquet01	0	0		0		0	0	1	1			
@@ -7832,13 +7832,13 @@ ns.DATA.items = [===[
 22306	Ironweave Belt	3	61	56	6	4	1	inv_belt_03	139	0	int=11;spellPen=3;sta=17	0		400	0		1			
 22311	Ironweave Boots	3	61	56	8	4	1	inv_boots_cloth_05	150	0	hit=1;int=11;sta=17	0		400	0		1			
 22313	Ironweave Bracers	3	61	56	9	4	1	inv_bracer_13	108	0	hit=0.5;int=8;sta=14	0		400	0		1			
-22314	Huntsman's Harpoon	3	61	56	17	2	6	inv_spear_06	0	52.22	agi=30;other=36	0		0	0		1		3.6	
+22314	Huntsman's Harpoon	3	61	56	17	2	6	inv_spear_06	0	52.22	agi=30	0		0	0		1		3.6	
 22315	Hammer of Revitalization	3	61	56	21	2	4	inv_hammer_02	0	26.67	heal=131;mp5=5;spDmg=43;sta=5	0		0	0		1		2.7	
 22317	Lefty's Brass Knuckle	3	61	56	13	2	13	inv_gauntlets_11	0	40	agi=12;str=8	0		0	0		1		1.5	
 22318	Malgen's Long Bow	3	61	56	15	2	2	inv_weapon_bow_12	0	31.21	ap=18;sta=4	0		0	0		1		2.9	
 22319	Tome of Divine Right	3	61	56	23	4	0	inv_misc_book_07	0	0	heal=26;int=6;mp5=4;spDmg=9;sta=6	0		0	0		1			
 22321	Heart of Wyrmthalak	3	61	56	12	4	0	inv_misc_gem_bloodstone_01	0	0	resFire=13	0		0	0	1	1			
-22322	The Jaw Breaker	3	61	56	13	2	4	inv_mace_15	0	40.31	ap=6;crit=1;other=6	0		0	0		1		1.6	
+22322	The Jaw Breaker	3	61	56	13	2	4	inv_mace_15	0	40.31	ap=6;crit=1	0		0	0		1		1.6	
 22325	Belt of the Trickster	3	61	56	6	4	2	inv_belt_26	97	0	agi=22;sta=9	0		0	0		1			
 22326	Amalgam's Band	3	63	58	11	4	0	inv_jewelry_ring_19	0	0	crit=1;int=6;mp5=3;sta=5	0		0	0	1	1			
 22327	Amulet of the Redeemed	3	63	58	2	4	0	inv_jewelry_necklace_08	0	0	heal=15;int=10;spDmg=5;spi=8;sta=9	0		0	0		1			
@@ -7850,7 +7850,7 @@ ns.DATA.items = [===[
 22333	Hammer of Divine Might	3	62	57	17	2	5	inv_hammer_04	0	39.29	heal=135;int=26;spDmg=45;sta=21	0		0	0		1		2.1	
 22334	Band of Mending	3	62	57	11	4	0	inv_jewelry_ring_05	0	0	heal=31;int=7;spDmg=10;spi=6;sta=7	0		0	0	1	1			
 22335	Lord Valthalak's Staff of Command	3	63	58	17	2	10	inv_staff_07	0	40	hit=1;int=21;sp=72;sta=21	0		0	0		1		2.1	
-22336	Draconian Aegis of the Legion	3	63	58	14	4	6	inv_shield_02	2153	0	other=9;sp=18;sta=7	0		0	0		1			
+22336	Draconian Aegis of the Legion	3	63	58	14	4	6	inv_shield_02	2153	0	sp=18;sta=7	0		0	0		1			
 22337	Shroud of Domination	3	63	58	16	4	1	inv_misc_cape_19	45	0	sta=8;str=17	0		0	0		1			
 22339	Rune Band of Wizardry	3	63	58	11	4	0	inv_jewelry_ring_35	0	0	hit=1;resArcane=7;sp=13;sta=7	0		0	0	1	1			
 22340	Pendant of Celerity	3	63	58	2	4	0	inv_jewelry_necklace_04	0	0	agi=10;hit=1;resFrost=10	0		0	0		1			
@@ -8060,10 +8060,10 @@ ns.DATA.items = [===[
 23065	Ring of the Earthshatterer	4	92	60	11	4	0	inv_jewelry_ring_51naxxramas	0	0	heal=37;int=16;mp5=6;sta=16	0		64	0	1	1			
 23066	Ring of Redemption	4	92	60	11	4	0	inv_jewelry_ring_51naxxramas	0	0	heal=37;int=16;mp5=6;sta=16	0		2	0	1	1			
 23067	Ring of the Cryptstalker	4	92	60	11	4	0	inv_jewelry_ring_51naxxramas	0	0	agi=30;mp5=6	0		4	0	1	1			
-23078	Gauntlets of Undead Slaying	3	63	0	10	4	4	inv_gauntlets_29	410	0	ap=30;other=30;sta=15	0		0	0		1			
-23081	Handwraps of Undead Slaying	3	63	0	10	4	2	inv_gauntlets_06	110	0	ap=30;other=30;sta=15	0		0	0		1			
-23082	Handguards of Undead Slaying	3	63	0	10	4	3	inv_gauntlets_11	231	0	ap=30;other=30;sta=15	0		0	0		1			
-23084	Gloves of Undead Cleansing	3	63	0	10	4	1	inv_gauntlets_16	56	0	int=10;other=18;sp=18;sta=10	0		0	0		1			
+23078	Gauntlets of Undead Slaying	3	63	0	10	4	4	inv_gauntlets_29	410	0	ap=30;sta=15	0		0	0		1			
+23081	Handwraps of Undead Slaying	3	63	0	10	4	2	inv_gauntlets_06	110	0	ap=30;sta=15	0		0	0		1			
+23082	Handguards of Undead Slaying	3	63	0	10	4	3	inv_gauntlets_11	231	0	ap=30;sta=15	0		0	0		1			
+23084	Gloves of Undead Cleansing	3	63	0	10	4	1	inv_gauntlets_16	56	0	int=10;sp=18;sta=10	0		0	0		1			
 23125	Chains of the Lich	3	60	55	2	4	0	inv_belt_18	0	0	sp=22	0		0	0		1			
 23169	Scorn's Icy Choker	3	35	30	2	4	0	inv_jewelry_necklace_03	0	0	int=6;sp=7;sta=5	0		0	0		1			
 23197	Idol of the Moon	3	65	60	28	4	8	inv_relics_idolofrejuvenation	0	0		0		0	0	1	2			
@@ -8072,8 +8072,8 @@ ns.DATA.items = [===[
 23200	Totem of Sustaining	3	65	60	28	4	9	inv_relics_totemoflife	0	0		0		0	0		1			
 23201	Libram of Divinity	3	65	60	28	4	7	inv_relics_libramofhope	0	0		0		0	0		1			
 23203	Libram of Fervor	3	65	60	28	4	7	inv_relics_libramoftruth	0	0		0		0	0	1	2			
-23206	Mark of the Champion	4	90	0	12	4	0	inv_misc_token_argentdawn2	0	0	other=300	0		0	0	1	1			
-23207	Mark of the Champion	4	90	0	12	4	0	inv_misc_token_argentdawn3	0	0	other=170	0		0	0	1	1			
+23206	Mark of the Champion	4	90	0	12	4	0	inv_misc_token_argentdawn2	0	0		0		0	0	1	1			
+23207	Mark of the Champion	4	90	0	12	4	0	inv_misc_token_argentdawn3	0	0		0		0	0	1	1			
 23237	Ring of the Eternal Flame	4	83	60	11	4	0	inv_jewelry_ring_48naxxramas	0	0	crit=1;int=10;spFire=34	0		0	0	1	1			
 23323	Crown of the Fire Festival	1	1	0	1	4	1	inv_helmet_08	2	0		0		0	0		1			
 23324	Mantle of the Fire Festival	1	1	0	3	4	1	inv_shoulder_23	2	0		0		0	0		1			
@@ -8102,7 +8102,7 @@ ns.DATA.items = [===[
 206390	Ichthyan Icon	2	5	3	28	4	9	inv_relics_totemoflife	0	0		0		64	0	1	1			
 206391	Syzygic Icon	2	5	3	28	4	9	inv_relics_totemoflife	0	0		0		64	0	1	1			
 206954	Idol of Ursine Rage	2	10	1	28	4	8	spell_nature_natureresistancetotem	0	0		0		1024	0	1	1			
-208222	Old Guard Retaliator	3	57	0	17	2	1	inv_axe_22	0	49.05	other=2;sta=6	0		1	0	1	1		3.7	
+208222	Old Guard Retaliator	3	57	0	17	2	1	inv_axe_22	0	49.05	sta=6	0		1	0	1	1		3.7	
 208414	Lunar Idol	2	5	1	28	4	8	inv_qirajidol_night	0	0		0		1024	0	1	1			
 208424	Sun Shades	2	100	0	1	4	1	inv_helmet_47	101	0		0		0	0	1	1			
 208689	Ferocious Idol	2	20	1	28	4	8	inv_gauntlets_08	0	0		0		1024	0	1	1			
@@ -8144,10 +8144,11 @@ ns.DATA.items = [===[
 217270	Turtle Scale Gloves	2	41	36	10	4	3	inv_gauntlets_05	146	0	int=6;sp=7;sta=7	0		0	0		2			
 217273	Golden Scale Gauntlets	2	41	36	10	4	3	inv_gauntlets_29	146	0	sp=5;str=11	0		0	0		2			
 217287	Greater Mystic Wand	2	35	30	26	2	19	inv_wand_07	0	29	sp=5	0		0	0		2		2	
-217314	Moonsight Rifle	2	27	23	26	2	3	inv_weapon_rifle_06	0	10.88	other=9	0		0	0		1		1.7	
+217314	Moonsight Rifle	2	27	23	26	2	3	inv_weapon_rifle_06	0	10.88		0		0	0		1		1.7	
 217315	Precision Bow	2	27	23	15	2	2	inv_weapon_bow_04	0	10.96	hit=0.3	0		0	0		1		2.6	
 217497	Narpas Sword	3	42	34	21	2	7	inv_weapon_shortblade_79	0	19	hit=1;sp=48	0		128	0		1		2	
 217727	Ward of the Dead	1	1	0	12	4	0	spell_totem_wardofdraining	0	0		0		0	0	1	1			
+219326	Seed of Renewal	3	50	0	12	4	0	ability_druid_giftoftheearthmother	0	0		0		0	0		1			
 219343	Filcher's Cowl	3	50	0	16	4	1	inv_misc_cape_02	36	0	agi=11;spi=7	0		0	0		1			
 219345	Infernal Lasso	3	50	50	12	4	0	spell_nature_slow	0	0	sp=8	0		0	0		1			
 220606	Idol of the Dream	3	60	55	28	4	8	inv_relics_idolofferocity	0	0		0		0	0		1			
@@ -8201,7 +8202,7 @@ ns.DATA.items = [===[
 226827	Darkmantle Pants	3	66	0	7	4	2	inv_pants_02	160	0	agi=26;hit=0.5;spi=15;sta=14	0		8	0		1			
 226828	Darkmantle Grips	4	55	0	10	4	2	inv_gauntlets_24	108	0	agi=22;spi=8;sta=9;str=9	0		8	0		1			
 226829	Darkmantle Cap	4	60	0	1	4	2	inv_helmet_41	150	0	agi=25;crit=1;spi=10;sta=21	0		8	0		1			
-226830	Darkmantle Bracers	3	65	0	9	4	2	inv_bracer_07	79	0	agi=15;other=1;spi=4;sta=10	0		8	0		1			
+226830	Darkmantle Bracers	3	65	0	9	4	2	inv_bracer_07	79	0	agi=15;spi=4;sta=10	0		8	0		1			
 226831	Darkmantle Footpads	4	60	0	8	4	2	inv_boots_08	127	0	agi=24;hit=0.7;sta=15	0		8	0		1			
 226832	Darkmantle Belt	3	65	0	6	4	2	inv_belt_03	102	0	agi=17;spi=7;sta=13;str=10	0		8	0		1			
 226845	Darkmantle Wrists	3	65	0	9	4	2	inv_bracer_07	79	0	agi=15;sta=7;str=7	0		8	0		1			
@@ -8308,7 +8309,7 @@ ns.DATA.items = [===[
 226966	Virtuous Gloves	4	55	0	10	4	1	inv_gauntlets_14	54	0	int=15;sp=11;spi=12;sta=14	0		16	0		1			
 226967	Virtuous Boots	4	60	0	8	4	1	inv_boots_05	64	0	int=13;mp5=7;sp=12;spi=12;sta=12	0		16	0		1			
 226968	Virtuous Chest	4	60	0	20	4	1	inv_chest_cloth_11	93	0	int=22;mp5=6;sp=14;spi=12;sta=21	0		16	0		1			
-226969	Soulforge Spaulders	3	65	0	3	4	4	inv_shoulder_10	507	0	int=11;other=10;sp=8;sta=11;str=10	0		2	0		1			
+226969	Soulforge Spaulders	3	65	0	3	4	4	inv_shoulder_10	507	0	expertise=1;int=11;sp=8;sta=11;str=10	0		2	0		1			
 226970	Soulforge Bracers	3	65	0	9	4	4	inv_bracer_14	296	0	int=9;sp=9;sta=10;str=9	0		2	0		1			
 226971	Soulforge Belt	3	65	0	6	4	4	inv_belt_11	380	0	hit=1;int=11;sp=8;sta=11;str=10	0		2	0		1			
 226972	Soulforge Legplates	3	66	0	7	4	4	inv_pants_04	601	0	int=19;sp=11;sta=17;str=17	0		2	0		1			
@@ -8331,7 +8332,7 @@ ns.DATA.items = [===[
 226989	Soulforge Faceguard	4	60	0	1	4	4	inv_helmet_08	556	0	defense=4;int=18;sp=13;sta=33	0		2	0		1			
 226990	Soulforge Handguards	4	55	0	10	4	4	inv_gauntlets_19	393	0	defense=5;int=11;parry=0.8;sp=12;sta=15	0		2	0		1			
 226991	Soulforge Sabatons	4	60	0	8	4	4	inv_boots_plate_03	470	0	defense=3;int=12;sp=8;sta=26	0		2	0		1			
-226992	Soulforge Chestguards	4	60	0	5	4	4	inv_chest_plate03	684	0	defense=5;int=18;other=12;sp=14;sta=29	0		2	0		1			
+226992	Soulforge Chestguards	4	60	0	5	4	4	inv_chest_plate03	684	0	defense=5;expertise=1.2;int=18;sp=14;sta=29	0		2	0		1			
 226993	Soulforge Wrists	3	65	0	9	4	4	inv_bracer_14	296	0	int=9;sp=8;sta=10;str=9	0		2	0		1			
 226994	Soulforge Waist	3	65	0	6	4	4	inv_belt_11	380	0	int=11;mp5=4;sp=12;sta=11;str=10	0		2	0		1			
 226995	Soulforge Shoulders	3	65	0	3	4	4	inv_shoulder_10	507	0	int=11;mp5=4;sp=12;sta=11;str=10	0		2	0		1			
@@ -8358,7 +8359,7 @@ ns.DATA.items = [===[
 227016	Tunic of The Five Thunders	4	60	0	5	4	3	inv_chest_chain_11	387	0	crit=1;heal=37;int=16;spDmg=12;spi=15;sta=16	0		64	0		1			
 227017	Bands of The Five Thunders	3	65	0	9	4	3	inv_bracer_02	167	0	int=9;sp=9;sta=10;str=9	0		64	0		1			
 227018	Girdle of The Five Thunders	3	65	0	6	4	3	inv_belt_16	214	0	hit=1;int=11;sp=8;sta=11;str=10	0		64	0		1			
-227019	Spaulders of The Five Thunders	3	65	0	3	4	3	inv_shoulder_29	286	0	int=11;other=10;sp=8;sta=11;str=10	0		64	0		1			
+227019	Spaulders of The Five Thunders	3	65	0	3	4	3	inv_shoulder_29	286	0	expertise=1;int=11;sp=8;sta=11;str=10	0		64	0		1			
 227020	Legplates of The Five Thunders	3	66	0	7	4	3	inv_pants_03	339	0	int=19;sp=11;sta=17;str=17	0		64	0		1			
 227021	Face of The Five Thunders	4	60	0	1	4	3	inv_helmet_04	314	0	crit=1;int=17;mp5=2;sp=14;sta=17;str=16	0		64	0		1			
 227022	Fists of The Five Thunders	4	55	0	10	4	3	inv_gauntlets_11	223	0	crit=1;int=10;sp=9;sta=10;str=9	0		64	0		1			
@@ -8383,14 +8384,14 @@ ns.DATA.items = [===[
 240020	Inquisition Legguards	4	98	60	7	4	4	inv_pants_plate_27	954	0	crit=3;haste=1;heal=66;int=24;sp=33;sta=17	0		2	0		1			
 240021	Inquisition Spaulders	4	98	60	3	4	4	inv_shoulder_62	818	0	crit=2;haste=2;heal=42;int=14;sp=22;sta=13	0		2	0		1			
 240022	Inquisition Boots	4	98	60	8	4	4	inv_boots_plate_06	749	0	crit=1;haste=2;heal=45;int=15;sp=23;sta=13	0		2	0		1			
-240023	Inquisition Vambraces	4	98	60	9	4	4	inv_bracer_15	477	0	agi=10;hit=1;other=10;sta=13;str=29	0		2	0		1			
-240024	Inquisition Belt	4	98	60	6	4	4	inv_belt_27	613	0	crit=2;other=10;sta=18;str=36	0		2	0		1			
-240025	Inquisition Shoulderplates	4	98	60	3	4	4	inv_shoulder_62	818	0	crit=1;hit=1;other=10;sta=15;str=36	0		2	0		1			
+240023	Inquisition Vambraces	4	98	60	9	4	4	inv_bracer_15	477	0	agi=10;expertise=1;hit=1;sta=13;str=29	0		2	0		1			
+240024	Inquisition Belt	4	98	60	6	4	4	inv_belt_27	613	0	crit=2;expertise=1;sta=18;str=36	0		2	0		1			
+240025	Inquisition Shoulderplates	4	98	60	3	4	4	inv_shoulder_62	818	0	crit=1;expertise=1;hit=1;sta=15;str=36	0		2	0		1			
 240026	Inquisition Leggings	4	98	60	7	4	4	inv_pants_plate_27	954	0	crit=2;haste=2;hit=1;sta=23;str=50	0		2	0		1			
-240027	Inquisition Helmet	4	98	60	1	4	4	inv_helmet_98	886	0	crit=2;haste=2;other=10;sta=19;str=51	0		2	0		1			
-240028	Inquisition Gloves	4	98	60	10	4	4	inv_gauntlets_62	681	0	crit=1;haste=2;other=10;sta=13;str=38	0		2	0		1			
+240027	Inquisition Helmet	4	98	60	1	4	4	inv_helmet_98	886	0	crit=2;expertise=1;haste=2;sta=19;str=51	0		2	0		1			
+240028	Inquisition Gloves	4	98	60	10	4	4	inv_gauntlets_62	681	0	crit=1;expertise=1;haste=2;sta=13;str=38	0		2	0		1			
 240029	Inquisition Greaves	4	98	60	8	4	4	inv_boots_plate_06	749	0	crit=1;haste=2;hit=1;sta=14;str=37	0		2	0		1			
-240030	Inquisition Breastplate	4	98	60	5	4	4	inv_chest_plate_23	1090	0	crit=2;haste=2;other=10;sta=20;str=51	0		2	0		1			
+240030	Inquisition Breastplate	4	98	60	5	4	4	inv_chest_plate_23	1090	0	crit=2;expertise=1;haste=2;sta=20;str=51	0		2	0		1			
 240039	Inquisition Tunic	4	98	60	5	4	4	inv_chest_plate_23	1090	0	crit=2;haste=2;heal=73;int=20;sp=37;sta=19	0		2	0		1			
 240040	Inquisition Headpiece	4	98	60	1	4	4	inv_helmet_98	886	0	crit=2;haste=2;heal=71;int=19;sp=35;sta=19	0		2	0		1			
 240041	Inquisition Handguards	4	98	60	10	4	4	inv_gauntlets_62	681	0	haste=3;heal=46;int=15;sp=24;sta=14	0		2	0		1			
@@ -8431,7 +8432,7 @@ ns.DATA.items = [===[
 249455	Truesilver Conduit	3	50	45	23	4	0	inv_rod_enchantedadamantite	0	0	int=8;sp=10;sta=8	0		0	0		1			
 249456	Twisting Essence Jar	3	50	45	23	4	0	inv_10_misc_dragonorb_color1	0	0	heal=19;spDmg=6;spi=8;sta=8	0		0	0		1			
 249469	Frozen Heart of the Mountain	3	55	50	12	4	0	inv_misc_gem_sapphire_01	0	0	hit=0.9;resFire=7;resFrost=7;resNature=7;resShadow=7	0		0	0	1	1			
-249470	Molten Heart of the Mountain	3	55	50	12	4	0	inv_misc_gem_ruby_01	0	0	other=2;resFire=7;resFrost=7;resNature=7;resShadow=7	0		0	0	1	1			
+249470	Molten Heart of the Mountain	3	55	50	12	4	0	inv_misc_gem_ruby_01	0	0	resFire=7;resFrost=7;resNature=7;resShadow=7	0		0	0	1	1			
 249473	Dormant Heart of the Mountain	3	55	50	12	4	0	inv_misc_gem_diamond_01	0	0	resFire=7;resFrost=7;resNature=7;resShadow=7	0		0	0	1	1			
 250101	Summit Guardian Polearm	0	1	1	17	2	6	inv_polearm_2h_emeralddreamoutdoor_d_01	0	2		0		0	0		0		0.5	
 250217	Purveyor of Light	0	1	1	13	2	0	inv_spear_08	0	0.75		0		0	0		0		2	
@@ -9042,7 +9043,7 @@ ns.DATA.items = [===[
 269501	Elven Chain Wristguards	2	60	55	9	4	1	inv_bracer_03	184	0	sp=5;sta=10	0		0	0		2			
 269502	Dwarven Plate	2	58	53	5	4	4	inv_chest_plate04	612	0	agi=6;sta=13;str=7	0		0	0		2			
 269503	Poacher Boots	2	60	56	8	4	2	inv_boots_05	106	0	agi=15;sta=7;str=3	0		0	0		2			
-269716	Keen Skinning Knife	2	18	0	21	2	15	inv_weapon_shortblade_05	0	6	int=2;other=3;sp=10	0		0	0		1		1.5	
+269716	Keen Skinning Knife	2	18	0	21	2	15	inv_weapon_shortblade_05	0	6	int=2;sp=10	0		0	0		1		1.5	
 269717	Wildgore Greatsword	2	18	0	17	2	8	inv_sword_40	0	11.77	str=5	0		0	0		1		3.1	
 269741	Scented Runewood Brooch	2	58	0	12	4	0	trade_archaeology_carved wildhammer gryphon figurine	0	0		0		0	0		1			
 269742	Walton's Second-Favorite Gun	2	18	0	26	2	3	inv_weapon_rifle_05	0	7.05	agi=2	0		0	0		1		2.2	
@@ -9344,7 +9345,7 @@ ns.DATA.items = [===[
 272185	Amulet of Forgiveness	2	43	1	2	4	0	inv_jewelry_necklace_06	0	0	heal=13;spDmg=4;spi=7	0		0	0		1			
 272186	Overgrown Cuffs	3	43	1	9	4	2	inv_bracer_02	56	0	agi=7;ap=14;sta=7	0		0	0		1			
 272187	Thornplated Cord	3	43	1	6	4	4	inv_belt_23	236	0	int=9;spi=9;sta=9	0		0	0		1			
-272393	Magician's Cord	4	60	60	6	4	1	inv_belt_43a	52	0	int=24;sp=19;sta=12	0		128	0		1			
+272393	Magician's Cord	4	60	60	6	4	1	inv_belt_43a	52	0	int=24;sp=19;sta=12	0		400	0		1			
 272394	Penitent's Cinch	4	60	60	6	4	1	inv_belt_37b	52	0	heal=23;spDmg=8;spi=24;sta=14	0		16	0		1			
 272395	Assassin's Waistguard	4	60	60	6	4	2	inv_belt_26	104	0	agi=21;hit=2;sta=11	0		8	0		1			
 272396	Shifter's Belt	4	60	60	6	4	2	inv_belt_16	104	0	agi=24;sta=11;str=14	0		1024	0		1			
@@ -9375,7 +9376,7 @@ ns.DATA.items = [===[
 272434	Sentinel's Libram	3	65	60	28	4	7	inv_misc_book_12	0	0		0		0	0		1			
 272435	Libram of Law	3	65	60	28	4	7	inv_misc_book_04	0	0		0		0	0		1			
 272436	Libram of Economy	3	65	60	28	4	7	inv_misc_book_11	0	0		0		0	0		1			
-272437	Adaptive Combat Assistant	3	65	60	12	4	0	inv_engineering_90_lightningbox	0	0	other=11	0		0	0		1			
+272437	Adaptive Combat Assistant	3	65	60	12	4	0	inv_engineering_90_lightningbox	0	0	expertise=1.1	0		0	0		1			
 272438	Weakness Analyzer	3	65	60	12	4	0	inv_misc_blizzcon09_graphicscard	0	0	sp=18	0		0	0		1			
 272439	Serenity Field	3	65	60	12	4	0	inv_misc_enggizmos_36	0	0	heal=21;spDmg=7	0		0	0		1			
 272440	Defender's Grip Stabilizer	3	65	60	12	4	0	ui_profession_engineering	0	0	defense=13	0		0	0		1			
@@ -9712,7 +9713,7 @@ ns.DATA.items = [===[
 272957	Theramore Shoulderguards	4	65	60	3	4	3	inv_shoulder_14	312	0	int=27;sp=16;sta=12	0		0	0		1	2799:7		
 272958	Darkspear Shoulderguards	4	65	60	3	4	3	inv_shoulder_14	312	0	int=27;sp=16;sta=12	0		0	0		1	2798:7		
 272996	Trogg Scepter	3	18	13	21	2	4	inv_misc_bone_10	0	8.12	heal=33;spDmg=11;spi=4	0		0	0		1		2.4	
-272998	Bone Knuckles	3	18	13	21	2	13	ability_whirlwind	0	12.25	ap=6;other=6	0		0	0		1		2	
+272998	Bone Knuckles	3	18	13	21	2	13	ability_whirlwind	0	12.25	ap=6	0		0	0		1		2	
 272999	Barbaric Crossbow	3	18	13	26	2	18	inv_weapon_crossbow_02	0	9.5		0		0	0		1		2	
 273003	Searing Dagger	3	18	13	21	2	15	inv_weapon_shortblade_03	0	8.12	spi=4	0		0	0		1		1.6	
 273005	Satyrskin Cloak	3	18	13	16	4	1	inv_misc_cape_18	17	0	resFire=3;sta=3	0		0	0		1			
@@ -9728,7 +9729,7 @@ ns.DATA.items = [===[
 273030	Ring of Power Regulation	3	33	28	11	4	0	inv_jewelry_ring_28	0	0	mp5=3;sp=6	0		0	0	1	1			
 273031	Runemender's Seal	3	32	27	11	4	0	inv_jewelry_ring_28	0	0	heal=9;int=6;spDmg=3;spi=6	0		0	0	1	1			
 273032	Bonebinder's Signet	3	31	25	11	4	0	inv_jewelry_ring_28	40	0	spi=6;str=5	0		0	0	1	1			
-273033	Gravespike Repeater	3	31	26	26	2	18	inv_weapon_crossbow_06	0	15.43	ap=8;other=9	0		0	0		1		2.3	
+273033	Gravespike Repeater	3	31	26	26	2	18	inv_weapon_crossbow_06	0	15.43	ap=8	0		0	0		1		2.3	
 273034	Ephemeral Grips	3	32	27	10	4	1	inv_gauntlets_24	31	0	int=7;spArcane=9;spShadow=9;sta=7	0		0	0		1			
 273035	Mana-Warped Chain Shirt	3	32	27	5	4	3	inv_chest_chain_04	225	0	mp5=3;sta=8;str=12	0		0	0		1			
 273036	Graveweave Bindings	3	31	26	9	4	1	inv_bracer_10	21	0	mp5=2;sp=5;str=6	0		0	0		1			
@@ -9748,7 +9749,7 @@ ns.DATA.items = [===[
 273051	Violet Sorcerer's Mantle	3	35	30	3	4	1	inv_shoulder_02	38	0	int=9;spellPen=4	0		0	0		1			
 273052	Ponderous Orb	3	35	30	23	4	0	inv_misc_orb_04	0	0	heal=11;int=2;spDmg=4;spi=8	0		0	0		1			
 273053	Tendonscraper Dagger	3	33	28	21	2	15	inv_misc_bone_06	0	14.38	hp5=8;sp=36;sta=5	0		0	0		1		1.6	
-273054	Cartilage Shapers	3	33	28	10	4	2	inv_gauntlets_18	68	0	agi=9;other=4;spi=8	0		0	0		1			
+273054	Cartilage Shapers	3	33	28	10	4	2	inv_gauntlets_18	68	0	agi=9;spi=8	0		0	0		1			
 273055	Bonepile Gaze	3	33	28	14	4	6	inv_shield_02	718	0	blockValue=8;sta=5;str=5	0		0	0		1			
 273084	Cloak of Hermitic Bliss	3	22	17	16	4	1	inv_misc_cape_17	20	0		0		0	0		1			
 273088	Snake Eye Kaleidoscope	3	22	17	2	4	0	inv_misc_eye_01	0	0	agi=1;int=1;resArcane=1;resFire=1;resFrost=1;resNature=1;resShadow=1;spi=1;sta=1;str=1	0		0	0		1			
@@ -9874,7 +9875,7 @@ ns.DATA.items = [===[
 273448	Premier Mooncloth Robes	3	60	55	20	4	1	inv_chest_cloth_11	85	0	heal=26;int=10;spDmg=9;spi=6;sta=25	0		16	0		1			
 273449	Premier Mooncloth Cord	3	60	55	6	4	1	inv_belt_22	48	0	heal=18;int=8;spDmg=6;spi=8;sta=19	0		16	0		1			
 273450	Premier Silken Cuffs	3	60	55	9	4	1	inv_bracer_09	37	0	heal=11;int=9;spDmg=4;sta=14	0		16	0		1			
-273456	Cell Keeper's Claws	3	22	17	21	2	13	inv_misc_monsterclaw_04	0	14.6	agi=2;ap=6;other=6	0		0	0		1		2.5	
+273456	Cell Keeper's Claws	3	22	17	21	2	13	inv_misc_monsterclaw_04	0	14.6	agi=2;ap=6	0		0	0		1		2.5	
 273457	Sorcerer Collar	3	22	17	2	4	0	inv_jewelry_necklace_07	0	0	int=2;spi=2	0		0	0		1			
 273637	Blade of Silverlaine	3	26	21	21	2	7	inv_sword_05	0	10.87	resShadow=6;sp=28	0		0	0		1		2.3	
 273643	Worgenbane Talisman	3	26	21	12	4	0	inv_jewelry_talisman_06	0	0	mp5=2	0		0	0	1	1			
@@ -9888,7 +9889,7 @@ ns.DATA.items = [===[
 273806	Dark Horde Band	3	26	21	11	4	0	inv_jewelry_ring_15	0	0	sp=6;sta=6	0		0	0	1	1			
 273807	Demolition Girdle	3	29	24	6	4	2	inv_belt_24	57	0	spDmg=9;str=8	0		0	0		1			
 273808	Bridgebreaker Bindings	3	29	24	9	4	1	inv_bracer_07	20	0	heal=9;resFire=7;spDmg=3	0		0	0		1			
-273809	Hamhock's Cleaver	3	30	25	21	2	0	inv_axe_01	0	18.86	ap=8;other=9;str=4	0		0	0		1		2.2	
+273809	Hamhock's Cleaver	3	30	25	21	2	0	inv_axe_01	0	18.86	ap=8;str=4	0		0	0		1		2.2	
 273810	Ogre Grips	3	30	25	10	4	3	inv_gauntlets_05	136	0	sta=10;str=4	0		0	0		1			
 273811	Repurposed Rack	3	30	25	14	4	6	inv_shield_11	661	0	sp=7;str=6	0		0	0		1			
 273816	Apprentice's Blouse	1	10	0	5	4	1	inv_chest_armor_skybornec60_a_01	18	0		0		0	0		1			
@@ -9926,7 +9927,7 @@ ns.DATA.items = [===[
 273894	Grovekeeper Pauldrons	4	60	60	3	4	2	inv_shoulder_leather_raiddruidhyjalc60_d_01	138	0	heal=24;int=12;mp5=4;resNature=7;spDmg=8;spi=11;sta=14	0		1024	0		2			
 273895	Grovekeeper Boots	4	60	60	8	4	2	inv_boot_leather_raiddruidhyjalc60_d_01	127	0	heal=24;int=21;resNature=7;spDmg=8;sta=14	0		1024	0		2			
 273896	Grovekeeper Leggings	4	60	60	7	4	2	inv_pant_leather_raiddruidhyjalc60_d_01	162	0	agi=15;defense=7;resNature=9;sta=22;str=19	0		1024	0		2			
-273897	Grovekeeper Gauntlets	4	60	60	10	4	2	inv_glove_leather_raiddruidhyjalc60_d_01	115	0	defense=7;other=9;resNature=7;sta=18;str=15	0		1024	0		2			
+273897	Grovekeeper Gauntlets	4	60	60	10	4	2	inv_glove_leather_raiddruidhyjalc60_d_01	115	0	defense=7;expertise=0.9;resNature=7;sta=18;str=15	0		1024	0		2			
 273898	Grovekeeper Spaulders	4	60	60	3	4	2	inv_shoulder_leather_raiddruidhyjalc60_d_01	138	0	agi=8;defense=7;resNature=7;sta=22;str=13	0		1024	0		2			
 273899	Grovekeeper Treads	4	60	60	8	4	2	inv_boot_leather_raiddruidhyjalc60_d_01	127	0	defense=7;hit=0.7;resNature=7;sta=18;str=15	0		1024	0		2			
 273900	Wildstalker's Legguards	4	60	60	7	4	3	inv_pant_mail_raidhunterhyjalc60_d_01	338	0	agi=20;crit=1;int=18;resNature=9;sta=18	0		4	0		2			
@@ -9948,7 +9949,7 @@ ns.DATA.items = [===[
 273916	Justice Legguards	4	60	60	7	4	4	inv_pant_plate_raidpaladinhyjalc60_d_01	598	0	defense=7;hit=1.2;int=21;resNature=9;sp=11;sta=23	0		2	0		2			
 273917	Justice Handguards	4	60	60	10	4	4	inv_glove_plate_raidpaladinhyjalc60_d_01	427	0	defense=5;int=13;resNature=7;sp=18;sta=18	0		2	0		2			
 273918	Justice Pauldrons	4	60	60	3	4	4	inv_shoulder_plate_raidpaladinhyjalc60_d_01	513	0	blockValue=11;defense=5;int=13;resNature=7;sp=11;sta=19	0		2	0		2			
-273919	Justice Sabatons	4	60	60	8	4	4	inv_boot_plate_raidpaladinhyjalc60_d_01	470	0	defense=5;int=13;other=7;resNature=7;sp=11;sta=19	0		2	0		2			
+273919	Justice Sabatons	4	60	60	8	4	4	inv_boot_plate_raidpaladinhyjalc60_d_01	470	0	defense=5;expertise=0.7;int=13;resNature=7;sp=11;sta=19	0		2	0		2			
 273920	Pants of Conviction	4	60	60	7	4	1	inv_pant_cloth_raidpriesthyjalc60_d_01	81	0	crit=1;int=18;resNature=9;sp=15;spi=10;sta=20	0		16	0		2			
 273921	Gloves of Conviction	4	60	60	10	4	1	inv_glove_cloth_raidpriesthyjalc60_d_01	58	0	int=11;resNature=7;sp=11;spellPen=5;sta=15	0		16	0		2			
 273922	Mantle of Conviction	4	60	60	3	4	1	inv_shoulder_r_cloth_raidpriesthyjalc60_d_01	70	0	hit=0.9;int=17;resNature=7;sp=13;sta=14	0		16	0		2			
@@ -9974,20 +9975,20 @@ ns.DATA.items = [===[
 273942	Demonheart Spaulders	4	60	60	3	4	1	inv_shoulder_cloth_raidwarlockhyjalc60_d_01	70	0	crit=1;hit=0.9;int=11;resNature=7;sp=13;sta=13	0		256	0		2			
 273943	Demonheart Boots	4	60	60	8	4	1	inv_boot_cloth_raidwarlockhyjalc60_d_01	64	0	int=15;resNature=7;sp=17;sta=19	0		256	0		2			
 273944	Legplates of Glory	4	60	60	7	4	4	inv_pant_plate_raidwarriorhyjalc60_d_01	598	0	agi=15;hit=0.9;resNature=9;sta=23;str=22	0		1	0		2			
-273945	Gauntlets of Glory	4	60	60	10	4	4	inv_glove_plate_raidwarriorhyjalc60_d_01	427	0	agi=12;other=11;resNature=7;sta=14;str=15	0		1	0		2			
-273946	Shoulders of Glory	4	60	60	3	4	4	inv_shoulder_plate_raidwarriorhyjalc60_d_01	513	0	agi=11;other=9;resNature=7;sta=17;str=17	0		1	0		2			
+273945	Gauntlets of Glory	4	60	60	10	4	4	inv_glove_plate_raidwarriorhyjalc60_d_01	427	0	agi=12;expertise=1.1;resNature=7;sta=14;str=15	0		1	0		2			
+273946	Shoulders of Glory	4	60	60	3	4	4	inv_shoulder_plate_raidwarriorhyjalc60_d_01	513	0	agi=11;expertise=0.9;resNature=7;sta=17;str=17	0		1	0		2			
 273947	Greaves of Glory	4	60	60	8	4	4	inv_boot_plate_raidwarriorhyjalc60_d_01	470	0	crit=1;resNature=7;sta=13;str=21	0		1	0		2			
 273948	Legguards of Glory	4	60	60	7	4	4	inv_pant_plate_raidwarriorhyjalc60_d_01	598	0	defense=10;parry=1;resNature=9;sta=20;str=19	0		1	0		2			
 273949	Handguards of Glory	4	60	60	10	4	4	inv_glove_plate_raidwarriorhyjalc60_d_01	427	0	agi=6;defense=8;resNature=7;sta=20;str=14	0		1	0		2			
-273950	Pauldrons of Glory	4	60	60	3	4	4	inv_shoulder_plate_raidwarriorhyjalc60_d_01	513	0	defense=7;other=9;resNature=6;sta=21;str=13	0		1	0		2			
-273951	Sabatons of Glory	4	60	60	8	4	4	inv_boot_plate_raidwarriorhyjalc60_d_01	470	0	defense=8;other=7;resNature=7;sta=20;str=13	0		1	0		2			
+273950	Pauldrons of Glory	4	60	60	3	4	4	inv_shoulder_plate_raidwarriorhyjalc60_d_01	513	0	defense=7;expertise=0.9;resNature=6;sta=21;str=13	0		1	0		2			
+273951	Sabatons of Glory	4	60	60	8	4	4	inv_boot_plate_raidwarriorhyjalc60_d_01	470	0	defense=8;expertise=0.7;resNature=7;sta=20;str=13	0		1	0		2			
 274035	Staghide Drape	2	57	0	16	4	1	inv_misc_cape_10	37	0	agi=7;spi=8;sta=7	0		0	0		1			
 274042	Skullduggery Belt	3	34	29	6	4	2	inv_belt_12	62	0	ap=16;spi=7	0		0	0		1			
 274043	Irradiated Shield	3	34	29	14	4	6	inv_shield_03	738	0	spNature=14;spi=9;sta=-10	0		0	0		1			
 274068	Thermaplugg Medal of Honor	3	34	29	2	4	0	inv_jewelry_amulet_03	0	0	ap=10;spi=6;sta=6	0		0	0		1			
 274078	Boar Signet	2	32	0	11	4	0	inv_jewelry_ring_26	0	0	block=1;sta=5	0		0	0		1			
 274084	Quilboar Blaster	3	36	0	26	2	3	inv_weapon_rifle_05	0	18.57	agi=4;spi=4	0		0	0		1		2.8	
-274092	Sharpened Cutlery	3	26	19	25	2	16	inv_throwingknife_02	0	14.72	other=1	0		0	0		1		1.8	
+274092	Sharpened Cutlery	3	26	19	25	2	16	inv_throwingknife_02	0	14.72		0		0	0		1		1.8	
 274149	Thornweaver Drape	3	30	25	16	4	1	inv_misc_cape_11	24	0	sp=7;spi=6	0		0	0		1			
 274152	Roogug's Severed Head	3	30	25	12	4	0	inv_misc_head_quillboar_01	0	0	spi=6	0		0	0	1	1			
 274155	Geomancer Headdress	3	30	25	1	4	2	inv_helmet_14	84	0	heal=13;spDmg=4;spi=14	0		0	0		1			
@@ -10080,7 +10081,7 @@ ns.DATA.items = [===[
 274271	Deadhead Blade	2	57	0	13	2	15	inv_weapon_shortblade_15	0	33.89	agi=5	0		0	0		1		1.8	
 274290	Painwalker Buckler	3	34	29	14	4	6	inv_shield_07	738	0	heal=13;spDmg=5;sta=6	0		0	0		1			
 274291	Polished Skullcap	3	36	31	1	4	3	inv_helmet_16	193	0	resShadow=14;sta=8;str=7	0		0	0		1			
-274292	Houndmaster Boomerang	3	36	31	25	2	16	inv_weapon_shortblade_10	0	21.67	ap=4;other=9;sta=4	0		0	0		1		1.8	
+274292	Houndmaster Boomerang	3	36	31	25	2	16	inv_weapon_shortblade_10	0	21.67	ap=4;sta=4	0		0	0		1		1.8	
 274293	Spellsever Crossbow	3	39	34	26	2	18	inv_weapon_crossbow_07	0	20.83	ap=8	0		0	0		1		2.4	
 274294	Library Walkers	2	39	34	8	4	1	inv_boots_05	35	0	heal=13;int=9;spDmg=5	0		0	0		1			
 274295	Band of Crimson Light	3	42	37	11	4	0	inv_jewelry_ring_25	0	0	heal=18;spDmg=6;spellPen=3	0		0	0	1	1			
@@ -10088,7 +10089,7 @@ ns.DATA.items = [===[
 274381	Coldbringer Spine	3	43	38	17	2	10	inv_skeletonspinepet_bone	0	28.21	hit=1;spFrost=59;spi=20	0		0	0		1		2.8	
 274383	Kanai's Knife	2	58	0	13	2	15	inv_weapon_shortblade_15	0	34.71	agi=9;ap=10	0		0	0		1		1.7	
 274384	Illegible Dogtags	2	58	0	2	4	0	inv_jewelry_necklace_21	0	0	int=4;sp=13;sta=5	0		0	0		1			
-274385	Abomination Chain	3	42	37	2	4	0	inv_belt_18	0	0	ap=6;defense=3;other=6;sta=10	0		0	0		1			
+274385	Abomination Chain	3	42	37	2	4	0	inv_belt_18	0	0	ap=6;defense=3;sta=10	0		0	0		1			
 274386	Toy Soldier	2	58	0	12	4	0	inv_helmet_02	0	0	hp5=16	0		0	0	1	1			
 274417	Barkskin Baubles	3	58	53	23	4	0	inv_misc_bag_10_black	0	0	heal=22;spDmg=7;spi=10;sta=10	0		0	0		1			
 274418	Burrow Barricade	3	58	53	14	4	6	inv_shield_16	2076	0	sta=15	0		0	0		1			
@@ -10123,7 +10124,7 @@ ns.DATA.items = [===[
 274611	Robe of the Drowned	3	40	35	5	4	1	inv_chest_cloth_10	58	0	int=11;mp5=4;sta=15	0		0	0		1			
 274612	Waterlogged Burial Shroud	3	40	35	16	4	1	inv_misc_cape_15	29	0	ap=12;crit=0.5;sta=7	0		0	0		1			
 274613	Priestess Cloak	3	40	35	16	4	1	inv_misc_cape_15	29	0	heal=11;int=9;mp5=4;spDmg=4	0		0	0		1			
-274614	Knucklebone Ring	3	41	36	11	4	0	inv_misc_bone_05	0	0	other=2;sta=7	0		0	0	1	1			
+274614	Knucklebone Ring	3	41	36	11	4	0	inv_misc_bone_05	0	0	sta=7	0		0	0	1	1			
 274615	Heart of the Primeval	3	40	35	12	4	0	inv_elemental_primal_water	0	0	resFrost=18	0		0	0	1	1			
 274638	Sandfury Pauldrons	3	47	42	3	4	3	inv_shoulder_19	213	0	int=7;sp=15;spi=11	0		0	0		1			
 274639	Sacrificial Chain Vest	3	47	42	5	4	3	inv_chest_plate12	284	0	ap=34;int=6;spi=16	0		0	0		1			
@@ -10175,7 +10176,7 @@ ns.DATA.items = [===[
 274919	Neophyte's Wand	2	40	0	26	2	19	inv_wand_09	0	32.75	spShadow=7	0		0	0		1		2	
 274920	Twilight Carver	2	40	0	13	2	7	inv_sword_18	0	22.4	ap=10;sta=4	0		0	0		1		2.5	
 274928	Curly's Chopper	2	39	0	13	2	0	inv_axe_14	0	21.5	defense=2;sta=6	0		0	0		1		2	
-274929	Hurley's Felling Axe	2	39	0	17	2	1	inv_misc_1h_lumberaxe_a_01	0	27.73	other=1;str=7	0		0	0		1		3.3	
+274929	Hurley's Felling Axe	2	39	0	17	2	1	inv_misc_1h_lumberaxe_a_01	0	27.73	str=7	0		0	0		1		3.3	
 274931	Fur-Lined Bracers	2	38	0	9	4	2	inv_bracer_08	47	0	agi=5;spi=5	0		0	0		1			
 274932	Coyote Hide Wraps	2	38	0	9	4	2	inv_bracer_02	47	0	sp=6;sta=5	0		0	0		1			
 274938	Gnollhide Tunic	2	40	0	5	4	2	inv_chest_leather_02	110	0	agi=11;spi=11	0		0	0		1			
@@ -10208,17 +10209,17 @@ ns.DATA.items = [===[
 275004	Chain of the Corruptor	3	46	41	2	4	0	inv_jewelry_necklace_19	0	0	agi=4;sp=5;sta=12	0		0	0		1			
 275005	Krol'dok Warplate Chest	3	46	41	5	4	4	inv_chest_plate01	490	0	defense=13;sta=10;str=10	0		0	0		1			
 275006	Krol'dok Warplate Helmet	3	46	41	1	4	4	inv_helmet_20	398	0	spi=10;sta=10;str=19	0		0	0		1			
-275007	Mugg's Jabber	3	47	42	13	2	13	inv_weapon_hand_02	0	31.54	agi=5;other=18;sta=6	0		0	0		1		2.6	
-275008	Mugg's Crosser	3	47	42	13	2	13	inv_weapon_hand_02	0	31.54	other=18;sta=6;str=5	0		0	0		1		2.6	
+275007	Mugg's Jabber	3	47	42	13	2	13	inv_weapon_hand_02	0	31.54	agi=5;sta=6	0		0	0		1		2.6	
+275008	Mugg's Crosser	3	47	42	13	2	13	inv_weapon_hand_02	0	31.54	sta=6;str=5	0		0	0		1		2.6	
 275009	Emblem of Slamming	3	47	42	12	4	0	inv_misc_coin_10	0	0	ap=14	0		0	0	1	1			
 275010	Strongly Scented Hood	3	47	42	1	4	1	inv_helmet_62	55	0	sp=15;spi=21	0		0	0		1			
 275011	Thud Hammer	2	46	0	17	2	5	inv_hammer_09	0	35.57	sta=13;str=13	0		0	0		1		3.5	
 275021	Prisoner Handwraps	3	44	0	10	4	1	inv_gauntlets_21	40	0	sp=15;spi=12	0		0	0		1			
 275023	Bolder'ok Loincloth	3	44	0	7	4	1	inv_misc_clothscrap_02	56	0	heal=26;spDmg=9;spi=13	0		0	0		1			
 275025	Dunston's Ogre Duster	3	44	0	13	2	4	inv_hammer_08	0	29.81	sta=4;str=10	0		0	0		1		2.6	
-275028	Twilight Mine Light	2	45	0	1	4	1	inv_helmet_59	48	0	other=4;sp=13;sta=12	0		0	0		1			
+275028	Twilight Mine Light	2	45	0	1	4	1	inv_helmet_59	48	0	sp=13;sta=12	0		0	0		1			
 275036	Pauldron of Order	2	45	0	3	4	4	inv_shoulder_16	327	0	spi=7;str=11	0		0	0		1			
-275040	Head-Harvest Crossbow	2	45	0	26	2	18	inv_weapon_crossbow_07	0	20.93	agi=3;ap=6;other=6	0		0	0		1		2.7	
+275040	Head-Harvest Crossbow	2	45	0	26	2	18	inv_weapon_crossbow_07	0	20.93	agi=3;ap=6	0		0	0		1		2.7	
 275041	Bloodied Sash	2	45	0	6	4	1	inv_belt_04	33	0	heal=13;spDmg=5;spi=11	0		0	0		1			
 275043	Bloodmaster's Ring	3	45	0	11	4	0	inv_jewelry_ring_25	0	0	int=6;sp=9;sta=7	0		0	0		1			
 275044	Bloodsport Band	3	45	0	11	4	0	inv_jewelry_ring_04	0	0	ap=22;hp5=5;sta=6	0		0	0		1			
@@ -10231,7 +10232,7 @@ ns.DATA.items = [===[
 275290	Stormforged Protector	2	14	0	14	4	6	inv_shield_1h_skybornec60_b_01	311	0	sta=1;str=1	0		0	0		1			
 275291	Staff of the Deeproar	2	58	0	17	2	10	inv_staff_30	0	33.48	heal=94;int=12;spDmg=31;spi=14;sta=13	0		0	0		1		3.3	
 275293	Barkskin Scepter	2	58	0	21	2	4	inv_mace_07	0	23	int=13;sp=50	0		0	0		1		2	
-275296	Deadwood Boomstick	2	58	0	26	2	3	inv_weapon_rifle_04	0	26.83	ap=8;other=6;sta=6	0		0	0		1		3	
+275296	Deadwood Boomstick	2	58	0	26	2	3	inv_weapon_rifle_04	0	26.83	ap=8;sta=6	0		0	0		1		3	
 275347	Lichbane	2	59	0	12	4	0	inv_jewelry_talisman_06	0	0	resArcane=4;resFire=4;resFrost=4;resNature=4;resShadow=4	0		0	0	1	1			
 275390	Shallow Bindings	2	59	0	9	4	1	inv_bracer_07	33	0	sp=11;sta=9	0		0	0		1			
 275434	Murkborn Girdle	2	59	0	6	4	3	inv_belt_20	179	0	ap=18;int=10;sta=10	0		0	0		1			
@@ -10270,11 +10271,11 @@ ns.DATA.items = [===[
 275649	Bramblebark Barrier	2	59	0	14	4	6	inv_shield_09	1805	0	sta=7;str=6	0		0	0		1			
 275666	Whitemane's Plateau	2	59	0	3	4	2	inv_shoulder_01	114	0	sp=16;spi=11	0		0	0		1			
 275668	Summit Drape	2	59	0	16	4	1	inv_misc_cape_17	38	0	int=10;str=8	0		0	0		1			
-275669	Punchy's Punchers	2	59	0	10	4	2	inv_gauntlets_26	95	0	other=1;str=13	0		0	0		1			
+275669	Punchy's Punchers	2	59	0	10	4	2	inv_gauntlets_26	95	0	str=13	0		0	0		1			
 275671	Field Agent Beverage	2	59	0	23	4	0	inv_potion_12	0	0	spi=4	0		0	0		1			
 275685	Stormwind Intelligence Seal	2	59	0	11	4	0	inv_jewelry_ring_26	0	0	agi=9;heal=11;int=8;spDmg=4	0		0	0		1			
 275698	Yaely's Mending Tool	2	58	0	21	2	4	inv_misc_wrench_01	0	23	heal=94;int=11;spDmg=31	0		0	0		1		2.5	
-275700	Glaive Thrower Muffler	2	58	0	13	2	4	inv_gizmo_pipe_04	0	34.44	other=15;sta=7;str=6	0		0	0		1		1.8	
+275700	Glaive Thrower Muffler	2	58	0	13	2	4	inv_gizmo_pipe_04	0	34.44	sta=7;str=6	0		0	0		1		1.8	
 275701	Copper Plated Pipe	2	58	0	17	2	10	inv_gizmo_pipe_02	0	45	agi=20;int=12	0		0	0		1		3.2	
 275708	Ghansurok Hide Tunic	3	61	0	5	4	2	inv_chest_leather_10	172	0	agi=26;resNature=15;sta=11	0		0	0		1			
 275711	Chimaera Wing Cape	3	61	0	16	4	1	inv_misc_cape_10	43	0	heal=22;resNature=10;spDmg=8;sta=10	0		0	0		1			
@@ -10287,7 +10288,7 @@ ns.DATA.items = [===[
 275739	Wild Wristguards	3	61	0	9	4	2	inv_bracer_12	75	0	spi=7;sta=7;str=14	0		0	0		1			
 275740	Ring of Nature's Cycles	3	61	0	11	4	0	inv_jewelry_ring_11	0	0	heal=20;hp5=9;spDmg=7;spi=14	0		0	0		1			
 275741	Ketharas' Linked Belt	3	61	0	6	4	3	inv_belt_17	202	0	int=13;sp=20;sta=10	0		0	0		1			
-275742	Demonbane Blade	2	59	0	17	2	6	inv_sword_07	0	45.74	ap=38;other=45	0		0	0		1		3.4	
+275742	Demonbane Blade	2	59	0	17	2	6	inv_sword_07	0	45.74	ap=38	0		0	0		1		3.4	
 275824	Wardcleaver	3	48	1	17	2	1	inv_axe_66	0	41.86	spellPen=27	0		0	0		0		3.5	
 275827	Wool-Stitched Waistband	2	56	0	6	4	1	inv_belt_10	41	0	heal=22;resFrost=8;spDmg=7;spi=9	0		0	0		1			
 275831	Highfeather Bangle	2	58	0	11	4	0	inv_jewelry_ring_23	0	0	agi=12;int=5	0		0	0		1			
@@ -10301,24 +10302,24 @@ ns.DATA.items = [===[
 275968	Initiate's Signet of Ferocity	3	63	60	11	4	0	inv_jewelry_ring_25	0	0	ap=20;hit=1;sta=10	0		0	0		1	2819:4		
 275969	Initiate's Signet of Brilliance	3	63	60	11	4	0	inv_jewelry_ring_09	0	0	crit=1;sp=8;sta=6	0		0	0		1	2819:4		
 275970	Initiate's Signet of Resolve	3	63	60	11	4	0	inv_jewelry_ring_11	0	0	heal=22;spDmg=7;spi=10;sta=10	0		0	0		1	2819:4		
-275971	Initiate's Signet of Vigilance	3	63	60	11	4	0	inv_jewelry_ring_10	0	0	defense=6;other=10;sta=10	0		0	0		1	2819:4		
+275971	Initiate's Signet of Vigilance	3	63	60	11	4	0	inv_jewelry_ring_10	0	0	defense=6;expertise=1;sta=10	0		0	0		1	2819:4		
 275972	Tracker's Signet of Ferocity	3	68	60	11	4	0	inv_jewelry_ring_25	0	0	ap=24;hit=1;sta=11	0		0	0		1	2819:5		
 275973	Tracker's Signet of Brilliance	3	68	60	11	4	0	inv_jewelry_ring_09	0	0	crit=1;sp=10;sta=8	0		0	0		1	2819:5		
 275974	Tracker's Signet of Resolve	3	68	60	11	4	0	inv_jewelry_ring_11	0	0	heal=26;spDmg=9;spi=11;sta=10	0		0	0		1	2819:5		
-275975	Tracker's Signet of Vigilance	3	68	60	11	4	0	inv_jewelry_ring_10	0	0	defense=7;other=10;sta=14	0		0	0		1	2819:5		
+275975	Tracker's Signet of Vigilance	3	68	60	11	4	0	inv_jewelry_ring_10	0	0	defense=7;expertise=1;sta=14	0		0	0		1	2819:5		
 275976	Watcher's Signet of Ferocity	4	60	60	11	4	0	inv_jewelry_ring_25	0	0	ap=30;hit=1;sta=13	0		0	0		1	2819:6		
 275977	Watcher's Signet of Brilliance	4	60	60	11	4	0	inv_jewelry_ring_09	0	0	crit=1;sp=15;sta=10	0		0	0		1	2819:6		
 275979	Watcher's Signet of Resolve	4	60	60	11	4	0	inv_jewelry_ring_11	0	0	heal=33;spDmg=11;spi=13;sta=10	0		0	0		1	2819:6		
-275980	Watcher's Signet of Vigilance	4	60	60	11	4	0	inv_jewelry_ring_10	0	0	defense=8;other=10;sta=16	0		0	0		1	2819:6		
+275980	Watcher's Signet of Vigilance	4	60	60	11	4	0	inv_jewelry_ring_10	0	0	defense=8;expertise=1;sta=16	0		0	0		1	2819:6		
 275981	Warden's Signet of Ferocity	4	65	60	11	4	0	inv_jewelry_ring_25	0	0	ap=34;hit=1;sta=14	0		0	0		1	2819:7		
 275982	Warden's Signet of Brilliance	4	65	60	11	4	0	inv_jewelry_ring_09	0	0	crit=1;sp=17;sta=12	0		0	0		1	2819:7		
 275983	Warden's Signet of Resolve	4	65	60	11	4	0	inv_jewelry_ring_11	0	0	heal=37;spDmg=12;spi=14;sta=10	0		0	0		1	2819:7		
-275984	Warden's Signet of Vigilance	4	65	60	11	4	0	inv_jewelry_ring_10	0	0	defense=8;other=10;sta=18	0		0	0		1	2819:7		
+275984	Warden's Signet of Vigilance	4	65	60	11	4	0	inv_jewelry_ring_10	0	0	defense=8;expertise=1;sta=18	0		0	0		1	2819:7		
 276069	Gravetoll Gavel	3	59	54	17	2	5	inv_mace_14	0	37.58	heal=127;int=21;spDmg=42;spi=13;sta=16	0		0	0		1		3.3	
 276071	The Black Helm	3	59	54	1	4	4	inv_helmet_25	501	0	defense=8;sta=25;str=13	0		0	0		1			
 276072	Soulwoven Drape	3	61	56	16	4	1	inv_misc_cape_20	43	0	heal=20;spDmg=7;spi=12;sta=8	0		0	0		1			
 276073	Band of the Damned	3	61	56	11	4	0	inv_jewelry_ring_17	0	0	int=11;sp=15;spi=6	0		0	0	1	1			
-276102	Bladewind	2	42	0	17	2	8	inv_sword_07	0	31.33	other=1;sta=4;str=10	0		0	0		1		3	
+276102	Bladewind	2	42	0	17	2	8	inv_sword_07	0	31.33	sta=4;str=10	0		0	0		1		3	
 276105	Scoutmaster's Eyepatch	2	43	0	1	4	2	inv_helmet_46	95	0	hit=0.5;spi=10;sta=12	0		0	0		1			
 276188	Eluvi'ana	2	15	0	13	2	7	inv_sword_1h_skybornec60_b_01	0	7.8		0		0	0	1	1		2.5	
 276200	Crawler's Clackers	2	45	40	10	4	4	inv_misc_desecrated_plategloves	273	0	ap=12;sta=11	0		0	0		1	2827:4		
@@ -10334,17 +10335,17 @@ ns.DATA.items = [===[
 276335	Polished Doomguard Edge	2	60	0	17	2	8	inv_sword_35	0	46.47	ap=44;sta=5	0		0	0		1		3.4	
 276336	Yashiro's Spirit Bead	2	60	0	23	4	0	inv_misc_orb_05	0	0	heal=15;spDmg=5;spi=12	0		0	0		1			
 276337	Thaelemaches' Talisman	2	59	0	12	4	0	inv_jewelry_talisman_09	0	0	ap=18;resFire=6;resShadow=6	0		0	0	1	1			
-276338	Claw of Shalla'kal	2	57	0	13	2	13	ability_druid_catformattack	0	34	ap=10;other=24	0		0	0		1		2.5	
+276338	Claw of Shalla'kal	2	57	0	13	2	13	ability_druid_catformattack	0	34	ap=10	0		0	0		1		2.5	
 276339	Cured Staghide Leggings	2	57	0	7	4	2	inv_pants_12	129	0	agi=14;defense=9;sta=13	0		0	0		1			
 276340	Blademaster Hakama	2	60	0	7	4	2	inv_pants_02	135	0	agi=22;spi=5;str=7	0		0	0		1			
 276341	Plaguecrusher Greaves	2	58	0	8	4	4	inv_boots_plate_08	379	0	heal=26;spDmg=9;str=13	0		0	0		1			
 276394	Luxurious Smoking Jacket	3	59	54	20	4	1	inv_chest_cloth_47	84	0	int=18;resFire=20;sp=17	0		0	0		1			
-276395	Grimm's Packing Gloves	3	59	54	10	4	1	inv_gauntlets_23	52	0	hit=1;other=4;sta=20	0		0	0		1			
+276395	Grimm's Packing Gloves	3	59	54	10	4	1	inv_gauntlets_23	52	0	hit=1;sta=20	0		0	0		1			
 276396	Ezra's Seal of Authenticity	3	59	54	11	4	0	inv_jewelry_ring_21	0	0	defense=3;dodge=0.5;sta=12;str=9	0		0	0	1	1			
 276397	Hand of the Zealous	3	60	55	17	2	5	inv_mace_14	0	38.24	crit=1;int=16;sp=68;sta=22	0		0	0		1		3.7	
-276398	Scarlet Malice	3	60	55	13	2	4	inv_hammer_11	0	39.35	ap=16;other=15;sta=10	0		0	0		1		2.3	
+276398	Scarlet Malice	3	60	55	13	2	4	inv_hammer_11	0	39.35	ap=16;sta=10	0		0	0		1		2.3	
 276399	Plate of the Scarlet Bastion	3	60	55	5	4	4	inv_chest_plate09	627	0	heal=35;mp5=7;spDmg=12;sta=18	0		0	0		1			
-276403	Scarlet Bonebreaker	3	60	55	17	2	5	inv_mace_13	0	51.39	ap=22;other=21;spi=15;sta=23	0		0	0		1		3.6	
+276403	Scarlet Bonebreaker	3	60	55	17	2	5	inv_mace_13	0	51.39	ap=22;spi=15;sta=23	0		0	0		1		3.6	
 276404	Masterwork Crimson Hammer	3	60	55	21	2	4	inv_hammer_02	0	26.25	heal=127;spDmg=42;spi=10;sta=10	0		0	0		1		2.4	
 276419	Lightcrest Hammer	3	60	55	13	2	4	inv_hammer_23	0	39.38		0		0	0		1		2.4	
 276434	Black Guard Skullcap	3	60	55	1	4	3	inv_helmet_18	288	0	heal=31;spDmg=10;spi=18;sta=19	0		0	0		1			
@@ -10374,7 +10375,7 @@ ns.DATA.items = [===[
 276735	Tidesong Wand	3	52	47	26	2	19	inv_wand_01	0	51	crit=0.5;int=4;sta=3	0		0	0		1		2	
 276736	Seascale Bracers	3	52	47	9	4	3	inv_bracer_07	136	0	spDmg=10;spellPen=3;sta=8	0		0	0		1			
 276737	Cloak of the Tidemistress	3	52	47	16	4	1	inv_misc_cape_05	97	0	hit=0.5;sta=13	0		0	0		1			
-276738	Katerina's Shanker	3	54	49	13	2	15	inv_weapon_shortblade_19	0	35.59	agi=7;dodge=0.5;other=21	0		0	0		1		1.7	
+276738	Katerina's Shanker	3	54	49	13	2	15	inv_weapon_shortblade_19	0	35.59	agi=7;dodge=0.5	0		0	0		1		1.7	
 276739	Cutthroat Chestguard	3	54	49	5	4	3	inv_chest_plate12	322	0	ap=32;hit=1;sta=20	0		0	0		1			
 276740	Sentimental Locket	3	54	49	2	4	0	inv_jewelry_necklace_13	0	0	hit=1;resShadow=9;str=7	0		0	0		1			
 276741	Defias Enforcer's Shoulderpads	3	53	48	3	4	2	inv_shoulder_08	115	0	ap=28;crit=0.5;sta=13	0		0	0		1			
@@ -10582,11 +10583,11 @@ ns.DATA.items = [===[
 277289	Traveler's Shawl	2	23	1	16	4	1	inv_misc_cape_15	18	0	spi=3;sta=2	0		0	0		1			
 277514	Aka'rai's Tattered Vestments	2	33	1	5	4	1	inv_chest_cloth_40	45	0	spi=9;sta=9	0		0	0		1			
 277515	Dagger of Deals	2	33	1	13	2	15	inv_weapon_shortblade_05	0	16.94	agi=4;sta=3	0		0	0		1		1.8	
-277518	Last Week's Ration	1	1	1	13	2	4	inv_misc_food_11	0	0.75	other=-1	0		0	0		0		2	
+277518	Last Week's Ration	1	1	1	13	2	4	inv_misc_food_11	0	0.75		0		0	0		0		2	
 277556	Razza's Heart	2	60	55	12	4	0	inv_misc_organ_02	0	0	resNature=15	0		0	0	1	1			
 277557	Skarr's Broken Gauntlet	2	60	55	12	4	0	inv_misc_wartornscrap_plate	0	0	resFire=15	0		0	0	1	1			
 277558	Mushgog's Crown of Thorns	2	60	55	12	4	0	spell_nature_thorns	0	0	resShadow=15	0		0	0	1	1			
-277559	Shen'dralar Relic	3	60	55	12	4	0	inv_qirajidol_life	0	0	other=7;sta=9	0		0	0	1	1			
+277559	Shen'dralar Relic	3	60	55	12	4	0	inv_qirajidol_life	0	0	sta=9	0		0	0	1	1			
 277672	Rough Copper Chain Boots	2	10	4	8	4	3	inv_boots_01	74	0	str=1	0		0	0		2			
 277844	Mirage Mirror	2	40	35	12	4	0	trade_archaeology_highbornesoulmirror	0	0		0		0	0	1	1			
 277910	Mysticbloom Seed	2	40	35	12	4	0	inv_farm_pumpkinseed_blue	0	0		0		0	0		1			
@@ -10646,9 +10647,9 @@ ns.DATA.items = [===[
 279826	Marshdweller's Pants	2	55	1	7	4	1	inv_pants_10	62	0	int=8;sp=11;spi=10;sta=13	0		0	0		1			
 279829	Naga Scale Spaulders	2	55	1	3	4	3	inv_shoulder_07	223	0	hit=0.8;spi=3;sta=14	0		0	0		1			
 279831	Fatebound Buckler	3	55	1	14	4	6	inv_shield_02	1898	0	agi=5;blockValue=12;sta=9;str=8	0		0	0		1			
-279833	Courier's Clasp	3	55	1	2	4	0	inv_jewelry_necklace_15	0	0	int=10;other=10;sp=8;spi=7	0		0	0		1			
-279835	Vine Pruner's Cloak	2	36	1	16	4	1	inv_misc_cape_13	24	0	other=5;sp=5;sta=6	0		0	0		1			
-279836	Thorn Protecting Girdle	2	36	1	6	4	3	inv_belt_12	122	0	ap=12;other=9;sta=8	0		0	0		1			
+279833	Courier's Clasp	3	55	1	2	4	0	inv_jewelry_necklace_15	0	0	int=10;sp=8;spi=7	0		0	0		1			
+279835	Vine Pruner's Cloak	2	36	1	16	4	1	inv_misc_cape_13	24	0	sp=5;sta=6	0		0	0		1			
+279836	Thorn Protecting Girdle	2	36	1	6	4	3	inv_belt_12	122	0	ap=12;sta=8	0		0	0		1			
 279837	Fallen Guard's Pendant	2	36	1	2	4	0	inv_jewelry_necklace_44	0	0	resArcane=7;str=3	0		0	0		1			
 279838	Arcane Infused Rod	2	36	1	23	4	0	inv_wand_04	0	0	spArcane=11	0		0	0		1			
 279839	Spellguard Pauldrons	3	36	1	3	4	3	inv_shoulder_12	178	0	int=7;sta=11;str=4	0		0	0		1			
@@ -10671,7 +10672,7 @@ ns.DATA.items = [===[
 279859	Indoctrinated Choker	2	46	1	2	4	0	inv_jewelry_necklace_11	0	0	ap=8;spi=6;sta=5	0		0	0		1			
 279860	Convert's Bindings	2	46	1	9	4	1	inv_bracer_07	26	0	sp=5;spi=7;sta=5	0		0	0		1			
 279863	Black Horn Necklace	3	43	38	2	4	0	inv_jewelry_necklace_09	0	0	heal=11;spDmg=4;sta=8;str=5	0		0	0		1			
-279864	Monstrous Cleaver	2	23	1	17	2	8	inv_sword_23	0	15.15	ap=4;other=6;sta=6	0		0	0		1		3.3	
+279864	Monstrous Cleaver	2	23	1	17	2	8	inv_sword_23	0	15.15	ap=4;sta=6	0		0	0		1		3.3	
 279865	Grave Shroud	2	23	1	16	4	1	inv_misc_cape_10	18	0	sta=3;str=3	0		0	0		1			
 279867	Slain Baron's Signet	2	23	1	11	4	0	inv_jewelry_ring_19	0	0	defense=1;sta=3	0		0	0		1			
 279868	Duty Bound Leggings	2	24	1	7	4	2	inv_pants_06	73	0	agi=6;int=4	0		0	0		1			
@@ -10683,25 +10684,25 @@ ns.DATA.items = [===[
 279877	Blight Gloves	2	24	1	10	4	1	inv_gauntlets_21	24	0	resNature=4;sp=5	0		0	0		1			
 279878	Apprentice Sorcerer's Slacks	3	41	1	7	4	1	inv_pants_10	52	0	int=9;spDmg=8;spi=17	0		0	0		1			
 279879	Rune-Etched Epaulets	3	41	1	3	4	2	inv_shoulder_25	93	0	agi=11;defense=4;sta=12	0		0	0		1			
-279880	Ancient Voodoo Pouch	3	42	1	23	4	0	inv_misc_bag_10_green	0	0	int=9;other=12;spDmg=5	0		0	0		1			
+279880	Ancient Voodoo Pouch	3	42	1	23	4	0	inv_misc_bag_10_green	0	0	int=9;spDmg=5	0		0	0		1			
 279881	Intrepid Explorer's Chainmail	3	42	1	5	4	3	inv_chest_chain	262	0	agi=12;spi=16;sta=8	0		0	0		1			
 279882	Rusted Troll War Belt	2	42	1	6	4	3	inv_belt_09	134	0	ap=12;int=9;sta=4	0		0	0		1			
 279883	Mutinous Cuffs	2	42	1	9	4	1	inv_bracer_07	24	0	sp=7;sta=7	0		0	0		1			
 279884	South Seas Shroud	2	42	1	16	4	1	inv_misc_cape_02	28	0	defense=3;spi=3;sta=7	0		0	0		1			
-279885	Ceremonial Mallet	3	42	1	17	2	5	inv_hammer_06	0	37.22	ap=22;other=33;sta=15	0		0	0		1		3.6	
+279885	Ceremonial Mallet	3	42	1	17	2	5	inv_hammer_06	0	37.22	ap=22;sta=15	0		0	0		1		3.6	
 279886	Sacrificial Sword	3	42	1	21	2	7	inv_sword_40	0	18.95	sp=48;spi=5;sta=8	0		0	0		1		1.9	
 279887	I'lalai Flayer	3	42	1	13	2	0	inv_axe_06	0	28.65	agi=3;sta=8;str=4	0		0	0		1		2.6	
-279888	Tidesoaked Leggings	2	40	1	7	4	2	inv_pants_13	96	0	other=14;spi=7;sta=8;str=5	0		0	0		1			
+279888	Tidesoaked Leggings	2	40	1	7	4	2	inv_pants_13	96	0	spi=7;sta=8;str=5	0		0	0		1			
 279889	Naga Priestess's Mantle	2	40	1	3	4	1	inv_shoulder_18	40	0	heal=10;spDmg=3;spi=6;sta=8	0		0	0		1			
 279891	Guidance of Ursoc	2	57	1	16	4	1	inv_misc_cape_08	37	0	sta=4;str=10	0		0	0		1			
 279892	Wisdom of Ursol	2	57	1	16	4	1	inv_misc_cape_05	37	0	heal=14;int=10;mp5=4;spDmg=5	0		0	0		1			
-279893	Nama's Cherished Necklace	2	57	1	2	4	0	inv_misc_necklace_feather09	0	0	ap=12;other=19;sta=9	0		0	0		1			
+279893	Nama's Cherished Necklace	2	57	1	2	4	0	inv_misc_necklace_feather09	0	0	ap=12;sta=9	0		0	0		1			
 279894	Calibrated Blunderbuss	3	18	1	26	2	3	inv_weapon_rifle_01	0	9.57	sta=3	0		0	0		1		2.3	
 279895	Ironforge Greathammer	3	18	1	17	2	5	inv_hammer_21	0	15.97		0		0	0		1		3.1	
 279896	Deepblaze	3	18	1	26	2	19	inv_wand_11	0	18.53	resFire=3	0		0	0		1		1.7	
 279897	Dusty Belt	2	17	1	6	4	2	inv_belt_03	41	0	agi=2;spi=2	0		0	0		1			
 279898	Dwarven Tome	2	17	1	23	4	0	inv_misc_book_07	0	0	sp=3;spi=1	0		0	0		1			
-279899	Catacomb Cloak	2	17	1	16	4	1	inv_misc_cape_11	15	0	ap=3;other=4;sta=2	0		0	0		1			
+279899	Catacomb Cloak	2	17	1	16	4	1	inv_misc_cape_11	15	0	ap=3;sta=2	0		0	0		1			
 279900	Deepgrave Trousers	2	17	1	7	4	2	inv_pants_01	64	0	agi=3;spi=3	0		0	0		1			
 279901	Expeditionary Legplates	3	62	1	7	4	4	inv_pants_04	566	0	defense=8;sta=22;str=18	0		0	0		1			
 279902	Reinforced Muck Protectors	3	62	1	7	4	4	inv_pants_04	566	0	defense=8;sta=22;str=18	0		0	0		1			
@@ -10710,15 +10711,15 @@ ns.DATA.items = [===[
 279905	Ravasaur Hide Footpads	3	62	1	8	4	2	inv_boots_05	120	0	defense=7;int=11;sta=14;str=9	0		0	0		1			
 279906	Potent Treads	3	62	1	8	4	2	inv_boots_05	120	0	defense=7;int=11;sta=14;str=9	0		0	0		1			
 279908	Crystal-Infused Cleaver	3	62	1	13	2	0	inv_axe_21	0	40.8	crit=0.5;spi=9;str=6	0		0	0		1		2.5	
-279910	Beastslayer's Trident	3	62	1	17	2	6	inv_spear_04	0	53.03	agi=26;hit=1.6;other=33	0		0	0		1		3.3	
+279910	Beastslayer's Trident	3	62	1	17	2	6	inv_spear_04	0	53.03	agi=26;hit=1.6	0		0	0		1		3.3	
 279912	Faintly Glowing Orb	3	62	1	23	4	0	inv_misc_orb_01	0	0	sp=11;spi=8;sta=13	0		0	0		1			
 279930	Saltseer's Helm	2	42	1	1	4	2	inv_helmet_15	93	0	int=12;sp=8;spi=5	0		0	0		1			
 279931	Lost Researcher's Hood	3	62	1	1	4	1	inv_helmet_29	71	0	heal=29;int=19;resNature=11;spDmg=10;sta=16	0		0	0		1			
 279932	Slime-Resistant Shroud	3	62	1	1	4	1	inv_helmet_29	71	0	heal=29;int=19;resNature=11;spDmg=10;sta=16	0		0	0		1			
-280009	Titanosaur Scale Pendant	3	63	58	2	4	0	inv_jewelry_necklace_22	0	0	other=4;spi=8;sta=10	0		0	0		1			
+280009	Titanosaur Scale Pendant	3	63	58	2	4	0	inv_jewelry_necklace_22	0	0	spi=8;sta=10	0		0	0		1			
 280010	Gargantuan Wristguards	3	63	58	9	4	4	inv_bracer_14	287	0	ap=20;hit=0.8;spi=5;sta=11	0		0	0		1			
 280011	Deeproar Cord	3	63	58	6	4	1	inv_belt_24	50	0	crit=1;int=12;spi=14	0		0	0		1			
-280012	Talon of Tor'Rel	3	63	58	13	2	7	inv_sword_35	0	41.39	ap=16;other=2;sta=5	0		0	0		1		1.8	
+280012	Talon of Tor'Rel	3	63	58	13	2	7	inv_sword_35	0	41.39	ap=16;sta=5	0		0	0		1		1.8	
 280013	Frostfang Mail Vest	3	63	58	5	4	3	inv_chest_chain_07	370	0	heal=40;mp5=8;spDmg=13;sta=17	0		0	0		1			
 280014	Raptorscale Bulwark	3	63	58	14	4	6	inv_shield_21	2153	0	parry=0.6;resNature=10;str=12	0		0	0		1			
 280015	Venomvessel Ring	3	63	58	11	4	0	inv_jewelry_ring_41	0	0	hit=1.1;spi=9;sta=11	0		0	0	1	1			
@@ -10732,7 +10733,7 @@ ns.DATA.items = [===[
 280023	Nanaya's Control Spire	3	63	58	17	2	10	inv_jewelry_talisman_17	0	40	int=19;mp5=7;sp=72;spellPen=6	0		0	0		1		3.2	
 280024	Legplates of Reinforced Crystal	3	63	58	7	4	4	inv_pants_plate_01	575	0	crit=1;sta=22;str=18	0		0	0		1			
 280025	Leggings of Curation	3	63	58	7	4	1	inv_pants_cloth_18	78	0	mp5=7;sp=22;sta=19	0		0	0		1			
-280026	Albinofur Grips	3	63	58	10	4	3	inv_gauntlets_26	231	0	agi=12;other=1;sta=18	0		0	0		1			
+280026	Albinofur Grips	3	63	58	10	4	3	inv_gauntlets_26	231	0	agi=12;sta=18	0		0	0		1			
 280027	Crownroar Chestplate	3	63	58	5	4	4	inv_chest_plate09	657	0	crit=1;heal=40;spDmg=13;spi=21	0		0	0		1			
 280028	Heartflame Gauntlets	3	63	58	10	4	4	inv_gauntlets_30	410	0	crit=1;int=14;spHoly=18	0		0	0		1			
 280029	Cinderedge Crescent	3	63	58	13	2	0	inv_axe_09	0	41.25	ap=14;crit=0.5;sta=10	0		0	0		1		2.4	
@@ -10742,7 +10743,7 @@ ns.DATA.items = [===[
 280056	Flameslash Crescent	3	59	54	17	2	1	inv_weapon_halberd_10	0	50.56	crit=1;hit=1.5;int=8;str=19	0		0	0		1		3.6	
 280057	Robes of Dark Summons	3	59	54	20	4	1	inv_chest_cloth_25	84	0	hit=1.8;sp=21;sta=14	0		0	0		1			
 280058	Impish Chain Hood	3	59	54	1	4	3	inv_helmet_17	284	0	ap=34;spi=16;sta=19	0		0	0		1			
-280059	Tuskblade Halberd	3	60	55	17	2	6	inv_spear_08	0	51.39	agi=14;other=20;sta=18	0		0	0		1		3.6	
+280059	Tuskblade Halberd	3	60	55	17	2	6	inv_spear_08	0	51.39	agi=14;expertise=2;sta=18	0		0	0		1		3.6	
 280060	Lucky Shovelnose Tuft	3	60	55	12	4	0	ability_hunter_pet_boar	0	0	spi=11;str=11	0		0	0	1	1			
 280061	Spike Crested Bracers	3	60	55	9	4	4	inv_bracer_08	274	0	ap=20;hit=0.9;sta=10	0		0	0		1			
 280062	Cloak of the Fleshborer	3	60	55	16	4	1	inv_misc_cape_11	43	0	agi=6;int=6;spi=6;sta=6;str=6	0		0	0		1			
@@ -10964,7 +10965,7 @@ ns.DATA.items = [===[
 282071	Shin Slicers	2	56	51	8	4	4	inv_boots_plate_06	367	0	agi=7;crit=1;sta=5	0		0	0		2			
 282074	Ogre Sorcerer Belt	2	56	51	6	4	1	inv_belt_10	41	0	int=13;sp=9;str=5	0		0	0		2			
 282080	Flame Seared Signet	2	57	52	11	4	0	inv_jewelry_ring_04	0	0	sp=6;sta=8	0		0	0	1	2			
-282085	Dragonblood Greatsword	3	62	57	17	2	8	inv_sword_28	0	53	other=42;sta=26;str=14	0		0	0		1		3.5	
+282085	Dragonblood Greatsword	3	62	57	17	2	8	inv_sword_28	0	53	sta=26;str=14	0		0	0		1		3.5	
 282088	Heart of Smoldar	2	52	47	23	4	0	inv_misc_orb_05	0	0	heal=16;spDmg=5;sta=8	0		0	0		2			
 282094	Blackheart's Vest	2	52	47	5	4	2	inv_chest_leather_03	137	0	agi=15;spi=-5;str=16	0		0	0		2			
 282097	Unbreakable Golem Grips	2	48	43	10	4	4	inv_gauntlets_29	389	0	sta=10	0		0	0		2			
@@ -10987,7 +10988,7 @@ ns.DATA.items = [===[
 282642	Feather-Stitched Moccasins	2	27	22	8	4	2	inv_boots_04	61	0	int=5;spDmg=5	0		0	0		2			
 282653	Dissolved Locket	2	32	27	2	4	0	inv_jewelry_necklace_01	0	0	agi=6;spi=3	0		0	0		2			
 282654	Gnawed Bone	2	26	21	23	4	0	inv_misc_bone_01	0	0	spi=3;sta=3	0		0	0	1	2			
-282655	Bog Pickers	2	27	22	10	4	1	inv_gauntlets_21	25	0	other=5;sta=5	0		0	0		2			
+282655	Bog Pickers	2	27	22	10	4	1	inv_gauntlets_21	25	0	sta=5	0		0	0		2			
 282658	Dragonmaw Battle Shroud	2	32	27	16	4	1	inv_misc_cape_08	22	0	spi=1;str=7	0		0	0		2			
 282700	Shadow Scalper	2	42	37	13	2	0	inv_axe_01	0	24.04		0		0	0		2		2.6	
 282702	Molok's Masher	2	41	36	17	2	5	inv_hammer_09	0	30.14	sta=17	0		0	0		2		3.7	
@@ -11001,7 +11002,7 @@ ns.DATA.items = [===[
 282716	Imbued Scaled Cuffs	2	32	27	9	4	3	inv_bracer_01	89	0	sp=5;str=5	0		0	0		2			
 282717	Durable Bearhide Pauldrons	2	29	24	3	4	2	inv_shoulder_06	69	0	sta=7;str=2	0		0	0		2			
 282721	Gnoll Shaman's Staff	2	30	25	17	2	10	inv_staff_goldfeathered_01	0	20.28	mp5=3;str=7	0		0	0		2		3.6	
-282778	Mark of the Red Flight	3	46	41	12	4	0	inv_misc_monsterscales_15	0	0	other=12	0		0	0	1	1			
+282778	Mark of the Red Flight	3	46	41	12	4	0	inv_misc_monsterscales_15	0	0		0		0	0	1	1			
 283253	Denmother's Hide	2	37	32	16	4	1	inv_misc_cape_10	24	0	spi=5;str=5	0		0	0		2			
 283254	Heart of Alterac	2	39	34	23	4	0	inv_misc_orb_05	0	0	int=5;sta=7	0		0	0		2			
 283255	Syndicate Executioner's Slicer	2	38	33	21	2	7	inv_sword_24	0	20.58	agi=4;str=4	0		0	0		2		2.6	
@@ -11025,10 +11026,10 @@ ns.DATA.items = [===[
 284066	Husk of the Husk	2	64	59	14	4	6	inv_shield_24	1946	0	heal=18;spDmg=6;spi=12	0		0	0		2			
 284067	Rusted Family Memento	2	54	49	2	4	0	inv_jewelry_necklace_03	0	0	crit=0.5;spi=10	0		0	0		2			
 284070	Dreadwhisper's Touch	2	60	55	26	2	19	inv_weapon_shortblade_09	0	53.12	sta=11	0		0	0		2		1.6	
-284072	Scarlet Judge's Mace	0	62	57	13	2	4	inv_mace_08	0	22.25	int=8;other=11	0		0	0		0		2	
+284072	Scarlet Judge's Mace	0	62	57	13	2	4	inv_mace_08	0	22.25	int=8	0		0	0		0		2	
 284079	High Clerist's Seal	3	65	60	11	4	0	inv_jewelry_ring_17	0	0	heal=16;spDmg=5;spi=14;sta=11	0		0	0		1			
 284086	Scarlet Executioner's Guise	3	62	57	1	4	2	inv_helmet_41	141	0	hit=1.5;spi=17;str=24	0		0	0		1			
-284091	Scarlet Forgemaster's Bindings	3	64	59	9	4	4	inv_bracer_17	292	0	agi=11;other=33;sta=11	0		0	0		1			
+284091	Scarlet Forgemaster's Bindings	3	64	59	9	4	4	inv_bracer_17	292	0	agi=11;sta=11	0		0	0		1			
 284097	Everstaring Abomination Eye	3	60	55	2	4	0	inv_misc_eye_01	0	0	hit=1;spi=6;sta=13	0		0	0		1			
 284100	Horseman's Unyielding Shroud	3	62	57	16	4	1	inv_misc_cape_20	44	0	ap=27;sta=13	0		0	0		1			
 284101	Blade of Senseless Slaughter	3	62	57	21	2	7	inv_sword_12	0	40.74	agi=4;sta=5;str=11	0		0	0		1		2.7	
@@ -11051,7 +11052,7 @@ ns.DATA.items = [===[
 284192	Furbolg Loincloth	2	18	13	7	4	1	inv_pants_wolf	28	0	hp5=4;sta=4	0		0	0		2			
 284193	Moongazer's Wand	2	19	14	26	2	19	inv_staff_06	0	14.41		0		0	0		2		1.7	
 284197	Hide of Mongress	2	52	47	16	4	1	inv_misc_cape_03	34	0	defense=5;sta=8	0		0	0		2			
-284199	Death Howl's Guise	2	51	46	1	4	2	inv_helmet_17	109	0	agi=16;other=37	0		0	0		2			
+284199	Death Howl's Guise	2	51	46	1	4	2	inv_helmet_17	109	0	agi=16	0		0	0		2			
 284215	Ancient Lichen Vestments	3	58	53	5	4	2	inv_chest_leather_05	165	0	int=16;sp=20;spi=18	0		0	0		1			
 284218	Slime-Coated Gloves	2	53	48	10	4	1	inv_gauntlets_17	43	0	int=13;resNature=5;sp=6	0		0	0		2			
 284228	Vial of Vile Liquid	2	56	51	23	4	0	trade_archaeology_crackedcrystalvial	0	0	crit=0.5;int=13;sta=-10	0		0	0		2			
@@ -11079,11 +11080,11 @@ ns.DATA.items = [===[
 284383	Faerie Dragon's Skin	3	32	27	16	4	1	inv_misc_cape_17	24	0	spNature=8;spi=5;sta=5	0		0	0		1			
 284386	Whipfang's Skinsearer	3	24	19	13	2	15	inv_weapon_shortblade_24	0	15.59		0		0	0		1		1.7	
 284399	Seared Grove Shoulderpads	3	30	25	3	4	1	inv_shoulder_09	35	0	crit=0.5;int=3;sta=8	0		0	0		1			
-284400	Foreman's Helm	3	26	21	1	4	3	inv_helmet_18	166	0	other=5;sta=9;str=8	0		0	0		1			
+284400	Foreman's Helm	3	26	21	1	4	3	inv_helmet_18	166	0	sta=9;str=8	0		0	0		1			
 284401	Sorrow's Shroud	3	29	24	1	4	1	inv_helmet_30	38	0	heal=16;mp5=3;sp=5;sta=11	0		0	0		1			
 284403	Shapeshifting Sentinel's Strides	3	29	24	8	4	2	inv_boots_chain_08	70	0	agi=8;ap=16	0		0	0		1			
 284459	Dendweller's Hammer	3	31	26	17	2	5	inv_hammer_09	100	25.61	sta=12	0		0	0		1		3.3	
-284573	Ursol'lok's Paws	2	33	28	10	4	2	inv_gauntlets_18	61	0	other=18;sta=6	0		0	0		2			
+284573	Ursol'lok's Paws	2	33	28	10	4	2	inv_gauntlets_18	61	0	sta=6	0		0	0		2			
 284574	Snapped Branch Wand	2	27	22	26	2	19	inv_staff_02	0	21.18	resNature=3	0		0	0		2		1.7	
 284587	Ankle Slicers	4	63	58	25	2	16	inv_throwingknife_07	0	40.83	ap=12;sta=9	0		0	0		2		1.8	
 284667	Flame Seared Sword	3	28	23	13	2	7	inv_sword_14	0	17.69		0		0	0		2		2.6	
@@ -11092,16 +11093,16 @@ ns.DATA.items = [===[
 284697	Arcane Charged Robes	2	34	29	5	4	1	inv_chest_cloth_24	46	0	int=9;spArcane=12	0		0	0		2			
 284699	Still Water Band	2	29	24	11	4	0	inv_jewelry_ring_10	0	0	sta=4	0		0	0		2			
 284700	Den Guardian's Crusher	2	27	22	17	2	5	inv_mace_01	0	18.28	ap=20	0		0	0		2		2.9	
-284702	Slimy Sword	2	25	20	13	2	7	inv_sword_24	0	12.81	other=5;sta=3	0		0	0		2		1.6	
+284702	Slimy Sword	2	25	20	13	2	7	inv_sword_24	0	12.81	sta=3	0		0	0		2		1.6	
 284704	Frostbitten Staff	2	24	19	17	2	10	inv_staff_08	0	15.83	spFrost=7;spi=6	0		0	0		2		2.4	
 284707	Basilisk Sinew Belt	2	39	34	6	4	2	inv_belt_26	61	0	sp=10;sta=7	0		0	0		2			
-284708	Demonstrike Emblem	2	42	37	2	4	0	inv_jewelry_necklace_05	0	0	agi=6;ap=8;other=12	0		0	0		2			
+284708	Demonstrike Emblem	2	42	37	2	4	0	inv_jewelry_necklace_05	0	0	agi=6;ap=8	0		0	0		2			
 284712	Hyena Hide Helm	2	36	31	1	4	2	inv_helmet_13	166	0	str=10	0		0	0		2			
 284713	Accursed Legguards	2	37	32	7	4	3	inv_pants_03	192	0	spi=6;sta=11;str=6	0		0	0		2			
 284715	First Mate Band	3	22	17	11	4	0	inv_jewelry_ring_01	0	0	sta=5;str=4	0		0	0	1	1			
-284716	Band of the Better Half	4	70	60	11	4	0	inv_jewelry_ring_54	0	0	other=12;sta=10;str=18	0		0	0	1	1			
+284716	Band of the Better Half	4	70	60	11	4	0	inv_jewelry_ring_54	0	0	expertise=1.2;sta=10;str=18	0		0	0	1	1			
 284717	Royal Satyr Slicer	2	35	30	13	2	0	inv_axe_14	0	18.26	ap=9;spi=3	0		0	0		2		2.3	
-284843	Sturdy Bearhide Legguards	2	45	40	7	4	2	inv_pants_12	106	0	other=5;sta=15	0		0	0		2			
+284843	Sturdy Bearhide Legguards	2	45	40	7	4	2	inv_pants_12	106	0	expertise=0.5;sta=15	0		0	0		2			
 284847	Hippogryph Down Leggings	2	50	45	7	4	1	inv_pants_13	57	0	heal=23;int=16;spDmg=7	0		0	0		2			
 284848	Diamond Studded Belt	2	47	42	6	4	4	inv_belt_31	255	0	defense=4;sta=11;str=5	0		0	0		2			
 284850	Naga Caster's Staff	2	48	43	17	2	10	inv_staff_18	0	27.58	int=10;sp=40;sta=15	0		0	0		2		3.1	
@@ -11114,8 +11115,8 @@ ns.DATA.items = [===[
 285088	Ooze Dripping Robes	2	44	39	5	4	1	inv_chest_cloth_01	58	0	int=12;resNature=7;sta=9	0		0	0		2			
 285089	Swamp Roamer's Band	2	39	34	11	4	0	inv_jewelry_ring_08	0	0	sta=6	0		0	0		2			
 285093	Ripscaled Cuffs	2	41	36	9	4	2	inv_bracer_06	49	0	agi=6;sta=6	0		0	0		2			
-285095	Twitching Eye	2	40	35	2	4	0	inv_misc_eye_01	0	0	other=18;sta=6	0		0	0		2			
-285100	Serrated Raptor Teeth	2	40	35	25	2	16	inv_misc_bone_07	0	19.71	agi=4;other=6	0		0	0		2		1.7	
+285095	Twitching Eye	2	40	35	2	4	0	inv_misc_eye_01	0	0	sta=6	0		0	0		2			
+285100	Serrated Raptor Teeth	2	40	35	25	2	16	inv_misc_bone_07	0	19.71	agi=4	0		0	0		2		1.7	
 285101	Rot-Fused Greaves	2	45	40	8	4	3	inv_boots_01	171	0	agi=5;sta=10;str=6	0		0	0		2			
 285102	Darkmist Dirk	2	42	37	13	2	15	inv_misc_monsterfang_01	0	24.06	ap=8;sta=5	0		0	0		2		1.6	
 285103	Marsh Serpent's Scales	2	43	38	6	4	3	inv_belt_31	136	0	agi=10;int=7	0		0	0		2			
@@ -11148,7 +11149,7 @@ ns.DATA.items = [===[
 285283	Serrated Axes	2	38	33	25	2	16	inv_throwingaxe_02	0	18.57		5	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12736,12740,12741,12742,12743,12744,12751,12752,12753	0	0		2		2.1	
 285284	Balanced Knives	2	56	51	25	2	16	inv_weapon_shortblade_26	0	30		8	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12736,12740,12741,12742,12743,12744,12751,12752,12753	0	0		2		1.7	
 285292	Dull Sawblade	3	21	16	25	2	16	inv_misc_sawblade_01	0	12.65	ap=6;sta=2	0		0	0		1		1.7	
-285328	Taurenbane's Family Cleaver	3	28	23	17	2	1	inv_axe_04	0	22.94	other=32;sta=9	0		0	0		1		3.4	
+285328	Taurenbane's Family Cleaver	3	28	23	17	2	1	inv_axe_04	0	22.94	sta=9	0		0	0		1		3.4	
 285329	Raptor Hide Cloak	3	21	16	16	4	1	inv_misc_cape_17	19	0	spi=3;sta=4	0		0	0		1			
 285330	Signet of the Zhevra	3	23	18	11	4	0	inv_jewelry_ring_03	0	0	agi=6;spi=2	0		0	0		1			
 285331	Mark of the Pack Leader	3	25	20	2	4	0	inv_jewelry_necklace_04	0	0	int=5;str=5	0		0	0		1			
@@ -11171,38 +11172,38 @@ ns.DATA.items = [===[
 286429	Big-Belly Belt	3	45	40	6	4	1	inv_belt_05	37	0	heal=26;spDmg=9;spi=9;str=8	0		0	0		1			
 286430	Toofbreaker	3	45	40	13	2	4	inv_mace_13	0	30.26	sta=5;str=7	0		0	0		1		1.9	
 286533	Cheetah Hide Grips	2	15	10	10	4	2	inv_gauntlets_24	43	0	agi=3	0		0	0		2			
-286534	Silithid Piercer	2	26	21	13	2	15	inv_misc_monsterclaw_10	0	13.44	agi=3;other=5	0		0	0		2		1.6	
+286534	Silithid Piercer	2	26	21	13	2	15	inv_misc_monsterclaw_10	0	13.44	agi=3	0		0	0		2		1.6	
 286535	Sludge-Stained Band	2	21	16	11	4	0	inv_jewelry_ring_12	0	0	sp=3;spi=3	0		0	0		2			
 286536	Heckler's Hide	2	19	14	5	4	2	inv_chest_wolf	76	0	agi=5;spi=3	0		0	0		2			
 286537	Thunderstomp's Horn	2	26	21	13	2	4	inv_hammer_12	0	13.33		0		0	0		2		2.1	
 286540	The Skyblade	3	27	22	17	2	8	inv_sword_20	0	22.36	sp=6;sta=8;str=10	0		0	0		2		3.6	
 286541	Bael'dun Tankard	2	27	22	23	4	0	inv_drink_04	0	0	spi=4;sta=3	0		0	0		2			
-286552	Sandcaster's Mantle	3	48	43	3	4	1	inv_shoulder_13	52	0	other=14;spDmg=9;spi=14	0		0	0		1			
+286552	Sandcaster's Mantle	3	48	43	3	4	1	inv_shoulder_13	52	0	spDmg=9;spi=14	0		0	0		1			
 286554	Warleader's Signet	3	47	42	11	4	0	inv_jewelry_ring_16	0	0	sta=6;str=12	0		0	0		1			
 286556	Winds of Tanaris	3	53	48	12	4	0	spell_sandstorm	0	0	ap=16;resNature=12	0		0	0	1	1			
-286568	Blisterpaw Bones	2	45	40	2	4	0	inv_jewelry_necklace_04	0	0	other=40	0		0	0		2			
+286568	Blisterpaw Bones	2	45	40	2	4	0	inv_jewelry_necklace_04	0	0		0		0	0		2			
 286569	Firebird Leggings	2	48	43	7	4	1	inv_pants_cloth_14	55	0	int=14;spFire=17	0		0	0		2			
 286570	Silithid Flesh Bindings	2	52	47	9	4	2	inv_bracer_04	60	0	sta=8;str=8	0		0	0		2			
 286571	Silithid Hauberk	2	52	47	5	4	3	inv_chest_chain_09	283	0	agi=16;int=12	0		0	0		2			
 286572	Ogre Casting Cloak	2	51	46	16	4	1	inv_misc_cape_12	33	0	sp=5;str=10	0		0	0		2			
-286590	Silithid Queen's Husk	3	61	56	5	4	4	inv_chest_plate08	637	0	ap=24;crit=1;other=29;sta=23	0		0	0		1			
+286590	Silithid Queen's Husk	3	61	56	5	4	4	inv_chest_plate08	637	0	ap=24;crit=1;sta=23	0		0	0		1			
 286597	Calm Air Band	2	60	55	11	4	0	inv_jewelry_ring_28	0	0	heal=19;spDmg=6;spi=11	0		0	0	1	2			
 286609	Krellack's Carapace	2	58	53	14	4	6	inv_shield_21	1776	0	defense=7;spi=6	0		0	0		2			
 286612	Sand-Covered Silk Sash	2	59	54	6	4	1	inv_belt_15	43	0	sta=16	0		0	0		2			
-286613	King Mosh's Tooth	3	62	57	13	2	15	inv_weapon_shortblade_10	0	40.62	agi=11;ap=13;other=15	0		0	0		1		1.6	
+286613	King Mosh's Tooth	3	62	57	13	2	15	inv_weapon_shortblade_10	0	40.62	agi=11;ap=13	0		0	0		1		1.6	
 286614	Gruff's Tough Tongue	3	59	54	2	4	0	inv_misc_food_meat_raw_08_color03	0	0	int=7;spNature=12;spi=13	0		0	0		1			
 286616	Matriarch's Prowlers	2	52	47	8	4	2	inv_boots_04	94	0	agi=11	0		0	0		2			
 286618	Clutchmother's Guards	2	56	51	10	4	4	inv_gauntlets_29	334	0	hit=1;sta=13	0		0	0		2			
-286619	Big Basher's Belt	2	54	49	6	4	2	inv_belt_26	80	0	other=1;str=9	0		0	0		2			
+286619	Big Basher's Belt	2	54	49	6	4	2	inv_belt_26	80	0	str=9	0		0	0		2			
 286639	Ambassador's Bloodrobes	3	38	33	5	4	1	inv_chest_cloth_18	55	0	spellPen=4;spi=6;sta=12	0		0	0		1			
 286640	High Priestess's Kilt	3	59	54	7	4	1	inv_pants_cloth_06	73	0	int=17;spellPen=5;sta=23	0		0	0		1			
-286641	Cannibal's Cleaver	3	50	45	17	2	1	inv_axe_04	0	43.47	ap=17;other=26;sta=19	0		0	0		1		3.6	
+286641	Cannibal's Cleaver	3	50	45	17	2	1	inv_axe_04	0	43.47	ap=17;sta=19	0		0	0		1		3.6	
 286645	Reforged Atal'ai Spear	3	50	45	17	2	6	inv_spear_08	0	43.42	crit=1;sta=14;str=19	0		0	0		1		3.8	
 286646	Gill's Gills	3	40	35	12	4	0	inv_misc_food_111_icefinfillet	0	0	ap=12;resFrost=10	0		0	0	1	1			
 286649	Tidebound Dagger	3	40	35	21	2	15	inv_weapon_shortblade_20	0	17.94	int=7;spFrost=56;spi=6	0		0	0		1		1.7	
 286650	Pyromancer's Baton	3	40	35	13	2	4	inv_torch_lit	0	27.5		0		0	0		1		2.4	
 286651	Flamestarter's Signet	3	40	35	11	4	0	inv_jewelry_ring_04	0	0	int=10;spFire=9	0		0	0	1	1			
-286658	Umbral Scaled Belt	3	40	35	6	4	3	inv_belt_30	143	0	ap=14;int=12;other=17	0		0	0		1			
+286658	Umbral Scaled Belt	3	40	35	6	4	3	inv_belt_30	143	0	ap=14;int=12	0		0	0		1			
 286662	Deep-Dweller's Grips	3	40	35	10	4	1	inv_gauntlets_17	36	0	hit=1;spi=11;sta=4	0		0	0		1			
 286728	Kolkar Hammer	1	8	0	13	2	4	inv_hammer_16	0	3.33		0		0	0		1		2.4	
 286729	Kolkar Bow	1	8	0	15	2	2	inv_weapon_bow_12	0	2.68		0		0	0		1		2.8	
@@ -11249,13 +11250,13 @@ ns.DATA.items = [===[
 286997	Depth-Risen Leggings	3	40	35	7	4	1	inv_pants_13	51	0	sp=10;spellPen=2;spi=17	0		0	0		2			
 286998	Deep Flora Bindings	3	39	34	9	4	1	inv_bracer_06	25	0	heal=20;spDmg=7;sta=4	0		0	0		2			
 286999	Deathcrawler's Chest	3	40	35	5	4	2	inv_chest_leather_07	121	0	agi=11;defense=5;sta=12;str=7	0		0	0		2			
-287000	Skin-Flayed Footguards	3	39	34	8	4	2	inv_boots_09	82	0	agi=9;ap=13;other=13;sta=6	0		0	0		2			
+287000	Skin-Flayed Footguards	3	39	34	8	4	2	inv_boots_09	82	0	agi=9;ap=13;sta=6	0		0	0		2			
 287001	Waterlogged Shoulderpads	3	41	36	3	4	2	inv_shoulder_08	93	0	hit=0.5;int=8;sta=12	0		0	0		2			
 287002	Risen Sentry's Links	3	40	35	7	4	3	inv_pants_03	222	0	defense=8;sta=15;str=8	0		0	0		2			
 287003	Corroded Handguards	3	39	34	10	4	3	inv_gauntlets_11	156	0	crit=1;sta=5	0		0	0		2			
 287004	Touch of the Depths	3	40	35	26	2	19	inv_wand_05	0	37.11	int=5;spFrost=5	0		0	0		2		1.9	
 287005	Sword of Dismemberment	3	42	37	17	2	8	inv_sword_15	0	37.3		0		0	0		2		3.7	
-287006	Resurged Axe	3	40	35	13	2	0	inv_axe_22	0	27.31	int=7;other=7;spDmg=4	0		0	0		2		2.6	
+287006	Resurged Axe	3	40	35	13	2	0	inv_axe_22	0	27.31	int=7;spDmg=4	0		0	0		2		2.6	
 287007	Stretched Footpads	3	44	39	8	4	1	inv_boots_05	44	0	heal=14;mp5=4;spDmg=5;sta=13	0		0	0		2			
 287008	Ogre Magi's Mantle	3	45	40	3	4	1	inv_shoulder_05	49	0	hit=1;int=6;sta=13	0		0	0		2			
 287009	Twilight Enforcer's Legs	3	44	39	7	4	2	inv_pants_08	115	0	ap=33;resShadow=10;sta=12	0		0	0		2			
@@ -11264,14 +11265,14 @@ ns.DATA.items = [===[
 287012	Krol'dok Warplate Gauntlets	3	45	40	10	4	4	inv_gauntlets_22	300	0	parry=1;sta=9	0		0	0		2			
 287013	Krol'dok Warplate Legplates	3	46	41	7	4	4	inv_pants_04	429	0	defense=8;sta=19;str=8	0		0	0		2			
 287014	Krol'dok Warplate Pauldrons	3	46	41	3	4	4	inv_shoulder_22	418	0	hit=1;sta=14	0		0	0		2			
-287015	Supreme Smasher	3	47	42	17	2	5	inv_hammer_09	0	41.18	other=15;sta=6;str=18	0		0	0		2		3.8	
+287015	Supreme Smasher	3	47	42	17	2	5	inv_hammer_09	0	41.18	expertise=1.5;sta=6;str=18	0		0	0		2		3.8	
 287016	Shadow-Seer Orb	3	45	40	23	4	0	inv_misc_orb_04	0	0	spShadow=13;sta=9	0		0	0		2			
 287017	Chaplain's Mitre	3	53	48	1	4	1	inv_helmet_12	62	0	heal=26;spi=10;sta=22	0		0	0		2			
 287018	Compound Gloves	3	52	47	10	4	1	inv_gauntlets_17	47	0	hit=1;sp=11;sta=15	0		0	0		2			
-287019	Defias Enforcer's Mask	3	53	48	1	4	2	inv_misc_bandana_03	124	0	ap=30;other=10;sta=20	0		0	0		2			
+287019	Defias Enforcer's Mask	3	53	48	1	4	2	inv_misc_bandana_03	124	0	ap=30;expertise=1;sta=20	0		0	0		2			
 287020	Defias Enforcer's Chest	3	54	49	5	4	2	inv_chest_leather_08	156	0	agi=22;sta=11;str=14	0		0	0		2			
 287021	Defias Enforcer's Prowlers	3	53	48	8	4	2	inv_boots_05	105	0	ap=28;sta=16	0		0	0		2			
-287022	Spaulders of Containment	3	52	47	3	4	3	inv_shoulder_22	233	0	other=10;sta=15;str=10	0		0	0		2			
+287022	Spaulders of Containment	3	52	47	3	4	3	inv_shoulder_22	233	0	expertise=1;sta=15;str=10	0		0	0		2			
 287023	Iron-Wrought Cuffs	3	53	48	9	4	4	inv_bracer_16	244	0	defense=8;spi=7;sta=8	0		0	0		2			
 287024	Mark of Captivity	3	52	47	2	4	0	inv_jewelry_talisman_05	0	0	ap=15;defense=5;sta=11	0		0	0		2			
 287025	Enchantresses' Spire	3	54	49	17	2	10	inv_staff_03	0	34.58	int=21;sp=62;sta=21	0		0	0		2		2.4	
@@ -11279,40 +11280,40 @@ ns.DATA.items = [===[
 287028	Tormented Cuffs	3	58	53	9	4	1	inv_bracer_13	36	0	hp5=14;sp=9;sta=13	0		0	0		2			
 287029	Nature Guardian's Legguards	3	57	52	7	4	2	inv_pants_06	142	0	int=22;mp5=7;spNature=24	0		0	0		2			
 287030	Blackmaw Bindings	3	59	54	9	4	3	inv_bracer_10	153	0	agi=14;sp=10;spi=6	0		0	0		2			
-287031	Spearfisher's Waders	3	58	53	7	4	3	inv_pants_06	301	0	agi=17;dodge=0.83;int=19;other=8	0		0	0		2			
+287031	Spearfisher's Waders	3	58	53	7	4	3	inv_pants_06	301	0	agi=17;dodge=0.83;int=19	0		0	0		2			
 287032	Den Champion's Binding	3	57	52	6	4	4	inv_belt_26	336	0	sp=14;spi=8;str=16	0		0	0		2			
-287033	Furbolg Berserker's Boots	3	58	53	8	4	4	inv_boots_chain_08	417	0	other=10;spi=9;str=18	0		0	0		2			
+287033	Furbolg Berserker's Boots	3	58	53	8	4	4	inv_boots_chain_08	417	0	expertise=1;spi=9;str=18	0		0	0		2			
 287034	Grove Subjugator's Blade	3	60	55	13	2	15	inv_weapon_shortblade_25	0	26.39	crit=1;sp=68;spi=-10;sta=6	0		0	0		2		1.8	
-287035	Demon Worshipper's Necklace	3	59	54	2	4	0	inv_jewelry_necklace_07	0	0	int=13;other=11;sp=11	0		0	0		2			
+287035	Demon Worshipper's Necklace	3	59	54	2	4	0	inv_jewelry_necklace_07	0	0	int=13;sp=11	0		0	0		2			
 287036	Satyr's Touch	3	59	54	26	2	19	inv_wand_07	0	58.42	hit=0.5;sta=9	0		0	0		2		1.9	
-287037	Shaper's Robe	3	60	55	5	4	1	inv_chest_cloth_51	85	0	int=15;other=26;sp=18;spi=15	0		0	0		2			
+287037	Shaper's Robe	3	60	55	5	4	1	inv_chest_cloth_51	85	0	int=15;sp=18;spi=15	0		0	0		2			
 287038	Naturopathy Footpads	3	59	54	8	4	1	inv_boots_05	58	0	heal=22;hp5=18;spDmg=7;spi=17	0		0	0		2			
 287039	Tattered Explorer's Cuffs	3	60	55	9	4	2	inv_bracer_16	74	0	heal=15;spDmg=5;sta=13;str=8	0		0	0		2			
 287040	Dinosaur Hide Belt	3	61	56	6	4	2	inv_belt_09	197	0	agi=12;sta=18	0		0	0		2			
 287041	Time-Forgotten Bindings	3	60	55	9	4	3	inv_bracer_07	155	0	hit=1;spi=5;sta=13	0		0	0		2			
 287042	Pauldrons of the Stone Guardian	3	61	56	3	4	4	inv_shoulder_29	478	0	ap=24;defense=6;spi=11;sta=12	0		0	0		2			
-287043	Predaceous Band	3	60	55	11	4	0	inv_jewelry_ring_14	0	0	other=18;sta=14	0		0	0		2			
+287043	Predaceous Band	3	60	55	11	4	0	inv_jewelry_ring_14	0	0	sta=14	0		0	0		2			
 287044	Predator's Shroud	3	60	55	16	4	1	inv_misc_cape_17	43	0	agi=9;ap=11;sta=14	0		0	0		2			
 287045	Ancient Mattock	3	61	56	13	2	0	inv_axe_1h_raidbarrowc60_d_01	0	40.19	spi=8;sta=8	0		0	0		2		2.6	
 287046	Pylon Poker	3	61	56	17	2	10	inv_staff_20	0	52.21	hit=1;spi=16;str=25	0		0	0		2		3.4	
 287059	Footman's Pocketknife	2	10	1	25	2	16	inv_weapon_shortblade_17	0	4.75	str=1	0		0	0		1		2	
-287060	Rezlak's Spare Knife	2	11	1	25	2	16	inv_weapon_shortblade_05	0	5.28	other=3	0		0	0		1		1.8	
+287060	Rezlak's Spare Knife	2	11	1	25	2	16	inv_weapon_shortblade_05	0	5.28		0		0	0		1		1.8	
 287061	Cheese Knife	2	12	1	25	2	16	inv_weapon_shortblade_14	0	5.53	sta=1	0		0	0		1		1.9	
 287062	Darnassian Knife	2	14	1	25	2	16	inv_throwingknife_01	0	6.56	agi=1	0		0	0		1		1.6	
 287063	Serrated Knife	2	17	12	25	2	16	inv_throwingknife_01	0	7.5	agi=1;spi=1	0		0	0		2		2	
-287064	Beastculler's Knife	2	23	1	25	2	16	inv_weapon_shortblade_10	0	10.31	agi=1;other=4	0		0	0		1		1.6	
+287064	Beastculler's Knife	2	23	1	25	2	16	inv_weapon_shortblade_10	0	10.31	agi=1	0		0	0		1		1.6	
 287066	Wizlo's Tuning Wrench	2	30	1	25	2	16	inv_misc_wrench_01	0	14	agi=2;spi=2	0		0	0		1		2	
 287067	Dragonmaw Skinflayer	2	32	1	25	2	16	inv_throwingknife_02	0	14.72	spi=3;str=3	0		0	0		1		1.8	
 287068	Excavated Dagger	3	33	28	25	2	16	inv_weapon_shortblade_19	0	19.17	agi=4;str=4	0		0	0		2		1.8	
-287069	Yeti Skinner	2	34	1	25	2	16	inv_throwingknife_01	0	15.79	ap=7;other=2	0		0	0		1		1.9	
+287069	Yeti Skinner	2	34	1	25	2	16	inv_throwingknife_01	0	15.79	ap=7	0		0	0		1		1.9	
 287070	Skypierce Javelin	3	45	40	25	2	16	inv_spear_05	0	27.41	crit=0.5;str=3	0		0	0		2		2.9	
-287071	Goblin Switchblade	2	41	1	25	2	16	inv_weapon_shortblade_17	0	20.67	agi=3;other=10	0		0	0		1		1.5	
-287072	Bladewhisper's Namesake	2	42	1	25	2	16	inv_weapon_shortblade_14	0	21.43	other=8;sta=4	0		0	0		1		2.1	
+287071	Goblin Switchblade	2	41	1	25	2	16	inv_weapon_shortblade_17	0	20.67	agi=3	0		0	0		1		1.5	
+287072	Bladewhisper's Namesake	2	42	1	25	2	16	inv_weapon_shortblade_14	0	21.43	sta=4	0		0	0		1		2.1	
 287073	Orwin's Axe	2	43	1	25	2	16	inv_throwingaxe_01	0	22.5	sta=4;str=4	0		0	0		1		2	
 287074	Lard's Lunch Slicer	2	49	1	25	2	16	inv_weapon_shortblade_14	0	26.25	hp5=2;sta=5	0		0	0		1		1.6	
 287075	Belgrom's Revenge	2	55	1	25	2	16	inv_axe_20	0	29.69	ap=14	0		0	0		1		1.6	
 287076	Noggle's Razorblade	2	58	1	25	2	16	inv_weapon_shortblade_26	0	31.05	agi=7;str=2	0		0	0		1		1.9	
-287077	Demonbane Knife	2	59	1	25	2	16	inv_weapon_shortblade_12	0	31.67	ap=6;other=16;spi=4	0		0	0		1		1.8	
+287077	Demonbane Knife	2	59	1	25	2	16	inv_weapon_shortblade_12	0	31.67	ap=6;spi=4	0		0	0		1		1.8	
 287090	Letter Opener	1	17	2	23	4	0	inv_weapon_shortblade_20	0	0		0		0	0	1	1			
 287620	Rugged Totemic Backpack	3	1	1	16	4	5	unknown_8392824	0	0		0		0	0		1			
 287626	Gilded Blademaster's Banner	3	1	1	16	4	5	unknown_8382583	0	0		0		0	0		1			

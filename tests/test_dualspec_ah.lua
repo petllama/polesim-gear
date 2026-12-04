@@ -78,24 +78,24 @@ return {
 		local items = U.menu(P.frame.spec)
 		local texts = {}
 		for i, it in ipairs(items) do texts[i] = it.text end
-		T.eq(table.concat(texts, "|"), "Shadow (active)|Holy (other spec)|Discipline")
+		T.eq(table.concat(texts, "|"), "Shadow (active)|Holy (other spec)|Discipline|Shadow (Dungeon Heal)|Shadow (Dungeon DPS)")
 		T.eq(items[1].isSelected(), true)
 		T.eq(P.frame.spec.label.text, "Shadow (active)")
 		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
 		fx.cleanup()
-		-- single spec: active first, then remaining specs in class order
+		-- single spec: active first, then remaining specs in class order, then active spec's dungeon modes
 		local fx2 = setupAH({}, { level = 20 })
 		fx2.loadAH()
 		texts = {}
 		for i, it in ipairs(fx2.U.menu(fx2.ns.AHPanel.frame.spec)) do texts[i] = it.text end
-		T.eq(table.concat(texts, "|"), "Shadow (active)|Discipline|Holy")
+		T.eq(table.concat(texts, "|"), "Shadow (active)|Discipline|Holy|Shadow (Dungeon Heal)|Shadow (Dungeon DPS)")
 		fx2.cleanup()
 		-- druid (4 specs including Feral (tank)): active, other spec, then the rest
 		local fx3 = setupAH({}, { cls = "druid", spec = "balance", level = 45, other = "bear" })
 		fx3.loadAH()
 		texts = {}
 		for i, it in ipairs(fx3.U.menu(fx3.ns.AHPanel.frame.spec)) do texts[i] = it.text end
-		T.eq(table.concat(texts, "|"), "Balance (active)|Feral (tank) (other spec)|Feral (cat)|Restoration")
+		T.eq(table.concat(texts, "|"), "Balance (active)|Feral (tank) (other spec)|Feral (cat)|Restoration|Balance (Dungeon Heal)|Balance (Dungeon DPS)")
 		T.eq(#fx3.U.overflows(fx3.ns.AHPanel.frame), 0, table.concat(fx3.U.overflows(fx3.ns.AHPanel.frame), "; "))
 		fx3.cleanup()
 	end,
