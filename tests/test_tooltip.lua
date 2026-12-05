@@ -421,6 +421,22 @@ return {
 		-- Non-AH tooltip hides detailBox cleanly
 		ns.Tooltip.Add(GT, "cloth")
 		T.eq(d.detailBox:IsShown(), false, "detail box hidden on non-AH item")
+		-- Modeled trinket effect caveat + Shift breakdown label + unscored effect note on docked card
+		local bmCtx = { cls = "hunter", spec = "beastmastery", mode = "questing", ref = "agi", lo = 60, band = { upTo = 60 }, level = 60,
+			w = { _effectKey = "hunter/beastmastery", agi = 1, rap = 0.35 }, worn = {} }
+		local heartRow = {
+			c = { score = 27.0, inst = { id = 22321, inv = 12, c = 4, sc = 0, cm = 0, name = "Heart of Wyrmthalak", rl = 56, stats = { resFire = 13 }, armor = 0, dps = 0 } },
+			gain = 27.0, base = 0, empty = true, slot = { key = "trinket", slot = 13 },
+		}
+		T.eq(ns.Tooltip.ShowRowCard(GT, heartRow, bmCtx, bmCtx, true), true)
+		T.ok(d.main.sub.text:find("Fire damage", 1, true), "Heart of Wyrmthalak caveat shown: " .. tostring(d.main.sub.text))
+		T.ok(d.parts[1].l.text:find("Flame Lash", 1, true), "Shift breakdown names Flame Lash: " .. tostring(d.parts[1].l.text))
+		local eyeRow = {
+			c = { score = 5.6, inst = { id = 19991, inv = 12, c = 4, sc = 0, cm = 0, name = "Devilsaur Eye", rl = 0, stats = { ap = 16 }, armor = 0, dps = 0 } },
+			gain = 5.6, base = 0, empty = true, slot = { key = "trinket", slot = 13 },
+		}
+		T.eq(ns.Tooltip.ShowRowCard(GT, eyeRow, bmCtx, bmCtx, false), true)
+		T.eq(d.main.sub.text, "Has equip/use effect (not scored)", "unscored effect warning shown")
 		_G.GameTooltip_InsertFrame = nil
 		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
 		unclient()

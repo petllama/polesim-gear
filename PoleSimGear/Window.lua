@@ -1105,8 +1105,12 @@ function Win.RowLines(r, ctx, band, hint, extra, cardDetails)
 		GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
 		local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
 		for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
-			local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
-			GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), C.sub[1], C.sub[2], C.sub[3], C.sub[1], C.sub[2], C.sub[3])
+			if p[1] == "effect" then
+				GameTooltip:AddDoubleLine("  " .. p[3], format("%.2f", p[5]), C.gold[1], C.gold[2], C.gold[3], C.sub[1], C.sub[2], C.sub[3])
+			else
+				local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
+				GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), C.sub[1], C.sub[2], C.sub[3], C.sub[1], C.sub[2], C.sub[3])
+			end
 		end
 		local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
 		local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)

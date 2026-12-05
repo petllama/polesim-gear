@@ -132,4 +132,30 @@ return {
 		T.eq(T.addon(FILES).Score.Score(nil, W, "priest", "gear"), 0)
 		T.eq(T.addon(FILES).Score.BestSuffix(nil, W, "priest", "gear"), nil)
 	end,
+	-- Sim-derived trinket effects (Heart of Wyrmthalak, Talisman of Ephemeral Power) score per spec/mode
+	-- via w._effectKey, appear in Score.Parts, and unmodeled combat-effect items flag UnscoredEffect.
+	trinket_effects_and_unscored = function()
+		local ns = T.addon({ "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua", "Bands.lua", "Score.lua" })
+		local S, B, I = ns.Score, ns.Bands, ns.Items
+		local heart = S.Instance(I.Get(22321)) -- Heart of Wyrmthalak
+		for _, sp in ipairs({ "beastmastery", "marksmanship", "survival" }) do
+			local band = B.For("hunter", sp, 60)
+			local sc = S.Score(heart, band.w, "hunter", "gear")
+			T.ok(sc >= 20, sp .. " Heart of Wyrmthalak score = " .. tostring(sc))
+			local parts = S.Parts(heart, band.w, "hunter", "gear")
+			T.eq(#parts, 1); T.eq(parts[1][1], "effect")
+			T.ok(parts[1][3]:find("Flame Lash", 1, true), parts[1][3])
+			T.near(parts[1][5], sc, 1e-3)
+			T.eq(S.UnscoredEffect(heart, band.w), false)
+		end
+		-- Dungeon Healing mode does NOT give Heart of Wyrmthalak DPS proc credit, but DOES score ToEP
+		local healBand = B.For("priest", "shadow", 60, "dungeon_heal")
+		T.eq(S.Score(heart, healBand.w, "priest", "gear"), 0, "DPS proc trinket gets 0 in dungeon_heal")
+		local toep = S.Instance(I.Get(18820)) -- Talisman of Ephemeral Power
+		T.ok(S.Score(toep, healBand.w, "priest", "gear") >= 25, "ToEP scored in dungeon_heal")
+		-- Devilsaur Eye (19991) has an unmodeled on-use effect in Forever: flagged by UnscoredEffect
+		local eye = S.Instance(I.Get(19991))
+		local bmBand = B.For("hunter", "beastmastery", 60)
+		T.eq(S.UnscoredEffect(eye, bmBand.w), true, "Devilsaur Eye flagged as unscored effect")
+	end,
 }

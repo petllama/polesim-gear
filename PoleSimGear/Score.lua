@@ -76,6 +76,24 @@ function Score.WeaponTerms(inst, w, role)
 	return out
 end
 
+-- Sim-derived bonus points for modeled trinket proc/on-use effects (Data/Weights.lua ns.DATA.effects).
+-- Keyed by w._effectKey (stamped by Bands.For); returns 0, nil when no modeled effect applies.
+function Score.EffectBonus(inst, w)
+	if not (inst and inst.id and w and w._effectKey) then return 0, nil end
+	local e = ns.DATA and ns.DATA.effects and ns.DATA.effects[inst.id]
+	if not e then return 0, nil end
+	local v = e.s and e.s[w._effectKey]
+	if not v or v <= 0 then return 0, nil end
+	return v, e
+end
+
+-- True when the item has a combat equip/use effect that is not modeled in ns.DATA.effects for `w`.
+function Score.UnscoredEffect(inst, w)
+	if not (inst and inst.id) then return false end
+	if w and Score.EffectBonus(inst, w) ~= 0 then return false end
+	return ns.DATA and ns.DATA.unscoredEffects and ns.DATA.unscoredEffects[inst.id] == true or false
+end
+
 -- role: "mh" (main hand or two-hander), "oh" (off-hand weapon: ohDps/ohSpeed, else half its DPS),
 -- "ranged" (wands, bows: rdps, rspeed), else "gear".
 function Score.Score(inst, w, cls, role)
@@ -84,6 +102,8 @@ function Score.Score(inst, w, cls, role)
 	if (inst.dps or 0) ~= 0 and inst.weapon then
 		for _, x in ipairs(Score.WeaponTerms(inst, w, role)) do s = s + x[2] * x[4] end
 	end
+	local eff = Score.EffectBonus(inst, w)
+	if eff ~= 0 then s = s + eff end
 	return s
 end
 
@@ -108,6 +128,10 @@ function Score.Parts(inst, w, cls, role)
 		for _, x in ipairs(Score.WeaponTerms(inst, w, role)) do
 			if x[2] ~= 0 and x[4] ~= 0 then out[#out + 1] = { x[1], round(x[2], 3), x[3], round(x[4], 4), round(x[2] * x[4], 3) } end
 		end
+	end
+	local eff, edef = Score.EffectBonus(inst, w)
+	if eff ~= 0 then
+		out[#out + 1] = { "effect", 1, (edef and edef.label) or "Effect (sim)", round(eff, 4), round(eff, 3) }
 	end
 	return out
 end

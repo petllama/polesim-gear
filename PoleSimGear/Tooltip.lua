@@ -37,6 +37,13 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 		lines[#lines + 1] = { "compared with " .. (ns.Equip.OwnedText(ctx.worn) or "?") .. ", the best weapons you own", nil, GREY }
 	end
 	if cmp.blocked then lines[#lines + 1] = { cmp.blocked, nil, RED } end
+	local eff, edef = 0, nil
+	if ns.Score and ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(inst, ctx.w) end
+	if eff ~= 0 and edef and edef.note then
+		lines[#lines + 1] = { edef.note, nil, GOLD }
+	elseif eff == 0 and ns.Score and ns.Score.UnscoredEffect and ns.Score.UnscoredEffect(inst, ctx.w) then
+		lines[#lines + 1] = { "Has equip/use effect (not scored)", nil, { 1, 0.65, 0.25 } }
+	end
 	if not shift then
 		lines[#lines + 1] = { "Shift: how?", nil, GREY }
 		return lines
@@ -45,9 +52,13 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	if inst.inv == 17 then role = "mh" end
 	local filled = inst.filled or {}
 	for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
-		local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
-		lines[#lines + 1] = { format("  %s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (item table)" or ""),
-			format("%.2f", p[5]), GREY, GREY }
+		if p[1] == "effect" then
+			lines[#lines + 1] = { "  " .. p[3], format("%.2f", p[5]), GOLD, GREY }
+		else
+			local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
+			lines[#lines + 1] = { format("  %s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (item table)" or ""),
+				format("%.2f", p[5]), GREY, GREY }
+		end
 	end
 	if not cmp.equipped and not cmp.blocked then
 		lines[#lines + 1] = { cmp.vsOwned and "  minus best owned" or "  minus worn", format("%.2f", cmp.base), GREY, GREY }
@@ -392,8 +403,11 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 
 	m.vs:SetText(Tooltip.VsText(cmp, ctx))
 
-	-- Bottom sub-line: requires level / blocked reason / note / reference stat
+	-- Bottom sub-line: requires level / blocked reason / note / modeled or unscored effect / reference stat
 	local reqLvl = cmp.reqLevel or ((inst.rl or 0) > (ctx.level or 0) and inst.rl or nil)
+	local eff, edef = 0, nil
+	if ns.Score and ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(inst, ctx.w) end
+	local unscored = eff == 0 and ns.Score and ns.Score.UnscoredEffect and ns.Score.UnscoredEffect(inst, ctx.w)
 	if cmp.blocked then
 		m.sub:SetTextColor(1, 0.45, 0.45)
 		m.sub:SetText(shortName(cmp.blocked, 36))
@@ -403,6 +417,17 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
 		m.sub:SetTextColor(0.70, 0.72, 0.78)
 		m.sub:SetText(shortName(cmp.note, 34))
+	elseif eff ~= 0 and edef then
+		if edef.note then
+			m.sub:SetTextColor(0.95, 0.80, 0.42)
+			m.sub:SetText(shortName(edef.note, 36))
+		else
+			m.sub:SetTextColor(0.55, 0.88, 0.78)
+			m.sub:SetText(shortName("Includes " .. (edef.label or "effect"), 36))
+		end
+	elseif unscored then
+		m.sub:SetTextColor(1, 0.65, 0.25)
+		m.sub:SetText("Has equip/use effect (not scored)")
 	else
 		m.sub:SetTextColor(0.60, 0.62, 0.68)
 		m.sub:SetText("Points of " .. shortName(label(ctx.ref), 26))
@@ -560,9 +585,13 @@ local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 		if inst.inv == 17 then role = "mh" end
 		local filled = inst.filled or {}
 		for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
-			local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
-			rows[#rows + 1] = { format("%s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (table)" or ""),
-				format("%.2f", p[5]), { 0.72, 0.76, 0.83 } }
+			if p[1] == "effect" then
+				rows[#rows + 1] = { p[3], format("%.2f", p[5]), { 0.95, 0.80, 0.42 } }
+			else
+				local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
+				rows[#rows + 1] = { format("%s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (table)" or ""),
+					format("%.2f", p[5]), { 0.72, 0.76, 0.83 } }
+			end
 		end
 		if not cmp.equipped and not cmp.blocked then
 			rows[#rows + 1] = { cmp.vsOwned and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }

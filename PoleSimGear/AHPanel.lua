@@ -143,6 +143,14 @@ function P.CardDetails(r, ctx)
 	if r.empty then
 		out[#out + 1] = { text = "Fills an empty equipment slot", c = C.pick, size = 10 }
 	end
+	local eff, edef = 0, nil
+	if ns.Score and ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(r.c.inst, ctx.w) end
+	if eff ~= 0 and edef then
+		out[#out + 1] = { left = edef.label or "Modeled effect", right = S.Signed(eff), lc = { 0.62, 0.88, 0.84 }, rc = C.green, size = 10 }
+		if edef.note then out[#out + 1] = { text = edef.note, c = C.gold, size = 10 } end
+	elseif eff == 0 and ns.Score and ns.Score.UnscoredEffect and ns.Score.UnscoredEffect(r.c.inst, ctx.w) then
+		out[#out + 1] = { text = "Has equip/use effect (not scored)", c = C.orange, size = 10 }
+	end
 	local pick = r.slot and ns.Plan and ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick and pick == ns.Browser.KeyOf(r.c.inst) then
 		out[#out + 1] = { text = "Your pick for " .. r.slot.label, c = C.gold, size = 10 }

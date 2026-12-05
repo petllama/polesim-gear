@@ -314,6 +314,7 @@ R	priest/shadow	12	14340	0	gear	17.645999999999997	sta:19:sta:0.85:16.15,armor:8
 R	priest/shadow	12	14673	0	gear	4.828	sta:5:sta:0.85:4.25,armor:34:armor:0.017:0.578
 R	priest/shadow	12	15945	0	oh	2.08	sta:2:sta:0.85:1.7,spi:2:spi:0.19:0.38
 R	priest/shadow	12	21410	0	mh	71.879	int:11:int:0.089:0.979,sta:10:sta:0.85:8.5,mp5:4:mp5:0.35:1.4,spDmg:61:sp:1:61
+R	priest/shadow	12	22321	0	gear	0.0	
 R	priest/shadow	12	254109	0	gear	12.768999999999998	int:9:int:0.089:0.801,sta:13:sta:0.85:11.05,armor:54:armor:0.017:0.918
 R	priest/shadow	12	272576	0	gear	53.704	int:16:int:0.089:1.424,sta:34:sta:0.85:28.9,sp:21:sp:1:21,armor:140:armor:0.017:2.38
 R	priest/shadow	12	274645	0	gear	8.228	sta:9:sta:0.85:7.65,armor:34:armor:0.017:0.578
@@ -403,6 +404,7 @@ R	priest/shadow	25	14340	0	gear	19.17	sta:19:sta:0.87:16.53,armor:88:armor:0.03:
 R	priest/shadow	25	14673	0	gear	5.369999999999999	sta:5:sta:0.87:4.35,armor:34:armor:0.03:1.02
 R	priest/shadow	25	15945	0	oh	2.64	sta:2:sta:0.87:1.74,spi:2:spi:0.45:0.9
 R	priest/shadow	25	21410	0	mh	72.648	int:11:int:0.068:0.748,sta:10:sta:0.87:8.7,mp5:4:mp5:0.55:2.2,spDmg:61:sp:1:61
+R	priest/shadow	25	22321	0	gear	0.0	
 R	priest/shadow	25	254109	0	gear	13.542	int:9:int:0.068:0.612,sta:13:sta:0.87:11.31,armor:54:armor:0.03:1.62
 R	priest/shadow	25	272576	0	gear	55.868	int:16:int:0.068:1.088,sta:34:sta:0.87:29.58,sp:21:sp:1:21,armor:140:armor:0.03:4.2
 R	priest/shadow	25	274645	0	gear	8.85	sta:9:sta:0.87:7.83,armor:34:armor:0.03:1.02
@@ -492,6 +494,7 @@ R	priest/shadow	34	14340	0	gear	11.316000000000003	sta:19:sta:0.54:10.26,armor:8
 R	priest/shadow	34	14673	0	gear	3.108	sta:5:sta:0.54:2.7,armor:34:armor:0.012:0.408
 R	priest/shadow	34	15945	0	oh	3.68	sta:2:sta:0.54:1.08,spi:2:spi:1.3:2.6
 R	priest/shadow	34	21410	0	mh	75.76	int:11:int:0.16:1.76,sta:10:sta:0.54:5.4,mp5:4:mp5:1.9:7.6,spDmg:61:sp:1:61
+R	priest/shadow	34	22321	0	gear	0.0	
 R	priest/shadow	34	254109	0	gear	9.108	int:9:int:0.16:1.44,sta:13:sta:0.54:7.02,armor:54:armor:0.012:0.648
 R	priest/shadow	34	272576	0	gear	43.6	int:16:int:0.16:2.56,sta:34:sta:0.54:18.36,sp:21:sp:1:21,armor:140:armor:0.012:1.68
 R	priest/shadow	34	274645	0	gear	5.268000000000001	sta:9:sta:0.54:4.86,armor:34:armor:0.012:0.408
@@ -581,6 +584,7 @@ R	priest/shadow	45	14340	0	gear	4.550000000000001	sta:19:sta:0.17:3.23,armor:88:
 R	priest/shadow	45	14673	0	gear	1.36	sta:5:sta:0.17:0.85,armor:34:armor:0.015:0.51
 R	priest/shadow	45	15945	0	oh	2.34	sta:2:sta:0.17:0.34,spi:2:spi:1:2
 R	priest/shadow	45	21410	0	mh	76.3	int:11:int:0.4:4.4,sta:10:sta:0.17:1.7,mp5:4:mp5:2.3:9.2,spDmg:61:sp:1:61
+R	priest/shadow	45	22321	0	gear	0.0	
 R	priest/shadow	45	254109	0	gear	6.62	int:9:int:0.4:3.6,sta:13:sta:0.17:2.21,armor:54:armor:0.015:0.81
 R	priest/shadow	45	272576	0	gear	35.28	int:16:int:0.4:6.4,sta:34:sta:0.17:5.78,sp:21:sp:1:21,armor:140:armor:0.015:2.1
 R	priest/shadow	45	274645	0	gear	2.04	sta:9:sta:0.17:1.53,armor:34:armor:0.015:0.51
@@ -670,6 +674,7 @@ R	priest/shadow	55	14340	0	gear	3.0279999999999996	sta:19:sta:0.12:2.28,armor:88
 R	priest/shadow	55	14673	0	gear	0.889	sta:5:sta:0.12:0.6,armor:34:armor:0.0085:0.289
 R	priest/shadow	55	15945	0	oh	2.24	sta:2:sta:0.12:0.24,spi:2:spi:1:2
 R	priest/shadow	55	21410	0	mh	74.27	int:11:int:0.37:4.07,sta:10:sta:0.12:1.2,mp5:4:mp5:2:8,spDmg:61:sp:1:61
+R	priest/shadow	55	22321	0	gear	0.0	
 R	priest/shadow	55	254109	0	gear	5.349	int:9:int:0.37:3.33,sta:13:sta:0.12:1.56,armor:54:armor:0.0085:0.459
 R	priest/shadow	55	272576	0	gear	32.19	int:16:int:0.37:5.92,sta:34:sta:0.12:4.08,sp:21:sp:1:21,armor:140:armor:0.0085:1.19
 R	priest/shadow	55	274645	0	gear	1.3690000000000002	sta:9:sta:0.12:1.08,armor:34:armor:0.0085:0.289
@@ -759,6 +764,7 @@ R	priest/shadow	60	14340	0	gear	1.86	sta:19:sta:0.084:1.596,armor:88:armor:0.003
 R	priest/shadow	60	14673	0	gear	0.522	sta:5:sta:0.084:0.42,armor:34:armor:0.003:0.102
 R	priest/shadow	60	15945	0	oh	3.168	sta:2:sta:0.084:0.168,spi:2:spi:1.5:3
 R	priest/shadow	60	21410	0	mh	75.62	int:11:int:0.38:4.18,sta:10:sta:0.084:0.84,mp5:4:mp5:2.4:9.6,spDmg:61:sp:1:61
+R	priest/shadow	60	22321	0	gear	0.0	
 R	priest/shadow	60	254109	0	gear	4.674	int:9:int:0.38:3.42,sta:13:sta:0.084:1.092,armor:54:armor:0.003:0.162
 R	priest/shadow	60	272576	0	gear	30.356	int:16:int:0.38:6.08,sta:34:sta:0.084:2.856,sp:21:sp:1:21,armor:140:armor:0.003:0.42
 R	priest/shadow	60	274645	0	gear	0.858	sta:9:sta:0.084:0.756,armor:34:armor:0.003:0.102
@@ -848,6 +854,7 @@ R	priest/holy	12	14340	0	gear	16.798000000000002	sta:19:sta:0.81:15.39,armor:88:
 R	priest/holy	12	14673	0	gear	4.594000000000001	sta:5:sta:0.81:4.05,armor:34:armor:0.016:0.544
 R	priest/holy	12	15945	0	oh	2.12	sta:2:sta:0.81:1.62,spi:2:spi:0.25:0.5
 R	priest/holy	12	21410	0	mh	72.102	int:11:int:0.062:0.682,sta:10:sta:0.81:8.1,mp5:4:mp5:0.58:2.32,spDmg:61:sp:1:61
+R	priest/holy	12	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	12	254109	0	gear	11.952000000000002	int:9:int:0.062:0.558,sta:13:sta:0.81:10.53,armor:54:armor:0.016:0.864
 R	priest/holy	12	272576	0	gear	51.772000000000006	int:16:int:0.062:0.992,sta:34:sta:0.81:27.54,sp:21:sp:1:21,armor:140:armor:0.016:2.24
 R	priest/holy	12	274645	0	gear	7.834000000000001	sta:9:sta:0.81:7.29,armor:34:armor:0.016:0.544
@@ -937,6 +944,7 @@ R	priest/holy	25	14340	0	gear	21.464	sta:19:sta:1:19,armor:88:armor:0.028:2.464
 R	priest/holy	25	14673	0	gear	5.952	sta:5:sta:1:5,armor:34:armor:0.028:0.952
 R	priest/holy	25	15945	0	oh	3.1	sta:2:sta:1:2,spi:2:spi:0.55:1.1
 R	priest/holy	25	21410	0	mh	78.83	int:11:int:0.13:1.43,sta:10:sta:1:10,mp5:4:mp5:1.6:6.4,spDmg:61:sp:1:61
+R	priest/holy	25	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	25	254109	0	gear	15.682	int:9:int:0.13:1.17,sta:13:sta:1:13,armor:54:armor:0.028:1.512
 R	priest/holy	25	272576	0	gear	61.0	int:16:int:0.13:2.08,sta:34:sta:1:34,sp:21:sp:1:21,armor:140:armor:0.028:3.92
 R	priest/holy	25	274645	0	gear	9.952	sta:9:sta:1:9,armor:34:armor:0.028:0.952
@@ -1026,6 +1034,7 @@ R	priest/holy	34	14340	0	gear	19.740000000000002	sta:19:sta:0.9:17.1,armor:88:ar
 R	priest/holy	34	14673	0	gear	5.52	sta:5:sta:0.9:4.5,armor:34:armor:0.03:1.02
 R	priest/holy	34	15945	0	oh	3.08	sta:2:sta:0.9:1.8,spi:2:spi:0.64:1.28
 R	priest/holy	34	21410	0	mh	81.13	int:11:int:0.43:4.73,sta:10:sta:0.9:9,mp5:4:mp5:1.6:6.4,spDmg:61:sp:1:61
+R	priest/holy	34	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	34	254109	0	gear	17.19	int:9:int:0.43:3.87,sta:13:sta:0.9:11.7,armor:54:armor:0.03:1.62
 R	priest/holy	34	272576	0	gear	62.68000000000001	int:16:int:0.43:6.88,sta:34:sta:0.9:30.6,sp:21:sp:1:21,armor:140:armor:0.03:4.2
 R	priest/holy	34	274645	0	gear	9.12	sta:9:sta:0.9:8.1,armor:34:armor:0.03:1.02
@@ -1115,6 +1124,7 @@ R	priest/holy	45	14340	0	gear	20.852	sta:19:sta:0.94:17.86,armor:88:armor:0.034:
 R	priest/holy	45	14673	0	gear	5.856	sta:5:sta:0.94:4.7,armor:34:armor:0.034:1.156
 R	priest/holy	45	15945	0	oh	3.48	sta:2:sta:0.94:1.88,spi:2:spi:0.8:1.6
 R	priest/holy	45	21410	0	mh	82.22	int:11:int:0.42:4.62,sta:10:sta:0.94:9.4,mp5:4:mp5:1.8:7.2,spDmg:61:sp:1:61
+R	priest/holy	45	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	45	254109	0	gear	17.836	int:9:int:0.42:3.78,sta:13:sta:0.94:12.22,armor:54:armor:0.034:1.836
 R	priest/holy	45	272576	0	gear	64.44	int:16:int:0.42:6.72,sta:34:sta:0.94:31.96,sp:21:sp:1:21,armor:140:armor:0.034:4.76
 R	priest/holy	45	274645	0	gear	9.616	sta:9:sta:0.94:8.46,armor:34:armor:0.034:1.156
@@ -1204,6 +1214,7 @@ R	priest/holy	55	14340	0	gear	22.418	sta:19:sta:0.99:18.81,armor:88:armor:0.041:
 R	priest/holy	55	14673	0	gear	6.344	sta:5:sta:0.99:4.95,armor:34:armor:0.041:1.394
 R	priest/holy	55	15945	0	oh	3.98	sta:2:sta:0.99:1.98,spi:2:spi:1:2
 R	priest/holy	55	21410	0	mh	84.36	int:11:int:0.46:5.06,sta:10:sta:0.99:9.9,mp5:4:mp5:2.1:8.4,spDmg:61:sp:1:61
+R	priest/holy	55	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	55	254109	0	gear	19.223999999999997	int:9:int:0.46:4.14,sta:13:sta:0.99:12.87,armor:54:armor:0.041:2.214
 R	priest/holy	55	272576	0	gear	67.75999999999999	int:16:int:0.46:7.36,sta:34:sta:0.99:33.66,sp:21:sp:1:21,armor:140:armor:0.041:5.74
 R	priest/holy	55	274645	0	gear	10.304	sta:9:sta:0.99:8.91,armor:34:armor:0.041:1.394
@@ -1293,6 +1304,7 @@ R	priest/holy	60	14340	0	gear	19.846	sta:19:sta:0.85:16.15,armor:88:armor:0.042:
 R	priest/holy	60	14673	0	gear	5.678	sta:5:sta:0.85:4.25,armor:34:armor:0.042:1.428
 R	priest/holy	60	15945	0	oh	4.1	sta:2:sta:0.85:1.7,spi:2:spi:1.2:2.4
 R	priest/holy	60	21410	0	mh	84.71000000000001	int:11:int:0.51:5.61,sta:10:sta:0.85:8.5,mp5:4:mp5:2.4:9.6,spDmg:61:sp:1:61
+R	priest/holy	60	22321	0	gear	50.1	effect:1:Flame Lash proc (~1.95 PPM):50.1:50.1
 R	priest/holy	60	254109	0	gear	17.907999999999998	int:9:int:0.51:4.59,sta:13:sta:0.85:11.05,armor:54:armor:0.042:2.268
 R	priest/holy	60	272576	0	gear	63.940000000000005	int:16:int:0.51:8.16,sta:34:sta:0.85:28.9,sp:21:sp:1:21,armor:140:armor:0.042:5.88
 R	priest/holy	60	274645	0	gear	9.078	sta:9:sta:0.85:7.65,armor:34:armor:0.042:1.428
@@ -1382,6 +1394,7 @@ R	priest/discipline	12	14340	0	gear	15.556000000000001	sta:19:sta:0.74:14.06,arm
 R	priest/discipline	12	14673	0	gear	4.2780000000000005	sta:5:sta:0.74:3.7,armor:34:armor:0.017:0.578
 R	priest/discipline	12	15945	0	oh	1.8599999999999999	sta:2:sta:0.74:1.48,spi:2:spi:0.19:0.38
 R	priest/discipline	12	21410	0	mh	70.534	int:11:int:0.034:0.374,sta:10:sta:0.74:7.4,mp5:4:mp5:0.44:1.76,spDmg:61:sp:1:61
+R	priest/discipline	12	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	12	254109	0	gear	10.843999999999998	int:9:int:0.034:0.306,sta:13:sta:0.74:9.62,armor:54:armor:0.017:0.918
 R	priest/discipline	12	272576	0	gear	49.084	int:16:int:0.034:0.544,sta:34:sta:0.74:25.16,sp:21:sp:1:21,armor:140:armor:0.017:2.38
 R	priest/discipline	12	274645	0	gear	7.238	sta:9:sta:0.74:6.66,armor:34:armor:0.017:0.578
@@ -1471,6 +1484,7 @@ R	priest/discipline	25	14340	0	gear	16.084	sta:19:sta:0.74:14.06,armor:88:armor:
 R	priest/discipline	25	14673	0	gear	4.482	sta:5:sta:0.74:3.7,armor:34:armor:0.023:0.782
 R	priest/discipline	25	15945	0	oh	2.38	sta:2:sta:0.74:1.48,spi:2:spi:0.45:0.9
 R	priest/discipline	25	21410	0	mh	70.745	int:11:int:0.035:0.385,sta:10:sta:0.74:7.4,mp5:4:mp5:0.49:1.96,spDmg:61:sp:1:61
+R	priest/discipline	25	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	25	254109	0	gear	11.177	int:9:int:0.035:0.315,sta:13:sta:0.74:9.62,armor:54:armor:0.023:1.242
 R	priest/discipline	25	272576	0	gear	49.94	int:16:int:0.035:0.56,sta:34:sta:0.74:25.16,sp:21:sp:1:21,armor:140:armor:0.023:3.22
 R	priest/discipline	25	274645	0	gear	7.442	sta:9:sta:0.74:6.66,armor:34:armor:0.023:0.782
@@ -1560,6 +1574,7 @@ R	priest/discipline	34	14340	0	gear	9.356	sta:19:sta:0.46:8.74,armor:88:armor:0.
 R	priest/discipline	34	14673	0	gear	2.5380000000000003	sta:5:sta:0.46:2.3,armor:34:armor:0.007:0.238
 R	priest/discipline	34	15945	0	oh	3.12	sta:2:sta:0.46:0.92,spi:2:spi:1.1:2.2
 R	priest/discipline	34	21410	0	mh	74.38	int:11:int:0.18:1.98,sta:10:sta:0.46:4.6,mp5:4:mp5:1.7:6.8,spDmg:61:sp:1:61
+R	priest/discipline	34	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	34	254109	0	gear	7.978000000000001	int:9:int:0.18:1.62,sta:13:sta:0.46:5.98,armor:54:armor:0.007:0.378
 R	priest/discipline	34	272576	0	gear	40.49999999999999	int:16:int:0.18:2.88,sta:34:sta:0.46:15.64,sp:21:sp:1:21,armor:140:armor:0.007:0.98
 R	priest/discipline	34	274645	0	gear	4.378000000000001	sta:9:sta:0.46:4.14,armor:34:armor:0.007:0.238
@@ -1649,6 +1664,7 @@ R	priest/discipline	45	14340	0	gear	19.462	sta:19:sta:0.89:16.91,armor:88:armor:
 R	priest/discipline	45	14673	0	gear	5.436	sta:5:sta:0.89:4.45,armor:34:armor:0.029:0.986
 R	priest/discipline	45	15945	0	oh	3.2199999999999998	sta:2:sta:0.89:1.78,spi:2:spi:0.72:1.44
 R	priest/discipline	45	21410	0	mh	72.52	int:11:int:0.14:1.54,sta:10:sta:0.89:8.9,mp5:4:mp5:0.27:1.08,spDmg:61:sp:1:61
+R	priest/discipline	45	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	45	254109	0	gear	14.396	int:9:int:0.14:1.26,sta:13:sta:0.89:11.57,armor:54:armor:0.029:1.566
 R	priest/discipline	45	272576	0	gear	57.56	int:16:int:0.14:2.24,sta:34:sta:0.89:30.26,sp:21:sp:1:21,armor:140:armor:0.029:4.06
 R	priest/discipline	45	274645	0	gear	8.996	sta:9:sta:0.89:8.01,armor:34:armor:0.029:0.986
@@ -1738,6 +1754,7 @@ R	priest/discipline	55	14340	0	gear	15.046	sta:19:sta:0.69:13.11,armor:88:armor:
 R	priest/discipline	55	14673	0	gear	4.1979999999999995	sta:5:sta:0.69:3.45,armor:34:armor:0.022:0.748
 R	priest/discipline	55	15945	0	oh	3.04	sta:2:sta:0.69:1.38,spi:2:spi:0.83:1.66
 R	priest/discipline	55	21410	0	mh	75.59	int:11:int:0.19:2.09,sta:10:sta:0.69:6.9,mp5:4:mp5:1.4:5.6,spDmg:61:sp:1:61
+R	priest/discipline	55	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	55	254109	0	gear	11.868	int:9:int:0.19:1.71,sta:13:sta:0.69:8.97,armor:54:armor:0.022:1.188
 R	priest/discipline	55	272576	0	gear	50.58	int:16:int:0.19:3.04,sta:34:sta:0.69:23.46,sp:21:sp:1:21,armor:140:armor:0.022:3.08
 R	priest/discipline	55	274645	0	gear	6.957999999999999	sta:9:sta:0.69:6.21,armor:34:armor:0.022:0.748
@@ -1827,6 +1844,7 @@ R	priest/discipline	60	14340	0	gear	11.024000000000001	sta:19:sta:0.52:9.88,armo
 R	priest/discipline	60	14673	0	gear	3.0420000000000003	sta:5:sta:0.52:2.6,armor:34:armor:0.013:0.442
 R	priest/discipline	60	15945	0	oh	3.24	sta:2:sta:0.52:1.04,spi:2:spi:1.1:2.2
 R	priest/discipline	60	21410	0	mh	76.77	int:11:int:0.27:2.97,sta:10:sta:0.52:5.2,mp5:4:mp5:1.9:7.6,spDmg:61:sp:1:61
+R	priest/discipline	60	22321	0	gear	13.2	effect:1:Flame Lash proc (~1.95 PPM):13.2:13.2
 R	priest/discipline	60	254109	0	gear	9.892	int:9:int:0.27:2.43,sta:13:sta:0.52:6.76,armor:54:armor:0.013:0.702
 R	priest/discipline	60	272576	0	gear	44.82	int:16:int:0.27:4.32,sta:34:sta:0.52:17.68,sp:21:sp:1:21,armor:140:armor:0.013:1.82
 R	priest/discipline	60	274645	0	gear	5.122	sta:9:sta:0.52:4.68,armor:34:armor:0.013:0.442
@@ -1915,6 +1933,7 @@ R	mage/frost	12	14340	0	gear	38.23	sta:19:sta:0.41:7.79,spFrost:30:spFrost:1:30,
 R	mage/frost	12	14673	0	gear	2.2199999999999998	sta:5:sta:0.41:2.05,armor:34:armor:0.005:0.17
 R	mage/frost	12	15945	0	oh	1.2999999999999998	sta:2:sta:0.41:0.82,spi:2:spi:0.24:0.48
 R	mage/frost	12	19557	0	mh	1.23	sta:3:sta:0.41:1.23
+R	mage/frost	12	22321	0	gear	0.0	
 R	mage/frost	12	254109	0	gear	26.221	int:9:int:0.069:0.621,sta:13:sta:0.41:5.33,spFrost:20:spFrost:1:20,armor:54:armor:0.005:0.27
 R	mage/frost	12	274645	0	gear	3.86	sta:9:sta:0.41:3.69,armor:34:armor:0.005:0.17
 R	mage/frost	12	280081	0	gear	5.8500000000000005	crit:0.5:spellCrit:0.48:0.24,sta:13:sta:0.41:5.33,armor:56:armor:0.005:0.28
@@ -2001,6 +2020,7 @@ R	mage/frost	25	14340	0	gear	45.394	sta:19:sta:0.75:14.25,spFrost:30:spFrost:1:3
 R	mage/frost	25	14673	0	gear	4.192	sta:5:sta:0.75:3.75,armor:34:armor:0.013:0.442
 R	mage/frost	25	15945	0	oh	1.8599999999999999	sta:2:sta:0.75:1.5,spi:2:spi:0.18:0.36
 R	mage/frost	25	19557	0	mh	2.25	sta:3:sta:0.75:2.25
+R	mage/frost	25	22321	0	gear	0.0	
 R	mage/frost	25	254109	0	gear	31.082	int:9:int:0.07:0.63,sta:13:sta:0.75:9.75,spFrost:20:spFrost:1:20,armor:54:armor:0.013:0.702
 R	mage/frost	25	274645	0	gear	7.192	sta:9:sta:0.75:6.75,armor:34:armor:0.013:0.442
 R	mage/frost	25	280081	0	gear	11.028	crit:0.5:spellCrit:1.1:0.55,sta:13:sta:0.75:9.75,armor:56:armor:0.013:0.728
@@ -2087,6 +2107,7 @@ R	mage/frost	34	14340	0	gear	45.848	sta:19:sta:0.76:14.44,spFrost:30:spFrost:1:3
 R	mage/frost	34	14673	0	gear	4.343999999999999	sta:5:sta:0.76:3.8,armor:34:armor:0.016:0.544
 R	mage/frost	34	15945	0	oh	2.08	sta:2:sta:0.76:1.52,spi:2:spi:0.28:0.56
 R	mage/frost	34	19557	0	mh	2.2800000000000002	sta:3:sta:0.76:2.28
+R	mage/frost	34	22321	0	gear	0.0	
 R	mage/frost	34	254109	0	gear	32.364	int:9:int:0.18:1.62,sta:13:sta:0.76:9.88,spFrost:20:spFrost:1:20,armor:54:armor:0.016:0.864
 R	mage/frost	34	274645	0	gear	7.384	sta:9:sta:0.76:6.84,armor:34:armor:0.016:0.544
 R	mage/frost	34	280081	0	gear	11.826000000000002	crit:0.5:spellCrit:2.1:1.05,sta:13:sta:0.76:9.88,armor:56:armor:0.016:0.896
@@ -2173,6 +2194,7 @@ R	mage/frost	45	14340	0	gear	32.896	sta:19:sta:0.12:2.28,spFrost:30:spFrost:1:30
 R	mage/frost	45	14673	0	gear	0.838	sta:5:sta:0.12:0.6,armor:34:armor:0.007:0.238
 R	mage/frost	45	15945	0	oh	1.34	sta:2:sta:0.12:0.24,spi:2:spi:0.55:1.1
 R	mage/frost	45	19557	0	mh	0.36	sta:3:sta:0.12:0.36
+R	mage/frost	45	22321	0	gear	0.0	
 R	mage/frost	45	254109	0	gear	25.358	int:9:int:0.38:3.42,sta:13:sta:0.12:1.56,spFrost:20:spFrost:1:20,armor:54:armor:0.007:0.378
 R	mage/frost	45	274645	0	gear	1.318	sta:9:sta:0.12:1.08,armor:34:armor:0.007:0.238
 R	mage/frost	45	280081	0	gear	3.802	crit:0.5:spellCrit:3.7:1.85,sta:13:sta:0.12:1.56,armor:56:armor:0.007:0.392
@@ -2259,6 +2281,7 @@ R	mage/frost	55	14340	0	gear	33.92	sta:19:sta:0.16:3.04,spFrost:30:spFrost:1:30,
 R	mage/frost	55	14673	0	gear	1.1400000000000001	sta:5:sta:0.16:0.8,armor:34:armor:0.01:0.34
 R	mage/frost	55	15945	0	oh	1.56	sta:2:sta:0.16:0.32,spi:2:spi:0.62:1.24
 R	mage/frost	55	19557	0	mh	0.48	sta:3:sta:0.16:0.48
+R	mage/frost	55	22321	0	gear	0.0	
 R	mage/frost	55	254109	0	gear	26.669999999999998	int:9:int:0.45:4.05,sta:13:sta:0.16:2.08,spFrost:20:spFrost:1:20,armor:54:armor:0.01:0.54
 R	mage/frost	55	274645	0	gear	1.78	sta:9:sta:0.16:1.44,armor:34:armor:0.01:0.34
 R	mage/frost	55	280081	0	gear	5.290000000000001	crit:0.5:spellCrit:5.3:2.65,sta:13:sta:0.16:2.08,armor:56:armor:0.01:0.56
@@ -2345,6 +2368,7 @@ R	mage/frost	60	14340	0	gear	33.98	sta:19:sta:0.14:2.66,spFrost:30:spFrost:1:30,
 R	mage/frost	60	14673	0	gear	1.21	sta:5:sta:0.14:0.7,armor:34:armor:0.015:0.51
 R	mage/frost	60	15945	0	oh	2.4800000000000004	sta:2:sta:0.14:0.28,spi:2:spi:1.1:2.2
 R	mage/frost	60	19557	0	mh	0.42000000000000004	sta:3:sta:0.14:0.42
+R	mage/frost	60	22321	0	gear	0.0	
 R	mage/frost	60	254109	0	gear	26.05	int:9:int:0.38:3.42,sta:13:sta:0.14:1.82,spFrost:20:spFrost:1:20,armor:54:armor:0.015:0.81
 R	mage/frost	60	274645	0	gear	1.7700000000000002	sta:9:sta:0.14:1.26,armor:34:armor:0.015:0.51
 R	mage/frost	60	280081	0	gear	5.76	crit:0.5:spellCrit:6.2:3.1,sta:13:sta:0.14:1.82,armor:56:armor:0.015:0.84
@@ -2431,6 +2455,7 @@ R	mage/fire	12	14340	0	gear	6.038	sta:19:sta:0.29:5.51,armor:88:armor:0.006:0.52
 R	mage/fire	12	14673	0	gear	1.654	sta:5:sta:0.29:1.45,armor:34:armor:0.006:0.204
 R	mage/fire	12	15945	0	oh	1.1400000000000001	sta:2:sta:0.29:0.58,spi:2:spi:0.28:0.56
 R	mage/fire	12	19557	0	mh	0.8699999999999999	sta:3:sta:0.29:0.87
+R	mage/fire	12	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	12	254109	0	gear	4.768999999999999	int:9:int:0.075:0.675,sta:13:sta:0.29:3.77,armor:54:armor:0.006:0.324
 R	mage/fire	12	274645	0	gear	2.814	sta:9:sta:0.29:2.61,armor:34:armor:0.006:0.204
 R	mage/fire	12	280081	0	gear	4.326	crit:0.5:spellCrit:0.44:0.22,sta:13:sta:0.29:3.77,armor:56:armor:0.006:0.336
@@ -2517,6 +2542,7 @@ R	mage/fire	25	14340	0	gear	19.694000000000003	sta:19:sta:0.93:17.67,armor:88:ar
 R	mage/fire	25	14673	0	gear	5.432	sta:5:sta:0.93:4.65,armor:34:armor:0.023:0.782
 R	mage/fire	25	15945	0	oh	2.24	sta:2:sta:0.93:1.86,spi:2:spi:0.19:0.38
 R	mage/fire	25	19557	0	mh	2.79	sta:3:sta:0.93:2.79
+R	mage/fire	25	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	25	254109	0	gear	13.332	sta:13:sta:0.93:12.09,armor:54:armor:0.023:1.242
 R	mage/fire	25	274645	0	gear	9.152000000000001	sta:9:sta:0.93:8.37,armor:34:armor:0.023:0.782
 R	mage/fire	25	280081	0	gear	13.878	crit:0.5:spellCrit:1:0.5,sta:13:sta:0.93:12.09,armor:56:armor:0.023:1.288
@@ -2603,6 +2629,7 @@ R	mage/fire	34	14340	0	gear	23.716	sta:19:sta:1.1:20.9,armor:88:armor:0.032:2.81
 R	mage/fire	34	14673	0	gear	6.588	sta:5:sta:1.1:5.5,armor:34:armor:0.032:1.088
 R	mage/fire	34	15945	0	oh	2.54	sta:2:sta:1.1:2.2,spi:2:spi:0.17:0.34
 R	mage/fire	34	19557	0	mh	3.3000000000000003	sta:3:sta:1.1:3.3
+R	mage/fire	34	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	34	254109	0	gear	16.469	int:9:int:0.049:0.441,sta:13:sta:1.1:14.3,armor:54:armor:0.032:1.728
 R	mage/fire	34	274645	0	gear	10.988	sta:9:sta:1.1:9.9,armor:34:armor:0.032:1.088
 R	mage/fire	34	280081	0	gear	17.192	crit:0.5:spellCrit:2.2:1.1,sta:13:sta:1.1:14.3,armor:56:armor:0.032:1.792
@@ -2689,6 +2716,7 @@ R	mage/fire	45	14340	0	gear	27.78	sta:19:sta:1.3:24.7,armor:88:armor:0.035:3.08
 R	mage/fire	45	14673	0	gear	7.69	sta:5:sta:1.3:6.5,armor:34:armor:0.035:1.19
 R	mage/fire	45	15945	0	oh	3.02	sta:2:sta:1.3:2.6,spi:2:spi:0.21:0.42
 R	mage/fire	45	19557	0	mh	3.9000000000000004	sta:3:sta:1.3:3.9
+R	mage/fire	45	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	45	254109	0	gear	20.860000000000003	int:9:int:0.23:2.07,sta:13:sta:1.3:16.9,armor:54:armor:0.035:1.89
 R	mage/fire	45	274645	0	gear	12.89	sta:9:sta:1.3:11.7,armor:34:armor:0.035:1.19
 R	mage/fire	45	280081	0	gear	20.310000000000002	crit:0.5:spellCrit:2.9:1.45,sta:13:sta:1.3:16.9,armor:56:armor:0.035:1.96
@@ -2775,6 +2803,7 @@ R	mage/fire	55	14340	0	gear	27.516	sta:19:sta:1.3:24.7,armor:88:armor:0.032:2.81
 R	mage/fire	55	14673	0	gear	7.588	sta:5:sta:1.3:6.5,armor:34:armor:0.032:1.088
 R	mage/fire	55	15945	0	oh	3.1	sta:2:sta:1.3:2.6,spi:2:spi:0.25:0.5
 R	mage/fire	55	19557	0	mh	3.9000000000000004	sta:3:sta:1.3:3.9
+R	mage/fire	55	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	55	254109	0	gear	22.048000000000002	int:9:int:0.38:3.42,sta:13:sta:1.3:16.9,armor:54:armor:0.032:1.728
 R	mage/fire	55	274645	0	gear	12.788	sta:9:sta:1.3:11.7,armor:34:armor:0.032:1.088
 R	mage/fire	55	280081	0	gear	20.492000000000004	crit:0.5:spellCrit:3.6:1.8,sta:13:sta:1.3:16.9,armor:56:armor:0.032:1.792
@@ -2861,6 +2890,7 @@ R	mage/fire	60	14340	0	gear	34.008	sta:19:sta:1.6:30.4,armor:88:armor:0.041:3.60
 R	mage/fire	60	14673	0	gear	9.394	sta:5:sta:1.6:8,armor:34:armor:0.041:1.394
 R	mage/fire	60	15945	0	oh	3.9000000000000004	sta:2:sta:1.6:3.2,spi:2:spi:0.35:0.7
 R	mage/fire	60	19557	0	mh	4.800000000000001	sta:3:sta:1.6:4.8
+R	mage/fire	60	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	mage/fire	60	254109	0	gear	24.994	int:9:int:0.22:1.98,sta:13:sta:1.6:20.8,armor:54:armor:0.041:2.214
 R	mage/fire	60	274645	0	gear	15.794	sta:9:sta:1.6:14.4,armor:34:armor:0.041:1.394
 R	mage/fire	60	280081	0	gear	25.346	crit:0.5:spellCrit:4.5:2.25,sta:13:sta:1.6:20.8,armor:56:armor:0.041:2.296
@@ -2947,6 +2977,7 @@ R	mage/arcane	12	14340	0	gear	3.4060000000000006	sta:19:sta:0.17:3.23,armor:88:a
 R	mage/arcane	12	14673	0	gear	0.9180000000000001	sta:5:sta:0.17:0.85,armor:34:armor:0.002:0.068
 R	mage/arcane	12	15945	0	oh	1.52	sta:2:sta:0.17:0.34,spi:2:spi:0.59:1.18
 R	mage/arcane	12	19557	0	mh	0.51	sta:3:sta:0.17:0.51
+R	mage/arcane	12	22321	0	gear	0.0	
 R	mage/arcane	12	254109	0	gear	3.092	int:9:int:0.086:0.774,sta:13:sta:0.17:2.21,armor:54:armor:0.002:0.108
 R	mage/arcane	12	274645	0	gear	1.598	sta:9:sta:0.17:1.53,armor:34:armor:0.002:0.068
 R	mage/arcane	12	280081	0	gear	2.682	crit:0.5:spellCrit:0.72:0.36,sta:13:sta:0.17:2.21,armor:56:armor:0.002:0.112
@@ -3033,6 +3064,7 @@ R	mage/arcane	25	14340	0	gear	5.2780000000000005	sta:19:sta:0.25:4.75,armor:88:a
 R	mage/arcane	25	14673	0	gear	1.454	sta:5:sta:0.25:1.25,armor:34:armor:0.006:0.204
 R	mage/arcane	25	15945	0	oh	1.3	sta:2:sta:0.25:0.5,spi:2:spi:0.4:0.8
 R	mage/arcane	25	19557	0	mh	0.75	sta:3:sta:0.25:0.75
+R	mage/arcane	25	22321	0	gear	0.0	
 R	mage/arcane	25	254109	0	gear	6.994	int:9:int:0.38:3.42,sta:13:sta:0.25:3.25,armor:54:armor:0.006:0.324
 R	mage/arcane	25	274645	0	gear	2.454	sta:9:sta:0.25:2.25,armor:34:armor:0.006:0.204
 R	mage/arcane	25	280081	0	gear	4.066	crit:0.5:spellCrit:0.96:0.48,sta:13:sta:0.25:3.25,armor:56:armor:0.006:0.336
@@ -3119,6 +3151,7 @@ R	mage/arcane	34	14340	0	gear	18.114	sta:19:sta:0.87:16.53,armor:88:armor:0.018:
 R	mage/arcane	34	14673	0	gear	4.962	sta:5:sta:0.87:4.35,armor:34:armor:0.018:0.612
 R	mage/arcane	34	15945	0	oh	3.04	sta:2:sta:0.87:1.74,spi:2:spi:0.65:1.3
 R	mage/arcane	34	19557	0	mh	2.61	sta:3:sta:0.87:2.61
+R	mage/arcane	34	22321	0	gear	0.0	
 R	mage/arcane	34	254109	0	gear	16.422	int:9:int:0.46:4.14,sta:13:sta:0.87:11.31,armor:54:armor:0.018:0.972
 R	mage/arcane	34	274645	0	gear	8.442	sta:9:sta:0.87:7.83,armor:34:armor:0.018:0.612
 R	mage/arcane	34	280081	0	gear	13.368000000000002	crit:0.5:spellCrit:2.1:1.05,sta:13:sta:0.87:11.31,armor:56:armor:0.018:1.008
@@ -3205,6 +3238,7 @@ R	mage/arcane	45	14340	0	gear	21.186	sta:19:sta:0.99:18.81,armor:88:armor:0.027:
 R	mage/arcane	45	14673	0	gear	5.868	sta:5:sta:0.99:4.95,armor:34:armor:0.027:0.918
 R	mage/arcane	45	15945	0	oh	3.3	sta:2:sta:0.99:1.98,spi:2:spi:0.66:1.32
 R	mage/arcane	45	19557	0	mh	2.9699999999999998	sta:3:sta:0.99:2.97
+R	mage/arcane	45	22321	0	gear	0.0	
 R	mage/arcane	45	254109	0	gear	19.007999999999996	int:9:int:0.52:4.68,sta:13:sta:0.99:12.87,armor:54:armor:0.027:1.458
 R	mage/arcane	45	274645	0	gear	9.828	sta:9:sta:0.99:8.91,armor:34:armor:0.027:0.918
 R	mage/arcane	45	280081	0	gear	16.081999999999997	crit:0.5:spellCrit:3.4:1.7,sta:13:sta:0.99:12.87,armor:56:armor:0.027:1.512
@@ -3291,6 +3325,7 @@ R	mage/arcane	55	14340	0	gear	13.290000000000001	sta:19:sta:0.63:11.97,armor:88:
 R	mage/arcane	55	14673	0	gear	3.66	sta:5:sta:0.63:3.15,armor:34:armor:0.015:0.51
 R	mage/arcane	55	15945	0	oh	2.74	sta:2:sta:0.63:1.26,spi:2:spi:0.74:1.48
 R	mage/arcane	55	19557	0	mh	1.8900000000000001	sta:3:sta:0.63:1.89
+R	mage/arcane	55	22321	0	gear	0.0	
 R	mage/arcane	55	254109	0	gear	15.57	int:9:int:0.73:6.57,sta:13:sta:0.63:8.19,armor:54:armor:0.015:0.81
 R	mage/arcane	55	274645	0	gear	6.18	sta:9:sta:0.63:5.67,armor:34:armor:0.015:0.51
 R	mage/arcane	55	280081	0	gear	11.579999999999998	crit:0.5:spellCrit:5.1:2.55,sta:13:sta:0.63:8.19,armor:56:armor:0.015:0.84
@@ -3377,6 +3412,7 @@ R	mage/arcane	60	14340	0	gear	17.034000000000002	sta:19:sta:0.79:15.01,armor:88:
 R	mage/arcane	60	14673	0	gear	4.732	sta:5:sta:0.79:3.95,armor:34:armor:0.023:0.782
 R	mage/arcane	60	15945	0	oh	2.9400000000000004	sta:2:sta:0.79:1.58,spi:2:spi:0.68:1.36
 R	mage/arcane	60	19557	0	mh	2.37	sta:3:sta:0.79:2.37
+R	mage/arcane	60	22321	0	gear	0.0	
 R	mage/arcane	60	254109	0	gear	17.992	int:9:int:0.72:6.48,sta:13:sta:0.79:10.27,armor:54:armor:0.023:1.242
 R	mage/arcane	60	274645	0	gear	7.892	sta:9:sta:0.79:7.11,armor:34:armor:0.023:0.782
 R	mage/arcane	60	280081	0	gear	14.658	crit:0.5:spellCrit:6.2:3.1,sta:13:sta:0.79:10.27,armor:56:armor:0.023:1.288
@@ -3463,6 +3499,7 @@ R	warlock/affliction	12	14340	0	gear	9.326	sta:19:sta:0.47:8.93,armor:88:armor:0
 R	warlock/affliction	12	14673	0	gear	2.5029999999999997	sta:5:sta:0.47:2.35,armor:34:armor:0.0045:0.153
 R	warlock/affliction	12	15945	0	oh	1.0699999999999998	sta:2:sta:0.47:0.94,spi:2:spi:0.065:0.13
 R	warlock/affliction	12	19557	0	mh	1.41	sta:3:sta:0.47:1.41
+R	warlock/affliction	12	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	12	254109	0	gear	8.062999999999999	int:9:int:0.19:1.71,sta:13:sta:0.47:6.11,armor:54:armor:0.0045:0.243
 R	warlock/affliction	12	274645	0	gear	4.382999999999999	sta:9:sta:0.47:4.23,armor:34:armor:0.0045:0.153
 R	warlock/affliction	12	280081	0	gear	6.911999999999999	crit:0.5:spellCrit:1.1:0.55,sta:13:sta:0.47:6.11,armor:56:armor:0.0045:0.252
@@ -3549,6 +3586,7 @@ R	warlock/affliction	25	14340	0	gear	9.02	sta:19:sta:0.44:8.36,armor:88:armor:0.
 R	warlock/affliction	25	14673	0	gear	2.455	sta:5:sta:0.44:2.2,armor:34:armor:0.0075:0.255
 R	warlock/affliction	25	15945	0	oh	1.008	sta:2:sta:0.44:0.88,spi:2:spi:0.064:0.128
 R	warlock/affliction	25	19557	0	mh	1.32	sta:3:sta:0.44:1.32
+R	warlock/affliction	25	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	25	254109	0	gear	7.385000000000001	int:9:int:0.14:1.26,sta:13:sta:0.44:5.72,armor:54:armor:0.0075:0.405
 R	warlock/affliction	25	274645	0	gear	4.215	sta:9:sta:0.44:3.96,armor:34:armor:0.0075:0.255
 R	warlock/affliction	25	280081	0	gear	7.49	crit:0.5:spellCrit:2.7:1.35,sta:13:sta:0.44:5.72,armor:56:armor:0.0075:0.42
@@ -3635,6 +3673,7 @@ R	warlock/affliction	34	14340	0	gear	5.496	sta:19:sta:0.28:5.32,armor:88:armor:0
 R	warlock/affliction	34	14673	0	gear	1.4680000000000002	sta:5:sta:0.28:1.4,armor:34:armor:0.002:0.068
 R	warlock/affliction	34	15945	0	oh	0.8400000000000001	sta:2:sta:0.28:0.56,spi:2:spi:0.14:0.28
 R	warlock/affliction	34	19557	0	mh	0.8400000000000001	sta:3:sta:0.28:0.84
+R	warlock/affliction	34	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	34	254109	0	gear	4.2250000000000005	int:9:int:0.053:0.477,sta:13:sta:0.28:3.64,armor:54:armor:0.002:0.108
 R	warlock/affliction	34	274645	0	gear	2.5880000000000005	sta:9:sta:0.28:2.52,armor:34:armor:0.002:0.068
 R	warlock/affliction	34	280081	0	gear	5.152000000000001	crit:0.5:spellCrit:2.8:1.4,sta:13:sta:0.28:3.64,armor:56:armor:0.002:0.112
@@ -3721,6 +3760,7 @@ R	warlock/affliction	45	14340	0	gear	4.94	sta:19:sta:0.26:4.94
 R	warlock/affliction	45	14673	0	gear	1.3	sta:5:sta:0.26:1.3
 R	warlock/affliction	45	15945	0	oh	0.8400000000000001	sta:2:sta:0.26:0.52,spi:2:spi:0.16:0.32
 R	warlock/affliction	45	19557	0	mh	0.78	sta:3:sta:0.26:0.78
+R	warlock/affliction	45	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	45	254109	0	gear	4.145	int:9:int:0.085:0.765,sta:13:sta:0.26:3.38
 R	warlock/affliction	45	274645	0	gear	2.34	sta:9:sta:0.26:2.34
 R	warlock/affliction	45	280081	0	gear	5.029999999999999	crit:0.5:spellCrit:3.3:1.65,sta:13:sta:0.26:3.38
@@ -3807,6 +3847,7 @@ R	warlock/affliction	55	14340	0	gear	3.61	sta:19:sta:0.19:3.61
 R	warlock/affliction	55	14673	0	gear	0.95	sta:5:sta:0.19:0.95
 R	warlock/affliction	55	15945	0	oh	0.66	sta:2:sta:0.19:0.38,spi:2:spi:0.14:0.28
 R	warlock/affliction	55	19557	0	mh	0.5700000000000001	sta:3:sta:0.19:0.57
+R	warlock/affliction	55	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	55	254109	0	gear	3.1630000000000003	int:9:int:0.077:0.693,sta:13:sta:0.19:2.47
 R	warlock/affliction	55	274645	0	gear	1.71	sta:9:sta:0.19:1.71
 R	warlock/affliction	55	280081	0	gear	4.62	crit:0.5:spellCrit:4.3:2.15,sta:13:sta:0.19:2.47
@@ -3893,6 +3934,7 @@ R	warlock/affliction	60	14340	0	gear	2.66	sta:19:sta:0.14:2.66
 R	warlock/affliction	60	14673	0	gear	0.7000000000000001	sta:5:sta:0.14:0.7
 R	warlock/affliction	60	15945	0	oh	0.54	sta:2:sta:0.14:0.28,spi:2:spi:0.13:0.26
 R	warlock/affliction	60	19557	0	mh	0.42000000000000004	sta:3:sta:0.14:0.42
+R	warlock/affliction	60	22321	0	gear	0.8	effect:1:Flame Lash proc (~1.95 PPM):0.8:0.8
 R	warlock/affliction	60	254109	0	gear	2.684	int:9:int:0.096:0.864,sta:13:sta:0.14:1.82
 R	warlock/affliction	60	274645	0	gear	1.2600000000000002	sta:9:sta:0.14:1.26
 R	warlock/affliction	60	280081	0	gear	4.37	crit:0.5:spellCrit:5.1:2.55,sta:13:sta:0.14:1.82
@@ -3979,6 +4021,7 @@ R	warlock/demonology	12	14340	0	gear	7.382000000000001	sta:19:sta:0.37:7.03,armo
 R	warlock/demonology	12	14673	0	gear	1.9860000000000002	sta:5:sta:0.37:1.85,armor:34:armor:0.004:0.136
 R	warlock/demonology	12	15945	0	oh	1.08	sta:2:sta:0.37:0.74,spi:2:spi:0.17:0.34
 R	warlock/demonology	12	19557	0	mh	1.1099999999999999	sta:3:sta:0.37:1.11
+R	warlock/demonology	12	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	12	254109	0	gear	7.546	int:9:int:0.28:2.52,sta:13:sta:0.37:4.81,armor:54:armor:0.004:0.216
 R	warlock/demonology	12	274645	0	gear	3.466	sta:9:sta:0.37:3.33,armor:34:armor:0.004:0.136
 R	warlock/demonology	12	280081	0	gear	5.434	crit:0.5:spellCrit:0.8:0.4,sta:13:sta:0.37:4.81,armor:56:armor:0.004:0.224
@@ -4065,6 +4108,7 @@ R	warlock/demonology	25	14340	0	gear	11.580000000000002	sta:19:sta:0.54:10.26,ar
 R	warlock/demonology	25	14673	0	gear	3.21	sta:5:sta:0.54:2.7,armor:34:armor:0.015:0.51
 R	warlock/demonology	25	15945	0	oh	1.44	sta:2:sta:0.54:1.08,spi:2:spi:0.18:0.36
 R	warlock/demonology	25	19557	0	mh	1.62	sta:3:sta:0.54:1.62
+R	warlock/demonology	25	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	25	254109	0	gear	9.540000000000001	int:9:int:0.19:1.71,sta:13:sta:0.54:7.02,armor:54:armor:0.015:0.81
 R	warlock/demonology	25	274645	0	gear	5.37	sta:9:sta:0.54:4.86,armor:34:armor:0.015:0.51
 R	warlock/demonology	25	280081	0	gear	8.510000000000002	crit:0.5:spellCrit:1.3:0.65,sta:13:sta:0.54:7.02,armor:56:armor:0.015:0.84
@@ -4151,6 +4195,7 @@ R	warlock/demonology	34	14340	0	gear	12.604	sta:19:sta:0.58:11.02,armor:88:armor
 R	warlock/demonology	34	14673	0	gear	3.512	sta:5:sta:0.58:2.9,armor:34:armor:0.018:0.612
 R	warlock/demonology	34	15945	0	oh	2.02	sta:2:sta:0.58:1.16,spi:2:spi:0.43:0.86
 R	warlock/demonology	34	19557	0	mh	1.7399999999999998	sta:3:sta:0.58:1.74
+R	warlock/demonology	34	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	34	254109	0	gear	10.041999999999998	int:9:int:0.17:1.53,sta:13:sta:0.58:7.54,armor:54:armor:0.018:0.972
 R	warlock/demonology	34	274645	0	gear	5.832	sta:9:sta:0.58:5.22,armor:34:armor:0.018:0.612
 R	warlock/demonology	34	280081	0	gear	9.448	crit:0.5:spellCrit:1.8:0.9,sta:13:sta:0.58:7.54,armor:56:armor:0.018:1.008
@@ -4237,6 +4282,7 @@ R	warlock/demonology	45	14340	0	gear	17.312	sta:19:sta:0.8:15.2,armor:88:armor:0
 R	warlock/demonology	45	14673	0	gear	4.816	sta:5:sta:0.8:4,armor:34:armor:0.024:0.816
 R	warlock/demonology	45	15945	0	oh	2.34	sta:2:sta:0.8:1.6,spi:2:spi:0.37:0.74
 R	warlock/demonology	45	19557	0	mh	2.4000000000000004	sta:3:sta:0.8:2.4
+R	warlock/demonology	45	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	45	254109	0	gear	13.046	int:9:int:0.15:1.35,sta:13:sta:0.8:10.4,armor:54:armor:0.024:1.296
 R	warlock/demonology	45	274645	0	gear	8.016	sta:9:sta:0.8:7.2,armor:34:armor:0.024:0.816
 R	warlock/demonology	45	280081	0	gear	12.894	crit:0.5:spellCrit:2.3:1.15,sta:13:sta:0.8:10.4,armor:56:armor:0.024:1.344
@@ -4323,6 +4369,7 @@ R	warlock/demonology	55	14340	0	gear	15.908000000000001	sta:19:sta:0.74:14.06,ar
 R	warlock/demonology	55	14673	0	gear	4.414000000000001	sta:5:sta:0.74:3.7,armor:34:armor:0.021:0.714
 R	warlock/demonology	55	15945	0	oh	2.04	sta:2:sta:0.74:1.48,spi:2:spi:0.28:0.56
 R	warlock/demonology	55	19557	0	mh	2.2199999999999998	sta:3:sta:0.74:2.22
+R	warlock/demonology	55	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	55	254109	0	gear	12.373999999999999	int:9:int:0.18:1.62,sta:13:sta:0.74:9.62,armor:54:armor:0.021:1.134
 R	warlock/demonology	55	274645	0	gear	7.3740000000000006	sta:9:sta:0.74:6.66,armor:34:armor:0.021:0.714
 R	warlock/demonology	55	280081	0	gear	12.446	crit:0.5:spellCrit:3.3:1.65,sta:13:sta:0.74:9.62,armor:56:armor:0.021:1.176
@@ -4409,6 +4456,7 @@ R	warlock/demonology	60	14340	0	gear	13.174	sta:19:sta:0.61:11.59,armor:88:armor
 R	warlock/demonology	60	14673	0	gear	3.662	sta:5:sta:0.61:3.05,armor:34:armor:0.018:0.612
 R	warlock/demonology	60	15945	0	oh	1.64	sta:2:sta:0.61:1.22,spi:2:spi:0.21:0.42
 R	warlock/demonology	60	19557	0	mh	1.83	sta:3:sta:0.61:1.83
+R	warlock/demonology	60	22321	0	gear	0.5	effect:1:Flame Lash proc (~1.95 PPM):0.5:0.5
 R	warlock/demonology	60	254109	0	gear	10.882	int:9:int:0.22:1.98,sta:13:sta:0.61:7.93,armor:54:armor:0.018:0.972
 R	warlock/demonology	60	274645	0	gear	6.102	sta:9:sta:0.61:5.49,armor:34:armor:0.018:0.612
 R	warlock/demonology	60	280081	0	gear	11.238	crit:0.5:spellCrit:4.6:2.3,sta:13:sta:0.61:7.93,armor:56:armor:0.018:1.008
@@ -4495,6 +4543,7 @@ R	warlock/destruction	12	14340	0	gear	6.286	sta:19:sta:0.31:5.89,armor:88:armor:
 R	warlock/destruction	12	14673	0	gear	1.703	sta:5:sta:0.31:1.55,armor:34:armor:0.0045:0.153
 R	warlock/destruction	12	15945	0	oh	0.9199999999999999	sta:2:sta:0.31:0.62,spi:2:spi:0.15:0.3
 R	warlock/destruction	12	19557	0	mh	0.9299999999999999	sta:3:sta:0.31:0.93
+R	warlock/destruction	12	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	12	254109	0	gear	5.803000000000001	int:9:int:0.17:1.53,sta:13:sta:0.31:4.03,armor:54:armor:0.0045:0.243
 R	warlock/destruction	12	274645	0	gear	2.943	sta:9:sta:0.31:2.79,armor:34:armor:0.0045:0.153
 R	warlock/destruction	12	280081	0	gear	4.682	crit:0.5:spellCrit:0.8:0.4,sta:13:sta:0.31:4.03,armor:56:armor:0.0045:0.252
@@ -4581,6 +4630,7 @@ R	warlock/destruction	25	14340	0	gear	3.114	sta:19:sta:0.15:2.85,armor:88:armor:
 R	warlock/destruction	25	14673	0	gear	0.852	sta:5:sta:0.15:0.75,armor:34:armor:0.003:0.102
 R	warlock/destruction	25	15945	0	oh	0.6799999999999999	sta:2:sta:0.15:0.3,spi:2:spi:0.19:0.38
 R	warlock/destruction	25	19557	0	mh	0.44999999999999996	sta:3:sta:0.15:0.45
+R	warlock/destruction	25	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	25	254109	0	gear	4.542	int:9:int:0.27:2.43,sta:13:sta:0.15:1.95,armor:54:armor:0.003:0.162
 R	warlock/destruction	25	274645	0	gear	1.452	sta:9:sta:0.15:1.35,armor:34:armor:0.003:0.102
 R	warlock/destruction	25	280081	0	gear	2.818	crit:0.5:spellCrit:1.4:0.7,sta:13:sta:0.15:1.95,armor:56:armor:0.003:0.168
@@ -4667,6 +4717,7 @@ R	warlock/destruction	34	14340	0	gear	4.254	sta:19:sta:0.21:3.99,armor:88:armor:
 R	warlock/destruction	34	14673	0	gear	1.1520000000000001	sta:5:sta:0.21:1.05,armor:34:armor:0.003:0.102
 R	warlock/destruction	34	15945	0	oh	0.98	sta:2:sta:0.21:0.42,spi:2:spi:0.28:0.56
 R	warlock/destruction	34	19557	0	mh	0.63	sta:3:sta:0.21:0.63
+R	warlock/destruction	34	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	34	254109	0	gear	4.422	int:9:int:0.17:1.53,sta:13:sta:0.21:2.73,armor:54:armor:0.003:0.162
 R	warlock/destruction	34	274645	0	gear	1.992	sta:9:sta:0.21:1.89,armor:34:armor:0.003:0.102
 R	warlock/destruction	34	280081	0	gear	4.348	crit:0.5:spellCrit:2.9:1.45,sta:13:sta:0.21:2.73,armor:56:armor:0.003:0.168
@@ -4753,6 +4804,7 @@ R	warlock/destruction	45	14340	0	gear	4.37	sta:19:sta:0.23:4.37
 R	warlock/destruction	45	14673	0	gear	1.1500000000000001	sta:5:sta:0.23:1.15
 R	warlock/destruction	45	15945	0	oh	1.02	sta:2:sta:0.23:0.46,spi:2:spi:0.28:0.56
 R	warlock/destruction	45	19557	0	mh	0.6900000000000001	sta:3:sta:0.23:0.69
+R	warlock/destruction	45	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	45	254109	0	gear	4.79	int:9:int:0.2:1.8,sta:13:sta:0.23:2.99
 R	warlock/destruction	45	274645	0	gear	2.0700000000000003	sta:9:sta:0.23:2.07
 R	warlock/destruction	45	280081	0	gear	4.44	crit:0.5:spellCrit:2.9:1.45,sta:13:sta:0.23:2.99
@@ -4839,6 +4891,7 @@ R	warlock/destruction	55	14340	0	gear	6.08	sta:19:sta:0.32:6.08
 R	warlock/destruction	55	14673	0	gear	1.6	sta:5:sta:0.32:1.6
 R	warlock/destruction	55	15945	0	oh	1.1800000000000002	sta:2:sta:0.32:0.64,spi:2:spi:0.27:0.54
 R	warlock/destruction	55	19557	0	mh	0.96	sta:3:sta:0.32:0.96
+R	warlock/destruction	55	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	55	254109	0	gear	5.42	int:9:int:0.14:1.26,sta:13:sta:0.32:4.16
 R	warlock/destruction	55	274645	0	gear	2.88	sta:9:sta:0.32:2.88
 R	warlock/destruction	55	280081	0	gear	5.96	crit:0.5:spellCrit:3.6:1.8,sta:13:sta:0.32:4.16
@@ -4925,6 +4978,7 @@ R	warlock/destruction	60	14340	0	gear	7.41	sta:19:sta:0.39:7.41
 R	warlock/destruction	60	14673	0	gear	1.9500000000000002	sta:5:sta:0.39:1.95
 R	warlock/destruction	60	15945	0	oh	1.6600000000000001	sta:2:sta:0.39:0.78,spi:2:spi:0.44:0.88
 R	warlock/destruction	60	19557	0	mh	1.17	sta:3:sta:0.39:1.17
+R	warlock/destruction	60	22321	0	gear	1.7	effect:1:Flame Lash proc (~1.95 PPM):1.7:1.7
 R	warlock/destruction	60	254109	0	gear	5.745	int:9:int:0.075:0.675,sta:13:sta:0.39:5.07
 R	warlock/destruction	60	274645	0	gear	3.5100000000000002	sta:9:sta:0.39:3.51
 R	warlock/destruction	60	280081	0	gear	7.32	crit:0.5:spellCrit:4.5:2.25,sta:13:sta:0.39:5.07
@@ -5108,6 +5162,7 @@ R	druid/balance	12	14673	0	gear	2.412	sta:5:sta:0.36:1.8,armor:34:armor:0.018:0.
 R	druid/balance	12	15945	0	oh	0.96	sta:2:sta:0.36:0.72,spi:2:spi:0.12:0.24
 R	druid/balance	12	16711	0	gear	5.456999999999999	sta:9:sta:0.36:3.24,hit:0.3:spellHit:0.49:0.147,armor:115:armor:0.018:2.07
 R	druid/balance	12	18726	0	gear	6.7139999999999995	sta:15:sta:0.36:5.4,armor:73:armor:0.018:1.314
+R	druid/balance	12	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	12	22397	0	ranged	0.0	
 R	druid/balance	12	252506	0	gear	6.048	sta:10:sta:0.36:3.6,spi:9:spi:0.12:1.08,armor:76:armor:0.018:1.368
 R	druid/balance	12	254109	0	gear	6.911999999999999	int:9:int:0.14:1.26,sta:13:sta:0.36:4.68,armor:54:armor:0.018:0.972
@@ -5297,6 +5352,7 @@ R	druid/balance	25	14673	0	gear	1.923	sta:5:sta:0.32:1.6,armor:34:armor:0.0095:0
 R	druid/balance	25	15945	0	oh	0.92	sta:2:sta:0.32:0.64,spi:2:spi:0.14:0.28
 R	druid/balance	25	16711	0	gear	3.9725	sta:9:sta:0.32:2.88,armor:115:armor:0.0095:1.093
 R	druid/balance	25	18726	0	gear	5.4935	sta:15:sta:0.32:4.8,armor:73:armor:0.0095:0.694
+R	druid/balance	25	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	25	22397	0	ranged	0.0	
 R	druid/balance	25	252506	0	gear	5.182	sta:10:sta:0.32:3.2,spi:9:spi:0.14:1.26,armor:76:armor:0.0095:0.722
 R	druid/balance	25	254109	0	gear	5.402	int:9:int:0.081:0.729,sta:13:sta:0.32:4.16,armor:54:armor:0.0095:0.513
@@ -5486,6 +5542,7 @@ R	druid/balance	34	14673	0	gear	0.8700000000000001	sta:5:sta:0.14:0.7,armor:34:a
 R	druid/balance	34	15945	0	oh	0.56	sta:2:sta:0.14:0.28,spi:2:spi:0.14:0.28
 R	druid/balance	34	16711	0	gear	1.8350000000000004	sta:9:sta:0.14:1.26,armor:115:armor:0.005:0.575
 R	druid/balance	34	18726	0	gear	2.465	sta:15:sta:0.14:2.1,armor:73:armor:0.005:0.365
+R	druid/balance	34	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	34	22397	0	ranged	0.0	
 R	druid/balance	34	252506	0	gear	3.04	sta:10:sta:0.14:1.4,spi:9:spi:0.14:1.26,armor:76:armor:0.005:0.38
 R	druid/balance	34	254109	0	gear	3.8000000000000003	int:9:int:0.19:1.71,sta:13:sta:0.14:1.82,armor:54:armor:0.005:0.27
@@ -5675,6 +5732,7 @@ R	druid/balance	45	14673	0	gear	1.074	sta:5:sta:0.14:0.7,armor:34:armor:0.011:0.
 R	druid/balance	45	15945	0	oh	0.6200000000000001	sta:2:sta:0.14:0.28,spi:2:spi:0.17:0.34
 R	druid/balance	45	16711	0	gear	2.5250000000000004	sta:9:sta:0.14:1.26,armor:115:armor:0.011:1.265
 R	druid/balance	45	18726	0	gear	2.903	sta:15:sta:0.14:2.1,armor:73:armor:0.011:0.803
+R	druid/balance	45	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	45	22397	0	ranged	0.0	
 R	druid/balance	45	252506	0	gear	3.766	sta:10:sta:0.14:1.4,spi:9:spi:0.17:1.53,armor:76:armor:0.011:0.836
 R	druid/balance	45	254109	0	gear	3.854	int:9:int:0.16:1.44,sta:13:sta:0.14:1.82,armor:54:armor:0.011:0.594
@@ -5864,6 +5922,7 @@ R	druid/balance	55	14673	0	gear	1.442	sta:5:sta:0.2:1,armor:34:armor:0.013:0.442
 R	druid/balance	55	15945	0	oh	0.9600000000000001	sta:2:sta:0.2:0.4,spi:2:spi:0.28:0.56
 R	druid/balance	55	16711	0	gear	3.295	sta:9:sta:0.2:1.8,armor:115:armor:0.013:1.495
 R	druid/balance	55	18726	0	gear	3.949	sta:15:sta:0.2:3,armor:73:armor:0.013:0.949
+R	druid/balance	55	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	55	22397	0	ranged	0.0	
 R	druid/balance	55	252506	0	gear	5.508000000000001	sta:10:sta:0.2:2,spi:9:spi:0.28:2.52,armor:76:armor:0.013:0.988
 R	druid/balance	55	254109	0	gear	4.382	int:9:int:0.12:1.08,sta:13:sta:0.2:2.6,armor:54:armor:0.013:0.702
@@ -6053,6 +6112,7 @@ R	druid/balance	60	14673	0	gear	1.494	sta:5:sta:0.19:0.95,armor:34:armor:0.016:0
 R	druid/balance	60	15945	0	oh	1.1	sta:2:sta:0.19:0.38,spi:2:spi:0.36:0.72
 R	druid/balance	60	16711	0	gear	3.55	sta:9:sta:0.19:1.71,armor:115:armor:0.016:1.84
 R	druid/balance	60	18726	0	gear	4.018	sta:15:sta:0.19:2.85,armor:73:armor:0.016:1.168
+R	druid/balance	60	22321	0	gear	6.6	effect:1:Flame Lash proc (~1.95 PPM):6.6:6.6
 R	druid/balance	60	22397	0	ranged	0.0	
 R	druid/balance	60	252506	0	gear	6.356	sta:10:sta:0.19:1.9,spi:9:spi:0.36:3.24,armor:76:armor:0.016:1.216
 R	druid/balance	60	254109	0	gear	4.864	int:9:int:0.17:1.53,sta:13:sta:0.19:2.47,armor:54:armor:0.016:0.864
@@ -6242,6 +6302,7 @@ R	druid/restoration	12	14673	0	gear	2.796	sta:5:sta:0.43:2.15,armor:34:armor:0.0
 R	druid/restoration	12	15945	0	oh	1.08	sta:2:sta:0.43:0.86,spi:2:spi:0.11:0.22
 R	druid/restoration	12	16711	0	gear	6.196	sta:9:sta:0.43:3.87,hit:0.3:spellHit:0.47:0.141,armor:115:armor:0.019:2.185
 R	druid/restoration	12	18726	0	gear	7.837	sta:15:sta:0.43:6.45,armor:73:armor:0.019:1.387
+R	druid/restoration	12	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	12	22397	0	ranged	0.0	
 R	druid/restoration	12	252506	0	gear	6.734	sta:10:sta:0.43:4.3,spi:9:spi:0.11:0.99,armor:76:armor:0.019:1.444
 R	druid/restoration	12	254109	0	gear	7.786	int:9:int:0.13:1.17,sta:13:sta:0.43:5.59,armor:54:armor:0.019:1.026
@@ -6431,6 +6492,7 @@ R	druid/restoration	25	14673	0	gear	2.224	sta:5:sta:0.37:1.85,armor:34:armor:0.0
 R	druid/restoration	25	15945	0	oh	1.12	sta:2:sta:0.37:0.74,spi:2:spi:0.19:0.38
 R	druid/restoration	25	16711	0	gear	5.135	sta:9:sta:0.37:3.33,hit:0.3:spellHit:1.8:0.54,armor:115:armor:0.011:1.265
 R	druid/restoration	25	18726	0	gear	6.353	sta:15:sta:0.37:5.55,armor:73:armor:0.011:0.803
+R	druid/restoration	25	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	25	22397	0	ranged	0.0	
 R	druid/restoration	25	252506	0	gear	6.246	sta:10:sta:0.37:3.7,spi:9:spi:0.19:1.71,armor:76:armor:0.011:0.836
 R	druid/restoration	25	254109	0	gear	7.114	int:9:int:0.19:1.71,sta:13:sta:0.37:4.81,armor:54:armor:0.011:0.594
@@ -6620,6 +6682,7 @@ R	druid/restoration	34	14673	0	gear	1.506	sta:5:sta:0.24:1.2,armor:34:armor:0.00
 R	druid/restoration	34	15945	0	oh	1.12	sta:2:sta:0.24:0.48,spi:2:spi:0.32:0.64
 R	druid/restoration	34	16711	0	gear	3.9750000000000005	sta:9:sta:0.24:2.16,hit:0.3:spellHit:2.6:0.78,armor:115:armor:0.009:1.035
 R	druid/restoration	34	18726	0	gear	4.257	sta:15:sta:0.24:3.6,armor:73:armor:0.009:0.657
+R	druid/restoration	34	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	34	22397	0	ranged	0.0	
 R	druid/restoration	34	252506	0	gear	5.9639999999999995	sta:10:sta:0.24:2.4,spi:9:spi:0.32:2.88,armor:76:armor:0.009:0.684
 R	druid/restoration	34	254109	0	gear	6.0360000000000005	int:9:int:0.27:2.43,sta:13:sta:0.24:3.12,armor:54:armor:0.009:0.486
@@ -6809,6 +6872,7 @@ R	druid/restoration	45	14673	0	gear	1.54	sta:5:sta:0.24:1.2,armor:34:armor:0.01:
 R	druid/restoration	45	15945	0	oh	1.18	sta:2:sta:0.24:0.48,spi:2:spi:0.35:0.7
 R	druid/restoration	45	16711	0	gear	4.3	sta:9:sta:0.24:2.16,hit:0.3:spellHit:3.3:0.99,armor:115:armor:0.01:1.15
 R	druid/restoration	45	18726	0	gear	4.33	sta:15:sta:0.24:3.6,armor:73:armor:0.01:0.73
+R	druid/restoration	45	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	45	22397	0	ranged	0.0	
 R	druid/restoration	45	252506	0	gear	6.31	sta:10:sta:0.24:2.4,spi:9:spi:0.35:3.15,armor:76:armor:0.01:0.76
 R	druid/restoration	45	254109	0	gear	6.180000000000001	int:9:int:0.28:2.52,sta:13:sta:0.24:3.12,armor:54:armor:0.01:0.54
@@ -6998,6 +7062,7 @@ R	druid/restoration	55	14673	0	gear	1.642	sta:5:sta:0.24:1.2,armor:34:armor:0.01
 R	druid/restoration	55	15945	0	oh	1.2	sta:2:sta:0.24:0.48,spi:2:spi:0.36:0.72
 R	druid/restoration	55	16711	0	gear	4.9750000000000005	sta:9:sta:0.24:2.16,hit:0.3:spellHit:4.4:1.32,armor:115:armor:0.013:1.495
 R	druid/restoration	55	18726	0	gear	4.5489999999999995	sta:15:sta:0.24:3.6,armor:73:armor:0.013:0.949
+R	druid/restoration	55	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	55	22397	0	ranged	0.0	
 R	druid/restoration	55	252506	0	gear	6.628	sta:10:sta:0.24:2.4,spi:9:spi:0.36:3.24,armor:76:armor:0.013:0.988
 R	druid/restoration	55	254109	0	gear	6.252000000000001	int:9:int:0.27:2.43,sta:13:sta:0.24:3.12,armor:54:armor:0.013:0.702
@@ -7187,6 +7252,7 @@ R	druid/restoration	60	14673	0	gear	1.408	sta:5:sta:0.2:1,armor:34:armor:0.012:0
 R	druid/restoration	60	15945	0	oh	1.22	sta:2:sta:0.2:0.4,spi:2:spi:0.41:0.82
 R	druid/restoration	60	16711	0	gear	4.92	sta:9:sta:0.2:1.8,hit:0.3:spellHit:5.8:1.74,armor:115:armor:0.012:1.38
 R	druid/restoration	60	18726	0	gear	3.876	sta:15:sta:0.2:3,armor:73:armor:0.012:0.876
+R	druid/restoration	60	22321	0	gear	2.4	effect:1:Flame Lash proc (~1.95 PPM):2.4:2.4
 R	druid/restoration	60	22397	0	ranged	0.0	
 R	druid/restoration	60	252506	0	gear	6.601999999999999	sta:10:sta:0.2:2,spi:9:spi:0.41:3.69,armor:76:armor:0.012:0.912
 R	druid/restoration	60	254109	0	gear	5.768000000000001	int:9:int:0.28:2.52,sta:13:sta:0.2:2.6,armor:54:armor:0.012:0.648
@@ -7376,6 +7442,7 @@ R	druid/feral	12	14673	0	gear	9.879999999999999	str:3:str:1:3,agi:9:agi:0.24:2.1
 R	druid/feral	12	15945	0	oh	2.5	sta:2:sta:0.57:1.14,spi:2:spi:0.68:1.36
 R	druid/feral	12	16711	0	gear	17.095	agi:21:agi:0.24:5.04,sta:9:sta:0.57:5.13,hit:0.3:hit:2:0.6,armor:115:armor:0.055:6.325
 R	druid/feral	12	18726	0	gear	12.564999999999998	sta:15:sta:0.57:8.55,armor:73:armor:0.055:4.015
+R	druid/feral	12	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	12	22397	0	ranged	0.0	
 R	druid/feral	12	252506	0	gear	16.0	sta:10:sta:0.57:5.7,spi:9:spi:0.68:6.12,armor:76:armor:0.055:4.18
 R	druid/feral	12	254109	0	gear	12.540000000000001	int:9:int:0.24:2.16,sta:13:sta:0.57:7.41,armor:54:armor:0.055:2.97
@@ -7565,6 +7632,7 @@ R	druid/feral	25	14673	0	gear	11.084	str:3:str:1:3,agi:9:agi:0.8:7.2,armor:34:ar
 R	druid/feral	25	15945	0	oh	0.9	spi:2:spi:0.45:0.9
 R	druid/feral	25	16711	0	gear	20.48	agi:21:agi:0.8:16.8,hit:0.3:hit:2.3:0.69,armor:115:armor:0.026:2.99
 R	druid/feral	25	18726	0	gear	1.898	armor:73:armor:0.026:1.898
+R	druid/feral	25	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	25	22397	0	ranged	0.0	
 R	druid/feral	25	252506	0	gear	6.026	spi:9:spi:0.45:4.05,armor:76:armor:0.026:1.976
 R	druid/feral	25	254109	0	gear	2.1959999999999997	int:9:int:0.088:0.792,armor:54:armor:0.026:1.404
@@ -7754,6 +7822,7 @@ R	druid/feral	34	14673	0	gear	12.512	str:3:str:1:3,agi:9:agi:0.97:8.73,armor:34:
 R	druid/feral	34	15945	0	oh	0.74	spi:2:spi:0.37:0.74
 R	druid/feral	34	16711	0	gear	23.975	agi:21:agi:0.97:20.37,hit:0.3:hit:3.2:0.96,armor:115:armor:0.023:2.645
 R	druid/feral	34	18726	0	gear	1.679	armor:73:armor:0.023:1.679
+R	druid/feral	34	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	34	22397	0	ranged	0.0	
 R	druid/feral	34	252506	0	gear	5.078	spi:9:spi:0.37:3.33,armor:76:armor:0.023:1.748
 R	druid/feral	34	254109	0	gear	1.53	int:9:int:0.032:0.288,armor:54:armor:0.023:1.242
@@ -7943,6 +8012,7 @@ R	druid/feral	45	14673	0	gear	18.517999999999997	str:3:str:1:3,agi:9:agi:1.2:10.
 R	druid/feral	45	15945	0	oh	2.44	sta:2:sta:0.76:1.52,spi:2:spi:0.46:0.92
 R	druid/feral	45	16711	0	gear	36.404999999999994	agi:21:agi:1.2:25.2,sta:9:sta:0.76:6.84,hit:0.3:hit:4.2:1.26,armor:115:armor:0.027:3.105
 R	druid/feral	45	18726	0	gear	13.371	sta:15:sta:0.76:11.4,armor:73:armor:0.027:1.971
+R	druid/feral	45	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	45	22397	0	ranged	0.0	
 R	druid/feral	45	252506	0	gear	13.792	sta:10:sta:0.76:7.6,spi:9:spi:0.46:4.14,armor:76:armor:0.027:2.052
 R	druid/feral	45	254109	0	gear	11.338000000000001	sta:13:sta:0.76:9.88,armor:54:armor:0.027:1.458
@@ -8132,6 +8202,7 @@ R	druid/feral	55	14673	0	gear	19.671999999999997	str:3:str:1:3,agi:9:agi:1.2:10.
 R	druid/feral	55	15945	0	oh	2.82	sta:2:sta:0.95:1.9,spi:2:spi:0.46:0.92
 R	druid/feral	55	16711	0	gear	39.045	agi:21:agi:1.2:25.2,sta:9:sta:0.95:8.55,hit:0.3:hit:5:1.5,armor:115:armor:0.033:3.795
 R	druid/feral	55	18726	0	gear	16.659	sta:15:sta:0.95:14.25,armor:73:armor:0.033:2.409
+R	druid/feral	55	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	55	22397	0	ranged	0.0	
 R	druid/feral	55	252506	0	gear	16.148	sta:10:sta:0.95:9.5,spi:9:spi:0.46:4.14,armor:76:armor:0.033:2.508
 R	druid/feral	55	254109	0	gear	14.132	sta:13:sta:0.95:12.35,armor:54:armor:0.033:1.782
@@ -8321,6 +8392,7 @@ R	druid/feral	60	14673	0	gear	22.934000000000005	str:3:str:1:3,agi:9:agi:1.3:11.
 R	druid/feral	60	15945	0	oh	4.04	sta:2:sta:1.3:2.6,spi:2:spi:0.72:1.44
 R	druid/feral	60	16711	0	gear	45.147	agi:21:agi:1.3:27.3,sta:9:sta:1.3:11.7,hit:0.3:hit:0.94:0.282,armor:115:armor:0.051:5.865
 R	druid/feral	60	18726	0	gear	23.223	sta:15:sta:1.3:19.5,armor:73:armor:0.051:3.723
+R	druid/feral	60	22321	0	gear	21.0	effect:1:Flame Lash proc (~1.95 PPM):21:21
 R	druid/feral	60	22397	0	ranged	0.0	
 R	druid/feral	60	252506	0	gear	23.356	sta:10:sta:1.3:13,spi:9:spi:0.72:6.48,armor:76:armor:0.051:3.876
 R	druid/feral	60	254109	0	gear	19.654000000000003	sta:13:sta:1.3:16.9,armor:54:armor:0.051:2.754
@@ -8510,6 +8582,7 @@ R	druid/bear	12	14673	0	gear	9.556000000000001	str:3:str:1:3,agi:9:agi:0.23:2.07
 R	druid/bear	12	15945	0	oh	2.3600000000000003	sta:2:sta:0.53:1.06,spi:2:spi:0.65:1.3
 R	druid/bear	12	16711	0	gear	16.41	agi:21:agi:0.23:4.83,sta:9:sta:0.53:4.77,hit:0.3:hit:2:0.6,armor:115:armor:0.054:6.21
 R	druid/bear	12	18726	0	gear	12.41	sta:15:sta:0.53:7.95,defense:7:defense:0.074:0.518,armor:73:armor:0.054:3.942
+R	druid/bear	12	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	12	22397	0	ranged	0.0	
 R	druid/bear	12	252506	0	gear	15.254000000000001	sta:10:sta:0.53:5.3,spi:9:spi:0.65:5.85,armor:76:armor:0.054:4.104
 R	druid/bear	12	254109	0	gear	11.696000000000002	int:9:int:0.21:1.89,sta:13:sta:0.53:6.89,armor:54:armor:0.054:2.916
@@ -8699,6 +8772,7 @@ R	druid/bear	25	14673	0	gear	6.564	str:3:str:1:3,agi:9:agi:0.26:2.34,armor:34:ar
 R	druid/bear	25	15945	0	oh	0.48	spi:2:spi:0.24:0.48
 R	druid/bear	25	16711	0	gear	10.559999999999999	agi:21:agi:0.26:5.46,hit:0.3:hit:3.2:0.96,armor:115:armor:0.036:4.14
 R	druid/bear	25	18726	0	gear	3.0829999999999997	defense:7:defense:0.065:0.455,armor:73:armor:0.036:2.628
+R	druid/bear	25	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	25	22397	0	ranged	0.0	
 R	druid/bear	25	252506	0	gear	4.896	spi:9:spi:0.24:2.16,armor:76:armor:0.036:2.736
 R	druid/bear	25	254109	0	gear	2.5829999999999997	int:9:int:0.071:0.639,armor:54:armor:0.036:1.944
@@ -8888,6 +8962,7 @@ R	druid/bear	34	14673	0	gear	8.276	str:3:str:1:3,agi:9:agi:0.44:3.96,sta:5:sta:0
 R	druid/bear	34	15945	0	oh	0.444	sta:2:sta:0.032:0.064,spi:2:spi:0.19:0.38
 R	druid/bear	34	16711	0	gear	14.728	agi:21:agi:0.44:9.24,sta:9:sta:0.032:0.288,hit:0.3:hit:4.3:1.29,armor:115:armor:0.034:3.91
 R	druid/bear	34	18726	0	gear	3.6060000000000003	sta:15:sta:0.032:0.48,defense:7:defense:0.092:0.644,armor:73:armor:0.034:2.482
+R	druid/bear	34	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	34	22397	0	ranged	0.0	
 R	druid/bear	34	252506	0	gear	4.614	sta:10:sta:0.032:0.32,spi:9:spi:0.19:1.71,armor:76:armor:0.034:2.584
 R	druid/bear	34	254109	0	gear	2.612	int:9:int:0.04:0.36,sta:13:sta:0.032:0.416,armor:54:armor:0.034:1.836
@@ -9077,6 +9152,7 @@ R	druid/bear	45	14673	0	gear	10.459	str:3:str:1:3,agi:9:agi:0.62:5.58,sta:5:sta:
 R	druid/bear	45	15945	0	oh	0.554	sta:2:sta:0.097:0.194,spi:2:spi:0.18:0.36
 R	druid/bear	45	16711	0	gear	20.708	agi:21:agi:0.62:13.02,sta:9:sta:0.097:0.873,hit:0.3:hit:7:2.1,armor:115:armor:0.041:4.715
 R	druid/bear	45	18726	0	gear	5.148000000000001	sta:15:sta:0.097:1.455,defense:7:defense:0.1:0.7,armor:73:armor:0.041:2.993
+R	druid/bear	45	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	45	22397	0	ranged	0.0	
 R	druid/bear	45	252506	0	gear	5.7059999999999995	sta:10:sta:0.097:0.97,spi:9:spi:0.18:1.62,armor:76:armor:0.041:3.116
 R	druid/bear	45	254109	0	gear	3.592	int:9:int:0.013:0.117,sta:13:sta:0.097:1.261,armor:54:armor:0.041:2.214
@@ -9266,6 +9342,7 @@ R	druid/bear	55	14673	0	gear	10.66	str:3:str:1:3,agi:9:agi:0.63:5.67,sta:5:sta:0
 R	druid/bear	55	15945	0	oh	0.6000000000000001	sta:2:sta:0.16:0.32,spi:2:spi:0.14:0.28
 R	druid/bear	55	16711	0	gear	21.365000000000002	agi:21:agi:0.63:13.23,sta:9:sta:0.16:1.44,hit:0.3:hit:8.9:2.67,armor:115:armor:0.035:4.025
 R	druid/bear	55	18726	0	gear	5.62	sta:15:sta:0.16:2.4,defense:7:defense:0.095:0.665,armor:73:armor:0.035:2.555
+R	druid/bear	55	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	55	22397	0	ranged	0.0	
 R	druid/bear	55	252506	0	gear	5.5200000000000005	sta:10:sta:0.16:1.6,spi:9:spi:0.14:1.26,armor:76:armor:0.035:2.66
 R	druid/bear	55	254109	0	gear	4.159000000000001	int:9:int:0.021:0.189,sta:13:sta:0.16:2.08,armor:54:armor:0.035:1.89
@@ -9455,6 +9532,7 @@ R	druid/bear	60	14673	0	gear	10.538	str:3:str:1:3,agi:9:agi:0.65:5.85,sta:5:sta:
 R	druid/bear	60	15945	0	oh	0.56	sta:2:sta:0.12:0.24,spi:2:spi:0.16:0.32
 R	druid/bear	60	16711	0	gear	18.89	agi:21:agi:0.65:13.65,sta:9:sta:0.12:1.08,hit:0.3:hit:1.6:0.48,armor:115:armor:0.032:3.68
 R	druid/bear	60	18726	0	gear	4.752	sta:15:sta:0.12:1.8,defense:7:defense:0.088:0.616,armor:73:armor:0.032:2.336
+R	druid/bear	60	22321	0	gear	20.9	effect:1:Flame Lash proc (~1.95 PPM):20.9:20.9
 R	druid/bear	60	22397	0	ranged	0.0	
 R	druid/bear	60	252506	0	gear	5.071999999999999	sta:10:sta:0.12:1.2,spi:9:spi:0.16:1.44,armor:76:armor:0.032:2.432
 R	druid/bear	60	254109	0	gear	3.54	int:9:int:0.028:0.252,sta:13:sta:0.12:1.56,armor:54:armor:0.032:1.728
@@ -9779,6 +9857,7 @@ R	shaman/elemental	12	15945	0	oh	1.2	sta:2:sta:0.19:0.38,spi:2:spi:0.41:0.82
 R	shaman/elemental	12	16711	0	gear	2.575	agi:21:agi:0.013:0.273,sta:9:sta:0.19:1.71,hit:0.3:hit:0.065:0.019,hit:0.3:spellHit:0.95:0.285,armor:115:armor:0.0025:0.288
 R	shaman/elemental	12	18726	0	gear	3.0325	sta:15:sta:0.19:2.85,armor:73:armor:0.0025:0.182
 R	shaman/elemental	12	20129	0	gear	1.8325000000000002	agi:6:agi:0.013:0.078,str:6:str:0.037:0.222,sta:6:sta:0.19:1.14,armor:157:armor:0.0025:0.393
+R	shaman/elemental	12	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	12	22345	0	ranged	0.0	
 R	shaman/elemental	12	22967	0	gear	5.7325	sta:25:sta:0.19:4.75,armor:393:armor:0.0025:0.983
 R	shaman/elemental	12	250490	0	gear	6.79	sta:7:sta:0.19:1.33,sp:5:sp:1:5,armor:184:armor:0.0025:0.46
@@ -10106,6 +10185,7 @@ R	shaman/elemental	25	15945	0	oh	1.1	sta:2:sta:0.3:0.6,spi:2:spi:0.25:0.5
 R	shaman/elemental	25	16711	0	gear	4.617	agi:21:agi:0.029:0.609,sta:9:sta:0.3:2.7,hit:0.3:hit:0.16:0.048,hit:0.3:spellHit:1.9:0.57,armor:115:armor:0.006:0.69
 R	shaman/elemental	25	18726	0	gear	4.938	sta:15:sta:0.3:4.5,armor:73:armor:0.006:0.438
 R	shaman/elemental	25	20129	0	gear	3.2279999999999998	agi:6:agi:0.029:0.174,str:6:str:0.052:0.312,sta:6:sta:0.3:1.8,armor:157:armor:0.006:0.942
+R	shaman/elemental	25	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	25	22345	0	ranged	0.0	
 R	shaman/elemental	25	22967	0	gear	9.858	sta:25:sta:0.3:7.5,armor:393:armor:0.006:2.358
 R	shaman/elemental	25	250490	0	gear	8.204	sta:7:sta:0.3:2.1,sp:5:sp:1:5,armor:184:armor:0.006:1.104
@@ -10433,6 +10513,7 @@ R	shaman/elemental	34	15945	0	oh	1.14	sta:2:sta:0.21:0.42,spi:2:spi:0.36:0.72
 R	shaman/elemental	34	16711	0	gear	4.698	agi:21:agi:0.047:0.987,sta:9:sta:0.21:1.89,hit:0.3:hit:0.37:0.111,hit:0.3:spellHit:3.4:1.02,armor:115:armor:0.006:0.69
 R	shaman/elemental	34	18726	0	gear	3.588	sta:15:sta:0.21:3.15,armor:73:armor:0.006:0.438
 R	shaman/elemental	34	20129	0	gear	3.0420000000000003	agi:6:agi:0.047:0.282,str:6:str:0.093:0.558,sta:6:sta:0.21:1.26,armor:157:armor:0.006:0.942
+R	shaman/elemental	34	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	34	22345	0	ranged	0.0	
 R	shaman/elemental	34	22967	0	gear	7.6080000000000005	sta:25:sta:0.21:5.25,armor:393:armor:0.006:2.358
 R	shaman/elemental	34	250490	0	gear	7.574	sta:7:sta:0.21:1.47,sp:5:sp:1:5,armor:184:armor:0.006:1.104
@@ -10760,6 +10841,7 @@ R	shaman/elemental	45	15945	0	oh	1.2999999999999998	sta:2:sta:0.24:0.48,spi:2:sp
 R	shaman/elemental	45	16711	0	gear	4.126	agi:21:agi:0.054:1.134,sta:9:sta:0.24:2.16,hit:0.3:hit:0.09:0.027,armor:115:armor:0.007:0.805
 R	shaman/elemental	45	18726	0	gear	4.111	sta:15:sta:0.24:3.6,armor:73:armor:0.007:0.511
 R	shaman/elemental	45	20129	0	gear	3.5229999999999997	agi:6:agi:0.054:0.324,str:6:str:0.11:0.66,sta:6:sta:0.24:1.44,armor:157:armor:0.007:1.099
+R	shaman/elemental	45	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	45	22345	0	ranged	0.0	
 R	shaman/elemental	45	22967	0	gear	8.751	sta:25:sta:0.24:6,armor:393:armor:0.007:2.751
 R	shaman/elemental	45	250490	0	gear	7.968	sta:7:sta:0.24:1.68,sp:5:sp:1:5,armor:184:armor:0.007:1.288
@@ -11087,6 +11169,7 @@ R	shaman/elemental	55	15945	0	oh	2.1	sta:2:sta:0.39:0.78,spi:2:spi:0.66:1.32
 R	shaman/elemental	55	16711	0	gear	5.7155000000000005	agi:21:agi:0.053:1.113,sta:9:sta:0.39:3.51,armor:115:armor:0.0095:1.093
 R	shaman/elemental	55	18726	0	gear	6.543500000000001	sta:15:sta:0.39:5.85,armor:73:armor:0.0095:0.694
 R	shaman/elemental	55	20129	0	gear	4.6655	agi:6:agi:0.053:0.318,str:6:str:0.086:0.516,sta:6:sta:0.39:2.34,armor:157:armor:0.0095:1.492
+R	shaman/elemental	55	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	55	22345	0	ranged	0.0	
 R	shaman/elemental	55	22967	0	gear	13.4835	sta:25:sta:0.39:9.75,armor:393:armor:0.0095:3.733
 R	shaman/elemental	55	250490	0	gear	9.478	sta:7:sta:0.39:2.73,sp:5:sp:1:5,armor:184:armor:0.0095:1.748
@@ -11414,6 +11497,7 @@ R	shaman/elemental	60	15945	0	oh	2.36	sta:2:sta:0.59:1.18,spi:2:spi:0.59:1.18
 R	shaman/elemental	60	16711	0	gear	8.442	agi:21:agi:0.067:1.407,sta:9:sta:0.59:5.31,armor:115:armor:0.015:1.725
 R	shaman/elemental	60	18726	0	gear	9.945	sta:15:sta:0.59:8.85,armor:73:armor:0.015:1.095
 R	shaman/elemental	60	20129	0	gear	6.6690000000000005	agi:6:agi:0.067:0.402,str:6:str:0.062:0.372,sta:6:sta:0.59:3.54,armor:157:armor:0.015:2.355
+R	shaman/elemental	60	22321	0	gear	3.0	effect:1:Flame Lash proc (~1.95 PPM):3:3
 R	shaman/elemental	60	22345	0	ranged	0.0	
 R	shaman/elemental	60	22967	0	gear	20.645	sta:25:sta:0.59:14.75,armor:393:armor:0.015:5.895
 R	shaman/elemental	60	250490	0	gear	11.889999999999999	sta:7:sta:0.59:4.13,sp:5:sp:1:5,armor:184:armor:0.015:2.76
@@ -11741,6 +11825,7 @@ R	shaman/restoration	12	15945	0	oh	13.8	sta:2:sta:3.3:6.6,spi:2:spi:3.6:7.2
 R	shaman/restoration	12	16711	0	gear	43.209	agi:21:agi:0.34:7.14,sta:9:sta:3.3:29.7,hit:0.3:hit:0.53:0.159,armor:115:armor:0.054:6.21
 R	shaman/restoration	12	18726	0	gear	53.442	sta:15:sta:3.3:49.5,armor:73:armor:0.054:3.942
 R	shaman/restoration	12	20129	0	gear	36.318	agi:6:agi:0.34:2.04,str:6:str:1:6,sta:6:sta:3.3:19.8,armor:157:armor:0.054:8.478
+R	shaman/restoration	12	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	12	22345	0	ranged	0.0	
 R	shaman/restoration	12	22967	0	gear	103.72200000000001	sta:25:sta:3.3:82.5,armor:393:armor:0.054:21.222
 R	shaman/restoration	12	250490	0	gear	80.036	sta:7:sta:3.3:23.1,sp:5:sp:9.4:47,armor:184:armor:0.054:9.936
@@ -12068,6 +12153,7 @@ R	shaman/restoration	25	15945	0	oh	8.6	sta:2:sta:2.5:5,spi:2:spi:1.8:3.6
 R	shaman/restoration	25	16711	0	gear	51.839999999999996	agi:21:agi:0.74:15.54,sta:9:sta:2.5:22.5,armor:115:armor:0.12:13.8
 R	shaman/restoration	25	18726	0	gear	46.26	sta:15:sta:2.5:37.5,armor:73:armor:0.12:8.76
 R	shaman/restoration	25	20129	0	gear	44.28	agi:6:agi:0.74:4.44,str:6:str:1:6,sta:6:sta:2.5:15,armor:157:armor:0.12:18.84
+R	shaman/restoration	25	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	25	22345	0	ranged	0.0	
 R	shaman/restoration	25	22967	0	gear	109.66	sta:25:sta:2.5:62.5,armor:393:armor:0.12:47.16
 R	shaman/restoration	25	250490	0	gear	59.08	sta:7:sta:2.5:17.5,sp:5:sp:3.9:19.5,armor:184:armor:0.12:22.08
@@ -12395,6 +12481,7 @@ R	shaman/restoration	34	15945	0	oh	6.8	sta:2:sta:1.5:3,spi:2:spi:1.9:3.8
 R	shaman/restoration	34	16711	0	gear	32.105000000000004	agi:21:agi:0.53:11.13,sta:9:sta:1.5:13.5,armor:115:armor:0.065:7.475
 R	shaman/restoration	34	18726	0	gear	27.245	sta:15:sta:1.5:22.5,armor:73:armor:0.065:4.745
 R	shaman/restoration	34	20129	0	gear	28.384999999999998	agi:6:agi:0.53:3.18,str:6:str:1:6,sta:6:sta:1.5:9,armor:157:armor:0.065:10.205
+R	shaman/restoration	34	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	34	22345	0	ranged	0.0	
 R	shaman/restoration	34	22967	0	gear	63.045	sta:25:sta:1.5:37.5,armor:393:armor:0.065:25.545
 R	shaman/restoration	34	250490	0	gear	36.46	sta:7:sta:1.5:10.5,sp:5:sp:2.8:14,armor:184:armor:0.065:11.96
@@ -12722,6 +12809,7 @@ R	shaman/restoration	45	15945	0	oh	5.5600000000000005	sta:2:sta:0.78:1.56,spi:2:
 R	shaman/restoration	45	16711	0	gear	23.805	agi:21:agi:0.52:10.92,sta:9:sta:0.78:7.02,armor:115:armor:0.051:5.865
 R	shaman/restoration	45	18726	0	gear	15.423000000000002	sta:15:sta:0.78:11.7,armor:73:armor:0.051:3.723
 R	shaman/restoration	45	20129	0	gear	21.807000000000002	agi:6:agi:0.52:3.12,str:6:str:1:6,sta:6:sta:0.78:4.68,armor:157:armor:0.051:8.007
+R	shaman/restoration	45	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	45	22345	0	ranged	0.0	
 R	shaman/restoration	45	22967	0	gear	39.543	sta:25:sta:0.78:19.5,armor:393:armor:0.051:20.043
 R	shaman/restoration	45	250490	0	gear	25.344	sta:7:sta:0.78:5.46,sp:5:sp:2.1:10.5,armor:184:armor:0.051:9.384
@@ -13049,6 +13137,7 @@ R	shaman/restoration	55	15945	0	oh	5.300000000000001	sta:2:sta:0.55:1.1,spi:2:sp
 R	shaman/restoration	55	16711	0	gear	22.405	agi:21:agi:0.53:11.13,sta:9:sta:0.55:4.95,armor:115:armor:0.055:6.325
 R	shaman/restoration	55	18726	0	gear	12.265	sta:15:sta:0.55:8.25,armor:73:armor:0.055:4.015
 R	shaman/restoration	55	20129	0	gear	21.115000000000002	agi:6:agi:0.53:3.18,str:6:str:1:6,sta:6:sta:0.55:3.3,armor:157:armor:0.055:8.635
+R	shaman/restoration	55	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	55	22345	0	ranged	0.0	
 R	shaman/restoration	55	22967	0	gear	35.365	sta:25:sta:0.55:13.75,armor:393:armor:0.055:21.615
 R	shaman/restoration	55	250490	0	gear	23.97	sta:7:sta:0.55:3.85,sp:5:sp:2:10,armor:184:armor:0.055:10.12
@@ -13376,6 +13465,7 @@ R	shaman/restoration	60	15945	0	oh	6.54	sta:2:sta:0.87:1.74,spi:2:spi:2.4:4.8
 R	shaman/restoration	60	16711	0	gear	27.465	agi:21:agi:0.59:12.39,sta:9:sta:0.87:7.83,armor:115:armor:0.063:7.245
 R	shaman/restoration	60	18726	0	gear	17.649	sta:15:sta:0.87:13.05,armor:73:armor:0.063:4.599
 R	shaman/restoration	60	20129	0	gear	24.650999999999996	agi:6:agi:0.59:3.54,str:6:str:1:6,sta:6:sta:0.87:5.22,armor:157:armor:0.063:9.891
+R	shaman/restoration	60	22321	0	gear	48.2	effect:1:Flame Lash proc (~1.95 PPM):48.2:48.2
 R	shaman/restoration	60	22345	0	ranged	0.0	
 R	shaman/restoration	60	22967	0	gear	46.509	sta:25:sta:0.87:21.75,armor:393:armor:0.063:24.759
 R	shaman/restoration	60	250490	0	gear	27.682000000000002	sta:7:sta:0.87:6.09,sp:5:sp:2:10,armor:184:armor:0.063:11.592
@@ -13703,6 +13793,7 @@ R	shaman/enhancement	12	15945	0	oh	4.18	sta:2:sta:0.29:0.58,spi:2:spi:1.8:3.6
 R	shaman/enhancement	12	16711	0	gear	9.86	agi:21:agi:0.25:5.25,sta:9:sta:0.29:2.61,hit:0.3:hit:2.1:0.63,hit:0.3:spellHit:1.5:0.45,armor:115:armor:0.008:0.92
 R	shaman/enhancement	12	18726	0	gear	4.933999999999999	sta:15:sta:0.29:4.35,armor:73:armor:0.008:0.584
 R	shaman/enhancement	12	20129	0	gear	10.496	agi:6:agi:0.25:1.5,str:6:str:1:6,sta:6:sta:0.29:1.74,armor:157:armor:0.008:1.256
+R	shaman/enhancement	12	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	12	22345	0	ranged	0.0	
 R	shaman/enhancement	12	22967	0	gear	10.393999999999998	sta:25:sta:0.29:7.25,armor:393:armor:0.008:3.144
 R	shaman/enhancement	12	250490	0	gear	9.501999999999999	sta:7:sta:0.29:2.03,sp:5:sp:1.2:6,armor:184:armor:0.008:1.472
@@ -14030,6 +14121,7 @@ R	shaman/enhancement	25	15945	0	oh	5.199999999999999	sta:2:sta:1.2:2.4,spi:2:spi
 R	shaman/enhancement	25	16711	0	gear	27.400000000000002	agi:21:agi:0.48:10.08,sta:9:sta:1.2:10.8,hit:0.3:hit:3.6:1.08,hit:0.3:spellHit:2.8:0.84,armor:115:armor:0.04:4.6
 R	shaman/enhancement	25	18726	0	gear	20.92	sta:15:sta:1.2:18,armor:73:armor:0.04:2.92
 R	shaman/enhancement	25	20129	0	gear	22.36	agi:6:agi:0.48:2.88,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.04:6.28
+R	shaman/enhancement	25	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	25	22345	0	ranged	0.0	
 R	shaman/enhancement	25	22967	0	gear	45.72	sta:25:sta:1.2:30,armor:393:armor:0.04:15.72
 R	shaman/enhancement	25	250490	0	gear	21.76	sta:7:sta:1.2:8.4,sp:5:sp:1.2:6,armor:184:armor:0.04:7.36
@@ -14357,6 +14449,7 @@ R	shaman/enhancement	34	15945	0	oh	5.2	sta:2:sta:1.1:2.2,spi:2:spi:1.5:3
 R	shaman/enhancement	34	16711	0	gear	31.14	agi:21:agi:0.65:13.65,sta:9:sta:1.1:9.9,hit:0.3:hit:5.2:1.56,hit:0.3:spellHit:4:1.2,armor:115:armor:0.042:4.83
 R	shaman/enhancement	34	18726	0	gear	19.566	sta:15:sta:1.1:16.5,armor:73:armor:0.042:3.066
 R	shaman/enhancement	34	20129	0	gear	23.094	agi:6:agi:0.65:3.9,str:6:str:1:6,sta:6:sta:1.1:6.6,armor:157:armor:0.042:6.594
+R	shaman/enhancement	34	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	34	22345	0	ranged	0.0	
 R	shaman/enhancement	34	22967	0	gear	44.006	sta:25:sta:1.1:27.5,armor:393:armor:0.042:16.506
 R	shaman/enhancement	34	250490	0	gear	19.278000000000002	sta:7:sta:1.1:7.7,sp:5:sp:0.77:3.85,armor:184:armor:0.042:7.728
@@ -14684,6 +14777,7 @@ R	shaman/enhancement	45	15945	0	oh	4.4399999999999995	sta:2:sta:0.72:1.44,spi:2:
 R	shaman/enhancement	45	16711	0	gear	26.229999999999997	agi:21:agi:0.64:13.44,sta:9:sta:0.72:6.48,hit:0.3:hit:8.4:2.52,hit:0.3:spellHit:6.5:1.95,armor:115:armor:0.016:1.84
 R	shaman/enhancement	45	18726	0	gear	11.967999999999998	sta:15:sta:0.72:10.8,armor:73:armor:0.016:1.168
 R	shaman/enhancement	45	20129	0	gear	16.672	agi:6:agi:0.64:3.84,str:6:str:1:6,sta:6:sta:0.72:4.32,armor:157:armor:0.016:2.512
+R	shaman/enhancement	45	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	45	22345	0	ranged	0.0	
 R	shaman/enhancement	45	22967	0	gear	24.288	sta:25:sta:0.72:18,armor:393:armor:0.016:6.288
 R	shaman/enhancement	45	250490	0	gear	12.384	sta:7:sta:0.72:5.04,sp:5:sp:0.88:4.4,armor:184:armor:0.016:2.944
@@ -15011,6 +15105,7 @@ R	shaman/enhancement	55	15945	0	oh	5.6	sta:2:sta:1.4:2.8,spi:2:spi:1.4:2.8
 R	shaman/enhancement	55	16711	0	gear	40.21	agi:21:agi:0.81:17.01,sta:9:sta:1.4:12.6,hit:0.3:hit:10:3,hit:0.3:spellHit:10:3,armor:115:armor:0.04:4.6
 R	shaman/enhancement	55	18726	0	gear	23.92	sta:15:sta:1.4:21,armor:73:armor:0.04:2.92
 R	shaman/enhancement	55	20129	0	gear	25.54	agi:6:agi:0.81:4.86,str:6:str:1:6,sta:6:sta:1.4:8.4,armor:157:armor:0.04:6.28
+R	shaman/enhancement	55	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	55	22345	0	ranged	0.0	
 R	shaman/enhancement	55	22967	0	gear	50.72	sta:25:sta:1.4:35,armor:393:armor:0.04:15.72
 R	shaman/enhancement	55	250490	0	gear	21.959999999999997	sta:7:sta:1.4:9.8,sp:5:sp:0.96:4.8,armor:184:armor:0.04:7.36
@@ -15338,6 +15433,7 @@ R	shaman/enhancement	60	15945	0	oh	6.8	sta:2:sta:1.9:3.8,spi:2:spi:1.5:3
 R	shaman/enhancement	60	16711	0	gear	53.535	agi:21:agi:1:21,sta:9:sta:1.9:17.1,hit:0.3:hit:12:3.6,hit:0.3:spellHit:13:3.9,armor:115:armor:0.069:7.935
 R	shaman/enhancement	60	18726	0	gear	33.537	sta:15:sta:1.9:28.5,armor:73:armor:0.069:5.037
 R	shaman/enhancement	60	20129	0	gear	34.233	agi:6:agi:1:6,str:6:str:1:6,sta:6:sta:1.9:11.4,armor:157:armor:0.069:10.833
+R	shaman/enhancement	60	22321	0	gear	41.7	effect:1:Flame Lash proc (~1.95 PPM):41.7:41.7
 R	shaman/enhancement	60	22345	0	ranged	0.0	
 R	shaman/enhancement	60	22967	0	gear	74.617	sta:25:sta:1.9:47.5,armor:393:armor:0.069:27.117
 R	shaman/enhancement	60	250490	0	gear	30.996	sta:7:sta:1.9:13.3,sp:5:sp:1:5,armor:184:armor:0.069:12.696
@@ -15700,6 +15796,7 @@ R	paladin/holy	12	18726	0	gear	13.967000000000002	sta:15:sta:0.79:11.85,armor:73
 R	paladin/holy	12	19557	0	mh	151.72	str:7:str:1:7,sta:3:sta:0.79:2.37,dps:21.3:dps:6.8:144.84,speed:-0.3:speed:8.3:-2.49
 R	paladin/holy	12	20129	0	gear	18.353	agi:6:agi:0.51:3.06,str:6:str:1:6,sta:6:sta:0.79:4.74,armor:157:armor:0.029:4.553
 R	paladin/holy	12	22270	0	gear	38.148	str:11:str:1:11,int:10:int:0.0035:0.035,sta:10:sta:0.79:7.9,sp:7:sp:1.1:7.7,armor:397:armor:0.029:11.513
+R	paladin/holy	12	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	12	22400	0	ranged	0.0	
 R	paladin/holy	12	22967	0	gear	31.147	sta:25:sta:0.79:19.75,armor:393:armor:0.029:11.397
 R	paladin/holy	12	250490	0	gear	16.366	sta:7:sta:0.79:5.53,sp:5:sp:1.1:5.5,armor:184:armor:0.029:5.336
@@ -16062,6 +16159,7 @@ R	paladin/holy	25	18726	0	gear	20.92	sta:15:sta:1.2:18,armor:73:armor:0.04:2.92
 R	paladin/holy	25	19557	0	mh	155.82999999999998	str:7:str:1:7,sta:3:sta:1.2:3.6,dps:21.3:dps:7.1:151.23,speed:-0.6:speed:10:-6
 R	paladin/holy	25	20129	0	gear	23.14	agi:6:agi:0.61:3.66,str:6:str:1:6,sta:6:sta:1.2:7.2,armor:157:armor:0.04:6.28
 R	paladin/holy	25	22270	0	gear	48.980000000000004	str:11:str:1:11,int:10:int:0.1:1,sta:10:sta:1.2:12,sp:7:sp:1.3:9.1,armor:397:armor:0.04:15.88
+R	paladin/holy	25	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	25	22400	0	ranged	0.0	
 R	paladin/holy	25	22967	0	gear	45.72	sta:25:sta:1.2:30,armor:393:armor:0.04:15.72
 R	paladin/holy	25	250490	0	gear	22.26	sta:7:sta:1.2:8.4,sp:5:sp:1.3:6.5,armor:184:armor:0.04:7.36
@@ -16424,6 +16522,7 @@ R	paladin/holy	34	18726	0	gear	16.955	sta:15:sta:0.96:14.4,armor:73:armor:0.035:
 R	paladin/holy	34	19557	0	mh	154.78	str:7:str:1:7,sta:3:sta:0.96:2.88,dps:21.3:dps:7:149.1,speed:-0.3:speed:14:-4.2
 R	paladin/holy	34	20129	0	gear	21.095	agi:6:agi:0.64:3.84,str:6:str:1:6,sta:6:sta:0.96:5.76,armor:157:armor:0.035:5.495
 R	paladin/holy	34	22270	0	gear	48.995	str:11:str:1:11,int:10:int:0.47:4.7,sta:10:sta:0.96:9.6,sp:7:sp:1.4:9.8,armor:397:armor:0.035:13.895
+R	paladin/holy	34	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	34	22400	0	ranged	0.0	
 R	paladin/holy	34	22967	0	gear	37.755	sta:25:sta:0.96:24,armor:393:armor:0.035:13.755
 R	paladin/holy	34	250490	0	gear	20.16	sta:7:sta:0.96:6.72,sp:5:sp:1.4:7,armor:184:armor:0.035:6.44
@@ -16786,6 +16885,7 @@ R	paladin/holy	45	18726	0	gear	12.321	sta:15:sta:0.69:10.35,armor:73:armor:0.027
 R	paladin/holy	45	19557	0	mh	152.11	str:7:str:1:7,sta:3:sta:0.69:2.07,dps:21.3:dps:6.8:144.84,speed:-0.1:speed:18:-1.8
 R	paladin/holy	45	20129	0	gear	18.399	agi:6:agi:0.67:4.02,str:6:str:1:6,sta:6:sta:0.69:4.14,armor:157:armor:0.027:4.239
 R	paladin/holy	45	22270	0	gear	48.818999999999996	str:11:str:1:11,int:10:int:0.69:6.9,sta:10:sta:0.69:6.9,sp:7:sp:1.9:13.3,armor:397:armor:0.027:10.719
+R	paladin/holy	45	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	45	22400	0	ranged	0.0	
 R	paladin/holy	45	22967	0	gear	27.861	sta:25:sta:0.69:17.25,armor:393:armor:0.027:10.611
 R	paladin/holy	45	250490	0	gear	19.298000000000002	sta:7:sta:0.69:4.83,sp:5:sp:1.9:9.5,armor:184:armor:0.027:4.968
@@ -17148,6 +17248,7 @@ R	paladin/holy	55	18726	0	gear	15.317	sta:15:sta:0.88:13.2,armor:73:armor:0.029:
 R	paladin/holy	55	19557	0	mh	149.14000000000001	str:7:str:1:7,sta:3:sta:0.88:2.64,dps:21.3:dps:7:149.1,speed:-0.6:speed:16:-9.6
 R	paladin/holy	55	20129	0	gear	20.213	agi:6:agi:0.73:4.38,str:6:str:1:6,sta:6:sta:0.88:5.28,armor:157:armor:0.029:4.553
 R	paladin/holy	55	22270	0	gear	56.312999999999995	str:11:str:1:11,int:10:int:1.1:11,sta:10:sta:0.88:8.8,sp:7:sp:2:14,armor:397:armor:0.029:11.513
+R	paladin/holy	55	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	55	22400	0	ranged	0.0	
 R	paladin/holy	55	22967	0	gear	33.397	sta:25:sta:0.88:22,armor:393:armor:0.029:11.397
 R	paladin/holy	55	250490	0	gear	21.496000000000002	sta:7:sta:0.88:6.16,sp:5:sp:2:10,armor:184:armor:0.029:5.336
@@ -17510,6 +17611,7 @@ R	paladin/holy	60	18726	0	gear	14.713	sta:15:sta:0.83:12.45,armor:73:armor:0.031
 R	paladin/holy	60	19557	0	mh	152.20000000000002	str:7:str:1:7,sta:3:sta:0.83:2.49,dps:21.3:dps:6.7:142.71
 R	paladin/holy	60	20129	0	gear	20.287	agi:6:agi:0.74:4.44,str:6:str:1:6,sta:6:sta:0.83:4.98,armor:157:armor:0.031:4.867
 R	paladin/holy	60	22270	0	gear	57.607	str:11:str:1:11,int:10:int:1.2:12,sta:10:sta:0.83:8.3,sp:7:sp:2:14,armor:397:armor:0.031:12.307
+R	paladin/holy	60	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/holy	60	22400	0	ranged	0.0	
 R	paladin/holy	60	22967	0	gear	32.933	sta:25:sta:0.83:20.75,armor:393:armor:0.031:12.183
 R	paladin/holy	60	250490	0	gear	21.514	sta:7:sta:0.83:5.81,sp:5:sp:2:10,armor:184:armor:0.031:5.704
@@ -17872,6 +17974,7 @@ R	paladin/retribution	12	18726	0	gear	14.336	sta:15:sta:0.8:12,armor:73:armor:0.
 R	paladin/retribution	12	19557	0	mh	151.87	str:7:str:1:7,sta:3:sta:0.8:2.4,dps:21.3:dps:6.8:144.84,speed:-0.3:speed:7.9:-2.37
 R	paladin/retribution	12	20129	0	gear	18.824	agi:6:agi:0.5:3,str:6:str:1:6,sta:6:sta:0.8:4.8,armor:157:armor:0.032:5.024
 R	paladin/retribution	12	22270	0	gear	38.964	str:11:str:1:11,int:10:int:0.026:0.26,sta:10:sta:0.8:8,sp:7:sp:1:7,armor:397:armor:0.032:12.704
+R	paladin/retribution	12	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	12	22400	0	ranged	0.0	
 R	paladin/retribution	12	22967	0	gear	32.576	sta:25:sta:0.8:20,armor:393:armor:0.032:12.576
 R	paladin/retribution	12	250490	0	gear	16.488	sta:7:sta:0.8:5.6,sp:5:sp:1:5,armor:184:armor:0.032:5.888
@@ -18234,6 +18337,7 @@ R	paladin/retribution	25	18726	0	gear	17.02	sta:15:sta:0.94:14.1,armor:73:armor:
 R	paladin/retribution	25	19557	0	mh	145.45	str:7:str:1:7,sta:3:sta:0.94:2.82,dps:21.3:dps:7.1:151.23,speed:-0.6:speed:26:-15.6
 R	paladin/retribution	25	20129	0	gear	21.34	agi:6:agi:0.57:3.42,str:6:str:1:6,sta:6:sta:0.94:5.64,armor:157:armor:0.04:6.28
 R	paladin/retribution	25	22270	0	gear	43.07	str:11:str:1:11,sta:10:sta:0.94:9.4,sp:7:sp:0.97:6.79,armor:397:armor:0.04:15.88
+R	paladin/retribution	25	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	25	22400	0	ranged	0.0	
 R	paladin/retribution	25	22967	0	gear	39.22	sta:25:sta:0.94:23.5,armor:393:armor:0.04:15.72
 R	paladin/retribution	25	250490	0	gear	18.79	sta:7:sta:0.94:6.58,sp:5:sp:0.97:4.85,armor:184:armor:0.04:7.36
@@ -18596,6 +18700,7 @@ R	paladin/retribution	34	18726	0	gear	13.878	sta:15:sta:0.75:11.25,armor:73:armo
 R	paladin/retribution	34	19557	0	mh	146.02	str:7:str:1:7,sta:3:sta:0.75:2.25,dps:21.3:dps:6.9:146.97,speed:-0.3:speed:34:-10.2
 R	paladin/retribution	34	20129	0	gear	20.171999999999997	agi:6:agi:0.67:4.02,str:6:str:1:6,sta:6:sta:0.75:4.5,armor:157:armor:0.036:5.652
 R	paladin/retribution	34	22270	0	gear	42.641999999999996	str:11:str:1:11,int:10:int:0.32:3.2,sta:10:sta:0.75:7.5,sp:7:sp:0.95:6.65,armor:397:armor:0.036:14.292
+R	paladin/retribution	34	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	34	22400	0	ranged	0.0	
 R	paladin/retribution	34	22967	0	gear	32.897999999999996	sta:25:sta:0.75:18.75,armor:393:armor:0.036:14.148
 R	paladin/retribution	34	250490	0	gear	16.624	sta:7:sta:0.75:5.25,sp:5:sp:0.95:4.75,armor:184:armor:0.036:6.624
@@ -18958,6 +19063,7 @@ R	paladin/retribution	45	18726	0	gear	16.825	sta:15:sta:1:15,armor:73:armor:0.02
 R	paladin/retribution	45	19557	0	mh	137.79000000000002	str:7:str:1:7,sta:3:sta:1:3,dps:21.3:dps:6.3:134.19,speed:-0.1:speed:64:-6.4
 R	paladin/retribution	45	20129	0	gear	20.365	agi:6:agi:0.74:4.44,str:6:str:1:6,sta:6:sta:1:6,armor:157:armor:0.025:3.925
 R	paladin/retribution	45	22270	0	gear	48.724999999999994	str:11:str:1:11,int:10:int:0.94:9.4,sta:10:sta:1:10,sp:7:sp:1.2:8.4,armor:397:armor:0.025:9.925
+R	paladin/retribution	45	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	45	22400	0	ranged	0.0	
 R	paladin/retribution	45	22967	0	gear	34.825	sta:25:sta:1:25,armor:393:armor:0.025:9.825
 R	paladin/retribution	45	250490	0	gear	17.6	sta:7:sta:1:7,sp:5:sp:1.2:6,armor:184:armor:0.025:4.6
@@ -19320,6 +19426,7 @@ R	paladin/retribution	55	18726	0	gear	19.42	sta:15:sta:1.1:16.5,armor:73:armor:0
 R	paladin/retribution	55	19557	0	mh	120.22000000000006	str:7:str:1:7,sta:3:sta:1.1:3.3,dps:21.3:dps:6.4:136.32,speed:-0.6:speed:44:-26.4
 R	paladin/retribution	55	20129	0	gear	24.400000000000002	agi:6:agi:0.92:5.52,str:6:str:1:6,sta:6:sta:1.1:6.6,armor:157:armor:0.04:6.28
 R	paladin/retribution	55	22270	0	gear	53.38	str:11:str:1:11,int:10:int:0.71:7.1,sta:10:sta:1.1:11,sp:7:sp:1.2:8.4,armor:397:armor:0.04:15.88
+R	paladin/retribution	55	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	55	22400	0	ranged	0.0	
 R	paladin/retribution	55	22967	0	gear	43.220000000000006	sta:25:sta:1.1:27.5,armor:393:armor:0.04:15.72
 R	paladin/retribution	55	250490	0	gear	21.060000000000002	sta:7:sta:1.1:7.7,sp:5:sp:1.2:6,armor:184:armor:0.04:7.36
@@ -19682,6 +19789,7 @@ R	paladin/retribution	60	18726	0	gear	15.139	sta:15:sta:0.8:12,armor:73:armor:0.
 R	paladin/retribution	60	19557	0	mh	139.33	str:7:str:1:7,sta:3:sta:0.8:2.4,dps:21.3:dps:6.1:129.93
 R	paladin/retribution	60	20129	0	gear	23.551000000000002	agi:6:agi:1:6,str:6:str:1:6,sta:6:sta:0.8:4.8,armor:157:armor:0.043:6.751
 R	paladin/retribution	60	22270	0	gear	58.171	str:11:str:1:11,int:10:int:1.3:13,sta:10:sta:0.8:8,sp:7:sp:1.3:9.1,armor:397:armor:0.043:17.071
+R	paladin/retribution	60	22321	0	gear	45.9	effect:1:Flame Lash proc (~1.95 PPM):45.9:45.9
 R	paladin/retribution	60	22400	0	ranged	0.0	
 R	paladin/retribution	60	22967	0	gear	36.899	sta:25:sta:0.8:20,armor:393:armor:0.043:16.899
 R	paladin/retribution	60	250490	0	gear	20.012	sta:7:sta:0.8:5.6,sp:5:sp:1.3:6.5,armor:184:armor:0.043:7.912
@@ -20044,6 +20152,7 @@ R	paladin/protection	12	18726	0	gear	10.034	sta:15:sta:0.53:7.95,defense:7:defen
 R	paladin/protection	12	19557	0	mh	157.69	str:7:str:1:7,sta:3:sta:0.53:1.59,dps:21.3:dps:7:149.1
 R	paladin/protection	12	20129	0	gear	14.526	agi:6:agi:0.42:2.52,str:6:str:1:6,sta:6:sta:0.53:3.18,armor:157:armor:0.018:2.826
 R	paladin/protection	12	22270	0	gear	31.586000000000006	str:11:str:1:11,defense:3:defense:0.11:0.33,int:10:int:0.011:0.11,sta:10:sta:0.53:5.3,sp:7:sp:1.1:7.7,armor:397:armor:0.018:7.146
+R	paladin/protection	12	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	12	22400	0	ranged	0.0	
 R	paladin/protection	12	22967	0	gear	20.323999999999998	sta:25:sta:0.53:13.25,armor:393:armor:0.018:7.074
 R	paladin/protection	12	250490	0	gear	12.851999999999999	sta:7:sta:0.53:3.71,defense:3:defense:0.11:0.33,sp:5:sp:1.1:5.5,armor:184:armor:0.018:3.312
@@ -20406,6 +20515,7 @@ R	paladin/protection	25	18726	0	gear	15.577000000000002	sta:15:sta:0.79:11.85,de
 R	paladin/protection	25	19557	0	mh	154.705	str:7:str:1:7,sta:3:sta:0.79:2.37,dps:21.3:dps:6.8:144.84,speed:-0.15:speed:-3.3:0.495
 R	paladin/protection	25	20129	0	gear	18.473	agi:6:agi:0.53:3.18,str:6:str:1:6,sta:6:sta:0.79:4.74,armor:157:armor:0.029:4.553
 R	paladin/protection	25	22270	0	gear	41.733	str:11:str:1:11,defense:3:defense:0.23:0.69,int:10:int:0.083:0.83,sta:10:sta:0.79:7.9,sp:7:sp:1.4:9.8,armor:397:armor:0.029:11.513
+R	paladin/protection	25	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	25	22400	0	ranged	0.0	
 R	paladin/protection	25	22967	0	gear	31.147	sta:25:sta:0.79:19.75,armor:393:armor:0.029:11.397
 R	paladin/protection	25	250490	0	gear	18.556	sta:7:sta:0.79:5.53,defense:3:defense:0.23:0.69,sp:5:sp:1.4:7,armor:184:armor:0.029:5.336
@@ -20768,6 +20878,7 @@ R	paladin/protection	34	18726	0	gear	19.215999999999998	sta:15:sta:0.99:14.85,de
 R	paladin/protection	34	19557	0	mh	131.95	str:7:str:1:7,sta:3:sta:0.99:2.97,dps:21.3:dps:6.6:140.58,speed:0.6:speed:-31:-18.6
 R	paladin/protection	34	20129	0	gear	20.384	agi:6:agi:0.57:3.42,str:6:str:1:6,sta:6:sta:0.99:5.94,armor:157:armor:0.032:5.024
 R	paladin/protection	34	22270	0	gear	46.174	str:11:str:1:11,defense:3:defense:0.29:0.87,int:10:int:0.12:1.2,sta:10:sta:0.99:9.9,sp:7:sp:1.5:10.5,armor:397:armor:0.032:12.704
+R	paladin/protection	34	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	34	22400	0	ranged	0.0	
 R	paladin/protection	34	22967	0	gear	37.326	sta:25:sta:0.99:24.75,armor:393:armor:0.032:12.576
 R	paladin/protection	34	250490	0	gear	21.188000000000002	sta:7:sta:0.99:6.93,defense:3:defense:0.29:0.87,sp:5:sp:1.5:7.5,armor:184:armor:0.032:5.888
@@ -21130,6 +21241,7 @@ R	paladin/protection	45	18726	0	gear	12.302	sta:15:sta:0.57:8.55,defense:7:defen
 R	paladin/protection	45	19557	0	mh	151.42000000000002	str:7:str:1:7,sta:3:sta:0.57:1.71,dps:21.3:dps:6.7:142.71
 R	paladin/protection	45	20129	0	gear	15.038	agi:6:agi:0.57:3.42,str:6:str:1:6,sta:6:sta:0.57:3.42,armor:157:armor:0.014:2.198
 R	paladin/protection	45	22270	0	gear	38.928	str:11:str:1:11,defense:3:defense:0.39:1.17,int:10:int:0.43:4.3,sta:10:sta:0.57:5.7,sp:7:sp:1.6:11.2,armor:397:armor:0.014:5.558
+R	paladin/protection	45	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	45	22400	0	ranged	0.0	
 R	paladin/protection	45	22967	0	gear	19.752	sta:25:sta:0.57:14.25,armor:393:armor:0.014:5.502
 R	paladin/protection	45	250490	0	gear	15.736	sta:7:sta:0.57:3.99,defense:3:defense:0.39:1.17,sp:5:sp:1.6:8,armor:184:armor:0.014:2.576
@@ -21492,6 +21604,7 @@ R	paladin/protection	55	18726	0	gear	8.993	sta:15:sta:0.45:6.75,defense:7:defens
 R	paladin/protection	55	19557	0	mh	174.77	str:7:str:1:7,sta:3:sta:0.45:1.35,dps:21.3:dps:7.4:157.62,speed:0.4:speed:22:8.8
 R	paladin/protection	55	20129	0	gear	12.216999999999999	agi:6:agi:0.56:3.36,str:6:str:1:6,sta:6:sta:0.45:2.7,armor:157:armor:0.001:0.157
 R	paladin/protection	55	22270	0	gear	35.626999999999995	str:11:str:1:11,defense:3:defense:0.31:0.93,int:10:int:0.62:6.2,sta:10:sta:0.45:4.5,sp:7:sp:1.8:12.6,armor:397:armor:0.001:0.397
+R	paladin/protection	55	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	55	22400	0	ranged	0.0	
 R	paladin/protection	55	22967	0	gear	11.643	sta:25:sta:0.45:11.25,armor:393:armor:0.001:0.393
 R	paladin/protection	55	250490	0	gear	13.264	sta:7:sta:0.45:3.15,defense:3:defense:0.31:0.93,sp:5:sp:1.8:9,armor:184:armor:0.001:0.184
@@ -21854,6 +21967,7 @@ R	paladin/protection	60	18726	0	gear	10.52	sta:15:sta:0.44:6.6,defense:7:defense
 R	paladin/protection	60	19557	0	mh	168.07	str:7:str:1:7,sta:3:sta:0.44:1.32,dps:21.3:dps:7.5:159.75
 R	paladin/protection	60	20129	0	gear	12.3	agi:6:agi:0.61:3.66,str:6:str:1:6,sta:6:sta:0.44:2.64
 R	paladin/protection	60	22270	0	gear	37.08	str:11:str:1:11,defense:3:defense:0.56:1.68,int:10:int:0.74:7.4,sta:10:sta:0.44:4.4,sp:7:sp:1.8:12.6
+R	paladin/protection	60	22321	0	gear	49.5	effect:1:Flame Lash proc (~1.95 PPM):49.5:49.5
 R	paladin/protection	60	22400	0	ranged	0.0	
 R	paladin/protection	60	22967	0	gear	11.0	sta:25:sta:0.44:11
 R	paladin/protection	60	250490	0	gear	13.76	sta:7:sta:0.44:3.08,defense:3:defense:0.56:1.68,sp:5:sp:1.8:9
@@ -22223,6 +22337,7 @@ R	warrior/arms	12	19557	0	mh	131.89000000000001	str:7:str:1:7,sta:3:sta:0.45:1.3
 R	warrior/arms	12	20129	0	gear	15.108	agi:6:agi:0.44:2.64,str:6:str:1:6,sta:6:sta:0.45:2.7,armor:157:armor:0.024:3.768
 R	warrior/arms	12	20437	0	ranged	2.23	agi:2:agi:0.44:0.88,sta:3:sta:0.45:1.35
 R	warrior/arms	12	22270	0	gear	25.028	str:11:str:1:11,sta:10:sta:0.45:4.5,armor:397:armor:0.024:9.528
+R	warrior/arms	12	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	12	22967	0	gear	20.682000000000002	sta:25:sta:0.45:11.25,armor:393:armor:0.024:9.432
 R	warrior/arms	12	226877	0	gear	47.644	str:18:str:1:18,sta:32:sta:0.45:14.4,crit:1:crit:1.9:1.9,armor:556:armor:0.024:13.344
 R	warrior/arms	12	250490	0	gear	7.566000000000001	sta:7:sta:0.45:3.15,armor:184:armor:0.024:4.416
@@ -22592,6 +22707,7 @@ R	warrior/arms	25	19557	0	mh	136.81	str:7:str:1:7,sta:3:sta:0.91:2.73,dps:21.3:d
 R	warrior/arms	25	20129	0	gear	18.662000000000003	agi:6:agi:0.52:3.12,str:6:str:1:6,sta:6:sta:0.91:5.46,armor:157:armor:0.026:4.082
 R	warrior/arms	25	20437	0	ranged	3.77	agi:2:agi:0.52:1.04,sta:3:sta:0.91:2.73
 R	warrior/arms	25	22270	0	gear	30.422	str:11:str:1:11,sta:10:sta:0.91:9.1,armor:397:armor:0.026:10.322
+R	warrior/arms	25	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	25	22967	0	gear	32.968	sta:25:sta:0.91:22.75,armor:393:armor:0.026:10.218
 R	warrior/arms	25	226877	0	gear	64.876	str:18:str:1:18,sta:32:sta:0.91:29.12,crit:1:crit:3.3:3.3,armor:556:armor:0.026:14.456
 R	warrior/arms	25	250490	0	gear	11.154	sta:7:sta:0.91:6.37,armor:184:armor:0.026:4.784
@@ -22961,6 +23077,7 @@ R	warrior/arms	34	19557	0	mh	140.17000000000002	str:7:str:1:7,sta:3:sta:0.8:2.4,
 R	warrior/arms	34	20129	0	gear	17.748	agi:6:agi:0.53:3.18,str:6:str:1:6,sta:6:sta:0.8:4.8,armor:157:armor:0.024:3.768
 R	warrior/arms	34	20437	0	ranged	3.4600000000000004	agi:2:agi:0.53:1.06,sta:3:sta:0.8:2.4
 R	warrior/arms	34	22270	0	gear	28.528	str:11:str:1:11,sta:10:sta:0.8:8,armor:397:armor:0.024:9.528
+R	warrior/arms	34	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	34	22967	0	gear	29.432000000000002	sta:25:sta:0.8:20,armor:393:armor:0.024:9.432
 R	warrior/arms	34	226877	0	gear	61.544000000000004	str:18:str:1:18,sta:32:sta:0.8:25.6,crit:1:crit:4.6:4.6,armor:556:armor:0.024:13.344
 R	warrior/arms	34	250490	0	gear	10.016000000000002	sta:7:sta:0.8:5.6,armor:184:armor:0.024:4.416
@@ -23330,6 +23447,7 @@ R	warrior/arms	45	19557	0	mh	139.19	str:7:str:1:7,sta:3:sta:0.9:2.7,dps:21.3:dps
 R	warrior/arms	45	20129	0	gear	18.671	agi:6:agi:0.61:3.66,str:6:str:1:6,sta:6:sta:0.9:5.4,armor:157:armor:0.023:3.611
 R	warrior/arms	45	20437	0	ranged	3.92	agi:2:agi:0.61:1.22,sta:3:sta:0.9:2.7
 R	warrior/arms	45	22270	0	gear	29.131	str:11:str:1:11,sta:10:sta:0.9:9,armor:397:armor:0.023:9.131
+R	warrior/arms	45	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	45	22967	0	gear	31.539	sta:25:sta:0.9:22.5,armor:393:armor:0.023:9.039
 R	warrior/arms	45	226877	0	gear	66.488	str:18:str:1:18,sta:32:sta:0.9:28.8,crit:1:crit:6.9:6.9,armor:556:armor:0.023:12.788
 R	warrior/arms	45	250490	0	gear	10.532	sta:7:sta:0.9:6.3,armor:184:armor:0.023:4.232
@@ -23699,6 +23817,7 @@ R	warrior/arms	55	19557	0	mh	129.91000000000003	str:7:str:1:7,sta:3:sta:1:3,dps:
 R	warrior/arms	55	20129	0	gear	20.162	agi:6:agi:0.68:4.08,str:6:str:1:6,sta:6:sta:1:6,armor:157:armor:0.026:4.082
 R	warrior/arms	55	20437	0	ranged	4.36	agi:2:agi:0.68:1.36,sta:3:sta:1:3
 R	warrior/arms	55	22270	0	gear	31.322	str:11:str:1:11,sta:10:sta:1:10,armor:397:armor:0.026:10.322
+R	warrior/arms	55	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	55	22967	0	gear	35.218	sta:25:sta:1:25,armor:393:armor:0.026:10.218
 R	warrior/arms	55	226877	0	gear	73.356	str:18:str:1:18,sta:32:sta:1:32,crit:1:crit:8.9:8.9,armor:556:armor:0.026:14.456
 R	warrior/arms	55	250490	0	gear	11.783999999999999	sta:7:sta:1:7,armor:184:armor:0.026:4.784
@@ -24068,6 +24187,7 @@ R	warrior/arms	60	19557	0	mh	146.62000000000003	str:7:str:1:7,sta:3:sta:1.1:3.3,
 R	warrior/arms	60	20129	0	gear	20.799000000000003	agi:6:agi:0.66:3.96,str:6:str:1:6,sta:6:sta:1.1:6.6,armor:157:armor:0.027:4.239
 R	warrior/arms	60	20437	0	ranged	4.62	agi:2:agi:0.66:1.32,sta:3:sta:1.1:3.3
 R	warrior/arms	60	22270	0	gear	32.719	str:11:str:1:11,sta:10:sta:1.1:11,armor:397:armor:0.027:10.719
+R	warrior/arms	60	22321	0	gear	40.4	effect:1:Flame Lash proc (~1.95 PPM):40.4:40.4
 R	warrior/arms	60	22967	0	gear	38.111000000000004	sta:25:sta:1.1:27.5,armor:393:armor:0.027:10.611
 R	warrior/arms	60	226877	0	gear	78.212	str:18:str:1:18,sta:32:sta:1.1:35.2,crit:1:crit:10:10,armor:556:armor:0.027:15.012
 R	warrior/arms	60	250490	0	gear	12.668000000000001	sta:7:sta:1.1:7.7,armor:184:armor:0.027:4.968
@@ -24437,6 +24557,7 @@ R	warrior/fury	12	19557	0	mh	136.18	str:7:str:1:7,sta:3:sta:0.46:1.38,dps:21.3:d
 R	warrior/fury	12	20129	0	gear	15.168000000000001	agi:6:agi:0.44:2.64,str:6:str:1:6,sta:6:sta:0.46:2.76,armor:157:armor:0.024:3.768
 R	warrior/fury	12	20437	0	ranged	2.2600000000000002	agi:2:agi:0.44:0.88,sta:3:sta:0.46:1.38
 R	warrior/fury	12	22270	0	gear	25.128	str:11:str:1:11,sta:10:sta:0.46:4.6,armor:397:armor:0.024:9.528
+R	warrior/fury	12	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	12	22967	0	gear	20.932000000000002	sta:25:sta:0.46:11.5,armor:393:armor:0.024:9.432
 R	warrior/fury	12	226877	0	gear	47.864	str:18:str:1:18,sta:32:sta:0.46:14.72,crit:1:crit:1.8:1.8,armor:556:armor:0.024:13.344
 R	warrior/fury	12	250490	0	gear	7.636000000000001	sta:7:sta:0.46:3.22,armor:184:armor:0.024:4.416
@@ -24806,6 +24927,7 @@ R	warrior/fury	25	19557	0	mh	102.56500000000001	str:7:str:1:7,sta:3:sta:0.88:2.6
 R	warrior/fury	25	20129	0	gear	18.085	agi:6:agi:0.48:2.88,str:6:str:1:6,sta:6:sta:0.88:5.28,armor:157:armor:0.025:3.925
 R	warrior/fury	25	20437	0	ranged	3.6	agi:2:agi:0.48:0.96,sta:3:sta:0.88:2.64
 R	warrior/fury	25	22270	0	gear	29.725	str:11:str:1:11,sta:10:sta:0.88:8.8,armor:397:armor:0.025:9.925
+R	warrior/fury	25	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	25	22967	0	gear	31.825000000000003	sta:25:sta:0.88:22,armor:393:armor:0.025:9.825
 R	warrior/fury	25	226877	0	gear	63.059999999999995	str:18:str:1:18,sta:32:sta:0.88:28.16,crit:1:crit:3:3,armor:556:armor:0.025:13.9
 R	warrior/fury	25	250490	0	gear	10.760000000000002	sta:7:sta:0.88:6.16,armor:184:armor:0.025:4.6
@@ -25175,6 +25297,7 @@ R	warrior/fury	34	19557	0	mh	99.86	str:7:str:1:7,sta:3:sta:0.71:2.13,dps:21.3:dp
 R	warrior/fury	34	20129	0	gear	17.005	agi:6:agi:0.47:2.82,str:6:str:1:6,sta:6:sta:0.71:4.26,armor:157:armor:0.025:3.925
 R	warrior/fury	34	20437	0	ranged	3.07	agi:2:agi:0.47:0.94,sta:3:sta:0.71:2.13
 R	warrior/fury	34	22270	0	gear	28.025000000000002	str:11:str:1:11,sta:10:sta:0.71:7.1,armor:397:armor:0.025:9.925
+R	warrior/fury	34	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	34	22967	0	gear	27.575000000000003	sta:25:sta:0.71:17.75,armor:393:armor:0.025:9.825
 R	warrior/fury	34	226877	0	gear	58.82	str:18:str:1:18,sta:32:sta:0.71:22.72,crit:1:crit:4.2:4.2,armor:556:armor:0.025:13.9
 R	warrior/fury	34	250490	0	gear	9.57	sta:7:sta:0.71:4.97,armor:184:armor:0.025:4.6
@@ -25544,6 +25667,7 @@ R	warrior/fury	45	19557	0	mh	84.07	str:7:str:1:7,sta:3:sta:0.45:1.35,dps:21.3:dp
 R	warrior/fury	45	20129	0	gear	14.908999999999999	agi:6:agi:0.59:3.54,str:6:str:1:6,sta:6:sta:0.45:2.7,armor:157:armor:0.017:2.669
 R	warrior/fury	45	20437	0	ranged	2.5300000000000002	agi:2:agi:0.59:1.18,sta:3:sta:0.45:1.35
 R	warrior/fury	45	22270	0	gear	22.249000000000002	str:11:str:1:11,sta:10:sta:0.45:4.5,armor:397:armor:0.017:6.749
+R	warrior/fury	45	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	45	22967	0	gear	17.931	sta:25:sta:0.45:11.25,armor:393:armor:0.017:6.681
 R	warrior/fury	45	226877	0	gear	49.251999999999995	str:18:str:1:18,sta:32:sta:0.45:14.4,crit:1:crit:7.4:7.4,armor:556:armor:0.017:9.452
 R	warrior/fury	45	250490	0	gear	6.2780000000000005	sta:7:sta:0.45:3.15,armor:184:armor:0.017:3.128
@@ -25913,6 +26037,7 @@ R	warrior/fury	55	19557	0	mh	79.12000000000002	str:7:str:1:7,sta:3:sta:0.52:1.56
 R	warrior/fury	55	20129	0	gear	15.269000000000002	agi:6:agi:0.58:3.48,str:6:str:1:6,sta:6:sta:0.52:3.12,armor:157:armor:0.017:2.669
 R	warrior/fury	55	20437	0	ranged	2.7199999999999998	agi:2:agi:0.58:1.16,sta:3:sta:0.52:1.56
 R	warrior/fury	55	22270	0	gear	22.948999999999998	str:11:str:1:11,sta:10:sta:0.52:5.2,armor:397:armor:0.017:6.749
+R	warrior/fury	55	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	55	22967	0	gear	19.681	sta:25:sta:0.52:13,armor:393:armor:0.017:6.681
 R	warrior/fury	55	226877	0	gear	52.792	str:18:str:1:18,sta:32:sta:0.52:16.64,crit:1:crit:8.7:8.7,armor:556:armor:0.017:9.452
 R	warrior/fury	55	250490	0	gear	6.768000000000001	sta:7:sta:0.52:3.64,armor:184:armor:0.017:3.128
@@ -26282,6 +26407,7 @@ R	warrior/fury	60	19557	0	mh	80.52000000000001	str:7:str:1:7,sta:3:sta:0.63:1.89
 R	warrior/fury	60	20129	0	gear	16.797	agi:6:agi:0.62:3.72,str:6:str:1:6,sta:6:sta:0.63:3.78,armor:157:armor:0.021:3.297
 R	warrior/fury	60	20437	0	ranged	3.13	agi:2:agi:0.62:1.24,sta:3:sta:0.63:1.89
 R	warrior/fury	60	22270	0	gear	25.637	str:11:str:1:11,sta:10:sta:0.63:6.3,armor:397:armor:0.021:8.337
+R	warrior/fury	60	22321	0	gear	40.5	effect:1:Flame Lash proc (~1.95 PPM):40.5:40.5
 R	warrior/fury	60	22967	0	gear	24.003	sta:25:sta:0.63:15.75,armor:393:armor:0.021:8.253
 R	warrior/fury	60	226877	0	gear	59.836	str:18:str:1:18,sta:32:sta:0.63:20.16,crit:1:crit:10:10,armor:556:armor:0.021:11.676
 R	warrior/fury	60	250490	0	gear	8.274000000000001	sta:7:sta:0.63:4.41,armor:184:armor:0.021:3.864
@@ -26651,6 +26777,7 @@ R	warrior/protection	12	19557	0	mh	109.88	str:7:str:1:7,dps:21.3:dps:4.8:102.24,
 R	warrior/protection	12	20129	0	gear	9.056	agi:6:agi:0.3:1.8,str:6:str:1:6,armor:157:armor:0.008:1.256
 R	warrior/protection	12	20437	0	ranged	0.6	agi:2:agi:0.3:0.6
 R	warrior/protection	12	22270	0	gear	14.329	str:11:str:1:11,defense:3:defense:0.051:0.153,armor:397:armor:0.008:3.176
+R	warrior/protection	12	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	12	22967	0	gear	3.144	armor:393:armor:0.008:3.144
 R	warrior/protection	12	226877	0	gear	24.048000000000002	str:18:str:1:18,crit:1:crit:1.6:1.6,armor:556:armor:0.008:4.448
 R	warrior/protection	12	250490	0	gear	1.625	defense:3:defense:0.051:0.153,armor:184:armor:0.008:1.472
@@ -27020,6 +27147,7 @@ R	warrior/protection	25	19557	0	mh	74.52	str:7:str:1:7,sta:3:sta:0.11:0.33,dps:2
 R	warrior/protection	25	20129	0	gear	9.185	agi:6:agi:0.29:1.74,str:6:str:1:6,sta:6:sta:0.11:0.66,armor:157:armor:0.005:0.785
 R	warrior/protection	25	20437	0	ranged	0.9099999999999999	agi:2:agi:0.29:0.58,sta:3:sta:0.11:0.33
 R	warrior/protection	25	22270	0	gear	14.213999999999999	str:11:str:1:11,defense:3:defense:0.043:0.129,sta:10:sta:0.11:1.1,armor:397:armor:0.005:1.985
+R	warrior/protection	25	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	25	22967	0	gear	4.715	sta:25:sta:0.11:2.75,armor:393:armor:0.005:1.965
 R	warrior/protection	25	226877	0	gear	26.6	str:18:str:1:18,sta:32:sta:0.11:3.52,crit:1:crit:2.3:2.3,armor:556:armor:0.005:2.78
 R	warrior/protection	25	250490	0	gear	1.819	sta:7:sta:0.11:0.77,defense:3:defense:0.043:0.129,armor:184:armor:0.005:0.92
@@ -27389,6 +27517,7 @@ R	warrior/protection	34	19557	0	mh	73.45	str:7:str:1:7,sta:3:sta:0.14:0.42,dps:2
 R	warrior/protection	34	20129	0	gear	9.702	agi:6:agi:0.32:1.92,str:6:str:1:6,sta:6:sta:0.14:0.84,armor:157:armor:0.006:0.942
 R	warrior/protection	34	20437	0	ranged	1.06	agi:2:agi:0.32:0.64,sta:3:sta:0.14:0.42
 R	warrior/protection	34	22270	0	gear	14.968	str:11:str:1:11,defense:3:defense:0.062:0.186,sta:10:sta:0.14:1.4,armor:397:armor:0.006:2.382
+R	warrior/protection	34	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	34	22967	0	gear	5.8580000000000005	sta:25:sta:0.14:3.5,armor:393:armor:0.006:2.358
 R	warrior/protection	34	226877	0	gear	29.016	str:18:str:1:18,sta:32:sta:0.14:4.48,crit:1:crit:3.2:3.2,armor:556:armor:0.006:3.336
 R	warrior/protection	34	250490	0	gear	2.2700000000000005	sta:7:sta:0.14:0.98,defense:3:defense:0.062:0.186,armor:184:armor:0.006:1.104
@@ -27758,6 +27887,7 @@ R	warrior/protection	45	19557	0	mh	72.406	str:7:str:1:7,sta:3:sta:0.092:0.276,dp
 R	warrior/protection	45	20129	0	gear	9.132	agi:6:agi:0.43:2.58,str:6:str:1:6,sta:6:sta:0.092:0.552
 R	warrior/protection	45	20437	0	ranged	1.1360000000000001	agi:2:agi:0.43:0.86,sta:3:sta:0.092:0.276
 R	warrior/protection	45	22270	0	gear	11.968	str:11:str:1:11,defense:3:defense:0.016:0.048,sta:10:sta:0.092:0.92
+R	warrior/protection	45	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	45	22967	0	gear	2.3	sta:25:sta:0.092:2.3
 R	warrior/protection	45	226877	0	gear	26.744	str:18:str:1:18,sta:32:sta:0.092:2.944,crit:1:crit:5.8:5.8
 R	warrior/protection	45	250490	0	gear	0.6920000000000001	sta:7:sta:0.092:0.644,defense:3:defense:0.016:0.048
@@ -28127,6 +28257,7 @@ R	warrior/protection	55	19557	0	mh	70.69000000000001	str:7:str:1:7,sta:3:sta:0.1
 R	warrior/protection	55	20129	0	gear	10.722	agi:6:agi:0.46:2.76,str:6:str:1:6,sta:6:sta:0.17:1.02,armor:157:armor:0.006:0.942
 R	warrior/protection	55	20437	0	ranged	1.4300000000000002	agi:2:agi:0.46:0.92,sta:3:sta:0.17:0.51
 R	warrior/protection	55	22270	0	gear	15.252999999999998	str:11:str:1:11,defense:3:defense:0.057:0.171,sta:10:sta:0.17:1.7,armor:397:armor:0.006:2.382
+R	warrior/protection	55	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	55	22967	0	gear	6.6080000000000005	sta:25:sta:0.17:4.25,armor:393:armor:0.006:2.358
 R	warrior/protection	55	226877	0	gear	34.276	str:18:str:1:18,sta:32:sta:0.17:5.44,crit:1:crit:7.5:7.5,armor:556:armor:0.006:3.336
 R	warrior/protection	55	250490	0	gear	2.4650000000000003	sta:7:sta:0.17:1.19,defense:3:defense:0.057:0.171,armor:184:armor:0.006:1.104
@@ -28496,6 +28627,7 @@ R	warrior/protection	60	19557	0	mh	71.5	str:7:str:1:7,sta:3:sta:0.2:0.6,dps:21.3
 R	warrior/protection	60	20129	0	gear	11.239	agi:6:agi:0.49:2.94,str:6:str:1:6,sta:6:sta:0.2:1.2,armor:157:armor:0.007:1.099
 R	warrior/protection	60	20437	0	ranged	1.58	agi:2:agi:0.49:0.98,sta:3:sta:0.2:0.6
 R	warrior/protection	60	22270	0	gear	16.028	str:11:str:1:11,defense:3:defense:0.083:0.249,sta:10:sta:0.2:2,armor:397:armor:0.007:2.779
+R	warrior/protection	60	22321	0	gear	39.7	effect:1:Flame Lash proc (~1.95 PPM):39.7:39.7
 R	warrior/protection	60	22967	0	gear	7.7509999999999994	sta:25:sta:0.2:5,armor:393:armor:0.007:2.751
 R	warrior/protection	60	226877	0	gear	37.392	str:18:str:1:18,sta:32:sta:0.2:6.4,crit:1:crit:9.1:9.1,armor:556:armor:0.007:3.892
 R	warrior/protection	60	250490	0	gear	2.9370000000000003	sta:7:sta:0.2:1.4,defense:3:defense:0.083:0.249,armor:184:armor:0.007:1.288
@@ -28663,6 +28795,7 @@ R	rogue/combat	12	16711	0	gear	23.5925	agi:21:agi:1:21,sta:9:sta:0.12:1.08,hit:0
 R	rogue/combat	12	18726	0	gear	2.4935	sta:15:sta:0.12:1.8,armor:73:armor:0.0095:0.694
 R	rogue/combat	12	19557	0	mh	145.84	str:7:str:0.58:4.06,sta:3:sta:0.12:0.36,dps:21.3:dps:6.4:136.32,speed:0.3:speed:17:5.1
 R	rogue/combat	12	20437	0	ranged	2.36	agi:2:agi:1:2,sta:3:sta:0.12:0.36
+R	rogue/combat	12	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	12	252506	0	gear	13.622	sta:10:sta:0.12:1.2,spi:9:spi:1.3:11.7,armor:76:armor:0.0095:0.722
 R	rogue/combat	12	254109	0	gear	2.073	sta:13:sta:0.12:1.56,armor:54:armor:0.0095:0.513
 R	rogue/combat	12	270032	0	gear	7.058	sta:7:sta:0.12:0.84,ap:10:ap:0.58:5.8,armor:44:armor:0.0095:0.418
@@ -28825,6 +28958,7 @@ R	rogue/combat	25	16711	0	gear	24.945000000000004	agi:21:agi:1:21,sta:9:sta:0.18
 R	rogue/combat	25	18726	0	gear	3.795	sta:15:sta:0.18:2.7,armor:73:armor:0.015:1.095
 R	rogue/combat	25	19557	0	mh	133.14999999999998	str:7:str:0.55:3.85,sta:3:sta:0.18:0.54,dps:21.3:dps:6.2:132.06,speed:-0.15:speed:22:-3.3
 R	rogue/combat	25	20437	0	ranged	2.54	agi:2:agi:1:2,sta:3:sta:0.18:0.54
+R	rogue/combat	25	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	25	252506	0	gear	15.54	sta:10:sta:0.18:1.8,spi:9:spi:1.4:12.6,armor:76:armor:0.015:1.14
 R	rogue/combat	25	254109	0	gear	3.15	sta:13:sta:0.18:2.34,armor:54:armor:0.015:0.81
 R	rogue/combat	25	270032	0	gear	7.5200000000000005	sta:7:sta:0.18:1.26,ap:10:ap:0.56:5.6,armor:44:armor:0.015:0.66
@@ -28987,6 +29121,7 @@ R	rogue/combat	34	16711	0	gear	24.585	agi:21:agi:1:21,sta:9:sta:0.12:1.08,hit:0.
 R	rogue/combat	34	18726	0	gear	2.8949999999999996	sta:15:sta:0.12:1.8,armor:73:armor:0.015:1.095
 R	rogue/combat	34	19557	0	mh	127.09000000000002	str:7:str:0.58:4.06,sta:3:sta:0.12:0.36,dps:21.3:dps:5.9:125.67,speed:-0.1:speed:30:-3
 R	rogue/combat	34	20437	0	ranged	2.36	agi:2:agi:1:2,sta:3:sta:0.12:0.36
+R	rogue/combat	34	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	34	252506	0	gear	14.94	sta:10:sta:0.12:1.2,spi:9:spi:1.4:12.6,armor:76:armor:0.015:1.14
 R	rogue/combat	34	254109	0	gear	2.37	sta:13:sta:0.12:1.56,armor:54:armor:0.015:0.81
 R	rogue/combat	34	270032	0	gear	7.3	sta:7:sta:0.12:0.84,ap:10:ap:0.58:5.8,armor:44:armor:0.015:0.66
@@ -29149,6 +29284,7 @@ R	rogue/combat	45	16711	0	gear	26.37	agi:21:agi:1:21,sta:9:sta:0.24:2.16,hit:0.3
 R	rogue/combat	45	18726	0	gear	4.914	sta:15:sta:0.24:3.6,armor:73:armor:0.018:1.314
 R	rogue/combat	45	19557	0	mh	125.37	str:7:str:0.57:3.99,sta:3:sta:0.24:0.72,dps:21.3:dps:5.2:110.76,speed:0.3:speed:33:9.9
 R	rogue/combat	45	20437	0	ranged	2.7199999999999998	agi:2:agi:1:2,sta:3:sta:0.24:0.72
+R	rogue/combat	45	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	45	252506	0	gear	13.668000000000001	sta:10:sta:0.24:2.4,spi:9:spi:1.1:9.9,armor:76:armor:0.018:1.368
 R	rogue/combat	45	254109	0	gear	4.0920000000000005	sta:13:sta:0.24:3.12,armor:54:armor:0.018:0.972
 R	rogue/combat	45	270032	0	gear	8.171999999999999	sta:7:sta:0.24:1.68,ap:10:ap:0.57:5.7,armor:44:armor:0.018:0.792
@@ -29311,6 +29447,7 @@ R	rogue/combat	55	16711	0	gear	27.74	agi:21:agi:1:21,sta:9:sta:0.34:3.06,hit:0.3
 R	rogue/combat	55	18726	0	gear	6.5600000000000005	sta:15:sta:0.34:5.1,armor:73:armor:0.02:1.46
 R	rogue/combat	55	19557	0	mh	120.03	str:7:str:0.54:3.78,sta:3:sta:0.34:1.02,dps:21.3:dps:5.1:108.63,speed:0.15:speed:44:6.6
 R	rogue/combat	55	20437	0	ranged	3.02	agi:2:agi:1:2,sta:3:sta:0.34:1.02
+R	rogue/combat	55	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	55	252506	0	gear	12.21	sta:10:sta:0.34:3.4,spi:9:spi:0.81:7.29,armor:76:armor:0.02:1.52
 R	rogue/combat	55	254109	0	gear	5.5	sta:13:sta:0.34:4.42,armor:54:armor:0.02:1.08
 R	rogue/combat	55	270032	0	gear	8.660000000000002	sta:7:sta:0.34:2.38,ap:10:ap:0.54:5.4,armor:44:armor:0.02:0.88
@@ -29473,6 +29610,7 @@ R	rogue/combat	60	16711	0	gear	28.800000000000004	agi:21:agi:1:21,sta:9:sta:0.39
 R	rogue/combat	60	18726	0	gear	7.602	sta:15:sta:0.39:5.85,armor:73:armor:0.024:1.752
 R	rogue/combat	60	19557	0	mh	121.72000000000003	str:7:str:0.52:3.64,sta:3:sta:0.39:1.17,dps:21.3:dps:4.7:100.11,speed:0.4:speed:42:16.8
 R	rogue/combat	60	20437	0	ranged	3.17	agi:2:agi:1:2,sta:3:sta:0.39:1.17
+R	rogue/combat	60	22321	0	gear	67.0	effect:1:Flame Lash proc (~1.95 PPM):67:67
 R	rogue/combat	60	252506	0	gear	12.203999999999999	sta:10:sta:0.39:3.9,spi:9:spi:0.72:6.48,armor:76:armor:0.024:1.824
 R	rogue/combat	60	254109	0	gear	6.3660000000000005	sta:13:sta:0.39:5.07,armor:54:armor:0.024:1.296
 R	rogue/combat	60	270032	0	gear	8.986	sta:7:sta:0.39:2.73,ap:10:ap:0.52:5.2,armor:44:armor:0.024:1.056
@@ -29635,6 +29773,7 @@ R	rogue/assassination	12	16711	0	gear	24.63	agi:21:agi:1:21,sta:9:sta:0.2:1.8,hi
 R	rogue/assassination	12	18726	0	gear	3.876	sta:15:sta:0.2:3,armor:73:armor:0.012:0.876
 R	rogue/assassination	12	19557	0	mh	136.39000000000001	str:7:str:0.55:3.85,sta:3:sta:0.2:0.6,dps:21.3:dps:5.8:123.54,speed:0.6:speed:14:8.4
 R	rogue/assassination	12	20437	0	ranged	2.6	agi:2:agi:1:2,sta:3:sta:0.2:0.6
+R	rogue/assassination	12	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	12	252506	0	gear	16.412	sta:10:sta:0.2:2,spi:9:spi:1.5:13.5,armor:76:armor:0.012:0.912
 R	rogue/assassination	12	254109	0	gear	3.248	sta:13:sta:0.2:2.6,armor:54:armor:0.012:0.648
 R	rogue/assassination	12	270032	0	gear	7.428000000000001	sta:7:sta:0.2:1.4,ap:10:ap:0.55:5.5,armor:44:armor:0.012:0.528
@@ -29797,6 +29936,7 @@ R	rogue/assassination	25	16711	0	gear	28.615000000000002	agi:21:agi:1:21,sta:9:s
 R	rogue/assassination	25	18726	0	gear	8.425	sta:15:sta:0.44:6.6,armor:73:armor:0.025:1.825
 R	rogue/assassination	25	19557	0	mh	118.59	str:7:str:0.51:3.57,sta:3:sta:0.44:1.32,dps:21.3:dps:5:106.5,speed:0.6:speed:12:7.2
 R	rogue/assassination	25	20437	0	ranged	3.3200000000000003	agi:2:agi:1:2,sta:3:sta:0.44:1.32
+R	rogue/assassination	25	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	25	252506	0	gear	18.9	sta:10:sta:0.44:4.4,spi:9:spi:1.4:12.6,armor:76:armor:0.025:1.9
 R	rogue/assassination	25	254109	0	gear	7.07	sta:13:sta:0.44:5.72,armor:54:armor:0.025:1.35
 R	rogue/assassination	25	270032	0	gear	9.38	sta:7:sta:0.44:3.08,ap:10:ap:0.52:5.2,armor:44:armor:0.025:1.1
@@ -29959,6 +30099,7 @@ R	rogue/assassination	34	16711	0	gear	30.869999999999997	agi:21:agi:1:21,sta:9:s
 R	rogue/assassination	34	18726	0	gear	11.19	sta:15:sta:0.6:9,armor:73:armor:0.03:2.19
 R	rogue/assassination	34	19557	0	mh	103.71000000000002	str:7:str:0.51:3.57,sta:3:sta:0.6:1.8,dps:21.3:dps:4.4:93.72,speed:0.6:speed:7.7:4.62
 R	rogue/assassination	34	20437	0	ranged	3.8	agi:2:agi:1:2,sta:3:sta:0.6:1.8
+R	rogue/assassination	34	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	34	252506	0	gear	17.19	sta:10:sta:0.6:6,spi:9:spi:0.99:8.91,armor:76:armor:0.03:2.28
 R	rogue/assassination	34	254109	0	gear	9.42	sta:13:sta:0.6:7.8,armor:54:armor:0.03:1.62
 R	rogue/assassination	34	270032	0	gear	10.620000000000001	sta:7:sta:0.6:4.2,ap:10:ap:0.51:5.1,armor:44:armor:0.03:1.32
@@ -30121,6 +30262,7 @@ R	rogue/assassination	45	16711	0	gear	33.26	agi:21:agi:1:21,sta:9:sta:0.72:6.48,
 R	rogue/assassination	45	18726	0	gear	13.573999999999998	sta:15:sta:0.72:10.8,armor:73:armor:0.038:2.774
 R	rogue/assassination	45	19557	0	mh	63.2	str:7:str:0.44:3.08,sta:3:sta:0.72:2.16,dps:21.3:dps:3.2:68.16,speed:0.6:speed:-17:-10.2
 R	rogue/assassination	45	20437	0	ranged	4.16	agi:2:agi:1:2,sta:3:sta:0.72:2.16
+R	rogue/assassination	45	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	45	252506	0	gear	19.988	sta:10:sta:0.72:7.2,spi:9:spi:1.1:9.9,armor:76:armor:0.038:2.888
 R	rogue/assassination	45	254109	0	gear	11.411999999999999	sta:13:sta:0.72:9.36,armor:54:armor:0.038:2.052
 R	rogue/assassination	45	270032	0	gear	11.212	sta:7:sta:0.72:5.04,ap:10:ap:0.45:4.5,armor:44:armor:0.038:1.672
@@ -30283,6 +30425,7 @@ R	rogue/assassination	55	16711	0	gear	34.105	agi:21:agi:1:21,sta:9:sta:0.82:7.38
 R	rogue/assassination	55	18726	0	gear	15.001	sta:15:sta:0.82:12.3,armor:73:armor:0.037:2.701
 R	rogue/assassination	55	19557	0	mh	61.9	str:7:str:0.43:3.01,sta:3:sta:0.82:2.46,dps:21.3:dps:3.1:66.03,speed:0.6:speed:-16:-9.6
 R	rogue/assassination	55	20437	0	ranged	4.46	agi:2:agi:1:2,sta:3:sta:0.82:2.46
+R	rogue/assassination	55	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	55	252506	0	gear	17.942	sta:10:sta:0.82:8.2,spi:9:spi:0.77:6.93,armor:76:armor:0.037:2.812
 R	rogue/assassination	55	254109	0	gear	12.658	sta:13:sta:0.82:10.66,armor:54:armor:0.037:1.998
 R	rogue/assassination	55	270032	0	gear	11.668	sta:7:sta:0.82:5.74,ap:10:ap:0.43:4.3,armor:44:armor:0.037:1.628
@@ -30445,6 +30588,7 @@ R	rogue/assassination	60	16711	0	gear	31.52	agi:21:agi:1:21,sta:9:sta:0.56:5.04,
 R	rogue/assassination	60	18726	0	gear	10.736	sta:15:sta:0.56:8.4,armor:73:armor:0.032:2.336
 R	rogue/assassination	60	19557	0	mh	64.32	str:7:str:0.45:3.15,sta:3:sta:0.56:1.68,dps:21.3:dps:3.3:70.29,speed:0.6:speed:-18:-10.8
 R	rogue/assassination	60	20437	0	ranged	3.68	agi:2:agi:1:2,sta:3:sta:0.56:1.68
+R	rogue/assassination	60	22321	0	gear	62.2	effect:1:Flame Lash proc (~1.95 PPM):62.2:62.2
 R	rogue/assassination	60	252506	0	gear	16.402	sta:10:sta:0.56:5.6,spi:9:spi:0.93:8.37,armor:76:armor:0.032:2.432
 R	rogue/assassination	60	254109	0	gear	9.008000000000001	sta:13:sta:0.56:7.28,armor:54:armor:0.032:1.728
 R	rogue/assassination	60	270032	0	gear	9.728	sta:7:sta:0.56:3.92,ap:10:ap:0.44:4.4,armor:44:armor:0.032:1.408
@@ -30607,6 +30751,7 @@ R	rogue/subtlety	12	16711	0	gear	24.425	agi:21:agi:1:21,sta:9:sta:0.19:1.71,hit:
 R	rogue/subtlety	12	18726	0	gear	3.653	sta:15:sta:0.19:2.85,armor:73:armor:0.011:0.803
 R	rogue/subtlety	12	19557	0	mh	134.16	str:7:str:0.54:3.78,sta:3:sta:0.19:0.57,dps:21.3:dps:5.7:121.41,speed:0.6:speed:14:8.4
 R	rogue/subtlety	12	20437	0	ranged	2.5700000000000003	agi:2:agi:1:2,sta:3:sta:0.19:0.57
+R	rogue/subtlety	12	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	12	252506	0	gear	15.336	sta:10:sta:0.19:1.9,spi:9:spi:1.4:12.6,armor:76:armor:0.011:0.836
 R	rogue/subtlety	12	254109	0	gear	3.064	sta:13:sta:0.19:2.47,armor:54:armor:0.011:0.594
 R	rogue/subtlety	12	270032	0	gear	7.214	sta:7:sta:0.19:1.33,ap:10:ap:0.54:5.4,armor:44:armor:0.011:0.484
@@ -30769,6 +30914,7 @@ R	rogue/subtlety	25	16711	0	gear	27.234999999999996	agi:21:agi:1:21,sta:9:sta:0.
 R	rogue/subtlety	25	18726	0	gear	6.786999999999999	sta:15:sta:0.36:5.4,armor:73:armor:0.019:1.387
 R	rogue/subtlety	25	19557	0	mh	148.4	str:7:str:0.56:3.92,sta:3:sta:0.36:1.08,dps:21.3:dps:6:127.8,speed:0.6:speed:26:15.6
 R	rogue/subtlety	25	20437	0	ranged	3.08	agi:2:agi:1:2,sta:3:sta:0.36:1.08
+R	rogue/subtlety	25	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	25	252506	0	gear	15.843999999999998	sta:10:sta:0.36:3.6,spi:9:spi:1.2:10.8,armor:76:armor:0.019:1.444
 R	rogue/subtlety	25	254109	0	gear	5.7059999999999995	sta:13:sta:0.36:4.68,armor:54:armor:0.019:1.026
 R	rogue/subtlety	25	270032	0	gear	8.956000000000001	sta:7:sta:0.36:2.52,ap:10:ap:0.56:5.6,armor:44:armor:0.019:0.836
@@ -30931,6 +31077,7 @@ R	rogue/subtlety	34	16711	0	gear	28.775000000000002	agi:21:agi:1:21,sta:9:sta:0.
 R	rogue/subtlety	34	18726	0	gear	8.429	sta:15:sta:0.45:6.75,armor:73:armor:0.023:1.679
 R	rogue/subtlety	34	19557	0	mh	132.23	str:7:str:0.56:3.92,sta:3:sta:0.45:1.35,dps:21.3:dps:5.2:110.76,speed:0.6:speed:27:16.2
 R	rogue/subtlety	34	20437	0	ranged	3.35	agi:2:agi:1:2,sta:3:sta:0.45:1.35
+R	rogue/subtlety	34	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	34	252506	0	gear	14.258	sta:10:sta:0.45:4.5,spi:9:spi:0.89:8.01,armor:76:armor:0.023:1.748
 R	rogue/subtlety	34	254109	0	gear	7.0920000000000005	sta:13:sta:0.45:5.85,armor:54:armor:0.023:1.242
 R	rogue/subtlety	34	270032	0	gear	9.662	sta:7:sta:0.45:3.15,ap:10:ap:0.55:5.5,armor:44:armor:0.023:1.012
@@ -31093,6 +31240,7 @@ R	rogue/subtlety	45	16711	0	gear	29.335	agi:21:agi:1:21,sta:9:sta:0.48:4.32,hit:
 R	rogue/subtlety	45	18726	0	gear	9.024999999999999	sta:15:sta:0.48:7.2,armor:73:armor:0.025:1.825
 R	rogue/subtlety	45	19557	0	mh	141.18	str:7:str:0.54:3.78,sta:3:sta:0.48:1.44,dps:21.3:dps:5.2:110.76,speed:0.6:speed:42:25.2
 R	rogue/subtlety	45	20437	0	ranged	3.44	agi:2:agi:1:2,sta:3:sta:0.48:1.44
+R	rogue/subtlety	45	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	45	252506	0	gear	13.0	sta:10:sta:0.48:4.8,spi:9:spi:0.7:6.3,armor:76:armor:0.025:1.9
 R	rogue/subtlety	45	254109	0	gear	7.59	sta:13:sta:0.48:6.24,armor:54:armor:0.025:1.35
 R	rogue/subtlety	45	270032	0	gear	9.86	sta:7:sta:0.48:3.36,ap:10:ap:0.54:5.4,armor:44:armor:0.025:1.1
@@ -31255,6 +31403,7 @@ R	rogue/subtlety	55	16711	0	gear	28.605	agi:21:agi:1:21,sta:9:sta:0.42:3.78,hit:
 R	rogue/subtlety	55	18726	0	gear	7.833	sta:15:sta:0.42:6.3,armor:73:armor:0.021:1.533
 R	rogue/subtlety	55	19557	0	mh	143.13	str:7:str:0.54:3.78,sta:3:sta:0.42:1.26,dps:21.3:dps:5.3:112.89,speed:0.6:speed:42:25.2
 R	rogue/subtlety	55	20437	0	ranged	3.26	agi:2:agi:1:2,sta:3:sta:0.42:1.26
+R	rogue/subtlety	55	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	55	252506	0	gear	10.656	sta:10:sta:0.42:4.2,spi:9:spi:0.54:4.86,armor:76:armor:0.021:1.596
 R	rogue/subtlety	55	254109	0	gear	6.594	sta:13:sta:0.42:5.46,armor:54:armor:0.021:1.134
 R	rogue/subtlety	55	270032	0	gear	9.363999999999999	sta:7:sta:0.42:2.94,ap:10:ap:0.55:5.5,armor:44:armor:0.021:0.924
@@ -31417,6 +31566,7 @@ R	rogue/subtlety	60	16711	0	gear	28.755	agi:21:agi:1:21,sta:9:sta:0.41:3.69,hit:
 R	rogue/subtlety	60	18726	0	gear	7.683	sta:15:sta:0.41:6.15,armor:73:armor:0.021:1.533
 R	rogue/subtlety	60	19557	0	mh	148.5	str:7:str:0.54:3.78,sta:3:sta:0.41:1.23,dps:21.3:dps:5.3:112.89,speed:0.6:speed:51:30.6
 R	rogue/subtlety	60	20437	0	ranged	3.23	agi:2:agi:1:2,sta:3:sta:0.41:1.23
+R	rogue/subtlety	60	22321	0	gear	66.6	effect:1:Flame Lash proc (~1.95 PPM):66.6:66.6
 R	rogue/subtlety	60	252506	0	gear	10.286	sta:10:sta:0.41:4.1,spi:9:spi:0.51:4.59,armor:76:armor:0.021:1.596
 R	rogue/subtlety	60	254109	0	gear	6.464	sta:13:sta:0.41:5.33,armor:54:armor:0.021:1.134
 R	rogue/subtlety	60	270032	0	gear	9.193999999999999	sta:7:sta:0.41:2.87,ap:10:ap:0.54:5.4,armor:44:armor:0.021:0.924
@@ -31676,6 +31826,7 @@ R	hunter/beastmastery	12	18726	0	gear	0.534	sta:15:sta:0.021:0.315,armor:73:armo
 R	hunter/beastmastery	12	19557	0	mh	0.6594	sta:3:sta:0.021:0.063,dps:21.3:dps:0.028:0.596
 R	hunter/beastmastery	12	20129	0	gear	6.597	agi:6:agi:1:6,sta:6:sta:0.021:0.126,armor:157:armor:0.003:0.471
 R	hunter/beastmastery	12	20437	0	ranged	44.45	agi:2:agi:1:2,sta:3:sta:0.021:0.063,rdps:11.67:rdps:3.6:42.012,rspeed:0.25:rspeed:1.5:0.375
+R	hunter/beastmastery	12	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	12	22967	0	gear	1.7040000000000002	sta:25:sta:0.021:0.525,armor:393:armor:0.003:1.179
 R	hunter/beastmastery	12	250490	0	gear	0.6990000000000001	sta:7:sta:0.021:0.147,armor:184:armor:0.003:0.552
 R	hunter/beastmastery	12	252506	0	gear	13.938	sta:10:sta:0.021:0.21,spi:9:spi:1.5:13.5,armor:76:armor:0.003:0.228
@@ -31938,6 +32089,7 @@ R	hunter/beastmastery	25	18726	0	gear	0.1825	armor:73:armor:0.0025:0.182
 R	hunter/beastmastery	25	19557	0	mh	5.964	dps:21.3:dps:0.28:5.964
 R	hunter/beastmastery	25	20129	0	gear	6.3925	agi:6:agi:1:6,armor:157:armor:0.0025:0.393
 R	hunter/beastmastery	25	20437	0	ranged	44.012	agi:2:agi:1:2,rdps:11.67:rdps:3.6:42.012
+R	hunter/beastmastery	25	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	25	22967	0	gear	0.9825	armor:393:armor:0.0025:0.983
 R	hunter/beastmastery	25	250490	0	gear	0.46	armor:184:armor:0.0025:0.46
 R	hunter/beastmastery	25	252506	0	gear	6.040000000000001	spi:9:spi:0.65:5.85,armor:76:armor:0.0025:0.19
@@ -32200,6 +32352,7 @@ R	hunter/beastmastery	34	18726	0	gear	0.307	sta:15:sta:0.001:0.015,armor:73:armo
 R	hunter/beastmastery	34	19557	0	mh	7.671	sta:3:sta:0.001:0.003,dps:21.3:dps:0.36:7.668
 R	hunter/beastmastery	34	20129	0	gear	6.634	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:157:armor:0.004:0.628
 R	hunter/beastmastery	34	20437	0	ranged	45.629	agi:2:agi:1:2,sta:3:sta:0.001:0.003,rdps:11.67:rdps:3.8:44.346,rspeed:-0.1:rspeed:7.2:-0.72
+R	hunter/beastmastery	34	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	34	22967	0	gear	1.597	sta:25:sta:0.001:0.025,armor:393:armor:0.004:1.572
 R	hunter/beastmastery	34	250490	0	gear	0.743	sta:7:sta:0.001:0.007,armor:184:armor:0.004:0.736
 R	hunter/beastmastery	34	252506	0	gear	8.324	sta:10:sta:0.001:0.01,spi:9:spi:0.89:8.01,armor:76:armor:0.004:0.304
@@ -32462,6 +32615,7 @@ R	hunter/beastmastery	45	18726	0	gear	0.249	sta:15:sta:0.002:0.03,armor:73:armor
 R	hunter/beastmastery	45	19557	0	mh	6.822000000000001	sta:3:sta:0.002:0.006,dps:21.3:dps:0.32:6.816
 R	hunter/beastmastery	45	20129	0	gear	6.483	agi:6:agi:1:6,sta:6:sta:0.002:0.012,armor:157:armor:0.003:0.471
 R	hunter/beastmastery	45	20437	0	ranged	43.141	agi:2:agi:1:2,sta:3:sta:0.002:0.006,rdps:11.67:rdps:3.5:40.845,rspeed:0.1:rspeed:2.9:0.29
+R	hunter/beastmastery	45	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	45	22967	0	gear	1.229	sta:25:sta:0.002:0.05,armor:393:armor:0.003:1.179
 R	hunter/beastmastery	45	250490	0	gear	0.5660000000000001	sta:7:sta:0.002:0.014,armor:184:armor:0.003:0.552
 R	hunter/beastmastery	45	252506	0	gear	7.717999999999999	sta:10:sta:0.002:0.02,spi:9:spi:0.83:7.47,armor:76:armor:0.003:0.228
@@ -32724,6 +32878,7 @@ R	hunter/beastmastery	55	18726	0	gear	0.2715	sta:15:sta:0.0035:0.052,armor:73:ar
 R	hunter/beastmastery	55	19557	0	mh	8.104500000000002	sta:3:sta:0.0035:0.011,dps:21.3:dps:0.38:8.094
 R	hunter/beastmastery	55	20129	0	gear	6.492	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:157:armor:0.003:0.471
 R	hunter/beastmastery	55	20437	0	ranged	41.5785	agi:2:agi:1:2,sta:3:sta:0.0035:0.011,rdps:11.67:rdps:3.4:39.678,rspeed:-0.05:rspeed:2.2:-0.11
+R	hunter/beastmastery	55	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	55	22967	0	gear	1.2665	sta:25:sta:0.0035:0.088,armor:393:armor:0.003:1.179
 R	hunter/beastmastery	55	250490	0	gear	0.5765	sta:7:sta:0.0035:0.025,armor:184:armor:0.003:0.552
 R	hunter/beastmastery	55	252506	0	gear	7.8229999999999995	sta:10:sta:0.0035:0.035,spi:9:spi:0.84:7.56,armor:76:armor:0.003:0.228
@@ -32986,6 +33141,7 @@ R	hunter/beastmastery	60	18726	0	gear	0.264	sta:15:sta:0.003:0.045,armor:73:armo
 R	hunter/beastmastery	60	19557	0	mh	8.316	sta:3:sta:0.003:0.009,dps:21.3:dps:0.39:8.307
 R	hunter/beastmastery	60	20129	0	gear	6.489	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.003:0.471
 R	hunter/beastmastery	60	20437	0	ranged	40.33	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3.3:38.511,rspeed:0.1:rspeed:-1.9:-0.19
+R	hunter/beastmastery	60	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
 R	hunter/beastmastery	60	22967	0	gear	1.254	sta:25:sta:0.003:0.075,armor:393:armor:0.003:1.179
 R	hunter/beastmastery	60	250490	0	gear	0.5730000000000001	sta:7:sta:0.003:0.021,armor:184:armor:0.003:0.552
 R	hunter/beastmastery	60	252506	0	gear	8.717999999999998	sta:10:sta:0.003:0.03,spi:9:spi:0.94:8.46,armor:76:armor:0.003:0.228
@@ -33248,6 +33404,7 @@ R	hunter/marksmanship	12	18726	0	gear	0.414	sta:15:sta:0.013:0.195,armor:73:armo
 R	hunter/marksmanship	12	19557	0	mh	0.6141000000000001	sta:3:sta:0.013:0.039,dps:21.3:dps:0.027:0.575
 R	hunter/marksmanship	12	20129	0	gear	6.549	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:157:armor:0.003:0.471
 R	hunter/marksmanship	12	20437	0	ranged	43.534	agi:2:agi:1:2,sta:3:sta:0.013:0.039,rdps:11.67:rdps:3.5:40.845,rspeed:0.25:rspeed:2.6:0.65
+R	hunter/marksmanship	12	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	12	22967	0	gear	1.504	sta:25:sta:0.013:0.325,armor:393:armor:0.003:1.179
 R	hunter/marksmanship	12	250490	0	gear	0.643	sta:7:sta:0.013:0.091,armor:184:armor:0.003:0.552
 R	hunter/marksmanship	12	252506	0	gear	13.858	sta:10:sta:0.013:0.13,spi:9:spi:1.5:13.5,armor:76:armor:0.003:0.228
@@ -33510,6 +33667,7 @@ R	hunter/marksmanship	25	18726	0	gear	0.19849999999999998	sta:15:sta:0.0035:0.05
 R	hunter/marksmanship	25	19557	0	mh	3.6315000000000004	sta:3:sta:0.0035:0.011,dps:21.3:dps:0.17:3.621
 R	hunter/marksmanship	25	20129	0	gear	6.335	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:157:armor:0.002:0.314
 R	hunter/marksmanship	25	20437	0	ranged	42.8555	agi:2:agi:1:2,sta:3:sta:0.0035:0.011,rdps:11.67:rdps:3.5:40.845
+R	hunter/marksmanship	25	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	25	22967	0	gear	0.8735	sta:25:sta:0.0035:0.088,armor:393:armor:0.002:0.786
 R	hunter/marksmanship	25	250490	0	gear	0.3925	sta:7:sta:0.0035:0.025,armor:184:armor:0.002:0.368
 R	hunter/marksmanship	25	252506	0	gear	5.407	sta:10:sta:0.0035:0.035,spi:9:spi:0.58:5.22,armor:76:armor:0.002:0.152
@@ -33772,6 +33930,7 @@ R	hunter/marksmanship	34	18726	0	gear	0.33899999999999997	sta:15:sta:0.008:0.12,
 R	hunter/marksmanship	34	19557	0	mh	7.905	sta:3:sta:0.008:0.024,dps:21.3:dps:0.37:7.881
 R	hunter/marksmanship	34	20129	0	gear	6.519	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:157:armor:0.003:0.471
 R	hunter/marksmanship	34	20437	0	ranged	41.068999999999996	agi:2:agi:1:2,sta:3:sta:0.008:0.024,rdps:11.67:rdps:3.5:40.845,rspeed:-0.1:rspeed:18:-1.8
+R	hunter/marksmanship	34	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	34	22967	0	gear	1.379	sta:25:sta:0.008:0.2,armor:393:armor:0.003:1.179
 R	hunter/marksmanship	34	250490	0	gear	0.6080000000000001	sta:7:sta:0.008:0.056,armor:184:armor:0.003:0.552
 R	hunter/marksmanship	34	252506	0	gear	7.778	sta:10:sta:0.008:0.08,spi:9:spi:0.83:7.47,armor:76:armor:0.003:0.228
@@ -34034,6 +34193,7 @@ R	hunter/marksmanship	45	18726	0	gear	0.206	sta:15:sta:0.004:0.06,armor:73:armor
 R	hunter/marksmanship	45	19557	0	mh	7.893	sta:3:sta:0.004:0.012,dps:21.3:dps:0.37:7.881
 R	hunter/marksmanship	45	20129	0	gear	6.338	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.002:0.314
 R	hunter/marksmanship	45	20437	0	ranged	35.121	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:2.7:31.509,rspeed:0.1:rspeed:16:1.6
+R	hunter/marksmanship	45	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	45	22967	0	gear	0.886	sta:25:sta:0.004:0.1,armor:393:armor:0.002:0.786
 R	hunter/marksmanship	45	250490	0	gear	0.396	sta:7:sta:0.004:0.028,armor:184:armor:0.002:0.368
 R	hunter/marksmanship	45	252506	0	gear	8.562	sta:10:sta:0.004:0.04,spi:9:spi:0.93:8.37,armor:76:armor:0.002:0.152
@@ -34296,6 +34456,7 @@ R	hunter/marksmanship	55	18726	0	gear	0.2415	sta:15:sta:0.0015:0.022,armor:73:ar
 R	hunter/marksmanship	55	19557	0	mh	10.0155	sta:3:sta:0.0015:0.005,dps:21.3:dps:0.47:10.011
 R	hunter/marksmanship	55	20129	0	gear	6.48	agi:6:agi:1:6,sta:6:sta:0.0015:0.009,armor:157:armor:0.003:0.471
 R	hunter/marksmanship	55	20437	0	ranged	36.744499999999995	agi:2:agi:1:2,sta:3:sta:0.0015:0.005,rdps:11.67:rdps:3:35.01,rspeed:-0.05:rspeed:5.4:-0.27
+R	hunter/marksmanship	55	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	55	22967	0	gear	1.2165000000000001	sta:25:sta:0.0015:0.037,armor:393:armor:0.003:1.179
 R	hunter/marksmanship	55	250490	0	gear	0.5625	sta:7:sta:0.0015:0.011,armor:184:armor:0.003:0.552
 R	hunter/marksmanship	55	252506	0	gear	9.243	sta:10:sta:0.0015:0.015,spi:9:spi:1:9,armor:76:armor:0.003:0.228
@@ -34558,6 +34719,7 @@ R	hunter/marksmanship	60	18726	0	gear	0.279	sta:15:sta:0.004:0.06,armor:73:armor
 R	hunter/marksmanship	60	19557	0	mh	10.236	sta:3:sta:0.004:0.012,dps:21.3:dps:0.48:10.224
 R	hunter/marksmanship	60	20129	0	gear	6.495	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.003:0.471
 R	hunter/marksmanship	60	20437	0	ranged	36.302	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:-7.2:-0.72
+R	hunter/marksmanship	60	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
 R	hunter/marksmanship	60	22967	0	gear	1.2790000000000001	sta:25:sta:0.004:0.1,armor:393:armor:0.003:1.179
 R	hunter/marksmanship	60	250490	0	gear	0.5800000000000001	sta:7:sta:0.004:0.028,armor:184:armor:0.003:0.552
 R	hunter/marksmanship	60	252506	0	gear	7.468	sta:10:sta:0.004:0.04,spi:9:spi:0.8:7.2,armor:76:armor:0.003:0.228
@@ -34820,6 +34982,7 @@ R	hunter/survival	12	18726	0	gear	0.3015	sta:15:sta:0.0055:0.082,armor:73:armor:
 R	hunter/survival	12	19557	0	mh	9.3885	sta:3:sta:0.0055:0.017,dps:21.3:dps:0.44:9.372
 R	hunter/survival	12	20129	0	gear	6.5040000000000004	agi:6:agi:1:6,sta:6:sta:0.0055:0.033,armor:157:armor:0.003:0.471
 R	hunter/survival	12	20437	0	ranged	36.4595	agi:2:agi:1:2,sta:3:sta:0.0055:0.017,rdps:11.67:rdps:2.9:33.843,rspeed:0.25:rspeed:2.4:0.6
+R	hunter/survival	12	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	12	22967	0	gear	1.3165	sta:25:sta:0.0055:0.137,armor:393:armor:0.003:1.179
 R	hunter/survival	12	250490	0	gear	0.5905	sta:7:sta:0.0055:0.038,armor:184:armor:0.003:0.552
 R	hunter/survival	12	252506	0	gear	20.083000000000002	sta:10:sta:0.0055:0.055,spi:9:spi:2.2:19.8,armor:76:armor:0.003:0.228
@@ -35082,6 +35245,7 @@ R	hunter/survival	25	18726	0	gear	0.1535	sta:15:sta:0.0005:0.007,armor:73:armor:
 R	hunter/survival	25	19557	0	mh	2.7705	sta:3:sta:0.0005:0.002,dps:21.3:dps:0.13:2.769
 R	hunter/survival	25	20129	0	gear	6.317	agi:6:agi:1:6,sta:6:sta:0.0005:0.003,armor:157:armor:0.002:0.314
 R	hunter/survival	25	20437	0	ranged	42.8465	agi:2:agi:1:2,sta:3:sta:0.0005:0.002,rdps:11.67:rdps:3.5:40.845
+R	hunter/survival	25	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	25	22967	0	gear	0.7985	sta:25:sta:0.0005:0.013,armor:393:armor:0.002:0.786
 R	hunter/survival	25	250490	0	gear	0.3715	sta:7:sta:0.0005:0.004,armor:184:armor:0.002:0.368
 R	hunter/survival	25	252506	0	gear	4.657	sta:10:sta:0.0005:0.005,spi:9:spi:0.5:4.5,armor:76:armor:0.002:0.152
@@ -35344,6 +35508,7 @@ R	hunter/survival	34	18726	0	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/survival	34	19557	0	mh	7.029000000000001	dps:21.3:dps:0.33:7.029
 R	hunter/survival	34	20129	0	gear	6.471	agi:6:agi:1:6,armor:157:armor:0.003:0.471
 R	hunter/survival	34	20437	0	ranged	41.885	agi:2:agi:1:2,rdps:11.67:rdps:3.5:40.845,rspeed:-0.1:rspeed:9.6:-0.96
+R	hunter/survival	34	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	34	22967	0	gear	1.179	armor:393:armor:0.003:1.179
 R	hunter/survival	34	250490	0	gear	0.552	armor:184:armor:0.003:0.552
 R	hunter/survival	34	252506	0	gear	4.457999999999999	spi:9:spi:0.47:4.23,armor:76:armor:0.003:0.228
@@ -35606,6 +35771,7 @@ R	hunter/survival	45	18726	0	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/survival	45	19557	0	mh	5.751	dps:21.3:dps:0.27:5.751
 R	hunter/survival	45	20129	0	gear	6.471	agi:6:agi:1:6,armor:157:armor:0.003:0.471
 R	hunter/survival	45	20437	0	ranged	31.845000000000002	agi:2:agi:1:2,rdps:11.67:rdps:2.5:29.175,rspeed:0.1:rspeed:6.7:0.67
+R	hunter/survival	45	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	45	22967	0	gear	1.179	armor:393:armor:0.003:1.179
 R	hunter/survival	45	250490	0	gear	0.552	armor:184:armor:0.003:0.552
 R	hunter/survival	45	252506	0	gear	5.9879999999999995	spi:9:spi:0.64:5.76,armor:76:armor:0.003:0.228
@@ -35868,6 +36034,7 @@ R	hunter/survival	55	18726	0	gear	0.191	sta:15:sta:0.003:0.045,armor:73:armor:0.
 R	hunter/survival	55	19557	0	mh	6.825000000000001	sta:3:sta:0.003:0.009,dps:21.3:dps:0.32:6.816
 R	hunter/survival	55	20129	0	gear	6.332	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.002:0.314
 R	hunter/survival	55	20437	0	ranged	37.019	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3:35.01
+R	hunter/survival	55	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	55	22967	0	gear	0.861	sta:25:sta:0.003:0.075,armor:393:armor:0.002:0.786
 R	hunter/survival	55	250490	0	gear	0.389	sta:7:sta:0.003:0.021,armor:184:armor:0.002:0.368
 R	hunter/survival	55	252506	0	gear	4.412	sta:10:sta:0.003:0.03,spi:9:spi:0.47:4.23,armor:76:armor:0.002:0.152
@@ -36130,6 +36297,7 @@ R	hunter/survival	60	18726	0	gear	0.236	sta:15:sta:0.006:0.09,armor:73:armor:0.0
 R	hunter/survival	60	19557	0	mh	9.39	sta:3:sta:0.006:0.018,dps:21.3:dps:0.44:9.372
 R	hunter/survival	60	20129	0	gear	6.35	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:157:armor:0.002:0.314
 R	hunter/survival	60	20437	0	ranged	36.478	agi:2:agi:1:2,sta:3:sta:0.006:0.018,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:-5.5:-0.55
+R	hunter/survival	60	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
 R	hunter/survival	60	22967	0	gear	0.936	sta:25:sta:0.006:0.15,armor:393:armor:0.002:0.786
 R	hunter/survival	60	250490	0	gear	0.41	sta:7:sta:0.006:0.042,armor:184:armor:0.002:0.368
 R	hunter/survival	60	252506	0	gear	4.441999999999999	sta:10:sta:0.006:0.06,spi:9:spi:0.47:4.23,armor:76:armor:0.002:0.152
@@ -36160,6 +36328,7 @@ B	priest/shadow	12	14340	gear	0	17.645999999999997
 B	priest/shadow	12	14673	gear	0	4.828
 B	priest/shadow	12	15945	oh	0	2.08
 B	priest/shadow	12	21410	mh	0	71.879
+B	priest/shadow	12	22321	gear	0	0.0
 B	priest/shadow	12	254109	gear	0	12.768999999999998
 B	priest/shadow	12	272576	gear	0	53.704
 B	priest/shadow	12	274645	gear	0	8.228
@@ -36185,6 +36354,7 @@ B	priest/shadow	25	14340	gear	0	19.17
 B	priest/shadow	25	14673	gear	0	5.369999999999999
 B	priest/shadow	25	15945	oh	0	2.64
 B	priest/shadow	25	21410	mh	0	72.648
+B	priest/shadow	25	22321	gear	0	0.0
 B	priest/shadow	25	254109	gear	0	13.542
 B	priest/shadow	25	272576	gear	0	55.868
 B	priest/shadow	25	274645	gear	0	8.85
@@ -36210,6 +36380,7 @@ B	priest/shadow	34	14340	gear	0	11.316000000000003
 B	priest/shadow	34	14673	gear	0	3.108
 B	priest/shadow	34	15945	oh	0	3.68
 B	priest/shadow	34	21410	mh	0	75.76
+B	priest/shadow	34	22321	gear	0	0.0
 B	priest/shadow	34	254109	gear	0	9.108
 B	priest/shadow	34	272576	gear	0	43.6
 B	priest/shadow	34	274645	gear	0	5.268000000000001
@@ -36235,6 +36406,7 @@ B	priest/shadow	45	14340	gear	0	4.550000000000001
 B	priest/shadow	45	14673	gear	0	1.36
 B	priest/shadow	45	15945	oh	0	2.34
 B	priest/shadow	45	21410	mh	0	76.3
+B	priest/shadow	45	22321	gear	0	0.0
 B	priest/shadow	45	254109	gear	0	6.62
 B	priest/shadow	45	272576	gear	0	35.28
 B	priest/shadow	45	274645	gear	0	2.04
@@ -36260,6 +36432,7 @@ B	priest/shadow	55	14340	gear	0	3.0279999999999996
 B	priest/shadow	55	14673	gear	0	0.889
 B	priest/shadow	55	15945	oh	0	2.24
 B	priest/shadow	55	21410	mh	0	74.27
+B	priest/shadow	55	22321	gear	0	0.0
 B	priest/shadow	55	254109	gear	0	5.349
 B	priest/shadow	55	272576	gear	0	32.19
 B	priest/shadow	55	274645	gear	0	1.3690000000000002
@@ -36285,6 +36458,7 @@ B	priest/shadow	60	14340	gear	0	1.86
 B	priest/shadow	60	14673	gear	0	0.522
 B	priest/shadow	60	15945	oh	0	3.168
 B	priest/shadow	60	21410	mh	0	75.62
+B	priest/shadow	60	22321	gear	0	0.0
 B	priest/shadow	60	254109	gear	0	4.674
 B	priest/shadow	60	272576	gear	0	30.356
 B	priest/shadow	60	274645	gear	0	0.858
@@ -36310,6 +36484,7 @@ B	priest/holy	12	14340	gear	0	16.798000000000002
 B	priest/holy	12	14673	gear	0	4.594000000000001
 B	priest/holy	12	15945	oh	0	2.12
 B	priest/holy	12	21410	mh	0	72.102
+B	priest/holy	12	22321	gear	0	50.1
 B	priest/holy	12	254109	gear	0	11.952000000000002
 B	priest/holy	12	272576	gear	0	51.772000000000006
 B	priest/holy	12	274645	gear	0	7.834000000000001
@@ -36335,6 +36510,7 @@ B	priest/holy	25	14340	gear	0	21.464
 B	priest/holy	25	14673	gear	0	5.952
 B	priest/holy	25	15945	oh	0	3.1
 B	priest/holy	25	21410	mh	0	78.83
+B	priest/holy	25	22321	gear	0	50.1
 B	priest/holy	25	254109	gear	0	15.682
 B	priest/holy	25	272576	gear	0	61.0
 B	priest/holy	25	274645	gear	0	9.952
@@ -36360,6 +36536,7 @@ B	priest/holy	34	14340	gear	0	19.740000000000002
 B	priest/holy	34	14673	gear	0	5.52
 B	priest/holy	34	15945	oh	0	3.08
 B	priest/holy	34	21410	mh	0	81.13
+B	priest/holy	34	22321	gear	0	50.1
 B	priest/holy	34	254109	gear	0	17.19
 B	priest/holy	34	272576	gear	0	62.68000000000001
 B	priest/holy	34	274645	gear	0	9.12
@@ -36385,6 +36562,7 @@ B	priest/holy	45	14340	gear	0	20.852
 B	priest/holy	45	14673	gear	0	5.856
 B	priest/holy	45	15945	oh	0	3.48
 B	priest/holy	45	21410	mh	0	82.22
+B	priest/holy	45	22321	gear	0	50.1
 B	priest/holy	45	254109	gear	0	17.836
 B	priest/holy	45	272576	gear	0	64.44
 B	priest/holy	45	274645	gear	0	9.616
@@ -36410,6 +36588,7 @@ B	priest/holy	55	14340	gear	0	22.418
 B	priest/holy	55	14673	gear	0	6.344
 B	priest/holy	55	15945	oh	0	3.98
 B	priest/holy	55	21410	mh	0	84.36
+B	priest/holy	55	22321	gear	0	50.1
 B	priest/holy	55	254109	gear	0	19.223999999999997
 B	priest/holy	55	272576	gear	0	67.75999999999999
 B	priest/holy	55	274645	gear	0	10.304
@@ -36435,6 +36614,7 @@ B	priest/holy	60	14340	gear	0	19.846
 B	priest/holy	60	14673	gear	0	5.678
 B	priest/holy	60	15945	oh	0	4.1
 B	priest/holy	60	21410	mh	0	84.71000000000001
+B	priest/holy	60	22321	gear	0	50.1
 B	priest/holy	60	254109	gear	0	17.907999999999998
 B	priest/holy	60	272576	gear	0	63.940000000000005
 B	priest/holy	60	274645	gear	0	9.078
@@ -36460,6 +36640,7 @@ B	priest/discipline	12	14340	gear	0	15.556000000000001
 B	priest/discipline	12	14673	gear	0	4.2780000000000005
 B	priest/discipline	12	15945	oh	0	1.8599999999999999
 B	priest/discipline	12	21410	mh	0	70.534
+B	priest/discipline	12	22321	gear	0	13.2
 B	priest/discipline	12	254109	gear	0	10.843999999999998
 B	priest/discipline	12	272576	gear	0	49.084
 B	priest/discipline	12	274645	gear	0	7.238
@@ -36485,6 +36666,7 @@ B	priest/discipline	25	14340	gear	0	16.084
 B	priest/discipline	25	14673	gear	0	4.482
 B	priest/discipline	25	15945	oh	0	2.38
 B	priest/discipline	25	21410	mh	0	70.745
+B	priest/discipline	25	22321	gear	0	13.2
 B	priest/discipline	25	254109	gear	0	11.177
 B	priest/discipline	25	272576	gear	0	49.94
 B	priest/discipline	25	274645	gear	0	7.442
@@ -36510,6 +36692,7 @@ B	priest/discipline	34	14340	gear	0	9.356
 B	priest/discipline	34	14673	gear	0	2.5380000000000003
 B	priest/discipline	34	15945	oh	0	3.12
 B	priest/discipline	34	21410	mh	0	74.38
+B	priest/discipline	34	22321	gear	0	13.2
 B	priest/discipline	34	254109	gear	0	7.978000000000001
 B	priest/discipline	34	272576	gear	0	40.49999999999999
 B	priest/discipline	34	274645	gear	0	4.378000000000001
@@ -36535,6 +36718,7 @@ B	priest/discipline	45	14340	gear	0	19.462
 B	priest/discipline	45	14673	gear	0	5.436
 B	priest/discipline	45	15945	oh	0	3.2199999999999998
 B	priest/discipline	45	21410	mh	0	72.52
+B	priest/discipline	45	22321	gear	0	13.2
 B	priest/discipline	45	254109	gear	0	14.396
 B	priest/discipline	45	272576	gear	0	57.56
 B	priest/discipline	45	274645	gear	0	8.996
@@ -36560,6 +36744,7 @@ B	priest/discipline	55	14340	gear	0	15.046
 B	priest/discipline	55	14673	gear	0	4.1979999999999995
 B	priest/discipline	55	15945	oh	0	3.04
 B	priest/discipline	55	21410	mh	0	75.59
+B	priest/discipline	55	22321	gear	0	13.2
 B	priest/discipline	55	254109	gear	0	11.868
 B	priest/discipline	55	272576	gear	0	50.58
 B	priest/discipline	55	274645	gear	0	6.957999999999999
@@ -36585,6 +36770,7 @@ B	priest/discipline	60	14340	gear	0	11.024000000000001
 B	priest/discipline	60	14673	gear	0	3.0420000000000003
 B	priest/discipline	60	15945	oh	0	3.24
 B	priest/discipline	60	21410	mh	0	76.77
+B	priest/discipline	60	22321	gear	0	13.2
 B	priest/discipline	60	254109	gear	0	9.892
 B	priest/discipline	60	272576	gear	0	44.82
 B	priest/discipline	60	274645	gear	0	5.122
@@ -36609,6 +36795,7 @@ B	mage/frost	12	14340	gear	0	38.23
 B	mage/frost	12	14673	gear	0	2.2199999999999998
 B	mage/frost	12	15945	oh	0	1.2999999999999998
 B	mage/frost	12	19557	mh	0	1.23
+B	mage/frost	12	22321	gear	0	0.0
 B	mage/frost	12	254109	gear	0	26.221
 B	mage/frost	12	274645	gear	0	3.86
 B	mage/frost	12	280081	gear	0	5.8500000000000005
@@ -36631,6 +36818,7 @@ B	mage/frost	25	14340	gear	0	45.394
 B	mage/frost	25	14673	gear	0	4.192
 B	mage/frost	25	15945	oh	0	1.8599999999999999
 B	mage/frost	25	19557	mh	0	2.25
+B	mage/frost	25	22321	gear	0	0.0
 B	mage/frost	25	254109	gear	0	31.082
 B	mage/frost	25	274645	gear	0	7.192
 B	mage/frost	25	280081	gear	0	11.028
@@ -36653,6 +36841,7 @@ B	mage/frost	34	14340	gear	0	45.848
 B	mage/frost	34	14673	gear	0	4.343999999999999
 B	mage/frost	34	15945	oh	0	2.08
 B	mage/frost	34	19557	mh	0	2.2800000000000002
+B	mage/frost	34	22321	gear	0	0.0
 B	mage/frost	34	254109	gear	0	32.364
 B	mage/frost	34	274645	gear	0	7.384
 B	mage/frost	34	280081	gear	0	11.826000000000002
@@ -36675,6 +36864,7 @@ B	mage/frost	45	14340	gear	0	32.896
 B	mage/frost	45	14673	gear	0	0.838
 B	mage/frost	45	15945	oh	0	1.34
 B	mage/frost	45	19557	mh	0	0.36
+B	mage/frost	45	22321	gear	0	0.0
 B	mage/frost	45	254109	gear	0	25.358
 B	mage/frost	45	274645	gear	0	1.318
 B	mage/frost	45	280081	gear	0	3.802
@@ -36697,6 +36887,7 @@ B	mage/frost	55	14340	gear	0	33.92
 B	mage/frost	55	14673	gear	0	1.1400000000000001
 B	mage/frost	55	15945	oh	0	1.56
 B	mage/frost	55	19557	mh	0	0.48
+B	mage/frost	55	22321	gear	0	0.0
 B	mage/frost	55	254109	gear	0	26.669999999999998
 B	mage/frost	55	274645	gear	0	1.78
 B	mage/frost	55	280081	gear	0	5.290000000000001
@@ -36719,6 +36910,7 @@ B	mage/frost	60	14340	gear	0	33.98
 B	mage/frost	60	14673	gear	0	1.21
 B	mage/frost	60	15945	oh	0	2.4800000000000004
 B	mage/frost	60	19557	mh	0	0.42000000000000004
+B	mage/frost	60	22321	gear	0	0.0
 B	mage/frost	60	254109	gear	0	26.05
 B	mage/frost	60	274645	gear	0	1.7700000000000002
 B	mage/frost	60	280081	gear	0	5.76
@@ -36741,6 +36933,7 @@ B	mage/fire	12	14340	gear	0	6.038
 B	mage/fire	12	14673	gear	0	1.654
 B	mage/fire	12	15945	oh	0	1.1400000000000001
 B	mage/fire	12	19557	mh	0	0.8699999999999999
+B	mage/fire	12	22321	gear	0	0.8
 B	mage/fire	12	254109	gear	0	4.768999999999999
 B	mage/fire	12	274645	gear	0	2.814
 B	mage/fire	12	280081	gear	0	4.326
@@ -36763,6 +36956,7 @@ B	mage/fire	25	14340	gear	0	19.694000000000003
 B	mage/fire	25	14673	gear	0	5.432
 B	mage/fire	25	15945	oh	0	2.24
 B	mage/fire	25	19557	mh	0	2.79
+B	mage/fire	25	22321	gear	0	0.8
 B	mage/fire	25	254109	gear	0	13.332
 B	mage/fire	25	274645	gear	0	9.152000000000001
 B	mage/fire	25	280081	gear	0	13.878
@@ -36785,6 +36979,7 @@ B	mage/fire	34	14340	gear	0	23.716
 B	mage/fire	34	14673	gear	0	6.588
 B	mage/fire	34	15945	oh	0	2.54
 B	mage/fire	34	19557	mh	0	3.3000000000000003
+B	mage/fire	34	22321	gear	0	0.8
 B	mage/fire	34	254109	gear	0	16.469
 B	mage/fire	34	274645	gear	0	10.988
 B	mage/fire	34	280081	gear	0	17.192
@@ -36807,6 +37002,7 @@ B	mage/fire	45	14340	gear	0	27.78
 B	mage/fire	45	14673	gear	0	7.69
 B	mage/fire	45	15945	oh	0	3.02
 B	mage/fire	45	19557	mh	0	3.9000000000000004
+B	mage/fire	45	22321	gear	0	0.8
 B	mage/fire	45	254109	gear	0	20.860000000000003
 B	mage/fire	45	274645	gear	0	12.89
 B	mage/fire	45	280081	gear	0	20.310000000000002
@@ -36829,6 +37025,7 @@ B	mage/fire	55	14340	gear	0	27.516
 B	mage/fire	55	14673	gear	0	7.588
 B	mage/fire	55	15945	oh	0	3.1
 B	mage/fire	55	19557	mh	0	3.9000000000000004
+B	mage/fire	55	22321	gear	0	0.8
 B	mage/fire	55	254109	gear	0	22.048000000000002
 B	mage/fire	55	274645	gear	0	12.788
 B	mage/fire	55	280081	gear	0	20.492000000000004
@@ -36851,6 +37048,7 @@ B	mage/fire	60	14340	gear	0	34.008
 B	mage/fire	60	14673	gear	0	9.394
 B	mage/fire	60	15945	oh	0	3.9000000000000004
 B	mage/fire	60	19557	mh	0	4.800000000000001
+B	mage/fire	60	22321	gear	0	0.8
 B	mage/fire	60	254109	gear	0	24.994
 B	mage/fire	60	274645	gear	0	15.794
 B	mage/fire	60	280081	gear	0	25.346
@@ -36873,6 +37071,7 @@ B	mage/arcane	12	14340	gear	0	3.4060000000000006
 B	mage/arcane	12	14673	gear	0	0.9180000000000001
 B	mage/arcane	12	15945	oh	0	1.52
 B	mage/arcane	12	19557	mh	0	0.51
+B	mage/arcane	12	22321	gear	0	0.0
 B	mage/arcane	12	254109	gear	0	3.092
 B	mage/arcane	12	274645	gear	0	1.598
 B	mage/arcane	12	280081	gear	0	2.682
@@ -36895,6 +37094,7 @@ B	mage/arcane	25	14340	gear	0	5.2780000000000005
 B	mage/arcane	25	14673	gear	0	1.454
 B	mage/arcane	25	15945	oh	0	1.3
 B	mage/arcane	25	19557	mh	0	0.75
+B	mage/arcane	25	22321	gear	0	0.0
 B	mage/arcane	25	254109	gear	0	6.994
 B	mage/arcane	25	274645	gear	0	2.454
 B	mage/arcane	25	280081	gear	0	4.066
@@ -36917,6 +37117,7 @@ B	mage/arcane	34	14340	gear	0	18.114
 B	mage/arcane	34	14673	gear	0	4.962
 B	mage/arcane	34	15945	oh	0	3.04
 B	mage/arcane	34	19557	mh	0	2.61
+B	mage/arcane	34	22321	gear	0	0.0
 B	mage/arcane	34	254109	gear	0	16.422
 B	mage/arcane	34	274645	gear	0	8.442
 B	mage/arcane	34	280081	gear	0	13.368000000000002
@@ -36939,6 +37140,7 @@ B	mage/arcane	45	14340	gear	0	21.186
 B	mage/arcane	45	14673	gear	0	5.868
 B	mage/arcane	45	15945	oh	0	3.3
 B	mage/arcane	45	19557	mh	0	2.9699999999999998
+B	mage/arcane	45	22321	gear	0	0.0
 B	mage/arcane	45	254109	gear	0	19.007999999999996
 B	mage/arcane	45	274645	gear	0	9.828
 B	mage/arcane	45	280081	gear	0	16.081999999999997
@@ -36961,6 +37163,7 @@ B	mage/arcane	55	14340	gear	0	13.290000000000001
 B	mage/arcane	55	14673	gear	0	3.66
 B	mage/arcane	55	15945	oh	0	2.74
 B	mage/arcane	55	19557	mh	0	1.8900000000000001
+B	mage/arcane	55	22321	gear	0	0.0
 B	mage/arcane	55	254109	gear	0	15.57
 B	mage/arcane	55	274645	gear	0	6.18
 B	mage/arcane	55	280081	gear	0	11.579999999999998
@@ -36983,6 +37186,7 @@ B	mage/arcane	60	14340	gear	0	17.034000000000002
 B	mage/arcane	60	14673	gear	0	4.732
 B	mage/arcane	60	15945	oh	0	2.9400000000000004
 B	mage/arcane	60	19557	mh	0	2.37
+B	mage/arcane	60	22321	gear	0	0.0
 B	mage/arcane	60	254109	gear	0	17.992
 B	mage/arcane	60	274645	gear	0	7.892
 B	mage/arcane	60	280081	gear	0	14.658
@@ -37005,6 +37209,7 @@ B	warlock/affliction	12	14340	gear	0	9.326
 B	warlock/affliction	12	14673	gear	0	2.5029999999999997
 B	warlock/affliction	12	15945	oh	0	1.0699999999999998
 B	warlock/affliction	12	19557	mh	0	1.41
+B	warlock/affliction	12	22321	gear	0	0.8
 B	warlock/affliction	12	254109	gear	0	8.062999999999999
 B	warlock/affliction	12	274645	gear	0	4.382999999999999
 B	warlock/affliction	12	280081	gear	0	6.911999999999999
@@ -37027,6 +37232,7 @@ B	warlock/affliction	25	14340	gear	0	9.02
 B	warlock/affliction	25	14673	gear	0	2.455
 B	warlock/affliction	25	15945	oh	0	1.008
 B	warlock/affliction	25	19557	mh	0	1.32
+B	warlock/affliction	25	22321	gear	0	0.8
 B	warlock/affliction	25	254109	gear	0	7.385000000000001
 B	warlock/affliction	25	274645	gear	0	4.215
 B	warlock/affliction	25	280081	gear	0	7.49
@@ -37049,6 +37255,7 @@ B	warlock/affliction	34	14340	gear	0	5.496
 B	warlock/affliction	34	14673	gear	0	1.4680000000000002
 B	warlock/affliction	34	15945	oh	0	0.8400000000000001
 B	warlock/affliction	34	19557	mh	0	0.8400000000000001
+B	warlock/affliction	34	22321	gear	0	0.8
 B	warlock/affliction	34	254109	gear	0	4.2250000000000005
 B	warlock/affliction	34	274645	gear	0	2.5880000000000005
 B	warlock/affliction	34	280081	gear	0	5.152000000000001
@@ -37071,6 +37278,7 @@ B	warlock/affliction	45	14340	gear	0	4.94
 B	warlock/affliction	45	14673	gear	0	1.3
 B	warlock/affliction	45	15945	oh	0	0.8400000000000001
 B	warlock/affliction	45	19557	mh	0	0.78
+B	warlock/affliction	45	22321	gear	0	0.8
 B	warlock/affliction	45	254109	gear	0	4.145
 B	warlock/affliction	45	274645	gear	0	2.34
 B	warlock/affliction	45	280081	gear	0	5.029999999999999
@@ -37093,6 +37301,7 @@ B	warlock/affliction	55	14340	gear	0	3.61
 B	warlock/affliction	55	14673	gear	0	0.95
 B	warlock/affliction	55	15945	oh	0	0.66
 B	warlock/affliction	55	19557	mh	0	0.5700000000000001
+B	warlock/affliction	55	22321	gear	0	0.8
 B	warlock/affliction	55	254109	gear	0	3.1630000000000003
 B	warlock/affliction	55	274645	gear	0	1.71
 B	warlock/affliction	55	280081	gear	0	4.62
@@ -37115,6 +37324,7 @@ B	warlock/affliction	60	14340	gear	0	2.66
 B	warlock/affliction	60	14673	gear	0	0.7000000000000001
 B	warlock/affliction	60	15945	oh	0	0.54
 B	warlock/affliction	60	19557	mh	0	0.42000000000000004
+B	warlock/affliction	60	22321	gear	0	0.8
 B	warlock/affliction	60	254109	gear	0	2.684
 B	warlock/affliction	60	274645	gear	0	1.2600000000000002
 B	warlock/affliction	60	280081	gear	0	4.37
@@ -37137,6 +37347,7 @@ B	warlock/demonology	12	14340	gear	0	7.382000000000001
 B	warlock/demonology	12	14673	gear	0	1.9860000000000002
 B	warlock/demonology	12	15945	oh	0	1.08
 B	warlock/demonology	12	19557	mh	0	1.1099999999999999
+B	warlock/demonology	12	22321	gear	0	0.5
 B	warlock/demonology	12	254109	gear	0	7.546
 B	warlock/demonology	12	274645	gear	0	3.466
 B	warlock/demonology	12	280081	gear	0	5.434
@@ -37159,6 +37370,7 @@ B	warlock/demonology	25	14340	gear	0	11.580000000000002
 B	warlock/demonology	25	14673	gear	0	3.21
 B	warlock/demonology	25	15945	oh	0	1.44
 B	warlock/demonology	25	19557	mh	0	1.62
+B	warlock/demonology	25	22321	gear	0	0.5
 B	warlock/demonology	25	254109	gear	0	9.540000000000001
 B	warlock/demonology	25	274645	gear	0	5.37
 B	warlock/demonology	25	280081	gear	0	8.510000000000002
@@ -37181,6 +37393,7 @@ B	warlock/demonology	34	14340	gear	0	12.604
 B	warlock/demonology	34	14673	gear	0	3.512
 B	warlock/demonology	34	15945	oh	0	2.02
 B	warlock/demonology	34	19557	mh	0	1.7399999999999998
+B	warlock/demonology	34	22321	gear	0	0.5
 B	warlock/demonology	34	254109	gear	0	10.041999999999998
 B	warlock/demonology	34	274645	gear	0	5.832
 B	warlock/demonology	34	280081	gear	0	9.448
@@ -37203,6 +37416,7 @@ B	warlock/demonology	45	14340	gear	0	17.312
 B	warlock/demonology	45	14673	gear	0	4.816
 B	warlock/demonology	45	15945	oh	0	2.34
 B	warlock/demonology	45	19557	mh	0	2.4000000000000004
+B	warlock/demonology	45	22321	gear	0	0.5
 B	warlock/demonology	45	254109	gear	0	13.046
 B	warlock/demonology	45	274645	gear	0	8.016
 B	warlock/demonology	45	280081	gear	0	12.894
@@ -37225,6 +37439,7 @@ B	warlock/demonology	55	14340	gear	0	15.908000000000001
 B	warlock/demonology	55	14673	gear	0	4.414000000000001
 B	warlock/demonology	55	15945	oh	0	2.04
 B	warlock/demonology	55	19557	mh	0	2.2199999999999998
+B	warlock/demonology	55	22321	gear	0	0.5
 B	warlock/demonology	55	254109	gear	0	12.373999999999999
 B	warlock/demonology	55	274645	gear	0	7.3740000000000006
 B	warlock/demonology	55	280081	gear	0	12.446
@@ -37247,6 +37462,7 @@ B	warlock/demonology	60	14340	gear	0	13.174
 B	warlock/demonology	60	14673	gear	0	3.662
 B	warlock/demonology	60	15945	oh	0	1.64
 B	warlock/demonology	60	19557	mh	0	1.83
+B	warlock/demonology	60	22321	gear	0	0.5
 B	warlock/demonology	60	254109	gear	0	10.882
 B	warlock/demonology	60	274645	gear	0	6.102
 B	warlock/demonology	60	280081	gear	0	11.238
@@ -37269,6 +37485,7 @@ B	warlock/destruction	12	14340	gear	0	6.286
 B	warlock/destruction	12	14673	gear	0	1.703
 B	warlock/destruction	12	15945	oh	0	0.9199999999999999
 B	warlock/destruction	12	19557	mh	0	0.9299999999999999
+B	warlock/destruction	12	22321	gear	0	1.7
 B	warlock/destruction	12	254109	gear	0	5.803000000000001
 B	warlock/destruction	12	274645	gear	0	2.943
 B	warlock/destruction	12	280081	gear	0	4.682
@@ -37291,6 +37508,7 @@ B	warlock/destruction	25	14340	gear	0	3.114
 B	warlock/destruction	25	14673	gear	0	0.852
 B	warlock/destruction	25	15945	oh	0	0.6799999999999999
 B	warlock/destruction	25	19557	mh	0	0.44999999999999996
+B	warlock/destruction	25	22321	gear	0	1.7
 B	warlock/destruction	25	254109	gear	0	4.542
 B	warlock/destruction	25	274645	gear	0	1.452
 B	warlock/destruction	25	280081	gear	0	2.818
@@ -37313,6 +37531,7 @@ B	warlock/destruction	34	14340	gear	0	4.254
 B	warlock/destruction	34	14673	gear	0	1.1520000000000001
 B	warlock/destruction	34	15945	oh	0	0.98
 B	warlock/destruction	34	19557	mh	0	0.63
+B	warlock/destruction	34	22321	gear	0	1.7
 B	warlock/destruction	34	254109	gear	0	4.422
 B	warlock/destruction	34	274645	gear	0	1.992
 B	warlock/destruction	34	280081	gear	0	4.348
@@ -37335,6 +37554,7 @@ B	warlock/destruction	45	14340	gear	0	4.37
 B	warlock/destruction	45	14673	gear	0	1.1500000000000001
 B	warlock/destruction	45	15945	oh	0	1.02
 B	warlock/destruction	45	19557	mh	0	0.6900000000000001
+B	warlock/destruction	45	22321	gear	0	1.7
 B	warlock/destruction	45	254109	gear	0	4.79
 B	warlock/destruction	45	274645	gear	0	2.0700000000000003
 B	warlock/destruction	45	280081	gear	0	4.44
@@ -37357,6 +37577,7 @@ B	warlock/destruction	55	14340	gear	0	6.08
 B	warlock/destruction	55	14673	gear	0	1.6
 B	warlock/destruction	55	15945	oh	0	1.1800000000000002
 B	warlock/destruction	55	19557	mh	0	0.96
+B	warlock/destruction	55	22321	gear	0	1.7
 B	warlock/destruction	55	254109	gear	0	5.42
 B	warlock/destruction	55	274645	gear	0	2.88
 B	warlock/destruction	55	280081	gear	0	5.96
@@ -37379,6 +37600,7 @@ B	warlock/destruction	60	14340	gear	0	7.41
 B	warlock/destruction	60	14673	gear	0	1.9500000000000002
 B	warlock/destruction	60	15945	oh	0	1.6600000000000001
 B	warlock/destruction	60	19557	mh	0	1.17
+B	warlock/destruction	60	22321	gear	0	1.7
 B	warlock/destruction	60	254109	gear	0	5.745
 B	warlock/destruction	60	274645	gear	0	3.5100000000000002
 B	warlock/destruction	60	280081	gear	0	7.32
@@ -37409,6 +37631,7 @@ B	druid/balance	12	14673	gear	0	2.412
 B	druid/balance	12	15945	oh	0	0.96
 B	druid/balance	12	16711	gear	0	5.456999999999999
 B	druid/balance	12	18726	gear	0	6.7139999999999995
+B	druid/balance	12	22321	gear	0	6.6
 B	druid/balance	12	22397	ranged	0	0.0
 B	druid/balance	12	252506	gear	0	6.048
 B	druid/balance	12	254109	gear	0	6.911999999999999
@@ -37445,6 +37668,7 @@ B	druid/balance	25	14673	gear	0	1.923
 B	druid/balance	25	15945	oh	0	0.92
 B	druid/balance	25	16711	gear	0	3.9725
 B	druid/balance	25	18726	gear	0	5.4935
+B	druid/balance	25	22321	gear	0	6.6
 B	druid/balance	25	22397	ranged	0	0.0
 B	druid/balance	25	252506	gear	0	5.182
 B	druid/balance	25	254109	gear	0	5.402
@@ -37481,6 +37705,7 @@ B	druid/balance	34	14673	gear	0	0.8700000000000001
 B	druid/balance	34	15945	oh	0	0.56
 B	druid/balance	34	16711	gear	0	1.8350000000000004
 B	druid/balance	34	18726	gear	0	2.465
+B	druid/balance	34	22321	gear	0	6.6
 B	druid/balance	34	22397	ranged	0	0.0
 B	druid/balance	34	252506	gear	0	3.04
 B	druid/balance	34	254109	gear	0	3.8000000000000003
@@ -37517,6 +37742,7 @@ B	druid/balance	45	14673	gear	0	1.074
 B	druid/balance	45	15945	oh	0	0.6200000000000001
 B	druid/balance	45	16711	gear	0	2.5250000000000004
 B	druid/balance	45	18726	gear	0	2.903
+B	druid/balance	45	22321	gear	0	6.6
 B	druid/balance	45	22397	ranged	0	0.0
 B	druid/balance	45	252506	gear	0	3.766
 B	druid/balance	45	254109	gear	0	3.854
@@ -37553,6 +37779,7 @@ B	druid/balance	55	14673	gear	0	1.442
 B	druid/balance	55	15945	oh	0	0.9600000000000001
 B	druid/balance	55	16711	gear	0	3.295
 B	druid/balance	55	18726	gear	0	3.949
+B	druid/balance	55	22321	gear	0	6.6
 B	druid/balance	55	22397	ranged	0	0.0
 B	druid/balance	55	252506	gear	0	5.508000000000001
 B	druid/balance	55	254109	gear	0	4.382
@@ -37589,6 +37816,7 @@ B	druid/balance	60	14673	gear	0	1.494
 B	druid/balance	60	15945	oh	0	1.1
 B	druid/balance	60	16711	gear	0	3.55
 B	druid/balance	60	18726	gear	0	4.018
+B	druid/balance	60	22321	gear	0	6.6
 B	druid/balance	60	22397	ranged	0	0.0
 B	druid/balance	60	252506	gear	0	6.356
 B	druid/balance	60	254109	gear	0	4.864
@@ -37625,6 +37853,7 @@ B	druid/restoration	12	14673	gear	0	2.796
 B	druid/restoration	12	15945	oh	0	1.08
 B	druid/restoration	12	16711	gear	0	6.196
 B	druid/restoration	12	18726	gear	0	7.837
+B	druid/restoration	12	22321	gear	0	2.4
 B	druid/restoration	12	22397	ranged	0	0.0
 B	druid/restoration	12	252506	gear	0	6.734
 B	druid/restoration	12	254109	gear	0	7.786
@@ -37661,6 +37890,7 @@ B	druid/restoration	25	14673	gear	0	2.224
 B	druid/restoration	25	15945	oh	0	1.12
 B	druid/restoration	25	16711	gear	0	5.135
 B	druid/restoration	25	18726	gear	0	6.353
+B	druid/restoration	25	22321	gear	0	2.4
 B	druid/restoration	25	22397	ranged	0	0.0
 B	druid/restoration	25	252506	gear	0	6.246
 B	druid/restoration	25	254109	gear	0	7.114
@@ -37697,6 +37927,7 @@ B	druid/restoration	34	14673	gear	0	1.506
 B	druid/restoration	34	15945	oh	0	1.12
 B	druid/restoration	34	16711	gear	0	3.9750000000000005
 B	druid/restoration	34	18726	gear	0	4.257
+B	druid/restoration	34	22321	gear	0	2.4
 B	druid/restoration	34	22397	ranged	0	0.0
 B	druid/restoration	34	252506	gear	0	5.9639999999999995
 B	druid/restoration	34	254109	gear	0	6.0360000000000005
@@ -37733,6 +37964,7 @@ B	druid/restoration	45	14673	gear	0	1.54
 B	druid/restoration	45	15945	oh	0	1.18
 B	druid/restoration	45	16711	gear	0	4.3
 B	druid/restoration	45	18726	gear	0	4.33
+B	druid/restoration	45	22321	gear	0	2.4
 B	druid/restoration	45	22397	ranged	0	0.0
 B	druid/restoration	45	252506	gear	0	6.31
 B	druid/restoration	45	254109	gear	0	6.180000000000001
@@ -37769,6 +38001,7 @@ B	druid/restoration	55	14673	gear	0	1.642
 B	druid/restoration	55	15945	oh	0	1.2
 B	druid/restoration	55	16711	gear	0	4.9750000000000005
 B	druid/restoration	55	18726	gear	0	4.5489999999999995
+B	druid/restoration	55	22321	gear	0	2.4
 B	druid/restoration	55	22397	ranged	0	0.0
 B	druid/restoration	55	252506	gear	0	6.628
 B	druid/restoration	55	254109	gear	0	6.252000000000001
@@ -37805,6 +38038,7 @@ B	druid/restoration	60	14673	gear	0	1.408
 B	druid/restoration	60	15945	oh	0	1.22
 B	druid/restoration	60	16711	gear	0	4.92
 B	druid/restoration	60	18726	gear	0	3.876
+B	druid/restoration	60	22321	gear	0	2.4
 B	druid/restoration	60	22397	ranged	0	0.0
 B	druid/restoration	60	252506	gear	0	6.601999999999999
 B	druid/restoration	60	254109	gear	0	5.768000000000001
@@ -37841,6 +38075,7 @@ B	druid/feral	12	14673	gear	0	9.879999999999999
 B	druid/feral	12	15945	oh	0	2.5
 B	druid/feral	12	16711	gear	0	17.095
 B	druid/feral	12	18726	gear	0	12.564999999999998
+B	druid/feral	12	22321	gear	0	21.0
 B	druid/feral	12	22397	ranged	0	0.0
 B	druid/feral	12	252506	gear	0	16.0
 B	druid/feral	12	254109	gear	0	12.540000000000001
@@ -37877,6 +38112,7 @@ B	druid/feral	25	14673	gear	0	11.084
 B	druid/feral	25	15945	oh	0	0.9
 B	druid/feral	25	16711	gear	0	20.48
 B	druid/feral	25	18726	gear	0	1.898
+B	druid/feral	25	22321	gear	0	21.0
 B	druid/feral	25	22397	ranged	0	0.0
 B	druid/feral	25	252506	gear	0	6.026
 B	druid/feral	25	254109	gear	0	2.1959999999999997
@@ -37913,6 +38149,7 @@ B	druid/feral	34	14673	gear	0	12.512
 B	druid/feral	34	15945	oh	0	0.74
 B	druid/feral	34	16711	gear	0	23.975
 B	druid/feral	34	18726	gear	0	1.679
+B	druid/feral	34	22321	gear	0	21.0
 B	druid/feral	34	22397	ranged	0	0.0
 B	druid/feral	34	252506	gear	0	5.078
 B	druid/feral	34	254109	gear	0	1.53
@@ -37949,6 +38186,7 @@ B	druid/feral	45	14673	gear	0	18.517999999999997
 B	druid/feral	45	15945	oh	0	2.44
 B	druid/feral	45	16711	gear	0	36.404999999999994
 B	druid/feral	45	18726	gear	0	13.371
+B	druid/feral	45	22321	gear	0	21.0
 B	druid/feral	45	22397	ranged	0	0.0
 B	druid/feral	45	252506	gear	0	13.792
 B	druid/feral	45	254109	gear	0	11.338000000000001
@@ -37985,6 +38223,7 @@ B	druid/feral	55	14673	gear	0	19.671999999999997
 B	druid/feral	55	15945	oh	0	2.82
 B	druid/feral	55	16711	gear	0	39.045
 B	druid/feral	55	18726	gear	0	16.659
+B	druid/feral	55	22321	gear	0	21.0
 B	druid/feral	55	22397	ranged	0	0.0
 B	druid/feral	55	252506	gear	0	16.148
 B	druid/feral	55	254109	gear	0	14.132
@@ -38021,6 +38260,7 @@ B	druid/feral	60	14673	gear	0	22.934000000000005
 B	druid/feral	60	15945	oh	0	4.04
 B	druid/feral	60	16711	gear	0	45.147
 B	druid/feral	60	18726	gear	0	23.223
+B	druid/feral	60	22321	gear	0	21.0
 B	druid/feral	60	22397	ranged	0	0.0
 B	druid/feral	60	252506	gear	0	23.356
 B	druid/feral	60	254109	gear	0	19.654000000000003
@@ -38057,6 +38297,7 @@ B	druid/bear	12	14673	gear	0	9.556000000000001
 B	druid/bear	12	15945	oh	0	2.3600000000000003
 B	druid/bear	12	16711	gear	0	16.41
 B	druid/bear	12	18726	gear	0	12.41
+B	druid/bear	12	22321	gear	0	20.9
 B	druid/bear	12	22397	ranged	0	0.0
 B	druid/bear	12	252506	gear	0	15.254000000000001
 B	druid/bear	12	254109	gear	0	11.696000000000002
@@ -38093,6 +38334,7 @@ B	druid/bear	25	14673	gear	0	6.564
 B	druid/bear	25	15945	oh	0	0.48
 B	druid/bear	25	16711	gear	0	10.559999999999999
 B	druid/bear	25	18726	gear	0	3.0829999999999997
+B	druid/bear	25	22321	gear	0	20.9
 B	druid/bear	25	22397	ranged	0	0.0
 B	druid/bear	25	252506	gear	0	4.896
 B	druid/bear	25	254109	gear	0	2.5829999999999997
@@ -38129,6 +38371,7 @@ B	druid/bear	34	14673	gear	0	8.276
 B	druid/bear	34	15945	oh	0	0.444
 B	druid/bear	34	16711	gear	0	14.728
 B	druid/bear	34	18726	gear	0	3.6060000000000003
+B	druid/bear	34	22321	gear	0	20.9
 B	druid/bear	34	22397	ranged	0	0.0
 B	druid/bear	34	252506	gear	0	4.614
 B	druid/bear	34	254109	gear	0	2.612
@@ -38165,6 +38408,7 @@ B	druid/bear	45	14673	gear	0	10.459
 B	druid/bear	45	15945	oh	0	0.554
 B	druid/bear	45	16711	gear	0	20.708
 B	druid/bear	45	18726	gear	0	5.148000000000001
+B	druid/bear	45	22321	gear	0	20.9
 B	druid/bear	45	22397	ranged	0	0.0
 B	druid/bear	45	252506	gear	0	5.7059999999999995
 B	druid/bear	45	254109	gear	0	3.592
@@ -38201,6 +38445,7 @@ B	druid/bear	55	14673	gear	0	10.66
 B	druid/bear	55	15945	oh	0	0.6000000000000001
 B	druid/bear	55	16711	gear	0	21.365000000000002
 B	druid/bear	55	18726	gear	0	5.62
+B	druid/bear	55	22321	gear	0	20.9
 B	druid/bear	55	22397	ranged	0	0.0
 B	druid/bear	55	252506	gear	0	5.5200000000000005
 B	druid/bear	55	254109	gear	0	4.159000000000001
@@ -38237,6 +38482,7 @@ B	druid/bear	60	14673	gear	0	10.538
 B	druid/bear	60	15945	oh	0	0.56
 B	druid/bear	60	16711	gear	0	18.89
 B	druid/bear	60	18726	gear	0	4.752
+B	druid/bear	60	22321	gear	0	20.9
 B	druid/bear	60	22397	ranged	0	0.0
 B	druid/bear	60	252506	gear	0	5.071999999999999
 B	druid/bear	60	254109	gear	0	3.54
@@ -38281,6 +38527,7 @@ B	shaman/elemental	12	15945	oh	0	1.2
 B	shaman/elemental	12	16711	gear	0	2.575
 B	shaman/elemental	12	18726	gear	0	3.0325
 B	shaman/elemental	12	20129	gear	0	1.8325000000000002
+B	shaman/elemental	12	22321	gear	0	3.0
 B	shaman/elemental	12	22345	ranged	0	0.0
 B	shaman/elemental	12	22967	gear	0	5.7325
 B	shaman/elemental	12	250490	gear	0	6.79
@@ -38328,6 +38575,7 @@ B	shaman/elemental	25	15945	oh	0	1.1
 B	shaman/elemental	25	16711	gear	0	4.617
 B	shaman/elemental	25	18726	gear	0	4.938
 B	shaman/elemental	25	20129	gear	0	3.2279999999999998
+B	shaman/elemental	25	22321	gear	0	3.0
 B	shaman/elemental	25	22345	ranged	0	0.0
 B	shaman/elemental	25	22967	gear	0	9.858
 B	shaman/elemental	25	250490	gear	0	8.204
@@ -38375,6 +38623,7 @@ B	shaman/elemental	34	15945	oh	0	1.14
 B	shaman/elemental	34	16711	gear	0	4.698
 B	shaman/elemental	34	18726	gear	0	3.588
 B	shaman/elemental	34	20129	gear	0	3.0420000000000003
+B	shaman/elemental	34	22321	gear	0	3.0
 B	shaman/elemental	34	22345	ranged	0	0.0
 B	shaman/elemental	34	22967	gear	0	7.6080000000000005
 B	shaman/elemental	34	250490	gear	0	7.574
@@ -38422,6 +38671,7 @@ B	shaman/elemental	45	15945	oh	0	1.2999999999999998
 B	shaman/elemental	45	16711	gear	0	4.126
 B	shaman/elemental	45	18726	gear	0	4.111
 B	shaman/elemental	45	20129	gear	0	3.5229999999999997
+B	shaman/elemental	45	22321	gear	0	3.0
 B	shaman/elemental	45	22345	ranged	0	0.0
 B	shaman/elemental	45	22967	gear	0	8.751
 B	shaman/elemental	45	250490	gear	0	7.968
@@ -38469,6 +38719,7 @@ B	shaman/elemental	55	15945	oh	0	2.1
 B	shaman/elemental	55	16711	gear	0	5.7155000000000005
 B	shaman/elemental	55	18726	gear	0	6.543500000000001
 B	shaman/elemental	55	20129	gear	0	4.6655
+B	shaman/elemental	55	22321	gear	0	3.0
 B	shaman/elemental	55	22345	ranged	0	0.0
 B	shaman/elemental	55	22967	gear	0	13.4835
 B	shaman/elemental	55	250490	gear	0	9.478
@@ -38516,6 +38767,7 @@ B	shaman/elemental	60	15945	oh	0	2.36
 B	shaman/elemental	60	16711	gear	0	8.442
 B	shaman/elemental	60	18726	gear	0	9.945
 B	shaman/elemental	60	20129	gear	0	6.6690000000000005
+B	shaman/elemental	60	22321	gear	0	3.0
 B	shaman/elemental	60	22345	ranged	0	0.0
 B	shaman/elemental	60	22967	gear	0	20.645
 B	shaman/elemental	60	250490	gear	0	11.889999999999999
@@ -38563,6 +38815,7 @@ B	shaman/restoration	12	15945	oh	0	13.8
 B	shaman/restoration	12	16711	gear	0	43.209
 B	shaman/restoration	12	18726	gear	0	53.442
 B	shaman/restoration	12	20129	gear	0	36.318
+B	shaman/restoration	12	22321	gear	0	48.2
 B	shaman/restoration	12	22345	ranged	0	0.0
 B	shaman/restoration	12	22967	gear	0	103.72200000000001
 B	shaman/restoration	12	250490	gear	0	80.036
@@ -38610,6 +38863,7 @@ B	shaman/restoration	25	15945	oh	0	8.6
 B	shaman/restoration	25	16711	gear	0	51.839999999999996
 B	shaman/restoration	25	18726	gear	0	46.26
 B	shaman/restoration	25	20129	gear	0	44.28
+B	shaman/restoration	25	22321	gear	0	48.2
 B	shaman/restoration	25	22345	ranged	0	0.0
 B	shaman/restoration	25	22967	gear	0	109.66
 B	shaman/restoration	25	250490	gear	0	59.08
@@ -38657,6 +38911,7 @@ B	shaman/restoration	34	15945	oh	0	6.8
 B	shaman/restoration	34	16711	gear	0	32.105000000000004
 B	shaman/restoration	34	18726	gear	0	27.245
 B	shaman/restoration	34	20129	gear	0	28.384999999999998
+B	shaman/restoration	34	22321	gear	0	48.2
 B	shaman/restoration	34	22345	ranged	0	0.0
 B	shaman/restoration	34	22967	gear	0	63.045
 B	shaman/restoration	34	250490	gear	0	36.46
@@ -38704,6 +38959,7 @@ B	shaman/restoration	45	15945	oh	0	5.5600000000000005
 B	shaman/restoration	45	16711	gear	0	23.805
 B	shaman/restoration	45	18726	gear	0	15.423000000000002
 B	shaman/restoration	45	20129	gear	0	21.807000000000002
+B	shaman/restoration	45	22321	gear	0	48.2
 B	shaman/restoration	45	22345	ranged	0	0.0
 B	shaman/restoration	45	22967	gear	0	39.543
 B	shaman/restoration	45	250490	gear	0	25.344
@@ -38751,6 +39007,7 @@ B	shaman/restoration	55	15945	oh	0	5.300000000000001
 B	shaman/restoration	55	16711	gear	0	22.405
 B	shaman/restoration	55	18726	gear	0	12.265
 B	shaman/restoration	55	20129	gear	0	21.115000000000002
+B	shaman/restoration	55	22321	gear	0	48.2
 B	shaman/restoration	55	22345	ranged	0	0.0
 B	shaman/restoration	55	22967	gear	0	35.365
 B	shaman/restoration	55	250490	gear	0	23.97
@@ -38798,6 +39055,7 @@ B	shaman/restoration	60	15945	oh	0	6.54
 B	shaman/restoration	60	16711	gear	0	27.465
 B	shaman/restoration	60	18726	gear	0	17.649
 B	shaman/restoration	60	20129	gear	0	24.650999999999996
+B	shaman/restoration	60	22321	gear	0	48.2
 B	shaman/restoration	60	22345	ranged	0	0.0
 B	shaman/restoration	60	22967	gear	0	46.509
 B	shaman/restoration	60	250490	gear	0	27.682000000000002
@@ -38845,6 +39103,7 @@ B	shaman/enhancement	12	15945	oh	0	4.18
 B	shaman/enhancement	12	16711	gear	0	9.86
 B	shaman/enhancement	12	18726	gear	0	4.933999999999999
 B	shaman/enhancement	12	20129	gear	0	10.496
+B	shaman/enhancement	12	22321	gear	0	41.7
 B	shaman/enhancement	12	22345	ranged	0	0.0
 B	shaman/enhancement	12	22967	gear	0	10.393999999999998
 B	shaman/enhancement	12	250490	gear	0	9.501999999999999
@@ -38892,6 +39151,7 @@ B	shaman/enhancement	25	15945	oh	0	5.199999999999999
 B	shaman/enhancement	25	16711	gear	0	27.400000000000002
 B	shaman/enhancement	25	18726	gear	0	20.92
 B	shaman/enhancement	25	20129	gear	0	22.36
+B	shaman/enhancement	25	22321	gear	0	41.7
 B	shaman/enhancement	25	22345	ranged	0	0.0
 B	shaman/enhancement	25	22967	gear	0	45.72
 B	shaman/enhancement	25	250490	gear	0	21.76
@@ -38939,6 +39199,7 @@ B	shaman/enhancement	34	15945	oh	0	5.2
 B	shaman/enhancement	34	16711	gear	0	31.14
 B	shaman/enhancement	34	18726	gear	0	19.566
 B	shaman/enhancement	34	20129	gear	0	23.094
+B	shaman/enhancement	34	22321	gear	0	41.7
 B	shaman/enhancement	34	22345	ranged	0	0.0
 B	shaman/enhancement	34	22967	gear	0	44.006
 B	shaman/enhancement	34	250490	gear	0	19.278000000000002
@@ -38986,6 +39247,7 @@ B	shaman/enhancement	45	15945	oh	0	4.4399999999999995
 B	shaman/enhancement	45	16711	gear	0	26.229999999999997
 B	shaman/enhancement	45	18726	gear	0	11.967999999999998
 B	shaman/enhancement	45	20129	gear	0	16.672
+B	shaman/enhancement	45	22321	gear	0	41.7
 B	shaman/enhancement	45	22345	ranged	0	0.0
 B	shaman/enhancement	45	22967	gear	0	24.288
 B	shaman/enhancement	45	250490	gear	0	12.384
@@ -39033,6 +39295,7 @@ B	shaman/enhancement	55	15945	oh	0	5.6
 B	shaman/enhancement	55	16711	gear	0	40.21
 B	shaman/enhancement	55	18726	gear	0	23.92
 B	shaman/enhancement	55	20129	gear	0	25.54
+B	shaman/enhancement	55	22321	gear	0	41.7
 B	shaman/enhancement	55	22345	ranged	0	0.0
 B	shaman/enhancement	55	22967	gear	0	50.72
 B	shaman/enhancement	55	250490	gear	0	21.959999999999997
@@ -39080,6 +39343,7 @@ B	shaman/enhancement	60	15945	oh	0	6.8
 B	shaman/enhancement	60	16711	gear	0	53.535
 B	shaman/enhancement	60	18726	gear	0	33.537
 B	shaman/enhancement	60	20129	gear	0	34.233
+B	shaman/enhancement	60	22321	gear	0	41.7
 B	shaman/enhancement	60	22345	ranged	0	0.0
 B	shaman/enhancement	60	22967	gear	0	74.617
 B	shaman/enhancement	60	250490	gear	0	30.996
@@ -39132,6 +39396,7 @@ B	paladin/holy	12	18726	gear	0	13.967000000000002
 B	paladin/holy	12	19557	mh	0	151.72
 B	paladin/holy	12	20129	gear	0	18.353
 B	paladin/holy	12	22270	gear	0	38.148
+B	paladin/holy	12	22321	gear	0	49.5
 B	paladin/holy	12	22400	ranged	0	0.0
 B	paladin/holy	12	22967	gear	0	31.147
 B	paladin/holy	12	250490	gear	0	16.366
@@ -39184,6 +39449,7 @@ B	paladin/holy	25	18726	gear	0	20.92
 B	paladin/holy	25	19557	mh	0	155.82999999999998
 B	paladin/holy	25	20129	gear	0	23.14
 B	paladin/holy	25	22270	gear	0	48.980000000000004
+B	paladin/holy	25	22321	gear	0	49.5
 B	paladin/holy	25	22400	ranged	0	0.0
 B	paladin/holy	25	22967	gear	0	45.72
 B	paladin/holy	25	250490	gear	0	22.26
@@ -39236,6 +39502,7 @@ B	paladin/holy	34	18726	gear	0	16.955
 B	paladin/holy	34	19557	mh	0	154.78
 B	paladin/holy	34	20129	gear	0	21.095
 B	paladin/holy	34	22270	gear	0	48.995
+B	paladin/holy	34	22321	gear	0	49.5
 B	paladin/holy	34	22400	ranged	0	0.0
 B	paladin/holy	34	22967	gear	0	37.755
 B	paladin/holy	34	250490	gear	0	20.16
@@ -39288,6 +39555,7 @@ B	paladin/holy	45	18726	gear	0	12.321
 B	paladin/holy	45	19557	mh	0	152.11
 B	paladin/holy	45	20129	gear	0	18.399
 B	paladin/holy	45	22270	gear	0	48.818999999999996
+B	paladin/holy	45	22321	gear	0	49.5
 B	paladin/holy	45	22400	ranged	0	0.0
 B	paladin/holy	45	22967	gear	0	27.861
 B	paladin/holy	45	250490	gear	0	19.298000000000002
@@ -39340,6 +39608,7 @@ B	paladin/holy	55	18726	gear	0	15.317
 B	paladin/holy	55	19557	mh	0	149.14000000000001
 B	paladin/holy	55	20129	gear	0	20.213
 B	paladin/holy	55	22270	gear	0	56.312999999999995
+B	paladin/holy	55	22321	gear	0	49.5
 B	paladin/holy	55	22400	ranged	0	0.0
 B	paladin/holy	55	22967	gear	0	33.397
 B	paladin/holy	55	250490	gear	0	21.496000000000002
@@ -39392,6 +39661,7 @@ B	paladin/holy	60	18726	gear	0	14.713
 B	paladin/holy	60	19557	mh	0	152.20000000000002
 B	paladin/holy	60	20129	gear	0	20.287
 B	paladin/holy	60	22270	gear	0	57.607
+B	paladin/holy	60	22321	gear	0	49.5
 B	paladin/holy	60	22400	ranged	0	0.0
 B	paladin/holy	60	22967	gear	0	32.933
 B	paladin/holy	60	250490	gear	0	21.514
@@ -39444,6 +39714,7 @@ B	paladin/retribution	12	18726	gear	0	14.336
 B	paladin/retribution	12	19557	mh	0	151.87
 B	paladin/retribution	12	20129	gear	0	18.824
 B	paladin/retribution	12	22270	gear	0	38.964
+B	paladin/retribution	12	22321	gear	0	45.9
 B	paladin/retribution	12	22400	ranged	0	0.0
 B	paladin/retribution	12	22967	gear	0	32.576
 B	paladin/retribution	12	250490	gear	0	16.488
@@ -39496,6 +39767,7 @@ B	paladin/retribution	25	18726	gear	0	17.02
 B	paladin/retribution	25	19557	mh	0	145.45
 B	paladin/retribution	25	20129	gear	0	21.34
 B	paladin/retribution	25	22270	gear	0	43.07
+B	paladin/retribution	25	22321	gear	0	45.9
 B	paladin/retribution	25	22400	ranged	0	0.0
 B	paladin/retribution	25	22967	gear	0	39.22
 B	paladin/retribution	25	250490	gear	0	18.79
@@ -39548,6 +39820,7 @@ B	paladin/retribution	34	18726	gear	0	13.878
 B	paladin/retribution	34	19557	mh	0	146.02
 B	paladin/retribution	34	20129	gear	0	20.171999999999997
 B	paladin/retribution	34	22270	gear	0	42.641999999999996
+B	paladin/retribution	34	22321	gear	0	45.9
 B	paladin/retribution	34	22400	ranged	0	0.0
 B	paladin/retribution	34	22967	gear	0	32.897999999999996
 B	paladin/retribution	34	250490	gear	0	16.624
@@ -39600,6 +39873,7 @@ B	paladin/retribution	45	18726	gear	0	16.825
 B	paladin/retribution	45	19557	mh	0	137.79000000000002
 B	paladin/retribution	45	20129	gear	0	20.365
 B	paladin/retribution	45	22270	gear	0	48.724999999999994
+B	paladin/retribution	45	22321	gear	0	45.9
 B	paladin/retribution	45	22400	ranged	0	0.0
 B	paladin/retribution	45	22967	gear	0	34.825
 B	paladin/retribution	45	250490	gear	0	17.6
@@ -39652,6 +39926,7 @@ B	paladin/retribution	55	18726	gear	0	19.42
 B	paladin/retribution	55	19557	mh	0	120.22000000000006
 B	paladin/retribution	55	20129	gear	0	24.400000000000002
 B	paladin/retribution	55	22270	gear	0	53.38
+B	paladin/retribution	55	22321	gear	0	45.9
 B	paladin/retribution	55	22400	ranged	0	0.0
 B	paladin/retribution	55	22967	gear	0	43.220000000000006
 B	paladin/retribution	55	250490	gear	0	21.060000000000002
@@ -39704,6 +39979,7 @@ B	paladin/retribution	60	18726	gear	0	15.139
 B	paladin/retribution	60	19557	mh	0	139.33
 B	paladin/retribution	60	20129	gear	0	23.551000000000002
 B	paladin/retribution	60	22270	gear	0	58.171
+B	paladin/retribution	60	22321	gear	0	45.9
 B	paladin/retribution	60	22400	ranged	0	0.0
 B	paladin/retribution	60	22967	gear	0	36.899
 B	paladin/retribution	60	250490	gear	0	20.012
@@ -39756,6 +40032,7 @@ B	paladin/protection	12	18726	gear	0	10.034
 B	paladin/protection	12	19557	mh	0	157.69
 B	paladin/protection	12	20129	gear	0	14.526
 B	paladin/protection	12	22270	gear	0	31.586000000000006
+B	paladin/protection	12	22321	gear	0	49.5
 B	paladin/protection	12	22400	ranged	0	0.0
 B	paladin/protection	12	22967	gear	0	20.323999999999998
 B	paladin/protection	12	250490	gear	0	12.851999999999999
@@ -39808,6 +40085,7 @@ B	paladin/protection	25	18726	gear	0	15.577000000000002
 B	paladin/protection	25	19557	mh	0	154.705
 B	paladin/protection	25	20129	gear	0	18.473
 B	paladin/protection	25	22270	gear	0	41.733
+B	paladin/protection	25	22321	gear	0	49.5
 B	paladin/protection	25	22400	ranged	0	0.0
 B	paladin/protection	25	22967	gear	0	31.147
 B	paladin/protection	25	250490	gear	0	18.556
@@ -39860,6 +40138,7 @@ B	paladin/protection	34	18726	gear	0	19.215999999999998
 B	paladin/protection	34	19557	mh	0	131.95
 B	paladin/protection	34	20129	gear	0	20.384
 B	paladin/protection	34	22270	gear	0	46.174
+B	paladin/protection	34	22321	gear	0	49.5
 B	paladin/protection	34	22400	ranged	0	0.0
 B	paladin/protection	34	22967	gear	0	37.326
 B	paladin/protection	34	250490	gear	0	21.188000000000002
@@ -39912,6 +40191,7 @@ B	paladin/protection	45	18726	gear	0	12.302
 B	paladin/protection	45	19557	mh	0	151.42000000000002
 B	paladin/protection	45	20129	gear	0	15.038
 B	paladin/protection	45	22270	gear	0	38.928
+B	paladin/protection	45	22321	gear	0	49.5
 B	paladin/protection	45	22400	ranged	0	0.0
 B	paladin/protection	45	22967	gear	0	19.752
 B	paladin/protection	45	250490	gear	0	15.736
@@ -39964,6 +40244,7 @@ B	paladin/protection	55	18726	gear	0	8.993
 B	paladin/protection	55	19557	mh	0	174.77
 B	paladin/protection	55	20129	gear	0	12.216999999999999
 B	paladin/protection	55	22270	gear	0	35.626999999999995
+B	paladin/protection	55	22321	gear	0	49.5
 B	paladin/protection	55	22400	ranged	0	0.0
 B	paladin/protection	55	22967	gear	0	11.643
 B	paladin/protection	55	250490	gear	0	13.264
@@ -40016,6 +40297,7 @@ B	paladin/protection	60	18726	gear	0	10.52
 B	paladin/protection	60	19557	mh	0	168.07
 B	paladin/protection	60	20129	gear	0	12.3
 B	paladin/protection	60	22270	gear	0	37.08
+B	paladin/protection	60	22321	gear	0	49.5
 B	paladin/protection	60	22400	ranged	0	0.0
 B	paladin/protection	60	22967	gear	0	11.0
 B	paladin/protection	60	250490	gear	0	13.76
@@ -40073,6 +40355,7 @@ B	warrior/arms	12	19557	mh	0	131.89000000000001
 B	warrior/arms	12	20129	gear	0	15.108
 B	warrior/arms	12	20437	ranged	0	2.23
 B	warrior/arms	12	22270	gear	0	25.028
+B	warrior/arms	12	22321	gear	0	40.4
 B	warrior/arms	12	22967	gear	0	20.682000000000002
 B	warrior/arms	12	226877	gear	0	47.644
 B	warrior/arms	12	250490	gear	0	7.566000000000001
@@ -40130,6 +40413,7 @@ B	warrior/arms	25	19557	mh	0	136.81
 B	warrior/arms	25	20129	gear	0	18.662000000000003
 B	warrior/arms	25	20437	ranged	0	3.77
 B	warrior/arms	25	22270	gear	0	30.422
+B	warrior/arms	25	22321	gear	0	40.4
 B	warrior/arms	25	22967	gear	0	32.968
 B	warrior/arms	25	226877	gear	0	64.876
 B	warrior/arms	25	250490	gear	0	11.154
@@ -40187,6 +40471,7 @@ B	warrior/arms	34	19557	mh	0	140.17000000000002
 B	warrior/arms	34	20129	gear	0	17.748
 B	warrior/arms	34	20437	ranged	0	3.4600000000000004
 B	warrior/arms	34	22270	gear	0	28.528
+B	warrior/arms	34	22321	gear	0	40.4
 B	warrior/arms	34	22967	gear	0	29.432000000000002
 B	warrior/arms	34	226877	gear	0	61.544000000000004
 B	warrior/arms	34	250490	gear	0	10.016000000000002
@@ -40244,6 +40529,7 @@ B	warrior/arms	45	19557	mh	0	139.19
 B	warrior/arms	45	20129	gear	0	18.671
 B	warrior/arms	45	20437	ranged	0	3.92
 B	warrior/arms	45	22270	gear	0	29.131
+B	warrior/arms	45	22321	gear	0	40.4
 B	warrior/arms	45	22967	gear	0	31.539
 B	warrior/arms	45	226877	gear	0	66.488
 B	warrior/arms	45	250490	gear	0	10.532
@@ -40301,6 +40587,7 @@ B	warrior/arms	55	19557	mh	0	129.91000000000003
 B	warrior/arms	55	20129	gear	0	20.162
 B	warrior/arms	55	20437	ranged	0	4.36
 B	warrior/arms	55	22270	gear	0	31.322
+B	warrior/arms	55	22321	gear	0	40.4
 B	warrior/arms	55	22967	gear	0	35.218
 B	warrior/arms	55	226877	gear	0	73.356
 B	warrior/arms	55	250490	gear	0	11.783999999999999
@@ -40358,6 +40645,7 @@ B	warrior/arms	60	19557	mh	0	146.62000000000003
 B	warrior/arms	60	20129	gear	0	20.799000000000003
 B	warrior/arms	60	20437	ranged	0	4.62
 B	warrior/arms	60	22270	gear	0	32.719
+B	warrior/arms	60	22321	gear	0	40.4
 B	warrior/arms	60	22967	gear	0	38.111000000000004
 B	warrior/arms	60	226877	gear	0	78.212
 B	warrior/arms	60	250490	gear	0	12.668000000000001
@@ -40415,6 +40703,7 @@ B	warrior/fury	12	19557	mh	0	136.18
 B	warrior/fury	12	20129	gear	0	15.168000000000001
 B	warrior/fury	12	20437	ranged	0	2.2600000000000002
 B	warrior/fury	12	22270	gear	0	25.128
+B	warrior/fury	12	22321	gear	0	40.5
 B	warrior/fury	12	22967	gear	0	20.932000000000002
 B	warrior/fury	12	226877	gear	0	47.864
 B	warrior/fury	12	250490	gear	0	7.636000000000001
@@ -40472,6 +40761,7 @@ B	warrior/fury	25	19557	mh	0	102.56500000000001
 B	warrior/fury	25	20129	gear	0	18.085
 B	warrior/fury	25	20437	ranged	0	3.6
 B	warrior/fury	25	22270	gear	0	29.725
+B	warrior/fury	25	22321	gear	0	40.5
 B	warrior/fury	25	22967	gear	0	31.825000000000003
 B	warrior/fury	25	226877	gear	0	63.059999999999995
 B	warrior/fury	25	250490	gear	0	10.760000000000002
@@ -40529,6 +40819,7 @@ B	warrior/fury	34	19557	mh	0	99.86
 B	warrior/fury	34	20129	gear	0	17.005
 B	warrior/fury	34	20437	ranged	0	3.07
 B	warrior/fury	34	22270	gear	0	28.025000000000002
+B	warrior/fury	34	22321	gear	0	40.5
 B	warrior/fury	34	22967	gear	0	27.575000000000003
 B	warrior/fury	34	226877	gear	0	58.82
 B	warrior/fury	34	250490	gear	0	9.57
@@ -40586,6 +40877,7 @@ B	warrior/fury	45	19557	mh	0	84.07
 B	warrior/fury	45	20129	gear	0	14.908999999999999
 B	warrior/fury	45	20437	ranged	0	2.5300000000000002
 B	warrior/fury	45	22270	gear	0	22.249000000000002
+B	warrior/fury	45	22321	gear	0	40.5
 B	warrior/fury	45	22967	gear	0	17.931
 B	warrior/fury	45	226877	gear	0	49.251999999999995
 B	warrior/fury	45	250490	gear	0	6.2780000000000005
@@ -40643,6 +40935,7 @@ B	warrior/fury	55	19557	mh	0	79.12000000000002
 B	warrior/fury	55	20129	gear	0	15.269000000000002
 B	warrior/fury	55	20437	ranged	0	2.7199999999999998
 B	warrior/fury	55	22270	gear	0	22.948999999999998
+B	warrior/fury	55	22321	gear	0	40.5
 B	warrior/fury	55	22967	gear	0	19.681
 B	warrior/fury	55	226877	gear	0	52.792
 B	warrior/fury	55	250490	gear	0	6.768000000000001
@@ -40700,6 +40993,7 @@ B	warrior/fury	60	19557	mh	0	80.52000000000001
 B	warrior/fury	60	20129	gear	0	16.797
 B	warrior/fury	60	20437	ranged	0	3.13
 B	warrior/fury	60	22270	gear	0	25.637
+B	warrior/fury	60	22321	gear	0	40.5
 B	warrior/fury	60	22967	gear	0	24.003
 B	warrior/fury	60	226877	gear	0	59.836
 B	warrior/fury	60	250490	gear	0	8.274000000000001
@@ -40757,6 +41051,7 @@ B	warrior/protection	12	19557	mh	0	109.88
 B	warrior/protection	12	20129	gear	0	9.056
 B	warrior/protection	12	20437	ranged	0	0.6
 B	warrior/protection	12	22270	gear	0	14.329
+B	warrior/protection	12	22321	gear	0	39.7
 B	warrior/protection	12	22967	gear	0	3.144
 B	warrior/protection	12	226877	gear	0	24.048000000000002
 B	warrior/protection	12	250490	gear	0	1.625
@@ -40814,6 +41109,7 @@ B	warrior/protection	25	19557	mh	0	74.52
 B	warrior/protection	25	20129	gear	0	9.185
 B	warrior/protection	25	20437	ranged	0	0.9099999999999999
 B	warrior/protection	25	22270	gear	0	14.213999999999999
+B	warrior/protection	25	22321	gear	0	39.7
 B	warrior/protection	25	22967	gear	0	4.715
 B	warrior/protection	25	226877	gear	0	26.6
 B	warrior/protection	25	250490	gear	0	1.819
@@ -40871,6 +41167,7 @@ B	warrior/protection	34	19557	mh	0	73.45
 B	warrior/protection	34	20129	gear	0	9.702
 B	warrior/protection	34	20437	ranged	0	1.06
 B	warrior/protection	34	22270	gear	0	14.968
+B	warrior/protection	34	22321	gear	0	39.7
 B	warrior/protection	34	22967	gear	0	5.8580000000000005
 B	warrior/protection	34	226877	gear	0	29.016
 B	warrior/protection	34	250490	gear	0	2.2700000000000005
@@ -40928,6 +41225,7 @@ B	warrior/protection	45	19557	mh	0	72.406
 B	warrior/protection	45	20129	gear	0	9.132
 B	warrior/protection	45	20437	ranged	0	1.1360000000000001
 B	warrior/protection	45	22270	gear	0	11.968
+B	warrior/protection	45	22321	gear	0	39.7
 B	warrior/protection	45	22967	gear	0	2.3
 B	warrior/protection	45	226877	gear	0	26.744
 B	warrior/protection	45	250490	gear	0	0.6920000000000001
@@ -40985,6 +41283,7 @@ B	warrior/protection	55	19557	mh	0	70.69000000000001
 B	warrior/protection	55	20129	gear	0	10.722
 B	warrior/protection	55	20437	ranged	0	1.4300000000000002
 B	warrior/protection	55	22270	gear	0	15.252999999999998
+B	warrior/protection	55	22321	gear	0	39.7
 B	warrior/protection	55	22967	gear	0	6.6080000000000005
 B	warrior/protection	55	226877	gear	0	34.276
 B	warrior/protection	55	250490	gear	0	2.4650000000000003
@@ -41042,6 +41341,7 @@ B	warrior/protection	60	19557	mh	0	71.5
 B	warrior/protection	60	20129	gear	0	11.239
 B	warrior/protection	60	20437	ranged	0	1.58
 B	warrior/protection	60	22270	gear	0	16.028
+B	warrior/protection	60	22321	gear	0	39.7
 B	warrior/protection	60	22967	gear	0	7.7509999999999994
 B	warrior/protection	60	226877	gear	0	37.392
 B	warrior/protection	60	250490	gear	0	2.9370000000000003
@@ -41083,6 +41383,7 @@ B	rogue/combat	12	16711	gear	0	23.5925
 B	rogue/combat	12	18726	gear	0	2.4935
 B	rogue/combat	12	19557	mh	0	145.84
 B	rogue/combat	12	20437	ranged	0	2.36
+B	rogue/combat	12	22321	gear	0	67.0
 B	rogue/combat	12	252506	gear	0	13.622
 B	rogue/combat	12	254109	gear	0	2.073
 B	rogue/combat	12	270032	gear	0	7.058
@@ -41119,6 +41420,7 @@ B	rogue/combat	25	16711	gear	0	24.945000000000004
 B	rogue/combat	25	18726	gear	0	3.795
 B	rogue/combat	25	19557	mh	0	133.14999999999998
 B	rogue/combat	25	20437	ranged	0	2.54
+B	rogue/combat	25	22321	gear	0	67.0
 B	rogue/combat	25	252506	gear	0	15.54
 B	rogue/combat	25	254109	gear	0	3.15
 B	rogue/combat	25	270032	gear	0	7.5200000000000005
@@ -41155,6 +41457,7 @@ B	rogue/combat	34	16711	gear	0	24.585
 B	rogue/combat	34	18726	gear	0	2.8949999999999996
 B	rogue/combat	34	19557	mh	0	127.09000000000002
 B	rogue/combat	34	20437	ranged	0	2.36
+B	rogue/combat	34	22321	gear	0	67.0
 B	rogue/combat	34	252506	gear	0	14.94
 B	rogue/combat	34	254109	gear	0	2.37
 B	rogue/combat	34	270032	gear	0	7.3
@@ -41191,6 +41494,7 @@ B	rogue/combat	45	16711	gear	0	26.37
 B	rogue/combat	45	18726	gear	0	4.914
 B	rogue/combat	45	19557	mh	0	125.37
 B	rogue/combat	45	20437	ranged	0	2.7199999999999998
+B	rogue/combat	45	22321	gear	0	67.0
 B	rogue/combat	45	252506	gear	0	13.668000000000001
 B	rogue/combat	45	254109	gear	0	4.0920000000000005
 B	rogue/combat	45	270032	gear	0	8.171999999999999
@@ -41227,6 +41531,7 @@ B	rogue/combat	55	16711	gear	0	27.74
 B	rogue/combat	55	18726	gear	0	6.5600000000000005
 B	rogue/combat	55	19557	mh	0	120.03
 B	rogue/combat	55	20437	ranged	0	3.02
+B	rogue/combat	55	22321	gear	0	67.0
 B	rogue/combat	55	252506	gear	0	12.21
 B	rogue/combat	55	254109	gear	0	5.5
 B	rogue/combat	55	270032	gear	0	8.660000000000002
@@ -41263,6 +41568,7 @@ B	rogue/combat	60	16711	gear	0	28.800000000000004
 B	rogue/combat	60	18726	gear	0	7.602
 B	rogue/combat	60	19557	mh	0	121.72000000000003
 B	rogue/combat	60	20437	ranged	0	3.17
+B	rogue/combat	60	22321	gear	0	67.0
 B	rogue/combat	60	252506	gear	0	12.203999999999999
 B	rogue/combat	60	254109	gear	0	6.3660000000000005
 B	rogue/combat	60	270032	gear	0	8.986
@@ -41299,6 +41605,7 @@ B	rogue/assassination	12	16711	gear	0	24.63
 B	rogue/assassination	12	18726	gear	0	3.876
 B	rogue/assassination	12	19557	mh	0	136.39000000000001
 B	rogue/assassination	12	20437	ranged	0	2.6
+B	rogue/assassination	12	22321	gear	0	62.2
 B	rogue/assassination	12	252506	gear	0	16.412
 B	rogue/assassination	12	254109	gear	0	3.248
 B	rogue/assassination	12	270032	gear	0	7.428000000000001
@@ -41335,6 +41642,7 @@ B	rogue/assassination	25	16711	gear	0	28.615000000000002
 B	rogue/assassination	25	18726	gear	0	8.425
 B	rogue/assassination	25	19557	mh	0	118.59
 B	rogue/assassination	25	20437	ranged	0	3.3200000000000003
+B	rogue/assassination	25	22321	gear	0	62.2
 B	rogue/assassination	25	252506	gear	0	18.9
 B	rogue/assassination	25	254109	gear	0	7.07
 B	rogue/assassination	25	270032	gear	0	9.38
@@ -41371,6 +41679,7 @@ B	rogue/assassination	34	16711	gear	0	30.869999999999997
 B	rogue/assassination	34	18726	gear	0	11.19
 B	rogue/assassination	34	19557	mh	0	103.71000000000002
 B	rogue/assassination	34	20437	ranged	0	3.8
+B	rogue/assassination	34	22321	gear	0	62.2
 B	rogue/assassination	34	252506	gear	0	17.19
 B	rogue/assassination	34	254109	gear	0	9.42
 B	rogue/assassination	34	270032	gear	0	10.620000000000001
@@ -41407,6 +41716,7 @@ B	rogue/assassination	45	16711	gear	0	33.26
 B	rogue/assassination	45	18726	gear	0	13.573999999999998
 B	rogue/assassination	45	19557	mh	0	63.2
 B	rogue/assassination	45	20437	ranged	0	4.16
+B	rogue/assassination	45	22321	gear	0	62.2
 B	rogue/assassination	45	252506	gear	0	19.988
 B	rogue/assassination	45	254109	gear	0	11.411999999999999
 B	rogue/assassination	45	270032	gear	0	11.212
@@ -41443,6 +41753,7 @@ B	rogue/assassination	55	16711	gear	0	34.105
 B	rogue/assassination	55	18726	gear	0	15.001
 B	rogue/assassination	55	19557	mh	0	61.9
 B	rogue/assassination	55	20437	ranged	0	4.46
+B	rogue/assassination	55	22321	gear	0	62.2
 B	rogue/assassination	55	252506	gear	0	17.942
 B	rogue/assassination	55	254109	gear	0	12.658
 B	rogue/assassination	55	270032	gear	0	11.668
@@ -41479,6 +41790,7 @@ B	rogue/assassination	60	16711	gear	0	31.52
 B	rogue/assassination	60	18726	gear	0	10.736
 B	rogue/assassination	60	19557	mh	0	64.32
 B	rogue/assassination	60	20437	ranged	0	3.68
+B	rogue/assassination	60	22321	gear	0	62.2
 B	rogue/assassination	60	252506	gear	0	16.402
 B	rogue/assassination	60	254109	gear	0	9.008000000000001
 B	rogue/assassination	60	270032	gear	0	9.728
@@ -41515,6 +41827,7 @@ B	rogue/subtlety	12	16711	gear	0	24.425
 B	rogue/subtlety	12	18726	gear	0	3.653
 B	rogue/subtlety	12	19557	mh	0	134.16
 B	rogue/subtlety	12	20437	ranged	0	2.5700000000000003
+B	rogue/subtlety	12	22321	gear	0	66.6
 B	rogue/subtlety	12	252506	gear	0	15.336
 B	rogue/subtlety	12	254109	gear	0	3.064
 B	rogue/subtlety	12	270032	gear	0	7.214
@@ -41551,6 +41864,7 @@ B	rogue/subtlety	25	16711	gear	0	27.234999999999996
 B	rogue/subtlety	25	18726	gear	0	6.786999999999999
 B	rogue/subtlety	25	19557	mh	0	148.4
 B	rogue/subtlety	25	20437	ranged	0	3.08
+B	rogue/subtlety	25	22321	gear	0	66.6
 B	rogue/subtlety	25	252506	gear	0	15.843999999999998
 B	rogue/subtlety	25	254109	gear	0	5.7059999999999995
 B	rogue/subtlety	25	270032	gear	0	8.956000000000001
@@ -41587,6 +41901,7 @@ B	rogue/subtlety	34	16711	gear	0	28.775000000000002
 B	rogue/subtlety	34	18726	gear	0	8.429
 B	rogue/subtlety	34	19557	mh	0	132.23
 B	rogue/subtlety	34	20437	ranged	0	3.35
+B	rogue/subtlety	34	22321	gear	0	66.6
 B	rogue/subtlety	34	252506	gear	0	14.258
 B	rogue/subtlety	34	254109	gear	0	7.0920000000000005
 B	rogue/subtlety	34	270032	gear	0	9.662
@@ -41623,6 +41938,7 @@ B	rogue/subtlety	45	16711	gear	0	29.335
 B	rogue/subtlety	45	18726	gear	0	9.024999999999999
 B	rogue/subtlety	45	19557	mh	0	141.18
 B	rogue/subtlety	45	20437	ranged	0	3.44
+B	rogue/subtlety	45	22321	gear	0	66.6
 B	rogue/subtlety	45	252506	gear	0	13.0
 B	rogue/subtlety	45	254109	gear	0	7.59
 B	rogue/subtlety	45	270032	gear	0	9.86
@@ -41659,6 +41975,7 @@ B	rogue/subtlety	55	16711	gear	0	28.605
 B	rogue/subtlety	55	18726	gear	0	7.833
 B	rogue/subtlety	55	19557	mh	0	143.13
 B	rogue/subtlety	55	20437	ranged	0	3.26
+B	rogue/subtlety	55	22321	gear	0	66.6
 B	rogue/subtlety	55	252506	gear	0	10.656
 B	rogue/subtlety	55	254109	gear	0	6.594
 B	rogue/subtlety	55	270032	gear	0	9.363999999999999
@@ -41695,6 +42012,7 @@ B	rogue/subtlety	60	16711	gear	0	28.755
 B	rogue/subtlety	60	18726	gear	0	7.683
 B	rogue/subtlety	60	19557	mh	0	148.5
 B	rogue/subtlety	60	20437	ranged	0	3.23
+B	rogue/subtlety	60	22321	gear	0	66.6
 B	rogue/subtlety	60	252506	gear	0	10.286
 B	rogue/subtlety	60	254109	gear	0	6.464
 B	rogue/subtlety	60	270032	gear	0	9.193999999999999
@@ -41735,6 +42053,7 @@ B	hunter/beastmastery	12	18726	gear	0	0.534
 B	hunter/beastmastery	12	19557	mh	0	0.6594
 B	hunter/beastmastery	12	20129	gear	0	6.597
 B	hunter/beastmastery	12	20437	ranged	0	44.45
+B	hunter/beastmastery	12	22321	gear	0	27.0
 B	hunter/beastmastery	12	22967	gear	0	1.7040000000000002
 B	hunter/beastmastery	12	250490	gear	0	0.6990000000000001
 B	hunter/beastmastery	12	252506	gear	0	13.938
@@ -41778,6 +42097,7 @@ B	hunter/beastmastery	25	18726	gear	0	0.1825
 B	hunter/beastmastery	25	19557	mh	0	5.964
 B	hunter/beastmastery	25	20129	gear	0	6.3925
 B	hunter/beastmastery	25	20437	ranged	0	44.012
+B	hunter/beastmastery	25	22321	gear	0	27.0
 B	hunter/beastmastery	25	22967	gear	0	0.9825
 B	hunter/beastmastery	25	250490	gear	0	0.46
 B	hunter/beastmastery	25	252506	gear	0	6.040000000000001
@@ -41821,6 +42141,7 @@ B	hunter/beastmastery	34	18726	gear	0	0.307
 B	hunter/beastmastery	34	19557	mh	0	7.671
 B	hunter/beastmastery	34	20129	gear	0	6.634
 B	hunter/beastmastery	34	20437	ranged	0	45.629
+B	hunter/beastmastery	34	22321	gear	0	27.0
 B	hunter/beastmastery	34	22967	gear	0	1.597
 B	hunter/beastmastery	34	250490	gear	0	0.743
 B	hunter/beastmastery	34	252506	gear	0	8.324
@@ -41864,6 +42185,7 @@ B	hunter/beastmastery	45	18726	gear	0	0.249
 B	hunter/beastmastery	45	19557	mh	0	6.822000000000001
 B	hunter/beastmastery	45	20129	gear	0	6.483
 B	hunter/beastmastery	45	20437	ranged	0	43.141
+B	hunter/beastmastery	45	22321	gear	0	27.0
 B	hunter/beastmastery	45	22967	gear	0	1.229
 B	hunter/beastmastery	45	250490	gear	0	0.5660000000000001
 B	hunter/beastmastery	45	252506	gear	0	7.717999999999999
@@ -41907,6 +42229,7 @@ B	hunter/beastmastery	55	18726	gear	0	0.2715
 B	hunter/beastmastery	55	19557	mh	0	8.104500000000002
 B	hunter/beastmastery	55	20129	gear	0	6.492
 B	hunter/beastmastery	55	20437	ranged	0	41.5785
+B	hunter/beastmastery	55	22321	gear	0	27.0
 B	hunter/beastmastery	55	22967	gear	0	1.2665
 B	hunter/beastmastery	55	250490	gear	0	0.5765
 B	hunter/beastmastery	55	252506	gear	0	7.8229999999999995
@@ -41950,6 +42273,7 @@ B	hunter/beastmastery	60	18726	gear	0	0.264
 B	hunter/beastmastery	60	19557	mh	0	8.316
 B	hunter/beastmastery	60	20129	gear	0	6.489
 B	hunter/beastmastery	60	20437	ranged	0	40.33
+B	hunter/beastmastery	60	22321	gear	0	27.0
 B	hunter/beastmastery	60	22967	gear	0	1.254
 B	hunter/beastmastery	60	250490	gear	0	0.5730000000000001
 B	hunter/beastmastery	60	252506	gear	0	8.717999999999998
@@ -41993,6 +42317,7 @@ B	hunter/marksmanship	12	18726	gear	0	0.414
 B	hunter/marksmanship	12	19557	mh	0	0.6141000000000001
 B	hunter/marksmanship	12	20129	gear	0	6.549
 B	hunter/marksmanship	12	20437	ranged	0	43.534
+B	hunter/marksmanship	12	22321	gear	0	32.0
 B	hunter/marksmanship	12	22967	gear	0	1.504
 B	hunter/marksmanship	12	250490	gear	0	0.643
 B	hunter/marksmanship	12	252506	gear	0	13.858
@@ -42036,6 +42361,7 @@ B	hunter/marksmanship	25	18726	gear	0	0.19849999999999998
 B	hunter/marksmanship	25	19557	mh	0	3.6315000000000004
 B	hunter/marksmanship	25	20129	gear	0	6.335
 B	hunter/marksmanship	25	20437	ranged	0	42.8555
+B	hunter/marksmanship	25	22321	gear	0	32.0
 B	hunter/marksmanship	25	22967	gear	0	0.8735
 B	hunter/marksmanship	25	250490	gear	0	0.3925
 B	hunter/marksmanship	25	252506	gear	0	5.407
@@ -42079,6 +42405,7 @@ B	hunter/marksmanship	34	18726	gear	0	0.33899999999999997
 B	hunter/marksmanship	34	19557	mh	0	7.905
 B	hunter/marksmanship	34	20129	gear	0	6.519
 B	hunter/marksmanship	34	20437	ranged	0	41.068999999999996
+B	hunter/marksmanship	34	22321	gear	0	32.0
 B	hunter/marksmanship	34	22967	gear	0	1.379
 B	hunter/marksmanship	34	250490	gear	0	0.6080000000000001
 B	hunter/marksmanship	34	252506	gear	0	7.778
@@ -42122,6 +42449,7 @@ B	hunter/marksmanship	45	18726	gear	0	0.206
 B	hunter/marksmanship	45	19557	mh	0	7.893
 B	hunter/marksmanship	45	20129	gear	0	6.338
 B	hunter/marksmanship	45	20437	ranged	0	35.121
+B	hunter/marksmanship	45	22321	gear	0	32.0
 B	hunter/marksmanship	45	22967	gear	0	0.886
 B	hunter/marksmanship	45	250490	gear	0	0.396
 B	hunter/marksmanship	45	252506	gear	0	8.562
@@ -42165,6 +42493,7 @@ B	hunter/marksmanship	55	18726	gear	0	0.2415
 B	hunter/marksmanship	55	19557	mh	0	10.0155
 B	hunter/marksmanship	55	20129	gear	0	6.48
 B	hunter/marksmanship	55	20437	ranged	0	36.744499999999995
+B	hunter/marksmanship	55	22321	gear	0	32.0
 B	hunter/marksmanship	55	22967	gear	0	1.2165000000000001
 B	hunter/marksmanship	55	250490	gear	0	0.5625
 B	hunter/marksmanship	55	252506	gear	0	9.243
@@ -42208,6 +42537,7 @@ B	hunter/marksmanship	60	18726	gear	0	0.279
 B	hunter/marksmanship	60	19557	mh	0	10.236
 B	hunter/marksmanship	60	20129	gear	0	6.495
 B	hunter/marksmanship	60	20437	ranged	0	36.302
+B	hunter/marksmanship	60	22321	gear	0	32.0
 B	hunter/marksmanship	60	22967	gear	0	1.2790000000000001
 B	hunter/marksmanship	60	250490	gear	0	0.5800000000000001
 B	hunter/marksmanship	60	252506	gear	0	7.468
@@ -42251,6 +42581,7 @@ B	hunter/survival	12	18726	gear	0	0.3015
 B	hunter/survival	12	19557	mh	0	9.3885
 B	hunter/survival	12	20129	gear	0	6.5040000000000004
 B	hunter/survival	12	20437	ranged	0	36.4595
+B	hunter/survival	12	22321	gear	0	23.6
 B	hunter/survival	12	22967	gear	0	1.3165
 B	hunter/survival	12	250490	gear	0	0.5905
 B	hunter/survival	12	252506	gear	0	20.083000000000002
@@ -42294,6 +42625,7 @@ B	hunter/survival	25	18726	gear	0	0.1535
 B	hunter/survival	25	19557	mh	0	2.7705
 B	hunter/survival	25	20129	gear	0	6.317
 B	hunter/survival	25	20437	ranged	0	42.8465
+B	hunter/survival	25	22321	gear	0	23.6
 B	hunter/survival	25	22967	gear	0	0.7985
 B	hunter/survival	25	250490	gear	0	0.3715
 B	hunter/survival	25	252506	gear	0	4.657
@@ -42337,6 +42669,7 @@ B	hunter/survival	34	18726	gear	0	0.219
 B	hunter/survival	34	19557	mh	0	7.029000000000001
 B	hunter/survival	34	20129	gear	0	6.471
 B	hunter/survival	34	20437	ranged	0	41.885
+B	hunter/survival	34	22321	gear	0	23.6
 B	hunter/survival	34	22967	gear	0	1.179
 B	hunter/survival	34	250490	gear	0	0.552
 B	hunter/survival	34	252506	gear	0	4.457999999999999
@@ -42380,6 +42713,7 @@ B	hunter/survival	45	18726	gear	0	0.219
 B	hunter/survival	45	19557	mh	0	5.751
 B	hunter/survival	45	20129	gear	0	6.471
 B	hunter/survival	45	20437	ranged	0	31.845000000000002
+B	hunter/survival	45	22321	gear	0	23.6
 B	hunter/survival	45	22967	gear	0	1.179
 B	hunter/survival	45	250490	gear	0	0.552
 B	hunter/survival	45	252506	gear	0	5.9879999999999995
@@ -42423,6 +42757,7 @@ B	hunter/survival	55	18726	gear	0	0.191
 B	hunter/survival	55	19557	mh	0	6.825000000000001
 B	hunter/survival	55	20129	gear	0	6.332
 B	hunter/survival	55	20437	ranged	0	37.019
+B	hunter/survival	55	22321	gear	0	23.6
 B	hunter/survival	55	22967	gear	0	0.861
 B	hunter/survival	55	250490	gear	0	0.389
 B	hunter/survival	55	252506	gear	0	4.412
@@ -42466,6 +42801,7 @@ B	hunter/survival	60	18726	gear	0	0.236
 B	hunter/survival	60	19557	mh	0	9.39
 B	hunter/survival	60	20129	gear	0	6.35
 B	hunter/survival	60	20437	ranged	0	36.478
+B	hunter/survival	60	22321	gear	0	23.6
 B	hunter/survival	60	22967	gear	0	0.936
 B	hunter/survival	60	250490	gear	0	0.41
 B	hunter/survival	60	252506	gear	0	4.441999999999999

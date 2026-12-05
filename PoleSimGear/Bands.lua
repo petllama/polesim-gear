@@ -75,13 +75,16 @@ function Bands.TransitionNote(cls, spec, mode, level)
 end
 
 function Bands.For(cls, spec, level, mode)
-	local sd = Bands.SpecData(cls, spec, mode)
+	local sd, effMode = Bands.SpecData(cls, spec, mode)
 	if not sd or type(level) ~= "number" then return nil end
+	local ek = effMode == "dungeon_heal" and (cls .. "/" .. spec .. ":dungeon_heal") or (cls .. "/" .. spec)
 	local lo, last, lastLo = 1, nil, 1
 	for _, b in ipairs(sd.bands) do
+		if b.w and b.w._effectKey == nil then b.w._effectKey = ek end
 		if level <= b.upTo then return b, lo, sd end
 		last, lastLo = b, lo
 		lo = b.upTo + 1
 	end
+	if last and last.w and last.w._effectKey == nil then last.w._effectKey = ek end
 	return last, lastLo, sd -- above the last band: that band, with its own first level
 end

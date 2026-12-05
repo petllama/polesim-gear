@@ -89,7 +89,7 @@ return {
 			local where = r.spec .. " " .. r.level .. " " .. r.id .. "." .. r.bonus
 			T.near(ns.Score.Score(inst, w, cls, r.role), r.score, 1e-6, where)
 			local want = {}
-			for k, amount, wk, wt, pts in r.parts:gmatch("(%w+):([^:,]+):(%w+):([^:,]+):([^:,]+)") do
+			for k, amount, wk, wt, pts in r.parts:gmatch("(%w+):([^:,]+):([^:,]+):([^:,]+):([^:,]+)") do
 				want[k .. ">" .. wk] = tonumber(pts)
 			end
 			local n = 0
