@@ -919,11 +919,13 @@ local function itemCached(id)
 	return true -- the client can't say: its own tooltip
 end
 local drawing = false -- inside drawTip: another addon's tooltip hook can fire the item events from SetHyperlink
+local function shiftHeld() return IsShiftKeyDown and IsShiftKeyDown() and true or false end
 local function drawTip(t)
 	if drawing then return end
 	drawing = true
 	local ok, err = pcall(function()
 		t.compare = comparing()
+		t.shift = shiftHeld()
 		t.drawnCached = itemCached(t.id)
 		GameTooltip:SetOwner(t.owner, "ANCHOR_RIGHT")
 		tip = t -- after SetOwner (it may hide the tooltip)
@@ -969,8 +971,12 @@ function Win.ItemTip(owner, inst, draw)
 end
 function Win.UpdateItemTip(owner)
 	local t = shown(owner)
-	if t and t.compare ~= comparing() then drawTip(t) end
+	if t and (t.compare ~= comparing() or t.shift ~= shiftHeld()) then drawTip(t) end
 end
+ns.RegisterEvent("MODIFIER_STATE_CHANGED", function(key)
+	if key ~= "LSHIFT" and key ~= "RSHIFT" then return end
+	if tip and shown(tip.owner) == tip and tip.shift ~= shiftHeld() then drawTip(tip) end
+end)
 -- The item's data arrived (the game's tooltip again) or the server has no such item (Items marks it
 -- first: our lines say so).
 local function itemLoaded(id, success)
@@ -1012,31 +1018,34 @@ function Win.RowTooltip(owner, r, hint, extra)
 end
 
 -- The window's lines of an item row's tooltip (below the game's item tooltip).
--- Uses native GameTooltip lines (never GameTooltip_InsertFrame, which triggers WoW 12.0 secret-value
--- taint errors on frameWidth when invoked from addon OnEnter handlers).
+-- Docks the Obsidian & Gold visual score card directly below GameTooltip (parented to UIParent,
+-- never GameTooltip_InsertFrame, so it never triggers WoW 12.0 secret-value taint errors).
 function Win.RowLines(r, ctx, band, hint, extra)
 	local inst = r.c.inst
 	-- (an auction row whose suffix is known is the auction's own: r.suffixKnown)
 	if inst.suffix and not r.suffixKnown then GameTooltip:AddLine("scored with its best suffix for this spec: " .. inst.suffix, C.label[1], C.label[2], C.label[3]) end
-	GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
-	local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
-	for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
-		local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
-		GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), C.sub[1], C.sub[2], C.sub[3], C.sub[1], C.sub[2], C.sub[3])
+	local cardShown = ns.Tooltip and ns.Tooltip.ShowRowCard and ns.Tooltip.ShowRowCard(GameTooltip, r, ctx, band, shiftHeld())
+	if not cardShown then
+		GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
+		local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
+		for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
+			local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
+			GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), C.sub[1], C.sub[2], C.sub[3], C.sub[1], C.sub[2], C.sub[3])
+		end
+		local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
+		local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
+		local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
+		local gc = (r.gain or 0) > 1e-6 and C.green or ((r.gain or 0) < -1e-6 and C.red or C.label)
+		GameTooltip:AddDoubleLine(gainLabel, format("%+.2f", r.gain) .. (r.base and r.base > 0.01
+			and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), C.white[1], C.white[2], C.white[3], gc[1], gc[2], gc[3])
+		if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), C.label[1], C.label[2], C.label[3], true) end
+		if r.note then GameTooltip:AddLine(r.note, C.label[1], C.label[2], C.label[3], true) end
+		if vsOwned then GameTooltip:AddLine("compared with " .. vsOwned .. " (Settings: " .. Win.OWNED_SWITCH .. ")", C.label[1], C.label[2], C.label[3], true) end
 	end
-	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
-	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
-	local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
-	local gc = (r.gain or 0) > 1e-6 and C.green or ((r.gain or 0) < -1e-6 and C.red or C.label)
-	GameTooltip:AddDoubleLine(gainLabel, format("%+.2f", r.gain) .. (r.base and r.base > 0.01
-		and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), C.white[1], C.white[2], C.white[3], gc[1], gc[2], gc[3])
-	if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), C.label[1], C.label[2], C.label[3], true) end
-	if r.note then GameTooltip:AddLine(r.note, C.label[1], C.label[2], C.label[3], true) end
-	if vsOwned then GameTooltip:AddLine("compared with " .. vsOwned .. " (Settings: " .. Win.OWNED_SWITCH .. ")", C.label[1], C.label[2], C.label[3], true) end
 	local pick = ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick and pick == ns.Browser.KeyOf(r.c.inst) then GameTooltip:AddLine("Your pick for " .. r.slot.label, C.gold[1], C.gold[2], C.gold[3]) end
 	if ns.Wishlist.Has(r.c.inst) then GameTooltip:AddLine("|A:auctionhouse-icon-favorite:12:12|a On your wishlist", C.gold[1], C.gold[2], C.gold[3]) end
-	GameTooltip:AddLine(" ")
+	if not cardShown then GameTooltip:AddLine(" ") end
 	for _, s in ipairs(r.c.sources) do
 		local where = s.where
 		if not where and s.zoneId and state.codex and type(state.codex.Zone) == "function" then

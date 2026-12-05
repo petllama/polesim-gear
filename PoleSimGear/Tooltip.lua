@@ -225,37 +225,36 @@ local THEME_OFF_UP = { { 0.07, 0.13, 0.21, 0.92 }, { 0.32, 0.66, 1.00, 0.95 } }
 local THEME_OFF_EQ = { { 0.09, 0.11, 0.15, 0.88 }, { 0.28, 0.36, 0.48, 0.75 } }
 
 local cards = setmetatable({}, { __mode = "k" })
-local function getCard(tooltip)
-	local c = cards[tooltip]
-	if c then return c end
-	c = CreateFrame("Frame", nil, tooltip)
-	c:SetSize(CARD_W, 80)
+local dockCards = setmetatable({}, { __mode = "k" })
 
-	-- Header divider + PoleSim Gear title + level band
-	c.div = c:CreateTexture(nil, "ARTWORK")
-	c.div:SetPoint("TOPLEFT", 0, -2)
-	c.div:SetPoint("TOPRIGHT", 0, -2)
-	c.div:SetHeight(1)
-	c.div:SetColorTexture(0.32, 0.32, 0.36, 0.7)
+local function buildCardInterior(c, host, topOff, showDiv)
+	-- Optional top divider (used when embedded inside GameTooltip; docked card uses its own gold border)
+	if showDiv then
+		c.div = host:CreateTexture(nil, "ARTWORK")
+		c.div:SetPoint("TOPLEFT", 0, -2)
+		c.div:SetPoint("TOPRIGHT", 0, -2)
+		c.div:SetHeight(1)
+		c.div:SetColorTexture(0.32, 0.32, 0.36, 0.7)
+	end
 
-	c.brandIcon = c:CreateTexture(nil, "ARTWORK")
+	c.brandIcon = host:CreateTexture(nil, "ARTWORK")
 	c.brandIcon:SetSize(13, 13)
-	c.brandIcon:SetPoint("TOPLEFT", 2, -6)
+	c.brandIcon:SetPoint("TOPLEFT", 2, -topOff)
 	c.brandIcon:SetTexture("Interface\\Icons\\INV_Misc_PocketWatch_01")
 	if c.brandIcon.SetTexCoord then c.brandIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 
-	c.brand = makeText(c, "GameFontNormal", 12, 1, 0.82, 0)
+	c.brand = makeText(host, "GameFontNormal", 12, 0.95, 0.79, 0.41)
 	c.brand:SetPoint("LEFT", c.brandIcon, "RIGHT", 5, 0)
 	c.brand:SetText("PoleSim Gear")
 
-	c.bandTag = makeText(c, "GameFontHighlightSmall", 10, 0.65, 0.67, 0.72)
-	c.bandTag:SetPoint("TOPRIGHT", -2, -7)
+	c.bandTag = makeText(host, "GameFontHighlightSmall", 10, 0.55, 0.60, 0.68)
+	c.bandTag:SetPoint("TOPRIGHT", -2, -(topOff + 1))
 
 	-- Primary spec card
-	local m = makeBox(c)
+	local m = makeBox(host)
 	c.main = m
-	m:SetPoint("TOPLEFT", 0, -23)
-	m:SetPoint("TOPRIGHT", 0, -23)
+	m:SetPoint("TOPLEFT", 0, -(topOff + 17))
+	m:SetPoint("TOPRIGHT", 0, -(topOff + 17))
 	m:SetHeight(56)
 
 	m.icon = m:CreateTexture(nil, "ARTWORK")
@@ -292,7 +291,7 @@ local function getCard(tooltip)
 	m.hint:SetPoint("BOTTOMRIGHT", -8, 6)
 
 	-- Secondary compact off-spec / other-spec card
-	local o = makeBox(c)
+	local o = makeBox(host)
 	c.off = o
 	o:SetPoint("TOPLEFT", m, "BOTTOMLEFT", 0, -4)
 	o:SetPoint("TOPRIGHT", m, "BOTTOMRIGHT", 0, -4)
@@ -318,14 +317,49 @@ local function getCard(tooltip)
 	o.spec:SetPoint("RIGHT", o.arrow, "LEFT", -6, 0)
 	if o.spec.SetJustifyH then o.spec:SetJustifyH("LEFT") end
 	if o.spec.SetWordWrap then o.spec:SetWordWrap(false) end
+end
 
+local function getCard(tooltip)
+	local c = cards[tooltip]
+	if c then return c end
+	c = CreateFrame("Frame", nil, tooltip)
+	c:SetSize(CARD_W, 80)
+	buildCardInterior(c, c, 6, true)
 	cards[tooltip] = c
 	return c
 end
 
-local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
-	local c = getCard(tooltip)
-	c:SetWidth(CARD_W)
+-- Taint-free docked companion card parented to UIParent (never passed to GameTooltip_InsertFrame
+-- and never queries GameTooltip:GetWidth(), avoiding WoW 12.0 secret-value errors).
+local function getDockCard(tooltip)
+	local c = dockCards[tooltip]
+	if c then return c end
+	c = makeBox(UIParent)
+	if c.SetFrameStrata then c:SetFrameStrata("TOOLTIP") end
+	if c.SetClampedToScreen then c:SetClampedToScreen(true) end
+	c:SetTheme({ 0.047, 0.059, 0.082, 0.97 }, { 0.541, 0.427, 0.196, 1 })
+	c:SetSize(CARD_W + 16, 94)
+	c.body = CreateFrame("Frame", nil, c)
+	c.body:SetPoint("TOPLEFT", 8, -8)
+	c.body:SetPoint("BOTTOMRIGHT", -8, 8)
+	buildCardInterior(c, c.body, 0, false)
+	c.partDiv = c.body:CreateTexture(nil, "ARTWORK")
+	c.partDiv:SetHeight(1)
+	c.partDiv:SetColorTexture(0.24, 0.28, 0.36, 0.8)
+	c.partDiv:Hide()
+	c.parts = {}
+	c:Hide()
+	dockCards[tooltip] = c
+	return c
+end
+
+local function hideDock(tooltip)
+	local c = dockCards[tooltip]
+	if c then c:Hide() end
+end
+Tooltip.HideDock = hideDock
+
+local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 	c.bandTag:SetText(format("Lvl %d-%d", ctx.lo, ctx.band.upTo))
 
 	local m = c.main
@@ -374,12 +408,13 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 	m.vs:SetText(Tooltip.VsText(cmp, ctx))
 
 	-- Bottom sub-line: requires level / blocked reason / note / reference stat
+	local reqLvl = cmp.reqLevel or ((inst.rl or 0) > (ctx.level or 0) and inst.rl or nil)
 	if cmp.blocked then
 		m.sub:SetTextColor(1, 0.45, 0.45)
 		m.sub:SetText(shortName(cmp.blocked, 36))
-	elseif (inst.rl or 0) > ctx.level then
+	elseif reqLvl then
 		m.sub:SetTextColor(1, 0.82, 0)
-		m.sub:SetText(format("Requires level %d", inst.rl))
+		m.sub:SetText(format("Requires level %d", reqLvl))
 	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
 		m.sub:SetTextColor(0.70, 0.72, 0.78)
 		m.sub:SetText(shortName(cmp.note, 34))
@@ -389,7 +424,7 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 	end
 	m.hint:SetText(shift and "Shift: breakdown below" or "Shift: how?")
 
-	local totalH = 23 + 56
+	local totalH = (topOff + 17) + 56
 	if ohit and o then
 		local ocmp = ohit[2]
 		local ob = c.off
@@ -423,7 +458,13 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 	else
 		c.off:Hide()
 	end
+	return totalH
+end
 
+local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
+	local c = getCard(tooltip)
+	c:SetWidth(CARD_W)
+	local totalH = populateCard(c, cmp, inst, ctx, ohit, o, shift, 6)
 	c:SetHeight(totalH + 2)
 	c:ClearAllPoints()
 	if secret(c:GetWidth()) or secret(c:GetHeight()) then
@@ -456,12 +497,113 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 	return true
 end
 
-local cardBlocked = false
+local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift)
+	if not (type(CreateFrame) == "function" and tooltip and tooltip.GetObjectType and tooltip:GetObjectType() == "GameTooltip") then return false end
+	local c = getDockCard(tooltip)
+	local totalH = populateCard(c, cmp, inst, ctx, ohit, o, shift, 0)
+	local rows = {}
+	if shift then
+		local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
+		if inst.inv == 17 then role = "mh" end
+		local filled = inst.filled or {}
+		for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
+			local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
+			rows[#rows + 1] = { format("%s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (table)" or ""),
+				format("%.2f", p[5]), { 0.72, 0.76, 0.83 } }
+		end
+		if not cmp.equipped and not cmp.blocked then
+			rows[#rows + 1] = { cmp.vsOwned and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }
+			local dc = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
+			rows[#rows + 1] = { "Gain", format("%+.2f", cmp.gain), dc }
+		end
+	end
+	if #rows > 0 then
+		c.partDiv:ClearAllPoints()
+		c.partDiv:SetPoint("TOPLEFT", 0, -(totalH + 5))
+		c.partDiv:SetPoint("TOPRIGHT", 0, -(totalH + 5))
+		c.partDiv:Show()
+		local y = totalH + 10
+		for i, r in ipairs(rows) do
+			local pr = c.parts[i]
+			if not pr then
+				pr = {
+					l = makeText(c.body, "GameFontHighlightSmall", 10, 0.72, 0.76, 0.83),
+					r = makeText(c.body, "GameFontHighlightSmall", 10, 0.86, 0.89, 0.94),
+				}
+				if pr.l.SetJustifyH then pr.l:SetJustifyH("LEFT") end
+				if pr.l.SetWordWrap then pr.l:SetWordWrap(false) end
+				if pr.r.SetJustifyH then pr.r:SetJustifyH("RIGHT") end
+				c.parts[i] = pr
+			end
+			pr.l:ClearAllPoints(); pr.r:ClearAllPoints()
+			pr.r:SetPoint("TOPRIGHT", -2, -y)
+			pr.l:SetPoint("TOPLEFT", 2, -y)
+			pr.l:SetPoint("RIGHT", pr.r, "LEFT", -8, 0)
+			pr.l:SetTextColor(0.72, 0.76, 0.83)
+			pr.r:SetTextColor(r[3][1], r[3][2], r[3][3])
+			pr.l:SetText(r[1])
+			pr.r:SetText(r[2])
+			pr.l:Show(); pr.r:Show()
+			y = y + 14
+		end
+		for i = #rows + 1, #c.parts do c.parts[i].l:Hide(); c.parts[i].r:Hide() end
+		totalH = y
+	else
+		c.partDiv:Hide()
+		for i = 1, #c.parts do c.parts[i].l:Hide(); c.parts[i].r:Hide() end
+	end
+	local frameH = totalH + 16
+	c:SetHeight(frameH)
+	c:ClearAllPoints()
+	local above = false
+	if type(GetCursorPosition) == "function" and UIParent and UIParent.GetEffectiveScale then
+		local _, cy = GetCursorPosition()
+		local sc = UIParent:GetEffectiveScale() or 1
+		if type(cy) == "number" and not secret(cy) and sc > 0 and (cy / sc) < (frameH + 60) then above = true end
+	end
+	if above then
+		c:SetPoint("BOTTOMLEFT", tooltip, "TOPLEFT", 0, 2)
+		c:SetPoint("BOTTOMRIGHT", tooltip, "TOPRIGHT", 0, 2)
+	else
+		c:SetPoint("TOPLEFT", tooltip, "BOTTOMLEFT", 0, -2)
+		c:SetPoint("TOPRIGHT", tooltip, "BOTTOMRIGHT", 0, -2)
+	end
+	c:Show()
+	return true
+end
+
+-- Show the docked visual score card for Main Window / AH Panel row tooltips (never calls
+-- GameTooltip_InsertFrame, so it is 100% immune to WoW 12.0 secret-value taint errors).
+function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift)
+	if not (r and r.c and r.c.inst and ctx) then return false end
+	local inst = r.c.inst
+	local use = band or ctx
+	local slotId = r.slot and r.slot.slot
+	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
+	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(use.worn or ctx.worn)
+	local cmp = {
+		score = r.c.score or 0,
+		gain = r.gain or 0,
+		base = r.base or 0,
+		slot = slotId,
+		note = r.note,
+		vsOwned = vsOwned and true or false,
+		reqLevel = (inst.rl or 0) > (ctx.level or 0) and inst.rl or nil,
+	}
+	local o = not ctx.other and ns.Context.Other and ns.Context.Other()
+	local ohit
+	if o and inst and ns.Equip and ns.Equip.Compare then
+		local oc = ns.Equip.Compare(inst, o.w, o.cls, o.worn, o.canDw, o.rules)
+		if oc then ohit = { inst, oc } end
+	end
+	return showDockCard(tooltip, cmp, inst, use, ohit, o, shift)
+end
 
 -- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown
 -- for any starred item whether or not it is scored and whatever the switch says (one line).
 local function scoreLines(tooltip, link)
 	if cards[tooltip] then cards[tooltip]:Hide() end
+	hideDock(tooltip)
 	if ns.Options and ns.Options.Get("tooltip") == false then return end
 	local ctx = ns.Context.Get()
 	if not ctx then return end
@@ -471,12 +613,15 @@ local function scoreLines(tooltip, link)
 	local o = ns.Context.Other and ns.Context.Other()
 	local ohit = o and lookup(link, o)
 	local shift = IsShiftKeyDown()
-	if not cardBlocked and type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip.GetWidth then
+	if type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip.GetWidth then
 		if renderCard(tooltip, cmp, inst, ctx, ohit, o, shift) then
 			drawn[tooltip] = link
 			return
 		end
-		cardBlocked = true
+	end
+	if showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift) then
+		drawn[tooltip] = link
+		return
 	end
 	local labelled = ns.Coexist and ns.Coexist.Label() or false
 	local lines = Tooltip.Lines(cmp, inst, ctx, shift, labelled)
@@ -577,6 +722,13 @@ for _, tooltip in ipairs({ GameTooltip or false, ItemRefTooltip or false }) do
 		tooltip:HookScript("OnHide", function(self)
 			drawn[self] = nil
 			if cards[self] then cards[self]:Hide() end
+			hideDock(self)
 		end)
+		if tooltip.HasScript and tooltip:HasScript("OnTooltipCleared") then
+			tooltip:HookScript("OnTooltipCleared", function(self) hideDock(self) end)
+		end
+	end
+	if tooltip and type(hooksecurefunc) == "function" and tooltip.SetOwner then
+		hooksecurefunc(tooltip, "SetOwner", function(self) hideDock(self) end)
 	end
 end

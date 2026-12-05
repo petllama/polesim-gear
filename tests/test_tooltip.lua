@@ -349,4 +349,49 @@ return {
 		_G.CreateFrame = oldCreate
 		unclient()
 	end,
+	-- Docked companion card for Main Window / AH rows and secret-value fallback: never calls GameTooltip_InsertFrame.
+	dock_row_card = function()
+		local ns, GT = client()
+		local U = require("ui")
+		local oldCreate, oldParent = _G.CreateFrame, _G.UIParent
+		_G.UIParent = U.new("Frame", nil, "UIParent")
+		_G.CreateFrame = function(kind, name, parent, template) return U.new(kind, parent, name, template) end
+		GT.GetObjectType = function() return "GameTooltip" end
+		local ctx = { cls = "priest", spec = "shadow", mode = "questing", ref = "spShadow", lo = 20, band = { upTo = 29 }, level = 28,
+			w = { sta = 0.87, armor = 0.03 }, worn = { [1] = { inst = { id = 99, name = "Worn Hood" }, score = 0.84 } } }
+		ns.Context.Other = function()
+			return { cls = "priest", spec = "shadow", mode = "dungeon_heal", group = "off", other = true, ref = "heal",
+				lo = 20, band = { upTo = 29 }, level = 24, w = { sta = 0.5, armor = 0.02 }, worn = {} }
+		end
+		local r = {
+			c = { score = 7.98, inst = { id = 4385, inv = 1, c = 4, sc = 1, cm = 0, name = "Azure Silk Hood", rl = 24, stats = { sta = 8 }, armor = 34, dps = 0 } },
+			gain = 7.14, base = 0.84, slot = { key = "head", slot = 1 },
+		}
+		T.eq(ns.Tooltip.ShowRowCard(GT, r, ctx, ctx, false), true, "docked card shown without GameTooltip_InsertFrame")
+		local d = _G.UIParent.children[#_G.UIParent.children]
+		T.eq(d:IsShown(), true)
+		T.eq(d.main.spec.text, "Shadow")
+		T.eq(d.main.score.text, "8.0")
+		T.ok(d.main.delta.text:find("+7.1", 1, true), d.main.delta.text)
+		T.eq(d.main.vs.text, "vs Worn Hood")
+		T.eq(d.off:IsShown(), true, "off-spec compact row shown")
+		T.eq(d.partDiv:IsShown(), false, "breakdown hidden until Shift")
+		-- Shift expands stat breakdown inside the docked card
+		T.eq(ns.Tooltip.ShowRowCard(GT, r, ctx, ctx, true), true)
+		T.eq(d.partDiv:IsShown(), true, "breakdown shown with Shift")
+		T.ok(#d.parts >= 3, "stat parts + minus worn + gain")
+		-- OnHide hides the docked card cleanly
+		GT.hooks.OnHide(GT)
+		T.eq(d:IsShown(), false)
+		-- Fallback when GameTooltip_InsertFrame throws (WoW 12.0 secret value) uses the docked card
+		GT.GetWidth = function() return 300 end
+		_G.GameTooltip_InsertFrame = function() error("secret number value") end
+		ns.Context.Get = function() return ctx end
+		GT.lines = {}
+		ns.Tooltip.Add(GT, "cloth")
+		T.eq(d:IsShown(), true, "fallback renders docked visual card cleanly")
+		_G.GameTooltip_InsertFrame = nil
+		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
+		unclient()
+	end,
 }
