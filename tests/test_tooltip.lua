@@ -308,15 +308,17 @@ return {
 		ns.Options.Set("tooltip", true)
 		unclient()
 	end,
-	-- Visual tooltip card (GameTooltip_InsertFrame): primary card + vs worn item + compact off-spec row + Shift breakdown.
-	visual_card_insert = function()
+	-- Visual tooltip card (universal UIParent-docked card: never calls GameTooltip_InsertFrame, so it
+	-- stays visible with DaylightUI Rich tooltips and avoids WoW 12.0 secret-number taint errors).
+	visual_card_docked = function()
 		local ns, GT = client()
 		local U = require("ui")
-		local oldCreate = _G.CreateFrame
+		local oldCreate, oldParent = _G.CreateFrame, _G.UIParent
+		_G.UIParent = U.new("Frame", nil, "UIParent")
 		_G.CreateFrame = function(kind, name, parent, template) return U.new(kind, parent, name, template) end
-		GT.GetWidth = function() return 300 end
-		local inserted = {}
-		_G.GameTooltip_InsertFrame = function(tip, frame) inserted[#inserted + 1] = { tip = tip, frame = frame } end
+		GT.GetObjectType = function() return "GameTooltip" end
+		local insertCalled = false
+		_G.GameTooltip_InsertFrame = function() insertCalled = true end
 		ns.Context.Get = function()
 			return { cls = "priest", spec = "shadow", mode = "questing", ref = "spShadow", lo = 30, band = { upTo = 39 }, level = 34,
 				w = { int = 0.5, spShadow = 1 }, worn = { [1] = { inst = { id = 99, name = "Catacomb Hood" }, score = 2.0 } } }
@@ -327,8 +329,9 @@ return {
 		end
 		GT.lines = {}
 		ns.Tooltip.Add(GT, "cloth")
-		T.eq(#inserted, 1, "inserted visual card frame")
-		local c = inserted[1].frame
+		T.eq(insertCalled, false, "never calls GameTooltip_InsertFrame (DaylightUI / 12.0 safe)")
+		local c = _G.UIParent.children[#_G.UIParent.children]
+		T.eq(c:IsShown(), true, "docked visual card shown")
 		T.eq(c.main.spec.text, "Shadow")
 		T.eq(c.main.score.text, "5.0")
 		T.ok(c.main.delta.text:find("+3.0", 1, true), c.main.delta.text)
@@ -336,17 +339,18 @@ return {
 		T.eq(c.off:IsShown(), true, "off-spec compact card shown")
 		T.eq(c.off.score.text, "24.0")
 		T.ok(c.off.delta.text:find("+24.0", 1, true), c.off.delta.text)
-		-- Shift adds breakdown lines below the card
+		T.eq(c.partDiv:IsShown(), false, "breakdown hidden until Shift")
+		-- Shift expands stat breakdown inside the docked card
 		_G.IsShiftKeyDown = function() return true end
-		GT.lines = {}
 		ns.Tooltip.Add(GT, "cloth")
-		T.ok(#GT.lines >= 2, "shift breakdown added below card")
+		T.eq(c.partDiv:IsShown(), true, "shift breakdown shown inside card")
+		T.ok(#c.parts >= 2, "shift breakdown rows populated")
 		_G.IsShiftKeyDown = function() return false end
 		-- OnHide hides the card cleanly
 		GT.hooks.OnHide(GT)
 		T.eq(c:IsShown(), false)
 		_G.GameTooltip_InsertFrame = nil
-		_G.CreateFrame = oldCreate
+		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
 		unclient()
 	end,
 	-- Docked companion card for Main Window / AH rows and secret-value fallback: never calls GameTooltip_InsertFrame.
