@@ -38,10 +38,40 @@ function Bands.ModeLabel(mode)
 	return "Open World Questing"
 end
 
--- Plain-English { summary, warning } for (cls, spec, mode) | nil
-function Bands.Profile(cls, spec, mode)
-	local data = Bands.SpecData(cls, spec, mode)
-	return data and data.profile or nil
+-- Level-40+ profile summary overrides for specs whose playstyle shifts sharply at 40 (e.g. Shadowform).
+local SUMMARY_40 = {
+	["priest/shadow/questing"] = "Solo open-world questing (40+ Shadowform): shifts from wanding to Mind Flay & Shadow casting — prioritizes Shadow SP, MP5, Spirit, and Intellect (Wand DPS drops off).",
+}
+
+-- Plain-English { summary, warning } for (cls, spec, mode[, level]) | nil
+function Bands.Profile(cls, spec, mode, level)
+	local data, eff = Bands.SpecData(cls, spec, mode)
+	local prof = data and data.profile
+	if not prof then return nil end
+	if type(level) == "number" and level >= 40 then
+		local ov = SUMMARY_40[(cls or "") .. "/" .. (spec or "") .. "/" .. (eff or "questing")]
+		if ov then return { summary = ov, warning = prof.warning } end
+	end
+	return prof
+end
+
+-- Concise heads-up at levels 35-39 for classes/specs with a major level-40 gear milestone.
+function Bands.TransitionNote(cls, spec, mode, level)
+	if type(level) ~= "number" or level < 35 or level > 39 then return nil end
+	local eff = mode or "questing"
+	if cls == "priest" and spec == "shadow" and eff ~= "dungeon_heal" then
+		return "Approaching 40 (Shadowform): Intellect rises and Wand DPS/Stamina drop — keep strong Int/SP/Spirit pieces."
+	end
+	if cls == "druid" and spec == "balance" and eff ~= "dungeon_heal" then
+		return "Approaching 40 (Moonkin Form): spell casting ramps up — keep strong Int/Spell Power pieces."
+	end
+	if cls == "warrior" or cls == "paladin" then
+		return "Approaching 40: Plate unlocks at 40 — raise Look Ahead to preview upcoming Plate upgrades."
+	end
+	if cls == "hunter" or cls == "shaman" then
+		return "Approaching 40: Mail unlocks at 40 — raise Look Ahead to preview upcoming Mail upgrades."
+	end
+	return nil
 end
 
 function Bands.For(cls, spec, level, mode)

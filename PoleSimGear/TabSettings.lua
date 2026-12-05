@@ -316,8 +316,14 @@ function Tab.ModeTip(group)
 		return "Pick an Off-spec first, then choose its weight type (e.g., Dungeon Healing)."
 	end
 	local m = Tab.CurrentMode(g)
-	local prof = cls and sk and ns.Bands and ns.Bands.Profile(cls, sk, m)
-	if prof and prof.summary then return prof.summary .. (prof.warning and (" " .. prof.warning) or "") end
+	local lvl = ns.Context.Level and ns.Context.Level() or nil
+	local prof = cls and sk and ns.Bands and ns.Bands.Profile(cls, sk, m, lvl)
+	if prof and prof.summary then
+		local txt = prof.summary .. (prof.warning and (" " .. prof.warning) or "")
+		local tr = cls and sk and ns.Bands and ns.Bands.TransitionNote and ns.Bands.TransitionNote(cls, sk, m, lvl)
+		if tr then txt = txt .. " " .. tr end
+		return txt
+	end
 	return "Pick which weights to use: Open World Questing, Dungeon Healing, or Dungeon DPS."
 end
 function Tab.SetMode(v, group)

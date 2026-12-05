@@ -90,4 +90,20 @@ return {
 		T.ok(pnote:find("dungeon", 1, true), "a priest shows its weight-type warning: " .. pnote)
 		fx.done()
 	end,
+	-- Level-aware 40+ Shadowform summary + 35-39 transition heads-up (with zero overflow at 780x500).
+	level_40_summary_and_transition_note = function()
+		local fx = F.load({ cls = "priest", spec = "shadow", level = 37 })
+		local f = fx.open()
+		local p = fx.tab("weights")
+		T.ok(p.note.text:find("Approaching 40 (Shadowform)", 1, true), "35-39 transition note shown: " .. p.note.text)
+		f:SetSize(780, 500)
+		if f.scripts.OnSizeChanged then f.scripts.OnSizeChanged(f, 780, 500) end
+		T.eq(#fx.U.overflows(p), 0, "no overflow at 780x500: " .. table.concat(fx.U.overflows(p), ", "))
+		T.ok(fx.ns.Bands.Profile("priest", "shadow", "questing", 37).summary:find("below 40", 1, true))
+		T.ok(fx.ns.Bands.Profile("priest", "shadow", "questing", 42).summary:find("40+ Shadowform", 1, true))
+		T.eq(fx.ns.Bands.TransitionNote("priest", "shadow", "questing", 40), nil, "gone at 40")
+		T.ok(fx.ns.Bands.TransitionNote("warrior", "arms", "questing", 38):find("Plate", 1, true))
+		T.ok(fx.ns.Bands.TransitionNote("hunter", "beastmastery", "questing", 36):find("Mail", 1, true))
+		fx.done()
+	end,
 }

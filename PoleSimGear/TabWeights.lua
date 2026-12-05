@@ -161,6 +161,10 @@ function Tab.NoteText(sd, ctx)
 	if not (sd.uncertain or sd.note) and prof and prof.warning then
 		out[#out + 1] = prof.warning
 	end
+	if ctx and ns.Bands and ns.Bands.TransitionNote then
+		local tr = ns.Bands.TransitionNote(ctx.cls, ctx.spec, ctx.mode, ctx.level)
+		if tr then out[#out + 1] = tr end
+	end
 	if sd.uncertain then out[#out + 1] = "Tank weights are less certain (Stamina, armor, avoidance)." end
 	if sd.note then out[#out + 1] = sd.note end
 	return table.concat(out, "\n\n")
@@ -216,7 +220,7 @@ function Tab.Refresh(p)
 	if p.mode then
 		p.mode:Update()
 		S.SetEnabled(p.mode, #modes > 1)
-		local prof = ns.Bands and ns.Bands.Profile(ctx.cls, ctx.spec, curMode)
+		local prof = ns.Bands and ns.Bands.Profile(ctx.cls, ctx.spec, curMode, ctx.level)
 		p.mode.tip = prof and (prof.summary .. (prof.warning and ("\n" .. prof.warning) or "")) or nil
 	end
 	Tab.PlaceNote(p, p.lastH)

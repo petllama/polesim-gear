@@ -304,7 +304,7 @@ function Context.Get()
 	current = {
 		cls = cls, spec = key, specSource = source, group = group, mode = mode,
 		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(mode) or "Open World Questing",
-		profile = sd.profile,
+		profile = ns.Bands.Profile(cls, key, mode, level),
 		level = level, band = band, lo = lo, ref = sd.ref, w = band.w,
 		faction = ({ Alliance = "A", Horde = "H" })[factionName or ""],
 		classBit = ns.DATA.proficiency[cls].bit, raceBit = Context.RaceBit(raceID, raceFile, factionName),
@@ -350,7 +350,7 @@ function Context.Other()
 	other = {
 		cls = ctx.cls, spec = key, specSource = source, group = group, other = true, mode = mode,
 		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(mode) or "Open World Questing",
-		profile = sd.profile,
+		profile = ns.Bands.Profile(ctx.cls, key, mode, ctx.level),
 		level = ctx.level, band = band, lo = lo,
 		ref = sd.ref, w = band.w, faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit,
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
@@ -396,7 +396,7 @@ function Context.ForSpec(key, mode)
 	local c = {
 		cls = cls, spec = sk, specSource = "chosen", other = true, mode = actualMode,
 		modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(actualMode) or "Open World Questing",
-		profile = sd.profile,
+		profile = ns.Bands.Profile(cls, sk, actualMode, level),
 		level = level, band = band, lo = lo,
 		ref = sd.ref, w = band.w, faction = faction, classBit = classBit, raceBit = raceBit,
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
