@@ -366,12 +366,13 @@ end
 function Context.ForSpec(key, mode)
 	local active = Context.Get()
 	if not key then return active end
-	local sk, sm = ns.Spec.ParseKey and ns.Spec.ParseKey(key) or key, nil
-	local wantMode = mode or sm
-	if active and sk == active.spec and (not wantMode or wantMode == (active.mode or "questing")) then return active end
+	local sk, sm = key, nil
+	if ns.Spec and ns.Spec.ParseKey then sk, sm = ns.Spec.ParseKey(key) end
+	-- Plain "spec" (from Spec.MakeKey(spec, "questing")) explicitly means "questing", not active's mode.
+	local effMode = mode or sm or "questing"
+	if active and sk == active.spec and effMode == (active.mode or "questing") then return active end
 	local o = Context.Other()
-	if o and sk == o.spec and (not wantMode or wantMode == (o.mode or "questing")) then return o end
-	local effMode = wantMode or "questing"
+	if o and sk == o.spec and effMode == (o.mode or "questing") then return o end
 	local cacheKey = sk .. ":" .. effMode
 	if forSpec[cacheKey] ~= nil then return forSpec[cacheKey] or nil end
 	local cls = Context.ClassKey()

@@ -335,4 +335,58 @@ return {
 		T.ok(by[789] and not by[287015], "finished scan scored for Protection")
 		fx.cleanup()
 	end,
+
+	-- Real Context: when active spec is in a non-questing mode (e.g. Shadow Dungeon Heal), selecting
+	-- plain "Shadow" (Open World Questing) or "Shadow (Dungeon DPS)" in the AH dropdown switches cleanly.
+	switch_between_active_dungeon_mode_and_questing = function()
+		local ns = T.addon(F.files())
+		local W = require("wow")
+		local U = require("ui")
+		U.install()
+		W.level = 25
+		W.class = F.CLASS.priest
+		_G.UnitRace = function() return "Undead", "Scourge", 5 end
+		_G.UnitFactionGroup = function() return "Horde" end
+		_G.GetInventoryItemLink = function() return nil end
+		_G.PoleSimGearDB, _G.PoleSimGearCharDB = {}, { spec = "shadow", mode = "dungeon_heal" }
+		ns._frame.scripts.OnEvent(ns._frame, "ADDON_LOADED", "PoleSimGear")
+		ns.Print = function() end
+		ns.Context.ReadOwned = function() return {} end
+		local api, log = A.stub({ A.result(2292, 10000) }, 50)
+		_G.C_AuctionHouse = api
+		local ahf = U.new("Frame", _G.UIParent, "AuctionHouseFrame")
+		ahf:SetSize(800, 540)
+		ahf.BrowseResultsFrame, ahf.ItemBuyFrame = false, false
+		fire(ns, "ADDON_LOADED", "Blizzard_AuctionHouseUI")
+		local P = ns.AHPanel
+		U.button(P.frame, "Scan for upgrades"):Click()
+		answerAll(ns, log)
+		while #W.timers > 0 do W.flush() end
+		T.eq(ns.AH.Context().mode, "dungeon_heal")
+		-- Select plain "Shadow" (Open World Questing)
+		local items = U.menu(P.frame.spec)
+		local pickQ, pickDps, pickAct
+		for _, it in ipairs(items) do
+			if it.text == "Shadow" then pickQ = it end
+			if it.text == "Shadow (Dungeon DPS)" then pickDps = it end
+			if it.text == "Shadow (Dungeon Heal) (active)" then pickAct = it end
+		end
+		T.ok(pickQ and pickDps and pickAct, "all Shadow modes listed")
+		pickQ.select()
+		while #W.timers > 0 do W.flush() end
+		T.eq(ns.AH.Context().spec, "shadow")
+		T.eq(ns.AH.Context().mode, "questing", "switched from active Dungeon Heal to Questing")
+		T.eq(P.frame.spec.label.text, "Shadow")
+		-- Select "Shadow (Dungeon DPS)"
+		pickDps.select()
+		while #W.timers > 0 do W.flush() end
+		T.eq(ns.AH.Context().mode, "dungeon_dps", "switched to Dungeon DPS")
+		T.eq(P.frame.spec.label.text, "Shadow (Dungeon DPS)")
+		-- Back to active "Shadow (Dungeon Heal)"
+		pickAct.select()
+		while #W.timers > 0 do W.flush() end
+		T.eq(ns.AH.Context().mode, "dungeon_heal", "back to active Dungeon Heal")
+		T.eq(ns.AH.SpecOverride(), nil)
+		_G.C_AuctionHouse, _G.AuctionHouseFrame = nil, nil
+	end,
 }
