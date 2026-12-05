@@ -73,6 +73,7 @@ local function place(row)
 	S.Place(row.pct, "LEFT", COL.pct, 0, COL.pctW)
 	S.Place(row.srcIcon, "LEFT", COL.srcIcon, 0)
 	S.Place(row.kind, "LEFT", COL.kind, 0, COL.kindW)
+	if row.kindFull then S.SetFitText(row.kind, row.kindFull, COL.kindW) end
 	S.Place(row.action, "LEFT", COL.action, 0)
 end
 
@@ -109,7 +110,7 @@ local function make(row)
 	row.pct:SetJustifyH("RIGHT")
 	row.srcIcon = row:CreateTexture(nil, "ARTWORK")
 	row.srcIcon:SetSize(16, 16)
-	row.kind = S.Text(row, 12, C.white)
+	row.kind = S.Text(row, 11, C.white)
 	row.action = S.Button(row, "", COL.actionW, 18, function() ns.Window.PlanAction(row.d) end, S.ACTION)
 	row:SetScript("OnEnter", function(self)
 		S.Hover(self, true)
@@ -144,6 +145,7 @@ function Tab.Init(row, d)
 	if header then
 		row.item:Set(nil, "")
 		row.item.name:SetText(S.Colour(d.showAll and C.blue or C.label) .. header .. "|r")
+		row.kindFull = nil
 		row.level:SetText(""); row.delta:SetText(""); row.pct:SetText(""); row.kind:SetText("")
 		return
 	end
@@ -160,7 +162,8 @@ function Tab.Init(row, d)
 	row.delta:SetText(S.Signed(d.gain))
 	row.pct:SetText(S.Pct(d.gain, d.base)) -- over everything it replaces (main + off hand for a staff)
 	row.srcIcon:SetTexture(s and S.KIND_ICON[s.kind])
-	row.kind:SetText(s and S.KIND_SHORT[s.kind] or "")
+	row.kindFull = S.SourceLabel(s)
+	S.SetFitText(row.kind, row.kindFull, COL.kindW)
 	row.star:Set(ns.Wishlist.Has(d.c.inst))
 	ns.Window.PlanLabel(row.action, d, true)
 end

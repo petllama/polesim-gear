@@ -129,9 +129,9 @@ local function showTab(key)
 		if def and def.layout then def.layout(panels[key], frame.content:GetWidth(), frame.content:GetHeight()) end
 	end
 	for k, p in pairs(panels) do p:SetShown(k == key) end
-	-- Context-aware left filters: shown only on tabs that use Sources/Show (hidden on Weights & Settings)
+	-- Context-aware left filters: shown only on Gear Plan and Slot Upgrades (hidden on Sources, Weights & Settings)
 	if frame.filterGroup then
-		frame.filterGroup:SetShown(key ~= "weights" and key ~= "settings")
+		frame.filterGroup:SetShown(key == "plan" or key == "slot")
 	end
 	Win.Layout(frame:GetWidth(), frame:GetHeight())
 	return true
@@ -468,8 +468,8 @@ function Win.Layout(W, H)
 	end
 	if f.eq then
 		local y = -(H - 86)
-		local onWeights = ns.Options and ns.Options.View and ns.Options.View().tab == "weights"
-		local showWc = not onWeights and (W >= 820)
+		local tab = ns.Options and ns.Options.View and ns.Options.View().tab
+		local showWc = tab ~= "weights" and tab ~= "settings" and (W >= 820)
 		if f.wc then f.wc:SetShown(showWc) end
 		local eqW = showWc and (W - A.x - 10 - 8 - Win.WEIGHTS_W) or (W - A.x - 10)
 		S.Place(f.eq, "TOPLEFT", A.x, y)

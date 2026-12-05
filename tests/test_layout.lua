@@ -211,4 +211,30 @@ return {
 		end
 		fx.done()
 	end,
+	context_visibility_and_source_labels = function()
+		local fx = F.load()
+		local ns = fx.ns
+		local S = ns.Style
+		local f = fx.open()
+		T.eq(S.SourceLabel({ kind = "dungeon", where = "Blackfathom Deeps" }), "Blackfathom Deeps")
+		T.eq(S.SourceLabel({ kind = "dungeon" }), "Dungeon")
+		T.eq(S.SourceLabel({ kind = "crafted", profession = "Tailoring" }), "Tailoring")
+		T.eq(S.SourceLabel({ kind = "crafted" }), "Craft")
+		T.eq(S.SourceLabel({ kind = "quest", where = "Westfall" }), "Quest")
+		fx.tab("plan")
+		T.eq(f.filterGroup:IsShown(), true, "filters shown on Gear Plan")
+		T.eq(f.wc:IsShown(), true, "weights card shown on Gear Plan")
+		fx.tab("slot")
+		T.eq(f.filterGroup:IsShown(), true, "filters shown on Slot Upgrades")
+		T.eq(f.wc:IsShown(), true, "weights card shown on Slot Upgrades")
+		fx.tab("sources")
+		T.eq(f.filterGroup:IsShown(), false, "left filters hidden on Sources")
+		fx.tab("weights")
+		T.eq(f.filterGroup:IsShown(), false, "left filters hidden on Weights")
+		T.eq(f.wc:IsShown(), false, "weights card hidden on Weights")
+		fx.tab("settings")
+		T.eq(f.filterGroup:IsShown(), false, "left filters hidden on Settings")
+		T.eq(f.wc:IsShown(), false, "weights card hidden on Settings")
+		fx.done()
+	end,
 }

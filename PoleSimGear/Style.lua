@@ -45,8 +45,9 @@ Style.NAME_MIN = 120
 -- names share the rest. Narrower than two names: the current item shows its icon and score only
 -- (its name is in the slot's tooltip).
 function Style.PlanCols(w)
+	local kindW = w >= 740 and math.min(140, math.max(116, math.floor((w - 796) * 0.25) + 116)) or 64
 	local c = { star = 4, prio = 22, prioW = 22, slot = 50, slotW = 70, curIcon = 124, curScoreW = 36,
-		deltaW = 48, pctW = 54, kindW = 60, actionW = 52 }
+		deltaW = 48, pctW = 54, kindW = kindW, actionW = 52 }
 	c.action = w - 4 - c.actionW
 	c.kind = c.action - 4 - c.kindW
 	c.srcIcon = c.kind - 18
@@ -66,7 +67,8 @@ function Style.PlanCols(w)
 end
 -- Slot Upgrades columns for a row w px wide.
 function Style.SlotCols(w)
-	local c = { star = 4, item = 24, levelW = 40, deltaW = 48, pctW = 54, kindW = 60, actionW = 72 }
+	local kindW = math.min(160, math.max(118, math.floor((w - 596) * 0.20) + 118))
+	local c = { star = 4, item = 24, levelW = 40, deltaW = 48, pctW = 54, kindW = kindW, actionW = 72 }
 	c.action = w - 4 - c.actionW
 	c.kind = c.action - 4 - c.kindW
 	c.srcIcon = c.kind - 18
@@ -88,8 +90,32 @@ Style.KIND_ICON = {
 	world = "Interface\\Icons\\INV_Misc_Bag_10",
 }
 Style.KIND_LABEL = { quest = "Quest", dungeon = "Dungeon", crafted = "Crafting", vendor = "Vendor", world = "BoE / World" }
--- the Source columns (Gear Plan, Slot Upgrades): a word that fits 60 px at 12 px
+-- the Source columns (Gear Plan, Slot Upgrades): fallback short words when a dungeon name or profession is absent
 Style.KIND_SHORT = { quest = "Quest", dungeon = "Dungeon", crafted = "Craft", vendor = "Vendor", world = "World" }
+-- Display label for a source in Gear Plan / Slot Upgrades: dungeon name for dungeons, profession for crafts, else KIND_SHORT.
+function Style.SourceLabel(s)
+	if not s then return "" end
+	if s.kind == "dungeon" and type(s.where) == "string" and s.where ~= "" then return s.where end
+	if s.kind == "crafted" and type(s.profession) == "string" and s.profession ~= "" then return s.profession end
+	return Style.KIND_SHORT[s.kind] or ""
+end
+-- Fit text inside maxW px on a FontString, truncating cleanly with "..." when wider than maxW.
+function Style.SetFitText(fs, text, maxW)
+	text = text or ""
+	fs:SetText(text)
+	if not (maxW and maxW > 12 and fs.GetStringWidth) then return text end
+	local sw = fs:GetStringWidth()
+	if type(sw) ~= "number" or (issecretvalue and issecretvalue(sw)) or sw <= maxW then return text end
+	local cut = #text
+	while cut > 3 do
+		cut = cut - 1
+		local t = text:sub(1, cut):gsub("%s+$", "") .. "..."
+		fs:SetText(t)
+		sw = fs:GetStringWidth()
+		if type(sw) ~= "number" or (issecretvalue and issecretvalue(sw)) or sw <= maxW then return t end
+	end
+	return fs.GetText and fs:GetText() or text
+end
 Style.TAB = { C.tab, C.tabBorder, C.tabText, C.tabHover }
 Style.TAB_ON = { C.tabOn, C.tabOnBorder, C.tabOnText, C.tabOn }
 Style.SORT = { C.sort, C.sortBorder, C.sortText, C.sortHover }

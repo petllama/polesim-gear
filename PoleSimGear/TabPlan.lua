@@ -31,6 +31,7 @@ local function place(row)
 	S.Place(row.pct, "LEFT", COL.pct, 0, COL.pctW)
 	S.Place(row.srcIcon, "LEFT", COL.srcIcon, 0)
 	S.Place(row.kind, "LEFT", COL.kind, 0, COL.kindW)
+	if row.kindFull then S.SetFitText(row.kind, row.kindFull, COL.kindW) end
 	S.Place(row.choose, "LEFT", COL.action, 0)
 end
 
@@ -57,7 +58,7 @@ local function make(row)
 	row.srcIcon:SetSize(16, 16)
 	row.route = S.Dot(row, 8, C.blue) -- on the source icon's corner: an item on the Polestar route
 	row.route:SetPoint("CENTER", row.srcIcon, "TOPRIGHT", -1, -1)
-	row.kind = text(row, 12, C.white)
+	row.kind = text(row, 11, C.white)
 	row.choose = S.Button(row, "Choose", COL.actionW, 18, function()
 		local e = row.e
 		if not e then return end
@@ -81,11 +82,6 @@ function Tab.BisOver(entry)
 	return entry.near and entry.best or nil
 end
 Tab.PlanRow = planRow
-
-local function primaryKind(r)
-	local s = r.c.sources[1]
-	return s and s.kind
-end
 
 -- one entry (View.PlanEntries) -> the row's widgets
 local function fill(row, e)
@@ -128,7 +124,8 @@ local function fill(row, e)
 			sub = sub and (sub .. "  " .. tag) or tag
 		end
 		row.plan:Set(r.c.inst, sub)
-		local k = primaryKind(r)
+		local s = r.c.sources[1]
+		local k = s and s.kind
 		if k == "crafted" then -- a craft: its materials' cost when the width has room (Reagents.lua)
 			local full, short = ns.Reagents.RowTags(r.c)
 			if full then ns.Reagents.FitText(row.plan.sub, sub, ns.Reagents.Gold(full), ns.Reagents.Gold(short), "  ") end
@@ -137,7 +134,8 @@ local function fill(row, e)
 		row.pct:SetText(S.Pct(r.gain, r.base)) -- over everything it replaces (main + off hand for a staff)
 		row.srcIcon:SetTexture(k and S.KIND_ICON[k])
 		row.srcIcon:SetShown(k ~= nil)
-		row.kind:SetText(k and S.KIND_SHORT[k] or "")
+		row.kindFull = S.SourceLabel(s)
+		S.SetFitText(row.kind, row.kindFull, COL.kindW)
 		row.route:SetShown(route ~= nil)
 		row.star:Show()
 		row.star:Set(ns.Wishlist.Has(r.c.inst))
@@ -145,6 +143,7 @@ local function fill(row, e)
 		local m = e.missing or entry.missing
 		row.plan:Set(ns.View.Inst(m.id, m.bonus), S.Colour(C.orange) .. (e.why or "") .. "|r")
 		row.plan:SetDim(true)
+		row.kindFull = nil
 		row.delta:SetText(""); row.pct:SetText(""); row.srcIcon:Hide(); row.route:Hide(); row.kind:SetText("")
 		row.star:Show()
 		row.star:Set(ns.Wishlist.Has(ns.View.Inst(m.id, m.bonus)))
@@ -152,10 +151,12 @@ local function fill(row, e)
 		-- the best weapon set is a two-hander (planned or worn): nothing to plan for the off hand
 		row.plan:Set(nil, S.Colour(C.label) .. "nothing to plan|r")
 		row.plan.name:SetText(S.Colour(C.label) .. "Uses the two-hander|r")
+		row.kindFull = nil
 		row.delta:SetText(""); row.pct:SetText(""); row.srcIcon:Hide(); row.route:Hide(); row.kind:SetText("")
 		row.star:Hide()
 	else
 		row.plan:Set(nil, S.Colour(C.label) .. "nothing better now|r")
+		row.kindFull = nil
 		row.delta:SetText(""); row.pct:SetText(""); row.srcIcon:Hide(); row.route:Hide(); row.kind:SetText("")
 		row.star:Hide()
 	end
@@ -176,6 +177,7 @@ local function emptyRow(row, msg)
 	S.RowBg(row, 1)
 	row.badge:Set(nil); row.slotText:SetText(""); row.cur:Set(nil); row.curScore:SetText("")
 	row.plan:Set(nil, ""); row.plan.name:SetText(S.Colour(C.label) .. msg .. "|r")
+	row.kindFull = nil
 	row.delta:SetText(""); row.pct:SetText(""); row.srcIcon:Hide(); row.route:Hide(); row.kind:SetText("")
 	row.star:Hide(); row.choose:Hide()
 end

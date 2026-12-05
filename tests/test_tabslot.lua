@@ -106,7 +106,7 @@ return {
 		T.eq(rows[1].level.text, "lvl 17")
 		d1.at, d1.c.rl = at1, rl1
 		ns.TabSlot.Init(rows[1], d1)
-		T.eq(rows[1].kind.text, ns.Style.KIND_SHORT[rows[1].d.c.sources[1].kind])
+		T.eq(rows[1].kind.text, ns.Style.SourceLabel(rows[1].d.c.sources[1]))
 		T.ok(rows[1].pct.text:find("%%"), "Gain % shown: " .. tostring(rows[1].pct.text))
 		T.eq(rows[1].pct.text, ns.Style.Pct(rows[1].d.gain, rows[1].d.base))
 		rows[2].action:Click()
