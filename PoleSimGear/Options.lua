@@ -7,9 +7,12 @@ ns.Options = Options
 
 Options.DEFAULTS = { tooltip = true, arrows = true, rewardMark = true, ahead = 0, preferQuest = true, ahPanel = true,
 	askEquip = true, askMinPct = 0, record = false, recAsked = false, recPrompt = true, shareVersion = true,
-	recEvery = 2, ownedBase = true }
+	recEvery = 2, ownedBase = true, defaultMode = "questing", onboarded = false }
 -- keys with a fixed set of values (anything else is refused)
-Options.CHOICES = { recEvery = { [2] = true, [4] = true, [6] = true } }
+Options.CHOICES = {
+	recEvery = { [2] = true, [4] = true, [6] = true },
+	defaultMode = { questing = true, dungeon_heal = true, dungeon_dps = true },
+}
 Options.KINDS = { "quest", "dungeon", "crafted", "vendor", "world" } -- Browser.KINDS (Browser loads later)
 Options.FILTER_DEFAULTS = { quest = true, dungeon = true, crafted = true, vendor = true, world = false }
 Options.SHOWS = { all = true, upgrades = true, wishlist = true }

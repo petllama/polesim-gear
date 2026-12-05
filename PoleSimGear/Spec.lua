@@ -134,6 +134,9 @@ local MODE_ALIAS = {
 function Spec.Mode(group)
 	local char = ns.char
 	local m = char and (group == "off" and char.offMode or (group == 2 and char.mode2 or char.mode)) or nil
+	if m == nil and group ~= "off" and ns.Options and ns.Options.Get then
+		m = ns.Options.Get("defaultMode")
+	end
 	return (m == "dungeon_heal" or m == "dungeon_dps") and m or "questing"
 end
 function Spec.SetMode(group, v)

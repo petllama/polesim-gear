@@ -99,6 +99,8 @@ end
 
 function Coexist.MaybeAsk()
 	if askedThisSession or not (ns.db and ns.Context and ns.Context.ClassKey()) then return end
+	-- Let the first-time Onboarding screen handle Polestar coexistence instead of stacking a StaticPopup.
+	if ns.Onboard and ns.Options and not ns.Options.Get("onboarded") then return end
 	if not Coexist.ShouldAsk(Coexist.PolestarGearOn(), ns.db.askedPolestarGear) then return Coexist.Notice() end
 	if InCombatLockdown() then
 		waitingForCombat = true

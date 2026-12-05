@@ -219,6 +219,12 @@ function Tab.Create(parent)
 		t:SetWidth(CW)
 		t:SetText(text)
 	end
+	local wy = uy - 22 - 16 * (#Tab.SHARE_NOTES + 1) - 10
+	p.welcomeBtn = S.Button(p, "Setup wizard", 110, 22, function()
+		if ns.Onboard then ns.Onboard.Show() end
+	end, S.ACTION)
+	p.welcomeBtn:SetPoint("TOPLEFT", X, wy)
+	p.welcomeBtn.tip = "Re-open the welcome setup screen to choose default weight style and quick options (/psg welcome)"
 	return p
 end
 
@@ -380,3 +386,381 @@ function Tab.Refresh(p)
 end
 
 ns.Window.RegisterTab("settings", { create = Tab.Create, refresh = Tab.Refresh })
+
+-- First-time Onboarding modal (Obsidian & Gold) --------------------------------------------------------
+-- Shows once per account at a calm moment after login (and anytime via /psg welcome or Settings > Setup
+-- wizard). Explains Weight Styles, lets players pick their account default (+ current character style),
+-- optionally track an off-spec, and consolidates Polestar coexistence + leveling recorder opt-in into
+-- one clean screen instead of stacked first-login popups.
+local Onboard = {}
+ns.Onboard = Onboard
+
+Onboard.DELAY = 3 -- seconds after login before showing when calm
+Onboard.CARDS = {
+	{
+		key = "questing",
+		title = "Open World Questing",
+		tag = "Recommended",
+		icon = "Interface\\Icons\\INV_Sword_04",
+		desc = "Solo leveling speed, survivability, wand & weapon speed, and low downtime. Stamina & Spirit count.",
+	},
+	{
+		key = "dungeon_dps",
+		title = "Dungeon DPS",
+		tag = nil,
+		icon = "Interface\\Icons\\Spell_Fire_FlameBolt",
+		desc = "Group boss & pack damage. Focuses on Spell Power, AP, Crit, Hit, and weapon DPS with light Stamina.",
+	},
+	{
+		key = "dungeon_heal",
+		title = "Dungeon Healing",
+		tag = nil,
+		icon = "Interface\\Icons\\Spell_Holy_FlashHeal",
+		desc = "Group healing throughput & mana regen (+Healing, Intellect, Spirit, mp5). Ignores Wand DPS.",
+	},
+}
+
+local obFrame, obState
+local loginAt = nil
+
+function Onboard.Frame() return obFrame end
+function Onboard.Shown() return obFrame ~= nil and obFrame:IsShown() end
+
+local function modeChoicesFor(specKey)
+	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
+	local modes = (cls and specKey and specKey ~= "none" and ns.Bands and ns.Bands.Modes(cls, specKey)) or { "questing" }
+	local out = {}
+	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
+	return out
+end
+
+local function styleCard(card, selected)
+	local fill = selected and C.tabOn or C.card
+	local bdr = selected and C.gold or C.cardBorder
+	local tc = selected and C.title or C.white
+	card.selected = selected
+	card.bg:SetColorTexture(fill[1], fill[2], fill[3], 1)
+	S.SetBorder(card.border, bdr)
+	card.title:SetTextColor(tc[1], tc[2], tc[3])
+	card.accent:SetShown(selected)
+end
+
+local function refreshModal()
+	local f, st = obFrame, obState
+	if not (f and st) then return end
+	for _, card in ipairs(f.cards) do styleCard(card, card.key == st.mode) end
+
+	local dual = ns.Spec and ns.Spec.Groups and ns.Spec.Groups() > 1
+	local showOff = not dual
+	local showPolestar = ns.Coexist and ns.Coexist.PolestarGearOn and ns.Coexist.PolestarGearOn() or false
+
+	f.offWrap:SetShown(showOff)
+	local y = -10
+	if showOff then
+		f.offSpec:Update()
+		local mList = modeChoicesFor(st.offSpec)
+		local valid = false
+		for _, o in ipairs(mList) do if o.value == st.offMode then valid = true end end
+		if not valid then st.offMode = "questing" end
+		f.offMode:Update()
+		S.SetEnabled(f.offMode, st.offSpec ~= "none" and #mList > 1)
+		y = y - 54
+	end
+
+	S.Place(f.askEquip, "TOPLEFT", 12, y)
+	S.Place(f.aheadLabel, "TOPLEFT", 316, y - 4)
+	S.Place(f.ahead, "TOPLEFT", 390, y + 1)
+	f.askEquip:Set(st.askEquip)
+	f.ahead:Update()
+	y = y - 30
+
+	S.Place(f.record, "TOPLEFT", 12, y)
+	S.Place(f.recordSub, "TOPLEFT", 32, y - 19)
+	f.record:Set(st.record)
+	y = y - 40
+
+	f.polestar:SetShown(showPolestar)
+	if showPolestar then
+		S.Place(f.polestar, "TOPLEFT", 12, y)
+		f.polestar:Set(st.turnOffPolestar)
+		y = y - 26
+	end
+
+	local setupH = math.max(96, -y + 6)
+	f.setupCard:SetSize(570, setupH)
+	local tipsY = -218 - setupH - 10
+	S.Place(f.tipsCard, "TOPLEFT", 16, tipsY)
+	f:SetHeight(-tipsY + 64 + 52)
+end
+
+local function applyChoices(openWindow)
+	local st = obState
+	if not st then return end
+	ns.Options.Set("defaultMode", st.mode)
+	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
+	if ns.char and ns.Spec and ns.Spec.SetMode then
+		ns.Spec.SetMode(g, st.mode)
+	end
+	if ns.char and not (ns.Spec and ns.Spec.Groups and ns.Spec.Groups() > 1) then
+		ns.Spec.SetChosen("off", st.offSpec)
+		if st.offSpec and st.offSpec ~= "none" then
+			ns.Spec.SetMode("off", st.offMode)
+		end
+	end
+	ns.Options.Set("askEquip", st.askEquip)
+	ns.Options.Set("ahead", st.ahead)
+	ns.Options.View().ahead = st.ahead
+	ns.Options.Set("record", st.record)
+	ns.Options.Set("recAsked", true)
+	if ns.Coexist and ns.Coexist.PolestarGearOn and ns.Coexist.PolestarGearOn() and ns.db then
+		if st.turnOffPolestar then
+			ns.db.askedPolestarGear = "yes"
+			ns.Coexist.TurnOff()
+		else
+			ns.db.askedPolestarGear = "no"
+		end
+	end
+	ns.Options.Set("onboarded", true)
+	if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+	ns.Fire("STATE", "ONBOARD")
+	if obFrame then obFrame:Hide() end
+	if ns.Window and ns.Window.Refresh then ns.Window.Refresh() end
+	if openWindow and ns.Window and ns.Window.Toggle then
+		if not (ns.Window.frame and ns.Window.frame:IsShown()) then ns.Window.Toggle() end
+	end
+end
+
+local function buildModal()
+	local W = 602
+	local f = CreateFrame("Frame", "PoleSimGearWelcomeFrame", UIParent)
+	f:SetSize(W, 470)
+	f:SetPoint("CENTER", UIParent, "CENTER", 0, 30)
+	f:SetFrameStrata("DIALOG")
+	f:SetToplevel(true)
+	f:SetClampedToScreen(true)
+	f:EnableMouse(true)
+	f:SetMovable(true)
+	if f.RegisterForDrag then f:RegisterForDrag("LeftButton") end
+	f:SetScript("OnDragStart", function(self) self:StartMoving() end)
+	f:SetScript("OnDragStop", function(self) self:StopMovingOrSizing() end)
+	if tinsert and UISpecialFrames then tinsert(UISpecialFrames, "PoleSimGearWelcomeFrame") end
+	f.bg = S.Fill(f, C.body, 0.98)
+	f.border = S.Border(f, C.border)
+
+	-- Header bar
+	local hdr = S.Panel(f, 0, 0, W, 48, C.titleBg, C.titleLine)
+	local icon = hdr:CreateTexture(nil, "ARTWORK")
+	icon:SetSize(28, 28)
+	icon:SetPoint("TOPLEFT", 12, -10)
+	icon:SetTexture(ns.Minimap and ns.Minimap.ICON or "Interface\\Icons\\INV_Chest_Cloth_17")
+	if icon.SetTexCoord then icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	S.Frame(hdr, icon, C.gold)
+	f.title = S.Text(hdr, 16, C.title)
+	f.title:SetPoint("TOPLEFT", 48, -7)
+	f.title:SetWidth(494)
+	f.title:SetText("Welcome to PoleSim Gear")
+	f.subtitle = S.Text(hdr, 11, C.sub)
+	f.subtitle:SetPoint("TOPLEFT", 48, -28)
+	f.subtitle:SetWidth(494)
+	f.subtitle:SetText("Pick your default weight style — you can switch anytime in 1 click.")
+	f.close = S.Button(hdr, "X", 24, 24, function()
+		ns.Options.Set("onboarded", true)
+		f:Hide()
+	end, S.CLOSE)
+	f.close:SetPoint("TOPRIGHT", -10, -12)
+
+	-- Section 1: 3 Weight Style Cards
+	local s1 = S.Text(f, 11, C.gold)
+	s1:SetPoint("TOPLEFT", 16, -58)
+	s1:SetText("Default weight style")
+
+	f.cards = {}
+	local cardW, cardH, gap = 184, 114, 9
+	for i, def in ipairs(Onboard.CARDS) do
+		local c = CreateFrame("Button", nil, f)
+		c:SetSize(cardW, cardH)
+		c:SetPoint("TOPLEFT", 16 + (i - 1) * (cardW + gap), -76)
+		c.key = def.key
+		c.bg = S.Fill(c, C.card)
+		c.border = S.Border(c, C.cardBorder)
+		c.accent = c:CreateTexture(nil, "OVERLAY")
+		c.accent:SetPoint("TOPLEFT", 1, -1)
+		c.accent:SetPoint("TOPRIGHT", -1, -1)
+		c.accent:SetHeight(3)
+		c.accent:SetColorTexture(C.gold[1], C.gold[2], C.gold[3], 1)
+		c.accent:Hide()
+
+		c.icon = c:CreateTexture(nil, "ARTWORK")
+		c.icon:SetSize(20, 20)
+		c.icon:SetPoint("TOPLEFT", 10, -10)
+		c.icon:SetTexture(def.icon)
+		if c.icon.SetTexCoord then c.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+		S.Frame(c, c.icon, C.gold)
+
+		c.title = S.Text(c, 12, C.white)
+		c.title:SetPoint("TOPLEFT", 36, -10)
+		c.title:SetWidth(cardW - 42)
+		c.title:SetText(def.title)
+
+		if def.tag then
+			c.tag = S.Text(c, 10, C.green)
+			c.tag:SetPoint("TOPLEFT", 36, -24)
+			c.tag:SetText(def.tag)
+		end
+
+		c.desc = S.Text(c, 10, C.sub)
+		c.desc:SetPoint("TOPLEFT", 10, -40)
+		c.desc:SetWidth(cardW - 20)
+		c.desc:SetHeight(66)
+		c.desc:SetWordWrap(true)
+		c.desc:SetJustifyV("TOP")
+		c.desc:SetText(def.desc)
+
+		c:SetScript("OnEnter", function(self)
+			if not self.selected then
+				self.bg:SetColorTexture(C.tabHover[1], C.tabHover[2], C.tabHover[3], 1)
+				S.SetBorder(self.border, C.gold)
+			end
+		end)
+		c:SetScript("OnLeave", function(self)
+			styleCard(self, self.selected)
+		end)
+		c:SetScript("OnClick", function(self)
+			if obState then obState.mode = self.key end
+			refreshModal()
+		end)
+		f.cards[i] = c
+	end
+
+	f.modeNote = S.Text(f, 10, C.label)
+	f.modeNote:SetPoint("TOPLEFT", 16, -196)
+	f.modeNote:SetWidth(570)
+	f.modeNote:SetText("Applies to this character now and new alts (non-healers fall back to Questing).")
+
+	-- Section 2: Quick Setup Card
+	f.setupCard = S.Panel(f, 16, -218, 570, 132, C.card, C.cardBorder)
+
+	-- Off-spec row (hidden when Dual Spec is active)
+	local ow = CreateFrame("Frame", nil, f.setupCard)
+	ow:SetPoint("TOPLEFT", 0, 0)
+	ow:SetSize(570, 54)
+	f.offWrap = ow
+	local ol = S.Text(ow, 11, C.text)
+	ol:SetPoint("TOPLEFT", 12, -14)
+	ol:SetWidth(164)
+	ol:SetText("Track an off-spec in bags:")
+	f.offSpec = S.Dropdown(ow, 150, 22, Tab.OffSpecList, function(v) return obState and obState.offSpec == v end, function(v)
+		if not obState then return end
+		obState.offSpec = v
+		if v == "none" then obState.offMode = "questing" end
+		refreshModal()
+	end)
+	f.offSpec:SetPoint("TOPLEFT", 180, -10)
+	f.offMode = S.Dropdown(ow, 174, 22, function() return modeChoicesFor(obState and obState.offSpec) end,
+		function(v) return obState and obState.offMode == v end, function(v)
+			if obState then obState.offMode = v end
+			refreshModal()
+		end)
+	f.offMode:SetPoint("TOPLEFT", 338, -10)
+	local osub = S.Text(ow, 10, C.label)
+	osub:SetPoint("TOPLEFT", 12, -36)
+	osub:SetWidth(546)
+	osub:SetText("Adds blue upgrade arrows and a compact blue off-spec bar in tooltips (works from level 1).")
+
+	-- Equip prompt + Look ahead
+	f.askEquip = S.Check(f.setupCard, "Ask to equip upgrades I pick up", function(on)
+		if obState then obState.askEquip = on end
+		refreshModal()
+	end)
+	f.askEquip:SetSize(250, 20)
+	f.aheadLabel = S.Text(f.setupCard, 11, C.text)
+	f.aheadLabel:SetText("Look ahead:")
+	f.ahead = S.Dropdown(f.setupCard, 120, 22, ns.Window.AheadList, function(v) return obState and obState.ahead == v end, function(v)
+		if obState then obState.ahead = v end
+		refreshModal()
+	end)
+
+	-- Leveling recorder opt-in
+	f.record = S.Check(f.setupCard, "Help improve PoleSim's weights (anonymous leveling recorder)", function(on)
+		if obState then obState.record = on end
+		refreshModal()
+	end)
+	f.record:SetSize(542, 20)
+	f.recordSub = S.Text(f.setupCard, 10, C.label)
+	f.recordSub:SetWidth(526)
+	f.recordSub:SetText("Records fight lengths, casts & item stat drift locally. Never names, chat, or gold.")
+
+	-- Polestar coexistence (shown only if Polestar Gear is currently on)
+	f.polestar = S.Check(f.setupCard, "Turn off Polestar's built-in gear scores so only PoleSim's card shows", function(on)
+		if obState then obState.turnOffPolestar = on end
+		refreshModal()
+	end)
+	f.polestar:SetSize(542, 20)
+
+	-- Section 3: Quick Tips strip
+	f.tipsCard = S.Panel(f, 16, -360, 570, 62, C.inner, C.cardBorder)
+	local tips = {
+		"• Open anytime with /psg or the minimap button.",
+		"• Switch weight styles in 1 click from the top-bar Spec pill (or /psg mode).",
+		"• Hold Shift over any item tooltip to expand the stat x weight breakdown.",
+	}
+	for i, text in ipairs(tips) do
+		local t = S.Text(f.tipsCard, 10, C.sub)
+		t:SetPoint("TOPLEFT", 12, -8 - (i - 1) * 16)
+		t:SetWidth(546)
+		t:SetText(text)
+	end
+
+	-- Footer
+	f.reopenNote = S.Text(f, 10, C.label)
+	f.reopenNote:SetPoint("BOTTOMLEFT", 16, 18)
+	f.reopenNote:SetText("Re-open anytime: /psg welcome or Settings")
+	f.saveClose = S.Button(f, "Save & Close", 104, 26, function() applyChoices(false) end, S.ACTION)
+	f.saveClose:SetPoint("BOTTOMRIGHT", -198, 12)
+	f.saveOpen = S.Button(f, "Save & Open Gear Plan", 174, 26, function() applyChoices(true) end, S.CTA)
+	f.saveOpen:SetPoint("BOTTOMRIGHT", -16, 12)
+
+	f:Hide()
+	obFrame = f
+	return f
+end
+
+function Onboard.Show()
+	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
+	local curMode = (ns.Spec and ns.Spec.Mode and ns.Spec.Mode(g)) or ns.Options.Get("defaultMode") or "questing"
+	obState = {
+		mode = curMode,
+		offSpec = (ns.Spec and ns.Spec.Chosen and ns.Spec.Chosen("off")) or "none",
+		offMode = (ns.Spec and ns.Spec.Mode and ns.Spec.Mode("off")) or "questing",
+		askEquip = ns.Options.Get("askEquip"),
+		ahead = ns.Options.Get("ahead") or 0,
+		record = ns.Options.Get("record") == true,
+		turnOffPolestar = true,
+	}
+	if not obFrame then buildModal() end
+	refreshModal()
+	obFrame:Show()
+	return obFrame
+end
+
+function Onboard.MaybeShow()
+	if not (ns.db and ns.Options and not ns.Options.Get("onboarded")) then return false end
+	if not (ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()) then return false end
+	if Onboard.Shown() then return false end
+	if loginAt and type(GetTime) == "function" and GetTime() - loginAt < Onboard.DELAY then return false end
+	if ns.RecordUI and ns.RecordUI.Calm and not ns.RecordUI.Calm() then return false end
+	if InCombatLockdown and InCombatLockdown() then return false end
+	Onboard.Show()
+	return true
+end
+
+ns.RegisterEvent("PLAYER_LOGIN", function()
+	loginAt = type(GetTime) == "function" and GetTime() or 0
+	if C_Timer and C_Timer.After then C_Timer.After(Onboard.DELAY, Onboard.MaybeShow) end
+end)
+ns.RegisterEvent("PLAYER_REGEN_ENABLED", function()
+	if ns.db and ns.Options and not ns.Options.Get("onboarded") then Onboard.MaybeShow() end
+end)
+
+ns.Slash("welcome", function() Onboard.Show() end)
+ns.Slash("setup", function() Onboard.Show() end)

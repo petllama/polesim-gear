@@ -27,9 +27,10 @@ function UI.UploadFrame() return card end
 function UI.UploadShown() return shown(card) end
 function UI.ExportFrame() return win end
 
--- Another PoleSim popup open: the equip card, our dropdown/context popup.
+-- Another PoleSim popup open: the equip card, onboarding welcome dialog, or our dropdown/context popup.
 function UI.OtherPopup()
 	if ns.Prompt and ns.Prompt.Frame and shown(ns.Prompt.Frame()) then return true end
+	if ns.Onboard and ns.Onboard.Shown and ns.Onboard.Shown() then return true end
 	local p = ns.Style and ns.Style.PopupFrame and ns.Style.PopupFrame()
 	return shown(p)
 end
@@ -328,6 +329,11 @@ end)
 function UI.Check()
 	if not ns.db then return end
 	local O = ns.Options
+	-- First-time Onboarding handles weight style defaults + recorder opt-in on one screen.
+	if ns.Onboard and not O.Get("onboarded") then
+		ns.Onboard.MaybeShow()
+		return
+	end
 	if not O.Get("recAsked") then
 		local at = ns.Record.LoginAt()
 		if at and GetTime() - at >= UI.OPTIN_DELAY and not shown(optIn) and UI.Calm() then UI.ShowOptIn() end

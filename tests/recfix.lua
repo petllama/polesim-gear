@@ -11,6 +11,10 @@ RF.NAMES = { "Pelleas", "Argent Dawn", "Llama Lords", "Kobold Vermin", "Pathfind
 function RF.setup(opts)
 	opts = opts or {}
 	local db = opts.db or {}
+	if opts.onboarded ~= false then
+		db.options = db.options or {}
+		if db.options.onboarded == nil then db.options.onboarded = true end
+	end
 	if opts.record ~= nil then
 		db.options = db.options or {}
 		db.options.record = opts.record
