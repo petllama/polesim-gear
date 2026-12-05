@@ -113,6 +113,17 @@ return {
 		T.ok(U.ownText(robe.item.name):find("Necrology Robes", 1, true))
 		T.ok(robe.item.sub.text:find("Chest", 1, true))
 		T.eq(robe.gain.text, fx.ns.Style.Signed(robe.d.gain))
+		T.eq(robe.gainPct.text, fx.ns.Style.Pct(robe.d.gain, robe.d.base))
+		T.eq(robe.gainPct:IsShown(), (robe.d.base or 0) > 0.01)
+		-- with a worn base score > 0, Gain % renders directly under Gain without overflow
+		local oldBase = robe.d.base
+		robe.d.base = 10
+		P._fill(robe, robe.d)
+		T.eq(robe.gainPct:IsShown(), true)
+		T.eq(robe.gainPct.text, fx.ns.Style.Pct(robe.d.gain, 10))
+		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
+		robe.d.base = oldBase
+		P._fill(robe, robe.d)
 		T.eq(robe.price.text, "20000c", "GetMoneyString of the cheapest")
 		T.eq(robe.value.text, string.format("%+.1f", robe.d.gain / 2))
 		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
