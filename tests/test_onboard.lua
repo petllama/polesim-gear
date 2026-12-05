@@ -23,6 +23,7 @@ return {
 		W.flush()
 		T.eq(ns.Onboard.Shown(), true, "welcome screen opens after login delay when calm")
 		local f = ns.Onboard.Frame()
+		T.eq(f.strata, "HIGH", "welcome frame sits below DIALOG dropdown popups")
 		T.eq(#U.overflows(f), 0, "no text overflows with Polestar shown: " .. table.concat(U.overflows(f), ", "))
 		T.eq(f.polestar:IsShown(), true, "Polestar coexistence checkbox shown")
 		T.eq(f.offWrap:IsShown(), true, "Off-spec row shown when not Dual Spec")
