@@ -447,8 +447,8 @@ function Win.Layout(W, H)
 		local specW = math.min(256, math.max(206, math.floor((W - 350) * 0.45)))
 		S.Place(h.specCard, "TOPLEFT", 166, -7)
 		h.specCard:SetSize(specW, 34)
-		h.who:SetWidth(specW - 42)
-		h.spec:SetWidth(specW - 42)
+		h.who:SetWidth(specW - 56)
+		h.spec:SetWidth(specW - 56)
 		local aheadX = W - 174
 		S.Place(h.c4, "TOPLEFT", aheadX, -11)
 		local c3x = 166 + specW + 8
@@ -499,21 +499,27 @@ function Win.CreateHeader(f)
 	h.classFrame = S.Frame(c1, h.classIcon, C.gold)
 	h.who = S.Text(c1, 12, C.white)
 	h.who:SetPoint("TOPLEFT", 36, -4)
-	h.who:SetWidth(214)
+	h.who:SetWidth(200)
 	h.spec = S.Text(c1, 11, C.gold)
 	h.spec:SetPoint("TOPLEFT", 36, -18)
-	h.spec:SetWidth(214)
-	-- dual spec / off-spec: clicking switches the window between active spec and other/off-spec
+	h.spec:SetWidth(200)
+	h.specArrow = c1:CreateTexture(nil, "OVERLAY")
+	h.specArrow:SetAtlas("common-dropdown-c-button-hover-arrow", true)
+	h.specArrow:SetPoint("RIGHT", -6, 0)
+	-- Clicking opens the quick-switcher popup for weight type, spec, and dual-spec / off-spec view
 	h.specCard = c1
 	c1:EnableMouse(true)
-	c1:SetScript("OnMouseUp", function() Win.ToggleSpecView() end)
+	c1:SetScript("OnMouseUp", function(self, button)
+		if button == "RightButton" then return Win.ToggleSpecView() end
+		Win.OpenSpecMenu(self)
+	end)
 	c1:SetScript("OnEnter", function(self)
 		S.SetBorder(self.border, C.gold)
-		local line = Win.SpecViewTip()
-		if not line then return end
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
-		GameTooltip:AddLine("Your two specs", 1, 1, 1)
-		GameTooltip:AddLine(line, 0.8, 0.8, 0.8, true)
+		local line = Win.SpecViewTip()
+		GameTooltip:AddLine(line and "Spec & weight type" or "Spec & weight type", 1, 1, 1)
+		GameTooltip:AddLine("Click: switch weight type (Open World Questing, Dungeon Healing, Dungeon DPS) or spec.", 0.8, 0.8, 0.8, true)
+		if line then GameTooltip:AddLine(line, 0.7, 0.85, 1, true) end
 		GameTooltip:Show()
 	end)
 	c1:SetScript("OnLeave", function(self)
@@ -620,6 +626,73 @@ end
 function Win.ToggleSpecView()
 	if not (ns.Context.Other and ns.Context.Other()) then return end
 	ns.Context.SetViewOther(not ns.Context.Viewing())
+end
+-- Quick-switcher popup anchored under the top-bar Character/Spec pill: Weight type first, then
+-- Active/Off-spec view (when dual-spec or off-spec is configured), then Spec choice.
+function Win.OpenSpecMenu(card)
+	local p = S.PopupFrame and S.PopupFrame()
+	if p and p:IsShown() and p.owner == card then p:Hide() return end
+	local ctx = ns.Context.View()
+	local cls = (ctx and ctx.cls) or (ns.Context.ClassKey and ns.Context.ClassKey())
+	if not cls then return end
+	local group = (ctx and ctx.group) or (ns.Spec.ActiveGroup and ns.Spec.ActiveGroup()) or 1
+	local items = {}
+
+	local modes = (ctx and ns.Bands and ns.Bands.Modes and ns.Bands.Modes(cls, ctx.spec)) or {}
+	if #modes > 1 then
+		local curMode = ctx.mode or "questing"
+		items[#items + 1] = { text = "Weight type", isTitle = true }
+		for _, m in ipairs(modes) do
+			items[#items + 1] = {
+				text = ns.Bands.ModeLabel(m),
+				checked = (m == curMode),
+				onClick = function()
+					if not ns.char then return end
+					ns.Spec.SetMode(group, m)
+					if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+					ns.Fire("STATE", "MODE")
+					Win.Refresh()
+				end,
+			}
+		end
+	end
+
+	local o = ns.Context.Other and ns.Context.Other()
+	local active = ns.Context.Get and ns.Context.Get()
+	if o and active then
+		local kind = o.group == "off" and " (off-spec)" or " (other spec)"
+		items[#items + 1] = { text = "View", isTitle = true }
+		items[#items + 1] = {
+			text = dispSpec(cls, active.spec, active.mode) .. " (active)",
+			checked = not (ns.Context.Viewing and ns.Context.Viewing()),
+			onClick = function() ns.Context.SetViewOther(false) end,
+		}
+		items[#items + 1] = {
+			text = dispSpec(cls, o.spec, o.mode) .. kind,
+			checked = (ns.Context.Viewing and ns.Context.Viewing()) == true,
+			onClick = function() ns.Context.SetViewOther(true) end,
+		}
+	end
+
+	local chosen = (ns.Spec.Chosen and ns.Spec.Chosen(group)) or "auto"
+	items[#items + 1] = { text = "Spec", isTitle = true }
+	local specKeys = { { "auto", "Automatic (talents)" } }
+	for _, k in ipairs(ns.Spec.Keys(cls)) do specKeys[#specKeys + 1] = { k, ns.Spec.Title(cls, k) } end
+	for _, k in ipairs(specKeys) do
+		items[#items + 1] = {
+			text = k[2],
+			checked = (k[1] == chosen),
+			onClick = function()
+				if not ns.char then return end
+				ns.Spec.SetChosen(group, k[1])
+				if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+				ns.Fire("STATE", "SPEC")
+				Win.Refresh()
+			end,
+		}
+	end
+
+	S.OpenPopup(card, items, { "TOPLEFT", card, "BOTTOMLEFT", 0, -2 }, card:GetWidth())
 end
 
 function Win.UpdateHeader(f, ctx)
