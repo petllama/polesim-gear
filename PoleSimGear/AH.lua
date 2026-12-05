@@ -352,7 +352,9 @@ function AH.Build(found, ctx, ahead, yield, opts)
 				or (OFF_INV[inv] and "needs a one-hander" or "leaves the off hand empty")
 		end
 		if gain > 1e-6 then
-			local r = { key = c.key, c = c.c, gain = gain, base = base, slot = c.def, note = note, at = c.at,
+			local isEmpty = (not under2h or (inv ~= 13 and inv ~= 21 and not OFF_INV[inv]))
+				and (c.cmp.slot ~= nil and ctx.worn[c.cmp.slot] == nil)
+			local r = { key = c.key, c = c.c, gain = gain, base = base, empty = isEmpty or nil, slot = c.def, note = note, at = c.at,
 				price = c.price, quantity = c.quantity, result = c.result, itemKey = c.itemKey, anySuffix = c.anySuffix,
 				suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix }
 			if c.anySuffix then c.anySuffix.worst = gain - (c.c.score - c.anySuffix.worstScore) end

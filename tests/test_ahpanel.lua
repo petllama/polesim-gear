@@ -113,16 +113,21 @@ return {
 		T.ok(U.ownText(robe.item.name):find("Necrology Robes", 1, true))
 		T.ok(robe.item.sub.text:find("Chest", 1, true))
 		T.eq(robe.gain.text, fx.ns.Style.Signed(robe.d.gain))
-		T.eq(robe.gainPct.text, fx.ns.Style.Pct(robe.d.gain, robe.d.base))
-		T.eq(robe.gainPct:IsShown(), (robe.d.base or 0) > 0.01)
-		-- with a worn base score > 0, Gain % renders directly under Gain without overflow
-		local oldBase = robe.d.base
-		robe.d.base = 10
+		-- Chest is empty in this fixture: highlighted as an empty-slot upgrade
+		T.eq(robe.d.empty, true, "empty slot flagged on AH row")
+		T.eq(robe.emptyBar:IsShown(), true, "gold left accent bar shown for empty slot")
+		T.ok(robe.item.sub.text:find("empty slot", 1, true), "empty slot tag shown: " .. robe.item.sub.text)
+		T.eq(robe.gainPct:IsShown(), true)
+		T.eq(robe.gainPct.text, "empty")
+		-- with a worn base score > 0 (non-empty slot), Gain % renders directly under Gain without overflow
+		local oldBase, oldEmpty = robe.d.base, robe.d.empty
+		robe.d.base, robe.d.empty = 10, nil
 		P._fill(robe, robe.d)
+		T.eq(robe.emptyBar:IsShown(), false)
 		T.eq(robe.gainPct:IsShown(), true)
 		T.eq(robe.gainPct.text, fx.ns.Style.Pct(robe.d.gain, 10))
 		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
-		robe.d.base = oldBase
+		robe.d.base, robe.d.empty = oldBase, oldEmpty
 		P._fill(robe, robe.d)
 		T.eq(robe.price.text, "20000c", "GetMoneyString of the cheapest")
 		T.eq(robe.value.text, string.format("%+.1f", robe.d.gain / 2))
@@ -270,7 +275,8 @@ return {
 		T.ok(sub:find("any suffix", 1, true), "other tags stay")
 		-- unpaired row unchanged
 		T.eq(robe.price.text, S.Money(20000)); T.eq(robe.priceSub:IsShown(), false)
-		T.eq(robe.partnerIcon:IsShown(), false); T.eq(robe.item.sub.text, "Chest")
+		T.eq(robe.partnerIcon:IsShown(), false); T.ok(robe.item.sub.text:find("^Chest") and not robe.item.sub.text:find("+", 1, true), robe.item.sub.text)
+		T.eq(mace.d.empty, nil, "weapon set over 2H is not an empty slot"); T.eq(orb.d.empty, nil, "OH partner over 2H is not an empty slot")
 		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
 		-- tooltip: own price, the set line, the gain note
 		mace.scripts.OnEnter(mace)
@@ -284,7 +290,8 @@ return {
 		T.eq(rows[#rows].d.c.id, 2292, "robe last")
 		-- a pooled row reused for an unpaired row drops the marks (rows are pooled: the sort moved data)
 		fx.ns.AHPanel._fill(mace, robeD)
-		T.eq(mace.partnerIcon:IsShown(), false); T.eq(mace.priceSub:IsShown(), false); T.eq(mace.item.sub.text, "Chest")
+		T.eq(mace.partnerIcon:IsShown(), false); T.eq(mace.priceSub:IsShown(), false)
+		T.ok(mace.item.sub.text:find("^Chest") and not mace.item.sub.text:find("+", 1, true), mace.item.sub.text)
 		fx.cleanup()
 	end,
 	-- A long partner name is cut with "..." so the slot line fits the name column.

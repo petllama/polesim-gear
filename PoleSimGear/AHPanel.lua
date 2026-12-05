@@ -64,6 +64,7 @@ P.SET = S.hex("6fd6c4")
 local function slotLine(row, r)
 	local slot = r.slot and (r.slot.short or r.slot.label) or ""
 	local tags = ""
+	if r.empty then tags = tags .. "  " .. S.Colour(C.pick) .. "empty slot|r" end
 	if r.deal then tags = tags .. "  " .. S.Colour(P.DEAL) .. "deal|r" end
 	if (r.at or 0) > 0 then tags = tags .. "  " .. S.Colour(C.gold) .. "lvl " .. r.at .. "|r" end
 	if r.anySuffix then tags = tags .. "  " .. S.Colour(C.label) .. "any suffix|r" end
@@ -84,14 +85,23 @@ end
 
 local function fill(row, r)
 	S.RowBg(row, row.index)
+	if r.empty then
+		row.baseFill = C.emptyRow
+		row.bg:SetColorTexture(C.emptyRow[1], C.emptyRow[2], C.emptyRow[3], 1)
+	end
+	if row.emptyBar then row.emptyBar:SetShown(r.empty == true) end
 	local sub = slotLine(row, r)
 	row.item:Set(r.c.inst, sub)
 	row.gain:SetText(S.Signed(r.gain))
 	local pct = S.Pct(r.gain, r.base)
-	local hasPct = pct ~= ""
-	S.Place(row.gain, "LEFT", COL.gain, hasPct and 6 or 0, COL.gainW)
-	row.gainPct:SetText(pct)
-	row.gainPct:SetShown(hasPct)
+	local subGain = pct ~= "" and pct or (r.empty and "empty" or "")
+	local hasSub = subGain ~= ""
+	S.Place(row.gain, "LEFT", COL.gain, hasSub and 6 or 0, COL.gainW)
+	row.gainPct:SetText(subGain)
+	local gc = (pct == "" and r.empty) and C.pick or C.green
+	row.gainPct:SetTextColor(gc[1], gc[2], gc[3])
+	row.gainPct:SetAlpha((pct == "" and r.empty) and 1 or 0.82)
+	row.gainPct:SetShown(hasSub)
 	local p = r.partner
 	local stale = ns.AH.Restored() ~= nil
 	row.price:SetText(S.Money(ns.AH.RowPrice(r)))
@@ -116,6 +126,7 @@ function P.Tooltip(row)
 	if not (r and ctx) then return end
 	local band = r.at and ns.Context.At(r.at, ctx) or ctx
 	local extra = { "Auction house: " .. S.Money(r.price) .. (r.quantity and r.quantity > 1 and format(" (cheapest of %d)", r.quantity) or " (cheapest)") }
+	if r.empty then extra[#extra + 1] = "Fills an empty equipment slot" end
 	if ctx.other then
 		extra[#extra + 1] = format("Scored for %s: compared with the best items you own for it, bags included", ns.Spec.Title(ctx.cls, ctx.spec))
 	end
@@ -181,6 +192,12 @@ local function make(row)
 	row.made = true
 	row:SetHeight(P.ROW_H)
 	row:RegisterForClicks("LeftButtonUp", "RightButtonUp")
+	row.emptyBar = row:CreateTexture(nil, "OVERLAY")
+	row.emptyBar:SetPoint("TOPLEFT", 0, -1)
+	row.emptyBar:SetPoint("BOTTOMLEFT", 0, 1)
+	row.emptyBar:SetWidth(3)
+	row.emptyBar:SetColorTexture(C.pick[1], C.pick[2], C.pick[3], 1)
+	row.emptyBar:Hide()
 	row.gain = S.Text(row, 12, C.green)
 	row.gain:SetJustifyH("RIGHT")
 	S.Place(row.gain, "LEFT", COL.gain, 0, COL.gainW)

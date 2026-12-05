@@ -26,6 +26,7 @@ local C = {
 	dd = hex("161d29"), ddBorder = hex("313c50"),
 	check = hex("131924"), checkBorder = hex("364257"), checkOn = hex("1f8a4c"), checkOnBorder = hex("38d977"), radioRow = hex("1d2636"),
 	table = hex("11161f"), head = hex("181f2c"), headText = hex("9aa6ba"), rowA = hex("121722"), rowB = hex("151b27"),
+	emptyRow = hex("1c1a13"),
 	sep = hex("1e2636"), rowHover = hex("1e293b"),
 	badgeGold = hex("5e4312"), badgeGoldBorder = hex("d4a843"), badgeGoldText = hex("ffebb3"),
 	badgeGrey = hex("1d2432"), badgeGreyBorder = hex("343f54"), badgeGreyText = hex("c6cfde"),
