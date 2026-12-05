@@ -21,15 +21,15 @@ local C = S.C
 local format = string.format
 
 P.W = 500
-P.SPEC_W = 220 -- the Spec dropdown: "Marksmanship (other spec)" fits with room for the popup's radio dot
-P.SORT_X, P.SORT_W, P.SORT_STEP = 38, 44, 46 -- the sort buttons (4): "Value" fits
-P.SLOT_W = 130 -- the Slot dropdown: "Main hand (999)" fits
-P.SLOT_X = P.SORT_X + 4 * P.SORT_STEP
+P.SPEC_W = 224 -- the Spec dropdown: "Marksmanship (other spec)" fits with room for the popup's radio dot
+P.SORT_X, P.SORT_W, P.SORT_STEP = 10, 44, 47 -- clean segmented sort pills
+P.SLOT_W = 132 -- the Slot dropdown: "Main hand (999)" fits
+P.SLOT_X = P.SORT_X + 4 * P.SORT_STEP + 4
 P.NEXT_X = P.SLOT_X + P.SLOT_W + 4
 P.NEXT_W = P.W - 8 - P.NEXT_X -- the "Next: <partner>" button, right of the Slot dropdown
-P.ROW_H = 30
+P.ROW_H = 34
 -- row columns (x from the row's left; the row is P.W - 20 wide)
-local COL = { star = 4, item = 22, nameW = 210, gain = 262, gainW = 48, price = 314, priceW = 100, value = 418, valueW = 56 }
+local COL = { star = 4, item = 22, nameW = 208, gain = 264, gainW = 48, price = 316, priceW = 98, value = 418, valueW = 56 }
 P.COL = COL
 P.SORTS = { { "gain", "Gain", "Biggest gain first" }, { "value", "Value", "Most gain per gold first" },
 	{ "price", "Price", "Cheapest first" },
@@ -178,7 +178,7 @@ local function make(row)
 	S.Place(row.gain, "LEFT", COL.gain, 0, COL.gainW)
 	row.star = S.Star(row, function() if row.d then ns.Wishlist.Toggle(row.d.c.inst) end end)
 	row.star:SetPoint("LEFT", COL.star, 0)
-	row.item = S.ItemCell(row, 22, COL.nameW)
+	row.item = S.ItemCell(row, 26, COL.nameW)
 	row.item:SetPoint("LEFT", COL.item, 0)
 	-- a weapon set's partner: its small icon over the row icon's bottom-right corner, framed in the set colour
 	local pi = CreateFrame("Frame", nil, row.item)
@@ -189,6 +189,7 @@ local function make(row)
 	pi.icon = pi:CreateTexture(nil, "ARTWORK")
 	pi.icon:SetPoint("TOPLEFT", 1, -1)
 	pi.icon:SetPoint("BOTTOMRIGHT", -1, 1)
+	if pi.icon.SetTexCoord then pi.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 	pi.border = S.Border(pi, P.SET)
 	pi:Hide()
 	row.partnerIcon = pi
@@ -333,12 +334,13 @@ function P.Refresh(top)
 	-- the chosen slot has nothing left after a scan: all slots again
 	if slotFilter and not scanning and not slotCounts()[slotFilter] then slotFilter = nil end
 	f.scan.label:SetText(scanning and "Cancel" or "Scan for upgrades")
+	S.SetColours(f.scan, scanning and S.CTA_CANCEL or S.CTA)
 	f.scan.tip = scanning and "Stop the scan (what it found so far stays)"
 		or "Search the auction house for gear you can wear (a few searches, one at a time); upgrades are listed here"
 	f.status:SetText(P.StatusText())
 	f.spec:Update()
 	f.spec.tip = P.SpecTip()
-	for _, b in ipairs(f.sorts) do S.SetColours(b, b.key == sortBy and S.TAB_ON or S.TAB) end
+	for _, b in ipairs(f.sorts) do S.SetColours(b, b.key == sortBy and S.SORT_ON or S.SORT) end
 	local list = {}
 	for _, r in ipairs(ns.AH.Sort(ns.AH.Rows(), sortBy)) do
 		if not slotFilter or (r.slot and r.slot.key == slotFilter) then
@@ -369,49 +371,60 @@ local function create(ahf)
 	f:SetPoint("BOTTOMLEFT", ahf, "BOTTOMRIGHT", 2, 0)
 	f:SetWidth(P.W)
 	f:EnableMouse(true)
-	f.bg = S.Fill(f, C.body)
+	f.bg = S.Fill(f, C.body, 0.98)
 	f.border = S.Border(f, C.border)
-	f.title = S.Text(f, 14, C.title)
-	f.title:SetPoint("TOPLEFT", 10, -8)
-	f.title:SetText("PoleSim upgrades")
-	f.spec = S.Dropdown(f, P.SPEC_W, 20, P.SpecList, function(v)
+
+	-- Unified Obsidian & Gold header bar (no duplicate title)
+	local hdr = S.Panel(f, 0, 0, P.W, 34, C.titleBg, C.titleLine)
+	local hIcon = hdr:CreateTexture(nil, "ARTWORK")
+	hIcon:SetSize(20, 20)
+	hIcon:SetPoint("LEFT", 10, 0)
+	hIcon:SetTexture(ns.Minimap and ns.Minimap.ICON or "Interface\\Icons\\INV_Chest_Cloth_17")
+	if hIcon.SetTexCoord then hIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	S.Frame(hdr, hIcon, C.gold)
+	f.title = S.Text(hdr, 14, C.title)
+	f.title:SetPoint("LEFT", 36, 0)
+	f.title:SetText("Auction Upgrades")
+	f.spec = S.Dropdown(hdr, P.SPEC_W, 22, P.SpecList, function(v)
 		local ctx = ctxNow()
 		return ctx ~= nil and ctxKey(ctx) == v
 	end, P.SetSpec)
-	f.spec:SetPoint("TOPRIGHT", -10, -6)
-	f.specLabel = S.Text(f, 11, C.label)
+	f.spec:SetPoint("RIGHT", -8, 0)
+	f.specLabel = S.Text(hdr, 10, C.label)
 	f.specLabel:SetPoint("RIGHT", f.spec, "LEFT", -6, 0)
 	f.specLabel:SetText("Scored for")
-	f.scan = S.Button(f, "Scan for upgrades", 140, 22, function()
+
+	-- Prominent emerald CTA Scan button + live status
+	f.scan = S.Button(f, "Scan for upgrades", 156, 26, function()
 		if ns.AH.Scanning() then return ns.AH.Cancel() end
 		P.SetNext(nil)
 		local ok, why = ns.AH.Scan()
 		if not ok and why then ns.Print(why) end
 		P.Refresh()
-	end, S.ACTION)
-	f.scan:SetPoint("TOPLEFT", 10, -30)
-	f.status = S.Text(f, 11, C.label)
-	f.status:SetPoint("TOPLEFT", 158, -35)
-	f.status:SetWidth(P.W - 168)
+	end, S.CTA)
+	f.scan:SetPoint("TOPLEFT", 10, -42)
+	f.status = S.Text(f, 11, C.sub)
+	f.status:SetPoint("TOPLEFT", 174, -49)
+	f.status:SetWidth(P.W - 184)
+
+	-- Clean segmented sort bar + Slot dropdown + Next partner button
 	f.sorts = {}
-	local sl = S.Text(f, 11, C.label)
-	sl:SetPoint("TOPLEFT", 10, -64)
-	sl:SetText("Sort")
 	for i, s in ipairs(P.SORTS) do
-		local b = S.Button(f, s[2], P.SORT_W, 20, function() P.SetSort(s[1]) end)
+		local b = S.Button(f, s[2], P.SORT_W, 22, function() P.SetSort(s[1]) end, S.SORT)
 		b.key, b.tip = s[1], s[3]
-		b:SetPoint("TOPLEFT", P.SORT_X + (i - 1) * P.SORT_STEP, -60)
+		b:SetPoint("TOPLEFT", P.SORT_X + (i - 1) * P.SORT_STEP, -76)
 		f.sorts[i] = b
 	end
-	f.slot = S.Dropdown(f, P.SLOT_W, 20, P.SlotList, function(v) return (slotFilter or "all") == v end, P.SetSlot)
-	f.slot:SetPoint("TOPLEFT", P.SLOT_X, -60)
+	f.slot = S.Dropdown(f, P.SLOT_W, 22, P.SlotList, function(v) return (slotFilter or "all") == v end, P.SetSlot)
+	f.slot:SetPoint("TOPLEFT", P.SLOT_X, -76)
 	f.slot.tip = "Show the upgrades for one slot (the sort still applies)"
-	f.next = S.Button(f, "", P.NEXT_W, 20, function() if P.nextFor then P.OpenPartner(P.nextFor) end end, S.ACTION)
-	f.next:SetPoint("TOPLEFT", P.NEXT_X, -60)
+	f.next = S.Button(f, "", P.NEXT_W, 22, function() if P.nextFor then P.OpenPartner(P.nextFor) end end, S.ACTION)
+	f.next:SetPoint("TOPLEFT", P.NEXT_X, -76)
 	f.next:Hide()
+
 	local head = CreateFrame("Frame", nil, f)
-	head:SetPoint("TOPLEFT", 4, -88)
-	head:SetSize(P.W - 18, 20)
+	head:SetPoint("TOPLEFT", 4, -104)
+	head:SetSize(P.W - 18, 22)
 	S.Fill(head, C.head)
 	for _, h in ipairs({ { "Item", COL.item, 120 }, { "Gain", COL.gain, COL.gainW, "RIGHT" }, { "Price", COL.price, COL.priceW, "RIGHT" },
 		{ "Gain/g", COL.value, COL.valueW, "RIGHT" } }) do
@@ -420,33 +433,32 @@ local function create(ahf)
 		S.Place(t, "LEFT", h[2], 0, h[3])
 		t:SetText(h[1])
 	end
-	P.list = S.List(f, 4, -108, P.W - 8, 400, P.ROW_H, init)
+	P.list = S.List(f, 4, -126, P.W - 8, 400, P.ROW_H, init)
 	f.empty = S.Text(f, 12, C.label)
-	f.empty:SetPoint("TOPLEFT", 12, -116)
+	f.empty:SetPoint("TOPLEFT", 12, -136)
 	f.empty:SetWidth(P.W - 24)
 	f.empty:SetText("No upgrades for sale right now.")
 	f:SetScript("OnShow", P.Refresh)
 	f:SetScript("OnHide", function() ns.Window.ReleaseItemTip() P.SetNext(nil) end)
 	-- the list fills the panel's height (the AH frame's)
-	f:SetScript("OnSizeChanged", function(self, w, h) S.PlaceList(P.list, 4, -108, P.W - 8, math.max(60, (h or 0) - 114)) end)
+	f:SetScript("OnSizeChanged", function(self, w, h) S.PlaceList(P.list, 4, -126, P.W - 8, math.max(60, (h or 0) - 132)) end)
 	local h = ahf.GetHeight and ahf:GetHeight() or 0
-	if h and h > 0 then S.PlaceList(P.list, 4, -108, P.W - 8, math.max(60, h - 24 - 114)) end
+	if h and h > 0 then S.PlaceList(P.list, 4, -126, P.W - 8, math.max(60, h - 24 - 132)) end
 	f:SetShown(ns.Options.Get("ahPanel") ~= false)
 	return f
 end
 
--- On the AH frame: the toggle button (above the panel's top-left corner, outside Blizzard's frame) and
--- the panel. Once per session (the AH UI loads once).
+-- On the AH frame: compact toggle pill above the panel's top-left corner, outside Blizzard's frame.
 function P.Attach()
 	local ahf = _G.AuctionHouseFrame
 	if P.button or not (ahf and ns.Context.ClassKey()) then return end
-	local b = S.Button(ahf, "PoleSim upgrades", 130, 22, function()
+	local b = S.Button(ahf, "PoleSim upgrades", 124, 22, function()
 		local on = not P.frame:IsShown()
 		ns.Options.Set("ahPanel", on)
 		P.frame:SetShown(on)
-	end, S.ACTION)
+	end, S.SORT_ON)
 	b:SetPoint("TOPLEFT", ahf, "TOPRIGHT", 2, 0)
-	b.tip = "PoleSim Gear: show or hide the upgrades panel"
+	b.tip = "PoleSim Gear: show or hide the Auction Upgrades panel"
 	P.button = b
 	create(ahf)
 	P.Refresh()

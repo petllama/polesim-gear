@@ -8,20 +8,25 @@ local format = string.format
 local function hex(h) return { tonumber(h:sub(1, 2), 16) / 255, tonumber(h:sub(3, 4), 16) / 255, tonumber(h:sub(5, 6), 16) / 255 } end
 Style.hex = hex
 local C = {
-	body = hex("070a0b"), border = hex("2a3a40"), inner = hex("0f1a1d"),
-	titleBg = hex("0b1214"), titleLine = hex("1c2a2f"), title = hex("eef2f3"), gold = hex("c99a3a"),
-	tab = hex("112025"), tabBorder = hex("23363c"), tabText = hex("c8d2d4"), tabHover = hex("16303a"),
-	tabOn = hex("05555e"), tabOnBorder = hex("2a8c95"), tabOnText = hex("e6f4f2"),
-	close = hex("aa1414"), closeBorder = hex("5a0a0a"), closeHover = hex("c82020"), white = hex("ffffff"),
-	card = hex("0a1316"), cardBorder = hex("1f2f35"), label = hex("9aa6aa"), text = hex("d6dde0"), sub = hex("c0c6c8"),
-	dim = hex("aab4b8"), green = hex("5fd35f"), red = hex("e05050"), orange = hex("ff9a40"), blue = hex("4cc3ff"), pick = hex("ffd100"),
-	barTrack = hex("1a2629"), barFill = hex("22a02a"),
-	dd = hex("0e2127"), ddBorder = hex("2b4b55"),
-	check = hex("0b1316"), checkBorder = hex("3a4a50"), checkOn = hex("2e9e3a"), checkOnBorder = hex("48c05a"), radioRow = hex("14262b"),
-	table = hex("0f191b"), head = hex("182327"), headText = hex("b8bec0"), rowA = hex("10191c"), rowB = hex("121b1e"),
-	sep = hex("1a262a"), rowHover = hex("1a2a30"),
-	badgeGold = hex("95651d"), badgeGoldBorder = hex("c99a3a"), badgeGoldText = hex("ffe9a8"),
-	badgeGrey = hex("242e31"), badgeGreyBorder = hex("3a464a"), badgeGreyText = hex("cfd5d7"),
+	body = hex("0c0f15"), border = hex("8a6d32"), inner = hex("151b26"),
+	titleBg = hex("111620"), titleLine = hex("332a18"), title = hex("f3c969"), gold = hex("e5b84b"),
+	railBg = hex("0e121a"), railLine = hex("222a38"),
+	tab = hex("0e121a"), tabBorder = hex("0e121a"), tabText = hex("a8b3c6"), tabHover = hex("18202e"),
+	tabOn = hex("231d12"), tabOnBorder = hex("8a6d32"), tabOnText = hex("f7d77e"),
+	sort = hex("151b26"), sortBorder = hex("273042"), sortText = hex("a8b3c6"), sortHover = hex("1d2636"),
+	sortOn = hex("262014"), sortOnBorder = hex("b58c38"), sortOnText = hex("f7d77e"),
+	cta = hex("1b7a44"), ctaBorder = hex("34d374"), ctaText = hex("ffffff"), ctaHover = hex("239453"),
+	ctaCancel = hex("7d1e1e"), ctaCancelBorder = hex("d94848"), ctaCancelHover = hex("9c2626"),
+	close = hex("161c26"), closeBorder = hex("2b3446"), closeHover = hex("9e2424"), white = hex("f2f5fa"),
+	card = hex("131823"), cardBorder = hex("252e3f"), label = hex("8c98ad"), text = hex("dde3ee"), sub = hex("b9c3d4"),
+	dim = hex("98a4b8"), green = hex("34d374"), red = hex("f05656"), orange = hex("ff9a3c"), blue = hex("4da6ff"), pick = hex("f5c842"),
+	barTrack = hex("1a2230"), barFill = hex("28c76f"), barEnd = hex("eab849"),
+	dd = hex("161d29"), ddBorder = hex("313c50"),
+	check = hex("131924"), checkBorder = hex("364257"), checkOn = hex("1f8a4c"), checkOnBorder = hex("38d977"), radioRow = hex("1d2636"),
+	table = hex("11161f"), head = hex("181f2c"), headText = hex("9aa6ba"), rowA = hex("121722"), rowB = hex("151b27"),
+	sep = hex("1e2636"), rowHover = hex("1e293b"),
+	badgeGold = hex("5e4312"), badgeGoldBorder = hex("d4a843"), badgeGoldText = hex("ffebb3"),
+	badgeGrey = hex("1d2432"), badgeGreyBorder = hex("343f54"), badgeGreyText = hex("c6cfde"),
 }
 Style.C = C
 -- The window: default and least size (resizable, the size saved per account); the content area
@@ -30,7 +35,8 @@ Style.W, Style.H, Style.ROW_H = 980, 600, 30
 Style.MIN_W, Style.MIN_H = 780, 500
 Style.FONT = STANDARD_TEXT_FONT or "Fonts\\FRIZQT__.TTF"
 -- Where the tabs draw (TOPLEFT offsets in the window) for a window size; shared by every tab.
-function Style.Content(W, H) return { x = 142, y = -122, w = W - 154, h = H - 230 } end
+-- Left nav rail = 156 px; compact integrated top bar = 48 px; bottom equipped dock = 82 px.
+function Style.Content(W, H) return { x = 164, y = -56, w = W - 174, h = H - 148 } end
 Style.CONTENT = Style.Content(Style.W, Style.H)
 -- An item name column's least width ("Magician's Mantle", "Abomination Skirt" at 12 px).
 Style.NAME_MIN = 120
@@ -86,8 +92,12 @@ Style.KIND_LABEL = { quest = "Quest", dungeon = "Dungeon", crafted = "Crafting",
 Style.KIND_SHORT = { quest = "Quest", dungeon = "Dungeon", crafted = "Craft", vendor = "Vendor", world = "World" }
 Style.TAB = { C.tab, C.tabBorder, C.tabText, C.tabHover }
 Style.TAB_ON = { C.tabOn, C.tabOnBorder, C.tabOnText, C.tabOn }
-Style.CLOSE = { C.close, C.closeBorder, C.white, C.closeHover }
-Style.ACTION = { C.dd, C.ddBorder, C.text, C.tabHover }
+Style.SORT = { C.sort, C.sortBorder, C.sortText, C.sortHover }
+Style.SORT_ON = { C.sortOn, C.sortOnBorder, C.sortOnText, C.sortOn }
+Style.CTA = { C.cta, C.ctaBorder, C.ctaText, C.ctaHover }
+Style.CTA_CANCEL = { C.ctaCancel, C.ctaCancelBorder, C.ctaText, C.ctaCancelHover }
+Style.CLOSE = { C.close, C.closeBorder, C.text, C.closeHover }
+Style.ACTION = { C.dd, C.ddBorder, C.text, C.sortHover }
 
 -- numbers -------------------------------------------------------------------------------------------
 function Style.Signed(x, suffix) return format(math.abs(x) >= 999.95 and "%+.0f" or "%+.1f", x) .. (suffix or "") end
@@ -224,6 +234,35 @@ function Style.SetColours(b, colours)
 	Style.SetBorder(b.border, colours[2])
 	local t = b:IsEnabled() and colours[3] or C.label
 	b.label:SetTextColor(t[1], t[2], t[3])
+	if b.accent then b.accent:SetShown(colours == Style.TAB_ON) end
+end
+-- Left-rail navigation button: icon + left-aligned label + 3 px gold left indicator bar when active.
+function Style.NavButton(parent, iconPath, text, w, h, onClick)
+	local b = Style.Button(parent, text, w, h, onClick, Style.TAB)
+	b.accent = b:CreateTexture(nil, "OVERLAY")
+	b.accent:SetPoint("TOPLEFT", 0, -2)
+	b.accent:SetPoint("BOTTOMLEFT", 0, 2)
+	b.accent:SetWidth(3)
+	b.accent:SetColorTexture(C.gold[1], C.gold[2], C.gold[3], 1)
+	b.accent:Hide()
+	b.icon = b:CreateTexture(nil, "ARTWORK")
+	b.icon:SetSize(16, 16)
+	b.icon:SetPoint("LEFT", 10, 0)
+	b.icon:SetTexture(iconPath)
+	if b.icon.SetTexCoord then b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	b.label:ClearAllPoints()
+	b.label:SetPoint("LEFT", 32, 0)
+	b.label:SetJustifyH("LEFT")
+	return b
+end
+-- Smooth horizontal gradient fill on a bar texture (falls back to solid c1 in headless tests or older clients).
+function Style.ApplyGradient(tex, c1, c2)
+	if tex.SetGradient and type(CreateColor) == "function" then
+		tex:SetColorTexture(1, 1, 1, 1)
+		local ok = pcall(tex.SetGradient, tex, "HORIZONTAL", CreateColor(c1[1], c1[2], c1[3], 1), CreateColor(c2[1], c2[2], c2[3], 1))
+		if ok then return end
+	end
+	tex:SetColorTexture(c1[1], c1[2], c1[3], 1)
 end
 -- A Style.Button on or off, with the look: off is faded with a grey label and no hover colour.
 function Style.SetEnabled(b, on)
@@ -335,6 +374,7 @@ function Style.ItemCell(parent, iconSize, nameW)
 	c.icon = c:CreateTexture(nil, "ARTWORK")
 	c.icon:SetSize(iconSize, iconSize)
 	c.icon:SetPoint("LEFT", 0, 0)
+	if c.icon.SetTexCoord then c.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 	-- a 1 px quality-coloured frame around the icon
 	c.iconFrame = CreateFrame("Frame", nil, c)
 	c.iconFrame:SetPoint("TOPLEFT", c.icon, "TOPLEFT", -1, 1)

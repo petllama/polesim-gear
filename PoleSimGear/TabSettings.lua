@@ -35,7 +35,7 @@ Tab.SWITCHES = {
 	{ "Update notices (joins a hidden PoleSimGear channel)", function() return ns.Options.Get("shareVersion") end,
 		function(on) ns.Options.Set("shareVersion", on) end },
 }
-local ROW = 20 -- fits switches + Polestar block + Spec + Off-spec/Spec2 + note inside default window height
+local ROW = 24 -- roomy rows inside the taller 452 px content stage
 Tab.SWITCH_W = 520 -- the left column's switches: box + label (the right column starts at 590)
 
 -- the minimum gain choices: { { value, text } }

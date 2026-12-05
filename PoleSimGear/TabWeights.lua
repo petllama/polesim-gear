@@ -23,55 +23,75 @@ local function initRow(row, d)
 	if not row.made then
 		row.made = true
 		row.stat = S.Text(row, 12, C.text)
-		row.stat:SetPoint("LEFT", 8, 0)
-		row.stat:SetWidth(180)
+		row.stat:SetPoint("LEFT", 10, 0)
+		row.stat:SetWidth(176)
 		row.value = S.Text(row, 12, C.green)
-		row.value:SetPoint("LEFT", 190, 0)
-		row.value:SetWidth(60)
+		row.value:SetPoint("LEFT", 188, 0)
+		row.value:SetWidth(58)
 		row.value:SetJustifyH("RIGHT")
+		row.track = row:CreateTexture(nil, "BORDER")
+		row.track:SetPoint("LEFT", 258, 0)
+		row.track:SetHeight(8)
+		row.track:SetColorTexture(C.barTrack[1], C.barTrack[2], C.barTrack[3], 1)
 		row.bar = row:CreateTexture(nil, "ARTWORK")
-		row.bar:SetPoint("LEFT", 262, 0)
-		row.bar:SetHeight(10)
-		row.bar:SetColorTexture(C.barFill[1], C.barFill[2], C.barFill[3], 1)
+		row.bar:SetPoint("LEFT", 258, 0)
+		row.bar:SetHeight(8)
+		S.ApplyGradient(row.bar, C.barFill, C.barEnd)
+		row:SetScript("OnEnter", function(self) S.Hover(self, true) end)
+		row:SetScript("OnLeave", function(self) S.Hover(self, false) end)
 	end
 	S.RowBg(row, d.index)
 	row.stat:SetText(d.label)
 	row.value:SetText(format("%.3f", d.value))
-	row.bar:SetWidth(math.max(1, BAR * math.max(0, d.value) / d.max))
+	row.track:SetWidth(math.max(10, BAR))
+	row.bar:SetWidth(math.max(2, BAR * math.max(0, d.value) / d.max))
 end
 
 function Tab.Create(parent)
 	local p = CreateFrame("Frame", nil, parent)
 	local bar = CreateFrame("Frame", nil, p)
 	bar:SetPoint("TOPLEFT")
-	bar:SetSize(400, 30)
+	bar:SetSize(410, 34)
 	S.Fill(bar, C.head)
+	local barLine = bar:CreateTexture(nil, "BORDER")
+	barLine:SetPoint("BOTTOMLEFT")
+	barLine:SetPoint("BOTTOMRIGHT")
+	barLine:SetHeight(1)
+	barLine:SetColorTexture(C.titleLine[1], C.titleLine[2], C.titleLine[3], 1)
+	p.bar = bar
 	p.prev = S.Button(bar, "<", 24, 22, function() Tab.Step(-1) end, S.ACTION)
-	p.prev:SetPoint("LEFT", 6, 0)
-	p.band = S.Text(bar, 14, C.white)
-	p.band:SetPoint("LEFT", 38, 0)
-	p.band:SetWidth(320)
+	p.prev:SetPoint("LEFT", 8, 0)
+	p.band = S.Text(bar, 13, C.gold)
+	p.band:SetPoint("LEFT", 40, 0)
+	p.band:SetWidth(300)
 	p.next = S.Button(bar, ">", 24, 22, function() Tab.Step(1) end, S.ACTION)
-	p.next:SetPoint("LEFT", 370, 0)
+	p.next:SetPoint("RIGHT", -8, 0)
+
 	p.how = S.Text(p, 11, C.label)
-	p.how:SetPoint("TOPLEFT", 8, -36)
+	p.how:SetPoint("TOPLEFT", 10, -40)
 	p.how:SetWidth(390)
-	p.how2 = S.Text(p, 11, C.label) -- the reference stat on a line of its own (it may be long)
-	p.how2:SetPoint("TOPLEFT", 8, -50)
+	p.how2 = S.Text(p, 11, C.dim) -- the reference stat on a line of its own (it may be long)
+	p.how2:SetPoint("TOPLEFT", 10, -53)
 	p.how2:SetWidth(390)
-	p.list = S.List(p, 0, -66, 410, S.CONTENT.h - 66, 22, initRow)
-	p.specTitle = S.Text(p, 13, C.white)
+	p.list = S.List(p, 0, -66, 410, S.CONTENT.h - 66, 24, initRow)
+
+	-- Right Spec + Weight Type + Profile Note elevated card
+	p.specCard = S.Panel(p, 420, -6, 214, S.CONTENT.h - 12, C.card, C.cardBorder)
+	p.specTitle = S.Text(p.specCard, 11, C.gold)
+	p.specTitle:SetPoint("TOPLEFT", 10, -8)
 	p.specTitle:SetText("Spec")
 	p.radios = {}
-	p.specSub = S.Text(p, 10, C.label)
+	p.specSub = S.Text(p.specCard, 10, C.label)
 	p.specSub:SetWidth(196)
-	-- weight type dropdown (Open World Questing, Dungeon Healing, Dungeon DPS) above the weights list
-	p.mode = S.Dropdown(p, 168, 22, Tab.ModeList, function(v)
+	p.modeLabel = S.Text(p.specCard, 11, C.gold)
+	p.modeLabel:SetText("Weight type")
+	-- weight type dropdown (Open World Questing, Dungeon Healing, Dungeon DPS) inside the spec card
+	p.mode = S.Dropdown(p.specCard, 194, 22, Tab.ModeList, function(v)
 		local c = ns.Context.View()
 		return ((c and c.mode) or "questing") == v
 	end, Tab.SetMode)
-	-- concise weight type note + spec notes, wrapped under the spec column (full explanation on dropdown hover)
-	p.note = S.Text(p, 10, C.label)
+	-- concise weight type note + spec notes, wrapped inside the spec card
+	p.note = S.Text(p.specCard, 10, C.sub)
 	p.note:SetWidth(196)
 	p.note:SetWordWrap(true)
 	p.note:SetJustifyV("TOP")
@@ -96,29 +116,40 @@ function Tab.SetMode(m)
 	ns.Window.Refresh()
 end
 
--- the list stretches down and (past 410 px) right with the bars; the spec column stays at its right
+-- the list stretches down and (past 380 px) right with the bars; the spec card stays cleanly on the right
 function Tab.Layout(p, w, h)
-	local lw = math.max(410, w - 216)
+	local cardW = 214
+	local lw = math.max(380, w - cardW - 14)
 	p.lastH = h
+	if p.bar then
+		p.bar:SetSize(lw, 34)
+		local bandW = math.max(200, lw - 78)
+		p.band:SetWidth(bandW)
+		S.Place(p.next, "RIGHT", -8, 0)
+	end
 	S.PlaceList(p.list, 0, -66, lw, h - 66)
-	local mw = 168
-	if p.mode then S.Place(p.mode, "TOPLEFT", lw - mw - 6, -37) end
-	p.how:SetWidth(lw - mw - 20)
-	p.how2:SetWidth(lw - mw - 20)
-	BAR = lw - 290
-	p.specX = lw + 10
-	S.Place(p.specTitle, "TOPLEFT", p.specX, -8)
-	for i, b in ipairs(p.radios) do S.Place(b, "TOPLEFT", p.specX - 4, -30 - (i - 1) * 22) end
-	S.Place(p.specSub, "TOPLEFT", p.specX, -34 - #p.radios * 22)
+	p.how:SetWidth(lw - 20)
+	p.how2:SetWidth(lw - 20)
+	BAR = math.max(60, lw - 290)
+	p.specX = lw + 8
+	if p.specCard then
+		S.Place(p.specCard, "TOPLEFT", p.specX, -6)
+		p.specCard:SetSize(cardW, math.max(120, h - 12))
+	end
+	for i, b in ipairs(p.radios) do S.Place(b, "TOPLEFT", 6, -26 - (i - 1) * 21) end
+	S.Place(p.specSub, "TOPLEFT", 10, -30 - #p.radios * 21)
 	Tab.PlaceNote(p, h)
 	S.EachRow(p.list, function(row, d) if row.made and d then initRow(row, d) end end)
 end
 
--- the note sits under "Now: ..." and may use the rest of the column's height
+-- weight type dropdown + note sit under "Now: ..." and share the rest of the spec card's height
 function Tab.PlaceNote(p, h)
-	local top = 34 + #p.radios * 22 + 20
-	S.Place(p.note, "TOPLEFT", p.specX, -top)
-	p.note:SetHeight(math.max(0, (h or S.CONTENT.h) - top - 8))
+	local y = 30 + #p.radios * 21 + 18
+	if p.modeLabel then S.Place(p.modeLabel, "TOPLEFT", 10, -y) end
+	if p.mode then S.Place(p.mode, "TOPLEFT", 10, -(y + 16)) end
+	local top = y + 44
+	S.Place(p.note, "TOPLEFT", 10, -top)
+	p.note:SetHeight(math.max(0, (h or S.CONTENT.h) - 12 - top - 8))
 end
 
 -- the spec & weight type notes for the Weights tab: "" | text (compact so it never overflows;
@@ -138,10 +169,11 @@ end
 -- the radios are made on the first refresh (the class's specs are known then)
 local function radios(p, ctx)
 	if #p.radios > 0 then return end
+	local host = p.specCard or p
 	local keys = { { "auto", "Automatic (talents)" } }
 	for _, k in ipairs(ns.Spec.Keys(ctx.cls)) do keys[#keys + 1] = { k, ns.Spec.Title(ctx.cls, k) } end
 	for i, k in ipairs(keys) do
-		local b = S.Radio(p, k[2], function()
+		local b = S.Radio(host, k[2], function()
 			if not ns.char then return end
 			local c = ns.Context.View() -- dual spec: the choice of the spec the window shows
 			ns.Spec.SetChosen((c and c.group) or ns.Spec.ActiveGroup(), k[1])
@@ -149,12 +181,12 @@ local function radios(p, ctx)
 			ns.Fire("STATE", "SPEC") -- as /psg spec: read the spec again, rescore, rebuild
 			ns.Window.Refresh()
 		end)
-		b:SetSize(190, 20)
-		b:SetPoint("TOPLEFT", p.specX - 4, -30 - (i - 1) * 22)
+		b:SetSize(200, 20)
+		b:SetPoint("TOPLEFT", 6, -26 - (i - 1) * 21)
 		b.spec = k[1]
 		p.radios[i] = b
 	end
-	S.Place(p.specSub, "TOPLEFT", p.specX, -34 - #keys * 22)
+	S.Place(p.specSub, "TOPLEFT", 10, -30 - #keys * 21)
 	Tab.PlaceNote(p, p.lastH)
 end
 

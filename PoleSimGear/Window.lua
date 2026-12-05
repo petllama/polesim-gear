@@ -8,8 +8,13 @@ local S = ns.Style
 local C = S.C
 local format = string.format
 
-Win.TABS = { { key = "plan", label = "Gear Plan" }, { key = "slot", label = "Slot Upgrades" }, { key = "sources", label = "Sources" },
-	{ key = "weights", label = "Weights" }, { key = "settings", label = "Settings" } }
+Win.TABS = {
+	{ key = "plan", label = "Gear Plan", icon = "Interface\\Icons\\INV_Chest_Cloth_17" },
+	{ key = "slot", label = "Slot Upgrades", icon = "Interface\\Icons\\INV_Sword_04" },
+	{ key = "sources", label = "Sources", icon = "Interface\\Icons\\INV_Misc_Map_01" },
+	{ key = "weights", label = "Weights", icon = "Interface\\Icons\\INV_Misc_PocketWatch_01" },
+	{ key = "settings", label = "Settings", icon = "Interface\\Icons\\Trade_Engineering" },
+}
 local tabDefs, panels = {}, {}
 -- def = { create = fn(parent) -> panel, refresh = fn(panel), release = fn(panel) (optional) }
 function Win.RegisterTab(key, def) tabDefs[key] = def end
@@ -124,6 +129,11 @@ local function showTab(key)
 		if def and def.layout then def.layout(panels[key], frame.content:GetWidth(), frame.content:GetHeight()) end
 	end
 	for k, p in pairs(panels) do p:SetShown(k == key) end
+	-- Context-aware left filters: shown only on tabs that use Sources/Show (hidden on Weights & Settings)
+	if frame.filterGroup then
+		frame.filterGroup:SetShown(key ~= "weights" and key ~= "settings")
+	end
+	Win.Layout(frame:GetWidth(), frame:GetHeight())
 	return true
 end
 function Win.SetTab(key)
@@ -213,9 +223,9 @@ local function create()
 	frame:SetResizeBounds(S.MIN_W, S.MIN_H, Win.MaxSize())
 	frame:SetClampedToScreen(true)
 	tinsert(UISpecialFrames, "PoleSimGearFrame")
-	S.Fill(frame, C.body, 0.97)
+	S.Fill(frame, C.body, 0.98)
 	S.Border(frame, C.border)
-	local bar = S.Panel(frame, 0, 0, S.W, 46, C.titleBg, C.titleLine)
+	local bar = S.Panel(frame, 0, 0, S.W, 48, C.titleBg, C.titleLine)
 	frame.bar = bar
 	bar:EnableMouse(true)
 	bar:RegisterForDrag("LeftButton")
@@ -225,19 +235,20 @@ local function create()
 		Win.SavePlace()
 	end)
 	local icon = bar:CreateTexture(nil, "ARTWORK")
-	icon:SetSize(36, 36)
-	icon:SetPoint("TOPLEFT", 12, -5)
+	icon:SetSize(30, 30)
+	icon:SetPoint("TOPLEFT", 12, -9)
 	icon:SetTexture(ns.Minimap and ns.Minimap.ICON or "Interface\\Icons\\INV_Chest_Cloth_17")
+	if icon.SetTexCoord then icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 	frame.iconFrame = S.Frame(bar, icon, C.gold)
-	frame.title = S.Text(bar, 20, C.title)
-	frame.title:SetPoint("TOPLEFT", 56, -14)
+	frame.title = S.Text(bar, 16, C.title)
+	frame.title:SetPoint("TOPLEFT", 50, -10)
 	frame.title:SetText("PoleSim Gear")
 	-- "Update available: 0.7.9" under the title when another player's PoleSim Gear told us (Update.lua)
 	frame.update = S.Text(bar, 10, C.green)
-	frame.update:SetPoint("TOPLEFT", 57, -34)
+	frame.update:SetPoint("TOPLEFT", 50, -30)
 	frame.updateHit = CreateFrame("Frame", nil, bar)
-	frame.updateHit:SetPoint("TOPLEFT", 56, -32)
-	frame.updateHit:SetSize(150, 13)
+	frame.updateHit:SetPoint("TOPLEFT", 50, -29)
+	frame.updateHit:SetSize(116, 14)
 	frame.updateHit:EnableMouse(true)
 	frame.updateHit:SetScript("OnEnter", function(self)
 		local U = ns.Update
@@ -250,25 +261,32 @@ local function create()
 	end)
 	frame.updateHit:SetScript("OnLeave", GameTooltip_Hide)
 	frame.updateHit:Hide()
-	frame.close = S.Button(bar, "X", 22, 22, function() frame:Hide() end, S.CLOSE)
+	frame.close = S.Button(bar, "X", 24, 24, function() frame:Hide() end, S.CLOSE)
 	frame.close:SetPoint("TOPRIGHT", -10, -12)
+
+	-- Left vertical navigation rail (Obsidian surface + right divider)
+	local rail = CreateFrame("Frame", nil, frame)
+	rail:SetPoint("TOPLEFT", 1, -48)
+	rail:SetSize(156, S.H - 49)
+	S.Fill(rail, C.railBg)
+	local railSep = rail:CreateTexture(nil, "BORDER")
+	railSep:SetPoint("TOPRIGHT")
+	railSep:SetPoint("BOTTOMRIGHT")
+	railSep:SetWidth(1)
+	railSep:SetColorTexture(C.railLine[1], C.railLine[2], C.railLine[3], 1)
+	frame.rail = rail
+
 	frame.tabs = {}
-	local x = -40
-	for i = #Win.TABS, 1, -1 do
-		local t = Win.TABS[i]
-		local b = S.Button(bar, t.label, 86, 26, function() Win.SetTab(t.key) end, S.TAB)
-		-- at least 86 px, wider when the label needs it ("Slot Upgrades"), 10 px padding a side
-		local w = math.max(86, math.ceil((b.label:GetStringWidth() or 0) + 20))
-		b:SetWidth(w)
-		b:SetPoint("TOPRIGHT", x, -10)
-		x = x - w - 6
+	for i, t in ipairs(Win.TABS) do
+		local b = S.NavButton(rail, t.icon, t.label, 140, 28, function() Win.SetTab(t.key) end)
+		b:SetPoint("TOPLEFT", 8, -10 - (i - 1) * 30)
 		frame.tabs[t.key] = b
 	end
 	local A = S.CONTENT
 	frame.content = S.Panel(frame, A.x, A.y, A.w, A.h, C.table, C.cardBorder)
-	if Win.CreateHeader then Win.CreateHeader(frame) end -- Task 3.4
-	if Win.CreateLeft then Win.CreateLeft(frame) end -- Task 3.5
-	if Win.CreateBottom then Win.CreateBottom(frame) end -- Task 3.6
+	if Win.CreateHeader then Win.CreateHeader(frame) end -- compact integrated top bar + bottom-left score card
+	if Win.CreateLeft then Win.CreateLeft(frame) end -- context-aware Sources/Show filters inside the left rail
+	if Win.CreateBottom then Win.CreateBottom(frame) end -- sleek bottom equipped gear dock + top weights card
 	-- the resize grip (the chat frame's size grabber), bottom right
 	local grip = CreateFrame("Button", nil, frame)
 	grip:SetSize(16, 16)
@@ -417,21 +435,28 @@ function Win.AheadList()
 	return out
 end
 
--- Everything at the window's size W x H (on create and OnSizeChanged): the title bar, the header
--- cards (the progress card takes the width), the content area and its tabs, the bottom strip (the
--- equipped icons grow with it, the weights card keeps the right edge).
+-- Everything at the window's size W x H (on create and OnSizeChanged): the integrated top bar,
+-- left navigation rail, content stage and its tabs, and the bottom equipped dock + weights card.
 function Win.Layout(W, H)
 	local f = frame
 	if not (f and W and H and W > 0 and H > 0) then return end
 	f.bar:SetWidth(W)
+	if f.rail then f.rail:SetSize(156, math.max(200, H - 49)) end
 	local h = f.header
 	if h then
-		local w3 = W - 544
-		h.c3:SetWidth(w3)
-		h.trackW = w3 - 112
+		local specW = math.min(256, math.max(206, math.floor((W - 350) * 0.45)))
+		S.Place(h.specCard, "TOPLEFT", 166, -7)
+		h.specCard:SetSize(specW, 34)
+		h.who:SetWidth(specW - 42)
+		h.spec:SetWidth(specW - 42)
+		local aheadX = W - 174
+		S.Place(h.c4, "TOPLEFT", aheadX, -11)
+		local c3x = 166 + specW + 8
+		local w3 = math.max(120, aheadX - c3x - 8)
+		S.Place(h.c3, "TOPLEFT", c3x, -7)
+		h.c3:SetSize(w3, 34)
+		h.trackW = math.max(36, w3 - 16)
 		h.track:SetWidth(h.trackW)
-		S.Place(h.progress, "TOPLEFT", 10 + h.trackW + 8, -31, w3 - (10 + h.trackW + 8) - 6)
-		S.Place(h.c4, "TOPLEFT", W - 176, -52)
 		if h.fill:IsShown() and h.done then h.fill:SetWidth(math.max(1, h.trackW * h.done)) end
 	end
 	local A = S.Content(W, H)
@@ -442,16 +467,21 @@ function Win.Layout(W, H)
 		if def and def.layout then def.layout(p, A.w, A.h) end
 	end
 	if f.eq then
-		local y = -(H - 100)
-		local eqW = W - 24 - 8 - Win.WEIGHTS_W
-		S.Place(f.eq, "TOPLEFT", 12, y)
-		f.eq:SetSize(eqW, 88)
-		S.Place(f.wc, "TOPLEFT", W - 12 - Win.WEIGHTS_W, y)
-		f.wc:SetSize(Win.WEIGHTS_W, 88)
+		local y = -(H - 86)
+		local onWeights = ns.Options and ns.Options.View and ns.Options.View().tab == "weights"
+		local showWc = not onWeights and (W >= 820)
+		if f.wc then f.wc:SetShown(showWc) end
+		local eqW = showWc and (W - A.x - 10 - 8 - Win.WEIGHTS_W) or (W - A.x - 10)
+		S.Place(f.eq, "TOPLEFT", A.x, y)
+		f.eq:SetSize(eqW, 78)
+		if showWc and f.wc then
+			S.Place(f.wc, "TOPLEFT", W - 10 - Win.WEIGHTS_W, y)
+			f.wc:SetSize(Win.WEIGHTS_W, 78)
+		end
 		local step = math.floor((eqW - 16) / #f.slots)
-		local size = math.min(32, step - 2)
+		local size = math.min(30, math.max(18, step - 2))
 		for i, b in ipairs(f.slots) do
-			S.Place(b, "TOPLEFT", 8 + (i - 1) * step, -26)
+			S.Place(b, "TOPLEFT", 8 + (i - 1) * step, -24)
 			b:SetSize(size, size)
 		end
 	end
@@ -460,22 +490,25 @@ end
 function Win.CreateHeader(f)
 	local h = {}
 	f.header = h
-	local c1 = S.Panel(f, 12, -52, 220, 62)
+	-- Compact clickable Character + Spec pill inside the top bar
+	local c1 = S.Panel(f.bar, 166, -7, 256, 34, C.card, C.cardBorder)
 	h.classIcon = c1:CreateTexture(nil, "ARTWORK")
-	h.classIcon:SetSize(44, 44)
-	h.classIcon:SetPoint("TOPLEFT", 8, -9)
+	h.classIcon:SetSize(24, 24)
+	h.classIcon:SetPoint("TOPLEFT", 6, -5)
 	h.classIcon:SetTexture("Interface\\TargetingFrame\\UI-Classes-Circles")
 	h.classFrame = S.Frame(c1, h.classIcon, C.gold)
-	h.who = S.Text(c1, 15, C.white)
-	h.who:SetPoint("TOPLEFT", 60, -14)
-	h.spec = S.Text(c1, 13, C.sub)
-	h.spec:SetPoint("TOPLEFT", 60, -34)
-	h.spec:SetWidth(152)
-	-- dual spec: the card switches the window between the active spec and the other one
+	h.who = S.Text(c1, 12, C.white)
+	h.who:SetPoint("TOPLEFT", 36, -4)
+	h.who:SetWidth(214)
+	h.spec = S.Text(c1, 11, C.gold)
+	h.spec:SetPoint("TOPLEFT", 36, -18)
+	h.spec:SetWidth(214)
+	-- dual spec / off-spec: clicking switches the window between active spec and other/off-spec
 	h.specCard = c1
 	c1:EnableMouse(true)
 	c1:SetScript("OnMouseUp", function() Win.ToggleSpecView() end)
 	c1:SetScript("OnEnter", function(self)
+		S.SetBorder(self.border, C.gold)
 		local line = Win.SpecViewTip()
 		if not line then return end
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -483,19 +516,31 @@ function Win.CreateHeader(f)
 		GameTooltip:AddLine(line, 0.8, 0.8, 0.8, true)
 		GameTooltip:Show()
 	end)
-	c1:SetScript("OnLeave", GameTooltip_Hide)
-	local c2 = S.Panel(f, 240, -52, 112, 62)
-	local l2 = S.Text(c2, 11, C.label)
-	l2:SetPoint("TOP", 0, -6)
+	c1:SetScript("OnLeave", function(self)
+		S.SetBorder(self.border, C.cardBorder)
+		GameTooltip_Hide()
+	end)
+
+	-- Gear Score card anchored at the bottom of the left navigation rail
+	local c2 = CreateFrame("Frame", nil, f.rail)
+	c2:SetPoint("BOTTOMLEFT", 8, 8)
+	c2:SetSize(140, 58)
+	c2.bg = S.Fill(c2, C.card)
+	c2.border = S.Border(c2, C.gold)
+	h.scoreCard = c2
+	local l2 = S.Text(c2, 10, C.label)
+	l2:SetPoint("TOP", 0, -8)
+	l2:SetJustifyH("CENTER")
 	l2:SetText("Gear score")
 	h.scoreLabel = l2
 	h.score = S.Text(c2, 20, C.green)
-	h.score:SetPoint("TOP", 0, -26)
+	h.score:SetPoint("TOP", 0, -24)
+	h.score:SetJustifyH("CENTER")
 	c2:EnableMouse(true)
 	c2:SetScript("OnEnter", function(self)
 		local ctx = ns.Context.View()
 		if not ctx then return end
-		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+		GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
 		GameTooltip:AddLine(ctx.other and "Owned set" or "Gear score", 1, 1, 1)
 		GameTooltip:AddLine(format(ctx.other and "The sum of your best items for %s, worn or in the bags, in points of %s (weights of levels %d-%d)."
 			or "%sThe sum of what you wear, in points of %s (weights of levels %d-%d).", ctx.other and ns.Spec.Title(ctx.cls, ctx.spec) or "",
@@ -503,22 +548,28 @@ function Win.CreateHeader(f)
 		GameTooltip:Show()
 	end)
 	c2:SetScript("OnLeave", GameTooltip_Hide)
-	local c3 = S.Panel(f, 360, -52, 236, 62)
+
+	-- Compact Plan Progress pill inside the top bar
+	local c3 = S.Panel(f.bar, 430, -7, 368, 34, C.card, C.cardBorder)
 	h.c3 = c3
-	local l3 = S.Text(c3, 11, C.label)
-	l3:SetPoint("TOPLEFT", 8, -6)
+	local l3 = S.Text(c3, 10, C.label)
+	l3:SetPoint("TOPLEFT", 8, -4)
+	l3:SetWidth(116)
 	l3:SetText("Gear plan progress")
+	h.progress = S.Text(c3, 10, C.white)
+	h.progress:SetPoint("TOPRIGHT", -8, -4)
+	h.progress:SetWidth(86)
+	h.progress:SetJustifyH("RIGHT")
 	h.track = CreateFrame("Frame", nil, c3)
-	h.track:SetPoint("TOPLEFT", 10, -30)
-	h.track:SetSize(150, 14)
+	h.track:SetPoint("TOPLEFT", 8, -20)
+	h.track:SetSize(352, 7)
 	S.Fill(h.track, C.barTrack)
 	S.Border(h.track, C.inner)
 	h.fill = h.track:CreateTexture(nil, "ARTWORK")
 	h.fill:SetPoint("TOPLEFT")
-	h.fill:SetHeight(14)
-	h.fill:SetColorTexture(C.barFill[1], C.barFill[2], C.barFill[3], 1)
-	h.progress = S.Text(c3, 11, C.white)
-	h.trackW = 150
+	h.fill:SetHeight(7)
+	S.ApplyGradient(h.fill, C.barFill, C.barEnd)
+	h.trackW = 352
 	c3:EnableMouse(true)
 	c3:SetScript("OnEnter", function(self)
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -527,13 +578,15 @@ function Win.CreateHeader(f)
 		GameTooltip:Show()
 	end)
 	c3:SetScript("OnLeave", GameTooltip_Hide)
-	local c4 = S.Panel(f, 604, -52, 164, 62)
+
+	-- Look Ahead dropdown pill right next to the close button inside the top bar
+	local c4 = CreateFrame("Frame", nil, f.bar)
+	c4:SetPoint("TOPLEFT", S.W - 174, -11)
+	c4:SetSize(132, 26)
 	h.c4 = c4
-	local l4 = S.Text(c4, 11, C.label)
-	l4:SetPoint("TOPLEFT", 8, -6)
-	l4:SetText("Look ahead")
-	h.ahead = S.Dropdown(c4, 146, 24, Win.AheadList, function(a) return ns.Options.View().ahead == a end, Win.SetAhead)
-	h.ahead:SetPoint("TOPLEFT", 8, -28)
+	h.ahead = S.Dropdown(c4, 132, 26, Win.AheadList, function(a) return ns.Options.View().ahead == a end, Win.SetAhead)
+	h.ahead:SetPoint("TOPLEFT", 0, 0)
+	h.ahead.tip = "Look ahead: also show gear up to this many levels above yours"
 end
 
 -- Dual spec: the header's spec line. One spec: "<Spec>" (+ " (auto)" unless chosen). Two: "<Active> / <Other>",
@@ -608,31 +661,50 @@ end
 Win.KIND_ROWS = { { "quest", "Quests" }, { "dungeon", "Dungeons" }, { "crafted", "Crafting" }, { "vendor", "Vendor" }, { "world", "BoE / World" } }
 Win.SHOW_ROWS = { { "all", "All gear" }, { "upgrades", "Upgrades only" }, { "wishlist", "Wishlist" } }
 function Win.CreateLeft(f)
-	local box = S.Panel(f, 12, -122, 122, 160)
-	local t = S.Text(box, 13, C.white)
-	t:SetPoint("TOPLEFT", 8, -8)
+	-- Context-aware Sources + Show filters tucked cleanly inside the left rail (hidden on Weights & Settings)
+	local fg = CreateFrame("Frame", nil, f.rail)
+	fg:SetPoint("TOPLEFT", 0, -162)
+	fg:SetSize(154, 210)
+	f.filterGroup = fg
+
+	local sep1 = fg:CreateTexture(nil, "BORDER")
+	sep1:SetPoint("TOPLEFT", 10, 0)
+	sep1:SetPoint("TOPRIGHT", -10, 0)
+	sep1:SetHeight(1)
+	sep1:SetColorTexture(C.railLine[1], C.railLine[2], C.railLine[3], 1)
+
+	local t = S.Text(fg, 11, C.gold)
+	t:SetPoint("TOPLEFT", 12, -8)
 	t:SetText("Sources")
 	f.checks = {}
 	for i, k in ipairs(Win.KIND_ROWS) do
-		local b = S.Check(box, k[2], function(on)
+		local b = S.Check(fg, k[2], function(on)
 			ns.Options.View().filters[k[1]] = on
 			Win.Refresh()
 		end)
-		b:SetPoint("TOPLEFT", 8, -30 - (i - 1) * 24)
+		b:SetSize(134, 18)
+		b:SetPoint("TOPLEFT", 12, -24 - (i - 1) * 19)
 		b.kind = k[1]
 		f.checks[i] = b
 	end
-	local box2 = S.Panel(f, 12, -290, 122, 100)
-	local t2 = S.Text(box2, 13, C.white)
-	t2:SetPoint("TOPLEFT", 8, -8)
+
+	local sep2 = fg:CreateTexture(nil, "BORDER")
+	sep2:SetPoint("TOPLEFT", 10, -124)
+	sep2:SetPoint("TOPRIGHT", -10, -124)
+	sep2:SetHeight(1)
+	sep2:SetColorTexture(C.railLine[1], C.railLine[2], C.railLine[3], 1)
+
+	local t2 = S.Text(fg, 11, C.gold)
+	t2:SetPoint("TOPLEFT", 12, -132)
 	t2:SetText("Show")
 	f.radios = {}
 	for i, k in ipairs(Win.SHOW_ROWS) do
-		local b = S.Radio(box2, k[2], function()
+		local b = S.Radio(fg, k[2], function()
 			ns.Options.View().show = k[1]
 			Win.Refresh()
 		end)
-		b:SetPoint("TOPLEFT", 4, -28 - (i - 1) * 22)
+		b:SetSize(136, 18)
+		b:SetPoint("TOPLEFT", 8, -148 - (i - 1) * 19)
 		b.show = k[1]
 		f.radios[i] = b
 	end
@@ -644,7 +716,7 @@ function Win.UpdateLeft(f)
 end
 
 Win.EQUIP_SLOTS = { 1, 2, 3, 15, 5, 9, 10, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18 }
-Win.WEIGHTS_W = 320 -- the weights card (two values a line); the equipped strip takes the rest
+Win.WEIGHTS_W = 280 -- the compact top-weights card; hidden on the Weights tab so the gear dock spans full width
 -- An empty slot's own art (C_PaperDollInfo.GetInventorySlotInfoForInvSlot's slotTexture, a fileID),
 -- else the backpack's empty slot.
 function Win.EmptySlotArt(slot)
@@ -700,30 +772,35 @@ function Win.AHLine(slot)
 	return format("AH: %s %s (%s)", r.c.inst.name or "?", S.Signed(r.gain), S.Money(r.price))
 end
 function Win.CreateBottom(f)
-	local eq = S.Panel(f, 12, -400, 470, 88)
+	local eq = S.Panel(f, S.CONTENT.x, -(S.H - 86), 510, 78)
 	f.eq = eq
-	f.eqTitle = S.Text(eq, 12, C.white)
-	f.eqTitle:SetPoint("TOPLEFT", 8, -6)
-	-- the legend of the dots on the icons (textures: the client font may not have a round dot)
+	f.eqTitle = S.Text(eq, 11, C.gold)
+	f.eqTitle:SetPoint("TOPLEFT", 10, -6)
+	-- the legend of the dots on the icons (right of title / bottom strip)
 	f.legend = {}
-	local x = 8
+	local x = 10
 	for _, l in ipairs({ { C.green, "suggested upgrade" }, { C.pick, "your pick" } }) do
-		local dot = S.Dot(eq, 8, l[1])
-		dot:SetPoint("TOPLEFT", x, -70)
+		local dot = S.Dot(eq, 7, l[1])
+		dot:SetPoint("TOPLEFT", x, -62)
 		local t = S.Text(eq, 10, C.label)
-		t:SetPoint("TOPLEFT", x + 11, -68)
+		t:SetPoint("TOPLEFT", x + 10, -60)
 		t:SetText(l[2])
 		f.legend[#f.legend + 1] = t
-		x = x + 11 + (l[2] == "your pick" and 60 or 104) + 10
+		x = x + 10 + (l[2] == "your pick" and 58 or 102) + 10
 	end
+	local eqHint = S.Text(eq, 10, C.dim)
+	eqHint:SetPoint("TOPRIGHT", -10, -6)
+	eqHint:SetJustifyH("RIGHT")
+	eqHint:SetText("Click any slot for upgrades")
 	f.slots = {}
 	for i, slot in ipairs(Win.EQUIP_SLOTS) do
 		local b = CreateFrame("Button", nil, eq)
-		b:SetSize(24, 24)
-		b:SetPoint("TOPLEFT", 8 + (i - 1) * 26, -26)
+		b:SetSize(28, 28)
+		b:SetPoint("TOPLEFT", 8 + (i - 1) * 30, -24)
 		b.slot = slot
 		b.icon = b:CreateTexture(nil, "ARTWORK")
 		b.icon:SetAllPoints()
+		if b.icon.SetTexCoord then b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 		b.border = S.Border(b, C.cardBorder)
 		b.badge = S.Dot(b, 10)
 		b.badge:SetPoint("TOPRIGHT", 3, 3)
@@ -746,34 +823,34 @@ function Win.CreateBottom(f)
 		end)
 		f.slots[i] = b
 	end
-	local wc = S.Panel(f, 490, -400, Win.WEIGHTS_W, 88)
+	local wc = S.Panel(f, S.W - 10 - Win.WEIGHTS_W, -(S.H - 86), Win.WEIGHTS_W, 78)
 	f.wc = wc
-	f.wTitle = S.Text(wc, 12, C.white)
-	f.wTitle:SetPoint("TOPLEFT", 8, -6)
+	f.wTitle = S.Text(wc, 11, C.gold)
+	f.wTitle:SetPoint("TOPLEFT", 10, -6)
 	-- the top four weights, two a line: name (short) and value
 	f.wCells = {}
-	local cw = (Win.WEIGHTS_W - 24) / 2
+	local cw = (Win.WEIGHTS_W - 26) / 2
 	for i = 1, 4 do
 		local col, line = (i - 1) % 2, math.floor((i - 1) / 2)
-		local cx, cy = 8 + col * (cw + 8), -28 - line * 17
-		local name = S.Text(wc, 11, C.white)
+		local cx, cy = 10 + col * (cw + 6), -24 - line * 16
+		local name = S.Text(wc, 11, C.text)
 		name:SetPoint("TOPLEFT", cx, cy)
-		name:SetWidth(cw - 40)
+		name:SetWidth(cw - 36)
 		local value = S.Text(wc, 11, C.green)
-		value:SetPoint("TOPLEFT", cx + cw - 38, cy)
-		value:SetWidth(38)
+		value:SetPoint("TOPLEFT", cx + cw - 34, cy)
+		value:SetWidth(34)
 		value:SetJustifyH("RIGHT")
 		f.wCells[i] = { name = name, value = value }
 	end
 	f.wSub = S.Text(wc, 10, C.label)
-	f.wSub:SetPoint("TOPLEFT", 8, -66)
-	f.wSub:SetWidth(Win.WEIGHTS_W - 16)
-	f.pencil = S.Button(wc, "", 20, 20, function() Win.SetTab("weights") end, S.ACTION)
-	f.pencil:SetPoint("TOPRIGHT", -6, -6)
+	f.wSub:SetPoint("TOPLEFT", 10, -60)
+	f.wSub:SetWidth(Win.WEIGHTS_W - 20)
+	f.pencil = S.Button(wc, "", 20, 18, function() Win.SetTab("weights") end, S.ACTION)
+	f.pencil:SetPoint("TOPRIGHT", -6, -4)
 	f.pencil.tip = "Weights and spec"
 	local pen = f.pencil:CreateTexture(nil, "OVERLAY")
 	pen:SetTexture("Interface\\Buttons\\UI-GuildButton-PublicNote-Up")
-	pen:SetSize(14, 14)
+	pen:SetSize(13, 13)
 	pen:SetPoint("CENTER")
 end
 
@@ -939,24 +1016,27 @@ function Win.RowLines(r, ctx, band, hint, extra)
 	local inst = r.c.inst
 	-- (an auction row whose suffix is known is the auction's own: r.suffixKnown)
 	if inst.suffix and not r.suffixKnown then GameTooltip:AddLine("scored with its best suffix for this spec: " .. inst.suffix, 0.6, 0.6, 0.6) end
-	GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), 1, 0.82, 0, 1, 1, 1)
-	local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
-	for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
-		local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
-		GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), 0.7, 0.7, 0.7, 0.7, 0.7, 0.7)
+	local cardDrawn = ns.Tooltip and ns.Tooltip.RenderRowCard and ns.Tooltip.RenderRowCard(GameTooltip, r, ctx, band)
+	if not cardDrawn then
+		GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), 1, 0.82, 0, 1, 1, 1)
+		local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
+		for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
+			local name = (ns.DATA.statLabels[p[1]] or p[1]) .. (p[1] ~= p[3] and (" as " .. (ns.DATA.statLabels[p[3]] or p[3])) or "")
+			GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), 0.7, 0.7, 0.7, 0.7, 0.7, 0.7)
+		end
+		local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
+		local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
+		local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
+		GameTooltip:AddDoubleLine(gainLabel, format("%+.2f", r.gain) .. (r.base and r.base > 0.01
+			and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), 1, 1, 1, 0.3, 1, 0.3)
+		if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), 0.6, 0.6, 0.6, true) end
+		if r.note then GameTooltip:AddLine(r.note, 0.6, 0.6, 0.6, true) end
+		if vsOwned then GameTooltip:AddLine("compared with " .. vsOwned .. " (Settings: " .. Win.OWNED_SWITCH .. ")", 0.6, 0.6, 0.6, true) end
 	end
-	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
-	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
-	local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
-	GameTooltip:AddDoubleLine(gainLabel, format("%+.2f", r.gain) .. (r.base and r.base > 0.01
-		and format(" (%s)", ns.Style.Pct(r.gain, r.base)) or ""), 1, 1, 1, 0.3, 1, 0.3)
-	if (r.at or 0) > 0 and band then GameTooltip:AddLine(format("level %d item: scored with the weights of levels %d-%d", r.at, band.lo, band.band.upTo), 0.6, 0.6, 0.6, true) end
-	if r.note then GameTooltip:AddLine(r.note, 0.6, 0.6, 0.6, true) end
-	if vsOwned then GameTooltip:AddLine("compared with " .. vsOwned .. " (Settings: " .. Win.OWNED_SWITCH .. ")", 0.6, 0.6, 0.6, true) end
 	local pick = ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick and pick == ns.Browser.KeyOf(r.c.inst) then GameTooltip:AddLine("Your pick for " .. r.slot.label, 1, 0.82, 0) end
 	if ns.Wishlist.Has(r.c.inst) then GameTooltip:AddLine("|A:auctionhouse-icon-favorite:12:12|a On your wishlist", 1, 0.82, 0) end
-	GameTooltip:AddLine(" ")
+	if not cardDrawn then GameTooltip:AddLine(" ") end
 	for _, s in ipairs(r.c.sources) do
 		local where = s.where
 		if not where and s.zoneId and state.codex and type(state.codex.Zone) == "function" then

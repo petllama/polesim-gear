@@ -96,7 +96,7 @@ return {
 		local fx = F.load({ db = { window = { point = "CENTER", relPoint = "CENTER", x = 0, y = 0, w = 1050, h = 640 } } })
 		local f = fx.open()
 		T.eq(f.w, 1050); T.eq(f.h, 640)
-		T.eq(fx.ns.Window.frame.content.w, 1050 - 154, "the content follows")
+		T.eq(fx.ns.Window.frame.content.w, 1050 - 174, "the content follows")
 		fx.done()
 		-- a saved size out of bounds (a smaller screen, an older save): clamped
 		fx = F.load({ db = { window = { point = "CENTER", x = 0, y = 0, w = 300, h = 9000 } } })
@@ -113,14 +113,14 @@ return {
 		local rows, p = showRows(fx)
 		local before = rows[1].plan.name.w
 		resize(f, 1200, 700)
-		T.eq(f.content.w, 1200 - 154); T.eq(f.content.h, 700 - 230)
+		T.eq(f.content.w, 1200 - 174); T.eq(f.content.h, 700 - 148)
 		T.eq(p.list.w, f.content.w - 10, "the list stretches"); T.eq(p.list.h, f.content.h - 20)
 		T.ok(rows[1].plan.name.w > before, "rows in view take the new width without a redraw")
 		T.eq(rows[1].delta.w, rows[2].delta.w)
 		noOverlap(rows[1], p.list)
 		-- the bottom strip follows the height, the weights card the right edge
-		T.eq(leftOf(f.eq) , 12); T.eq(f.eq.points[#f.eq.points][5] or f.eq.points[#f.eq.points][3], -(700 - 100))
-		T.eq(leftOf(f.wc) + f.wc.w, 1200 - 12)
+		T.eq(leftOf(f.eq), 164); T.eq(f.eq.points[#f.eq.points][5] or f.eq.points[#f.eq.points][3], -(700 - 86))
+		T.eq(leftOf(f.wc) + f.wc.w, 1200 - 10)
 		fx.done()
 	end,
 	nothing_cut_at_default_and_min = function()
@@ -146,24 +146,25 @@ return {
 		T.eq(rows[2].cur.name:IsVisible(), true, "current item name at the default size")
 		fx.done()
 	end,
-	-- tab buttons: every label fits its button (button labels have no width, so U.overflows misses them;
-	-- "Slot Upgrades" was cut in a 86 px button), no overlap, and the row clears the title at 780 px
+	-- left-rail vertical navigation buttons: every label fits inside its button after the icon,
+	-- no vertical overlap, and the last button clears the Sources/Show filter section below it
 	tab_labels_fit = function()
 		local fx = F.load()
 		local U = fx.U
 		local f = fx.open()
 		resize(f, 780, 500)
-		local prevLeft
-		for i = #fx.ns.Window.TABS, 1, -1 do
+		local prevBottom
+		for i = 1, #fx.ns.Window.TABS do
 			local b = f.tabs[fx.ns.Window.TABS[i].key]
 			local label = b.label.text
-			T.ok(U.textWidth(label, 12) <= b.w - 12, label .. " fits " .. b.w .. " px")
-			local _, x = b:GetPoint(1)
-			local right = 780 + x -- TOPRIGHT offset from the frame's right edge
-			if prevLeft then T.ok(right <= prevLeft - 4, label .. " leaves a gap to the next tab") end
-			prevLeft = right - b.w
+			T.ok(U.textWidth(label, 12) <= b.w - 38, label .. " fits " .. (b.w - 38) .. " px")
+			local _, _, y = b:GetPoint(1)
+			local top = -y
+			if prevBottom then T.ok(top >= prevBottom, label .. " does not overlap previous tab") end
+			prevBottom = top + b.h
 		end
-		T.ok(prevLeft >= 56 + U.textWidth("PoleSim Gear", 20) + 16, "tabs clear the title: " .. prevLeft)
+		local _, _, fgY = f.filterGroup:GetPoint(1)
+		T.ok(prevBottom <= -fgY, "nav buttons clear the filter group: " .. prevBottom .. " <= " .. (-fgY))
 		fx.done()
 	end,
 	-- Settings switches: every label fits its click area (labels have no width, so U.overflows misses

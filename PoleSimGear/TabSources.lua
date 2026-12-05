@@ -278,13 +278,18 @@ end
 
 function Tab.Create(parent)
 	local p = CreateFrame("Frame", nil, parent)
+	local topBar = CreateFrame("Frame", nil, p)
+	topBar:SetPoint("TOPLEFT")
+	topBar:SetPoint("TOPRIGHT")
+	topBar:SetHeight(30)
+	S.Fill(topBar, C.head)
 	p.pills = {}
 	for i, k in ipairs(Tab.KINDS) do
-		local b = S.Button(p, k[2], 118, 22, function()
+		local b = S.Button(topBar, k[2], 112, 22, function()
 			view.kind, view.group = k[1], nil
 			ns.Window.Refresh()
-		end, S.TAB)
-		b:SetPoint("TOPLEFT", 4 + (i - 1) * 124, -4)
+		end, S.SORT)
+		b:SetPoint("TOPLEFT", 6 + (i - 1) * 118, -4)
 		b.kind, b.base = k[1], k[2]
 		p.pills[i] = b
 	end
@@ -339,7 +344,7 @@ function Tab.Refresh(p)
 	local g = Tab.Groups()
 	for _, b in ipairs(p.pills) do
 		b.label:SetText(g and format("%s %d", b.base, count(g, b.kind)) or b.base)
-		S.SetColours(b, b.kind == view.kind and S.TAB_ON or S.TAB)
+		S.SetColours(b, b.kind == view.kind and S.SORT_ON or S.SORT)
 	end
 	if Tab.RefreshLists then Tab.RefreshLists(p, g) end
 end

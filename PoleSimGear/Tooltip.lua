@@ -447,6 +447,36 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 	end
 end
 
+-- Embedded visual card for window/AH row tooltips (Gear Plan, Slot Upgrades, Sources, Auction House).
+-- Returns true if the visual card was rendered, false to fall back to plain text lines.
+function Tooltip.RenderRowCard(tooltip, r, ctx, band)
+	if not (type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip and tooltip.GetWidth) then
+		return false
+	end
+	if not (r and r.c and r.c.inst and ctx) then return false end
+	local inst = r.c.inst
+	local use = band or ctx
+	local slotId = r.slot and r.slot.slot
+	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
+	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(use.worn or ctx.worn)
+	local cmp = {
+		score = r.c.score or 0,
+		gain = r.gain or 0,
+		base = r.base or 0,
+		slot = slotId,
+		note = r.note,
+		vsOwned = vsOwned and true or false,
+	}
+	local o = not ctx.other and ns.Context.Other and ns.Context.Other()
+	local ohit
+	if o and inst and ns.Equip and ns.Equip.Compare then
+		local oc = ns.Equip.Compare(inst, o.worn, o.w, o.cls, o.band and o.band.style, o.canDw)
+		if oc then ohit = { inst, oc } end
+	end
+	renderCard(tooltip, cmp, inst, use, ohit, o, IsShiftKeyDown())
+	return true
+end
+
 -- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown
 -- for any starred item whether or not it is scored and whatever the switch says (one line).
 local function scoreLines(tooltip, link)
