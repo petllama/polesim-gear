@@ -116,8 +116,61 @@ local function fill(row, r)
 end
 P._fill = fill
 
--- The row tooltip: the game's item tooltip (with the row's suffix), PoleSim's lines (Window.RowLines),
--- then the auction house's: price, gain per gold, the weapon set's partner, any-suffix rows.
+-- Structured auction details for the docked Obsidian & Gold PoleSim Gear tooltip card.
+function P.CardDetails(r, ctx)
+	local out = {}
+	local at = ns.AH.Restored()
+	local qTxt = r.quantity and r.quantity > 1 and format(" (%d listed)", r.quantity) or ""
+	out[#out + 1] = { left = (at and "Auction (old)" or "Auction") .. qTxt, right = S.Money(r.price),
+		lc = at and C.orange or C.label, rc = at and C.orange or C.white }
+	out[#out + 1] = { left = "Gain per gold", right = format("%+.2f", r.value), lc = C.label, rc = C.green }
+	if r.partner then
+		out[#out + 1] = { left = "Weapon set", right = S.Money(r.setPrice or r.price) .. " total", lc = P.SET, rc = P.SET }
+		out[#out + 1] = { text = format("+ %s (%s)", partnerName(r), S.Money(r.partner.price)),
+			c = { 0.62, 0.88, 0.84 }, size = 10 }
+	end
+	local h = r.history
+	if h and h.deal then
+		out[#out + 1] = { left = format("Deal: %d%% below usual", math.floor(h.pct * 100 + 0.5)),
+			right = format("med %s (%dd)", S.Money(math.floor(h.median + 0.5)), h.days), lc = P.DEAL, rc = C.sub }
+	elseif h then
+		out[#out + 1] = { left = format("Usual (%dd median)", h.days),
+			right = S.Money(math.floor(h.median + 0.5)), lc = C.label, rc = C.sub }
+	end
+	if h and h.lowest then
+		out[#out + 1] = { text = format("Lowest price seen in %d days of scans", h.days), c = C.pick, size = 10 }
+	end
+	if r.empty then
+		out[#out + 1] = { text = "Fills an empty equipment slot", c = C.pick, size = 10 }
+	end
+	local pick = r.slot and ns.Plan and ns.Plan.Get(ctx.spec, r.slot.key)
+	if pick and pick == ns.Browser.KeyOf(r.c.inst) then
+		out[#out + 1] = { text = "Your pick for " .. r.slot.label, c = C.gold, size = 10 }
+	end
+	if ns.Wishlist and ns.Wishlist.Has(r.c.inst) then
+		out[#out + 1] = { text = "|A:auctionhouse-icon-favorite:12:12|a On your wishlist", c = C.gold, size = 10 }
+	end
+	if ctx.other then
+		out[#out + 1] = { text = format("Scored for %s (vs best owned, bags included)", ns.Spec.Title(ctx.cls, ctx.spec)),
+			c = C.blue, size = 10 }
+	end
+	if at then
+		out[#out + 1] = { text = "Last scan " .. ns.AH.Age(at) .. " ago: listings may have changed", c = C.orange, size = 10 }
+	end
+	if r.anySuffix then
+		out[#out + 1] = { text = format("All suffixes grouped: scored with %s; weakest (%s) is %s",
+			r.anySuffix.best or "?", r.anySuffix.worstName or "?", S.Signed(r.anySuffix.worst or 0)), c = C.label, size = 10 }
+	end
+	out[#out + 1] = { divider = true }
+	out[#out + 1] = { text = "Click: open listings, cheapest first (buying is yours)", c = C.label, size = 10 }
+	if r.partner then
+		out[#out + 1] = { text = "Right-click: " .. partnerName(r) .. "'s listings", c = P.SET, size = 10 }
+	end
+	return out
+end
+
+-- The row tooltip: the game's item tooltip (with the row's suffix), plus PoleSim's docked Obsidian & Gold
+-- card containing score, gain, price, gain per gold, weapon set, deal info, and click hints.
 function P.Tooltip(row)
 	local r = row.d
 	local ctx = ctxNow()
@@ -150,8 +203,9 @@ function P.Tooltip(row)
 	end
 	local hint = "Click: its listings in the auction house, cheapest first (buying is yours)"
 	if r.partner then hint = hint .. "\nRight-click: " .. partnerName(r) .. "'s listings" end
+	local details = P.CardDetails(r, ctx)
 	ns.Window.ItemTip(row, r.c.inst, function()
-		ns.Window.RowLines(r, ctx, band, hint, extra)
+		ns.Window.RowLines(r, ctx, band, hint, extra, details)
 	end)
 end
 

@@ -394,6 +394,33 @@ return {
 		GT.lines = {}
 		ns.Tooltip.Add(GT, "cloth")
 		T.eq(d:IsShown(), true, "fallback renders docked visual card cleanly")
+		T.eq(d.detailBox:IsShown(), false, "no detail box on plain bag item")
+		-- AH row details (price, gain/g, weapon set, deal, hints) render inside the docked card
+		local ahRow = {
+			c = { score = 28.8, inst = { id = 4385, inv = 13, c = 2, sc = 15, cm = 0, name = "Honed Stiletto", rl = 25, stats = { sta = 4 }, armor = 0, dps = 10.4 } },
+			gain = 8.6, base = 28.6, empty = true, slot = { key = "mainhand", slot = 16 },
+			note = "with Watcher's Star (AH) over your two-hander",
+		}
+		local details = {
+			{ left = "Auction (4 listed)", right = "4429c" },
+			{ left = "Gain per gold", right = "+2.50" },
+			{ left = "Weapon set", right = "34428c total" },
+			{ text = "+ Watcher's Star (29999c)", size = 10 },
+			{ left = "Deal: 48% below usual", right = "med 8508c (4d)" },
+			{ divider = true },
+			{ text = "Click: open listings, cheapest first", size = 10 },
+		}
+		T.eq(ns.Tooltip.ShowRowCard(GT, ahRow, ctx, ctx, false, details), true)
+		T.eq(d.main.vs.text, "vs empty slot", "empty flag forces vs empty slot")
+		T.eq(d.detailBox:IsShown(), true, "AH details box shown inside docked card")
+		T.eq(d.detailRows[1].l.text, "Auction (4 listed)")
+		T.eq(d.detailRows[1].r.text, "4429c")
+		T.eq(d.detailRows[3].l.text, "Weapon set")
+		T.eq(d.detailRows[3].r.text, "34428c total")
+		T.eq(d.detailDivs[1]:IsShown(), true, "footer divider shown")
+		-- Non-AH tooltip hides detailBox cleanly
+		ns.Tooltip.Add(GT, "cloth")
+		T.eq(d.detailBox:IsShown(), false, "detail box hidden on non-AH item")
 		_G.GameTooltip_InsertFrame = nil
 		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
 		unclient()

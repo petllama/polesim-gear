@@ -161,6 +161,7 @@ end
 -- What the item is compared against ("vs Catacomb Cloak", "vs both hands", "vs empty slot").
 function Tooltip.VsText(cmp, ctx)
 	if not cmp or cmp.equipped or cmp.blocked then return "" end
+	if cmp.empty then return "vs empty slot" end
 	if cmp.note == "replaces main and off hand" then return "vs both hands" end
 	if cmp.vsOwned and ns.Equip and ns.Equip.OwnedText then
 		local t = ns.Equip.OwnedText(ctx.worn)
@@ -323,6 +324,11 @@ local function getDockCard(tooltip)
 	c.body:SetPoint("TOPLEFT", 8, -8)
 	c.body:SetPoint("BOTTOMRIGHT", -8, 8)
 	buildCardInterior(c, c.body)
+	c.detailBox = makeBox(c.body)
+	c.detailBox:SetTheme({ 0.08, 0.10, 0.15, 0.94 }, { 0.22, 0.27, 0.36, 0.92 })
+	c.detailBox:Hide()
+	c.detailRows = {}
+	c.detailDivs = {}
 	c.partDiv = c.body:CreateTexture(nil, "ARTWORK")
 	c.partDiv:SetHeight(1)
 	c.partDiv:SetColorTexture(0.24, 0.28, 0.36, 0.8)
@@ -441,10 +447,114 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 	return totalH
 end
 
-local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift)
+local function setFontSize(fs, size)
+	if fs.GetFont and fs.SetFont then
+		local f, _, fl = fs:GetFont()
+		if f then fs:SetFont(f, size, fl) end
+	end
+end
+
+local function plainLen(s)
+	return #(tostring(s or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""):gsub("|T.-|t", "  "):gsub("|A.-|a", "  "))
+end
+
+local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 	if not (type(CreateFrame) == "function" and tooltip and tooltip.GetObjectType and tooltip:GetObjectType() == "GameTooltip") then return false end
 	local c = getDockCard(tooltip)
 	local totalH = populateCard(c, cmp, inst, ctx, ohit, o, shift, 0)
+	if details and #details > 0 then
+		local box = c.detailBox
+		box:ClearAllPoints()
+		box:SetPoint("TOPLEFT", 0, -(totalH + 4))
+		box:SetPoint("TOPRIGHT", 0, -(totalH + 4))
+		local y, ri, di = 6, 0, 0
+		for _, item in ipairs(details) do
+			if item.divider then
+				di = di + 1
+				local dv = c.detailDivs[di]
+				if not dv then
+					dv = box:CreateTexture(nil, "ARTWORK")
+					dv:SetHeight(1)
+					dv:SetColorTexture(0.22, 0.26, 0.35, 0.85)
+					c.detailDivs[di] = dv
+				end
+				dv:ClearAllPoints()
+				dv:SetPoint("TOPLEFT", 8, -(y + 2))
+				dv:SetPoint("TOPRIGHT", -8, -(y + 2))
+				dv:Show()
+				y = y + 7
+			elseif item.left ~= nil then
+				ri = ri + 1
+				local dr = c.detailRows[ri]
+				if not dr then
+					dr = {
+						l = makeText(box, "GameFontHighlightSmall", 11, 0.72, 0.76, 0.83),
+						r = makeText(box, "GameFontHighlightSmall", 11, 0.92, 0.94, 0.98),
+					}
+					if dr.l.SetJustifyH then dr.l:SetJustifyH("LEFT") end
+					if dr.r.SetJustifyH then dr.r:SetJustifyH("RIGHT") end
+					c.detailRows[ri] = dr
+				end
+				local sz = item.size or 11
+				setFontSize(dr.l, sz); setFontSize(dr.r, sz)
+				if dr.l.SetWordWrap then dr.l:SetWordWrap(false) end
+				dr.l:ClearAllPoints(); dr.r:ClearAllPoints()
+				dr.r:SetPoint("TOPRIGHT", -8, -y)
+				dr.l:SetPoint("TOPLEFT", 8, -y)
+				dr.l:SetPoint("RIGHT", dr.r, "LEFT", -8, 0)
+				local lc = item.lc or { 0.65, 0.70, 0.78 }
+				local rc = item.rc or { 0.92, 0.94, 0.98 }
+				dr.l:SetTextColor(lc[1], lc[2], lc[3])
+				dr.r:SetTextColor(rc[1], rc[2], rc[3])
+				dr.l:SetText(item.left)
+				dr.r:SetText(item.right or "")
+				dr.l:Show(); dr.r:Show()
+				y = y + sz + 4
+			elseif item.text then
+				ri = ri + 1
+				local dr = c.detailRows[ri]
+				if not dr then
+					dr = {
+						l = makeText(box, "GameFontHighlightSmall", 10, 0.72, 0.76, 0.83),
+						r = makeText(box, "GameFontHighlightSmall", 10, 0.92, 0.94, 0.98),
+					}
+					if dr.l.SetJustifyH then dr.l:SetJustifyH("LEFT") end
+					if dr.r.SetJustifyH then dr.r:SetJustifyH("RIGHT") end
+					c.detailRows[ri] = dr
+				end
+				local sz = item.size or 10
+				setFontSize(dr.l, sz)
+				if dr.l.SetWordWrap then dr.l:SetWordWrap(true) end
+				dr.r:Hide()
+				dr.l:ClearAllPoints()
+				dr.l:SetWidth(CARD_W - 16)
+				local tc = item.c or { 0.68, 0.72, 0.80 }
+				dr.l:SetTextColor(tc[1], tc[2], tc[3])
+				dr.l:SetText(item.text)
+				local sh = dr.l.GetStringHeight and dr.l:GetStringHeight()
+				local h
+				if type(sh) == "number" and not secret(sh) and sh > 0 then
+					h = math.ceil(sh)
+				else
+					h = math.max(1, math.ceil(plainLen(item.text) / 40)) * (sz + 3)
+				end
+				dr.l:SetPoint("TOPLEFT", 8, -y)
+				dr.l:SetPoint("TOPRIGHT", -8, -y)
+				dr.l:Show()
+				y = y + math.max(sz + 3, h) + 3
+			end
+		end
+		for i = ri + 1, #c.detailRows do c.detailRows[i].l:Hide(); c.detailRows[i].r:Hide() end
+		for i = di + 1, #c.detailDivs do c.detailDivs[i]:Hide() end
+		local boxH = y + 4
+		box:SetHeight(boxH)
+		box:Show()
+		totalH = totalH + 4 + boxH
+	else
+		c.detailBox:Hide()
+		for i = 1, #c.detailRows do c.detailRows[i].l:Hide(); c.detailRows[i].r:Hide() end
+		for i = 1, #c.detailDivs do c.detailDivs[i]:Hide() end
+	end
 	local rows = {}
 	if shift then
 		local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
@@ -518,7 +628,7 @@ end
 
 -- Show the docked visual score card for Main Window / AH Panel row tooltips (never calls
 -- GameTooltip_InsertFrame, so it is 100% immune to WoW 12.0 secret-value taint errors).
-function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift)
+function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 	if not (r and r.c and r.c.inst and ctx) then return false end
 	local inst = r.c.inst
 	local use = band or ctx
@@ -530,6 +640,7 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift)
 		gain = r.gain or 0,
 		base = r.base or 0,
 		slot = slotId,
+		empty = r.empty and true or false,
 		note = r.note,
 		vsOwned = vsOwned and true or false,
 		reqLevel = (inst.rl or 0) > (ctx.level or 0) and inst.rl or nil,
@@ -540,7 +651,7 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift)
 		local oc = ns.Equip.Compare(inst, o.w, o.cls, o.worn, o.canDw, o.rules)
 		if oc then ohit = { inst, oc } end
 	end
-	return showDockCard(tooltip, cmp, inst, use, ohit, o, shift)
+	return showDockCard(tooltip, cmp, inst, use, ohit, o, shift, details)
 end
 
 -- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown

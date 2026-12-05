@@ -1093,11 +1093,14 @@ end
 -- The window's lines of an item row's tooltip (below the game's item tooltip).
 -- Docks the Obsidian & Gold visual score card directly below GameTooltip (parented to UIParent,
 -- never GameTooltip_InsertFrame, so it never triggers WoW 12.0 secret-value taint errors).
-function Win.RowLines(r, ctx, band, hint, extra)
+-- When `cardDetails` is supplied (e.g. AH panel rows) and the docked card is shown, all extra
+-- details and hints render inside the docked card instead of raw GameTooltip:AddLine text.
+function Win.RowLines(r, ctx, band, hint, extra, cardDetails)
 	local inst = r.c.inst
+	local cardShown = ns.Tooltip and ns.Tooltip.ShowRowCard and ns.Tooltip.ShowRowCard(GameTooltip, r, ctx, band, shiftHeld(), cardDetails)
+	if cardShown and cardDetails then return end
 	-- (an auction row whose suffix is known is the auction's own: r.suffixKnown)
 	if inst.suffix and not r.suffixKnown then GameTooltip:AddLine("scored with its best suffix for this spec: " .. inst.suffix, C.label[1], C.label[2], C.label[3]) end
-	local cardShown = ns.Tooltip and ns.Tooltip.ShowRowCard and ns.Tooltip.ShowRowCard(GameTooltip, r, ctx, band, shiftHeld())
 	if not cardShown then
 		GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
 		local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")

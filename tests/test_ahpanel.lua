@@ -491,4 +491,27 @@ return {
 		fx.ns.Context.Get = get
 		fx.cleanup()
 	end,
+	-- With a live GameTooltip (GetObjectType == "GameTooltip"), AH row hover puts Auction price,
+	-- Gain per gold, Weapon set, Deal, and Click hints inside the docked Obsidian & Gold card
+	-- instead of dumping raw text lines into GameTooltip.
+	ah_tooltip_uses_docked_card = function()
+		local fx, P, U, mace = setScanned()
+		U.tip.GetObjectType = function() return "GameTooltip" end
+		mace.scripts.OnEnter(mace)
+		local gtText = table.concat(U.tip.lines, "\n")
+		T.ok(not gtText:find("Auction house:", 1, true), "no raw AH lines in GameTooltip: " .. gtText)
+		T.ok(not gtText:find("Weapon set with", 1, true), "no raw weapon set line in GameTooltip")
+		T.ok(not gtText:find("Gain per gold:", 1, true), "no raw gain/g line in GameTooltip")
+		local card = _G.UIParent.children[#_G.UIParent.children]
+		T.ok(card and card:IsShown(), "docked card shown")
+		T.ok(card.detailBox and card.detailBox:IsShown(), "AH details box shown inside docked card")
+		local cardText = U.texts(card.detailBox)
+		T.ok(cardText:find("Auction", 1, true) and cardText:find("4000c", 1, true), cardText)
+		T.ok(cardText:find("Gain per gold", 1, true), cardText)
+		T.ok(cardText:find("Weapon set", 1, true) and cardText:find("5000c total", 1, true), cardText)
+		T.ok(cardText:find("+ Orb of Power (1000c)", 1, true), cardText)
+		T.ok(cardText:find("Right-click: Orb of Power's listings", 1, true), cardText)
+		U.tip.GetObjectType = nil
+		fx.cleanup()
+	end,
 }
