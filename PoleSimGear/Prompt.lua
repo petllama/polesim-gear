@@ -285,42 +285,24 @@ end
 
 -- The card ------------------------------------------------------------------------------------------
 local S
-local hookedPolestar
-local function polestarFrame()
-	local f = _G.PolestarGuideFrame
-	if type(f) == "table" and type(f.IsVisible) == "function" then return f end
-	return nil
-end
-
-local DEFAULT_POS = { "TOPRIGHT", -40, -240 } -- under the minimap
--- Above Polestar's guide window while it shows (below it when there is no room above); else the
--- place the player dragged it to, else under the minimap.
+local DEFAULT_POS = { "TOPRIGHT", -40, -240, "TOPRIGHT" } -- under the minimap, clear of guide windows
+-- Always free-floating & draggable (saved per account in PoleSimGearDB.promptPos), never locked to
+-- Polestar's guide window where skins or companion bars can obscure it.
 function Prompt.Anchor()
 	if not frame then return end
 	frame:ClearAllPoints()
-	local pf = polestarFrame()
-	if pf and not hookedPolestar and pf.HookScript then
-		hookedPolestar = true
-		pf:HookScript("OnShow", Prompt.Anchor)
-		pf:HookScript("OnHide", Prompt.Anchor)
-	end
-	if pf and pf:IsVisible() then
-		frame.onPolestar = true
-		local top, screen = pf.GetTop and pf:GetTop(), UIParent.GetTop and UIParent:GetTop()
-		if type(top) == "number" and type(screen) == "number" and top + GAP + H > screen then
-			frame:SetPoint("TOP", pf, "BOTTOM", 0, -GAP)
-		else
-			frame:SetPoint("BOTTOM", pf, "TOP", 0, GAP)
-		end
-		return
-	end
-	frame.onPolestar = false
 	local p = db() and type(db().promptPos) == "table" and db().promptPos or nil
 	if p and type(p[1]) == "string" and type(p[2]) == "number" and type(p[3]) == "number" then
-		frame:SetPoint(p[1], UIParent, p[1], p[2], p[3])
+		local rel = type(p[4]) == "string" and p[4] or p[1]
+		frame:SetPoint(p[1], UIParent, rel, p[2], p[3])
 	else
-		frame:SetPoint(DEFAULT_POS[1], UIParent, DEFAULT_POS[1], DEFAULT_POS[2], DEFAULT_POS[3])
+		frame:SetPoint(DEFAULT_POS[1], UIParent, DEFAULT_POS[4], DEFAULT_POS[2], DEFAULT_POS[3])
 	end
+end
+
+function Prompt.ResetPos()
+	if db() then db().promptPos = nil end
+	Prompt.Anchor()
 end
 
 local function showTip(icon)
@@ -328,16 +310,20 @@ local function showTip(icon)
 	if not q then return end
 	GameTooltip:SetOwner(icon, "ANCHOR_RIGHT")
 	GameTooltip:SetHyperlink(q.link)
-	GameTooltip:AddLine("Right-click the card: never ask for this item", 0.6, 0.6, 0.6, true)
+	GameTooltip:AddLine("Drag the card to move it. Right-click: never ask for this item.", 0.6, 0.6, 0.6, true)
 	GameTooltip:Show()
 end
 
 local function menu(self)
 	if not queue[1] then return end
-	S.ContextMenu(self, {
+	local items = {
 		{ text = "Never for this item", onClick = Prompt.Never },
 		{ text = "Not now", onClick = Prompt.NotNow },
-	})
+	}
+	if db() and type(db().promptPos) == "table" then
+		items[#items + 1] = { text = "Reset position", onClick = Prompt.ResetPos }
+	end
+	S.ContextMenu(self, items)
 end
 
 local function build()
@@ -351,22 +337,24 @@ local function build()
 	f:EnableMouse(true)
 	f:SetMovable(true)
 	if f.RegisterForDrag then f:RegisterForDrag("LeftButton") end
-	f.bg = S.Fill(f, C.inner, 0.97)
-	f.border = S.Border(f, C.ddBorder)
-	f:SetScript("OnDragStart", function(self) if not self.onPolestar then self:StartMoving() end end)
+	f.bg = S.Fill(f, C.body, 0.97)
+	f.border = S.Border(f, C.border)
+	f:SetScript("OnDragStart", function(self) self:StartMoving() end)
 	f:SetScript("OnDragStop", function(self)
 		self:StopMovingOrSizing()
-		if self.onPolestar then return end
-		local point, _, _, x, y = self:GetPoint(1)
-		if db() and point then db().promptPos = { point, math.floor(x + 0.5), math.floor(y + 0.5) } end
+		local point, _, relPoint, x, y = self:GetPoint(1)
+		if db() and point and type(x) == "number" and type(y) == "number" then
+			db().promptPos = { point, math.floor(x + 0.5), math.floor(y + 0.5), relPoint or point }
+		end
 	end)
 	f:SetScript("OnMouseUp", function(self, button) if button == "RightButton" then menu(self) end end)
-	-- icon with a quality border; hover: the item's own tooltip (our score lines come from the hook)
+	-- icon with a cropped quality border; hover: the item's own tooltip
 	f.icon = CreateFrame("Button", nil, f)
 	f.icon:SetSize(36, 36)
 	f.icon:SetPoint("LEFT", 10, 0)
 	f.icon.tex = f.icon:CreateTexture(nil, "ARTWORK")
 	f.icon.tex:SetAllPoints()
+	if f.icon.tex.SetTexCoord then f.icon.tex:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 	f.icon.frame = S.Frame(f.icon, f.icon.tex, C.cardBorder)
 	f.icon:SetScript("OnEnter", showTip)
 	f.icon:SetScript("OnLeave", function() GameTooltip_Hide() end)
@@ -388,7 +376,7 @@ local function build()
 	f.close.tip = "Not now"
 	f.later = S.Button(f, "Not now", 70, 20, Prompt.NotNow, S.ACTION)
 	f.later:SetPoint("BOTTOMRIGHT", -8, 7)
-	f.equip = S.Button(f, "Equip", 84, 20, function(self) if self:IsEnabled() then Prompt.Equip() end end, S.TAB_ON)
+	f.equip = S.Button(f, "Equip", 84, 20, function(self) if self:IsEnabled() then Prompt.Equip() end end, S.CTA)
 	f.equip:SetPoint("RIGHT", f.later, "LEFT", -6, 0)
 	f:Hide()
 	frame = f

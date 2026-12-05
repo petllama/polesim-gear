@@ -297,7 +297,7 @@ return {
 		T.eq(B.popup(), nil)
 		B.done()
 	end,
-	-- anchored above Polestar's guide window while it shows; else the saved/default place
+	-- always free-floating & draggable (never locked to PolestarGuideFrame), saving position per account
 	anchor = function()
 		local fx, B = setup({ worn = worn() })
 		local U = fx.U
@@ -305,15 +305,12 @@ return {
 		B.login()
 		B.loot(0, 2, "item:100")
 		local p = B.popup()
-		local pt, rel, relPt = p:GetPoint(1)
-		T.eq(pt, "BOTTOM"); T.eq(rel, pf); T.eq(relPt, "TOP")
-		pf:Hide()
-		pt, rel = p:GetPoint(1)
-		T.ok(rel ~= pf, "Polestar hidden: our own place")
-		T.eq(rel, _G.UIParent)
-		pf:Show()
-		pt, rel = p:GetPoint(1)
-		T.eq(rel, pf, "back above it when it shows")
+		local _, rel = p:GetPoint(1)
+		T.eq(rel, _G.UIParent, "anchored to UIParent even when Polestar is visible")
+		local moved = false
+		p.StartMoving = function() moved = true end
+		p.scripts.OnDragStart(p)
+		T.eq(moved, true, "draggable even when Polestar is visible")
 		B.done()
 	end,
 	anchor_fallback_and_drag = function()
@@ -322,10 +319,15 @@ return {
 		B.loot(0, 2, "item:100")
 		local p = B.popup()
 		local _, rel = p:GetPoint(1)
-		T.eq(rel, _G.UIParent, "no Polestar window: the default place")
-		p.GetPoint = function() return "TOPLEFT", _G.UIParent, "TOPLEFT", 300, -200 end
+		T.eq(rel, _G.UIParent, "default place on UIParent")
+		p.GetPoint = function() return "TOPLEFT", _G.UIParent, "BOTTOMLEFT", 300, 420 end
 		p.scripts.OnDragStop(p)
-		T.eq(PoleSimGearDB.promptPos[1], "TOPLEFT"); T.eq(PoleSimGearDB.promptPos[2], 300)
+		T.eq(PoleSimGearDB.promptPos[1], "TOPLEFT")
+		T.eq(PoleSimGearDB.promptPos[2], 300)
+		T.eq(PoleSimGearDB.promptPos[3], 420)
+		T.eq(PoleSimGearDB.promptPos[4], "BOTTOMLEFT")
+		ns.Prompt.ResetPos()
+		T.eq(PoleSimGearDB.promptPos, nil, "ResetPos clears saved position")
 		B.done()
 	end,
 	-- the icon's tooltip is the item's own, with a hint for right-click
