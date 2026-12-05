@@ -509,14 +509,20 @@ function AH.Age(at)
 	return string.format("%d days", math.floor(s / 86400))
 end
 -- The saved scan on show: its time | nil (a live scan, or none)
+AH.STALE_SEC = 20 * 60 -- show the old-prices warning once a restored scan is at least 20 minutes old
 function AH.Restored() return scan and scan.restored and scan.at or nil end
+function AH.IsStale()
+	local at = AH.Restored()
+	if not at then return false end
+	return math.max(0, AH.Now() - at) >= AH.STALE_SEC
+end
 
 function AH.Status()
 	if not scan then return nil end
 	if scan.restored then
 		if scan.scoring then return "Last scan " .. AH.Age(scan.at) .. " ago: scoring..." end
-		return string.format("Last scan %s ago: %d upgrade%s (old prices)", AH.Age(scan.at), #rows,
-			#rows == 1 and "" or "s")
+		return string.format("Last scan %s ago: %d upgrade%s%s", AH.Age(scan.at), #rows,
+			#rows == 1 and "" or "s", AH.IsStale() and " (old prices)" or "")
 	end
 	local n = #scan.queries
 	if scan.stopped then return scan.stopped end

@@ -228,10 +228,22 @@ return {
 		local live = fx.ids()
 		fx.close()
 		T.eq(#ns.AH.Rows(), 0)
-		fx.now = fx.now + 3 * 3600
+		-- Under 20 minutes old: restored cleanly without the amber "old prices" warning
+		fx.now = fx.now + 5 * 60
 		fx.api.SendBrowseQuery = function() error("no search on open") end
 		fx.open()
 		T.eq(fx.ids(), live, "the same rows")
+		T.eq(ns.AH.IsStale(), false, "5 min old is not stale")
+		T.ok(ns.AH.Status():find("Last scan 5 min ago", 1, true) and not ns.AH.Status():find("old prices", 1, true), ns.AH.Status())
+		T.eq(ns.AHPanel.frame.scan.label.text, "Scan for upgrades", "calm Scan CTA under 20 min")
+		T.eq(ns.AHPanel.frame.statusBox.stale, false, "no amber warning pill under 20 min")
+		T.eq(ns.AHPanel.frame.priceHead.text, "Price", "normal Price header under 20 min")
+		fx.close()
+		-- 20+ minutes old (3 h ago): amber old-prices warning activates
+		fx.now = fx.now + 3 * 3600
+		fx.open()
+		T.eq(fx.ids(), live, "the same rows")
+		T.eq(ns.AH.IsStale(), true, "3 h old is stale")
 		T.ok(ns.AH.Status():find("Last scan 3 h ago", 1, true), ns.AH.Status())
 		T.ok(fx.U.texts(ns.AHPanel.frame):find("Last scan 3 h ago", 1, true))
 		T.eq(ns.AHPanel.frame.scan.label.text, "Refresh scan", "amber Refresh CTA on stale scan")

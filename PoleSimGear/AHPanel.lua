@@ -101,7 +101,7 @@ local function fill(row, r)
 	row.gainPct:SetAlpha((pct == "" and r.empty) and 1 or 0.82)
 	row.gainPct:SetShown(hasSub)
 	local p = r.partner
-	local stale = ns.AH.Restored() ~= nil
+	local stale = ns.AH.IsStale()
 	row.price:SetText(S.Money(ns.AH.RowPrice(r)))
 	row.price:SetAlpha(stale and 0.68 or 1)
 	S.Place(row.price, "LEFT", COL.price, p and 6 or 0, COL.priceW)
@@ -119,7 +119,7 @@ P._fill = fill
 -- Structured auction details for the docked Obsidian & Gold PoleSim Gear tooltip card.
 function P.CardDetails(r, ctx)
 	local out = {}
-	local at = ns.AH.Restored()
+	local at = ns.AH.IsStale() and ns.AH.Restored() or nil
 	local qTxt = r.quantity and r.quantity > 1 and format(" (%d listed)", r.quantity) or ""
 	out[#out + 1] = { left = (at and "Auction (old)" or "Auction") .. qTxt, right = S.Money(r.price),
 		lc = at and C.orange or C.label, rc = at and C.orange or C.white }
@@ -193,7 +193,7 @@ function P.Tooltip(row)
 		extra[#extra + 1] = format("Usual price: %s (median over %d days)", S.Money(math.floor(h.median + 0.5)), h.days)
 	end
 	if h and h.lowest then extra[#extra + 1] = format("Lowest price seen in %d days of scans", h.days) end
-	local at = ns.AH.Restored()
+	local at = ns.AH.IsStale() and ns.AH.Restored() or nil
 	if at then
 		extra[#extra + 1] = "Price from the last scan, " .. ns.AH.Age(at) .. " ago: the listings may have changed"
 	end
@@ -413,7 +413,7 @@ function P.Refresh(top)
 	local f = P.frame
 	if not (f and f:IsShown()) then return end
 	local scanning = ns.AH.Scanning()
-	local stale = not scanning and ns.AH.Restored() ~= nil
+	local stale = not scanning and ns.AH.IsStale()
 	-- the chosen slot has nothing left after a scan: all slots again
 	if slotFilter and not scanning and not slotCounts()[slotFilter] then slotFilter = nil end
 	f.scan.label:SetText(scanning and "Cancel" or (stale and "Refresh scan" or "Scan for upgrades"))
