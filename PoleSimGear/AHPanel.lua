@@ -22,20 +22,18 @@ local format = string.format
 
 P.W = 500
 P.SPEC_W = 224 -- the Spec dropdown: "Marksmanship (other spec)" fits with room for the popup's radio dot
-P.SORT_X, P.SORT_W, P.SORT_STEP = 10, 44, 47 -- clean segmented sort pills
-P.SLOT_W = 132 -- the Slot dropdown: "Main hand (999)" fits
-P.SLOT_X = P.SORT_X + 4 * P.SORT_STEP + 4
-P.NEXT_X = P.SLOT_X + P.SLOT_W + 4
+P.SORT_X, P.SORT_W = 10, 54 -- Deals toggle pill (column headers sort Item / Gain / Price / Gain/g)
+P.SLOT_W = 140 -- the Slot dropdown: "Main hand (999)" fits
+P.SLOT_X = P.SORT_X + P.SORT_W + 6
+P.NEXT_X = P.SLOT_X + P.SLOT_W + 6
 P.NEXT_W = P.W - 8 - P.NEXT_X -- the "Next: <partner>" button, right of the Slot dropdown
 P.ROW_H = 34
 -- row columns (x from the row's left; the row is P.W - 20 wide)
 local COL = { star = 4, item = 22, nameW = 208, gain = 264, gainW = 48, price = 316, priceW = 98, value = 418, valueW = 56 }
 P.COL = COL
-P.SORTS = { { "gain", "Gain", "Biggest gain first" }, { "value", "Value", "Most gain per gold first" },
-	{ "price", "Price", "Cheapest first" },
-	{ "deal", "Deals", "Unusually cheap first (price at most 60% of its usual, from 3+ earlier days of scans), then gain" } }
 P.DEAL = C.orange
-local sortBy = "gain"
+local DEFAULT_ASC = { name = true, gain = false, price = true, value = false }
+local sortBy, sortAsc = "gain", false
 local slotFilter -- a Browser.SLOTS key, nil = all slots
 local topNext = false -- scroll back to the top once a spec switch finishes scoring
 
@@ -378,16 +376,28 @@ function P.Refresh(top)
 		f.headBg:SetColorTexture(hc[1], hc[2], hc[3], 1)
 	end
 	if f.headLine then f.headLine:SetShown(stale) end
-	if f.priceHead then
-		f.priceHead:SetText(stale and "Price (old)" or "Price")
-		local pc = stale and C.orange or C.headText
-		f.priceHead:SetTextColor(pc[1], pc[2], pc[3])
+	if f.colHeads then
+		for _, b in ipairs(f.colHeads) do
+			local active = b.key == sortBy
+			local isOldPrice = b.key == "price" and stale
+			b.label:SetText(isOldPrice and "Price (old)" or b.baseLabel)
+			local tc = isOldPrice and C.orange or (active and C.gold or C.headText)
+			b.textColor = tc
+			b.label:SetTextColor(tc[1], tc[2], tc[3])
+			b.bar:SetShown(active)
+			b.arrow:SetShown(active)
+			if active and b.arrow.SetRotation then b.arrow:SetRotation(sortAsc and math.pi or 0) end
+			if b.align == "RIGHT" then
+				b.label:ClearAllPoints()
+				b.label:SetPoint("RIGHT", active and -12 or 0, 0)
+			end
+		end
 	end
 	f.spec:Update()
 	f.spec.tip = P.SpecTip()
-	for _, b in ipairs(f.sorts) do S.SetColours(b, b.key == sortBy and S.SORT_ON or S.SORT) end
+	if f.deals then S.SetColours(f.deals, sortBy == "deal" and S.SORT_ON or S.SORT) end
 	local list = {}
-	for _, r in ipairs(ns.AH.Sort(ns.AH.Rows(), sortBy)) do
+	for _, r in ipairs(ns.AH.Sort(ns.AH.Rows(), sortBy, sortAsc)) do
 		if not slotFilter or (r.slot and r.slot.key == slotFilter) then
 			list[#list + 1] = r
 			r.index = #list
@@ -404,9 +414,23 @@ function P.Refresh(top)
 	f.empty:SetShown(#list == 0 and not scanning and ns.AH.Status() ~= nil)
 end
 
-function P.SetSort(by)
-	sortBy = by
+function P.SortState() return sortBy, sortAsc end
+function P.SetSort(by, asc)
+	sortBy = by or "gain"
+	if asc ~= nil then
+		sortAsc = asc == true
+	else
+		sortAsc = DEFAULT_ASC[sortBy] == true
+	end
 	P.Refresh()
+end
+function P.ClickSort(by)
+	if sortBy == by then
+		sortAsc = not sortAsc
+		P.Refresh()
+	else
+		P.SetSort(by)
+	end
 end
 
 local function create(ahf)
@@ -466,14 +490,14 @@ local function create(ahf)
 	f.status:SetPoint("LEFT", 8, 0)
 	f.status:SetWidth(P.W - 180)
 
-	-- Clean segmented sort bar + Slot dropdown + Next partner button
-	f.sorts = {}
-	for i, s in ipairs(P.SORTS) do
-		local b = S.Button(f, s[2], P.SORT_W, 22, function() P.SetSort(s[1]) end, S.SORT)
-		b.key, b.tip = s[1], s[3]
-		b:SetPoint("TOPLEFT", P.SORT_X + (i - 1) * P.SORT_STEP, -76)
-		f.sorts[i] = b
-	end
+	-- Deals pill + Slot dropdown + Next partner button (column headers handle Item / Gain / Price / Gain/g sorts)
+	f.deals = S.Button(f, "Deals", P.SORT_W, 22, function()
+		if sortBy == "deal" then P.SetSort("gain", false) else P.SetSort("deal") end
+	end, S.SORT)
+	f.deals.key = "deal"
+	f.deals.tip = "Unusually cheap first (price at most 60% of its usual, from 3+ earlier days of scans), then gain. Click again to return to default sort."
+	f.deals:SetPoint("TOPLEFT", P.SORT_X, -76)
+	f.sorts = { f.deals }
 	f.slot = S.Dropdown(f, P.SLOT_W, 22, P.SlotList, function(v) return (slotFilter or "all") == v end, P.SetSlot)
 	f.slot:SetPoint("TOPLEFT", P.SLOT_X, -76)
 	f.slot.tip = "Show the upgrades for one slot (the sort still applies)"
@@ -491,13 +515,64 @@ local function create(ahf)
 	f.headLine:SetHeight(1)
 	f.headLine:SetColorTexture(C.staleBorder[1], C.staleBorder[2], C.staleBorder[3], 1)
 	f.headLine:Hide()
-	for _, h in ipairs({ { "Item", COL.item, 120 }, { "Gain", COL.gain, COL.gainW, "RIGHT" }, { "Price", COL.price, COL.priceW, "RIGHT", "priceHead" },
-		{ "Gain/g", COL.value, COL.valueW, "RIGHT" } }) do
-		local t = S.Text(head, 11, C.headText)
-		if h[4] then t:SetJustifyH(h[4]) end
-		S.Place(t, "LEFT", h[2], 0, h[3])
-		t:SetText(h[1])
-		if h[5] then f[h[5]] = t end
+	f.colHeads = {}
+	for _, h in ipairs({
+		{ key = "name", label = "Item", x = COL.item - 4, w = COL.gain - 6 - (COL.item - 4), align = "LEFT",
+			tip = "Click to sort by item name (A-Z; click again to reverse)" },
+		{ key = "gain", label = "Gain", x = COL.gain - 6, w = COL.gainW + 6, align = "RIGHT",
+			tip = "Click to sort by upgrade gain (biggest first; click again to reverse)" },
+		{ key = "price", label = "Price", x = COL.price, w = COL.priceW, align = "RIGHT", ref = "priceHead",
+			tip = "Click to sort by price (cheapest first; click again to reverse)" },
+		{ key = "value", label = "Gain/g", x = COL.value - 2, w = COL.valueW + 2, align = "RIGHT",
+			tip = "Click to sort by gain per gold (best value first; click again to reverse)" },
+	}) do
+		local b = CreateFrame("Button", nil, head)
+		b:SetPoint("TOPLEFT", h.x, 0)
+		b:SetSize(h.w, 22)
+		b.key, b.align, b.baseLabel, b.tip = h.key, h.align, h.label, h.tip
+		b.hl = S.Fill(b, C.sortHover, 0.75)
+		b.hl:Hide()
+		b.bar = b:CreateTexture(nil, "OVERLAY")
+		b.bar:SetPoint("BOTTOMLEFT", 0, 0)
+		b.bar:SetPoint("BOTTOMRIGHT", 0, 0)
+		b.bar:SetHeight(2)
+		b.bar:SetColorTexture(C.gold[1], C.gold[2], C.gold[3], 1)
+		b.bar:Hide()
+		b.label = S.Text(b, 11, C.headText)
+		b.label:SetJustifyH(h.align)
+		b.label:SetText(h.label)
+		b.textColor = C.headText
+		b.arrow = b:CreateTexture(nil, "OVERLAY")
+		b.arrow:SetSize(9, 6)
+		b.arrow:SetAtlas("common-dropdown-c-button-hover-arrow")
+		b.arrow:Hide()
+		if h.align == "LEFT" then
+			b.label:SetPoint("LEFT", 4, 0)
+			b.arrow:SetPoint("LEFT", b.label, "RIGHT", 4, 0)
+		else
+			b.label:SetPoint("RIGHT", 0, 0)
+			b.arrow:SetPoint("RIGHT", 0, 0)
+		end
+		b:SetScript("OnEnter", function(self)
+			self.hl:Show()
+			if self.key ~= sortBy then
+				self.label:SetTextColor(C.white[1], C.white[2], C.white[3])
+			end
+			if self.tip then
+				GameTooltip:SetOwner(self, "ANCHOR_TOP")
+				GameTooltip:AddLine(self.tip, 1, 1, 1, true)
+				GameTooltip:Show()
+			end
+		end)
+		b:SetScript("OnLeave", function(self)
+			self.hl:Hide()
+			local tc = self.textColor or C.headText
+			self.label:SetTextColor(tc[1], tc[2], tc[3])
+			GameTooltip_Hide()
+		end)
+		b:SetScript("OnClick", function() P.ClickSort(h.key) end)
+		f.colHeads[#f.colHeads + 1] = b
+		if h.ref then f[h.ref] = b.label end
 	end
 	P.list = S.List(f, 4, -126, P.W - 8, 400, P.ROW_H, init)
 	f.empty = S.Text(f, 12, C.label)

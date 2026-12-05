@@ -378,11 +378,12 @@ function AH.Build(found, ctx, ahead, yield, opts)
 end
 
 -- rows -> a new list in the order: "gain" (default: biggest first), "value" (gain per gold), "price"
--- (cheapest first), "deal" (deals first, the biggest discount first, then by gain); ties: cheaper, then
--- the item key. A weapon-set row's price is the pair's (setPrice),
--- the one its Price cell and gain per gold show.
+-- (cheapest first), "name" (item name A-Z), "deal" (deals first, the biggest discount first, then by
+-- gain). Optional asc (boolean) overrides the column's default direction (asc = true: smallest/A-Z
+-- first; false: biggest/Z-A first). Ties: cheaper, then the item key. A weapon-set row's price is the
+-- pair's (setPrice), the one its Price cell and gain per gold show.
 function AH.RowPrice(r) return r.setPrice or r.price or 0 end
-function AH.Sort(list, by)
+function AH.Sort(list, by, asc)
 	local out = {}
 	for i, r in ipairs(list) do out[i] = r end
 	local price = AH.RowPrice
@@ -392,7 +393,14 @@ function AH.Sort(list, by)
 	end
 	local cmp
 	if by == "value" then
-		cmp = function(a, b) if a.value ~= b.value then return a.value > b.value end return tie(a, b) end
+		local up = asc == true
+		cmp = function(a, b)
+			if a.value ~= b.value then
+				if up then return a.value < b.value end
+				return a.value > b.value
+			end
+			return tie(a, b)
+		end
 	elseif by == "deal" then
 		cmp = function(a, b)
 			local da, db = a.deal and a.deal.pct or nil, b.deal and b.deal.pct or nil
@@ -402,13 +410,36 @@ function AH.Sort(list, by)
 			return tie(a, b)
 		end
 	elseif by == "price" then
+		local up = asc ~= false
 		cmp = function(a, b)
-			if price(a) ~= price(b) then return price(a) < price(b) end
+			if price(a) ~= price(b) then
+				if up then return price(a) < price(b) end
+				return price(a) > price(b)
+			end
 			if a.gain ~= b.gain then return a.gain > b.gain end
 			return tostring(a.key) < tostring(b.key)
 		end
+	elseif by == "name" then
+		local up = asc ~= false
+		local function nm(r) return tostring(r.c and r.c.inst and r.c.inst.name or ""):lower() end
+		cmp = function(a, b)
+			local na, nb = nm(a), nm(b)
+			if na ~= nb then
+				if up then return na < nb end
+				return na > nb
+			end
+			if a.gain ~= b.gain then return a.gain > b.gain end
+			return tie(a, b)
+		end
 	else
-		cmp = function(a, b) if a.gain ~= b.gain then return a.gain > b.gain end return tie(a, b) end
+		local up = asc == true
+		cmp = function(a, b)
+			if a.gain ~= b.gain then
+				if up then return a.gain < b.gain end
+				return a.gain > b.gain
+			end
+			return tie(a, b)
+		end
 	end
 	table.sort(out, cmp)
 	return out

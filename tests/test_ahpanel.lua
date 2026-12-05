@@ -135,7 +135,8 @@ return {
 		T.eq(fx.log.bought, 0)
 		fx.cleanup()
 	end,
-	-- Sort toggles: Value (gain per gold) and Price (cheapest first); Gain again.
+	-- Column header sorts: Item, Gain, Price, Gain/g (each toggles direction on a second click);
+	-- only Deals remains as a toolbar sort button (no Gain/Value/Price toolbar pills).
 	sort_toggles = function()
 		local fx = setup(RESULTS)
 		local P, U = scanned(fx), fx.U
@@ -144,15 +145,51 @@ return {
 			for i, r in ipairs(U.rows(P.list)) do out[i] = r.d.c.id end
 			return table.concat(out, ",")
 		end
+		T.eq(#P.frame.sorts, 1, "only Deals button in toolbar")
+		T.eq(P.frame.sorts[1].key, "deal")
+		T.eq(U.button(P.frame, "Value"), nil, "old Value button removed")
 		local byGain = ids()
-		U.button(P.frame, "Price"):Click()
+		-- Price header: cheapest first, second click reverses to most expensive first
+		local priceH = U.button(P.frame, "Price")
+		priceH:Click()
 		local rows = U.rows(P.list)
 		for i = 2, #rows do T.ok(rows[i - 1].d.price <= rows[i].d.price, "cheapest first") end
-		U.button(P.frame, "Value"):Click()
+		T.eq(priceH.arrow:IsShown(), true)
+		priceH:Click()
+		rows = U.rows(P.list)
+		for i = 2, #rows do T.ok(rows[i - 1].d.price >= rows[i].d.price, "most expensive first on second click") end
+		-- Gain/g header: best value first, second click reverses
+		local valH = U.button(P.frame, "Gain/g")
+		valH:Click()
 		rows = U.rows(P.list)
 		for i = 2, #rows do T.ok(rows[i - 1].d.value >= rows[i].d.value, "best value first") end
-		U.button(P.frame, "Gain"):Click()
+		T.eq(valH.arrow:IsShown(), true); T.eq(priceH.arrow:IsShown(), false)
+		valH:Click()
+		rows = U.rows(P.list)
+		for i = 2, #rows do T.ok(rows[i - 1].d.value <= rows[i].d.value, "worst value first on second click") end
+		-- Item header: alphabetical A-Z, second click reverses Z-A
+		local itemH = U.button(P.frame, "Item")
+		itemH:Click()
+		rows = U.rows(P.list)
+		for i = 2, #rows do T.ok(rows[i - 1].d.c.inst.name:lower() <= rows[i].d.c.inst.name:lower(), "A-Z") end
+		itemH:Click()
+		rows = U.rows(P.list)
+		for i = 2, #rows do T.ok(rows[i - 1].d.c.inst.name:lower() >= rows[i].d.c.inst.name:lower(), "Z-A") end
+		-- Gain header: biggest gain first, second click reverses
+		local gainH = U.button(P.frame, "Gain")
+		gainH:Click()
 		T.eq(ids(), byGain)
+		gainH:Click()
+		rows = U.rows(P.list)
+		for i = 2, #rows do T.ok(rows[i - 1].d.gain <= rows[i].d.gain, "smallest gain first on second click") end
+		-- Deals toggles on and back off to default Gain descending
+		local dealsB = U.button(P.frame, "Deals")
+		dealsB:Click()
+		local by, asc = P.SortState()
+		T.eq(by, "deal"); T.eq(gainH.arrow:IsShown(), false)
+		dealsB:Click()
+		by, asc = P.SortState()
+		T.eq(by, "gain"); T.eq(asc, false); T.eq(ids(), byGain)
 		fx.cleanup()
 	end,
 	-- A row's click selects its result in the AH (its listings); the hover shows the game's item

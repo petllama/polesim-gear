@@ -186,7 +186,7 @@ return {
 		T.ok(not lines:find("Last scan", 1, true) and not lines:find("listings may have changed", 1, true), "live prices")
 		local db = fx.U.button(ns.AHPanel.frame, "Deals")
 		T.ok(db, "Deals sort")
-		T.ok(fx.U.textWidth("Value", 12) <= ns.AHPanel.SORT_W - 4, "sort labels fit")
+		T.ok(fx.U.textWidth("Deals", 12) <= ns.AHPanel.SORT_W - 4, "Deals label fits")
 		db:Click()
 		T.eq(fx.U.rows(ns.AHPanel.list)[1].d.c.id, 2292, "deals first")
 		T.eq(fx.log.bought, 0)
