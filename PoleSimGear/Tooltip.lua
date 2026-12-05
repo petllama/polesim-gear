@@ -229,10 +229,9 @@ local dockCards = setmetatable({}, { __mode = "k" })
 
 local function buildCardInterior(c, host)
 	c.brandIcon = host:CreateTexture(nil, "ARTWORK")
-	c.brandIcon:SetSize(13, 13)
+	c.brandIcon:SetSize(14, 14)
 	c.brandIcon:SetPoint("TOPLEFT", 2, 0)
-	c.brandIcon:SetTexture("Interface\\Icons\\INV_Misc_PocketWatch_01")
-	if c.brandIcon.SetTexCoord then c.brandIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	c.brandIcon:SetTexture("Interface\\AddOns\\PoleSimGear\\Media\\polestar")
 
 	c.brand = makeText(host, "GameFontNormal", 12, 0.95, 0.79, 0.41)
 	c.brand:SetPoint("LEFT", c.brandIcon, "RIGHT", 5, 0)

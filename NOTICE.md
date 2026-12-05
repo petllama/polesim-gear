@@ -27,6 +27,7 @@ is optional: when installed, PoleSim Gear integrates with its Codex, guide route
   ForeverTDB GPL-2.0, pfQuest MIT, Forever client tables) and open-only `Polestar_Codex` sources
   (QuestieDB-only, web-only and RareScanner-only sources are excluded). Optional `LibForeverData`
   enrichment is read at runtime if installed.
+- **Polestar icon** (`PoleSimGear/Media/polestar.tga`, GPL-3.0): adapted from Polestar's compass star logo (`Polestar/Media/UI/logo.tga`, GPL-3.0).
 - **LibDeflate** 1.0.2 (`PoleSimGear/Libs/LibDeflate/`, unmodified, from
   https://github.com/SafeteeWoW/LibDeflate): (C) 2018-2020 Haoqian He, zlib License (its text is in
   `Libs/LibDeflate/LICENSE.txt`). It compresses the recorder's export.

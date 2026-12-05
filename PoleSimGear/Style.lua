@@ -36,6 +36,7 @@ Style.C = C
 -- (the tabs' table) and the Gear Plan columns follow the size.
 Style.W, Style.H, Style.ROW_H = 980, 600, 30
 Style.MIN_W, Style.MIN_H = 780, 500
+Style.LOGO = "Interface\\AddOns\\PoleSimGear\\Media\\polestar"
 Style.FONT = STANDARD_TEXT_FONT or "Fonts\\FRIZQT__.TTF"
 -- Where the tabs draw (TOPLEFT offsets in the window) for a window size; shared by every tab.
 -- Left nav rail = 156 px; compact integrated top bar = 48 px; bottom equipped dock = 82 px.
@@ -279,7 +280,7 @@ function Style.NavButton(parent, iconPath, text, w, h, onClick)
 	b.icon:SetSize(16, 16)
 	b.icon:SetPoint("LEFT", 10, 0)
 	b.icon:SetTexture(iconPath)
-	if b.icon.SetTexCoord then b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	if b.icon.SetTexCoord and iconPath ~= Style.LOGO then b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
 	b.label:ClearAllPoints()
 	b.label:SetPoint("LEFT", 32, 0)
 	b.label:SetJustifyH("LEFT")

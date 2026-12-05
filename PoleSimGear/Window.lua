@@ -9,7 +9,7 @@ local C = S.C
 local format = string.format
 
 Win.TABS = {
-	{ key = "plan", label = "Gear Plan", icon = "Interface\\Icons\\INV_Chest_Cloth_17" },
+	{ key = "plan", label = "Gear Plan", icon = S.LOGO },
 	{ key = "slot", label = "Slot Upgrades", icon = "Interface\\Icons\\INV_Sword_04" },
 	{ key = "sources", label = "Sources", icon = "Interface\\Icons\\INV_Misc_Map_01" },
 	{ key = "weights", label = "Weights", icon = "Interface\\Icons\\INV_Misc_PocketWatch_01" },
@@ -237,8 +237,8 @@ local function create()
 	local icon = bar:CreateTexture(nil, "ARTWORK")
 	icon:SetSize(30, 30)
 	icon:SetPoint("TOPLEFT", 12, -9)
-	icon:SetTexture(ns.Minimap and ns.Minimap.ICON or "Interface\\Icons\\INV_Chest_Cloth_17")
-	if icon.SetTexCoord then icon:SetTexCoord(0.08, 0.92, 0.08, 0.92) end
+	icon:SetTexture(S.LOGO)
+	frame.icon = icon
 	frame.iconFrame = S.Frame(bar, icon, C.gold)
 	frame.title = S.Text(bar, 16, C.title)
 	frame.title:SetPoint("TOPLEFT", 50, -10)

@@ -173,6 +173,7 @@ return {
 		T.ok(text:find("1,654.8", 1, true), "gear score"); T.ok(text:find("Gear plan progress", 1, true))
 		-- 1 px gold frames around the addon icon and the class icon
 		local gold = ns.Style.C.gold
+		T.eq(f.icon.texture, "Interface\\AddOns\\PoleSimGear\\Media\\polestar", "Polestar icon on main window")
 		T.ok(f.iconFrame, "addon icon framed"); T.ok(f.header.classFrame, "class icon framed")
 		for _, fr in ipairs({ f.iconFrame, f.header.classFrame }) do
 			T.near(fr.border[1].color[1], gold[1]); T.near(fr.border[1].color[3], gold[3])
