@@ -93,7 +93,9 @@ local function fill(row, r)
 	row.gainPct:SetText(pct)
 	row.gainPct:SetShown(hasPct)
 	local p = r.partner
+	local stale = ns.AH.Restored() ~= nil
 	row.price:SetText(S.Money(ns.AH.RowPrice(r)))
+	row.price:SetAlpha(stale and 0.68 or 1)
 	S.Place(row.price, "LEFT", COL.price, p and 6 or 0, COL.priceW)
 	row.priceSub:SetShown(p ~= nil)
 	if p then
@@ -101,6 +103,7 @@ local function fill(row, r)
 	end
 	row.partnerIcon:SetShown(p ~= nil)
 	row.value:SetText(format("%+.1f", r.value))
+	row.value:SetAlpha(stale and 0.68 or 1)
 	row.star:Set(ns.Wishlist.Has(r.c.inst))
 end
 P._fill = fill
@@ -341,13 +344,28 @@ function P.Refresh(top)
 	local f = P.frame
 	if not (f and f:IsShown()) then return end
 	local scanning = ns.AH.Scanning()
+	local stale = not scanning and ns.AH.Restored() ~= nil
 	-- the chosen slot has nothing left after a scan: all slots again
 	if slotFilter and not scanning and not slotCounts()[slotFilter] then slotFilter = nil end
-	f.scan.label:SetText(scanning and "Cancel" or "Scan for upgrades")
-	S.SetColours(f.scan, scanning and S.CTA_CANCEL or S.CTA)
+	f.scan.label:SetText(scanning and "Cancel" or (stale and "Refresh scan" or "Scan for upgrades"))
+	S.SetColours(f.scan, scanning and S.CTA_CANCEL or (stale and S.CTA_STALE or S.CTA))
 	f.scan.tip = scanning and "Stop the scan (what it found so far stays)"
-		or "Search the auction house for gear you can wear (a few searches, one at a time); upgrades are listed here"
+		or (stale and "These prices are from an earlier scan — click to run a fresh auction house scan"
+			or "Search the auction house for gear you can wear (a few searches, one at a time); upgrades are listed here")
 	f.status:SetText(P.StatusText())
+	local sc = stale and C.orange or C.sub
+	f.status:SetTextColor(sc[1], sc[2], sc[3])
+	if f.statusBox then f.statusBox:SetStale(stale) end
+	if f.headBg then
+		local hc = stale and C.staleBg or C.head
+		f.headBg:SetColorTexture(hc[1], hc[2], hc[3], 1)
+	end
+	if f.headLine then f.headLine:SetShown(stale) end
+	if f.priceHead then
+		f.priceHead:SetText(stale and "Price (old)" or "Price")
+		local pc = stale and C.orange or C.headText
+		f.priceHead:SetTextColor(pc[1], pc[2], pc[3])
+	end
 	f.spec:Update()
 	f.spec.tip = P.SpecTip()
 	for _, b in ipairs(f.sorts) do S.SetColours(b, b.key == sortBy and S.SORT_ON or S.SORT) end
@@ -404,8 +422,8 @@ local function create(ahf)
 	f.specLabel:SetPoint("RIGHT", f.spec, "LEFT", -6, 0)
 	f.specLabel:SetText("Scored for")
 
-	-- Prominent emerald CTA Scan button + live status
-	f.scan = S.Button(f, "Scan for upgrades", 156, 26, function()
+	-- Prominent CTA Scan button (emerald live / amber Refresh when showing old scan / crimson Cancel) + status pill
+	f.scan = S.Button(f, "Scan for upgrades", 142, 26, function()
 		if ns.AH.Scanning() then return ns.AH.Cancel() end
 		P.SetNext(nil)
 		local ok, why = ns.AH.Scan()
@@ -413,9 +431,23 @@ local function create(ahf)
 		P.Refresh()
 	end, S.CTA)
 	f.scan:SetPoint("TOPLEFT", 10, -42)
-	f.status = S.Text(f, 11, C.sub)
-	f.status:SetPoint("TOPLEFT", 174, -49)
-	f.status:SetWidth(P.W - 184)
+	f.statusBox = S.Panel(f, 158, -42, P.W - 168, 26, C.staleBg, C.staleBorder)
+	local staleBar = f.statusBox:CreateTexture(nil, "ARTWORK")
+	staleBar:SetPoint("TOPLEFT", 1, -1)
+	staleBar:SetPoint("BOTTOMLEFT", 1, 1)
+	staleBar:SetWidth(3)
+	staleBar:SetColorTexture(C.orange[1], C.orange[2], C.orange[3], 1)
+	f.statusBox.bar = staleBar
+	function f.statusBox:SetStale(on)
+		self.stale = on == true
+		self.bg:SetShown(self.stale)
+		self.bar:SetShown(self.stale)
+		for _, t in ipairs(self.border) do t:SetShown(self.stale) end
+	end
+	f.statusBox:SetStale(false)
+	f.status = S.Text(f.statusBox, 11, C.sub)
+	f.status:SetPoint("LEFT", 8, 0)
+	f.status:SetWidth(P.W - 180)
 
 	-- Clean segmented sort bar + Slot dropdown + Next partner button
 	f.sorts = {}
@@ -435,13 +467,20 @@ local function create(ahf)
 	local head = CreateFrame("Frame", nil, f)
 	head:SetPoint("TOPLEFT", 4, -104)
 	head:SetSize(P.W - 18, 22)
-	S.Fill(head, C.head)
-	for _, h in ipairs({ { "Item", COL.item, 120 }, { "Gain", COL.gain, COL.gainW, "RIGHT" }, { "Price", COL.price, COL.priceW, "RIGHT" },
+	f.headBg = S.Fill(head, C.head)
+	f.headLine = head:CreateTexture(nil, "OVERLAY")
+	f.headLine:SetPoint("BOTTOMLEFT")
+	f.headLine:SetPoint("BOTTOMRIGHT")
+	f.headLine:SetHeight(1)
+	f.headLine:SetColorTexture(C.staleBorder[1], C.staleBorder[2], C.staleBorder[3], 1)
+	f.headLine:Hide()
+	for _, h in ipairs({ { "Item", COL.item, 120 }, { "Gain", COL.gain, COL.gainW, "RIGHT" }, { "Price", COL.price, COL.priceW, "RIGHT", "priceHead" },
 		{ "Gain/g", COL.value, COL.valueW, "RIGHT" } }) do
 		local t = S.Text(head, 11, C.headText)
 		if h[4] then t:SetJustifyH(h[4]) end
 		S.Place(t, "LEFT", h[2], 0, h[3])
 		t:SetText(h[1])
+		if h[5] then f[h[5]] = t end
 	end
 	P.list = S.List(f, 4, -126, P.W - 8, 400, P.ROW_H, init)
 	f.empty = S.Text(f, 12, C.label)

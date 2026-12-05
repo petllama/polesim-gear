@@ -16,7 +16,9 @@ local C = {
 	sort = hex("151b26"), sortBorder = hex("273042"), sortText = hex("a8b3c6"), sortHover = hex("1d2636"),
 	sortOn = hex("262014"), sortOnBorder = hex("b58c38"), sortOnText = hex("f7d77e"),
 	cta = hex("1b7a44"), ctaBorder = hex("34d374"), ctaText = hex("ffffff"), ctaHover = hex("239453"),
+	ctaStale = hex("a65312"), ctaStaleBorder = hex("ff9a3c"), ctaStaleHover = hex("c46418"),
 	ctaCancel = hex("7d1e1e"), ctaCancelBorder = hex("d94848"), ctaCancelHover = hex("9c2626"),
+	staleBg = hex("2a1a0c"), staleBorder = hex("d97724"),
 	close = hex("161c26"), closeBorder = hex("2b3446"), closeHover = hex("9e2424"), white = hex("f2f5fa"),
 	card = hex("131823"), cardBorder = hex("252e3f"), label = hex("8c98ad"), text = hex("dde3ee"), sub = hex("b9c3d4"),
 	dim = hex("98a4b8"), green = hex("34d374"), red = hex("f05656"), orange = hex("ff9a3c"), blue = hex("4da6ff"), pick = hex("f5c842"),
@@ -121,6 +123,7 @@ Style.TAB_ON = { C.tabOn, C.tabOnBorder, C.tabOnText, C.tabOn }
 Style.SORT = { C.sort, C.sortBorder, C.sortText, C.sortHover }
 Style.SORT_ON = { C.sortOn, C.sortOnBorder, C.sortOnText, C.sortOn }
 Style.CTA = { C.cta, C.ctaBorder, C.ctaText, C.ctaHover }
+Style.CTA_STALE = { C.ctaStale, C.ctaStaleBorder, C.ctaText, C.ctaStaleHover }
 Style.CTA_CANCEL = { C.ctaCancel, C.ctaCancelBorder, C.ctaText, C.ctaCancelHover }
 Style.CLOSE = { C.close, C.closeBorder, C.text, C.closeHover }
 Style.ACTION = { C.dd, C.ddBorder, C.text, C.sortHover }

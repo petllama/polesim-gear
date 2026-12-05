@@ -45,7 +45,7 @@ local function setup(results, opts)
 		fx.settle()
 	end
 	function fx.scan()
-		fx.U.button(fx.ns.AHPanel.frame, "Scan for upgrades"):Click()
+		(fx.U.button(fx.ns.AHPanel.frame, "Scan for upgrades") or fx.U.button(fx.ns.AHPanel.frame, "Refresh scan")):Click()
 		answerAll(fx.ns, fx.log)
 		fx.settle()
 	end
@@ -234,6 +234,9 @@ return {
 		T.eq(fx.ids(), live, "the same rows")
 		T.ok(ns.AH.Status():find("Last scan 3 h ago", 1, true), ns.AH.Status())
 		T.ok(fx.U.texts(ns.AHPanel.frame):find("Last scan 3 h ago", 1, true))
+		T.eq(ns.AHPanel.frame.scan.label.text, "Refresh scan", "amber Refresh CTA on stale scan")
+		T.eq(ns.AHPanel.frame.statusBox.stale, true, "stale warning pill shown")
+		T.eq(ns.AHPanel.frame.priceHead.text, "Price (old)", "price column marked old")
 		T.eq(#fx.U.overflows(ns.AHPanel.frame), 0, table.concat(fx.U.overflows(ns.AHPanel.frame), "; "))
 		T.ok(fx.U.textWidth("Last scan 29 days ago: 999 upgrades (old prices)", 11) <= ns.AHPanel.W - 168, "the longest status fits")
 		local robe = fx.row(2292)
