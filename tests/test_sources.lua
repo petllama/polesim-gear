@@ -289,4 +289,32 @@ return {
 		local boss = S.For(1, codex({ W[1] }, 2), player, 20, { q = 2, rl = 14, il = 19 })
 		T.eq(boss[1].kind, "dungeon", "green boss loot")
 	end,
+	-- Level-less high-ilvl items (e.g. Hakkari Shroud: rl=0, il=51) with a world-drop range or a drop
+	-- from an NPC with unknown level are gated by LevelLessGate (il <= lim + 5), not shown at level 25.
+	level_less_world_and_unknown_npc_drop_gated = function()
+		local S = T.addon(FILES).Sources
+		local codex = {
+			Item = function()
+				return {
+					quality = 2,
+					sources = {
+						{ type = "drop", npc = 5226, instance = "sunken-temple" },
+						{ type = "world", minLevel = 16, maxLevel = 52 },
+					},
+				}
+			end,
+			Npc = function() return nil end,
+			Instance = function() return { name = "Sunken Temple", kind = "dungeon" } end,
+		}
+		local shroud = { q = 2, rl = 0, il = 51 }
+		local at25 = S.For(10782, codex, player, 26, shroud)
+		for _, v in ipairs(at25) do
+			T.eq(v.ok, false, "blocked at level 26: " .. tostring(v.text))
+			T.eq(v.why, "item level 51")
+		end
+		local at46 = S.For(10782, codex, player, 46, shroud)
+		local anyOk = false
+		for _, v in ipairs(at46) do if v.ok then anyOk = true end end
+		T.eq(anyOk, true, "available at level 46 (il 51 <= 46 + 5)")
+	end,
 }

@@ -139,7 +139,7 @@ function Sources.View(src, codex, player, lim, generic)
 		if npc and npc.level and npc.level > lim + 5 then ok, why = false, "boss level " .. npc.level end
 		return {
 			kind = "dungeon", ok = ok, why = why, where = inst and inst.name or key,
-			instanceKey = key, npcName = npc and npc.name, boss = npc and npc.boss or false, chance = src.chance,
+			instanceKey = key, npcName = npc and npc.name, npcLevel = npc and npc.level, boss = npc and npc.boss or false, chance = src.chance,
 			levels = inst and inst.levels,
 			text = "Drop: " .. (npc and npc.name or "?") .. ((npc and npc.boss) and " (boss)" or "")
 				.. (src.chance and string.format(", %g%%", src.chance) or ""),
@@ -173,8 +173,10 @@ function Sources.View(src, codex, player, lim, generic)
 		}
 	elseif src.type == "world" then
 		-- Drops anywhere from mobs of these levels (the Codex's world-drop table): luck, not a place.
+		local ok, why = true, nil
+		if src.minLevel and src.minLevel > lim + 5 then ok, why = false, "world drop from level " .. src.minLevel end
 		return {
-			kind = "world", ok = true, minLevel = src.minLevel, maxLevel = src.maxLevel,
+			kind = "world", ok = ok, why = why, minLevel = src.minLevel, maxLevel = src.maxLevel,
 			text = "World drop" .. (src.minLevel and string.format(", levels %d-%d", src.minLevel, src.maxLevel or src.minLevel) or ""),
 		}
 	elseif src.type == "vendor" then
@@ -228,9 +230,9 @@ function Sources.RepNote(it, codex)
 	return " (needs " .. name .. ": " .. (Sources.STANDINGS[r[2] + 1] or ("standing " .. r[2])) .. ")"
 end
 
--- Sources with no level of their own (a vendor, a container in a dungeon): an item with no required
--- level from one follows the item-level rule (ns.LevelLessGate, shared with the AH scan).
-local LEVEL_LESS = { vendor = true, object = true }
+-- Sources with no level of their own (a vendor, a container in a dungeon, a world-drop range): an item
+-- with no required level from one follows the item-level rule (ns.LevelLessGate, shared with the AH scan).
+local LEVEL_LESS = { vendor = true, object = true, world = true }
 
 -- Whether an item is a generic world drop: green or lower (the shipped quality, else the Codex's) with a
 -- world (level-range) source. Every mob of those levels can drop it, so a drop inside a dungeon is luck,
@@ -361,7 +363,8 @@ function Sources.For(id, codex, player, lim, it)
 		elseif v and Sources.CraftBlocked(v, it, id, player.profs) then
 			-- a BoP craft of a profession the character can't take up any more: not a source
 		elseif v then
-			local gate = v.ok and LEVEL_LESS[src.type] and ns.LevelLessGate(it, lim)
+			local noSrcLevel = LEVEL_LESS[src.type] or (src.type == "drop" and not v.npcLevel)
+			local gate = v.ok and noSrcLevel and ns.LevelLessGate(it, lim)
 			if gate then v.ok, v.why = false, gate end
 			if it and it.rep and v.kind == "vendor" then v.text = v.text .. Sources.RepNote(it, codex) end
 			out[#out + 1] = v
