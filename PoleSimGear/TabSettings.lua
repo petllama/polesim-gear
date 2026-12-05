@@ -287,6 +287,14 @@ function Tab.SetOffSpec(v)
 end
 function Tab.SetOffMode(v) Tab.SetMode(v, "off") end
 
+local function playerLevel()
+	if ns.Context then
+		if ns.Context.Level then return ns.Context.Level() end
+		if ns.Context.Get then local c = ns.Context.Get(); if c and c.level then return c.level end end
+	end
+	return type(UnitLevel) == "function" and UnitLevel("player") or nil
+end
+
 -- Weight type choices for a spec group (1, 2, or "off"): Open World Questing, Dungeon Healing, Dungeon DPS.
 local function specForGroup(cls, group)
 	if group == "off" then return ns.Spec.Chosen("off") end
@@ -303,7 +311,8 @@ function Tab.ModeList(group)
 	local cls = ns.Context.ClassKey()
 	local g = group or ns.Spec.ActiveGroup()
 	local sk = cls and specForGroup(cls, g)
-	local modes = (cls and sk and ns.Bands and ns.Bands.Modes(cls, sk)) or { "questing" }
+	local lvl = playerLevel()
+	local modes = (cls and sk and ns.Bands and ns.Bands.Modes(cls, sk, lvl)) or { "questing" }
 	local out = {}
 	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
 	return out
@@ -434,13 +443,34 @@ function Onboard.Shown() return obFrame ~= nil and obFrame:IsShown() end
 
 local function modeChoicesFor(specKey)
 	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
-	local modes = (cls and specKey and specKey ~= "none" and ns.Bands and ns.Bands.Modes(cls, specKey)) or { "questing" }
+	local lvl = playerLevel()
+	local modes = (cls and specKey and specKey ~= "none" and ns.Bands and ns.Bands.Modes(cls, specKey, lvl)) or { "questing" }
 	local out = {}
 	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
 	return out
 end
 
-local function styleCard(card, selected)
+local function isEndgameOnboard()
+	local lvl = playerLevel()
+	if not (ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(lvl)) then return false end
+	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
+	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
+	local sk = cls and ns.Spec and ns.Spec.Current and ns.Spec.Current(cls, g)
+	return not (cls and sk and ns.Bands.IsTankSpec and ns.Bands.IsTankSpec(cls, sk))
+end
+
+local function styleCard(card, selected, disabled)
+	card.disabled = disabled == true
+	if card.disabled then
+		card.selected = false
+		card.bg:SetColorTexture(C.card[1], C.card[2], C.card[3], 0.5)
+		S.SetBorder(card.border, C.cardBorder)
+		card.title:SetTextColor(C.dim[1], C.dim[2], C.dim[3])
+		card.accent:Hide()
+		if card.SetAlpha then card:SetAlpha(0.45) end
+		return
+	end
+	if card.SetAlpha then card:SetAlpha(1) end
 	local fill = selected and C.tabOn or C.card
 	local bdr = selected and C.gold or C.cardBorder
 	local tc = selected and C.title or C.white
@@ -454,7 +484,16 @@ end
 local function refreshModal()
 	local f, st = obFrame, obState
 	if not (f and st) then return end
-	for _, card in ipairs(f.cards) do styleCard(card, card.key == st.mode) end
+	local endgame = isEndgameOnboard()
+	for _, card in ipairs(f.cards) do
+		local dis = endgame and card.key == "questing"
+		styleCard(card, card.key == st.mode, dis)
+	end
+	if f.modeNote then
+		f.modeNote:SetText(endgame
+			and "Level 60 characters use endgame weights only (Open World Questing is disabled at 60)."
+			or "Applies to this character now and new alts (non-healers fall back to Questing).")
+	end
 
 	local dual = ns.Spec and ns.Spec.Groups and ns.Spec.Groups() > 1
 	local showOff = not dual
@@ -467,7 +506,7 @@ local function refreshModal()
 		local mList = modeChoicesFor(st.offSpec)
 		local valid = false
 		for _, o in ipairs(mList) do if o.value == st.offMode then valid = true end end
-		if not valid then st.offMode = "questing" end
+		if not valid then st.offMode = (mList[1] and mList[1].value) or "questing" end
 		f.offMode:Update()
 		S.SetEnabled(f.offMode, st.offSpec ~= "none" and #mList > 1)
 		y = y - 54
@@ -623,15 +662,16 @@ local function buildModal()
 		c.desc:SetText(def.desc)
 
 		c:SetScript("OnEnter", function(self)
-			if not self.selected then
+			if not self.selected and not self.disabled then
 				self.bg:SetColorTexture(C.tabHover[1], C.tabHover[2], C.tabHover[3], 1)
 				S.SetBorder(self.border, C.gold)
 			end
 		end)
 		c:SetScript("OnLeave", function(self)
-			styleCard(self, self.selected)
+			styleCard(self, self.selected, self.disabled)
 		end)
 		c:SetScript("OnClick", function(self)
+			if self.disabled then return end
 			if obState then obState.mode = self.key end
 			refreshModal()
 		end)
@@ -733,11 +773,19 @@ end
 
 function Onboard.Show()
 	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
-	local curMode = (ns.Spec and ns.Spec.Mode and ns.Spec.Mode(g)) or ns.Options.Get("defaultMode") or "questing"
+	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
+	local lvl = playerLevel()
+	local sk = cls and ns.Spec and ns.Spec.Current and ns.Spec.Current(cls, g)
+	local curMode = (cls and sk and ns.Spec and ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(cls, sk, g, lvl))
+		or (ns.Spec and ns.Spec.Mode and ns.Spec.Mode(g))
+		or ns.Options.Get("defaultMode") or "questing"
+	local offSpec = (ns.Spec and ns.Spec.Chosen and ns.Spec.Chosen("off")) or "none"
+	local offMode = (cls and offSpec ~= "none" and ns.Spec and ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(cls, offSpec, "off", lvl))
+		or (ns.Spec and ns.Spec.Mode and ns.Spec.Mode("off")) or "questing"
 	obState = {
 		mode = curMode,
-		offSpec = (ns.Spec and ns.Spec.Chosen and ns.Spec.Chosen("off")) or "none",
-		offMode = (ns.Spec and ns.Spec.Mode and ns.Spec.Mode("off")) or "questing",
+		offSpec = offSpec,
+		offMode = offMode,
 		askEquip = ns.Options.Get("askEquip"),
 		ahead = ns.Options.Get("ahead") or 0,
 		record = ns.Options.Get("record") == true,

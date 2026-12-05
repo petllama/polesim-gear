@@ -77,7 +77,7 @@ function F.load(opts)
 	-- human paladin
 	local who = F.RACE[cls] or F.RACE.priest
 	local spec = opts.spec or ns.Spec.DEFAULT[cls]
-	local band, lo, sd = ns.Bands.For(cls, spec, L)
+	local band, lo, sd = ns.Bands.For(cls, spec, L, opts.mode)
 	local worn = opts.worn or { [1] = { inst = { id = 999001, name = "Old Hat", quality = 1, icon = "inv_helmet_01", inv = 1, stats = {} }, score = 1 } }
 	local unsupported = opts.unsupportedSpec
 	local canDw = ns.Context.CanDw -- the real rule (class Dual Wield level + the band's "dw" style)
@@ -102,6 +102,7 @@ function F.load(opts)
 	local function otherCtx(L2) return specCtx(otherSpec, L2, { specSource = "talents", group = 2 }) end
 	ns.Context = {
 		CanDw = canDw,
+		Level = function() return L end,
 		Other = function() return otherSpec and otherCtx() or nil end,
 		ForSpec = function(key)
 			local active = ns.Context.Get()
@@ -131,7 +132,7 @@ function F.load(opts)
 				key, source = o, "chosen"
 				band, lo, sd = ns.Bands.For(cls, key, L)
 			end
-			return { cls = cls, spec = key, specSource = source, level = L, lo = lo, band = band,
+			return { cls = cls, spec = key, specSource = source, mode = opts.mode, level = L, lo = lo, band = band,
 				ref = sd.ref, w = band.w, worn = base(band, sd, canDw(cls, L, band)), equipped = worn, faction = who[1],
 				classBit = ns.DATA.proficiency[cls].bit, raceBit = who[2], canDw = canDw(cls, L, band), rules = sd.rules }
 		end,

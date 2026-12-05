@@ -347,14 +347,17 @@ function P.SpecList()
 		out[#out + 1] = { value = oVal, text = dispName(cls, other.spec, other.mode) .. tag }
 		added[oVal] = true
 	end
+	local lvl = (active and active.level) or (ns.Context.Level and ns.Context.Level()) or nil
 	for _, k in ipairs(ns.Spec.Keys(cls)) do
-		if not added[k] then
-			out[#out + 1] = { value = k, text = ns.Spec.Title(cls, k) }
-			added[k] = true
+		local defM = (ns.Bands and ns.Bands.DefaultMode and ns.Bands.DefaultMode(cls, k, lvl)) or "questing"
+		local v = ns.Spec.MakeKey(k, defM)
+		if v and not added[v] then
+			out[#out + 1] = { value = v, text = dispName(cls, k, defM) }
+			added[v] = true
 		end
 	end
 	if active and active.spec and ns.Bands and ns.Bands.Modes then
-		for _, m in ipairs(ns.Bands.Modes(cls, active.spec)) do
+		for _, m in ipairs(ns.Bands.Modes(cls, active.spec, lvl)) do
 			local v = ns.Spec.MakeKey(active.spec, m)
 			if v and not added[v] then
 				out[#out + 1] = { value = v, text = dispName(cls, active.spec, m) }

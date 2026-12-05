@@ -638,7 +638,7 @@ function Win.OpenSpecMenu(card)
 	local group = (ctx and ctx.group) or (ns.Spec.ActiveGroup and ns.Spec.ActiveGroup()) or 1
 	local items = {}
 
-	local modes = (ctx and ns.Bands and ns.Bands.Modes and ns.Bands.Modes(cls, ctx.spec)) or {}
+	local modes = (ctx and ns.Bands and ns.Bands.Modes and ns.Bands.Modes(cls, ctx.spec, ctx.level)) or {}
 	if #modes > 1 then
 		local curMode = ctx.mode or "questing"
 		items[#items + 1] = { text = "Weight type", isTitle = true }

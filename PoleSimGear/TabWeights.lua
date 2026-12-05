@@ -101,7 +101,7 @@ end
 
 function Tab.ModeList()
 	local c = ns.Context.View()
-	local modes = (c and ns.Bands and ns.Bands.Modes(c.cls, c.spec)) or { "questing" }
+	local modes = (c and ns.Bands and ns.Bands.Modes(c.cls, c.spec, c.level)) or { "questing" }
 	local out = {}
 	for _, m in ipairs(modes) do out[#out + 1] = { value = m, text = ns.Bands.ModeLabel(m) } end
 	return out
@@ -216,7 +216,7 @@ function Tab.Refresh(p)
 	p.specSub:SetText(format("Now: %s, %s", ns.Spec.Title(ctx.cls, ctx.spec),
 		ctx.specSource == "chosen" and "your choice" or (ctx.specSource == "talents" and "from your talents" or "the default (talents not read yet)")))
 	local curMode = ctx.mode or "questing"
-	local modes = ns.Bands and ns.Bands.Modes(ctx.cls, ctx.spec) or { "questing" }
+	local modes = ns.Bands and ns.Bands.Modes(ctx.cls, ctx.spec, ctx.level) or { "questing" }
 	if p.mode then
 		p.mode:Update()
 		S.SetEnabled(p.mode, #modes > 1)

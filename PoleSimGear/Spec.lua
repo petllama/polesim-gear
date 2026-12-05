@@ -146,10 +146,26 @@ function Spec.SetMode(group, v)
 	elseif group == 2 then ns.char.mode2 = m
 	else ns.char.mode = m end
 end
--- Effective mode for (cls, spec, group): falls back to "questing" if this spec lacks the chosen mode.
-function Spec.EffectiveMode(cls, specKey, group)
+-- Effective mode for (cls, spec, group[, level]): honors the player's chosen mode when allowed at
+-- this level, else falls back to the spec's default for this level ("questing" < 60, endgame at 60+).
+function Spec.EffectiveMode(cls, specKey, group, level)
 	local want = Spec.Mode(group or Spec.ActiveGroup())
 	if not (ns.Bands and ns.Bands.SpecData) then return "questing" end
+	local lvl = level
+	if lvl == nil and ns.Context then
+		if ns.Context.Level then lvl = ns.Context.Level()
+		elseif ns.Context.Get then local c = ns.Context.Get(); lvl = c and c.level end
+	end
+	if lvl == nil and type(UnitLevel) == "function" then lvl = UnitLevel("player") end
+	if ns.Bands.Modes then
+		local avail = ns.Bands.Modes(cls, specKey, lvl)
+		if #avail > 0 then
+			for _, m in ipairs(avail) do
+				if m == want then return m end
+			end
+			return avail[1]
+		end
+	end
 	local _, eff = ns.Bands.SpecData(cls, specKey, want)
 	return eff
 end
@@ -312,7 +328,8 @@ ns.Slash("mode", function(arg)
 	if not cls then return ns.Print(ns.Context and ns.Context.Unsupported and ns.Context.Unsupported() or "no weights for this class yet") end
 	local g = Spec.ActiveGroup()
 	local key = Spec.Current(cls, g)
-	local avail = ns.Bands and ns.Bands.Modes(cls, key) or { "questing" }
+	local lvl = ns.Context and ns.Context.Level and ns.Context.Level() or nil
+	local avail = ns.Bands and ns.Bands.Modes(cls, key, lvl) or { "questing" }
 	local mapped = MODE_ALIAS[(arg or ""):lower()]
 	if mapped then
 		local ok = false
@@ -320,12 +337,14 @@ ns.Slash("mode", function(arg)
 		if ok then
 			Spec.SetMode(g, mapped)
 			ns.Fire("STATE", "MODE")
+		elseif mapped == "questing" and ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(lvl) then
+			ns.Print("Level 60 characters use endgame weights only (" .. table.concat(avail, ", ") .. ").")
 		else
 			ns.Print(Spec.Title(cls, key) .. " does not have " .. Spec.ModeLabel(mapped) .. " weights.")
 		end
 	end
-	local eff = Spec.EffectiveMode(cls, key, g)
-	local prof = ns.Bands and ns.Bands.Profile(cls, key, eff)
+	local eff = Spec.EffectiveMode(cls, key, g, lvl)
+	local prof = ns.Bands and ns.Bands.Profile(cls, key, eff, lvl)
 	ns.Print("weight type: " .. Spec.ModeLabel(eff) .. " (" .. Spec.Title(cls, key) .. "). /psg mode " .. table.concat(avail, "|"))
 	if prof and prof.summary then ns.Print(prof.summary .. (prof.warning and (" " .. prof.warning) or "")) end
 end)

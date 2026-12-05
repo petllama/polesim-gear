@@ -122,4 +122,67 @@ return {
 		T.eq(ns.Spec.Other("priest"), nil)
 		fx.done()
 	end,
+
+	endgame_level_60_hides_questing = function()
+		local ns = T.addon(CORE)
+		-- Pure DPS at 60: only dungeon_dps
+		T.eq(table.concat(ns.Bands.Modes("hunter", "marksmanship", 60), ","), "dungeon_dps")
+		T.eq(table.concat(ns.Bands.Modes("warrior", "arms", 60), ","), "dungeon_dps")
+		-- Hybrid DPS at 60: dungeon_dps first, dungeon_heal second, no questing
+		T.eq(table.concat(ns.Bands.Modes("priest", "shadow", 60), ","), "dungeon_dps,dungeon_heal")
+		-- Primary healer at 60: only dungeon_heal
+		T.eq(table.concat(ns.Bands.Modes("paladin", "holy", 60), ","), "dungeon_heal")
+		T.eq(table.concat(ns.Bands.Modes("priest", "holy", 60), ","), "dungeon_heal")
+		-- Tanks at 60 keep their tank profile (not forced into healer)
+		T.eq(table.concat(ns.Bands.Modes("warrior", "protection", 60), ","), "questing")
+		T.eq(table.concat(ns.Bands.Modes("paladin", "protection", 60), ","), "questing,dungeon_heal")
+		T.eq(table.concat(ns.Bands.Modes("druid", "bear", 60), ","), "questing,dungeon_heal")
+		-- Below 60 still includes questing
+		T.eq(table.concat(ns.Bands.Modes("hunter", "marksmanship", 59), ","), "questing,dungeon_dps")
+
+		-- EffectiveMode upgrades saved "questing" at 60 to endgame mode automatically
+		ns.char = { mode = "questing" }
+		T.eq(ns.Spec.EffectiveMode("hunter", "marksmanship", 1, 60), "dungeon_dps")
+		T.eq(ns.Spec.EffectiveMode("priest", "shadow", 1, 60), "dungeon_dps")
+		T.eq(ns.Spec.EffectiveMode("paladin", "holy", 1, 60), "dungeon_heal")
+		T.eq(ns.Spec.EffectiveMode("paladin", "protection", 1, 60), "questing")
+
+		-- Full UI at level 60 Hunter: TabWeights, AHPanel, and Onboarding modal disable Questing
+		local fx = F.load({ cls = "hunter", spec = "marksmanship", level = 60, mode = "dungeon_dps" })
+		local U, fns = fx.U, fx.ns
+		fx.open()
+		local wp = fx.tab("weights")
+		local wModes = U.menu(wp.mode)
+		T.eq(#wModes, 1, "level 60 MM hunter has only 1 weight type")
+		T.eq(wModes[1].text, "Dungeon DPS")
+		T.eq(wp.mode:IsEnabled(), false, "single endgame mode locks dropdown")
+
+		-- Onboarding modal at 60 disables Questing card and defaults to Dungeon DPS
+		local ob = fns.Onboard.Show()
+		local qCard, dpsCard
+		for _, c in ipairs(ob.cards) do
+			if c.key == "questing" then qCard = c end
+			if c.key == "dungeon_dps" then dpsCard = c end
+		end
+		T.eq(qCard.disabled, true, "Questing card disabled at 60")
+		T.eq(dpsCard.selected, true, "Dungeon DPS selected by default at 60")
+		qCard.scripts.OnClick(qCard)
+		T.eq(dpsCard.selected, true, "clicking disabled Questing card does not switch away")
+		ob:Hide()
+
+		-- AH dropdown at 60 shows endgame modes only (no Questing)
+		local api = A.stub({}, 50)
+		_G.C_AuctionHouse = api
+		local ahf = U.new("Frame", _G.UIParent, "AuctionHouseFrame")
+		ahf:SetSize(800, 540)
+		ahf.BrowseResultsFrame, ahf.ItemBuyFrame = false, false
+		fns._frame.scripts.OnEvent(fns._frame, "ADDON_LOADED", "Blizzard_AuctionHouseUI")
+		local ahItems = U.menu(fns.AHPanel.frame.spec)
+		T.ok(#ahItems >= 3, "level 60 Hunter AH picker lists specs")
+		for _, it in ipairs(ahItems) do
+			T.ok(it.text:find("Dungeon DPS", 1, true) ~= nil, "level 60 Hunter AH picker only lists Dungeon DPS: " .. tostring(it.text))
+		end
+		_G.C_AuctionHouse, _G.AuctionHouseFrame = nil, nil
+		fx.done()
+	end,
 }

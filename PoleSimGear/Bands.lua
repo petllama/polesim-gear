@@ -5,6 +5,23 @@ local Bands = {}
 ns.Bands = Bands
 
 local DEFAULT_ORDER = { "questing", "dungeon_heal", "dungeon_dps" }
+local ENDGAME_ORDER = { "dungeon_dps", "dungeon_heal" }
+-- Tank specs do not have a separate dungeon_tank weight profile yet, so they keep their base profile at 60.
+local TANK_SPECS = {
+	["warrior/protection"] = true,
+	["paladin/protection"] = true,
+	["druid/bear"] = true,
+}
+
+Bands.ENDGAME_LEVEL = 60
+
+function Bands.IsEndgame(level)
+	return type(level) == "number" and level >= Bands.ENDGAME_LEVEL
+end
+
+function Bands.IsTankSpec(cls, spec)
+	return cls ~= nil and spec ~= nil and TANK_SPECS[cls .. "/" .. spec] == true
+end
 
 -- cls, spec, mode (nil or "questing" = Open World Questing) -> spec/mode data table | nil, effective mode
 function Bands.SpecData(cls, spec, mode)
@@ -16,10 +33,18 @@ function Bands.SpecData(cls, spec, mode)
 	return sd, "questing"
 end
 
--- Available weight types for (cls, spec), in UI display order ("questing" first).
-function Bands.Modes(cls, spec)
+-- Available weight types for (cls, spec[, level]), in UI display order.
+-- At level 60+, leveling ("questing") weights are hidden for non-tank specs so only endgame weights show.
+function Bands.Modes(cls, spec, level)
 	local sd = ns.DATA.specs[cls] and ns.DATA.specs[cls][spec]
 	if not sd then return {} end
+	if Bands.IsEndgame(level) and not Bands.IsTankSpec(cls, spec) and sd.modes then
+		local out = {}
+		for _, m in ipairs(ENDGAME_ORDER) do
+			if sd.modes[m] then out[#out + 1] = m end
+		end
+		if #out > 0 then return out end
+	end
 	local out = { "questing" }
 	if sd.modes then
 		local order = ns.DATA.weightTypeOrder or DEFAULT_ORDER
@@ -28,6 +53,13 @@ function Bands.Modes(cls, spec)
 		end
 	end
 	return out
+end
+
+-- Preferred default weight type for (cls, spec[, level]): "questing" while leveling,
+-- endgame mode ("dungeon_dps" or "dungeon_heal") at level 60+.
+function Bands.DefaultMode(cls, spec, level)
+	local modes = Bands.Modes(cls, spec, level)
+	return modes[1] or "questing"
 end
 
 function Bands.ModeLabel(mode)

@@ -296,7 +296,7 @@ function Context.Get()
 		return nil
 	end
 	local group = ns.Spec.ActiveGroup()
-	local mode = ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(cls, key, group) or "questing"
+	local mode = ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(cls, key, group, level) or "questing"
 	local band, lo, sd = ns.Bands.For(cls, key, level, mode)
 	if not band then none = true return nil end
 	local _, raceFile, raceID = UnitRace("player")
@@ -337,7 +337,7 @@ function Context.Other()
 	local ctx = Context.Get()
 	local key, source, group
 	if ctx then key, source, group = ns.Spec.Other(ctx.cls) end
-	local mode = key and (ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(ctx.cls, key, group) or "questing") or "questing"
+	local mode = key and (ns.Spec.EffectiveMode and ns.Spec.EffectiveMode(ctx.cls, key, group, ctx.level) or "questing") or "questing"
 	local band, lo, sd
 	if key then band, lo, sd = ns.Bands.For(ctx.cls, key, ctx.level, mode) end
 	if not band then
@@ -368,16 +368,18 @@ function Context.ForSpec(key, mode)
 	if not key then return active end
 	local sk, sm = key, nil
 	if ns.Spec and ns.Spec.ParseKey then sk, sm = ns.Spec.ParseKey(key) end
-	-- Plain "spec" (from Spec.MakeKey(spec, "questing")) explicitly means "questing", not active's mode.
-	local effMode = mode or sm or "questing"
+	local cls = Context.ClassKey()
+	local level = Context.Level()
+	local effMode = mode or sm or (cls and ns.Bands and ns.Bands.DefaultMode and ns.Bands.DefaultMode(cls, sk, level)) or "questing"
+	if cls and ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(level) and effMode == "questing" then
+		effMode = ns.Bands.DefaultMode(cls, sk, level)
+	end
 	if active and sk == active.spec and effMode == (active.mode or "questing") then return active end
 	local o = Context.Other()
 	if o and sk == o.spec and effMode == (o.mode or "questing") then return o end
 	local cacheKey = sk .. ":" .. effMode
 	if forSpec[cacheKey] ~= nil then return forSpec[cacheKey] or nil end
-	local cls = Context.ClassKey()
 	if not (cls and ns.Spec.Supported(cls, sk)) then forSpec[cacheKey] = false return nil end
-	local level = Context.Level()
 	local band, lo, sd = ns.Bands.For(cls, sk, level, effMode)
 	if not band then forSpec[cacheKey] = false return nil end
 	local _, actualMode = ns.Bands.SpecData(cls, sk, effMode)
