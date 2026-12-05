@@ -426,8 +426,16 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 
 	c:SetHeight(totalH + 2)
 	c:ClearAllPoints()
+	if secret(c:GetWidth()) or secret(c:GetHeight()) then
+		c:Hide()
+		return false
+	end
 	c:Show()
-	GameTooltip_InsertFrame(tooltip, c)
+	local ok = pcall(GameTooltip_InsertFrame, tooltip, c)
+	if not ok then
+		c:Hide()
+		return false
+	end
 	-- When Shift is held, add the exact stat-by-stat breakdown lines below the visual card
 	if shift then
 		local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
@@ -445,37 +453,10 @@ local function renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
 			tooltip:AddDoubleLine("  gain", format("%+.2f", cmp.gain), GREY[1], GREY[2], GREY[3], dc[1], dc[2], dc[3])
 		end
 	end
-end
-
--- Embedded visual card for window/AH row tooltips (Gear Plan, Slot Upgrades, Sources, Auction House).
--- Returns true if the visual card was rendered, false to fall back to plain text lines.
-function Tooltip.RenderRowCard(tooltip, r, ctx, band)
-	if not (type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip and tooltip.GetWidth) then
-		return false
-	end
-	if not (r and r.c and r.c.inst and ctx) then return false end
-	local inst = r.c.inst
-	local use = band or ctx
-	local slotId = r.slot and r.slot.slot
-	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
-	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(use.worn or ctx.worn)
-	local cmp = {
-		score = r.c.score or 0,
-		gain = r.gain or 0,
-		base = r.base or 0,
-		slot = slotId,
-		note = r.note,
-		vsOwned = vsOwned and true or false,
-	}
-	local o = not ctx.other and ns.Context.Other and ns.Context.Other()
-	local ohit
-	if o and inst and ns.Equip and ns.Equip.Compare then
-		local oc = ns.Equip.Compare(inst, o.worn, o.w, o.cls, o.band and o.band.style, o.canDw)
-		if oc then ohit = { inst, oc } end
-	end
-	renderCard(tooltip, cmp, inst, use, ohit, o, IsShiftKeyDown())
 	return true
 end
+
+local cardBlocked = false
 
 -- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown
 -- for any starred item whether or not it is scored and whatever the switch says (one line).
@@ -490,10 +471,12 @@ local function scoreLines(tooltip, link)
 	local o = ns.Context.Other and ns.Context.Other()
 	local ohit = o and lookup(link, o)
 	local shift = IsShiftKeyDown()
-	if type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip.GetWidth then
-		renderCard(tooltip, cmp, inst, ctx, ohit, o, shift)
-		drawn[tooltip] = link
-		return
+	if not cardBlocked and type(GameTooltip_InsertFrame) == "function" and type(CreateFrame) == "function" and tooltip.GetWidth then
+		if renderCard(tooltip, cmp, inst, ctx, ohit, o, shift) then
+			drawn[tooltip] = link
+			return
+		end
+		cardBlocked = true
 	end
 	local labelled = ns.Coexist and ns.Coexist.Label() or false
 	local lines = Tooltip.Lines(cmp, inst, ctx, shift, labelled)
