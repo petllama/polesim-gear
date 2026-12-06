@@ -144,7 +144,42 @@ return {
 		_G.GameTooltip.SetText = function(_, s) lines[#lines + 1] = s end
 		local b = ns.Minimap.button
 		b.scripts.OnEnter(b)
-		T.eq(table.concat(lines, "|"), "PoleSim Gear|Left-click: open or close the window|Drag: move")
+		T.eq(table.concat(lines, "|"), "PoleSim Gear|Left-click: open or close the window|Right-click: change weight type|Drag: move")
+	end,
+	right_click_switches_weight_type = function()
+		local ctx = { cls = "priest", spec = "shadow", level = 34, mode = "questing", group = 1 }
+		local ns = load({}, { Get = function() return ctx end })
+		local opened, setTo, fired, refreshed = nil, nil, 0, 0
+		ns.Bands = {
+			Modes = function() return { "questing", "dungeon_dps", "dungeon_heal" } end,
+			ModeLabel = function(m)
+				return ({ questing = "Open World Questing", dungeon_dps = "Dungeon DPS", dungeon_heal = "Dungeon Healing" })[m]
+			end,
+		}
+		ns.Spec = {
+			Title = function() return "Shadow" end,
+			SetMode = function(_, m) setTo = m end,
+		}
+		ns.Window = { Toggle = function() end, Refresh = function() refreshed = refreshed + 1 end }
+		ns.Style = {
+			OpenPopup = function(owner, items) opened = { owner = owner, items = items }; return opened end,
+			ClosePopup = function() end,
+		}
+		ns.On("STATE", function(ev) if ev == "MODE" then fired = fired + 1 end end)
+
+		local b = ns.Minimap.button
+		b.scripts.OnClick(b, "RightButton")
+		T.ok(opened, "right-click opens weight-type popup")
+		T.eq(#opened.items, 4, "title + 3 modes")
+		T.eq(opened.items[1].isTitle, true)
+		T.eq(opened.items[2].checked, true, "current mode checked")
+		T.eq(opened.items[3].text, "Dungeon DPS")
+		T.eq(opened.items[3].checked, false)
+
+		opened.items[3].onClick()
+		T.eq(setTo, "dungeon_dps", "picking Dungeon DPS calls SetMode")
+		T.eq(fired, 1, "fires STATE/MODE")
+		T.eq(refreshed, 1, "refreshes window")
 	end,
 	-- /psg minimap hides and shows it, saved.
 	slash_toggles = function()

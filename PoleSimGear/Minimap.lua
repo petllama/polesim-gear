@@ -75,6 +75,39 @@ local function follow(self)
 	M.Place()
 end
 
+-- Right-click popup to switch weight type (uses our taint-free Style.OpenPopup, never Blizzard's MenuUtil).
+function M.OpenModeMenu(owner)
+	local S = ns.Style
+	if not (S and S.OpenPopup) then return nil end
+	local existing = S.PopupFrame and S.PopupFrame()
+	if existing and existing:IsShown() and existing.owner == owner then
+		S.ClosePopup()
+		return nil
+	end
+	local ctx = ns.Context and ns.Context.Get and ns.Context.Get()
+	if not (ctx and ctx.cls and ctx.spec and ns.Bands and ns.Bands.Modes) then return nil end
+	local modes = ns.Bands.Modes(ctx.cls, ctx.spec, ctx.level)
+	if not modes or #modes == 0 then return nil end
+	local specTitle = ns.Spec and ns.Spec.Title and ns.Spec.Title(ctx.cls, ctx.spec) or ctx.spec
+	local items = { { text = specTitle .. " Weight Type", isTitle = true } }
+	local cur = ctx.mode or "questing"
+	local group = ctx.group or (ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup()) or 1
+	for _, m in ipairs(modes) do
+		items[#items + 1] = {
+			text = ns.Bands.ModeLabel(m),
+			checked = (m == cur),
+			onClick = function()
+				if m == cur then return end
+				if ns.Spec and ns.Spec.SetMode then ns.Spec.SetMode(group, m) end
+				ns.Fire("STATE", "MODE")
+				if ns.Window and ns.Window.Refresh then ns.Window.Refresh() end
+				if ns.Print then ns.Print("weight type: " .. ns.Bands.ModeLabel(m) .. " (" .. specTitle .. ")") end
+			end,
+		}
+	end
+	return S.OpenPopup(owner, items, { "TOPRIGHT", owner, "BOTTOMLEFT", 0, -2 }, 175)
+end
+
 local function create()
 	local b = CreateFrame("Button", "PoleSimGearMinimapButton", Minimap)
 	M.button = b
@@ -99,8 +132,14 @@ local function create()
 	icon:SetPoint("TOPLEFT", 7, -6)
 	b.icon = icon
 
-	b:SetScript("OnClick", function(_, button)
-		if button == "LeftButton" then ns.Window.Toggle() end
+	b:SetScript("OnClick", function(self, button)
+		if button == "LeftButton" then
+			if ns.Style and ns.Style.ClosePopup then ns.Style.ClosePopup() end
+			ns.Window.Toggle()
+		elseif button == "RightButton" then
+			GameTooltip:Hide()
+			M.OpenModeMenu(self)
+		end
 	end)
 	b:SetScript("OnEnter", function(self)
 		GameTooltip:SetOwner(self, "ANCHOR_LEFT")
@@ -111,6 +150,7 @@ local function create()
 			GameTooltip:AddLine(string.format("Level %d %s - %s", ctx.level or 0, ns.Spec.Title(ctx.cls, ctx.spec), modeLbl), 0.90, 0.78, 0.35)
 		end
 		GameTooltip:AddLine("Left-click: open or close the window", 1, 1, 1)
+		GameTooltip:AddLine("Right-click: change weight type", 1, 1, 1)
 		GameTooltip:AddLine("Drag: move", 1, 1, 1)
 		GameTooltip:Show()
 	end)
