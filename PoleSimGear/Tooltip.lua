@@ -218,9 +218,10 @@ local function makeText(parent, template, size, r, g_, b)
 	return fs
 end
 
-local function setArrow(tex, dir, r, g_, b)
+local function setArrow(tex, dir, r, g_, b, desat)
 	if not dir then tex:Hide() return end
 	if tex.SetAtlas then tex:SetAtlas("bags-greenarrow", false) end
+	if tex.SetDesaturated then tex:SetDesaturated(desat and true or false) end
 	if tex.SetRotation then
 		tex:SetRotation(dir == "down" and math.pi or 0)
 	end
@@ -380,14 +381,14 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 		m.delta:SetText("Not for " .. title(ctx.spec))
 	elseif cmp.gain > 1e-6 then
 		m:SetTheme(THEME_UP[1], THEME_UP[2])
-		setArrow(m.arrow, "up", 0.25, 0.98, 0.50)
+		setArrow(m.arrow, "up", 1, 1, 1, false)
 		m.delta:ClearAllPoints()
 		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
 		m.delta:SetTextColor(0.30, 1, 0.50)
 		m.delta:SetText(format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or ""))
 	elseif cmp.gain < -1e-6 then
 		m:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
-		setArrow(m.arrow, "down", 1, 0.38, 0.38)
+		setArrow(m.arrow, "down", 1, 0.22, 0.22, true)
 		m.delta:ClearAllPoints()
 		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
 		m.delta:SetTextColor(1, 0.44, 0.44)
@@ -455,13 +456,18 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 			ob.delta:SetText("Blocked")
 		elseif ocmp.gain > 1e-6 then
 			ob:SetTheme(THEME_OFF_UP[1], THEME_OFF_UP[2])
-			setArrow(ob.arrow, "up", 0.40, 0.82, 1)
+			setArrow(ob.arrow, "up", 0.38, 0.80, 1, true)
 			ob.delta:SetTextColor(0.40, 0.85, 1)
 			ob.delta:SetText(format("%+.1f", ocmp.gain))
 		else
 			ob:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
-			setArrow(ob.arrow, ocmp.gain < -1e-6 and "down" or nil, 0.85, 0.42, 0.42)
-			ob.delta:SetTextColor(0.65, 0.67, 0.72)
+			local isDown = ocmp.gain < -1e-6
+			setArrow(ob.arrow, isDown and "down" or nil, 1, 0.26, 0.26, true)
+			if isDown then
+				ob.delta:SetTextColor(1, 0.46, 0.46)
+			else
+				ob.delta:SetTextColor(0.65, 0.67, 0.72)
+			end
 			ob.delta:SetText(format("%+.1f", ocmp.gain))
 		end
 		totalH = totalH + 4 + 24

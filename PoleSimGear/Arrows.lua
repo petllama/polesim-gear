@@ -110,6 +110,9 @@ function Arrows.Mark(button, show, gain, other)
 		marks[button] = t
 	end
 	if t then t:SetShown(show and true or false) end
+	if t and t.SetDesaturated then
+		t:SetDesaturated(other and true or false)
+	end
 	if t and t.SetVertexColor then
 		if other then t:SetVertexColor(0.4, 0.7, 1) else t:SetVertexColor(1, 1, 1) end
 	end

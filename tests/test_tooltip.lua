@@ -437,6 +437,16 @@ return {
 		}
 		T.eq(ns.Tooltip.ShowRowCard(GT, eyeRow, bmCtx, bmCtx, false), true)
 		T.eq(d.main.sub.text, "Has equip/use effect (not scored)", "unscored effect warning shown")
+		T.eq(d.main.arrow.desaturated, false, "upgrade arrow keeps native green")
+		-- Downgrade arrow desaturates bags-greenarrow before red tinting so it renders red, not dark green
+		local downRow = {
+			c = { score = 0.8, inst = { id = 5343, inv = 16, c = 4, sc = 1, cm = 0, name = "Weak Cloak", rl = 20, stats = { sta = 3 }, armor = 16, dps = 0 } },
+			gain = -1.7, base = 2.5, empty = false, slot = { key = "back", slot = 15 },
+		}
+		T.eq(ns.Tooltip.ShowRowCard(GT, downRow, bmCtx, bmCtx, false), true)
+		T.eq(d.main.arrow.desaturated, true, "downgrade arrow desaturated before red tint")
+		T.eq(d.main.arrow.vertex[1], 1, "downgrade arrow tinted red")
+		T.ok(d.main.arrow.vertex[2] < 0.3, "downgrade arrow low green channel")
 		_G.GameTooltip_InsertFrame = nil
 		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
 		unclient()
