@@ -293,4 +293,54 @@ return {
 		T.ok(sawNote, "tooltip lines include Hit capped note")
 		T.ok(sawAdj, "Shift breakdown includes Hit cap adjustment line")
 	end,
+
+	shift_breakdown_expands_under_main_and_offspec = function()
+		local fx = F.load({ cls = "priest", spec = "shadow", level = 28, mode = "dungeon_heal" })
+		local U, ns = fx.U, fx.ns
+		-- Main spec: Shadow (Dungeon Healing) where Wrath of Cenarius (21190) has 0 healing effect
+		-- Off-spec: Shadow (Dungeon DPS) where Wrath of Cenarius has +20.7 Spell Blasting proc
+		ns.char.offSpec = "shadow"
+		ns.char.offMode = "dungeon_dps"
+		local bh, lo, sdh = ns.Bands.For("priest", "shadow", 28, "dungeon_heal")
+		local bd, loD, sdd = ns.Bands.For("priest", "shadow", 28, "dungeon_dps")
+		local ctx = { cls = "priest", spec = "shadow", mode = "dungeon_heal", level = 28, band = bh, lo = lo, ref = sdh.ref, w = bh.w, worn = {} }
+		local off = { cls = "priest", spec = "shadow", mode = "dungeon_dps", level = 28, band = bd, lo = loD, ref = sdd.ref, w = bd.w, worn = {}, other = true, group = "off" }
+		local origOther = ns.Context.Other
+		ns.Context.Other = function() return off end
+
+		local tip = U.new("GameTooltip", _G.UIParent, "TestShiftTip")
+		tip.GetObjectType = function() return "GameTooltip" end
+		local inst = ns.Score.Instance(ns.Items.Get(21190)) -- Wrath of Cenarius
+		local row = { c = { inst = inst, score = 0 }, gain = 0, base = 0, slot = { key = "finger1", slot = 11 } }
+
+		local function yOf(w) local p = w.points[1]; return p and p[#p] end
+		-- Without Shift: neither breakdown shown; off-spec sits 4px below main (-(73+4) = -77)
+		ns.Tooltip.ShowRowCard(tip, row, ctx, nil, false)
+		local card = ns.Tooltip.DockCard(tip)
+		T.ok(card and card:IsShown(), "dock card shown")
+		T.eq(card.partDiv:IsShown(), false, "main breakdown hidden without Shift")
+		T.eq(card.offPartDiv:IsShown(), false, "off-spec breakdown hidden without Shift")
+		T.eq(yOf(card.off), -77, "off-spec sits 4px below main when collapsed")
+
+		-- With Shift: main breakdown expands below main, off-spec shifts down below main breakdown,
+		-- and off-spec's own breakdown expands below off-spec showing the Spell Blasting proc!
+		ns.Tooltip.ShowRowCard(tip, row, ctx, nil, true)
+		T.eq(card.partDiv:IsShown(), true, "main breakdown shown with Shift")
+		T.eq(card.offPartDiv:IsShown(), true, "off-spec breakdown shown with Shift")
+		local mainPartY = -yOf(card.parts[1].l)
+		local offBoxY = -yOf(card.off)
+		local offPartY = -yOf(card.offParts[1].l)
+		T.ok(mainPartY > 73 and mainPartY < offBoxY, "main breakdown sits between main box and off-spec box")
+		T.ok(offPartY > offBoxY + 24, "off-spec breakdown sits below off-spec box")
+		local sawOffProc = false
+		for _, pr in ipairs(card.offParts) do
+			if pr.l:IsShown() and pr.l.text and pr.l.text:find("Spell Blasting", 1, true) then
+				sawOffProc = true
+				T.eq(pr.r.text, "20.70", "off-spec breakdown displays proc score")
+			end
+		end
+		T.ok(sawOffProc, "off-spec Shift breakdown shows Spell Blasting proc (sim)")
+		ns.Context.Other = origOther
+		fx.done()
+	end,
 }

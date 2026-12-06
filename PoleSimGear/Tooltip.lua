@@ -349,9 +349,54 @@ local function getDockCard(tooltip)
 	c.partDiv:SetColorTexture(0.24, 0.28, 0.36, 0.8)
 	c.partDiv:Hide()
 	c.parts = {}
+	c.offPartDiv = c.body:CreateTexture(nil, "ARTWORK")
+	c.offPartDiv:SetHeight(1)
+	c.offPartDiv:SetColorTexture(0.22, 0.36, 0.56, 0.85)
+	c.offPartDiv:Hide()
+	c.offParts = {}
 	c:Hide()
 	dockCards[tooltip] = c
 	return c
+end
+
+-- Build Shift-breakdown rows for either the primary spec or the off-spec/other spec:
+-- { { left, right, rightColor, leftColor? }, ... }
+function Tooltip.BreakdownRows(cmp, inst, ctx, isOff)
+	local rows = {}
+	if not (cmp and inst and ctx and ctx.w and ns.Score) then return rows end
+	local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
+	if inst.inv == 17 then role = "mh" end
+	local filled = inst.filled or {}
+	for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
+		if p[1] == "effect" then
+			rows[#rows + 1] = { p[3], format("%.2f", p[5]), { 0.95, 0.80, 0.42 }, { 0.95, 0.80, 0.42 } }
+		else
+			local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
+			rows[#rows + 1] = { format("%s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (table)" or ""),
+				format("%.2f", p[5]), { 0.72, 0.76, 0.83 } }
+		end
+	end
+	if isOff then
+		local eff, edef = 0, nil
+		if ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(inst, ctx.w) end
+		if cmp.hitCapNote then
+			rows[#rows + 1] = { cmp.hitCapNote, "", { 0.98, 0.78, 0.28 }, { 0.98, 0.78, 0.28 } }
+		elseif eff ~= 0 and edef and edef.note then
+			rows[#rows + 1] = { shortName(edef.note, 42), "", { 0.95, 0.80, 0.42 }, { 0.95, 0.80, 0.42 } }
+		elseif eff == 0 and ns.Score.UnscoredEffect and ns.Score.UnscoredEffect(inst, ctx.w) then
+			rows[#rows + 1] = { "Has equip/use effect (not scored)", "", { 1, 0.65, 0.25 }, { 1, 0.65, 0.25 } }
+		end
+	end
+	if not cmp.equipped and not cmp.blocked then
+		if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
+			rows[#rows + 1] = { "Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 }, { 0.98, 0.78, 0.28 } }
+		end
+		rows[#rows + 1] = { (isOff or cmp.vsOwned) and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }
+		local upColor = isOff and BLUE or GREEN
+		local dc = cmp.gain > 1e-6 and upColor or (cmp.gain < -1e-6 and RED or GREY)
+		rows[#rows + 1] = { "Gain", format("%+.2f", cmp.gain), dc }
+	end
+	return rows
 end
 
 local function hideDock(tooltip)
@@ -495,10 +540,67 @@ local function plainLen(s)
 	return #(tostring(s or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""):gsub("|T.-|t", "  "):gsub("|A.-|a", "  "))
 end
 
+local function renderPartBlock(body, div, pool, rows, yStart)
+	if not rows or #rows == 0 then
+		div:Hide()
+		for i = 1, #pool do pool[i].l:Hide(); pool[i].r:Hide() end
+		return yStart
+	end
+	div:ClearAllPoints()
+	div:SetPoint("TOPLEFT", 0, -(yStart + 5))
+	div:SetPoint("TOPRIGHT", 0, -(yStart + 5))
+	div:Show()
+	local y = yStart + 10
+	for i, r in ipairs(rows) do
+		local pr = pool[i]
+		if not pr then
+			pr = {
+				l = makeText(body, "GameFontHighlightSmall", 10, 0.72, 0.76, 0.83),
+				r = makeText(body, "GameFontHighlightSmall", 10, 0.86, 0.89, 0.94),
+			}
+			if pr.l.SetJustifyH then pr.l:SetJustifyH("LEFT") end
+			if pr.l.SetWordWrap then pr.l:SetWordWrap(false) end
+			if pr.r.SetJustifyH then pr.r:SetJustifyH("RIGHT") end
+			pool[i] = pr
+		end
+		pr.l:ClearAllPoints(); pr.r:ClearAllPoints()
+		pr.r:SetPoint("TOPRIGHT", -2, -y)
+		pr.l:SetPoint("TOPLEFT", 2, -y)
+		pr.l:SetPoint("RIGHT", pr.r, "LEFT", -8, 0)
+		local lc = r[4] or { 0.72, 0.76, 0.83 }
+		pr.l:SetTextColor(lc[1], lc[2], lc[3])
+		pr.r:SetTextColor(r[3][1], r[3][2], r[3][3])
+		pr.l:SetText(r[1])
+		pr.r:SetText(r[2])
+		pr.l:Show(); pr.r:Show()
+		y = y + 14
+	end
+	for i = #rows + 1, #pool do pool[i].l:Hide(); pool[i].r:Hide() end
+	return y
+end
+
+function Tooltip.DockCard(tooltip) return dockCards[tooltip] end
+
 local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 	if not (type(CreateFrame) == "function" and tooltip and tooltip.GetObjectType and tooltip:GetObjectType() == "GameTooltip") then return false end
 	local c = getDockCard(tooltip)
-	local totalH = populateCard(c, cmp, inst, ctx, ohit, o, shift, 0)
+	populateCard(c, cmp, inst, ctx, ohit, o, shift, 0)
+	local totalH = 17 + 56 -- header (17) + main spec box (56)
+	-- 1. Main spec Shift breakdown directly below main spec box
+	local mainRows = shift and Tooltip.BreakdownRows(cmp, inst, ctx, false) or {}
+	totalH = renderPartBlock(c.body, c.partDiv, c.parts, mainRows, totalH)
+	-- 2. Off-spec box directly below main spec (and its Shift breakdown), followed by off-spec's own Shift breakdown
+	if ohit and o then
+		c.off:ClearAllPoints()
+		c.off:SetPoint("TOPLEFT", 0, -(totalH + 4))
+		c.off:SetPoint("TOPRIGHT", 0, -(totalH + 4))
+		totalH = totalH + 4 + 24
+		local offRows = shift and Tooltip.BreakdownRows(ohit[2], ohit[1] or inst, o, true) or {}
+		totalH = renderPartBlock(c.body, c.offPartDiv, c.offParts, offRows, totalH)
+	else
+		c.offPartDiv:Hide()
+		for i = 1, #c.offParts do c.offParts[i].l:Hide(); c.offParts[i].r:Hide() end
+	end
 	if details and #details > 0 then
 		local box = c.detailBox
 		box:ClearAllPoints()
@@ -591,64 +693,6 @@ local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 		c.detailBox:Hide()
 		for i = 1, #c.detailRows do c.detailRows[i].l:Hide(); c.detailRows[i].r:Hide() end
 		for i = 1, #c.detailDivs do c.detailDivs[i]:Hide() end
-	end
-	local rows = {}
-	if shift then
-		local role = ns.Equip.ROLE_OF_SLOT[cmp.slot] or "gear"
-		if inst.inv == 17 then role = "mh" end
-		local filled = inst.filled or {}
-		for _, p in ipairs(ns.Score.Parts(inst, ctx.w, ctx.cls, role)) do
-			if p[1] == "effect" then
-				rows[#rows + 1] = { p[3], format("%.2f", p[5]), { 0.95, 0.80, 0.42 } }
-			else
-				local name = label(p[1]) .. (p[1] ~= p[3] and (" as " .. label(p[3])) or "")
-				rows[#rows + 1] = { format("%s %s x %s%s", name, g(p[2]), g(p[4]), filled[p[1]] and " (table)" or ""),
-					format("%.2f", p[5]), { 0.72, 0.76, 0.83 } }
-			end
-		end
-		if not cmp.equipped and not cmp.blocked then
-			if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
-				rows[#rows + 1] = { "Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 } }
-			end
-			rows[#rows + 1] = { cmp.vsOwned and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }
-			local dc = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
-			rows[#rows + 1] = { "Gain", format("%+.2f", cmp.gain), dc }
-		end
-	end
-	if #rows > 0 then
-		c.partDiv:ClearAllPoints()
-		c.partDiv:SetPoint("TOPLEFT", 0, -(totalH + 5))
-		c.partDiv:SetPoint("TOPRIGHT", 0, -(totalH + 5))
-		c.partDiv:Show()
-		local y = totalH + 10
-		for i, r in ipairs(rows) do
-			local pr = c.parts[i]
-			if not pr then
-				pr = {
-					l = makeText(c.body, "GameFontHighlightSmall", 10, 0.72, 0.76, 0.83),
-					r = makeText(c.body, "GameFontHighlightSmall", 10, 0.86, 0.89, 0.94),
-				}
-				if pr.l.SetJustifyH then pr.l:SetJustifyH("LEFT") end
-				if pr.l.SetWordWrap then pr.l:SetWordWrap(false) end
-				if pr.r.SetJustifyH then pr.r:SetJustifyH("RIGHT") end
-				c.parts[i] = pr
-			end
-			pr.l:ClearAllPoints(); pr.r:ClearAllPoints()
-			pr.r:SetPoint("TOPRIGHT", -2, -y)
-			pr.l:SetPoint("TOPLEFT", 2, -y)
-			pr.l:SetPoint("RIGHT", pr.r, "LEFT", -8, 0)
-			pr.l:SetTextColor(0.72, 0.76, 0.83)
-			pr.r:SetTextColor(r[3][1], r[3][2], r[3][3])
-			pr.l:SetText(r[1])
-			pr.r:SetText(r[2])
-			pr.l:Show(); pr.r:Show()
-			y = y + 14
-		end
-		for i = #rows + 1, #c.parts do c.parts[i].l:Hide(); c.parts[i].r:Hide() end
-		totalH = y
-	else
-		c.partDiv:Hide()
-		for i = 1, #c.parts do c.parts[i].l:Hide(); c.parts[i].r:Hide() end
 	end
 	local frameH = totalH + 16
 	c:SetHeight(frameH)
