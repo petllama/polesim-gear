@@ -94,6 +94,84 @@ function Score.UnscoredEffect(inst, w)
 	return ns.DATA and ns.DATA.unscoredEffects and ns.DATA.unscoredEffects[inst.id] == true or false
 end
 
+-- Live Hit-cap awareness -------------------------------------------------------------------------------
+-- Forever's unified `hit` applies to both physical and spell; `mhit` is physical only; `spellHit` is spell only.
+function Score.ItemHit(inst)
+	local st = inst and inst.stats
+	if not st then return 0, 0 end
+	local h = st.hit or 0
+	return h + (st.mhit or 0), h + (st.spellHit or 0)
+end
+
+-- Total equipped (physHit%, spellHit%) across worn slots + the band's talent hit bonuses.
+function Score.WornHit(worn, band)
+	local p = (band and band.hitTal) or 0
+	local s = (band and band.spellHitTal) or 0
+	local mh2h = worn and worn[16] and worn[16].inst and worn[16].inst.inv == Score.TWO_HAND
+	for slot, e in pairs(worn or {}) do
+		if e and e.inst and not (slot == 17 and mh2h) then
+			local ip, is = Score.ItemHit(e.inst)
+			p = p + ip
+			s = s + is
+		end
+	end
+	return p, s
+end
+
+local function usefulHit(h, cap, overFrac)
+	if h <= cap then return h end
+	return cap + (h - cap) * overFrac
+end
+
+-- Dual-wield melee retains ~35% of Hit weight past yellow cap (white auto-attacks still benefit);
+-- 2H/ranged/shield/tank and spell Hit drop to 0% above target cap.
+Score.DW_OVER_CAP_SHARE = 0.35
+
+-- Marginal Hit-cap gain adjustment for replacing `replacedInsts` with `inst` under `w` and `hitCtx`
+-- ({ mode, canDw, wornHit, wornSpellHit }). -> gainAdj, note | 0, nil
+function Score.HitCapAdjust(inst, replacedInsts, w, hitCtx)
+	if not (inst and w and hitCtx and ns.Bands and ns.Bands.HitCap) then return 0, nil end
+	local physCap, spellCap = ns.Bands.HitCap(hitCtx.mode)
+	if not physCap and not spellCap then return 0, nil end
+	local instP, instS = Score.ItemHit(inst)
+	local repP, repS = 0, 0
+	for _, r in ipairs(replacedInsts or {}) do
+		local rp, rs = Score.ItemHit(r)
+		repP, repS = repP + rp, repS + rs
+	end
+	local adj, note = 0, nil
+	local wHit = w.hit or 0
+	if physCap and wHit > 0 and (hitCtx.wornHit ~= nil) then
+		local prevP = hitCtx.wornHit
+		local afterP = math.max(0, prevP - repP + instP)
+		local over = hitCtx.canDw and Score.DW_OVER_CAP_SHARE or 0
+		local raw = (afterP - prevP) * wHit
+		local eff = (usefulHit(afterP, physCap, over) - usefulHit(prevP, physCap, over)) * wHit
+		local dp = eff - raw
+		adj = adj + dp
+		if math.abs(dp) > 0.05 or (instP > 0 and prevP >= physCap - 1e-6) then
+			local shown = math.max(prevP, afterP)
+			local prefix = hitCtx.canDw and "Special Hit capped" or "Hit capped"
+			note = string.format("%s (%.1f%% / %d%%)", prefix, shown, physCap)
+		end
+	end
+	local wSpell = w.spellHit or 0
+	if spellCap and wSpell > 0 and (hitCtx.wornSpellHit ~= nil) then
+		local prevS = hitCtx.wornSpellHit
+		local afterS = math.max(0, prevS - repS + instS)
+		local raw = (afterS - prevS) * wSpell
+		local eff = (usefulHit(afterS, spellCap, 0) - usefulHit(prevS, spellCap, 0)) * wSpell
+		local ds = eff - raw
+		adj = adj + ds
+		if not note and (math.abs(ds) > 0.05 or (instS > 0 and prevS >= spellCap - 1e-6)) then
+			local shown = math.max(prevS, afterS)
+			note = string.format("Spell Hit capped (%.1f%% / %d%%)", shown, spellCap)
+		end
+	end
+	if math.abs(adj) < 1e-6 then adj = 0 end
+	return adj, note
+end
+
 -- role: "mh" (main hand or two-hander), "oh" (off-hand weapon: ohDps/ohSpeed, else half its DPS),
 -- "ranged" (wands, bows: rdps, rspeed), else "gear".
 function Score.Score(inst, w, cls, role)

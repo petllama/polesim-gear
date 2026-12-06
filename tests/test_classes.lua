@@ -23,7 +23,7 @@ local WEBSITE = {
 	{ "shaman/elemental", 40, 4007, "gear", 1.568 },          -- Overlinked Chain Armor (mail at 40)
 	{ "paladin/holy", 40, 7922, "gear", 28.65 },              -- Steel Plate Helm (plate at 40)
 	{ "paladin/holy", 40, 4068, "oh", 32.211 },               -- Chief Brigadier Shield
-	{ "druid/balance", 60, 23197, "ranged", 0 },              -- Idol of the Moon: no stats (its effect isn't scored)
+	{ "druid/balance", 60, 23197, "ranged", 4.6 },            -- Idol of the Moon: modeled relic effect scored since 0.9.4
 	{ "shaman/restoration", 57, 22345, "ranged", 0 },         -- Totem of Tides
 }
 

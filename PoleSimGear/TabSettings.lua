@@ -452,11 +452,7 @@ end
 
 local function isEndgameOnboard()
 	local lvl = playerLevel()
-	if not (ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(lvl)) then return false end
-	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
-	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
-	local sk = cls and ns.Spec and ns.Spec.Current and ns.Spec.Current(cls, g)
-	return not (cls and sk and ns.Bands.IsTankSpec and ns.Bands.IsTankSpec(cls, sk))
+	return ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(lvl) == true
 end
 
 local function styleCard(card, selected, disabled)

@@ -123,13 +123,25 @@ function Spec.SetChosen(group, v)
 	end
 end
 
--- Weight type (playstyle) per spec group: "questing" (default), "dungeon_heal", or "dungeon_dps".
+-- Weight type (playstyle) per spec group: "questing" (default), "dungeon_heal", "dungeon_dps",
+-- "dungeon_tank", "raid_dps", "raid_heal", or "raid_tank".
 -- Saved on PoleSimGearCharDB: group 1 = char.mode, group 2 = char.mode2, group "off" = char.offMode.
-local MODE_SHORT = { dungeon_heal = "Dungeon Heal", dungeon_dps = "Dungeon DPS" }
+local MODE_SHORT = {
+	dungeon_heal = "Dungeon Heal", dungeon_dps = "Dungeon DPS", dungeon_tank = "Dungeon Tank",
+	raid_dps = "Raid DPS", raid_heal = "Raid Heal", raid_tank = "Raid Tank",
+}
+local VALID_MODES = {
+	questing = true, dungeon_heal = true, dungeon_dps = true, dungeon_tank = true,
+	raid_dps = true, raid_heal = true, raid_tank = true,
+}
 local MODE_ALIAS = {
 	quest = "questing", questing = "questing", open = "questing", solo = "questing",
 	heal = "dungeon_heal", healing = "dungeon_heal", dungeon_heal = "dungeon_heal",
 	dps = "dungeon_dps", dungeon_dps = "dungeon_dps",
+	tank = "dungeon_tank", dungeon_tank = "dungeon_tank",
+	raid = "raid_dps", raid_dps = "raid_dps", raiddps = "raid_dps",
+	raid_heal = "raid_heal", raidheal = "raid_heal",
+	raid_tank = "raid_tank", raidtank = "raid_tank",
 }
 function Spec.Mode(group)
 	local char = ns.char
@@ -137,7 +149,7 @@ function Spec.Mode(group)
 	if m == nil and group ~= "off" and ns.Options and ns.Options.Get then
 		m = ns.Options.Get("defaultMode")
 	end
-	return (m == "dungeon_heal" or m == "dungeon_dps") and m or "questing"
+	return (m and VALID_MODES[m]) and m or "questing"
 end
 function Spec.SetMode(group, v)
 	if not ns.char then return end

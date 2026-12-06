@@ -4,9 +4,10 @@ local ADDON, ns = ...
 local Bands = {}
 ns.Bands = Bands
 
-local DEFAULT_ORDER = { "questing", "dungeon_heal", "dungeon_dps" }
-local ENDGAME_ORDER = { "dungeon_dps", "dungeon_heal" }
--- Tank specs do not have a separate dungeon_tank weight profile yet, so they keep their base profile at 60.
+local DEFAULT_ORDER = { "questing", "dungeon_dps", "dungeon_tank", "dungeon_heal", "raid_dps", "raid_tank", "raid_heal" }
+local ENDGAME_ORDER = { "dungeon_dps", "raid_dps", "dungeon_tank", "raid_tank", "dungeon_heal", "raid_heal" }
+local RAID_MODES = { raid_dps = true, raid_tank = true, raid_heal = true }
+local MODE_EFFECT_TYPES = { dungeon_heal = true, raid_heal = true, dungeon_tank = true, raid_tank = true }
 local TANK_SPECS = {
 	["warrior/protection"] = true,
 	["paladin/protection"] = true,
@@ -23,6 +24,20 @@ function Bands.IsTankSpec(cls, spec)
 	return cls ~= nil and spec ~= nil and TANK_SPECS[cls .. "/" .. spec] == true
 end
 
+function Bands.IsRaidMode(mode)
+	return mode ~= nil and RAID_MODES[mode] == true
+end
+
+-- Target (physicalHitCap%, spellHitCap%) for a weight mode in WoW: Forever.
+-- Level +0 (questing): 5% phys / 4% spell; Level +2 (dungeon): 6% / 6%;
+-- Level +3 skull boss (raid): 8% phys / 17% spell (Forever has no 1% spell miss floor).
+function Bands.HitCap(mode)
+	if mode == "raid_dps" or mode == "raid_tank" then return 8, 17 end
+	if mode == "dungeon_dps" or mode == "dungeon_tank" then return 6, 6 end
+	if mode == "dungeon_heal" or mode == "raid_heal" then return nil, nil end
+	return 5, 4
+end
+
 -- cls, spec, mode (nil or "questing" = Open World Questing) -> spec/mode data table | nil, effective mode
 function Bands.SpecData(cls, spec, mode)
 	local sd = ns.DATA.specs[cls] and ns.DATA.specs[cls][spec]
@@ -34,11 +49,12 @@ function Bands.SpecData(cls, spec, mode)
 end
 
 -- Available weight types for (cls, spec[, level]), in UI display order.
--- At level 60+, leveling ("questing") weights are hidden for non-tank specs so only endgame weights show.
+-- At level 60+, leveling ("questing") weights are hidden for all specs so only endgame Dungeon & Raid weights show.
+-- Below level 60, level-60-only Raid modes are hidden.
 function Bands.Modes(cls, spec, level)
 	local sd = ns.DATA.specs[cls] and ns.DATA.specs[cls][spec]
 	if not sd then return {} end
-	if Bands.IsEndgame(level) and not Bands.IsTankSpec(cls, spec) and sd.modes then
+	if Bands.IsEndgame(level) and sd.modes then
 		local out = {}
 		for _, m in ipairs(ENDGAME_ORDER) do
 			if sd.modes[m] then out[#out + 1] = m end
@@ -49,14 +65,14 @@ function Bands.Modes(cls, spec, level)
 	if sd.modes then
 		local order = ns.DATA.weightTypeOrder or DEFAULT_ORDER
 		for _, m in ipairs(order) do
-			if m ~= "questing" and sd.modes[m] then out[#out + 1] = m end
+			if m ~= "questing" and not RAID_MODES[m] and sd.modes[m] then out[#out + 1] = m end
 		end
 	end
 	return out
 end
 
 -- Preferred default weight type for (cls, spec[, level]): "questing" while leveling,
--- endgame mode ("dungeon_dps" or "dungeon_heal") at level 60+.
+-- endgame mode at level 60+.
 function Bands.DefaultMode(cls, spec, level)
 	local modes = Bands.Modes(cls, spec, level)
 	return modes[1] or "questing"
@@ -67,6 +83,10 @@ function Bands.ModeLabel(mode)
 	if t and mode and t[mode] then return t[mode] end
 	if mode == "dungeon_heal" then return "Dungeon Healing" end
 	if mode == "dungeon_dps" then return "Dungeon DPS" end
+	if mode == "dungeon_tank" then return "Dungeon Tank" end
+	if mode == "raid_dps" then return "Raid DPS" end
+	if mode == "raid_heal" then return "Raid Healing" end
+	if mode == "raid_tank" then return "Raid Tank" end
 	return "Open World Questing"
 end
 
@@ -109,7 +129,7 @@ end
 function Bands.For(cls, spec, level, mode)
 	local sd, effMode = Bands.SpecData(cls, spec, mode)
 	if not sd or type(level) ~= "number" then return nil end
-	local ek = effMode == "dungeon_heal" and (cls .. "/" .. spec .. ":dungeon_heal") or (cls .. "/" .. spec)
+	local ek = MODE_EFFECT_TYPES[effMode] and (cls .. "/" .. spec .. ":" .. effMode) or (cls .. "/" .. spec)
 	local lo, last, lastLo = 1, nil, 1
 	for _, b in ipairs(sd.bands) do
 		if b.w and b.w._effectKey == nil then b.w._effectKey = ek end

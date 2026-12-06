@@ -44,7 +44,7 @@ local function blocked(s, base, slot, why) return { score = s, gain = 0, base = 
 -- never an upgrade), owned (equipped = the owned weapon in the bags the weapons are compared with:
 -- Equip.OwnedBase), vsOwned (a weapon compared with an owned set that has a bag item) }
 local compare
-function Equip.Compare(inst, w, cls, worn, canDw, rules)
+function Equip.Compare(inst, w, cls, worn, canDw, rules, hitCtx)
 	local r = compare(inst, w, cls, worn, canDw, rules)
 	if r and (r.slot == 16 or r.slot == 17) then
 		local e = worn[r.slot]
@@ -52,6 +52,48 @@ function Equip.Compare(inst, w, cls, worn, canDw, rules)
 			r.owned = e and e.bag or nil
 		elseif (worn[16] and worn[16].bag) or (worn[17] and worn[17].bag) then
 			r.vsOwned = true
+		end
+	end
+	if r and not r.blocked and hitCtx and ns.Score and ns.Score.HitCapAdjust then
+		if r.equipped then
+			local _, hnote = ns.Score.HitCapAdjust(inst, { inst }, w, hitCtx)
+			if hnote then r.hitCapNote = hnote end
+		elseif inst.inv == 11 or inst.inv == 12 then
+			-- For rings/trinkets, pick whichever slot yields the better Hit-cap-adjusted gain
+			-- (so dropping a redundant over-cap Hit ring beats replacing a stronger non-Hit ring).
+			local a, b = inst.inv == 11 and 11 or 13, inst.inv == 11 and 12 or 14
+			local candidates = (r.note == "unique: replaces the one you wear") and { r.slot } or { a, b }
+			local bestSlot, bestBase, bestGain, bestAdj, bestNote
+			for _, sl in ipairs(candidates) do
+				local e = worn[sl]
+				local base = e and e.score or 0
+				local rep = e and e.inst and { e.inst } or {}
+				local adj, hnote = ns.Score.HitCapAdjust(inst, rep, w, hitCtx)
+				local g = (r.score - base) + adj
+				if not bestGain or g > bestGain + 1e-6 then
+					bestSlot, bestBase, bestGain, bestAdj, bestNote = sl, base, g, adj, hnote
+				end
+			end
+			r.slot, r.base, r.gain = bestSlot, bestBase, bestGain
+			if bestAdj and bestAdj ~= 0 then r.hitCapAdj = bestAdj end
+			if bestNote then r.hitCapNote = bestNote end
+		else
+			local replaced = {}
+			if inst.inv == 17 then
+				local mh = worn[16]
+				if mh and mh.inst then replaced[#replaced + 1] = mh.inst end
+				if not (mh and mh.inst and mh.inst.inv == 17) and worn[17] and worn[17].inst then
+					replaced[#replaced + 1] = worn[17].inst
+				end
+			elseif r.slot and worn[r.slot] and worn[r.slot].inst then
+				replaced[1] = worn[r.slot].inst
+			end
+			local adj, hnote = ns.Score.HitCapAdjust(inst, replaced, w, hitCtx)
+			if adj ~= 0 then
+				r.hitCapAdj = adj
+				r.gain = r.gain + adj
+			end
+			if hnote then r.hitCapNote = hnote end
 		end
 	end
 	return r

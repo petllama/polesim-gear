@@ -11,15 +11,22 @@ local CORE = { "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.
 return {
 	modes_and_profiles = function()
 		local ns = T.addon(CORE)
-		T.eq(table.concat(ns.Bands.Modes("priest", "shadow"), ","), "questing,dungeon_heal,dungeon_dps")
-		T.eq(table.concat(ns.Bands.Modes("warrior", "arms"), ","), "questing,dungeon_dps")
-		T.eq(table.concat(ns.Bands.Modes("paladin", "holy"), ","), "questing,dungeon_heal")
-		T.eq(table.concat(ns.Bands.Modes("warrior", "protection"), ","), "questing")
+		-- Leveling (< 60) includes questing + dungeon modes, hides level-60-only raid modes
+		T.eq(table.concat(ns.Bands.Modes("priest", "shadow", 34), ","), "questing,dungeon_dps,dungeon_heal")
+		T.eq(table.concat(ns.Bands.Modes("warrior", "arms", 34), ","), "questing,dungeon_dps")
+		T.eq(table.concat(ns.Bands.Modes("paladin", "holy", 34), ","), "questing,dungeon_heal")
+		T.eq(table.concat(ns.Bands.Modes("warrior", "protection", 34), ","), "questing,dungeon_tank")
+		T.eq(table.concat(ns.Bands.Modes("paladin", "protection", 34), ","), "questing,dungeon_tank,dungeon_heal")
+		T.eq(table.concat(ns.Bands.Modes("druid", "bear", 34), ","), "questing,dungeon_tank,dungeon_heal")
 		local qprof = ns.Bands.Profile("priest", "shadow", "questing")
 		T.ok(qprof and qprof.summary:lower():find("wand", 1, true), "shadow questing mentions wand")
 		T.ok(qprof and qprof.warning:lower():find("dungeon", 1, true), "shadow questing warns about dungeons")
 		local hprof = ns.Bands.Profile("priest", "shadow", "dungeon_heal")
 		T.ok(hprof and hprof.summary:lower():find("intellect", 1, true), "dungeon heal mentions intellect")
+		local tprof = ns.Bands.Profile("warrior", "protection", "dungeon_tank")
+		T.ok(tprof and tprof.summary:lower():find("tank", 1, true), "dungeon tank profile present")
+		local rprof = ns.Bands.Profile("warrior", "arms", "raid_dps")
+		T.ok(rprof and rprof.summary:lower():find("raid", 1, true), "raid dps profile present")
 	end,
 
 	shadow_priest_dungeon_heal_vs_questing_scores = function()
@@ -125,37 +132,45 @@ return {
 
 	endgame_level_60_hides_questing = function()
 		local ns = T.addon(CORE)
-		-- Pure DPS at 60: only dungeon_dps
-		T.eq(table.concat(ns.Bands.Modes("hunter", "marksmanship", 60), ","), "dungeon_dps")
-		T.eq(table.concat(ns.Bands.Modes("warrior", "arms", 60), ","), "dungeon_dps")
-		-- Hybrid DPS at 60: dungeon_dps first, dungeon_heal second, no questing
-		T.eq(table.concat(ns.Bands.Modes("priest", "shadow", 60), ","), "dungeon_dps,dungeon_heal")
-		-- Primary healer at 60: only dungeon_heal
-		T.eq(table.concat(ns.Bands.Modes("paladin", "holy", 60), ","), "dungeon_heal")
-		T.eq(table.concat(ns.Bands.Modes("priest", "holy", 60), ","), "dungeon_heal")
-		-- Tanks at 60 keep their tank profile (not forced into healer)
-		T.eq(table.concat(ns.Bands.Modes("warrior", "protection", 60), ","), "questing")
-		T.eq(table.concat(ns.Bands.Modes("paladin", "protection", 60), ","), "questing,dungeon_heal")
-		T.eq(table.concat(ns.Bands.Modes("druid", "bear", 60), ","), "questing,dungeon_heal")
-		-- Below 60 still includes questing
+		-- Pure DPS at 60: dungeon_dps + raid_dps (no questing)
+		T.eq(table.concat(ns.Bands.Modes("hunter", "marksmanship", 60), ","), "dungeon_dps,raid_dps")
+		T.eq(table.concat(ns.Bands.Modes("warrior", "arms", 60), ","), "dungeon_dps,raid_dps")
+		-- Hybrid DPS at 60: dungeon + raid DPS & Healing, no questing
+		T.eq(table.concat(ns.Bands.Modes("priest", "shadow", 60), ","), "dungeon_dps,raid_dps,dungeon_heal,raid_heal")
+		-- Primary healer at 60: dungeon_heal + raid_heal
+		T.eq(table.concat(ns.Bands.Modes("paladin", "holy", 60), ","), "dungeon_heal,raid_heal")
+		T.eq(table.concat(ns.Bands.Modes("priest", "holy", 60), ","), "dungeon_heal,raid_heal")
+		-- All 3 Tanks at 60 are now 100% endgame-only too (dungeon_tank + raid_tank, no questing!)
+		T.eq(table.concat(ns.Bands.Modes("warrior", "protection", 60), ","), "dungeon_tank,raid_tank")
+		T.eq(table.concat(ns.Bands.Modes("paladin", "protection", 60), ","), "dungeon_tank,raid_tank,dungeon_heal,raid_heal")
+		T.eq(table.concat(ns.Bands.Modes("druid", "bear", 60), ","), "dungeon_tank,raid_tank,dungeon_heal,raid_heal")
+		-- Below 60 includes questing and hides level-60-only raid modes
 		T.eq(table.concat(ns.Bands.Modes("hunter", "marksmanship", 59), ","), "questing,dungeon_dps")
+		T.eq(table.concat(ns.Bands.Modes("warrior", "protection", 59), ","), "questing,dungeon_tank")
 
-		-- EffectiveMode upgrades saved "questing" at 60 to endgame mode automatically
+		-- EffectiveMode upgrades saved "questing" at 60 to endgame mode for ALL specs including tanks
 		ns.char = { mode = "questing" }
 		T.eq(ns.Spec.EffectiveMode("hunter", "marksmanship", 1, 60), "dungeon_dps")
 		T.eq(ns.Spec.EffectiveMode("priest", "shadow", 1, 60), "dungeon_dps")
 		T.eq(ns.Spec.EffectiveMode("paladin", "holy", 1, 60), "dungeon_heal")
-		T.eq(ns.Spec.EffectiveMode("paladin", "protection", 1, 60), "questing")
+		T.eq(ns.Spec.EffectiveMode("warrior", "protection", 1, 60), "dungeon_tank")
+		T.eq(ns.Spec.EffectiveMode("paladin", "protection", 1, 60), "dungeon_tank")
+		T.eq(ns.Spec.EffectiveMode("druid", "bear", 1, 60), "dungeon_tank")
+		-- Saved raid_dps works at 60 and falls back to questing below 60
+		ns.char = { mode = "raid_dps" }
+		T.eq(ns.Spec.EffectiveMode("hunter", "marksmanship", 1, 60), "raid_dps")
+		T.eq(ns.Spec.EffectiveMode("hunter", "marksmanship", 1, 59), "questing")
 
-		-- Full UI at level 60 Hunter: TabWeights, AHPanel, and Onboarding modal disable Questing
+		-- Full UI at level 60 Hunter: TabWeights offers Dungeon DPS + Raid DPS, no Questing
 		local fx = F.load({ cls = "hunter", spec = "marksmanship", level = 60, mode = "dungeon_dps" })
 		local U, fns = fx.U, fx.ns
 		fx.open()
 		local wp = fx.tab("weights")
 		local wModes = U.menu(wp.mode)
-		T.eq(#wModes, 1, "level 60 MM hunter has only 1 weight type")
+		T.eq(#wModes, 2, "level 60 MM hunter has Dungeon DPS + Raid DPS")
 		T.eq(wModes[1].text, "Dungeon DPS")
-		T.eq(wp.mode:IsEnabled(), false, "single endgame mode locks dropdown")
+		T.eq(wModes[2].text, "Raid DPS")
+		T.eq(wp.mode:IsEnabled(), true, "two endgame modes keep dropdown enabled")
 
 		-- Onboarding modal at 60 disables Questing card and defaults to Dungeon DPS
 		local ob = fns.Onboard.Show()
@@ -170,7 +185,7 @@ return {
 		T.eq(dpsCard.selected, true, "clicking disabled Questing card does not switch away")
 		ob:Hide()
 
-		-- AH dropdown at 60 shows endgame modes only (no Questing)
+		-- AH dropdown at 60 shows endgame modes only (Dungeon DPS / Raid DPS, no Questing)
 		local api = A.stub({}, 50)
 		_G.C_AuctionHouse = api
 		local ahf = U.new("Frame", _G.UIParent, "AuctionHouseFrame")
@@ -178,11 +193,104 @@ return {
 		ahf.BrowseResultsFrame, ahf.ItemBuyFrame = false, false
 		fns._frame.scripts.OnEvent(fns._frame, "ADDON_LOADED", "Blizzard_AuctionHouseUI")
 		local ahItems = U.menu(fns.AHPanel.frame.spec)
-		T.ok(#ahItems >= 3, "level 60 Hunter AH picker lists specs")
+		T.ok(#ahItems >= 4, "level 60 Hunter AH picker lists endgame specs and modes")
 		for _, it in ipairs(ahItems) do
-			T.ok(it.text:find("Dungeon DPS", 1, true) ~= nil, "level 60 Hunter AH picker only lists Dungeon DPS: " .. tostring(it.text))
+			T.ok(it.text:find("Dungeon DPS", 1, true) ~= nil or it.text:find("Raid DPS", 1, true) ~= nil,
+				"level 60 Hunter AH picker only lists endgame modes: " .. tostring(it.text))
 		end
 		_G.C_AuctionHouse, _G.AuctionHouseFrame = nil, nil
 		fx.done()
+	end,
+
+	non_trinket_combat_effects = function()
+		local ns = T.addon(CORE)
+		-- Ironfoe (11684), Thunderfury (19019), Felstriker (12590), Thrash Blade (17705), Wolfshead Helm (8345)
+		local bf = ns.Bands.For("warrior", "fury", 60, "raid_dps")
+		local ironfoe = ns.Score.Instance(ns.Items.Get(11684))
+		local tf = ns.Score.Instance(ns.Items.Get(19019))
+		local effIf, edIf = ns.Score.EffectBonus(ironfoe, bf.w)
+		local effTf, edTf = ns.Score.EffectBonus(tf, bf.w)
+		T.ok(effIf > 10, "Ironfoe effect bonus scored for Fury: " .. tostring(effIf))
+		T.ok(edIf and edIf.note and edIf.note:find("Orcs", 1, true), "Ironfoe carries Orc caveat note")
+		T.ok(effTf > 100, "Thunderfury effect bonus scored for Fury: " .. tostring(effTf))
+		T.eq(ns.Score.UnscoredEffect(ironfoe, bf.w), false, "Ironfoe no longer flagged unscored")
+		T.eq(ns.Score.UnscoredEffect(tf, bf.w), false, "Thunderfury no longer flagged unscored")
+
+		-- Prot Warrior Dungeon Tank uses Stamina-scaled effect scores (:dungeon_tank)
+		local bt = ns.Bands.For("warrior", "protection", 60, "dungeon_tank")
+		local effTfTank = ns.Score.EffectBonus(tf, bt.w)
+		T.ok(effTfTank > 40 and effTfTank < effTf, "Thunderfury tank bonus scaled to Stamina points: " .. tostring(effTfTank))
+
+		-- Wolfshead Helm (8345) scored for Feral Cat
+		local bc = ns.Bands.For("druid", "feral", 60, "raid_dps")
+		local wolf = ns.Score.Instance(ns.Items.Get(8345))
+		local effWolf = ns.Score.EffectBonus(wolf, bc.w)
+		T.ok(effWolf > 10, "Wolfshead Helm scored for Feral Cat: " .. tostring(effWolf))
+	end,
+
+	live_hit_cap_awareness = function()
+		local ns = T.addon(CORE)
+		-- Exact WoW: Forever target hit caps
+		local p, s = ns.Bands.HitCap("questing"); T.eq(p, 5); T.eq(s, 4)
+		p, s = ns.Bands.HitCap("dungeon_dps"); T.eq(p, 6); T.eq(s, 6)
+		p, s = ns.Bands.HitCap("dungeon_tank"); T.eq(p, 6); T.eq(s, 6)
+		p, s = ns.Bands.HitCap("raid_dps"); T.eq(p, 8); T.eq(s, 17)
+		p, s = ns.Bands.HitCap("raid_tank"); T.eq(p, 8); T.eq(s, 17)
+		p, s = ns.Bands.HitCap("raid_heal"); T.eq(p, nil); T.eq(s, nil)
+
+		-- Talent hit exported on bands (Mage Frost has 6% Precision spell hit; Fury Warrior excludes OH-only Furious Precision)
+		local bFrost = ns.Bands.For("mage", "frost", 60, "raid_dps")
+		T.eq(bFrost.spellHitTal, 6, "Frost Mage L60 has 6% Precision spell hit")
+		local bFury = ns.Bands.For("warrior", "fury", 60, "raid_dps")
+		T.eq(bFury.hitTal or 0, 0, "Fury Warrior yellow hitTal excludes off-hand-only Furious Precision")
+		local bRogue = ns.Bands.For("rogue", "combat", 60, "raid_dps")
+		T.eq(bRogue.hitTal, 3, "Combat Rogue L60 has 3% Precision hit")
+
+		-- 2H Raid Arms Warrior at exact 8% Hit cap: +2% Hit ring gains 0 from Hit and shows Hit capped note
+		local bArms = ns.Bands.For("warrior", "arms", 60, "raid_dps")
+		local wArms = bArms.w
+		local wornAtCap = {
+			[1] = { inst = { id = 1, inv = 1, stats = { hit = 8 } }, score = 0 },
+			[11] = { inst = { id = 2, inv = 11, stats = { str = 10 } }, score = 10 },
+			[12] = { inst = { id = 3, inv = 11, stats = { str = 20 } }, score = 20 },
+		}
+		local wh, wsh = ns.Score.WornHit(wornAtCap, bArms)
+		T.eq(wh, 8, "WornHit sums gear hit")
+		local hitCtx = { mode = "raid_dps", canDw = false, wornHit = wh, wornSpellHit = wsh }
+		local hitRing = { id = 4, inv = 11, stats = { str = 10, hit = 2 }, armor = 0, dps = 0 }
+		local cmpCap = ns.Equip.Compare(hitRing, wArms, "warrior", wornAtCap, false, nil, hitCtx)
+		T.near(cmpCap.gain, 0, 1e-4, "extra +2% hit above 8% cap yields 0 gain for 2H Arms")
+		T.ok(cmpCap.hitCapAdj < -10, "hitCapAdj strips full excess hit value")
+		T.ok(cmpCap.hitCapNote and cmpCap.hitCapNote:find("Hit capped", 1, true), "shows Hit capped note: " .. tostring(cmpCap.hitCapNote))
+
+		-- Dropping excess Hit above cap (10% -> 8%) recovers redundant Hit penalty so pure Str ring is an UPGRADE!
+		local wornOver = {
+			[1] = { inst = { id = 1, inv = 1, stats = { hit = 8 } }, score = 0 },
+			[11] = { inst = { id = 2, inv = 11, stats = { str = 5, hit = 2 } }, score = 5 + 2 * wArms.hit },
+			[12] = { inst = { id = 3, inv = 11, stats = { str = 30 } }, score = 30 },
+		}
+		local whO, wshO = ns.Score.WornHit(wornOver, bArms)
+		T.eq(whO, 10)
+		local pureStrRing = { id = 5, inv = 11, stats = { str = 15 }, armor = 0, dps = 0 }
+		local cmpDrop = ns.Equip.Compare(pureStrRing, wArms, "warrior", wornOver, false, nil,
+			{ mode = "raid_dps", canDw = false, wornHit = whO, wornSpellHit = wshO })
+		T.near(cmpDrop.gain, 10, 1e-4, "dropping redundant 2% hit (10% -> 8%) for +10 Str is a +10 Str upgrade")
+
+		-- Dual Wield tapers past 8% cap to 35% value instead of 0%
+		local cmpDw = ns.Equip.Compare(hitRing, wArms, "warrior", wornAtCap, true, nil,
+			{ mode = "raid_dps", canDw = true, wornHit = 8, wornSpellHit = 8 })
+		T.near(cmpDw.gain, 2 * wArms.hit * ns.Score.DW_OVER_CAP_SHARE, 1e-3, "DW retains 35% hit value past 8% yellow cap")
+		T.ok(cmpDw.hitCapNote and cmpDw.hitCapNote:find("Special Hit capped", 1, true), "DW shows Special Hit capped note")
+
+		-- Tooltip.Lines renders Hit capped note and Shift breakdown Hit cap adjustment
+		local ctx = { cls = "warrior", spec = "arms", mode = "raid_dps", level = 60, band = bArms, lo = 60, ref = "str", w = wArms, worn = wornAtCap }
+		local lines = ns.Tooltip.Lines(cmpCap, hitRing, ctx, true, true)
+		local sawNote, sawAdj = false, false
+		for _, ln in ipairs(lines) do
+			if ln[1] and ln[1]:find("Hit capped", 1, true) then sawNote = true end
+			if ln[1] and ln[1]:find("Hit cap adjustment", 1, true) then sawAdj = true end
+		end
+		T.ok(sawNote, "tooltip lines include Hit capped note")
+		T.ok(sawAdj, "Shift breakdown includes Hit cap adjustment line")
 	end,
 }

@@ -313,6 +313,9 @@ function Context.Get()
 	current.equipped = Context.WornAt(cls, band)
 	current.worn = Context.BaseAt(cls, band, current.canDw, sd.rules)
 	current.baseKey = Context.BaseKey(current.worn)
+	if ns.Score and ns.Score.WornHit then
+		current.wornHit, current.wornSpellHit = ns.Score.WornHit(current.worn, band)
+	end
 	return current
 end
 
@@ -356,6 +359,9 @@ function Context.Other()
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
 	}
 	other.baseKey = Context.BaseKey(base)
+	if ns.Score and ns.Score.WornHit then
+		other.wornHit, other.wornSpellHit = ns.Score.WornHit(base, band)
+	end
 	return other
 end
 
@@ -404,6 +410,9 @@ function Context.ForSpec(key, mode)
 		canDw = canDw, rules = sd.rules, worn = base, equipped = base,
 	}
 	c.baseKey = Context.BaseKey(base)
+	if ns.Score and ns.Score.WornHit then
+		c.wornHit, c.wornSpellHit = ns.Score.WornHit(base, band)
+	end
 	forSpec[cacheKey] = c
 	return c
 end
@@ -447,10 +456,13 @@ function Context.At(level, base)
 	local canDw = Context.CanDw(ctx.cls, level, band)
 	if ctx.other then
 		local worn = otherBase(ctx.cls, band, canDw, ctx.rules)
+		local wh, wsh = ns.Score and ns.Score.WornHit and ns.Score.WornHit(worn, band) or nil, nil
 		return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
-			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules }
+			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh }
 	end
+	local worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules)
+	local wh, wsh = ns.Score and ns.Score.WornHit and ns.Score.WornHit(worn, band) or nil, nil
 	return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
-		worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules), equipped = Context.WornAt(ctx.cls, band),
-		canDw = canDw, rules = ctx.rules }
+		worn = worn, equipped = Context.WornAt(ctx.cls, band),
+		canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh }
 end

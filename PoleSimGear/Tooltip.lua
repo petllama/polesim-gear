@@ -37,6 +37,7 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 		lines[#lines + 1] = { "compared with " .. (ns.Equip.OwnedText(ctx.worn) or "?") .. ", the best weapons you own", nil, GREY }
 	end
 	if cmp.blocked then lines[#lines + 1] = { cmp.blocked, nil, RED } end
+	if cmp.hitCapNote then lines[#lines + 1] = { cmp.hitCapNote, nil, { 0.98, 0.78, 0.28 } } end
 	local eff, edef = 0, nil
 	if ns.Score and ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(inst, ctx.w) end
 	if eff ~= 0 and edef and edef.note then
@@ -61,6 +62,9 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 		end
 	end
 	if not cmp.equipped and not cmp.blocked then
+		if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
+			lines[#lines + 1] = { "  Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 }, { 0.98, 0.78, 0.28 } }
+		end
 		lines[#lines + 1] = { cmp.vsOwned and "  minus best owned" or "  minus worn", format("%.2f", cmp.base), GREY, GREY }
 		lines[#lines + 1] = { "  gain", format("%+.2f", cmp.gain), GREY, color }
 	end
@@ -92,7 +96,7 @@ local function lookup(link, ctx)
 	local inst, pending = ns.Live.Instance(link)
 	if pending then return false, true end
 	local cmp = inst and ns.Equip.CanUse(inst, ctx.cls, ctx.level) and (inst.rl or 0) <= ctx.level + AHEAD
-		and ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules)
+		and ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules, ctx)
 	hit = cmp and { inst, cmp } or false
 	if inst and inst.fromTable then return hit, true end -- the client's stats may come by the next read
 	if c.n >= CACHE_MAX then c.t, c.n = {}, 0 end
@@ -157,7 +161,7 @@ local HEAL_ICON = {
 	druid = "Interface\\Icons\\Spell_Nature_HealingTouch",
 }
 local function specIcon(cls, spec, mode)
-	if mode == "dungeon_heal" and HEAL_ICON[cls] then return HEAL_ICON[cls] end
+	if (mode == "dungeon_heal" or mode == "raid_heal") and HEAL_ICON[cls] then return HEAL_ICON[cls] end
 	return SPEC_ICON[(cls or "") .. "/" .. (spec or "")] or "Interface\\Icons\\INV_Misc_QuestionMark"
 end
 Tooltip.SpecIcon = specIcon
@@ -415,6 +419,9 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 	elseif reqLvl then
 		m.sub:SetTextColor(1, 0.82, 0)
 		m.sub:SetText(format("Requires level %d", reqLvl))
+	elseif cmp.hitCapNote then
+		m.sub:SetTextColor(0.98, 0.78, 0.28)
+		m.sub:SetText(shortName(cmp.hitCapNote, 36))
 	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
 		m.sub:SetTextColor(0.70, 0.72, 0.78)
 		m.sub:SetText(shortName(cmp.note, 34))
@@ -600,6 +607,9 @@ local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 			end
 		end
 		if not cmp.equipped and not cmp.blocked then
+			if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
+				rows[#rows + 1] = { "Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 } }
+			end
 			rows[#rows + 1] = { cmp.vsOwned and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }
 			local dc = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 			rows[#rows + 1] = { "Gain", format("%+.2f", cmp.gain), dc }
@@ -682,7 +692,7 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 	local o = not ctx.other and ns.Context.Other and ns.Context.Other()
 	local ohit
 	if o and inst and ns.Equip and ns.Equip.Compare then
-		local oc = ns.Equip.Compare(inst, o.w, o.cls, o.worn, o.canDw, o.rules)
+		local oc = ns.Equip.Compare(inst, o.w, o.cls, o.worn, o.canDw, o.rules, o)
 		if oc then ohit = { inst, oc } end
 	end
 	return showDockCard(tooltip, cmp, inst, use, ohit, o, shift, details)

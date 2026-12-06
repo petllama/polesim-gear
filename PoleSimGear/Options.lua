@@ -11,7 +11,10 @@ Options.DEFAULTS = { tooltip = true, arrows = true, rewardMark = true, ahead = 0
 -- keys with a fixed set of values (anything else is refused)
 Options.CHOICES = {
 	recEvery = { [2] = true, [4] = true, [6] = true },
-	defaultMode = { questing = true, dungeon_heal = true, dungeon_dps = true },
+	defaultMode = {
+		questing = true, dungeon_heal = true, dungeon_dps = true, dungeon_tank = true,
+		raid_dps = true, raid_heal = true, raid_tank = true,
+	},
 }
 Options.KINDS = { "quest", "dungeon", "crafted", "vendor", "world" } -- Browser.KINDS (Browser loads later)
 Options.FILTER_DEFAULTS = { quest = true, dungeon = true, crafted = true, vendor = true, world = false }

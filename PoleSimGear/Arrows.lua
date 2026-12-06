@@ -11,7 +11,7 @@ ns.Arrows = Arrows
 -- now; else false
 function Arrows.IsUpgrade(inst, ctx, cmp)
 	if not ns.Equip.CanUse(inst, ctx.cls, ctx.level) or (inst.rl or 0) > ctx.level then return false end
-	cmp = cmp or ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules)
+	cmp = cmp or ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules, ctx)
 	if cmp ~= nil and not cmp.equipped and cmp.gain > 1e-6 then return true, cmp.gain end
 	return false
 end
@@ -55,7 +55,7 @@ function Arrows.OtherEquipVerdict(link)
 	if cmp.equipped and ns.Context.OtherWithout then
 		local base = ns.Context.OtherWithout(link)
 		if base then
-			cmp = ns.Equip.Compare(hit[1], o.w, o.cls, base, o.canDw, o.rules)
+			cmp = ns.Equip.Compare(hit[1], o.w, o.cls, base, o.canDw, o.rules, o)
 			-- a second physical copy of an item the set still has (two identical rings): it competes for the
 			-- pair's other slot; never for a unique item, a weapon only as a one-hander the character dual wields
 			local inst = hit[1]
@@ -83,7 +83,7 @@ function Arrows.EquipVerdict(link)
 	local hit = ctx and ns.Tooltip.Lookup(link, ctx)
 	local base = hit and ns.Context.BaseWithout and ns.Context.BaseWithout(link)
 	if not base then return up, gain, cmp, wait end
-	local c = ns.Equip.Compare(hit[1], ctx.w, ctx.cls, base, ctx.canDw, ctx.rules)
+	local c = ns.Equip.Compare(hit[1], ctx.w, ctx.cls, base, ctx.canDw, ctx.rules, ctx)
 	local up2, gain2 = Arrows.IsUpgrade(hit[1], ctx, c)
 	return up2, gain2, c, wait
 end
