@@ -31576,4740 +31576,4740 @@ R	rogue/subtlety	60	276398	0	mh	251.895	sta:10:sta:0.41:4.1,ap:16:ap:0.54:8.64,d
 R	rogue/subtlety	60	280081	0	gear	9.756	crit:0.5:crit:6.5:3.25,sta:13:sta:0.41:5.33,armor:56:armor:0.021:1.176
 R	rogue/subtlety	60	282558	0	gear	11.247	sta:24:sta:0.41:9.84,armor:67:armor:0.021:1.407
 R	rogue/subtlety	60	286597	0	gear	5.61	spi:11:spi:0.51:5.61
-R	hunter/beastmastery	12	25	0	mh	0.029400000000000003	dps:1.05:dps:0.028:0.029
-R	hunter/beastmastery	12	1315	0	gear	22.71	sta:10:sta:0.021:0.21,spi:15:spi:1.5:22.5
-R	hunter/beastmastery	12	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/beastmastery	12	2140	0	mh	0.16632000000000002	dps:5.94:dps:0.028:0.166
-R	hunter/beastmastery	12	2140	12718	mh	0.5873200000000001	int:1:int:0.4:0.4,sta:1:sta:0.021:0.021,dps:5.94:dps:0.028:0.166
-R	hunter/beastmastery	12	2140	12917	mh	0.505	int:1:int:0.4:0.4,dps:3.75:dps:0.028:0.105
-R	hunter/beastmastery	12	2225	0	mh	0.14	dps:5:dps:0.028:0.14
-R	hunter/beastmastery	12	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/beastmastery	12	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/beastmastery	12	4023	0	mh	0.43008	dps:15.36:dps:0.028:0.43
+R	hunter/beastmastery	12	25	0	mh	0.03885	dps:1.05:dps:0.037:0.039
+R	hunter/beastmastery	12	1315	0	gear	12.95	sta:10:sta:0.035:0.35,spi:15:spi:0.84:12.6
+R	hunter/beastmastery	12	1808	0	gear	0.148	armor:74:armor:0.002:0.148
+R	hunter/beastmastery	12	2140	0	mh	0.21978	dps:5.94:dps:0.037:0.22
+R	hunter/beastmastery	12	2140	12718	mh	0.85478	int:1:int:0.6:0.6,sta:1:sta:0.035:0.035,dps:5.94:dps:0.037:0.22
+R	hunter/beastmastery	12	2140	12917	mh	0.73875	int:1:int:0.6:0.6,dps:3.75:dps:0.037:0.139
+R	hunter/beastmastery	12	2225	0	mh	0.185	dps:5:dps:0.037:0.185
+R	hunter/beastmastery	12	2614	0	gear	0.058	armor:29:armor:0.002:0.058
+R	hunter/beastmastery	12	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
+R	hunter/beastmastery	12	4023	0	mh	0.5683199999999999	dps:15.36:dps:0.037:0.568
 R	hunter/beastmastery	12	5079	0	gear	0.0	
-R	hunter/beastmastery	12	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/beastmastery	12	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12718	gear	1.3470000000000002	int:3:int:0.4:1.2,sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12719	gear	4.646999999999999	spi:3:spi:1.5:4.5,sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12720	gear	5.784	int:3:int:0.4:1.2,spi:3:spi:1.5:4.5,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12729	gear	2.084	int:5:int:0.4:2,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12730	gear	7.584	spi:5:spi:1.5:7.5,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12731	gear	0.189	sta:5:sta:0.021:0.105,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12740	gear	0.14700000000000002	sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12741	gear	0.14700000000000002	sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12742	gear	0.14700000000000002	sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12743	gear	0.14700000000000002	sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12744	gear	0.14700000000000002	sta:3:sta:0.021:0.063,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12745	gear	1.7260000000000002	int:4:int:0.4:1.6,sta:2:sta:0.021:0.042,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	12	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12718	gear	0.9890000000000001	int:2:int:0.4:0.8,sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12719	gear	3.1889999999999996	spi:2:spi:1.5:3,sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12720	gear	3.9469999999999996	int:2:int:0.4:0.8,spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12721	gear	2.1889999999999996	agi:2:agi:1:2,sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12722	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12723	gear	0.9470000000000001	int:2:int:0.4:0.8,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12724	gear	2.9469999999999996	agi:2:agi:1:2,int:2:int:0.4:0.8,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12725	gear	3.147	spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12726	gear	5.147	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12729	gear	1.3470000000000002	int:3:int:0.4:1.2,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12730	gear	4.647	spi:3:spi:1.5:4.5,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12731	gear	0.21	sta:3:sta:0.021:0.063,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12733	gear	2.6189999999999998	ap:6:ap:0.002:0.012,ap:6:rap:0.41:2.46,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12740	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12741	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12742	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12743	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12744	gear	0.189	sta:2:sta:0.021:0.042,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	12	7047	0	gear	7.578	spi:5:spi:1.5:7.5,armor:26:armor:0.003:0.078
-R	hunter/beastmastery	12	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12718	gear	6.262	int:13:int:0.4:5.2,sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12719	gear	20.562	spi:13:spi:1.5:19.5,sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12720	gear	25.489	int:13:int:0.4:5.2,spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12721	gear	14.062	agi:13:agi:1:13,sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12722	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12723	gear	5.989	int:13:int:0.4:5.2,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12724	gear	18.989	agi:13:agi:1:13,int:13:int:0.4:5.2,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12725	gear	20.289	spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12726	gear	33.289	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12729	gear	8.789	int:20:int:0.4:8,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12730	gear	30.789	spi:20:spi:1.5:30,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12731	gear	1.209	sta:20:sta:0.021:0.42,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12733	gear	17.269	ap:40:ap:0.002:0.08,ap:40:rap:0.41:16.4,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12740	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12741	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12742	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12743	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12744	gear	1.062	sta:13:sta:0.021:0.273,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12745	gear	6.957	int:15:int:0.4:6,sta:8:sta:0.021:0.168,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12746	gear	18.789	int:15:int:0.4:6,spi:8:spi:1.5:12,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12747	gear	13.104	spi:8:spi:1.5:12,sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12748	gear	4.304	int:8:int:0.4:3.2,sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12749	gear	18.789	int:15:int:0.4:6,spi:8:spi:1.5:12,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12750	gear	13.104	spi:8:spi:1.5:12,sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12751	gear	13.695999999999998	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12752	gear	9.104	agi:8:agi:1:8,sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12755	gear	1.104	sta:15:sta:0.021:0.315,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	12	8192	0	gear	11.363	agi:11:agi:1:11,sta:5:sta:0.021:0.105,armor:86:armor:0.003:0.258
-R	hunter/beastmastery	12	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12718	gear	2.745	int:6:int:0.4:2.4,sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12719	gear	9.344999999999999	spi:6:spi:1.5:9,sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12720	gear	11.619	int:6:int:0.4:2.4,spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12721	gear	6.345000000000001	agi:6:agi:1:6,sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12722	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12723	gear	2.619	int:6:int:0.4:2.4,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12724	gear	8.619	agi:6:agi:1:6,int:6:int:0.4:2.4,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12725	gear	9.219	spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12726	gear	15.219	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12729	gear	3.819	int:9:int:0.4:3.6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12730	gear	13.719	spi:9:spi:1.5:13.5,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12731	gear	0.40800000000000003	sta:9:sta:0.021:0.189,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12733	gear	7.635	ap:18:ap:0.002:0.036,ap:18:rap:0.41:7.38,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12740	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12741	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12742	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12743	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12744	gear	0.345	sta:6:sta:0.021:0.126,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12745	gear	3.103	int:7:int:0.4:2.8,sta:4:sta:0.021:0.084,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12746	gear	9.019	int:7:int:0.4:2.8,spi:4:spi:1.5:6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12747	gear	6.3660000000000005	spi:4:spi:1.5:6,sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12748	gear	1.9660000000000002	int:4:int:0.4:1.6,sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12749	gear	9.019	int:7:int:0.4:2.8,spi:4:spi:1.5:6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12750	gear	6.3660000000000005	spi:4:spi:1.5:6,sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12751	gear	6.25	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12752	gear	4.3660000000000005	agi:4:agi:1:4,sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12753	gear	0.366	sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12755	gear	0.366	sta:7:sta:0.021:0.147,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/beastmastery	12	6063	0	gear	0.11	armor:55:armor:0.002:0.11
+R	hunter/beastmastery	12	6540	0	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12718	gear	1.9609999999999999	int:3:int:0.6:1.8,sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12719	gear	2.681	spi:3:spi:0.84:2.52,sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12720	gear	4.376	int:3:int:0.6:1.8,spi:3:spi:0.84:2.52,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12729	gear	3.056	int:5:int:0.6:3,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12730	gear	4.256	spi:5:spi:0.84:4.2,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12731	gear	0.231	sta:5:sta:0.035:0.175,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12740	gear	0.161	sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12741	gear	0.161	sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12742	gear	0.161	sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12743	gear	0.161	sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12744	gear	0.161	sta:3:sta:0.035:0.105,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12745	gear	2.526	int:4:int:0.6:2.4,sta:2:sta:0.035:0.07,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	12	6557	0	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12718	gear	1.368	int:2:int:0.6:1.2,sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12719	gear	1.848	spi:2:spi:0.84:1.68,sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12720	gear	2.9779999999999998	int:2:int:0.6:1.2,spi:2:spi:0.84:1.68,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12721	gear	2.1679999999999997	agi:2:agi:1:2,sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12722	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12723	gear	1.298	int:2:int:0.6:1.2,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12724	gear	3.298	agi:2:agi:1:2,int:2:int:0.6:1.2,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12725	gear	1.778	spi:2:spi:0.84:1.68,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12726	gear	3.7779999999999996	agi:2:agi:1:2,spi:2:spi:0.84:1.68,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12729	gear	1.898	int:3:int:0.6:1.8,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12730	gear	2.618	spi:3:spi:0.84:2.52,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12731	gear	0.203	sta:3:sta:0.035:0.105,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12733	gear	2.5759999999999996	ap:6:ap:0.003:0.018,ap:6:rap:0.41:2.46,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12740	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12741	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12742	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12743	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12744	gear	0.168	sta:2:sta:0.035:0.07,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	12	7047	0	gear	4.252	spi:5:spi:0.84:4.2,armor:26:armor:0.002:0.052
+R	hunter/beastmastery	12	7538	0	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12718	gear	8.780999999999999	int:13:int:0.6:7.8,sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12719	gear	11.901	spi:13:spi:0.84:10.92,sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12720	gear	19.246	int:13:int:0.6:7.8,spi:13:spi:0.84:10.92,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12721	gear	13.981	agi:13:agi:1:13,sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12722	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12723	gear	8.326	int:13:int:0.6:7.8,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12724	gear	21.326	agi:13:agi:1:13,int:13:int:0.6:7.8,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12725	gear	11.446	spi:13:spi:0.84:10.92,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12726	gear	24.446	agi:13:agi:1:13,spi:13:spi:0.84:10.92,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12729	gear	12.526	int:20:int:0.6:12,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12730	gear	17.326	spi:20:spi:0.84:16.8,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12731	gear	1.226	sta:20:sta:0.035:0.7,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12733	gear	17.046	ap:40:ap:0.003:0.12,ap:40:rap:0.41:16.4,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12740	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12741	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12742	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12743	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12744	gear	0.9810000000000001	sta:13:sta:0.035:0.455,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12745	gear	9.806	int:15:int:0.6:9,sta:8:sta:0.035:0.28,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12746	gear	16.246	int:15:int:0.6:9,spi:8:spi:0.84:6.72,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12747	gear	7.771	spi:8:spi:0.84:6.72,sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12748	gear	5.851	int:8:int:0.6:4.8,sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12749	gear	16.246	int:15:int:0.6:9,spi:8:spi:0.84:6.72,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12750	gear	7.771	spi:8:spi:0.84:6.72,sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12751	gear	13.659	agi:6:agi:1:6,ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12752	gear	9.051	agi:8:agi:1:8,sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12755	gear	1.0510000000000002	sta:15:sta:0.035:0.525,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	12	8192	0	gear	11.347000000000001	agi:11:agi:1:11,sta:5:sta:0.035:0.175,armor:86:armor:0.002:0.172
+R	hunter/beastmastery	12	9834	0	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12718	gear	3.9559999999999995	int:6:int:0.6:3.6,sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12719	gear	5.396	spi:6:spi:0.84:5.04,sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12720	gear	8.786000000000001	int:6:int:0.6:3.6,spi:6:spi:0.84:5.04,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12721	gear	6.356	agi:6:agi:1:6,sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12722	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12723	gear	3.7459999999999996	int:6:int:0.6:3.6,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12724	gear	9.746	agi:6:agi:1:6,int:6:int:0.6:3.6,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12725	gear	5.186	spi:6:spi:0.84:5.04,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12726	gear	11.186	agi:6:agi:1:6,spi:6:spi:0.84:5.04,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12729	gear	5.545999999999999	int:9:int:0.6:5.4,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12730	gear	7.7059999999999995	spi:9:spi:0.84:7.56,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12731	gear	0.4610000000000001	sta:9:sta:0.035:0.315,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12733	gear	7.58	ap:18:ap:0.003:0.054,ap:18:rap:0.41:7.38,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12740	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12741	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12742	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12743	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12744	gear	0.356	sta:6:sta:0.035:0.21,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12745	gear	4.486	int:7:int:0.6:4.2,sta:4:sta:0.035:0.14,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12746	gear	7.706	int:7:int:0.6:4.2,spi:4:spi:0.84:3.36,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12747	gear	3.751	spi:4:spi:0.84:3.36,sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12748	gear	2.791	int:4:int:0.6:2.4,sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12749	gear	7.706	int:7:int:0.6:4.2,spi:4:spi:0.84:3.36,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12750	gear	3.751	spi:4:spi:0.84:3.36,sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12751	gear	6.282	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12752	gear	4.391	agi:4:agi:1:4,sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12753	gear	0.391	sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12755	gear	0.391	sta:7:sta:0.035:0.245,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	11187	0	gear	0.008	armor:4:armor:0.002:0.008
 R	hunter/beastmastery	12	11994	0	gear	0.0	
-R	hunter/beastmastery	12	11994	12718	gear	1.2630000000000001	int:3:int:0.4:1.2,sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12719	gear	4.563	spi:3:spi:1.5:4.5,sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12720	gear	5.7	int:3:int:0.4:1.2,spi:3:spi:1.5:4.5
-R	hunter/beastmastery	12	11994	12721	gear	3.063	agi:3:agi:1:3,sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12722	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12723	gear	1.2000000000000002	int:3:int:0.4:1.2
-R	hunter/beastmastery	12	11994	12724	gear	4.2	agi:3:agi:1:3,int:3:int:0.4:1.2
-R	hunter/beastmastery	12	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
-R	hunter/beastmastery	12	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
+R	hunter/beastmastery	12	11994	12718	gear	1.9049999999999998	int:3:int:0.6:1.8,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12719	gear	2.625	spi:3:spi:0.84:2.52,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12720	gear	4.32	int:3:int:0.6:1.8,spi:3:spi:0.84:2.52
+R	hunter/beastmastery	12	11994	12721	gear	3.105	agi:3:agi:1:3,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12722	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12723	gear	1.7999999999999998	int:3:int:0.6:1.8
+R	hunter/beastmastery	12	11994	12724	gear	4.8	agi:3:agi:1:3,int:3:int:0.6:1.8
+R	hunter/beastmastery	12	11994	12725	gear	2.52	spi:3:spi:0.84:2.52
+R	hunter/beastmastery	12	11994	12726	gear	5.52	agi:3:agi:1:3,spi:3:spi:0.84:2.52
 R	hunter/beastmastery	12	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	12	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	12	11994	12729	gear	2.0	int:5:int:0.4:2
-R	hunter/beastmastery	12	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
-R	hunter/beastmastery	12	11994	12731	gear	0.10500000000000001	sta:5:sta:0.021:0.105
+R	hunter/beastmastery	12	11994	12729	gear	3.0	int:5:int:0.6:3
+R	hunter/beastmastery	12	11994	12730	gear	4.2	spi:5:spi:0.84:4.2
+R	hunter/beastmastery	12	11994	12731	gear	0.17500000000000002	sta:5:sta:0.035:0.175
 R	hunter/beastmastery	12	11994	12732	gear	0.0	
-R	hunter/beastmastery	12	11994	12733	gear	4.119999999999999	ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1
+R	hunter/beastmastery	12	11994	12733	gear	4.13	ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1
 R	hunter/beastmastery	12	11994	12737	gear	0.0	
-R	hunter/beastmastery	12	11994	12738	gear	5.4	mp5:2:mp5:2.7:5.4
+R	hunter/beastmastery	12	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
 R	hunter/beastmastery	12	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	12	11994	12740	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12741	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12742	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12743	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	11994	12744	gear	0.063	sta:3:sta:0.021:0.063
-R	hunter/beastmastery	12	12790	0	mh	1.50696	dps:53.82:dps:0.028:1.507
-R	hunter/beastmastery	12	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12718	gear	0.8840000000000001	int:2:int:0.4:0.8,sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12719	gear	3.0839999999999996	spi:2:spi:1.5:3,sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12720	gear	3.8419999999999996	int:2:int:0.4:0.8,spi:2:spi:1.5:3,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12729	gear	1.2420000000000002	int:3:int:0.4:1.2,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12730	gear	4.542	spi:3:spi:1.5:4.5,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12731	gear	0.10500000000000001	sta:3:sta:0.021:0.063,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12740	gear	0.084	sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12741	gear	0.084	sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12742	gear	0.084	sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12743	gear	0.084	sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12744	gear	0.084	sta:2:sta:0.021:0.042,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12745	gear	0.8630000000000001	int:2:int:0.4:0.8,sta:1:sta:0.021:0.021,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	12	14340	0	gear	0.663	sta:19:sta:0.021:0.399,armor:88:armor:0.003:0.264
-R	hunter/beastmastery	12	14673	0	gear	9.207	agi:9:agi:1:9,sta:5:sta:0.021:0.105,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	12	15235	0	mh	0.79996	dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12718	mh	2.90496	int:5:int:0.4:2,sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12719	mh	8.40496	spi:5:spi:1.5:7.5,sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12720	mh	10.29996	int:5:int:0.4:2,spi:5:spi:1.5:7.5,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12721	mh	5.904960000000001	agi:5:agi:1:5,sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12722	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12723	mh	2.79996	int:5:int:0.4:2,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12724	mh	7.7999600000000004	agi:5:agi:1:5,int:5:int:0.4:2,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12725	mh	8.29996	spi:5:spi:1.5:7.5,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12726	mh	13.29996	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12727	mh	5.7999600000000004	agi:5:agi:1:5,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12728	mh	8.79996	agi:8:agi:1:8,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12729	mh	3.99996	int:8:int:0.4:3.2,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12730	mh	12.79996	spi:8:spi:1.5:12,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12731	mh	0.96796	sta:8:sta:0.021:0.168,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12732	mh	0.79996	dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12733	mh	7.391959999999999	ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12736	mh	0.79996	dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12740	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12741	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12742	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12743	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12744	mh	0.90496	sta:5:sta:0.021:0.105,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12751	mh	6.80996	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:6:sta:0.021:0.126,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12752	mh	3.92596	agi:3:agi:1:3,sta:6:sta:0.021:0.126,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12753	mh	0.92596	sta:6:sta:0.021:0.126,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12754	mh	0.92596	sta:6:sta:0.021:0.126,dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12759	mh	0.79996	dps:28.57:dps:0.028:0.8
-R	hunter/beastmastery	12	15235	12906	mh	3.0174000000000003	int:6:int:0.4:2.4,sta:4:sta:0.021:0.084,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12908	mh	8.9334	int:6:int:0.4:2.4,spi:4:spi:1.5:6,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12910	mh	6.659400000000001	spi:4:spi:1.5:6,sta:6:sta:0.021:0.126,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12912	mh	2.2594	int:4:int:0.4:1.6,sta:6:sta:0.021:0.126,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12913	mh	8.9334	int:6:int:0.4:2.4,spi:4:spi:1.5:6,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12916	mh	6.659400000000001	spi:4:spi:1.5:6,sta:6:sta:0.021:0.126,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12917	mh	3.7334	int:8:int:0.4:3.2,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15235	12920	mh	3.7334	int:8:int:0.4:3.2,dps:19.05:dps:0.028:0.533
-R	hunter/beastmastery	12	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12718	gear	0.724	int:1:int:0.4:0.4,sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12719	gear	1.8239999999999998	spi:1:spi:1.5:1.5,sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12720	gear	2.203	int:1:int:0.4:0.4,spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12721	gear	1.3239999999999998	agi:1:agi:1:1,sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12722	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12723	gear	0.7030000000000001	int:1:int:0.4:0.4,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12724	gear	1.7029999999999998	agi:1:agi:1:1,int:1:int:0.4:0.4,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12725	gear	1.803	spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12726	gear	2.803	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12729	gear	1.103	int:2:int:0.4:0.8,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12730	gear	3.303	spi:2:spi:1.5:3,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12731	gear	0.345	sta:2:sta:0.021:0.042,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12733	gear	1.9509999999999998	ap:4:ap:0.002:0.008,ap:4:rap:0.41:1.64,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12740	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12741	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12742	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12743	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12744	gear	0.324	sta:1:sta:0.021:0.021,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	12	15691	0	ranged	61.608000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.6:57.708,rspeed:0.6:rspeed:1.5:0.9
-R	hunter/beastmastery	12	15945	0	oh	3.042	sta:2:sta:0.021:0.042,spi:2:spi:1.5:3
-R	hunter/beastmastery	12	16711	0	gear	22.224	agi:21:agi:1:21,sta:9:sta:0.021:0.189,hit:0.3:hit:2.3:0.69,armor:115:armor:0.003:0.345
-R	hunter/beastmastery	12	18726	0	gear	0.534	sta:15:sta:0.021:0.315,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	12	19557	0	mh	0.6594	sta:3:sta:0.021:0.063,dps:21.3:dps:0.028:0.596
-R	hunter/beastmastery	12	20129	0	gear	6.597	agi:6:agi:1:6,sta:6:sta:0.021:0.126,armor:157:armor:0.003:0.471
-R	hunter/beastmastery	12	20437	0	ranged	44.45	agi:2:agi:1:2,sta:3:sta:0.021:0.063,rdps:11.67:rdps:3.6:42.012,rspeed:0.25:rspeed:1.5:0.375
+R	hunter/beastmastery	12	11994	12740	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12741	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12742	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12743	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	11994	12744	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	12	12790	0	mh	1.9913399999999999	dps:53.82:dps:0.037:1.991
+R	hunter/beastmastery	12	14122	0	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12718	gear	1.298	int:2:int:0.6:1.2,sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12719	gear	1.778	spi:2:spi:0.84:1.68,sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12720	gear	2.908	int:2:int:0.6:1.2,spi:2:spi:0.84:1.68,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12729	gear	1.8279999999999998	int:3:int:0.6:1.8,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12730	gear	2.548	spi:3:spi:0.84:2.52,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12731	gear	0.133	sta:3:sta:0.035:0.105,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12740	gear	0.098	sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12741	gear	0.098	sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12742	gear	0.098	sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12743	gear	0.098	sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12744	gear	0.098	sta:2:sta:0.035:0.07,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12745	gear	1.263	int:2:int:0.6:1.2,sta:1:sta:0.035:0.035,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	12	14340	0	gear	0.841	sta:19:sta:0.035:0.665,armor:88:armor:0.002:0.176
+R	hunter/beastmastery	12	14673	0	gear	9.243	agi:9:agi:1:9,sta:5:sta:0.035:0.175,armor:34:armor:0.002:0.068
+R	hunter/beastmastery	12	15235	0	mh	1.0570899999999999	dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12718	mh	4.2320899999999995	int:5:int:0.6:3,sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12719	mh	5.43209	spi:5:spi:0.84:4.2,sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12720	mh	8.25709	int:5:int:0.6:3,spi:5:spi:0.84:4.2,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12721	mh	6.2320899999999995	agi:5:agi:1:5,sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12722	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12723	mh	4.05709	int:5:int:0.6:3,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12724	mh	9.05709	agi:5:agi:1:5,int:5:int:0.6:3,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12725	mh	5.25709	spi:5:spi:0.84:4.2,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12726	mh	10.25709	agi:5:agi:1:5,spi:5:spi:0.84:4.2,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12727	mh	6.05709	agi:5:agi:1:5,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12728	mh	9.05709	agi:8:agi:1:8,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12729	mh	5.8570899999999995	int:8:int:0.6:4.8,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12730	mh	7.777089999999999	spi:8:spi:0.84:6.72,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12731	mh	1.33709	sta:8:sta:0.035:0.28,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12732	mh	1.0570899999999999	dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12733	mh	7.665089999999999	ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12736	mh	1.0570899999999999	dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12740	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12741	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12742	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12743	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12744	mh	1.23209	sta:5:sta:0.035:0.175,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12751	mh	7.15809	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:6:sta:0.035:0.21,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12752	mh	4.26709	agi:3:agi:1:3,sta:6:sta:0.035:0.21,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12753	mh	1.2670899999999998	sta:6:sta:0.035:0.21,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12754	mh	1.2670899999999998	sta:6:sta:0.035:0.21,dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12759	mh	1.0570899999999999	dps:28.57:dps:0.037:1.057
+R	hunter/beastmastery	12	15235	12906	mh	4.44485	int:6:int:0.6:3.6,sta:4:sta:0.035:0.14,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12908	mh	7.6648499999999995	int:6:int:0.6:3.6,spi:4:spi:0.84:3.36,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12910	mh	4.27485	spi:4:spi:0.84:3.36,sta:6:sta:0.035:0.21,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12912	mh	3.31485	int:4:int:0.6:2.4,sta:6:sta:0.035:0.21,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12913	mh	7.6648499999999995	int:6:int:0.6:3.6,spi:4:spi:0.84:3.36,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12916	mh	4.27485	spi:4:spi:0.84:3.36,sta:6:sta:0.035:0.21,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12917	mh	5.504849999999999	int:8:int:0.6:4.8,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15235	12920	mh	5.504849999999999	int:8:int:0.6:4.8,dps:19.05:dps:0.037:0.705
+R	hunter/beastmastery	12	15477	0	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12718	gear	0.837	int:1:int:0.6:0.6,sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12719	gear	1.077	spi:1:spi:0.84:0.84,sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12720	gear	1.642	int:1:int:0.6:0.6,spi:1:spi:0.84:0.84,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12721	gear	1.2369999999999999	agi:1:agi:1:1,sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12722	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12723	gear	0.802	int:1:int:0.6:0.6,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12724	gear	1.802	agi:1:agi:1:1,int:1:int:0.6:0.6,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12725	gear	1.042	spi:1:spi:0.84:0.84,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12726	gear	2.042	agi:1:agi:1:1,spi:1:spi:0.84:0.84,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12729	gear	1.402	int:2:int:0.6:1.2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12730	gear	1.882	spi:2:spi:0.84:1.68,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12731	gear	0.272	sta:2:sta:0.035:0.07,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12733	gear	1.8539999999999999	ap:4:ap:0.003:0.012,ap:4:rap:0.41:1.64,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12740	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12741	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12742	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12743	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12744	gear	0.23700000000000002	sta:1:sta:0.035:0.035,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	12	15691	0	ranged	61.30800000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.6:57.708,rspeed:0.6:rspeed:1:0.6
+R	hunter/beastmastery	12	15945	0	oh	1.75	sta:2:sta:0.035:0.07,spi:2:spi:0.84:1.68
+R	hunter/beastmastery	12	16711	0	gear	22.265	agi:21:agi:1:21,sta:9:sta:0.035:0.315,hit:0.3:hit:2.4:0.72,armor:115:armor:0.002:0.23
+R	hunter/beastmastery	12	18726	0	gear	0.671	sta:15:sta:0.035:0.525,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	12	19557	0	mh	0.8931	sta:3:sta:0.035:0.105,dps:21.3:dps:0.037:0.788
+R	hunter/beastmastery	12	20129	0	gear	6.524	agi:6:agi:1:6,sta:6:sta:0.035:0.21,armor:157:armor:0.002:0.314
+R	hunter/beastmastery	12	20437	0	ranged	44.367	agi:2:agi:1:2,sta:3:sta:0.035:0.105,rdps:11.67:rdps:3.6:42.012,rspeed:0.25:rspeed:1:0.25
 R	hunter/beastmastery	12	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	12	22967	0	gear	1.7040000000000002	sta:25:sta:0.021:0.525,armor:393:armor:0.003:1.179
-R	hunter/beastmastery	12	250490	0	gear	0.6990000000000001	sta:7:sta:0.021:0.147,armor:184:armor:0.003:0.552
-R	hunter/beastmastery	12	252506	0	gear	13.938	sta:10:sta:0.021:0.21,spi:9:spi:1.5:13.5,armor:76:armor:0.003:0.228
-R	hunter/beastmastery	12	254109	0	gear	4.035	int:9:int:0.4:3.6,sta:13:sta:0.021:0.273,armor:54:armor:0.003:0.162
-R	hunter/beastmastery	12	270032	0	gear	4.398999999999999	sta:7:sta:0.021:0.147,ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1,armor:44:armor:0.003:0.132
-R	hunter/beastmastery	12	271955	0	gear	29.595999999999997	agi:27:agi:1:27,sta:12:sta:0.021:0.252,crit:1:crit:1.9:1.9,armor:148:armor:0.003:0.444
-R	hunter/beastmastery	12	272957	0	gear	11.988000000000001	int:27:int:0.4:10.8,sta:12:sta:0.021:0.252,armor:312:armor:0.003:0.936
-R	hunter/beastmastery	12	274645	0	gear	0.29100000000000004	sta:9:sta:0.021:0.189,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	12	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/beastmastery	12	280081	0	gear	1.3909999999999998	crit:0.5:crit:1.9:0.95,sta:13:sta:0.021:0.273,armor:56:armor:0.003:0.168
-R	hunter/beastmastery	12	282558	0	gear	19.705000000000005	sta:24:sta:0.021:0.504,int:7:int:0.4:2.8,mp5:6:mp5:2.7:16.2,armor:67:armor:0.003:0.201
-R	hunter/beastmastery	12	286597	0	gear	16.5	spi:11:spi:1.5:16.5
-R	hunter/beastmastery	25	25	0	mh	0.29400000000000004	dps:1.05:dps:0.28:0.294
-R	hunter/beastmastery	25	1315	0	gear	9.75	spi:15:spi:0.65:9.75
-R	hunter/beastmastery	25	1808	0	gear	0.185	armor:74:armor:0.0025:0.185
-R	hunter/beastmastery	25	2140	0	mh	1.6632000000000002	dps:5.94:dps:0.28:1.663
-R	hunter/beastmastery	25	2140	12718	mh	2.8632	int:1:int:1.2:1.2,dps:5.94:dps:0.28:1.663
-R	hunter/beastmastery	25	2140	12917	mh	2.25	int:1:int:1.2:1.2,dps:3.75:dps:0.28:1.05
-R	hunter/beastmastery	25	2225	0	mh	1.4000000000000001	dps:5:dps:0.28:1.4
-R	hunter/beastmastery	25	2614	0	gear	0.0725	armor:29:armor:0.0025:0.072
-R	hunter/beastmastery	25	3158	0	gear	0.065	armor:26:armor:0.0025:0.065
-R	hunter/beastmastery	25	4023	0	mh	4.300800000000001	dps:15.36:dps:0.28:4.301
+R	hunter/beastmastery	12	22967	0	gear	1.661	sta:25:sta:0.035:0.875,armor:393:armor:0.002:0.786
+R	hunter/beastmastery	12	250490	0	gear	0.613	sta:7:sta:0.035:0.245,armor:184:armor:0.002:0.368
+R	hunter/beastmastery	12	252506	0	gear	8.062	sta:10:sta:0.035:0.35,spi:9:spi:0.84:7.56,armor:76:armor:0.002:0.152
+R	hunter/beastmastery	12	254109	0	gear	5.962999999999999	int:9:int:0.6:5.4,sta:13:sta:0.035:0.455,armor:54:armor:0.002:0.108
+R	hunter/beastmastery	12	270032	0	gear	4.463	sta:7:sta:0.035:0.245,ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1,armor:44:armor:0.002:0.088
+R	hunter/beastmastery	12	271955	0	gear	29.616	agi:27:agi:1:27,sta:12:sta:0.035:0.42,crit:1:crit:1.9:1.9,armor:148:armor:0.002:0.296
+R	hunter/beastmastery	12	272957	0	gear	17.244	int:27:int:0.6:16.2,sta:12:sta:0.035:0.42,armor:312:armor:0.002:0.624
+R	hunter/beastmastery	12	274645	0	gear	0.38300000000000006	sta:9:sta:0.035:0.315,armor:34:armor:0.002:0.068
+R	hunter/beastmastery	12	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
+R	hunter/beastmastery	12	280081	0	gear	1.5170000000000001	crit:0.5:crit:1.9:0.95,sta:13:sta:0.035:0.455,armor:56:armor:0.002:0.112
+R	hunter/beastmastery	12	282558	0	gear	13.573999999999998	sta:24:sta:0.035:0.84,int:7:int:0.6:4.2,mp5:6:mp5:1.4:8.4,armor:67:armor:0.002:0.134
+R	hunter/beastmastery	12	286597	0	gear	9.24	spi:11:spi:0.84:9.24
+R	hunter/beastmastery	25	25	0	mh	0.252	dps:1.05:dps:0.24:0.252
+R	hunter/beastmastery	25	1315	0	gear	18.1	sta:10:sta:0.01:0.1,spi:15:spi:1.2:18
+R	hunter/beastmastery	25	1808	0	gear	0.148	armor:74:armor:0.002:0.148
+R	hunter/beastmastery	25	2140	0	mh	1.4256	dps:5.94:dps:0.24:1.426
+R	hunter/beastmastery	25	2140	12718	mh	1.9756	int:1:int:0.54:0.54,sta:1:sta:0.01:0.01,dps:5.94:dps:0.24:1.426
+R	hunter/beastmastery	25	2140	12917	mh	1.44	int:1:int:0.54:0.54,dps:3.75:dps:0.24:0.9
+R	hunter/beastmastery	25	2225	0	mh	1.2	dps:5:dps:0.24:1.2
+R	hunter/beastmastery	25	2614	0	gear	0.058	armor:29:armor:0.002:0.058
+R	hunter/beastmastery	25	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
+R	hunter/beastmastery	25	4023	0	mh	3.6864	dps:15.36:dps:0.24:3.686
 R	hunter/beastmastery	25	5079	0	gear	0.0	
-R	hunter/beastmastery	25	6063	0	gear	0.1375	armor:55:armor:0.0025:0.138
-R	hunter/beastmastery	25	6540	0	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12718	gear	3.6699999999999995	int:3:int:1.2:3.6,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12719	gear	2.02	spi:3:spi:0.65:1.95,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12720	gear	5.62	int:3:int:1.2:3.6,spi:3:spi:0.65:1.95,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12729	gear	6.07	int:5:int:1.2:6,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12730	gear	3.32	spi:5:spi:0.65:3.25,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12731	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12734	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12735	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12740	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12741	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12742	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12743	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12744	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12745	gear	4.87	int:4:int:1.2:4.8,armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12756	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12757	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12758	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12759	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6540	12761	gear	0.07	armor:28:armor:0.0025:0.07
-R	hunter/beastmastery	25	6557	0	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12718	gear	2.5225	int:2:int:1.2:2.4,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12719	gear	1.4225	spi:2:spi:0.65:1.3,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12720	gear	3.8225000000000002	int:2:int:1.2:2.4,spi:2:spi:0.65:1.3,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12721	gear	2.1225	agi:2:agi:1:2,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12722	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12723	gear	2.5225	int:2:int:1.2:2.4,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12724	gear	4.5225	agi:2:agi:1:2,int:2:int:1.2:2.4,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12725	gear	1.4225	spi:2:spi:0.65:1.3,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12726	gear	3.4225	agi:2:agi:1:2,spi:2:spi:0.65:1.3,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12727	gear	2.1225	agi:2:agi:1:2,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12728	gear	3.1225	agi:3:agi:1:3,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12729	gear	3.7224999999999997	int:3:int:1.2:3.6,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12730	gear	2.0725000000000002	spi:3:spi:0.65:1.95,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12731	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12732	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12733	gear	2.5765000000000002	ap:6:ap:0.009:0.054,ap:6:rap:0.4:2.4,armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12734	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12735	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12736	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12740	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12741	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12742	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12743	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12744	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12756	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	6557	12760	gear	0.1225	armor:49:armor:0.0025:0.122
-R	hunter/beastmastery	25	7047	0	gear	3.315	spi:5:spi:0.65:3.25,armor:26:armor:0.0025:0.065
-R	hunter/beastmastery	25	7538	0	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12718	gear	16.2575	int:13:int:1.2:15.6,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12719	gear	9.107500000000002	spi:13:spi:0.65:8.45,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12720	gear	24.7075	int:13:int:1.2:15.6,spi:13:spi:0.65:8.45,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12721	gear	13.6575	agi:13:agi:1:13,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12722	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12723	gear	16.2575	int:13:int:1.2:15.6,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12724	gear	29.2575	agi:13:agi:1:13,int:13:int:1.2:15.6,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12725	gear	9.107500000000002	spi:13:spi:0.65:8.45,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12726	gear	22.1075	agi:13:agi:1:13,spi:13:spi:0.65:8.45,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12727	gear	13.6575	agi:13:agi:1:13,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12728	gear	20.6575	agi:20:agi:1:20,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12729	gear	24.6575	int:20:int:1.2:24,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12730	gear	13.6575	spi:20:spi:0.65:13,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12731	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12732	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12733	gear	17.0175	ap:40:ap:0.009:0.36,ap:40:rap:0.4:16,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12734	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12735	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12740	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12741	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12742	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12743	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12744	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12745	gear	18.6575	int:15:int:1.2:18,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12746	gear	23.857499999999998	int:15:int:1.2:18,spi:8:spi:0.65:5.2,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12747	gear	5.8575	spi:8:spi:0.65:5.2,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12748	gear	10.2575	int:8:int:1.2:9.6,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12749	gear	23.857499999999998	int:15:int:1.2:18,spi:8:spi:0.65:5.2,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12750	gear	5.8575	spi:8:spi:0.65:5.2,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12751	gear	13.201500000000001	agi:6:agi:1:6,ap:16:ap:0.009:0.144,ap:16:rap:0.4:6.4,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12752	gear	8.6575	agi:8:agi:1:8,armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12755	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	7538	12760	gear	0.6575	armor:263:armor:0.0025:0.657
-R	hunter/beastmastery	25	8192	0	gear	11.215	agi:11:agi:1:11,armor:86:armor:0.0025:0.215
-R	hunter/beastmastery	25	9834	0	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12718	gear	7.382499999999999	int:6:int:1.2:7.2,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12719	gear	4.0825000000000005	spi:6:spi:0.65:3.9,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12720	gear	11.282499999999999	int:6:int:1.2:7.2,spi:6:spi:0.65:3.9,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12721	gear	6.1825	agi:6:agi:1:6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12722	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12723	gear	7.382499999999999	int:6:int:1.2:7.2,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12724	gear	13.382499999999999	agi:6:agi:1:6,int:6:int:1.2:7.2,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12725	gear	4.0825000000000005	spi:6:spi:0.65:3.9,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12726	gear	10.0825	agi:6:agi:1:6,spi:6:spi:0.65:3.9,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12727	gear	6.1825	agi:6:agi:1:6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12728	gear	9.1825	agi:9:agi:1:9,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12729	gear	10.982499999999998	int:9:int:1.2:10.8,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12730	gear	6.032500000000001	spi:9:spi:0.65:5.85,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12731	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12732	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12733	gear	7.5445	ap:18:ap:0.009:0.162,ap:18:rap:0.4:7.2,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12734	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12735	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12736	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12740	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12741	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12742	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12743	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12744	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12745	gear	8.5825	int:7:int:1.2:8.4,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12746	gear	11.1825	int:7:int:1.2:8.4,spi:4:spi:0.65:2.6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12747	gear	2.7825	spi:4:spi:0.65:2.6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12748	gear	4.9825	int:4:int:1.2:4.8,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12749	gear	11.1825	int:7:int:1.2:8.4,spi:4:spi:0.65:2.6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12750	gear	2.7825	spi:4:spi:0.65:2.6,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12751	gear	6.0455000000000005	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.4:2.8,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12752	gear	4.1825	agi:4:agi:1:4,armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12753	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12755	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12756	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	9834	12760	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	11187	0	gear	0.01	armor:4:armor:0.0025:0.01
+R	hunter/beastmastery	25	6063	0	gear	0.11	armor:55:armor:0.002:0.11
+R	hunter/beastmastery	25	6540	0	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12718	gear	1.7060000000000002	int:3:int:0.54:1.62,sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12719	gear	3.6859999999999995	spi:3:spi:1.2:3.6,sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12720	gear	5.276	int:3:int:0.54:1.62,spi:3:spi:1.2:3.6,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12729	gear	2.7560000000000002	int:5:int:0.54:2.7,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12730	gear	6.056	spi:5:spi:1.2:6,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12731	gear	0.10600000000000001	sta:5:sta:0.01:0.05,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12740	gear	0.086	sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12741	gear	0.086	sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12742	gear	0.086	sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12743	gear	0.086	sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12744	gear	0.086	sta:3:sta:0.01:0.03,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12745	gear	2.236	int:4:int:0.54:2.16,sta:2:sta:0.01:0.02,armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
+R	hunter/beastmastery	25	6557	0	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12718	gear	1.1980000000000002	int:2:int:0.54:1.08,sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12719	gear	2.518	spi:2:spi:1.2:2.4,sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12720	gear	3.578	int:2:int:0.54:1.08,spi:2:spi:1.2:2.4,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12721	gear	2.118	agi:2:agi:1:2,sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12722	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12723	gear	1.1780000000000002	int:2:int:0.54:1.08,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12724	gear	3.178	agi:2:agi:1:2,int:2:int:0.54:1.08,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12725	gear	2.4979999999999998	spi:2:spi:1.2:2.4,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12726	gear	4.498	agi:2:agi:1:2,spi:2:spi:1.2:2.4,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12729	gear	1.7180000000000002	int:3:int:0.54:1.62,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12730	gear	3.6979999999999995	spi:3:spi:1.2:3.6,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12731	gear	0.128	sta:3:sta:0.01:0.03,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12733	gear	2.5370000000000004	ap:6:ap:0.0065:0.039,ap:6:rap:0.4:2.4,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12740	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12741	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12742	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12743	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12744	gear	0.11800000000000001	sta:2:sta:0.01:0.02,armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
+R	hunter/beastmastery	25	7047	0	gear	6.052	spi:5:spi:1.2:6,armor:26:armor:0.002:0.052
+R	hunter/beastmastery	25	7538	0	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12718	gear	7.676	int:13:int:0.54:7.02,sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12719	gear	16.256	spi:13:spi:1.2:15.6,sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12720	gear	23.146	int:13:int:0.54:7.02,spi:13:spi:1.2:15.6,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12721	gear	13.656	agi:13:agi:1:13,sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12722	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12723	gear	7.546	int:13:int:0.54:7.02,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12724	gear	20.546	agi:13:agi:1:13,int:13:int:0.54:7.02,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12725	gear	16.126	spi:13:spi:1.2:15.6,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12726	gear	29.126	agi:13:agi:1:13,spi:13:spi:1.2:15.6,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12729	gear	11.326	int:20:int:0.54:10.8,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12730	gear	24.526	spi:20:spi:1.2:24,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12731	gear	0.726	sta:20:sta:0.01:0.2,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12733	gear	16.786	ap:40:ap:0.0065:0.26,ap:40:rap:0.4:16,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12740	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12741	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12742	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12743	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12744	gear	0.656	sta:13:sta:0.01:0.13,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12745	gear	8.706000000000001	int:15:int:0.54:8.1,sta:8:sta:0.01:0.08,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12746	gear	18.226000000000003	int:15:int:0.54:8.1,spi:8:spi:1.2:9.6,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12747	gear	10.276	spi:8:spi:1.2:9.6,sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12748	gear	4.996	int:8:int:0.54:4.32,sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12749	gear	18.226000000000003	int:15:int:0.54:8.1,spi:8:spi:1.2:9.6,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12750	gear	10.276	spi:8:spi:1.2:9.6,sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12751	gear	13.180000000000001	agi:6:agi:1:6,ap:16:ap:0.0065:0.104,ap:16:rap:0.4:6.4,sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12752	gear	8.676	agi:8:agi:1:8,sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12755	gear	0.676	sta:15:sta:0.01:0.15,armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
+R	hunter/beastmastery	25	8192	0	gear	11.222000000000001	agi:11:agi:1:11,sta:5:sta:0.01:0.05,armor:86:armor:0.002:0.172
+R	hunter/beastmastery	25	9834	0	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12718	gear	3.446	int:6:int:0.54:3.24,sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12719	gear	7.405999999999999	spi:6:spi:1.2:7.2,sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12720	gear	10.586	int:6:int:0.54:3.24,spi:6:spi:1.2:7.2,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12721	gear	6.2059999999999995	agi:6:agi:1:6,sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12722	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12723	gear	3.386	int:6:int:0.54:3.24,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12724	gear	9.386000000000001	agi:6:agi:1:6,int:6:int:0.54:3.24,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12725	gear	7.345999999999999	spi:6:spi:1.2:7.2,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12726	gear	13.346	agi:6:agi:1:6,spi:6:spi:1.2:7.2,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12729	gear	5.006	int:9:int:0.54:4.86,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12730	gear	10.946	spi:9:spi:1.2:10.8,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12731	gear	0.236	sta:9:sta:0.01:0.09,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12733	gear	7.463	ap:18:ap:0.0065:0.117,ap:18:rap:0.4:7.2,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12740	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12741	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12742	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12743	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12744	gear	0.206	sta:6:sta:0.01:0.06,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12745	gear	3.966	int:7:int:0.54:3.78,sta:4:sta:0.01:0.04,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12746	gear	8.726	int:7:int:0.54:3.78,spi:4:spi:1.2:4.8,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12747	gear	5.016	spi:4:spi:1.2:4.8,sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12748	gear	2.376	int:4:int:0.54:2.16,sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12749	gear	8.726	int:7:int:0.54:3.78,spi:4:spi:1.2:4.8,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12750	gear	5.016	spi:4:spi:1.2:4.8,sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12751	gear	6.0615000000000006	agi:3:agi:1:3,ap:7:ap:0.0065:0.045,ap:7:rap:0.4:2.8,sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12752	gear	4.216	agi:4:agi:1:4,sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12753	gear	0.216	sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12755	gear	0.216	sta:7:sta:0.01:0.07,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	11187	0	gear	0.008	armor:4:armor:0.002:0.008
 R	hunter/beastmastery	25	11994	0	gear	0.0	
-R	hunter/beastmastery	25	11994	12718	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/beastmastery	25	11994	12719	gear	1.9500000000000002	spi:3:spi:0.65:1.95
-R	hunter/beastmastery	25	11994	12720	gear	5.55	int:3:int:1.2:3.6,spi:3:spi:0.65:1.95
-R	hunter/beastmastery	25	11994	12721	gear	3.0	agi:3:agi:1:3
-R	hunter/beastmastery	25	11994	12722	gear	0.0	
-R	hunter/beastmastery	25	11994	12723	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/beastmastery	25	11994	12724	gear	6.6	agi:3:agi:1:3,int:3:int:1.2:3.6
-R	hunter/beastmastery	25	11994	12725	gear	1.9500000000000002	spi:3:spi:0.65:1.95
-R	hunter/beastmastery	25	11994	12726	gear	4.95	agi:3:agi:1:3,spi:3:spi:0.65:1.95
+R	hunter/beastmastery	25	11994	12718	gear	1.6500000000000001	int:3:int:0.54:1.62,sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12719	gear	3.6299999999999994	spi:3:spi:1.2:3.6,sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12720	gear	5.22	int:3:int:0.54:1.62,spi:3:spi:1.2:3.6
+R	hunter/beastmastery	25	11994	12721	gear	3.03	agi:3:agi:1:3,sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12722	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12723	gear	1.62	int:3:int:0.54:1.62
+R	hunter/beastmastery	25	11994	12724	gear	4.62	agi:3:agi:1:3,int:3:int:0.54:1.62
+R	hunter/beastmastery	25	11994	12725	gear	3.5999999999999996	spi:3:spi:1.2:3.6
+R	hunter/beastmastery	25	11994	12726	gear	6.6	agi:3:agi:1:3,spi:3:spi:1.2:3.6
 R	hunter/beastmastery	25	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	25	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	25	11994	12729	gear	6.0	int:5:int:1.2:6
-R	hunter/beastmastery	25	11994	12730	gear	3.25	spi:5:spi:0.65:3.25
-R	hunter/beastmastery	25	11994	12731	gear	0.0	
+R	hunter/beastmastery	25	11994	12729	gear	2.7	int:5:int:0.54:2.7
+R	hunter/beastmastery	25	11994	12730	gear	6.0	spi:5:spi:1.2:6
+R	hunter/beastmastery	25	11994	12731	gear	0.05	sta:5:sta:0.01:0.05
 R	hunter/beastmastery	25	11994	12732	gear	0.0	
-R	hunter/beastmastery	25	11994	12733	gear	4.09	ap:10:ap:0.009:0.09,ap:10:rap:0.4:4
+R	hunter/beastmastery	25	11994	12733	gear	4.065	ap:10:ap:0.0065:0.065,ap:10:rap:0.4:4
 R	hunter/beastmastery	25	11994	12737	gear	0.0	
-R	hunter/beastmastery	25	11994	12738	gear	3.0	mp5:2:mp5:1.5:3
+R	hunter/beastmastery	25	11994	12738	gear	5.6	mp5:2:mp5:2.8:5.6
 R	hunter/beastmastery	25	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	25	11994	12740	gear	0.0	
-R	hunter/beastmastery	25	11994	12741	gear	0.0	
-R	hunter/beastmastery	25	11994	12742	gear	0.0	
-R	hunter/beastmastery	25	11994	12743	gear	0.0	
-R	hunter/beastmastery	25	11994	12744	gear	0.0	
-R	hunter/beastmastery	25	12790	0	mh	15.069600000000001	dps:53.82:dps:0.28:15.07
-R	hunter/beastmastery	25	14122	0	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12718	gear	2.435	int:2:int:1.2:2.4,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12719	gear	1.335	spi:2:spi:0.65:1.3,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12720	gear	3.7350000000000003	int:2:int:1.2:2.4,spi:2:spi:0.65:1.3,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12729	gear	3.635	int:3:int:1.2:3.6,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12730	gear	1.985	spi:3:spi:0.65:1.95,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12731	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12734	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12735	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12740	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12741	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12742	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12743	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12744	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12745	gear	2.435	int:2:int:1.2:2.4,armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12756	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12757	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12758	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12759	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14122	12761	gear	0.035	armor:14:armor:0.0025:0.035
-R	hunter/beastmastery	25	14340	0	gear	0.22	armor:88:armor:0.0025:0.22
-R	hunter/beastmastery	25	14673	0	gear	9.085	agi:9:agi:1:9,armor:34:armor:0.0025:0.085
-R	hunter/beastmastery	25	15235	0	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12718	mh	13.999600000000001	int:5:int:1.2:6,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12719	mh	11.249600000000001	spi:5:spi:0.65:3.25,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12720	mh	17.2496	int:5:int:1.2:6,spi:5:spi:0.65:3.25,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12721	mh	12.999600000000001	agi:5:agi:1:5,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12722	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12723	mh	13.999600000000001	int:5:int:1.2:6,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12724	mh	18.9996	agi:5:agi:1:5,int:5:int:1.2:6,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12725	mh	11.249600000000001	spi:5:spi:0.65:3.25,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12726	mh	16.2496	agi:5:agi:1:5,spi:5:spi:0.65:3.25,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12727	mh	12.999600000000001	agi:5:agi:1:5,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12728	mh	15.999600000000001	agi:8:agi:1:8,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12729	mh	17.599600000000002	int:8:int:1.2:9.6,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12730	mh	13.1996	spi:8:spi:0.65:5.2,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12731	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12732	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12733	mh	14.543600000000001	ap:16:ap:0.009:0.144,ap:16:rap:0.4:6.4,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12736	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12740	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12741	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12742	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12743	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12744	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12751	mh	13.8626	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.4:2.8,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12752	mh	10.999600000000001	agi:3:agi:1:3,dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12753	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12754	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12759	mh	7.999600000000001	dps:28.57:dps:0.28:8
-R	hunter/beastmastery	25	15235	12906	mh	12.533999999999999	int:6:int:1.2:7.2,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12908	mh	15.134	int:6:int:1.2:7.2,spi:4:spi:0.65:2.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12910	mh	7.934000000000001	spi:4:spi:0.65:2.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12912	mh	10.134	int:4:int:1.2:4.8,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12913	mh	15.134	int:6:int:1.2:7.2,spi:4:spi:0.65:2.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12916	mh	7.934000000000001	spi:4:spi:0.65:2.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12917	mh	14.934000000000001	int:8:int:1.2:9.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15235	12920	mh	14.934000000000001	int:8:int:1.2:9.6,dps:19.05:dps:0.28:5.334
-R	hunter/beastmastery	25	15477	0	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12718	gear	1.4525	int:1:int:1.2:1.2,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12719	gear	0.9025000000000001	spi:1:spi:0.65:0.65,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12720	gear	2.1025	int:1:int:1.2:1.2,spi:1:spi:0.65:0.65,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12721	gear	1.2525	agi:1:agi:1:1,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12722	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12723	gear	1.4525	int:1:int:1.2:1.2,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12724	gear	2.4525	agi:1:agi:1:1,int:1:int:1.2:1.2,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12725	gear	0.9025000000000001	spi:1:spi:0.65:0.65,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12726	gear	1.9024999999999999	agi:1:agi:1:1,spi:1:spi:0.65:0.65,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12727	gear	1.2525	agi:1:agi:1:1,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12728	gear	2.2525	agi:2:agi:1:2,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12729	gear	2.6525	int:2:int:1.2:2.4,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12730	gear	1.5525	spi:2:spi:0.65:1.3,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12731	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12732	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12733	gear	1.8885	ap:4:ap:0.009:0.036,ap:4:rap:0.4:1.6,armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12734	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12735	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12736	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12740	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12741	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12742	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12743	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12744	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15477	12759	gear	0.2525	armor:101:armor:0.0025:0.253
-R	hunter/beastmastery	25	15691	0	ranged	62.858000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.6:57.708,rspeed:0.5:rspeed:4.3:2.15
-R	hunter/beastmastery	25	15945	0	oh	1.3	spi:2:spi:0.65:1.3
-R	hunter/beastmastery	25	16711	0	gear	22.4875	agi:21:agi:1:21,hit:0.3:hit:4:1.2,armor:115:armor:0.0025:0.288
-R	hunter/beastmastery	25	18726	0	gear	0.1825	armor:73:armor:0.0025:0.182
-R	hunter/beastmastery	25	19557	0	mh	5.964	dps:21.3:dps:0.28:5.964
-R	hunter/beastmastery	25	20129	0	gear	6.3925	agi:6:agi:1:6,armor:157:armor:0.0025:0.393
-R	hunter/beastmastery	25	20437	0	ranged	44.012	agi:2:agi:1:2,rdps:11.67:rdps:3.6:42.012
+R	hunter/beastmastery	25	11994	12740	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12741	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12742	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12743	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	11994	12744	gear	0.03	sta:3:sta:0.01:0.03
+R	hunter/beastmastery	25	12790	0	mh	12.9168	dps:53.82:dps:0.24:12.917
+R	hunter/beastmastery	25	14122	0	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12718	gear	1.1280000000000001	int:2:int:0.54:1.08,sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12719	gear	2.448	spi:2:spi:1.2:2.4,sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12720	gear	3.508	int:2:int:0.54:1.08,spi:2:spi:1.2:2.4,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12729	gear	1.6480000000000001	int:3:int:0.54:1.62,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12730	gear	3.6279999999999997	spi:3:spi:1.2:3.6,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12731	gear	0.057999999999999996	sta:3:sta:0.01:0.03,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12740	gear	0.048	sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12741	gear	0.048	sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12742	gear	0.048	sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12743	gear	0.048	sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12744	gear	0.048	sta:2:sta:0.01:0.02,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12745	gear	1.118	int:2:int:0.54:1.08,sta:1:sta:0.01:0.01,armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
+R	hunter/beastmastery	25	14340	0	gear	0.366	sta:19:sta:0.01:0.19,armor:88:armor:0.002:0.176
+R	hunter/beastmastery	25	14673	0	gear	9.118	agi:9:agi:1:9,sta:5:sta:0.01:0.05,armor:34:armor:0.002:0.068
+R	hunter/beastmastery	25	15235	0	mh	6.8568	dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12718	mh	9.6068	int:5:int:0.54:2.7,sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12719	mh	12.9068	spi:5:spi:1.2:6,sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12720	mh	15.556799999999999	int:5:int:0.54:2.7,spi:5:spi:1.2:6,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12721	mh	11.9068	agi:5:agi:1:5,sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12722	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12723	mh	9.556799999999999	int:5:int:0.54:2.7,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12724	mh	14.556799999999999	agi:5:agi:1:5,int:5:int:0.54:2.7,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12725	mh	12.8568	spi:5:spi:1.2:6,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12726	mh	17.8568	agi:5:agi:1:5,spi:5:spi:1.2:6,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12727	mh	11.8568	agi:5:agi:1:5,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12728	mh	14.8568	agi:8:agi:1:8,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12729	mh	11.1768	int:8:int:0.54:4.32,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12730	mh	16.4568	spi:8:spi:1.2:9.6,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12731	mh	6.9368	sta:8:sta:0.01:0.08,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12732	mh	6.8568	dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12733	mh	13.360800000000001	ap:16:ap:0.0065:0.104,ap:16:rap:0.4:6.4,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12736	mh	6.8568	dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12740	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12741	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12742	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12743	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12744	mh	6.9068	sta:5:sta:0.01:0.05,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12751	mh	12.7623	agi:3:agi:1:3,ap:7:ap:0.0065:0.045,ap:7:rap:0.4:2.8,sta:6:sta:0.01:0.06,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12752	mh	9.9168	agi:3:agi:1:3,sta:6:sta:0.01:0.06,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12753	mh	6.916799999999999	sta:6:sta:0.01:0.06,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12754	mh	6.916799999999999	sta:6:sta:0.01:0.06,dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12759	mh	6.8568	dps:28.57:dps:0.24:6.857
+R	hunter/beastmastery	25	15235	12906	mh	7.852	int:6:int:0.54:3.24,sta:4:sta:0.01:0.04,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12908	mh	12.611999999999998	int:6:int:0.54:3.24,spi:4:spi:1.2:4.8,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12910	mh	9.431999999999999	spi:4:spi:1.2:4.8,sta:6:sta:0.01:0.06,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12912	mh	6.792	int:4:int:0.54:2.16,sta:6:sta:0.01:0.06,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12913	mh	12.611999999999998	int:6:int:0.54:3.24,spi:4:spi:1.2:4.8,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12916	mh	9.431999999999999	spi:4:spi:1.2:4.8,sta:6:sta:0.01:0.06,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12917	mh	8.892	int:8:int:0.54:4.32,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15235	12920	mh	8.892	int:8:int:0.54:4.32,dps:19.05:dps:0.24:4.572
+R	hunter/beastmastery	25	15477	0	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12718	gear	0.752	int:1:int:0.54:0.54,sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12719	gear	1.412	spi:1:spi:1.2:1.2,sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12720	gear	1.942	int:1:int:0.54:0.54,spi:1:spi:1.2:1.2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12721	gear	1.212	agi:1:agi:1:1,sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12722	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12723	gear	0.742	int:1:int:0.54:0.54,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12724	gear	1.742	agi:1:agi:1:1,int:1:int:0.54:0.54,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12725	gear	1.402	spi:1:spi:1.2:1.2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12726	gear	2.402	agi:1:agi:1:1,spi:1:spi:1.2:1.2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12729	gear	1.282	int:2:int:0.54:1.08,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12730	gear	2.602	spi:2:spi:1.2:2.4,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12731	gear	0.222	sta:2:sta:0.01:0.02,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12733	gear	1.828	ap:4:ap:0.0065:0.026,ap:4:rap:0.4:1.6,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12740	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12741	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12742	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12743	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12744	gear	0.21200000000000002	sta:1:sta:0.01:0.01,armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
+R	hunter/beastmastery	25	15691	0	ranged	67.67	agi:3:agi:1:3,rdps:16.03:rdps:4:64.12,rspeed:0.5:rspeed:1.1:0.55
+R	hunter/beastmastery	25	15945	0	oh	2.42	sta:2:sta:0.01:0.02,spi:2:spi:1.2:2.4
+R	hunter/beastmastery	25	16711	0	gear	22.64	agi:21:agi:1:21,sta:9:sta:0.01:0.09,hit:0.3:hit:4.4:1.32,armor:115:armor:0.002:0.23
+R	hunter/beastmastery	25	18726	0	gear	0.296	sta:15:sta:0.01:0.15,armor:73:armor:0.002:0.146
+R	hunter/beastmastery	25	19557	0	mh	5.142	sta:3:sta:0.01:0.03,dps:21.3:dps:0.24:5.112
+R	hunter/beastmastery	25	20129	0	gear	6.374	agi:6:agi:1:6,sta:6:sta:0.01:0.06,armor:157:armor:0.002:0.314
+R	hunter/beastmastery	25	20437	0	ranged	48.71	agi:2:agi:1:2,sta:3:sta:0.01:0.03,rdps:11.67:rdps:4:46.68
 R	hunter/beastmastery	25	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	25	22967	0	gear	0.9825	armor:393:armor:0.0025:0.983
-R	hunter/beastmastery	25	250490	0	gear	0.46	armor:184:armor:0.0025:0.46
-R	hunter/beastmastery	25	252506	0	gear	6.040000000000001	spi:9:spi:0.65:5.85,armor:76:armor:0.0025:0.19
-R	hunter/beastmastery	25	254109	0	gear	10.934999999999999	int:9:int:1.2:10.8,armor:54:armor:0.0025:0.135
-R	hunter/beastmastery	25	270032	0	gear	4.2	ap:10:ap:0.009:0.09,ap:10:rap:0.4:4,armor:44:armor:0.0025:0.11
-R	hunter/beastmastery	25	271955	0	gear	30.57	agi:27:agi:1:27,crit:1:crit:3.2:3.2,armor:148:armor:0.0025:0.37
-R	hunter/beastmastery	25	272957	0	gear	33.18	int:27:int:1.2:32.4,armor:312:armor:0.0025:0.78
-R	hunter/beastmastery	25	274645	0	gear	0.085	armor:34:armor:0.0025:0.085
-R	hunter/beastmastery	25	277234	0	gear	5.33	agi:5:agi:1:5,armor:132:armor:0.0025:0.33
-R	hunter/beastmastery	25	280081	0	gear	1.7400000000000002	crit:0.5:crit:3.2:1.6,armor:56:armor:0.0025:0.14
-R	hunter/beastmastery	25	282558	0	gear	17.5675	int:7:int:1.2:8.4,mp5:6:mp5:1.5:9,armor:67:armor:0.0025:0.168
-R	hunter/beastmastery	25	286597	0	gear	7.15	spi:11:spi:0.65:7.15
-R	hunter/beastmastery	34	25	0	mh	0.378	dps:1.05:dps:0.36:0.378
-R	hunter/beastmastery	34	1315	0	gear	13.36	sta:10:sta:0.001:0.01,spi:15:spi:0.89:13.35
-R	hunter/beastmastery	34	1808	0	gear	0.296	armor:74:armor:0.004:0.296
-R	hunter/beastmastery	34	2140	0	mh	2.1384	dps:5.94:dps:0.36:2.138
-R	hunter/beastmastery	34	2140	12718	mh	3.6393999999999997	int:1:int:1.5:1.5,sta:1:sta:0.001:0.001,dps:5.94:dps:0.36:2.138
-R	hunter/beastmastery	34	2140	12917	mh	2.8499999999999996	int:1:int:1.5:1.5,dps:3.75:dps:0.36:1.35
-R	hunter/beastmastery	34	2225	0	mh	1.7999999999999998	dps:5:dps:0.36:1.8
-R	hunter/beastmastery	34	2614	0	gear	0.116	armor:29:armor:0.004:0.116
-R	hunter/beastmastery	34	3158	0	gear	0.10400000000000001	armor:26:armor:0.004:0.104
-R	hunter/beastmastery	34	4023	0	mh	5.529599999999999	dps:15.36:dps:0.36:5.53
+R	hunter/beastmastery	25	22967	0	gear	1.036	sta:25:sta:0.01:0.25,armor:393:armor:0.002:0.786
+R	hunter/beastmastery	25	250490	0	gear	0.438	sta:7:sta:0.01:0.07,armor:184:armor:0.002:0.368
+R	hunter/beastmastery	25	252506	0	gear	11.051999999999998	sta:10:sta:0.01:0.1,spi:9:spi:1.2:10.8,armor:76:armor:0.002:0.152
+R	hunter/beastmastery	25	254109	0	gear	5.098	int:9:int:0.54:4.86,sta:13:sta:0.01:0.13,armor:54:armor:0.002:0.108
+R	hunter/beastmastery	25	270032	0	gear	4.223	sta:7:sta:0.01:0.07,ap:10:ap:0.0065:0.065,ap:10:rap:0.4:4,armor:44:armor:0.002:0.088
+R	hunter/beastmastery	25	271955	0	gear	30.816	agi:27:agi:1:27,sta:12:sta:0.01:0.12,crit:1:crit:3.4:3.4,armor:148:armor:0.002:0.296
+R	hunter/beastmastery	25	272957	0	gear	15.324000000000002	int:27:int:0.54:14.58,sta:12:sta:0.01:0.12,armor:312:armor:0.002:0.624
+R	hunter/beastmastery	25	274645	0	gear	0.158	sta:9:sta:0.01:0.09,armor:34:armor:0.002:0.068
+R	hunter/beastmastery	25	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
+R	hunter/beastmastery	25	280081	0	gear	1.9420000000000002	crit:0.5:crit:3.4:1.7,sta:13:sta:0.01:0.13,armor:56:armor:0.002:0.112
+R	hunter/beastmastery	25	282558	0	gear	20.953999999999997	sta:24:sta:0.01:0.24,int:7:int:0.54:3.78,mp5:6:mp5:2.8:16.8,armor:67:armor:0.002:0.134
+R	hunter/beastmastery	25	286597	0	gear	13.2	spi:11:spi:1.2:13.2
+R	hunter/beastmastery	34	25	0	mh	0.35700000000000004	dps:1.05:dps:0.34:0.357
+R	hunter/beastmastery	34	1315	0	gear	18.29	sta:10:sta:0.029:0.29,spi:15:spi:1.2:18
+R	hunter/beastmastery	34	1808	0	gear	0.222	armor:74:armor:0.003:0.222
+R	hunter/beastmastery	34	2140	0	mh	2.0196	dps:5.94:dps:0.34:2.02
+R	hunter/beastmastery	34	2140	12718	mh	2.4086	int:1:int:0.36:0.36,sta:1:sta:0.029:0.029,dps:5.94:dps:0.34:2.02
+R	hunter/beastmastery	34	2140	12917	mh	1.6350000000000002	int:1:int:0.36:0.36,dps:3.75:dps:0.34:1.275
+R	hunter/beastmastery	34	2225	0	mh	1.7000000000000002	dps:5:dps:0.34:1.7
+R	hunter/beastmastery	34	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
+R	hunter/beastmastery	34	3158	0	gear	0.078	armor:26:armor:0.003:0.078
+R	hunter/beastmastery	34	4023	0	mh	5.2224	dps:15.36:dps:0.34:5.222
 R	hunter/beastmastery	34	5079	0	gear	0.0	
-R	hunter/beastmastery	34	6063	0	gear	0.22	armor:55:armor:0.004:0.22
-R	hunter/beastmastery	34	6540	0	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12718	gear	4.615	int:3:int:1.5:4.5,sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12719	gear	2.785	spi:3:spi:0.89:2.67,sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12720	gear	7.282	int:3:int:1.5:4.5,spi:3:spi:0.89:2.67,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12729	gear	7.612	int:5:int:1.5:7.5,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12730	gear	4.562	spi:5:spi:0.89:4.45,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12731	gear	0.117	sta:5:sta:0.001:0.005,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12734	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12735	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12740	gear	0.115	sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12741	gear	0.115	sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12742	gear	0.115	sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12743	gear	0.115	sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12744	gear	0.115	sta:3:sta:0.001:0.003,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12745	gear	6.114	int:4:int:1.5:6,sta:2:sta:0.001:0.002,armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12756	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12757	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12758	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12759	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6540	12761	gear	0.112	armor:28:armor:0.004:0.112
-R	hunter/beastmastery	34	6557	0	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12718	gear	3.198	int:2:int:1.5:3,sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12719	gear	1.978	spi:2:spi:0.89:1.78,sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12720	gear	4.976	int:2:int:1.5:3,spi:2:spi:0.89:1.78,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12721	gear	2.198	agi:2:agi:1:2,sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12722	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12723	gear	3.196	int:2:int:1.5:3,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12724	gear	5.196	agi:2:agi:1:2,int:2:int:1.5:3,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12725	gear	1.976	spi:2:spi:0.89:1.78,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12726	gear	3.9760000000000004	agi:2:agi:1:2,spi:2:spi:0.89:1.78,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12727	gear	2.196	agi:2:agi:1:2,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12728	gear	3.196	agi:3:agi:1:3,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12729	gear	4.696	int:3:int:1.5:4.5,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12730	gear	2.866	spi:3:spi:0.89:2.67,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12731	gear	0.199	sta:3:sta:0.001:0.003,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12732	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12733	gear	2.674	ap:6:ap:0.003:0.018,ap:6:rap:0.41:2.46,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12734	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12735	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12736	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12740	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12741	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12742	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12743	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12744	gear	0.198	sta:2:sta:0.001:0.002,armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12756	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	6557	12760	gear	0.196	armor:49:armor:0.004:0.196
-R	hunter/beastmastery	34	7047	0	gear	4.554	spi:5:spi:0.89:4.45,armor:26:armor:0.004:0.104
-R	hunter/beastmastery	34	7538	0	gear	1.052	armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12718	gear	20.565	int:13:int:1.5:19.5,sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12719	gear	12.635	spi:13:spi:0.89:11.57,sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12720	gear	32.122	int:13:int:1.5:19.5,spi:13:spi:0.89:11.57,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12721	gear	14.065	agi:13:agi:1:13,sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12722	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12723	gear	20.552	int:13:int:1.5:19.5,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12724	gear	33.552	agi:13:agi:1:13,int:13:int:1.5:19.5,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12725	gear	12.622	spi:13:spi:0.89:11.57,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12726	gear	25.622	agi:13:agi:1:13,spi:13:spi:0.89:11.57,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12727	gear	14.052	agi:13:agi:1:13,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12728	gear	21.052	agi:20:agi:1:20,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12729	gear	31.052	int:20:int:1.5:30,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12730	gear	18.852	spi:20:spi:0.89:17.8,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12731	gear	1.072	sta:20:sta:0.001:0.02,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12732	gear	1.052	armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12733	gear	17.572	ap:40:ap:0.003:0.12,ap:40:rap:0.41:16.4,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12734	gear	1.052	armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12735	gear	1.052	armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12740	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12741	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12742	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12743	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12744	gear	1.065	sta:13:sta:0.001:0.013,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12745	gear	23.56	int:15:int:1.5:22.5,sta:8:sta:0.001:0.008,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12746	gear	30.672	int:15:int:1.5:22.5,spi:8:spi:0.89:7.12,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12747	gear	8.187	spi:8:spi:0.89:7.12,sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12748	gear	13.067	int:8:int:1.5:12,sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12749	gear	30.672	int:15:int:1.5:22.5,spi:8:spi:0.89:7.12,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12750	gear	8.187	spi:8:spi:0.89:7.12,sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12751	gear	13.675	agi:6:agi:1:6,ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12752	gear	9.067	agi:8:agi:1:8,sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12755	gear	1.067	sta:15:sta:0.001:0.015,armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	7538	12760	gear	1.052	armor:263:armor:0.004:1.052
-R	hunter/beastmastery	34	8192	0	gear	11.349	agi:11:agi:1:11,sta:5:sta:0.001:0.005,armor:86:armor:0.004:0.344
-R	hunter/beastmastery	34	9834	0	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12718	gear	9.298	int:6:int:1.5:9,sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12719	gear	5.638	spi:6:spi:0.89:5.34,sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12720	gear	14.632	int:6:int:1.5:9,spi:6:spi:0.89:5.34,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12721	gear	6.298	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12722	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12723	gear	9.292	int:6:int:1.5:9,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12724	gear	15.292	agi:6:agi:1:6,int:6:int:1.5:9,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12725	gear	5.632	spi:6:spi:0.89:5.34,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12726	gear	11.632	agi:6:agi:1:6,spi:6:spi:0.89:5.34,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12727	gear	6.292	agi:6:agi:1:6,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12728	gear	9.292	agi:9:agi:1:9,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12729	gear	13.792	int:9:int:1.5:13.5,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12730	gear	8.302	spi:9:spi:0.89:8.01,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12731	gear	0.301	sta:9:sta:0.001:0.009,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12732	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12733	gear	7.726	ap:18:ap:0.003:0.054,ap:18:rap:0.41:7.38,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12734	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12735	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12736	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12740	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12741	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12742	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12743	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12744	gear	0.298	sta:6:sta:0.001:0.006,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12745	gear	10.796	int:7:int:1.5:10.5,sta:4:sta:0.001:0.004,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12746	gear	14.352	int:7:int:1.5:10.5,spi:4:spi:0.89:3.56,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12747	gear	3.859	spi:4:spi:0.89:3.56,sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12748	gear	6.2989999999999995	int:4:int:1.5:6,sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12749	gear	14.352	int:7:int:1.5:10.5,spi:4:spi:0.89:3.56,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12750	gear	3.859	spi:4:spi:0.89:3.56,sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12751	gear	6.1899999999999995	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12752	gear	4.2989999999999995	agi:4:agi:1:4,sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12753	gear	0.299	sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12755	gear	0.299	sta:7:sta:0.001:0.007,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12756	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	9834	12760	gear	0.292	armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	11187	0	gear	0.016	armor:4:armor:0.004:0.016
+R	hunter/beastmastery	34	6063	0	gear	0.165	armor:55:armor:0.003:0.165
+R	hunter/beastmastery	34	6540	0	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12718	gear	1.2510000000000001	int:3:int:0.36:1.08,sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12719	gear	3.771	spi:3:spi:1.2:3.6,sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12720	gear	4.763999999999999	int:3:int:0.36:1.08,spi:3:spi:1.2:3.6,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12729	gear	1.884	int:5:int:0.36:1.8,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12730	gear	6.084	spi:5:spi:1.2:6,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12731	gear	0.22900000000000004	sta:5:sta:0.029:0.145,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12740	gear	0.171	sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12741	gear	0.171	sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12742	gear	0.171	sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12743	gear	0.171	sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12744	gear	0.171	sta:3:sta:0.029:0.087,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12745	gear	1.582	int:4:int:0.36:1.44,sta:2:sta:0.029:0.058,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
+R	hunter/beastmastery	34	6557	0	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12718	gear	0.925	int:2:int:0.36:0.72,sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12719	gear	2.6049999999999995	spi:2:spi:1.2:2.4,sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12720	gear	3.267	int:2:int:0.36:0.72,spi:2:spi:1.2:2.4,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12721	gear	2.2049999999999996	agi:2:agi:1:2,sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12722	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12723	gear	0.867	int:2:int:0.36:0.72,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12724	gear	2.8669999999999995	agi:2:agi:1:2,int:2:int:0.36:0.72,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12725	gear	2.5469999999999997	spi:2:spi:1.2:2.4,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12726	gear	4.547000000000001	agi:2:agi:1:2,spi:2:spi:1.2:2.4,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12729	gear	1.227	int:3:int:0.36:1.08,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12730	gear	3.7469999999999994	spi:3:spi:1.2:3.6,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12731	gear	0.23399999999999999	sta:3:sta:0.029:0.087,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12733	gear	2.6189999999999998	ap:6:ap:0.002:0.012,ap:6:rap:0.41:2.46,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12740	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12741	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12742	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12743	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12744	gear	0.205	sta:2:sta:0.029:0.058,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
+R	hunter/beastmastery	34	7047	0	gear	6.078	spi:5:spi:1.2:6,armor:26:armor:0.003:0.078
+R	hunter/beastmastery	34	7538	0	gear	0.789	armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12718	gear	5.845999999999999	int:13:int:0.36:4.68,sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12719	gear	16.766000000000002	spi:13:spi:1.2:15.6,sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12720	gear	21.069000000000003	int:13:int:0.36:4.68,spi:13:spi:1.2:15.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12721	gear	14.166	agi:13:agi:1:13,sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12722	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12723	gear	5.468999999999999	int:13:int:0.36:4.68,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12724	gear	18.469	agi:13:agi:1:13,int:13:int:0.36:4.68,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12725	gear	16.389	spi:13:spi:1.2:15.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12726	gear	29.389000000000003	agi:13:agi:1:13,spi:13:spi:1.2:15.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12729	gear	7.988999999999999	int:20:int:0.36:7.2,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12730	gear	24.789	spi:20:spi:1.2:24,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12731	gear	1.3690000000000002	sta:20:sta:0.029:0.58,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12733	gear	17.269	ap:40:ap:0.002:0.08,ap:40:rap:0.41:16.4,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12740	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12741	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12742	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12743	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12744	gear	1.166	sta:13:sta:0.029:0.377,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12745	gear	6.420999999999999	int:15:int:0.36:5.4,sta:8:sta:0.029:0.232,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12746	gear	15.789	int:15:int:0.36:5.4,spi:8:spi:1.2:9.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12747	gear	10.824	spi:8:spi:1.2:9.6,sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12748	gear	4.104	int:8:int:0.36:2.88,sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12749	gear	15.789	int:15:int:0.36:5.4,spi:8:spi:1.2:9.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12750	gear	10.824	spi:8:spi:1.2:9.6,sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12751	gear	13.815999999999999	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12752	gear	9.224	agi:8:agi:1:8,sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12755	gear	1.224	sta:15:sta:0.029:0.435,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
+R	hunter/beastmastery	34	8192	0	gear	11.402999999999999	agi:11:agi:1:11,sta:5:sta:0.029:0.145,armor:86:armor:0.003:0.258
+R	hunter/beastmastery	34	9834	0	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12718	gear	2.553	int:6:int:0.36:2.16,sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12719	gear	7.593	spi:6:spi:1.2:7.2,sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12720	gear	9.578999999999999	int:6:int:0.36:2.16,spi:6:spi:1.2:7.2,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12721	gear	6.393000000000001	agi:6:agi:1:6,sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12722	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12723	gear	2.379	int:6:int:0.36:2.16,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12724	gear	8.379	agi:6:agi:1:6,int:6:int:0.36:2.16,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12725	gear	7.419	spi:6:spi:1.2:7.2,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12726	gear	13.418999999999999	agi:6:agi:1:6,spi:6:spi:1.2:7.2,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12729	gear	3.4589999999999996	int:9:int:0.36:3.24,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12730	gear	11.018999999999998	spi:9:spi:1.2:10.8,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12731	gear	0.48	sta:9:sta:0.029:0.261,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12733	gear	7.635	ap:18:ap:0.002:0.036,ap:18:rap:0.41:7.38,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12740	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12741	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12742	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12743	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12744	gear	0.393	sta:6:sta:0.029:0.174,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12745	gear	2.855	int:7:int:0.36:2.52,sta:4:sta:0.029:0.116,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12746	gear	7.539000000000001	int:7:int:0.36:2.52,spi:4:spi:1.2:4.8,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12747	gear	5.222	spi:4:spi:1.2:4.8,sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12748	gear	1.862	int:4:int:0.36:1.44,sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12749	gear	7.539000000000001	int:7:int:0.36:2.52,spi:4:spi:1.2:4.8,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12750	gear	5.222	spi:4:spi:1.2:4.8,sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12751	gear	6.306	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12752	gear	4.422000000000001	agi:4:agi:1:4,sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12753	gear	0.42200000000000004	sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12755	gear	0.42200000000000004	sta:7:sta:0.029:0.203,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	11187	0	gear	0.012	armor:4:armor:0.003:0.012
 R	hunter/beastmastery	34	11994	0	gear	0.0	
-R	hunter/beastmastery	34	11994	12718	gear	4.503	int:3:int:1.5:4.5,sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12719	gear	2.673	spi:3:spi:0.89:2.67,sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12720	gear	7.17	int:3:int:1.5:4.5,spi:3:spi:0.89:2.67
-R	hunter/beastmastery	34	11994	12721	gear	3.003	agi:3:agi:1:3,sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12722	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12723	gear	4.5	int:3:int:1.5:4.5
-R	hunter/beastmastery	34	11994	12724	gear	7.5	agi:3:agi:1:3,int:3:int:1.5:4.5
-R	hunter/beastmastery	34	11994	12725	gear	2.67	spi:3:spi:0.89:2.67
-R	hunter/beastmastery	34	11994	12726	gear	5.67	agi:3:agi:1:3,spi:3:spi:0.89:2.67
+R	hunter/beastmastery	34	11994	12718	gear	1.167	int:3:int:0.36:1.08,sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12719	gear	3.687	spi:3:spi:1.2:3.6,sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12720	gear	4.68	int:3:int:0.36:1.08,spi:3:spi:1.2:3.6
+R	hunter/beastmastery	34	11994	12721	gear	3.087	agi:3:agi:1:3,sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12722	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12723	gear	1.08	int:3:int:0.36:1.08
+R	hunter/beastmastery	34	11994	12724	gear	4.08	agi:3:agi:1:3,int:3:int:0.36:1.08
+R	hunter/beastmastery	34	11994	12725	gear	3.5999999999999996	spi:3:spi:1.2:3.6
+R	hunter/beastmastery	34	11994	12726	gear	6.6	agi:3:agi:1:3,spi:3:spi:1.2:3.6
 R	hunter/beastmastery	34	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	34	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	34	11994	12729	gear	7.5	int:5:int:1.5:7.5
-R	hunter/beastmastery	34	11994	12730	gear	4.45	spi:5:spi:0.89:4.45
-R	hunter/beastmastery	34	11994	12731	gear	0.005	sta:5:sta:0.001:0.005
+R	hunter/beastmastery	34	11994	12729	gear	1.7999999999999998	int:5:int:0.36:1.8
+R	hunter/beastmastery	34	11994	12730	gear	6.0	spi:5:spi:1.2:6
+R	hunter/beastmastery	34	11994	12731	gear	0.14500000000000002	sta:5:sta:0.029:0.145
 R	hunter/beastmastery	34	11994	12732	gear	0.0	
-R	hunter/beastmastery	34	11994	12733	gear	4.13	ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1
+R	hunter/beastmastery	34	11994	12733	gear	4.119999999999999	ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1
 R	hunter/beastmastery	34	11994	12737	gear	0.0	
-R	hunter/beastmastery	34	11994	12738	gear	3.8	mp5:2:mp5:1.9:3.8
+R	hunter/beastmastery	34	11994	12738	gear	5.6	mp5:2:mp5:2.8:5.6
 R	hunter/beastmastery	34	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	34	11994	12740	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12741	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12742	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12743	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	11994	12744	gear	0.003	sta:3:sta:0.001:0.003
-R	hunter/beastmastery	34	12790	0	mh	19.3752	dps:53.82:dps:0.36:19.375
-R	hunter/beastmastery	34	14122	0	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12718	gear	3.058	int:2:int:1.5:3,sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12719	gear	1.838	spi:2:spi:0.89:1.78,sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12720	gear	4.836	int:2:int:1.5:3,spi:2:spi:0.89:1.78,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12729	gear	4.556	int:3:int:1.5:4.5,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12730	gear	2.726	spi:3:spi:0.89:2.67,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12731	gear	0.059000000000000004	sta:3:sta:0.001:0.003,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12734	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12735	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12740	gear	0.058	sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12741	gear	0.058	sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12742	gear	0.058	sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12743	gear	0.058	sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12744	gear	0.058	sta:2:sta:0.001:0.002,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12745	gear	3.057	int:2:int:1.5:3,sta:1:sta:0.001:0.001,armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12756	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12757	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12758	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12759	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14122	12761	gear	0.056	armor:14:armor:0.004:0.056
-R	hunter/beastmastery	34	14340	0	gear	0.371	sta:19:sta:0.001:0.019,armor:88:armor:0.004:0.352
-R	hunter/beastmastery	34	14673	0	gear	9.141	agi:9:agi:1:9,sta:5:sta:0.001:0.005,armor:34:armor:0.004:0.136
-R	hunter/beastmastery	34	15235	0	mh	10.2852	dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12718	mh	17.7902	int:5:int:1.5:7.5,sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12719	mh	14.7402	spi:5:spi:0.89:4.45,sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12720	mh	22.2352	int:5:int:1.5:7.5,spi:5:spi:0.89:4.45,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12721	mh	15.290199999999999	agi:5:agi:1:5,sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12722	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12723	mh	17.7852	int:5:int:1.5:7.5,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12724	mh	22.7852	agi:5:agi:1:5,int:5:int:1.5:7.5,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12725	mh	14.735199999999999	spi:5:spi:0.89:4.45,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12726	mh	19.7352	agi:5:agi:1:5,spi:5:spi:0.89:4.45,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12727	mh	15.2852	agi:5:agi:1:5,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12728	mh	18.2852	agi:8:agi:1:8,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12729	mh	22.2852	int:8:int:1.5:12,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12730	mh	17.4052	spi:8:spi:0.89:7.12,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12731	mh	10.293199999999999	sta:8:sta:0.001:0.008,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12732	mh	10.2852	dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12733	mh	16.8932	ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12736	mh	10.2852	dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12740	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12741	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12742	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12743	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12744	mh	10.2902	sta:5:sta:0.001:0.005,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12751	mh	16.1822	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:6:sta:0.001:0.006,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12752	mh	13.2912	agi:3:agi:1:3,sta:6:sta:0.001:0.006,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12753	mh	10.2912	sta:6:sta:0.001:0.006,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12754	mh	10.2912	sta:6:sta:0.001:0.006,dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12759	mh	10.2852	dps:28.57:dps:0.36:10.285
-R	hunter/beastmastery	34	15235	12906	mh	15.861999999999998	int:6:int:1.5:9,sta:4:sta:0.001:0.004,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12908	mh	19.418	int:6:int:1.5:9,spi:4:spi:0.89:3.56,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12910	mh	10.424	spi:4:spi:0.89:3.56,sta:6:sta:0.001:0.006,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12912	mh	12.864	int:4:int:1.5:6,sta:6:sta:0.001:0.006,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12913	mh	19.418	int:6:int:1.5:9,spi:4:spi:0.89:3.56,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12916	mh	10.424	spi:4:spi:0.89:3.56,sta:6:sta:0.001:0.006,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12917	mh	18.858	int:8:int:1.5:12,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15235	12920	mh	18.858	int:8:int:1.5:12,dps:19.05:dps:0.36:6.858
-R	hunter/beastmastery	34	15477	0	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12718	gear	1.9049999999999998	int:1:int:1.5:1.5,sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12719	gear	1.295	spi:1:spi:0.89:0.89,sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12720	gear	2.794	int:1:int:1.5:1.5,spi:1:spi:0.89:0.89,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12721	gear	1.4049999999999998	agi:1:agi:1:1,sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12722	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12723	gear	1.904	int:1:int:1.5:1.5,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12724	gear	2.904	agi:1:agi:1:1,int:1:int:1.5:1.5,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12725	gear	1.294	spi:1:spi:0.89:0.89,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12726	gear	2.294	agi:1:agi:1:1,spi:1:spi:0.89:0.89,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12727	gear	1.404	agi:1:agi:1:1,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12728	gear	2.404	agi:2:agi:1:2,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12729	gear	3.404	int:2:int:1.5:3,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12730	gear	2.184	spi:2:spi:0.89:1.78,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12731	gear	0.406	sta:2:sta:0.001:0.002,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12732	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12733	gear	2.056	ap:4:ap:0.003:0.012,ap:4:rap:0.41:1.64,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12734	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12735	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12736	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12740	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12741	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12742	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12743	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12744	gear	0.405	sta:1:sta:0.001:0.001,armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15477	12759	gear	0.404	armor:101:armor:0.004:0.404
-R	hunter/beastmastery	34	15691	0	ranged	66.794	agi:3:agi:1:3,rdps:16.03:rdps:3.8:60.914,rspeed:0.4:rspeed:7.2:2.88
-R	hunter/beastmastery	34	15945	0	oh	1.782	sta:2:sta:0.001:0.002,spi:2:spi:0.89:1.78
-R	hunter/beastmastery	34	16711	0	gear	23.239	agi:21:agi:1:21,sta:9:sta:0.001:0.009,hit:0.3:hit:5.9:1.77,armor:115:armor:0.004:0.46
-R	hunter/beastmastery	34	18726	0	gear	0.307	sta:15:sta:0.001:0.015,armor:73:armor:0.004:0.292
-R	hunter/beastmastery	34	19557	0	mh	7.671	sta:3:sta:0.001:0.003,dps:21.3:dps:0.36:7.668
-R	hunter/beastmastery	34	20129	0	gear	6.634	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:157:armor:0.004:0.628
-R	hunter/beastmastery	34	20437	0	ranged	45.629	agi:2:agi:1:2,sta:3:sta:0.001:0.003,rdps:11.67:rdps:3.8:44.346,rspeed:-0.1:rspeed:7.2:-0.72
+R	hunter/beastmastery	34	11994	12740	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12741	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12742	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12743	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	11994	12744	gear	0.08700000000000001	sta:3:sta:0.029:0.087
+R	hunter/beastmastery	34	12790	0	mh	18.2988	dps:53.82:dps:0.34:18.299
+R	hunter/beastmastery	34	14122	0	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12718	gear	0.8200000000000001	int:2:int:0.36:0.72,sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12719	gear	2.4999999999999996	spi:2:spi:1.2:2.4,sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12720	gear	3.162	int:2:int:0.36:0.72,spi:2:spi:1.2:2.4,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12729	gear	1.122	int:3:int:0.36:1.08,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12730	gear	3.6419999999999995	spi:3:spi:1.2:3.6,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12731	gear	0.129	sta:3:sta:0.029:0.087,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12740	gear	0.1	sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12741	gear	0.1	sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12742	gear	0.1	sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12743	gear	0.1	sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12744	gear	0.1	sta:2:sta:0.029:0.058,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12745	gear	0.791	int:2:int:0.36:0.72,sta:1:sta:0.029:0.029,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
+R	hunter/beastmastery	34	14340	0	gear	0.8150000000000001	sta:19:sta:0.029:0.551,armor:88:armor:0.003:0.264
+R	hunter/beastmastery	34	14673	0	gear	9.247	agi:9:agi:1:9,sta:5:sta:0.029:0.145,armor:34:armor:0.003:0.102
+R	hunter/beastmastery	34	15235	0	mh	9.7138	dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12718	mh	11.658800000000001	int:5:int:0.36:1.8,sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12719	mh	15.8588	spi:5:spi:1.2:6,sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12720	mh	17.5138	int:5:int:0.36:1.8,spi:5:spi:1.2:6,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12721	mh	14.8588	agi:5:agi:1:5,sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12722	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12723	mh	11.5138	int:5:int:0.36:1.8,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12724	mh	16.5138	agi:5:agi:1:5,int:5:int:0.36:1.8,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12725	mh	15.7138	spi:5:spi:1.2:6,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12726	mh	20.7138	agi:5:agi:1:5,spi:5:spi:1.2:6,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12727	mh	14.7138	agi:5:agi:1:5,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12728	mh	17.7138	agi:8:agi:1:8,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12729	mh	12.593800000000002	int:8:int:0.36:2.88,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12730	mh	19.3138	spi:8:spi:1.2:9.6,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12731	mh	9.9458	sta:8:sta:0.029:0.232,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12732	mh	9.7138	dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12733	mh	16.3058	ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12736	mh	9.7138	dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12740	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12741	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12742	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12743	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12744	mh	9.8588	sta:5:sta:0.029:0.145,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12751	mh	15.7718	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:6:sta:0.029:0.174,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12752	mh	12.8878	agi:3:agi:1:3,sta:6:sta:0.029:0.174,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12753	mh	9.8878	sta:6:sta:0.029:0.174,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12754	mh	9.8878	sta:6:sta:0.029:0.174,dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12759	mh	9.7138	dps:28.57:dps:0.34:9.714
+R	hunter/beastmastery	34	15235	12906	mh	8.753	int:6:int:0.36:2.16,sta:4:sta:0.029:0.116,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12908	mh	13.437000000000001	int:6:int:0.36:2.16,spi:4:spi:1.2:4.8,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12910	mh	11.451	spi:4:spi:1.2:4.8,sta:6:sta:0.029:0.174,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12912	mh	8.091000000000001	int:4:int:0.36:1.44,sta:6:sta:0.029:0.174,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12913	mh	13.437000000000001	int:6:int:0.36:2.16,spi:4:spi:1.2:4.8,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12916	mh	11.451	spi:4:spi:1.2:4.8,sta:6:sta:0.029:0.174,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12917	mh	9.357	int:8:int:0.36:2.88,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15235	12920	mh	9.357	int:8:int:0.36:2.88,dps:19.05:dps:0.34:6.477
+R	hunter/beastmastery	34	15477	0	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12718	gear	0.692	int:1:int:0.36:0.36,sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12719	gear	1.5319999999999998	spi:1:spi:1.2:1.2,sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12720	gear	1.863	int:1:int:0.36:0.36,spi:1:spi:1.2:1.2,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12721	gear	1.3319999999999999	agi:1:agi:1:1,sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12722	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12723	gear	0.663	int:1:int:0.36:0.36,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12724	gear	1.6629999999999998	agi:1:agi:1:1,int:1:int:0.36:0.36,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12725	gear	1.503	spi:1:spi:1.2:1.2,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12726	gear	2.503	agi:1:agi:1:1,spi:1:spi:1.2:1.2,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12729	gear	1.023	int:2:int:0.36:0.72,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12730	gear	2.703	spi:2:spi:1.2:2.4,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12731	gear	0.361	sta:2:sta:0.029:0.058,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12733	gear	1.9509999999999998	ap:4:ap:0.002:0.008,ap:4:rap:0.41:1.64,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12740	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12741	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12742	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12743	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12744	gear	0.332	sta:1:sta:0.029:0.029,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
+R	hunter/beastmastery	34	15691	0	ranged	72.369	agi:3:agi:1:3,rdps:16.03:rdps:4.3:68.929,rspeed:0.4:rspeed:1.1:0.44
+R	hunter/beastmastery	34	15945	0	oh	2.4579999999999997	sta:2:sta:0.029:0.058,spi:2:spi:1.2:2.4
+R	hunter/beastmastery	34	16711	0	gear	23.285999999999998	agi:21:agi:1:21,sta:9:sta:0.029:0.261,hit:0.3:hit:5.6:1.68,armor:115:armor:0.003:0.345
+R	hunter/beastmastery	34	18726	0	gear	0.654	sta:15:sta:0.029:0.435,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	34	19557	0	mh	7.329000000000001	sta:3:sta:0.029:0.087,dps:21.3:dps:0.34:7.242
+R	hunter/beastmastery	34	20129	0	gear	6.6450000000000005	agi:6:agi:1:6,sta:6:sta:0.029:0.174,armor:157:armor:0.003:0.471
+R	hunter/beastmastery	34	20437	0	ranged	52.158	agi:2:agi:1:2,sta:3:sta:0.029:0.087,rdps:11.67:rdps:4.3:50.181,rspeed:-0.1:rspeed:1.1:-0.11
 R	hunter/beastmastery	34	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	34	22967	0	gear	1.597	sta:25:sta:0.001:0.025,armor:393:armor:0.004:1.572
-R	hunter/beastmastery	34	250490	0	gear	0.743	sta:7:sta:0.001:0.007,armor:184:armor:0.004:0.736
-R	hunter/beastmastery	34	252506	0	gear	8.324	sta:10:sta:0.001:0.01,spi:9:spi:0.89:8.01,armor:76:armor:0.004:0.304
-R	hunter/beastmastery	34	254109	0	gear	13.729	int:9:int:1.5:13.5,sta:13:sta:0.001:0.013,armor:54:armor:0.004:0.216
-R	hunter/beastmastery	34	270032	0	gear	4.313	sta:7:sta:0.001:0.007,ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1,armor:44:armor:0.004:0.176
-R	hunter/beastmastery	34	271955	0	gear	32.304	agi:27:agi:1:27,sta:12:sta:0.001:0.012,crit:1:crit:4.7:4.7,armor:148:armor:0.004:0.592
-R	hunter/beastmastery	34	272957	0	gear	41.76	int:27:int:1.5:40.5,sta:12:sta:0.001:0.012,armor:312:armor:0.004:1.248
-R	hunter/beastmastery	34	274645	0	gear	0.14500000000000002	sta:9:sta:0.001:0.009,armor:34:armor:0.004:0.136
-R	hunter/beastmastery	34	277234	0	gear	5.5280000000000005	agi:5:agi:1:5,armor:132:armor:0.004:0.528
-R	hunter/beastmastery	34	280081	0	gear	2.587	crit:0.5:crit:4.7:2.35,sta:13:sta:0.001:0.013,armor:56:armor:0.004:0.224
-R	hunter/beastmastery	34	282558	0	gear	22.192	sta:24:sta:0.001:0.024,int:7:int:1.5:10.5,mp5:6:mp5:1.9:11.4,armor:67:armor:0.004:0.268
-R	hunter/beastmastery	34	286597	0	gear	9.790000000000001	spi:11:spi:0.89:9.79
-R	hunter/beastmastery	45	25	0	mh	0.336	dps:1.05:dps:0.32:0.336
-R	hunter/beastmastery	45	1315	0	gear	12.469999999999999	sta:10:sta:0.002:0.02,spi:15:spi:0.83:12.45
+R	hunter/beastmastery	34	22967	0	gear	1.9040000000000001	sta:25:sta:0.029:0.725,armor:393:armor:0.003:1.179
+R	hunter/beastmastery	34	250490	0	gear	0.7550000000000001	sta:7:sta:0.029:0.203,armor:184:armor:0.003:0.552
+R	hunter/beastmastery	34	252506	0	gear	11.318	sta:10:sta:0.029:0.29,spi:9:spi:1.2:10.8,armor:76:armor:0.003:0.228
+R	hunter/beastmastery	34	254109	0	gear	3.779	int:9:int:0.36:3.24,sta:13:sta:0.029:0.377,armor:54:armor:0.003:0.162
+R	hunter/beastmastery	34	270032	0	gear	4.454999999999999	sta:7:sta:0.029:0.203,ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1,armor:44:armor:0.003:0.132
+R	hunter/beastmastery	34	271955	0	gear	32.592	agi:27:agi:1:27,sta:12:sta:0.029:0.348,crit:1:crit:4.8:4.8,armor:148:armor:0.003:0.444
+R	hunter/beastmastery	34	272957	0	gear	11.004	int:27:int:0.36:9.72,sta:12:sta:0.029:0.348,armor:312:armor:0.003:0.936
+R	hunter/beastmastery	34	274645	0	gear	0.363	sta:9:sta:0.029:0.261,armor:34:armor:0.003:0.102
+R	hunter/beastmastery	34	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
+R	hunter/beastmastery	34	280081	0	gear	2.9450000000000003	crit:0.5:crit:4.8:2.4,sta:13:sta:0.029:0.377,armor:56:armor:0.003:0.168
+R	hunter/beastmastery	34	282558	0	gear	20.217	sta:24:sta:0.029:0.696,int:7:int:0.36:2.52,mp5:6:mp5:2.8:16.8,armor:67:armor:0.003:0.201
+R	hunter/beastmastery	34	286597	0	gear	13.2	spi:11:spi:1.2:13.2
+R	hunter/beastmastery	45	25	0	mh	0.14700000000000002	dps:1.05:dps:0.14:0.147
+R	hunter/beastmastery	45	1315	0	gear	19.85	sta:10:sta:0.035:0.35,spi:15:spi:1.3:19.5
 R	hunter/beastmastery	45	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/beastmastery	45	2140	0	mh	1.9008000000000003	dps:5.94:dps:0.32:1.901
-R	hunter/beastmastery	45	2140	12718	mh	3.2028000000000003	int:1:int:1.3:1.3,sta:1:sta:0.002:0.002,dps:5.94:dps:0.32:1.901
-R	hunter/beastmastery	45	2140	12917	mh	2.5	int:1:int:1.3:1.3,dps:3.75:dps:0.32:1.2
-R	hunter/beastmastery	45	2225	0	mh	1.6	dps:5:dps:0.32:1.6
+R	hunter/beastmastery	45	2140	0	mh	0.8316000000000001	dps:5.94:dps:0.14:0.832
+R	hunter/beastmastery	45	2140	12718	mh	1.1466000000000003	int:1:int:0.28:0.28,sta:1:sta:0.035:0.035,dps:5.94:dps:0.14:0.832
+R	hunter/beastmastery	45	2140	12917	mh	0.805	int:1:int:0.28:0.28,dps:3.75:dps:0.14:0.525
+R	hunter/beastmastery	45	2225	0	mh	0.7000000000000001	dps:5:dps:0.14:0.7
 R	hunter/beastmastery	45	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
 R	hunter/beastmastery	45	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/beastmastery	45	4023	0	mh	4.9152	dps:15.36:dps:0.32:4.915
+R	hunter/beastmastery	45	4023	0	mh	2.1504000000000003	dps:15.36:dps:0.14:2.15
 R	hunter/beastmastery	45	5079	0	gear	0.0	
 R	hunter/beastmastery	45	6063	0	gear	0.165	armor:55:armor:0.003:0.165
 R	hunter/beastmastery	45	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12718	gear	3.99	int:3:int:1.3:3.9,sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12719	gear	2.5799999999999996	spi:3:spi:0.83:2.49,sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12720	gear	6.474	int:3:int:1.3:3.9,spi:3:spi:0.83:2.49,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12729	gear	6.584	int:5:int:1.3:6.5,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12730	gear	4.233999999999999	spi:5:spi:0.83:4.15,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12731	gear	0.094	sta:5:sta:0.002:0.01,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12718	gear	1.0290000000000001	int:3:int:0.28:0.84,sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12719	gear	4.089	spi:3:spi:1.3:3.9,sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12720	gear	4.824	int:3:int:0.28:0.84,spi:3:spi:1.3:3.9,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12729	gear	1.4840000000000002	int:5:int:0.28:1.4,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12730	gear	6.584	spi:5:spi:1.3:6.5,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12731	gear	0.259	sta:5:sta:0.035:0.175,armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12740	gear	0.09000000000000001	sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12741	gear	0.09000000000000001	sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12742	gear	0.09000000000000001	sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12743	gear	0.09000000000000001	sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12744	gear	0.09000000000000001	sta:3:sta:0.002:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	45	6540	12745	gear	5.287999999999999	int:4:int:1.3:5.2,sta:2:sta:0.002:0.004,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12740	gear	0.189	sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12741	gear	0.189	sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12742	gear	0.189	sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12743	gear	0.189	sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12744	gear	0.189	sta:3:sta:0.035:0.105,armor:28:armor:0.003:0.084
+R	hunter/beastmastery	45	6540	12745	gear	1.2740000000000002	int:4:int:0.28:1.12,sta:2:sta:0.035:0.07,armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
 R	hunter/beastmastery	45	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12718	gear	2.751	int:2:int:1.3:2.6,sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12719	gear	1.811	spi:2:spi:0.83:1.66,sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12720	gear	4.407	int:2:int:1.3:2.6,spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12721	gear	2.151	agi:2:agi:1:2,sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12722	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12723	gear	2.747	int:2:int:1.3:2.6,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12724	gear	4.747	agi:2:agi:1:2,int:2:int:1.3:2.6,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12725	gear	1.807	spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12726	gear	3.807	agi:2:agi:1:2,spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12718	gear	0.7770000000000001	int:2:int:0.28:0.56,sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12719	gear	2.8169999999999997	spi:2:spi:1.3:2.6,sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12720	gear	3.307	int:2:int:0.28:0.56,spi:2:spi:1.3:2.6,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12721	gear	2.2169999999999996	agi:2:agi:1:2,sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12722	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12723	gear	0.7070000000000001	int:2:int:0.28:0.56,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12724	gear	2.707	agi:2:agi:1:2,int:2:int:0.28:0.56,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12725	gear	2.747	spi:2:spi:1.3:2.6,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12726	gear	4.747	agi:2:agi:1:2,spi:2:spi:1.3:2.6,armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12729	gear	4.047000000000001	int:3:int:1.3:3.9,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12730	gear	2.6369999999999996	spi:3:spi:0.83:2.49,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12731	gear	0.153	sta:3:sta:0.002:0.006,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12729	gear	0.9870000000000001	int:3:int:0.28:0.84,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12730	gear	4.047000000000001	spi:3:spi:1.3:3.9,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12731	gear	0.252	sta:3:sta:0.035:0.105,armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12733	gear	2.5049999999999994	ap:6:ap:0.003:0.018,ap:6:rap:0.39:2.34,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12733	gear	2.4929999999999994	ap:6:ap:0.001:0.006,ap:6:rap:0.39:2.34,armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12740	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12741	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12742	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12743	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	6557	12744	gear	0.151	sta:2:sta:0.002:0.004,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12740	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12741	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12742	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12743	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
+R	hunter/beastmastery	45	6557	12744	gear	0.217	sta:2:sta:0.035:0.07,armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
 R	hunter/beastmastery	45	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	45	7047	0	gear	4.228	spi:5:spi:0.83:4.15,armor:26:armor:0.003:0.078
+R	hunter/beastmastery	45	7047	0	gear	6.578	spi:5:spi:1.3:6.5,armor:26:armor:0.003:0.078
 R	hunter/beastmastery	45	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12718	gear	17.715000000000003	int:13:int:1.3:16.9,sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12719	gear	11.604999999999999	spi:13:spi:0.83:10.79,sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12720	gear	28.479000000000003	int:13:int:1.3:16.9,spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12721	gear	13.815	agi:13:agi:1:13,sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12722	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12723	gear	17.689000000000004	int:13:int:1.3:16.9,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12724	gear	30.689000000000004	agi:13:agi:1:13,int:13:int:1.3:16.9,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12725	gear	11.578999999999999	spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12726	gear	24.579	agi:13:agi:1:13,spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12718	gear	4.884	int:13:int:0.28:3.64,sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12719	gear	18.144000000000005	spi:13:spi:1.3:16.9,sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12720	gear	21.329000000000004	int:13:int:0.28:3.64,spi:13:spi:1.3:16.9,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12721	gear	14.244	agi:13:agi:1:13,sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12722	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12723	gear	4.429	int:13:int:0.28:3.64,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12724	gear	17.429000000000002	agi:13:agi:1:13,int:13:int:0.28:3.64,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12725	gear	17.689000000000004	spi:13:spi:1.3:16.9,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12726	gear	30.689000000000004	agi:13:agi:1:13,spi:13:spi:1.3:16.9,armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12729	gear	26.789	int:20:int:1.3:26,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12730	gear	17.389	spi:20:spi:0.83:16.6,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12731	gear	0.8290000000000001	sta:20:sta:0.002:0.04,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12729	gear	6.389	int:20:int:0.28:5.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12730	gear	26.789	spi:20:spi:1.3:26,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12731	gear	1.489	sta:20:sta:0.035:0.7,armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12733	gear	16.509	ap:40:ap:0.003:0.12,ap:40:rap:0.39:15.6,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12733	gear	16.429000000000002	ap:40:ap:0.001:0.04,ap:40:rap:0.39:15.6,armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12740	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12741	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12742	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12743	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12744	gear	0.8150000000000001	sta:13:sta:0.002:0.026,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12745	gear	20.305	int:15:int:1.3:19.5,sta:8:sta:0.002:0.016,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12746	gear	26.929000000000002	int:15:int:1.3:19.5,spi:8:spi:0.83:6.64,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12747	gear	7.459	spi:8:spi:0.83:6.64,sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12748	gear	11.219	int:8:int:1.3:10.4,sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12749	gear	26.929000000000002	int:15:int:1.3:19.5,spi:8:spi:0.83:6.64,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12750	gear	7.459	spi:8:spi:0.83:6.64,sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12751	gear	13.107	agi:6:agi:1:6,ap:16:ap:0.003:0.048,ap:16:rap:0.39:6.24,sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12752	gear	8.818999999999999	agi:8:agi:1:8,sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	7538	12755	gear	0.8190000000000001	sta:15:sta:0.002:0.03,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12740	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12741	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12742	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12743	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12744	gear	1.2440000000000002	sta:13:sta:0.035:0.455,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12745	gear	5.269	int:15:int:0.28:4.2,sta:8:sta:0.035:0.28,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12746	gear	15.389000000000001	int:15:int:0.28:4.2,spi:8:spi:1.3:10.4,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12747	gear	11.714	spi:8:spi:1.3:10.4,sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12748	gear	3.5540000000000003	int:8:int:0.28:2.24,sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12749	gear	15.389000000000001	int:15:int:0.28:4.2,spi:8:spi:1.3:10.4,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12750	gear	11.714	spi:8:spi:1.3:10.4,sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12751	gear	13.57	agi:6:agi:1:6,ap:16:ap:0.001:0.016,ap:16:rap:0.39:6.24,sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12752	gear	9.314	agi:8:agi:1:8,sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
+R	hunter/beastmastery	45	7538	12755	gear	1.314	sta:15:sta:0.035:0.525,armor:263:armor:0.003:0.789
 R	hunter/beastmastery	45	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	45	8192	0	gear	11.268	agi:11:agi:1:11,sta:5:sta:0.002:0.01,armor:86:armor:0.003:0.258
+R	hunter/beastmastery	45	8192	0	gear	11.433	agi:11:agi:1:11,sta:5:sta:0.035:0.175,armor:86:armor:0.003:0.258
 R	hunter/beastmastery	45	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12718	gear	8.031	int:6:int:1.3:7.8,sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12719	gear	5.210999999999999	spi:6:spi:0.83:4.98,sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12720	gear	12.999	int:6:int:1.3:7.8,spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12721	gear	6.231	agi:6:agi:1:6,sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12722	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12723	gear	8.019	int:6:int:1.3:7.8,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12724	gear	14.019	agi:6:agi:1:6,int:6:int:1.3:7.8,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12725	gear	5.199	spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12726	gear	11.199	agi:6:agi:1:6,spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12718	gear	2.109	int:6:int:0.28:1.68,sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12719	gear	8.229000000000001	spi:6:spi:1.3:7.8,sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12720	gear	9.699	int:6:int:0.28:1.68,spi:6:spi:1.3:7.8,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12721	gear	6.429	agi:6:agi:1:6,sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12722	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12723	gear	1.8990000000000002	int:6:int:0.28:1.68,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12724	gear	7.899	agi:6:agi:1:6,int:6:int:0.28:1.68,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12725	gear	8.019	spi:6:spi:1.3:7.8,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12726	gear	14.019	agi:6:agi:1:6,spi:6:spi:1.3:7.8,armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12729	gear	11.919	int:9:int:1.3:11.7,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12730	gear	7.689	spi:9:spi:0.83:7.47,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12731	gear	0.237	sta:9:sta:0.002:0.018,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12729	gear	2.7390000000000003	int:9:int:0.28:2.52,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12730	gear	11.919	spi:9:spi:1.3:11.7,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12731	gear	0.534	sta:9:sta:0.035:0.315,armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12733	gear	7.293000000000001	ap:18:ap:0.003:0.054,ap:18:rap:0.39:7.02,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12733	gear	7.257000000000001	ap:18:ap:0.001:0.018,ap:18:rap:0.39:7.02,armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12740	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12741	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12742	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12743	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12744	gear	0.231	sta:6:sta:0.002:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12745	gear	9.326999999999998	int:7:int:1.3:9.1,sta:4:sta:0.002:0.008,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12746	gear	12.639	int:7:int:1.3:9.1,spi:4:spi:0.83:3.32,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12747	gear	3.5529999999999995	spi:4:spi:0.83:3.32,sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12748	gear	5.433000000000001	int:4:int:1.3:5.2,sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12749	gear	12.639	int:7:int:1.3:9.1,spi:4:spi:0.83:3.32,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12750	gear	3.5529999999999995	spi:4:spi:0.83:3.32,sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12751	gear	5.984	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.39:2.73,sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12752	gear	4.2330000000000005	agi:4:agi:1:4,sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12753	gear	0.233	sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	9834	12755	gear	0.233	sta:7:sta:0.002:0.014,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12740	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12741	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12742	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12743	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12744	gear	0.42900000000000005	sta:6:sta:0.035:0.21,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12745	gear	2.319	int:7:int:0.28:1.96,sta:4:sta:0.035:0.14,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12746	gear	7.3790000000000004	int:7:int:0.28:1.96,spi:4:spi:1.3:5.2,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12747	gear	5.664000000000001	spi:4:spi:1.3:5.2,sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12748	gear	1.5840000000000003	int:4:int:0.28:1.12,sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12749	gear	7.3790000000000004	int:7:int:0.28:1.96,spi:4:spi:1.3:5.2,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12750	gear	5.664000000000001	spi:4:spi:1.3:5.2,sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12751	gear	6.2010000000000005	agi:3:agi:1:3,ap:7:ap:0.001:0.007,ap:7:rap:0.39:2.73,sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12752	gear	4.464	agi:4:agi:1:4,sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12753	gear	0.464	sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	9834	12755	gear	0.464	sta:7:sta:0.035:0.245,armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
 R	hunter/beastmastery	45	11187	0	gear	0.012	armor:4:armor:0.003:0.012
 R	hunter/beastmastery	45	11994	0	gear	0.0	
-R	hunter/beastmastery	45	11994	12718	gear	3.906	int:3:int:1.3:3.9,sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12719	gear	2.4959999999999996	spi:3:spi:0.83:2.49,sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12720	gear	6.390000000000001	int:3:int:1.3:3.9,spi:3:spi:0.83:2.49
-R	hunter/beastmastery	45	11994	12721	gear	3.006	agi:3:agi:1:3,sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12722	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12723	gear	3.9000000000000004	int:3:int:1.3:3.9
-R	hunter/beastmastery	45	11994	12724	gear	6.9	agi:3:agi:1:3,int:3:int:1.3:3.9
-R	hunter/beastmastery	45	11994	12725	gear	2.4899999999999998	spi:3:spi:0.83:2.49
-R	hunter/beastmastery	45	11994	12726	gear	5.49	agi:3:agi:1:3,spi:3:spi:0.83:2.49
+R	hunter/beastmastery	45	11994	12718	gear	0.9450000000000001	int:3:int:0.28:0.84,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12719	gear	4.005000000000001	spi:3:spi:1.3:3.9,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12720	gear	4.74	int:3:int:0.28:0.84,spi:3:spi:1.3:3.9
+R	hunter/beastmastery	45	11994	12721	gear	3.105	agi:3:agi:1:3,sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12722	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12723	gear	0.8400000000000001	int:3:int:0.28:0.84
+R	hunter/beastmastery	45	11994	12724	gear	3.84	agi:3:agi:1:3,int:3:int:0.28:0.84
+R	hunter/beastmastery	45	11994	12725	gear	3.9000000000000004	spi:3:spi:1.3:3.9
+R	hunter/beastmastery	45	11994	12726	gear	6.9	agi:3:agi:1:3,spi:3:spi:1.3:3.9
 R	hunter/beastmastery	45	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	45	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	45	11994	12729	gear	6.5	int:5:int:1.3:6.5
-R	hunter/beastmastery	45	11994	12730	gear	4.1499999999999995	spi:5:spi:0.83:4.15
-R	hunter/beastmastery	45	11994	12731	gear	0.01	sta:5:sta:0.002:0.01
+R	hunter/beastmastery	45	11994	12729	gear	1.4000000000000001	int:5:int:0.28:1.4
+R	hunter/beastmastery	45	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	hunter/beastmastery	45	11994	12731	gear	0.17500000000000002	sta:5:sta:0.035:0.175
 R	hunter/beastmastery	45	11994	12732	gear	0.0	
-R	hunter/beastmastery	45	11994	12733	gear	3.93	ap:10:ap:0.003:0.03,ap:10:rap:0.39:3.9
+R	hunter/beastmastery	45	11994	12733	gear	3.91	ap:10:ap:0.001:0.01,ap:10:rap:0.39:3.9
 R	hunter/beastmastery	45	11994	12737	gear	0.0	
-R	hunter/beastmastery	45	11994	12738	gear	4.0	mp5:2:mp5:2:4
+R	hunter/beastmastery	45	11994	12738	gear	6.0	mp5:2:mp5:3:6
 R	hunter/beastmastery	45	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	45	11994	12740	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12741	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12742	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12743	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	11994	12744	gear	0.006	sta:3:sta:0.002:0.006
-R	hunter/beastmastery	45	12790	0	mh	17.2224	dps:53.82:dps:0.32:17.222
+R	hunter/beastmastery	45	11994	12740	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12741	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12742	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12743	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	11994	12744	gear	0.10500000000000001	sta:3:sta:0.035:0.105
+R	hunter/beastmastery	45	12790	0	mh	7.534800000000001	dps:53.82:dps:0.14:7.535
 R	hunter/beastmastery	45	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12718	gear	2.646	int:2:int:1.3:2.6,sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12719	gear	1.706	spi:2:spi:0.83:1.66,sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12720	gear	4.302	int:2:int:1.3:2.6,spi:2:spi:0.83:1.66,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12729	gear	3.942	int:3:int:1.3:3.9,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12730	gear	2.5319999999999996	spi:3:spi:0.83:2.49,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12731	gear	0.048	sta:3:sta:0.002:0.006,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12718	gear	0.6720000000000002	int:2:int:0.28:0.56,sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12719	gear	2.7119999999999997	spi:2:spi:1.3:2.6,sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12720	gear	3.202	int:2:int:0.28:0.56,spi:2:spi:1.3:2.6,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12729	gear	0.8820000000000001	int:3:int:0.28:0.84,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12730	gear	3.942	spi:3:spi:1.3:3.9,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12731	gear	0.14700000000000002	sta:3:sta:0.035:0.105,armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12740	gear	0.046	sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12741	gear	0.046	sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12742	gear	0.046	sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12743	gear	0.046	sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12744	gear	0.046	sta:2:sta:0.002:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14122	12745	gear	2.6439999999999997	int:2:int:1.3:2.6,sta:1:sta:0.002:0.002,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12740	gear	0.11200000000000002	sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12741	gear	0.11200000000000002	sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12742	gear	0.11200000000000002	sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12743	gear	0.11200000000000002	sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12744	gear	0.11200000000000002	sta:2:sta:0.035:0.07,armor:14:armor:0.003:0.042
+R	hunter/beastmastery	45	14122	12745	gear	0.6370000000000001	int:2:int:0.28:0.56,sta:1:sta:0.035:0.035,armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
 R	hunter/beastmastery	45	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	45	14340	0	gear	0.302	sta:19:sta:0.002:0.038,armor:88:armor:0.003:0.264
-R	hunter/beastmastery	45	14673	0	gear	9.112	agi:9:agi:1:9,sta:5:sta:0.002:0.01,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	45	15235	0	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12718	mh	15.6524	int:5:int:1.3:6.5,sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12719	mh	13.302399999999999	spi:5:spi:0.83:4.15,sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12720	mh	19.7924	int:5:int:1.3:6.5,spi:5:spi:0.83:4.15,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12721	mh	14.1524	agi:5:agi:1:5,sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12722	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12723	mh	15.6424	int:5:int:1.3:6.5,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12724	mh	20.642400000000002	agi:5:agi:1:5,int:5:int:1.3:6.5,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12725	mh	13.2924	spi:5:spi:0.83:4.15,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12726	mh	18.2924	agi:5:agi:1:5,spi:5:spi:0.83:4.15,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12727	mh	14.1424	agi:5:agi:1:5,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12728	mh	17.142400000000002	agi:8:agi:1:8,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12729	mh	19.5424	int:8:int:1.3:10.4,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12730	mh	15.782399999999999	spi:8:spi:0.83:6.64,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12731	mh	9.1584	sta:8:sta:0.002:0.016,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12732	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12733	mh	15.4304	ap:16:ap:0.003:0.048,ap:16:rap:0.39:6.24,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12736	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12740	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12741	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12742	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12743	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12744	mh	9.1524	sta:5:sta:0.002:0.01,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12751	mh	14.9054	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.39:2.73,sta:6:sta:0.002:0.012,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12752	mh	12.1544	agi:3:agi:1:3,sta:6:sta:0.002:0.012,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12753	mh	9.1544	sta:6:sta:0.002:0.012,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12754	mh	9.1544	sta:6:sta:0.002:0.012,dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12759	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/beastmastery	45	15235	12906	mh	13.904	int:6:int:1.3:7.8,sta:4:sta:0.002:0.008,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12908	mh	17.216	int:6:int:1.3:7.8,spi:4:spi:0.83:3.32,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12910	mh	9.428	spi:4:spi:0.83:3.32,sta:6:sta:0.002:0.012,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12912	mh	11.308	int:4:int:1.3:5.2,sta:6:sta:0.002:0.012,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12913	mh	17.216	int:6:int:1.3:7.8,spi:4:spi:0.83:3.32,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12916	mh	9.428	spi:4:spi:0.83:3.32,sta:6:sta:0.002:0.012,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12917	mh	16.496000000000002	int:8:int:1.3:10.4,dps:19.05:dps:0.32:6.096
-R	hunter/beastmastery	45	15235	12920	mh	16.496000000000002	int:8:int:1.3:10.4,dps:19.05:dps:0.32:6.096
+R	hunter/beastmastery	45	14340	0	gear	0.929	sta:19:sta:0.035:0.665,armor:88:armor:0.003:0.264
+R	hunter/beastmastery	45	14673	0	gear	9.277000000000001	agi:9:agi:1:9,sta:5:sta:0.035:0.175,armor:34:armor:0.003:0.102
+R	hunter/beastmastery	45	15235	0	mh	3.9998000000000005	dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12718	mh	5.574800000000001	int:5:int:0.28:1.4,sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12719	mh	10.674800000000001	spi:5:spi:1.3:6.5,sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12720	mh	11.8998	int:5:int:0.28:1.4,spi:5:spi:1.3:6.5,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12721	mh	9.174800000000001	agi:5:agi:1:5,sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12722	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12723	mh	5.399800000000001	int:5:int:0.28:1.4,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12724	mh	10.3998	agi:5:agi:1:5,int:5:int:0.28:1.4,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12725	mh	10.4998	spi:5:spi:1.3:6.5,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12726	mh	15.4998	agi:5:agi:1:5,spi:5:spi:1.3:6.5,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12727	mh	8.9998	agi:5:agi:1:5,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12728	mh	11.9998	agi:8:agi:1:8,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12729	mh	6.239800000000001	int:8:int:0.28:2.24,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12730	mh	14.3998	spi:8:spi:1.3:10.4,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12731	mh	4.279800000000001	sta:8:sta:0.035:0.28,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12732	mh	3.9998000000000005	dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12733	mh	10.2558	ap:16:ap:0.001:0.016,ap:16:rap:0.39:6.24,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12736	mh	3.9998000000000005	dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12740	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12741	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12742	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12743	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12744	mh	4.1748	sta:5:sta:0.035:0.175,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12751	mh	9.9468	agi:3:agi:1:3,ap:7:ap:0.001:0.007,ap:7:rap:0.39:2.73,sta:6:sta:0.035:0.21,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12752	mh	7.2098	agi:3:agi:1:3,sta:6:sta:0.035:0.21,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12753	mh	4.2098	sta:6:sta:0.035:0.21,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12754	mh	4.2098	sta:6:sta:0.035:0.21,dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12759	mh	3.9998000000000005	dps:28.57:dps:0.14:4
+R	hunter/beastmastery	45	15235	12906	mh	4.487	int:6:int:0.28:1.68,sta:4:sta:0.035:0.14,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12908	mh	9.547	int:6:int:0.28:1.68,spi:4:spi:1.3:5.2,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12910	mh	8.077	spi:4:spi:1.3:5.2,sta:6:sta:0.035:0.21,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12912	mh	3.9970000000000003	int:4:int:0.28:1.12,sta:6:sta:0.035:0.21,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12913	mh	9.547	int:6:int:0.28:1.68,spi:4:spi:1.3:5.2,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12916	mh	8.077	spi:4:spi:1.3:5.2,sta:6:sta:0.035:0.21,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12917	mh	4.907	int:8:int:0.28:2.24,dps:19.05:dps:0.14:2.667
+R	hunter/beastmastery	45	15235	12920	mh	4.907	int:8:int:0.28:2.24,dps:19.05:dps:0.14:2.667
 R	hunter/beastmastery	45	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12718	gear	1.605	int:1:int:1.3:1.3,sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12719	gear	1.135	spi:1:spi:0.83:0.83,sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12720	gear	2.433	int:1:int:1.3:1.3,spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12721	gear	1.305	agi:1:agi:1:1,sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12722	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12723	gear	1.603	int:1:int:1.3:1.3,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12724	gear	2.6029999999999998	agi:1:agi:1:1,int:1:int:1.3:1.3,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12725	gear	1.133	spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12726	gear	2.133	agi:1:agi:1:1,spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12718	gear	0.6180000000000001	int:1:int:0.28:0.28,sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12719	gear	1.638	spi:1:spi:1.3:1.3,sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12720	gear	1.883	int:1:int:0.28:0.28,spi:1:spi:1.3:1.3,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12721	gear	1.3379999999999999	agi:1:agi:1:1,sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12722	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12723	gear	0.583	int:1:int:0.28:0.28,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12724	gear	1.583	agi:1:agi:1:1,int:1:int:0.28:0.28,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12725	gear	1.603	spi:1:spi:1.3:1.3,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12726	gear	2.6029999999999998	agi:1:agi:1:1,spi:1:spi:1.3:1.3,armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12729	gear	2.903	int:2:int:1.3:2.6,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12730	gear	1.9629999999999999	spi:2:spi:0.83:1.66,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12731	gear	0.307	sta:2:sta:0.002:0.004,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12729	gear	0.863	int:2:int:0.28:0.56,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12730	gear	2.903	spi:2:spi:1.3:2.6,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12731	gear	0.373	sta:2:sta:0.035:0.07,armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12733	gear	1.875	ap:4:ap:0.003:0.012,ap:4:rap:0.39:1.56,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12733	gear	1.867	ap:4:ap:0.001:0.004,ap:4:rap:0.39:1.56,armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12740	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12741	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12742	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12743	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15477	12744	gear	0.305	sta:1:sta:0.002:0.002,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12740	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12741	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12742	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12743	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
+R	hunter/beastmastery	45	15477	12744	gear	0.33799999999999997	sta:1:sta:0.035:0.035,armor:101:armor:0.003:0.303
 R	hunter/beastmastery	45	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	45	15691	0	ranged	60.845000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.6:rspeed:2.9:1.74
-R	hunter/beastmastery	45	15945	0	oh	1.664	sta:2:sta:0.002:0.004,spi:2:spi:0.83:1.66
-R	hunter/beastmastery	45	16711	0	gear	23.733	agi:21:agi:1:21,sta:9:sta:0.002:0.018,hit:0.3:hit:7.9:2.37,armor:115:armor:0.003:0.345
-R	hunter/beastmastery	45	18726	0	gear	0.249	sta:15:sta:0.002:0.03,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	45	19557	0	mh	6.822000000000001	sta:3:sta:0.002:0.006,dps:21.3:dps:0.32:6.816
-R	hunter/beastmastery	45	20129	0	gear	6.483	agi:6:agi:1:6,sta:6:sta:0.002:0.012,armor:157:armor:0.003:0.471
-R	hunter/beastmastery	45	20437	0	ranged	43.141	agi:2:agi:1:2,sta:3:sta:0.002:0.006,rdps:11.67:rdps:3.5:40.845,rspeed:0.1:rspeed:2.9:0.29
+R	hunter/beastmastery	45	15691	0	ranged	70.523	agi:3:agi:1:3,rdps:16.03:rdps:4.1:65.723,rspeed:0.6:rspeed:3:1.8
+R	hunter/beastmastery	45	15945	0	oh	2.67	sta:2:sta:0.035:0.07,spi:2:spi:1.3:2.6
+R	hunter/beastmastery	45	16711	0	gear	24.03	agi:21:agi:1:21,sta:9:sta:0.035:0.315,hit:0.3:hit:7.9:2.37,armor:115:armor:0.003:0.345
+R	hunter/beastmastery	45	18726	0	gear	0.744	sta:15:sta:0.035:0.525,armor:73:armor:0.003:0.219
+R	hunter/beastmastery	45	19557	0	mh	3.087	sta:3:sta:0.035:0.105,dps:21.3:dps:0.14:2.982
+R	hunter/beastmastery	45	20129	0	gear	6.681	agi:6:agi:1:6,sta:6:sta:0.035:0.21,armor:157:armor:0.003:0.471
+R	hunter/beastmastery	45	20437	0	ranged	50.25199999999999	agi:2:agi:1:2,sta:3:sta:0.035:0.105,rdps:11.67:rdps:4.1:47.847,rspeed:0.1:rspeed:3:0.3
 R	hunter/beastmastery	45	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	45	22967	0	gear	1.229	sta:25:sta:0.002:0.05,armor:393:armor:0.003:1.179
-R	hunter/beastmastery	45	250490	0	gear	0.5660000000000001	sta:7:sta:0.002:0.014,armor:184:armor:0.003:0.552
-R	hunter/beastmastery	45	252506	0	gear	7.717999999999999	sta:10:sta:0.002:0.02,spi:9:spi:0.83:7.47,armor:76:armor:0.003:0.228
-R	hunter/beastmastery	45	254109	0	gear	11.888000000000002	int:9:int:1.3:11.7,sta:13:sta:0.002:0.026,armor:54:armor:0.003:0.162
-R	hunter/beastmastery	45	270032	0	gear	4.0760000000000005	sta:7:sta:0.002:0.014,ap:10:ap:0.003:0.03,ap:10:rap:0.39:3.9,armor:44:armor:0.003:0.132
-R	hunter/beastmastery	45	271955	0	gear	35.168000000000006	agi:27:agi:1:27,sta:12:sta:0.002:0.024,crit:1:crit:7.7:7.7,armor:148:armor:0.003:0.444
-R	hunter/beastmastery	45	272957	0	gear	36.06	int:27:int:1.3:35.1,sta:12:sta:0.002:0.024,armor:312:armor:0.003:0.936
-R	hunter/beastmastery	45	274645	0	gear	0.12000000000000001	sta:9:sta:0.002:0.018,armor:34:armor:0.003:0.102
+R	hunter/beastmastery	45	22967	0	gear	2.0540000000000003	sta:25:sta:0.035:0.875,armor:393:armor:0.003:1.179
+R	hunter/beastmastery	45	250490	0	gear	0.797	sta:7:sta:0.035:0.245,armor:184:armor:0.003:0.552
+R	hunter/beastmastery	45	252506	0	gear	12.278	sta:10:sta:0.035:0.35,spi:9:spi:1.3:11.7,armor:76:armor:0.003:0.228
+R	hunter/beastmastery	45	254109	0	gear	3.1370000000000005	int:9:int:0.28:2.52,sta:13:sta:0.035:0.455,armor:54:armor:0.003:0.162
+R	hunter/beastmastery	45	270032	0	gear	4.287	sta:7:sta:0.035:0.245,ap:10:ap:0.001:0.01,ap:10:rap:0.39:3.9,armor:44:armor:0.003:0.132
+R	hunter/beastmastery	45	271955	0	gear	35.664	agi:27:agi:1:27,sta:12:sta:0.035:0.42,crit:1:crit:7.8:7.8,armor:148:armor:0.003:0.444
+R	hunter/beastmastery	45	272957	0	gear	8.916	int:27:int:0.28:7.56,sta:12:sta:0.035:0.42,armor:312:armor:0.003:0.936
+R	hunter/beastmastery	45	274645	0	gear	0.41700000000000004	sta:9:sta:0.035:0.315,armor:34:armor:0.003:0.102
 R	hunter/beastmastery	45	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/beastmastery	45	280081	0	gear	4.044	crit:0.5:crit:7.7:3.85,sta:13:sta:0.002:0.026,armor:56:armor:0.003:0.168
-R	hunter/beastmastery	45	282558	0	gear	21.349	sta:24:sta:0.002:0.048,int:7:int:1.3:9.1,mp5:6:mp5:2:12,armor:67:armor:0.003:0.201
-R	hunter/beastmastery	45	286597	0	gear	9.129999999999999	spi:11:spi:0.83:9.13
-R	hunter/beastmastery	55	25	0	mh	0.399	dps:1.05:dps:0.38:0.399
-R	hunter/beastmastery	55	1315	0	gear	12.635	sta:10:sta:0.0035:0.035,spi:15:spi:0.84:12.6
-R	hunter/beastmastery	55	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/beastmastery	55	2140	0	mh	2.2572	dps:5.94:dps:0.38:2.257
-R	hunter/beastmastery	55	2140	12718	mh	3.9607	int:1:int:1.7:1.7,sta:1:sta:0.0035:0.004,dps:5.94:dps:0.38:2.257
-R	hunter/beastmastery	55	2140	12917	mh	3.125	int:1:int:1.7:1.7,dps:3.75:dps:0.38:1.425
-R	hunter/beastmastery	55	2225	0	mh	1.9	dps:5:dps:0.38:1.9
-R	hunter/beastmastery	55	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/beastmastery	55	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/beastmastery	55	4023	0	mh	5.8368	dps:15.36:dps:0.38:5.837
+R	hunter/beastmastery	45	280081	0	gear	4.523000000000001	crit:0.5:crit:7.8:3.9,sta:13:sta:0.035:0.455,armor:56:armor:0.003:0.168
+R	hunter/beastmastery	45	282558	0	gear	21.001	sta:24:sta:0.035:0.84,int:7:int:0.28:1.96,mp5:6:mp5:3:18,armor:67:armor:0.003:0.201
+R	hunter/beastmastery	45	286597	0	gear	14.3	spi:11:spi:1.3:14.3
+R	hunter/beastmastery	55	25	0	mh	0.24150000000000002	dps:1.05:dps:0.23:0.242
+R	hunter/beastmastery	55	1315	0	gear	22.67	sta:10:sta:0.017:0.17,spi:15:spi:1.5:22.5
+R	hunter/beastmastery	55	1808	0	gear	0.111	armor:74:armor:0.0015:0.111
+R	hunter/beastmastery	55	2140	0	mh	1.3662	dps:5.94:dps:0.23:1.366
+R	hunter/beastmastery	55	2140	12718	mh	2.1332	int:1:int:0.75:0.75,sta:1:sta:0.017:0.017,dps:5.94:dps:0.23:1.366
+R	hunter/beastmastery	55	2140	12917	mh	1.6125	int:1:int:0.75:0.75,dps:3.75:dps:0.23:0.863
+R	hunter/beastmastery	55	2225	0	mh	1.1500000000000001	dps:5:dps:0.23:1.15
+R	hunter/beastmastery	55	2614	0	gear	0.043500000000000004	armor:29:armor:0.0015:0.044
+R	hunter/beastmastery	55	3158	0	gear	0.039	armor:26:armor:0.0015:0.039
+R	hunter/beastmastery	55	4023	0	mh	3.5328	dps:15.36:dps:0.23:3.533
 R	hunter/beastmastery	55	5079	0	gear	0.0	
-R	hunter/beastmastery	55	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/beastmastery	55	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12718	gear	5.1945	int:3:int:1.7:5.1,sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12719	gear	2.6145	spi:3:spi:0.84:2.52,sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12720	gear	7.703999999999999	int:3:int:1.7:5.1,spi:3:spi:0.84:2.52,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12729	gear	8.584	int:5:int:1.7:8.5,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12730	gear	4.284	spi:5:spi:0.84:4.2,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12731	gear	0.1015	sta:5:sta:0.0035:0.018,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12740	gear	0.0945	sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12741	gear	0.0945	sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12742	gear	0.0945	sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12743	gear	0.0945	sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12744	gear	0.0945	sta:3:sta:0.0035:0.011,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12745	gear	6.890999999999999	int:4:int:1.7:6.8,sta:2:sta:0.0035:0.007,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	55	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12718	gear	3.554	int:2:int:1.7:3.4,sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12719	gear	1.8339999999999999	spi:2:spi:0.84:1.68,sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12720	gear	5.227	int:2:int:1.7:3.4,spi:2:spi:0.84:1.68,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12721	gear	2.154	agi:2:agi:1:2,sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12722	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12723	gear	3.5469999999999997	int:2:int:1.7:3.4,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12724	gear	5.547000000000001	agi:2:agi:1:2,int:2:int:1.7:3.4,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12725	gear	1.827	spi:2:spi:0.84:1.68,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12726	gear	3.8269999999999995	agi:2:agi:1:2,spi:2:spi:0.84:1.68,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12729	gear	5.247	int:3:int:1.7:5.1,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12730	gear	2.667	spi:3:spi:0.84:2.52,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12731	gear	0.1575	sta:3:sta:0.0035:0.011,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12733	gear	2.445	ap:6:ap:0.003:0.018,ap:6:rap:0.38:2.28,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12740	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12741	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12742	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12743	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12744	gear	0.154	sta:2:sta:0.0035:0.007,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	55	7047	0	gear	4.2780000000000005	spi:5:spi:0.84:4.2,armor:26:armor:0.003:0.078
-R	hunter/beastmastery	55	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12718	gear	22.9345	int:13:int:1.7:22.1,sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12719	gear	11.7545	spi:13:spi:0.84:10.92,sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12720	gear	33.809	int:13:int:1.7:22.1,spi:13:spi:0.84:10.92,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12721	gear	13.8345	agi:13:agi:1:13,sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12722	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12723	gear	22.889	int:13:int:1.7:22.1,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12724	gear	35.888999999999996	agi:13:agi:1:13,int:13:int:1.7:22.1,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12725	gear	11.709	spi:13:spi:0.84:10.92,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12726	gear	24.709000000000003	agi:13:agi:1:13,spi:13:spi:0.84:10.92,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12729	gear	34.789	int:20:int:1.7:34,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12730	gear	17.589000000000002	spi:20:spi:0.84:16.8,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12731	gear	0.859	sta:20:sta:0.0035:0.07,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12733	gear	16.108999999999998	ap:40:ap:0.003:0.12,ap:40:rap:0.38:15.2,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12740	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12741	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12742	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12743	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12744	gear	0.8345	sta:13:sta:0.0035:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12745	gear	26.317	int:15:int:1.7:25.5,sta:8:sta:0.0035:0.028,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12746	gear	33.009	int:15:int:1.7:25.5,spi:8:spi:0.84:6.72,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12747	gear	7.5615	spi:8:spi:0.84:6.72,sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12748	gear	14.4415	int:8:int:1.7:13.6,sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12749	gear	33.009	int:15:int:1.7:25.5,spi:8:spi:0.84:6.72,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12750	gear	7.5615	spi:8:spi:0.84:6.72,sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12751	gear	12.9695	agi:6:agi:1:6,ap:16:ap:0.003:0.048,ap:16:rap:0.38:6.08,sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12752	gear	8.8415	agi:8:agi:1:8,sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12755	gear	0.8415	sta:15:sta:0.0035:0.052,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	55	8192	0	gear	11.275500000000001	agi:11:agi:1:11,sta:5:sta:0.0035:0.018,armor:86:armor:0.003:0.258
-R	hunter/beastmastery	55	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12718	gear	10.44	int:6:int:1.7:10.2,sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12719	gear	5.28	spi:6:spi:0.84:5.04,sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12720	gear	15.458999999999998	int:6:int:1.7:10.2,spi:6:spi:0.84:5.04,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12721	gear	6.24	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12722	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12723	gear	10.418999999999999	int:6:int:1.7:10.2,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12724	gear	16.419	agi:6:agi:1:6,int:6:int:1.7:10.2,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12725	gear	5.259	spi:6:spi:0.84:5.04,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12726	gear	11.258999999999999	agi:6:agi:1:6,spi:6:spi:0.84:5.04,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12729	gear	15.518999999999998	int:9:int:1.7:15.3,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12730	gear	7.779	spi:9:spi:0.84:7.56,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12731	gear	0.2505	sta:9:sta:0.0035:0.032,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12733	gear	7.113	ap:18:ap:0.003:0.054,ap:18:rap:0.38:6.84,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12740	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12741	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12742	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12743	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12744	gear	0.24	sta:6:sta:0.0035:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12745	gear	12.133	int:7:int:1.7:11.9,sta:4:sta:0.0035:0.014,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12746	gear	15.479	int:7:int:1.7:11.9,spi:4:spi:0.84:3.36,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12747	gear	3.6035	spi:4:spi:0.84:3.36,sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12748	gear	7.0435	int:4:int:1.7:6.8,sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12749	gear	15.479	int:7:int:1.7:11.9,spi:4:spi:0.84:3.36,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12750	gear	3.6035	spi:4:spi:0.84:3.36,sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12751	gear	5.9245	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.38:2.66,sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12752	gear	4.2435	agi:4:agi:1:4,sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12753	gear	0.2435	sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12755	gear	0.2435	sta:7:sta:0.0035:0.025,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/beastmastery	55	6063	0	gear	0.0825	armor:55:armor:0.0015:0.083
+R	hunter/beastmastery	55	6540	0	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12718	gear	2.343	int:3:int:0.75:2.25,sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12719	gear	4.593	spi:3:spi:1.5:4.5,sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12720	gear	6.792	int:3:int:0.75:2.25,spi:3:spi:1.5:4.5,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12729	gear	3.792	int:5:int:0.75:3.75,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12730	gear	7.542	spi:5:spi:1.5:7.5,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12731	gear	0.127	sta:5:sta:0.017:0.085,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12734	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12735	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12740	gear	0.093	sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12741	gear	0.093	sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12742	gear	0.093	sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12743	gear	0.093	sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12744	gear	0.093	sta:3:sta:0.017:0.051,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12745	gear	3.0759999999999996	int:4:int:0.75:3,sta:2:sta:0.017:0.034,armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12756	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12757	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12758	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12759	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6540	12761	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/beastmastery	55	6557	0	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12718	gear	1.6075	int:2:int:0.75:1.5,sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12719	gear	3.1075	spi:2:spi:1.5:3,sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12720	gear	4.5735	int:2:int:0.75:1.5,spi:2:spi:1.5:3,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12721	gear	2.1075	agi:2:agi:1:2,sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12722	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12723	gear	1.5735	int:2:int:0.75:1.5,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12724	gear	3.5735	agi:2:agi:1:2,int:2:int:0.75:1.5,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12725	gear	3.0735	spi:2:spi:1.5:3,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12726	gear	5.0735	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12727	gear	2.0735	agi:2:agi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12728	gear	3.0735	agi:3:agi:1:3,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12729	gear	2.3235	int:3:int:0.75:2.25,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12730	gear	4.5735	spi:3:spi:1.5:4.5,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12731	gear	0.1245	sta:3:sta:0.017:0.051,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12732	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12733	gear	2.4255	ap:6:ap:0.002:0.012,ap:6:rap:0.39:2.34,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12734	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12735	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12736	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12740	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12741	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12742	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12743	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12744	gear	0.1075	sta:2:sta:0.017:0.034,armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12756	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	6557	12760	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/beastmastery	55	7047	0	gear	7.539	spi:5:spi:1.5:7.5,armor:26:armor:0.0015:0.039
+R	hunter/beastmastery	55	7538	0	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12718	gear	10.3655	int:13:int:0.75:9.75,sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12719	gear	20.1155	spi:13:spi:1.5:19.5,sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12720	gear	29.6445	int:13:int:0.75:9.75,spi:13:spi:1.5:19.5,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12721	gear	13.6155	agi:13:agi:1:13,sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12722	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12723	gear	10.1445	int:13:int:0.75:9.75,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12724	gear	23.1445	agi:13:agi:1:13,int:13:int:0.75:9.75,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12725	gear	19.8945	spi:13:spi:1.5:19.5,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12726	gear	32.8945	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12727	gear	13.3945	agi:13:agi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12728	gear	20.3945	agi:20:agi:1:20,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12729	gear	15.3945	int:20:int:0.75:15,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12730	gear	30.3945	spi:20:spi:1.5:30,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12731	gear	0.7345	sta:20:sta:0.017:0.34,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12732	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12733	gear	16.0745	ap:40:ap:0.002:0.08,ap:40:rap:0.39:15.6,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12734	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12735	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12740	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12741	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12742	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12743	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12744	gear	0.6155	sta:13:sta:0.017:0.221,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12745	gear	11.7805	int:15:int:0.75:11.25,sta:8:sta:0.017:0.136,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12746	gear	23.6445	int:15:int:0.75:11.25,spi:8:spi:1.5:12,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12747	gear	12.649500000000002	spi:8:spi:1.5:12,sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12748	gear	6.6495	int:8:int:0.75:6,sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12749	gear	23.6445	int:15:int:0.75:11.25,spi:8:spi:1.5:12,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12750	gear	12.649500000000002	spi:8:spi:1.5:12,sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12751	gear	12.921500000000002	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.39:6.24,sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12752	gear	8.649500000000002	agi:8:agi:1:8,sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12755	gear	0.6495	sta:15:sta:0.017:0.255,armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	7538	12760	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/beastmastery	55	8192	0	gear	11.214	agi:11:agi:1:11,sta:5:sta:0.017:0.085,armor:86:armor:0.0015:0.129
+R	hunter/beastmastery	55	9834	0	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12718	gear	4.7115	int:6:int:0.75:4.5,sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12719	gear	9.211500000000001	spi:6:spi:1.5:9,sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12720	gear	13.6095	int:6:int:0.75:4.5,spi:6:spi:1.5:9,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12721	gear	6.2115	agi:6:agi:1:6,sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12722	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12723	gear	4.6095	int:6:int:0.75:4.5,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12724	gear	10.6095	agi:6:agi:1:6,int:6:int:0.75:4.5,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12725	gear	9.1095	spi:6:spi:1.5:9,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12726	gear	15.1095	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12727	gear	6.1095	agi:6:agi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12728	gear	9.1095	agi:9:agi:1:9,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12729	gear	6.8595	int:9:int:0.75:6.75,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12730	gear	13.6095	spi:9:spi:1.5:13.5,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12731	gear	0.2625	sta:9:sta:0.017:0.153,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12732	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12733	gear	7.1655	ap:18:ap:0.002:0.036,ap:18:rap:0.39:7.02,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12734	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12735	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12736	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12740	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12741	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12742	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12743	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12744	gear	0.21150000000000002	sta:6:sta:0.017:0.102,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12745	gear	5.427499999999999	int:7:int:0.75:5.25,sta:4:sta:0.017:0.068,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12746	gear	11.3595	int:7:int:0.75:5.25,spi:4:spi:1.5:6,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12747	gear	6.2284999999999995	spi:4:spi:1.5:6,sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12748	gear	3.2285000000000004	int:4:int:0.75:3,sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12749	gear	11.3595	int:7:int:0.75:5.25,spi:4:spi:1.5:6,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12750	gear	6.2284999999999995	spi:4:spi:1.5:6,sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12751	gear	5.972499999999999	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.39:2.73,sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12752	gear	4.2284999999999995	agi:4:agi:1:4,sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12753	gear	0.2285	sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12755	gear	0.2285	sta:7:sta:0.017:0.119,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12756	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	9834	12760	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	11187	0	gear	0.006	armor:4:armor:0.0015:0.006
 R	hunter/beastmastery	55	11994	0	gear	0.0	
-R	hunter/beastmastery	55	11994	12718	gear	5.1105	int:3:int:1.7:5.1,sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12719	gear	2.5305	spi:3:spi:0.84:2.52,sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12720	gear	7.619999999999999	int:3:int:1.7:5.1,spi:3:spi:0.84:2.52
-R	hunter/beastmastery	55	11994	12721	gear	3.0105	agi:3:agi:1:3,sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12722	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12723	gear	5.1	int:3:int:1.7:5.1
-R	hunter/beastmastery	55	11994	12724	gear	8.1	agi:3:agi:1:3,int:3:int:1.7:5.1
-R	hunter/beastmastery	55	11994	12725	gear	2.52	spi:3:spi:0.84:2.52
-R	hunter/beastmastery	55	11994	12726	gear	5.52	agi:3:agi:1:3,spi:3:spi:0.84:2.52
+R	hunter/beastmastery	55	11994	12718	gear	2.301	int:3:int:0.75:2.25,sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12719	gear	4.551	spi:3:spi:1.5:4.5,sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12720	gear	6.75	int:3:int:0.75:2.25,spi:3:spi:1.5:4.5
+R	hunter/beastmastery	55	11994	12721	gear	3.051	agi:3:agi:1:3,sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12722	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12723	gear	2.25	int:3:int:0.75:2.25
+R	hunter/beastmastery	55	11994	12724	gear	5.25	agi:3:agi:1:3,int:3:int:0.75:2.25
+R	hunter/beastmastery	55	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
+R	hunter/beastmastery	55	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
 R	hunter/beastmastery	55	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	55	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	55	11994	12729	gear	8.5	int:5:int:1.7:8.5
-R	hunter/beastmastery	55	11994	12730	gear	4.2	spi:5:spi:0.84:4.2
-R	hunter/beastmastery	55	11994	12731	gear	0.0175	sta:5:sta:0.0035:0.018
+R	hunter/beastmastery	55	11994	12729	gear	3.75	int:5:int:0.75:3.75
+R	hunter/beastmastery	55	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
+R	hunter/beastmastery	55	11994	12731	gear	0.085	sta:5:sta:0.017:0.085
 R	hunter/beastmastery	55	11994	12732	gear	0.0	
-R	hunter/beastmastery	55	11994	12733	gear	3.8299999999999996	ap:10:ap:0.003:0.03,ap:10:rap:0.38:3.8
+R	hunter/beastmastery	55	11994	12733	gear	3.9200000000000004	ap:10:ap:0.002:0.02,ap:10:rap:0.39:3.9
 R	hunter/beastmastery	55	11994	12737	gear	0.0	
-R	hunter/beastmastery	55	11994	12738	gear	4.2	mp5:2:mp5:2.1:4.2
+R	hunter/beastmastery	55	11994	12738	gear	6.6	mp5:2:mp5:3.3:6.6
 R	hunter/beastmastery	55	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	55	11994	12740	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12741	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12742	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12743	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	11994	12744	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/beastmastery	55	12790	0	mh	20.4516	dps:53.82:dps:0.38:20.452
-R	hunter/beastmastery	55	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12718	gear	3.449	int:2:int:1.7:3.4,sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12719	gear	1.7289999999999999	spi:2:spi:0.84:1.68,sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12720	gear	5.122	int:2:int:1.7:3.4,spi:2:spi:0.84:1.68,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12729	gear	5.1419999999999995	int:3:int:1.7:5.1,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12730	gear	2.562	spi:3:spi:0.84:2.52,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12731	gear	0.052500000000000005	sta:3:sta:0.0035:0.011,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12740	gear	0.049	sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12741	gear	0.049	sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12742	gear	0.049	sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12743	gear	0.049	sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12744	gear	0.049	sta:2:sta:0.0035:0.007,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12745	gear	3.4454999999999996	int:2:int:1.7:3.4,sta:1:sta:0.0035:0.004,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	55	14340	0	gear	0.3305	sta:19:sta:0.0035:0.067,armor:88:armor:0.003:0.264
-R	hunter/beastmastery	55	14673	0	gear	9.1195	agi:9:agi:1:9,sta:5:sta:0.0035:0.018,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	55	15235	0	mh	10.8566	dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12718	mh	19.3741	int:5:int:1.7:8.5,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12719	mh	15.074100000000001	spi:5:spi:0.84:4.2,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12720	mh	23.5566	int:5:int:1.7:8.5,spi:5:spi:0.84:4.2,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12721	mh	15.8741	agi:5:agi:1:5,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12722	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12723	mh	19.3566	int:5:int:1.7:8.5,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12724	mh	24.3566	agi:5:agi:1:5,int:5:int:1.7:8.5,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12725	mh	15.0566	spi:5:spi:0.84:4.2,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12726	mh	20.0566	agi:5:agi:1:5,spi:5:spi:0.84:4.2,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12727	mh	15.8566	agi:5:agi:1:5,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12728	mh	18.8566	agi:8:agi:1:8,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12729	mh	24.4566	int:8:int:1.7:13.6,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12730	mh	17.5766	spi:8:spi:0.84:6.72,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12731	mh	10.8846	sta:8:sta:0.0035:0.028,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12732	mh	10.8566	dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12733	mh	16.9846	ap:16:ap:0.003:0.048,ap:16:rap:0.38:6.08,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12736	mh	10.8566	dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12740	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12741	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12742	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12743	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12744	mh	10.8741	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12751	mh	16.5586	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.38:2.66,sta:6:sta:0.0035:0.021,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12752	mh	13.877600000000001	agi:3:agi:1:3,sta:6:sta:0.0035:0.021,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12753	mh	10.877600000000001	sta:6:sta:0.0035:0.021,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12754	mh	10.877600000000001	sta:6:sta:0.0035:0.021,dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12759	mh	10.8566	dps:28.57:dps:0.38:10.857
-R	hunter/beastmastery	55	15235	12906	mh	17.453	int:6:int:1.7:10.2,sta:4:sta:0.0035:0.014,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12908	mh	20.799	int:6:int:1.7:10.2,spi:4:spi:0.84:3.36,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12910	mh	10.620000000000001	spi:4:spi:0.84:3.36,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12912	mh	14.06	int:4:int:1.7:6.8,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12913	mh	20.799	int:6:int:1.7:10.2,spi:4:spi:0.84:3.36,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12916	mh	10.620000000000001	spi:4:spi:0.84:3.36,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12917	mh	20.839	int:8:int:1.7:13.6,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15235	12920	mh	20.839	int:8:int:1.7:13.6,dps:19.05:dps:0.38:7.239
-R	hunter/beastmastery	55	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12718	gear	2.0065	int:1:int:1.7:1.7,sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12719	gear	1.1464999999999999	spi:1:spi:0.84:0.84,sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12720	gear	2.843	int:1:int:1.7:1.7,spi:1:spi:0.84:0.84,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12721	gear	1.3065	agi:1:agi:1:1,sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12722	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12723	gear	2.003	int:1:int:1.7:1.7,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12724	gear	3.003	agi:1:agi:1:1,int:1:int:1.7:1.7,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12725	gear	1.143	spi:1:spi:0.84:0.84,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12726	gear	2.143	agi:1:agi:1:1,spi:1:spi:0.84:0.84,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12729	gear	3.703	int:2:int:1.7:3.4,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12730	gear	1.9829999999999999	spi:2:spi:0.84:1.68,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12731	gear	0.31	sta:2:sta:0.0035:0.007,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12733	gear	1.835	ap:4:ap:0.003:0.012,ap:4:rap:0.38:1.52,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12740	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12741	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12742	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12743	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12744	gear	0.3065	sta:1:sta:0.0035:0.004,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	55	15691	0	ranged	58.492000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.4:54.502,rspeed:0.45:rspeed:2.2:0.99
-R	hunter/beastmastery	55	15945	0	oh	1.6869999999999998	sta:2:sta:0.0035:0.007,spi:2:spi:0.84:1.68
-R	hunter/beastmastery	55	16711	0	gear	24.3165	agi:21:agi:1:21,sta:9:sta:0.0035:0.032,hit:0.3:hit:9.8:2.94,armor:115:armor:0.003:0.345
-R	hunter/beastmastery	55	18726	0	gear	0.2715	sta:15:sta:0.0035:0.052,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	55	19557	0	mh	8.104500000000002	sta:3:sta:0.0035:0.011,dps:21.3:dps:0.38:8.094
-R	hunter/beastmastery	55	20129	0	gear	6.492	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:157:armor:0.003:0.471
-R	hunter/beastmastery	55	20437	0	ranged	41.5785	agi:2:agi:1:2,sta:3:sta:0.0035:0.011,rdps:11.67:rdps:3.4:39.678,rspeed:-0.05:rspeed:2.2:-0.11
+R	hunter/beastmastery	55	11994	12740	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12741	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12742	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12743	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	11994	12744	gear	0.051000000000000004	sta:3:sta:0.017:0.051
+R	hunter/beastmastery	55	12790	0	mh	12.3786	dps:53.82:dps:0.23:12.379
+R	hunter/beastmastery	55	14122	0	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12718	gear	1.555	int:2:int:0.75:1.5,sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12719	gear	3.0549999999999997	spi:2:spi:1.5:3,sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12720	gear	4.521	int:2:int:0.75:1.5,spi:2:spi:1.5:3,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12729	gear	2.271	int:3:int:0.75:2.25,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12730	gear	4.521	spi:3:spi:1.5:4.5,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12731	gear	0.07200000000000001	sta:3:sta:0.017:0.051,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12734	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12735	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12740	gear	0.05500000000000001	sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12741	gear	0.05500000000000001	sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12742	gear	0.05500000000000001	sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12743	gear	0.05500000000000001	sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12744	gear	0.05500000000000001	sta:2:sta:0.017:0.034,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12745	gear	1.5379999999999998	int:2:int:0.75:1.5,sta:1:sta:0.017:0.017,armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12756	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12757	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12758	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12759	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14122	12761	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/beastmastery	55	14340	0	gear	0.455	sta:19:sta:0.017:0.323,armor:88:armor:0.0015:0.132
+R	hunter/beastmastery	55	14673	0	gear	9.136000000000001	agi:9:agi:1:9,sta:5:sta:0.017:0.085,armor:34:armor:0.0015:0.051
+R	hunter/beastmastery	55	15235	0	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12718	mh	10.4061	int:5:int:0.75:3.75,sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12719	mh	14.1561	spi:5:spi:1.5:7.5,sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12720	mh	17.8211	int:5:int:0.75:3.75,spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12721	mh	11.6561	agi:5:agi:1:5,sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12722	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12723	mh	10.321100000000001	int:5:int:0.75:3.75,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12724	mh	15.321100000000001	agi:5:agi:1:5,int:5:int:0.75:3.75,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12725	mh	14.071100000000001	spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12726	mh	19.0711	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12727	mh	11.571100000000001	agi:5:agi:1:5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12728	mh	14.571100000000001	agi:8:agi:1:8,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12729	mh	12.571100000000001	int:8:int:0.75:6,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12730	mh	18.5711	spi:8:spi:1.5:12,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12731	mh	6.7071000000000005	sta:8:sta:0.017:0.136,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12732	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12733	mh	12.8431	ap:16:ap:0.002:0.032,ap:16:rap:0.39:6.24,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12736	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12740	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12741	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12742	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12743	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12744	mh	6.6561	sta:5:sta:0.017:0.085,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12751	mh	12.417100000000001	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.39:2.73,sta:6:sta:0.017:0.102,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12752	mh	9.6731	agi:3:agi:1:3,sta:6:sta:0.017:0.102,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12753	mh	6.673100000000001	sta:6:sta:0.017:0.102,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12754	mh	6.673100000000001	sta:6:sta:0.017:0.102,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12759	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	55	15235	12906	mh	8.9495	int:6:int:0.75:4.5,sta:4:sta:0.017:0.068,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12908	mh	14.881499999999999	int:6:int:0.75:4.5,spi:4:spi:1.5:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12910	mh	10.4835	spi:4:spi:1.5:6,sta:6:sta:0.017:0.102,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12912	mh	7.483499999999999	int:4:int:0.75:3,sta:6:sta:0.017:0.102,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12913	mh	14.881499999999999	int:6:int:0.75:4.5,spi:4:spi:1.5:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12916	mh	10.4835	spi:4:spi:1.5:6,sta:6:sta:0.017:0.102,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12917	mh	10.381499999999999	int:8:int:0.75:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15235	12920	mh	10.381499999999999	int:8:int:0.75:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	55	15477	0	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12718	gear	0.9185	int:1:int:0.75:0.75,sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12719	gear	1.6684999999999999	spi:1:spi:1.5:1.5,sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12720	gear	2.4015	int:1:int:0.75:0.75,spi:1:spi:1.5:1.5,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12721	gear	1.1684999999999999	agi:1:agi:1:1,sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12722	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12723	gear	0.9015	int:1:int:0.75:0.75,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12724	gear	1.9015	agi:1:agi:1:1,int:1:int:0.75:0.75,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12725	gear	1.6515	spi:1:spi:1.5:1.5,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12726	gear	2.6515	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12727	gear	1.1515	agi:1:agi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12728	gear	2.1515	agi:2:agi:1:2,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12729	gear	1.6515	int:2:int:0.75:1.5,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12730	gear	3.1515	spi:2:spi:1.5:3,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12731	gear	0.1855	sta:2:sta:0.017:0.034,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12732	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12733	gear	1.7195	ap:4:ap:0.002:0.008,ap:4:rap:0.39:1.56,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12734	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12735	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12736	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12740	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12741	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12742	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12743	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12744	gear	0.16849999999999998	sta:1:sta:0.017:0.017,armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15477	12759	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/beastmastery	55	15691	0	ranged	62.31100000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.7:59.311
+R	hunter/beastmastery	55	15945	0	oh	3.034	sta:2:sta:0.017:0.034,spi:2:spi:1.5:3
+R	hunter/beastmastery	55	16711	0	gear	24.325499999999998	agi:21:agi:1:21,sta:9:sta:0.017:0.153,hit:0.3:hit:10:3,armor:115:armor:0.0015:0.173
+R	hunter/beastmastery	55	18726	0	gear	0.3645	sta:15:sta:0.017:0.255,armor:73:armor:0.0015:0.11
+R	hunter/beastmastery	55	19557	0	mh	4.95	sta:3:sta:0.017:0.051,dps:21.3:dps:0.23:4.899
+R	hunter/beastmastery	55	20129	0	gear	6.3375	agi:6:agi:1:6,sta:6:sta:0.017:0.102,armor:157:armor:0.0015:0.236
+R	hunter/beastmastery	55	20437	0	ranged	45.230000000000004	agi:2:agi:1:2,sta:3:sta:0.017:0.051,rdps:11.67:rdps:3.7:43.179
 R	hunter/beastmastery	55	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	55	22967	0	gear	1.2665	sta:25:sta:0.0035:0.088,armor:393:armor:0.003:1.179
-R	hunter/beastmastery	55	250490	0	gear	0.5765	sta:7:sta:0.0035:0.025,armor:184:armor:0.003:0.552
-R	hunter/beastmastery	55	252506	0	gear	7.8229999999999995	sta:10:sta:0.0035:0.035,spi:9:spi:0.84:7.56,armor:76:armor:0.003:0.228
-R	hunter/beastmastery	55	254109	0	gear	15.5075	int:9:int:1.7:15.3,sta:13:sta:0.0035:0.045,armor:54:armor:0.003:0.162
-R	hunter/beastmastery	55	270032	0	gear	3.9865	sta:7:sta:0.0035:0.025,ap:10:ap:0.003:0.03,ap:10:rap:0.38:3.8,armor:44:armor:0.003:0.132
-R	hunter/beastmastery	55	271955	0	gear	37.486000000000004	agi:27:agi:1:27,sta:12:sta:0.0035:0.042,crit:1:crit:10:10,armor:148:armor:0.003:0.444
-R	hunter/beastmastery	55	272957	0	gear	46.878	int:27:int:1.7:45.9,sta:12:sta:0.0035:0.042,armor:312:armor:0.003:0.936
-R	hunter/beastmastery	55	274645	0	gear	0.1335	sta:9:sta:0.0035:0.032,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	55	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/beastmastery	55	280081	0	gear	5.2135	crit:0.5:crit:10:5,sta:13:sta:0.0035:0.045,armor:56:armor:0.003:0.168
-R	hunter/beastmastery	55	282558	0	gear	24.785000000000004	sta:24:sta:0.0035:0.084,int:7:int:1.7:11.9,mp5:6:mp5:2.1:12.6,armor:67:armor:0.003:0.201
-R	hunter/beastmastery	55	286597	0	gear	9.24	spi:11:spi:0.84:9.24
-R	hunter/beastmastery	60	25	0	mh	0.40950000000000003	dps:1.05:dps:0.39:0.41
-R	hunter/beastmastery	60	1315	0	gear	14.129999999999999	sta:10:sta:0.003:0.03,spi:15:spi:0.94:14.1
-R	hunter/beastmastery	60	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/beastmastery	60	2140	0	mh	2.3166	dps:5.94:dps:0.39:2.317
-R	hunter/beastmastery	60	2140	12718	mh	4.1196	int:1:int:1.8:1.8,sta:1:sta:0.003:0.003,dps:5.94:dps:0.39:2.317
-R	hunter/beastmastery	60	2140	12917	mh	3.2625	int:1:int:1.8:1.8,dps:3.75:dps:0.39:1.463
-R	hunter/beastmastery	60	2225	0	mh	1.9500000000000002	dps:5:dps:0.39:1.95
-R	hunter/beastmastery	60	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/beastmastery	60	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/beastmastery	60	4023	0	mh	5.9904	dps:15.36:dps:0.39:5.99
+R	hunter/beastmastery	55	22967	0	gear	1.0145	sta:25:sta:0.017:0.425,armor:393:armor:0.0015:0.59
+R	hunter/beastmastery	55	250490	0	gear	0.395	sta:7:sta:0.017:0.119,armor:184:armor:0.0015:0.276
+R	hunter/beastmastery	55	252506	0	gear	13.784	sta:10:sta:0.017:0.17,spi:9:spi:1.5:13.5,armor:76:armor:0.0015:0.114
+R	hunter/beastmastery	55	254109	0	gear	7.0520000000000005	int:9:int:0.75:6.75,sta:13:sta:0.017:0.221,armor:54:armor:0.0015:0.081
+R	hunter/beastmastery	55	270032	0	gear	4.105	sta:7:sta:0.017:0.119,ap:10:ap:0.002:0.02,ap:10:rap:0.39:3.9,armor:44:armor:0.0015:0.066
+R	hunter/beastmastery	55	271955	0	gear	37.426	agi:27:agi:1:27,sta:12:sta:0.017:0.204,crit:1:crit:10:10,armor:148:armor:0.0015:0.222
+R	hunter/beastmastery	55	272957	0	gear	20.922	int:27:int:0.75:20.25,sta:12:sta:0.017:0.204,armor:312:armor:0.0015:0.468
+R	hunter/beastmastery	55	274645	0	gear	0.20400000000000001	sta:9:sta:0.017:0.153,armor:34:armor:0.0015:0.051
+R	hunter/beastmastery	55	277234	0	gear	5.198	agi:5:agi:1:5,armor:132:armor:0.0015:0.198
+R	hunter/beastmastery	55	280081	0	gear	5.305	crit:0.5:crit:10:5,sta:13:sta:0.017:0.221,armor:56:armor:0.0015:0.084
+R	hunter/beastmastery	55	282558	0	gear	25.5585	sta:24:sta:0.017:0.408,int:7:int:0.75:5.25,mp5:6:mp5:3.3:19.8,armor:67:armor:0.0015:0.101
+R	hunter/beastmastery	55	286597	0	gear	16.5	spi:11:spi:1.5:16.5
+R	hunter/beastmastery	60	25	0	mh	0.24150000000000002	dps:1.05:dps:0.23:0.242
+R	hunter/beastmastery	60	1315	0	gear	22.58	sta:10:sta:0.008:0.08,spi:15:spi:1.5:22.5
+R	hunter/beastmastery	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/beastmastery	60	2140	0	mh	1.3662	dps:5.94:dps:0.23:1.366
+R	hunter/beastmastery	60	2140	12718	mh	2.0442	int:1:int:0.67:0.67,sta:1:sta:0.008:0.008,dps:5.94:dps:0.23:1.366
+R	hunter/beastmastery	60	2140	12917	mh	1.5325000000000002	int:1:int:0.67:0.67,dps:3.75:dps:0.23:0.863
+R	hunter/beastmastery	60	2225	0	mh	1.1500000000000001	dps:5:dps:0.23:1.15
+R	hunter/beastmastery	60	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/beastmastery	60	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/beastmastery	60	4023	0	mh	3.5328	dps:15.36:dps:0.23:3.533
 R	hunter/beastmastery	60	5079	0	gear	0.0	
-R	hunter/beastmastery	60	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/beastmastery	60	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12718	gear	5.493	int:3:int:1.8:5.4,sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12719	gear	2.913	spi:3:spi:0.94:2.82,sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12720	gear	8.304	int:3:int:1.8:5.4,spi:3:spi:0.94:2.82,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12729	gear	9.084	int:5:int:1.8:9,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12730	gear	4.783999999999999	spi:5:spi:0.94:4.7,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12731	gear	0.099	sta:5:sta:0.003:0.015,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12740	gear	0.093	sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12741	gear	0.093	sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12742	gear	0.093	sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12743	gear	0.093	sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12744	gear	0.093	sta:3:sta:0.003:0.009,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12745	gear	7.29	int:4:int:1.8:7.2,sta:2:sta:0.003:0.006,armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/beastmastery	60	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12718	gear	3.7529999999999997	int:2:int:1.8:3.6,sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12719	gear	2.033	spi:2:spi:0.94:1.88,sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12720	gear	5.627000000000001	int:2:int:1.8:3.6,spi:2:spi:0.94:1.88,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12721	gear	2.1529999999999996	agi:2:agi:1:2,sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12722	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12723	gear	3.747	int:2:int:1.8:3.6,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12724	gear	5.747	agi:2:agi:1:2,int:2:int:1.8:3.6,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12725	gear	2.0269999999999997	spi:2:spi:0.94:1.88,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12726	gear	4.027	agi:2:agi:1:2,spi:2:spi:0.94:1.88,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12729	gear	5.547000000000001	int:3:int:1.8:5.4,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12730	gear	2.9669999999999996	spi:3:spi:0.94:2.82,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12731	gear	0.156	sta:3:sta:0.003:0.009,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12733	gear	2.439	ap:6:ap:0.002:0.012,ap:6:rap:0.38:2.28,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12740	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12741	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12742	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12743	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12744	gear	0.153	sta:2:sta:0.003:0.006,armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/beastmastery	60	7047	0	gear	4.778	spi:5:spi:0.94:4.7,armor:26:armor:0.003:0.078
-R	hunter/beastmastery	60	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12718	gear	24.228000000000005	int:13:int:1.8:23.4,sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12719	gear	13.047999999999998	spi:13:spi:0.94:12.22,sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12720	gear	36.409000000000006	int:13:int:1.8:23.4,spi:13:spi:0.94:12.22,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12721	gear	13.828	agi:13:agi:1:13,sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12722	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12723	gear	24.189000000000004	int:13:int:1.8:23.4,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12724	gear	37.18900000000001	agi:13:agi:1:13,int:13:int:1.8:23.4,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12725	gear	13.008999999999999	spi:13:spi:0.94:12.22,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12726	gear	26.009	agi:13:agi:1:13,spi:13:spi:0.94:12.22,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12729	gear	36.789	int:20:int:1.8:36,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12730	gear	19.589	spi:20:spi:0.94:18.8,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12731	gear	0.849	sta:20:sta:0.003:0.06,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12733	gear	16.069	ap:40:ap:0.002:0.08,ap:40:rap:0.38:15.2,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12740	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12741	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12742	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12743	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12744	gear	0.8280000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12745	gear	27.813000000000002	int:15:int:1.8:27,sta:8:sta:0.003:0.024,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12746	gear	35.309	int:15:int:1.8:27,spi:8:spi:0.94:7.52,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12747	gear	8.354	spi:8:spi:0.94:7.52,sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12748	gear	15.234	int:8:int:1.8:14.4,sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12749	gear	35.309	int:15:int:1.8:27,spi:8:spi:0.94:7.52,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12750	gear	8.354	spi:8:spi:0.94:7.52,sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12751	gear	12.946	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.38:6.08,sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12752	gear	8.834	agi:8:agi:1:8,sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12755	gear	0.8340000000000001	sta:15:sta:0.003:0.045,armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/beastmastery	60	8192	0	gear	11.273	agi:11:agi:1:11,sta:5:sta:0.003:0.015,armor:86:armor:0.003:0.258
-R	hunter/beastmastery	60	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12718	gear	11.037	int:6:int:1.8:10.8,sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12719	gear	5.877	spi:6:spi:0.94:5.64,sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12720	gear	16.659000000000002	int:6:int:1.8:10.8,spi:6:spi:0.94:5.64,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12721	gear	6.237	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12722	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12723	gear	11.019	int:6:int:1.8:10.8,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12724	gear	17.019000000000002	agi:6:agi:1:6,int:6:int:1.8:10.8,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12725	gear	5.859	spi:6:spi:0.94:5.64,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12726	gear	11.859	agi:6:agi:1:6,spi:6:spi:0.94:5.64,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12729	gear	16.419	int:9:int:1.8:16.2,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12730	gear	8.678999999999998	spi:9:spi:0.94:8.46,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12731	gear	0.246	sta:9:sta:0.003:0.027,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12733	gear	7.095	ap:18:ap:0.002:0.036,ap:18:rap:0.38:6.84,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12740	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12741	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12742	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12743	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12744	gear	0.237	sta:6:sta:0.003:0.018,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12745	gear	12.831	int:7:int:1.8:12.6,sta:4:sta:0.003:0.012,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12746	gear	16.579	int:7:int:1.8:12.6,spi:4:spi:0.94:3.76,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12747	gear	3.9999999999999996	spi:4:spi:0.94:3.76,sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12748	gear	7.44	int:4:int:1.8:7.2,sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12749	gear	16.579	int:7:int:1.8:12.6,spi:4:spi:0.94:3.76,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12750	gear	3.9999999999999996	spi:4:spi:0.94:3.76,sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12751	gear	5.914	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.38:2.66,sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12752	gear	4.24	agi:4:agi:1:4,sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12753	gear	0.24	sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12755	gear	0.24	sta:7:sta:0.003:0.021,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/beastmastery	60	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/beastmastery	60	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12718	gear	2.0620000000000003	int:3:int:0.67:2.01,sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12719	gear	4.552	spi:3:spi:1.5:4.5,sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12720	gear	6.537999999999999	int:3:int:0.67:2.01,spi:3:spi:1.5:4.5,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12729	gear	3.378	int:5:int:0.67:3.35,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12730	gear	7.528	spi:5:spi:1.5:7.5,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12731	gear	0.068	sta:5:sta:0.008:0.04,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12740	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12741	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12742	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12743	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12744	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12745	gear	2.724	int:4:int:0.67:2.68,sta:2:sta:0.008:0.016,armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/beastmastery	60	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12718	gear	1.405	int:2:int:0.67:1.34,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12719	gear	3.065	spi:2:spi:1.5:3,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12720	gear	4.389	int:2:int:0.67:1.34,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12721	gear	2.065	agi:2:agi:1:2,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12722	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12723	gear	1.389	int:2:int:0.67:1.34,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12724	gear	3.389	agi:2:agi:1:2,int:2:int:0.67:1.34,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12725	gear	3.049	spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12726	gear	5.049	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12729	gear	2.059	int:3:int:0.67:2.01,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12730	gear	4.549	spi:3:spi:1.5:4.5,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12731	gear	0.07300000000000001	sta:3:sta:0.008:0.024,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12733	gear	2.341	ap:6:ap:0.002:0.012,ap:6:rap:0.38:2.28,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12740	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12741	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12742	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12743	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12744	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/beastmastery	60	7047	0	gear	7.526	spi:5:spi:1.5:7.5,armor:26:armor:0.001:0.026
+R	hunter/beastmastery	60	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12718	gear	9.077	int:13:int:0.67:8.71,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12719	gear	19.867	spi:13:spi:1.5:19.5,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12720	gear	28.473000000000003	int:13:int:0.67:8.71,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12721	gear	13.366999999999999	agi:13:agi:1:13,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12722	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12723	gear	8.973	int:13:int:0.67:8.71,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12724	gear	21.973000000000003	agi:13:agi:1:13,int:13:int:0.67:8.71,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12725	gear	19.763	spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12726	gear	32.763	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12729	gear	13.663	int:20:int:0.67:13.4,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12730	gear	30.263	spi:20:spi:1.5:30,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12731	gear	0.42300000000000004	sta:20:sta:0.008:0.16,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12733	gear	15.543	ap:40:ap:0.002:0.08,ap:40:rap:0.38:15.2,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12740	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12741	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12742	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12743	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12744	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12745	gear	10.377	int:15:int:0.67:10.05,sta:8:sta:0.008:0.064,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12746	gear	22.313000000000002	int:15:int:0.67:10.05,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12747	gear	12.383	spi:8:spi:1.5:12,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12748	gear	5.743	int:8:int:0.67:5.36,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12749	gear	22.313000000000002	int:15:int:0.67:10.05,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12750	gear	12.383	spi:8:spi:1.5:12,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12751	gear	12.495	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.38:6.08,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12752	gear	8.383	agi:8:agi:1:8,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12755	gear	0.383	sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/beastmastery	60	8192	0	gear	11.126	agi:11:agi:1:11,sta:5:sta:0.008:0.04,armor:86:armor:0.001:0.086
+R	hunter/beastmastery	60	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12718	gear	4.141000000000001	int:6:int:0.67:4.02,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12719	gear	9.121	spi:6:spi:1.5:9,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12720	gear	13.093	int:6:int:0.67:4.02,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12721	gear	6.121	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12722	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12723	gear	4.093000000000001	int:6:int:0.67:4.02,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12724	gear	10.093	agi:6:agi:1:6,int:6:int:0.67:4.02,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12725	gear	9.073	spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12726	gear	15.073	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12729	gear	6.103000000000001	int:9:int:0.67:6.03,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12730	gear	13.573	spi:9:spi:1.5:13.5,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12731	gear	0.14500000000000002	sta:9:sta:0.008:0.072,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12733	gear	6.949	ap:18:ap:0.002:0.036,ap:18:rap:0.38:6.84,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12740	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12741	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12742	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12743	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12744	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12745	gear	4.795000000000001	int:7:int:0.67:4.69,sta:4:sta:0.008:0.032,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12746	gear	10.763000000000002	int:7:int:0.67:4.69,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12747	gear	6.1290000000000004	spi:4:spi:1.5:6,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12748	gear	2.809	int:4:int:0.67:2.68,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12749	gear	10.763000000000002	int:7:int:0.67:4.69,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12750	gear	6.1290000000000004	spi:4:spi:1.5:6,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12751	gear	5.803	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.38:2.66,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12752	gear	4.1290000000000004	agi:4:agi:1:4,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12753	gear	0.129	sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12755	gear	0.129	sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/beastmastery	60	11994	0	gear	0.0	
-R	hunter/beastmastery	60	11994	12718	gear	5.409000000000001	int:3:int:1.8:5.4,sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12719	gear	2.8289999999999997	spi:3:spi:0.94:2.82,sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12720	gear	8.22	int:3:int:1.8:5.4,spi:3:spi:0.94:2.82
-R	hunter/beastmastery	60	11994	12721	gear	3.009	agi:3:agi:1:3,sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12722	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12723	gear	5.4	int:3:int:1.8:5.4
-R	hunter/beastmastery	60	11994	12724	gear	8.4	agi:3:agi:1:3,int:3:int:1.8:5.4
-R	hunter/beastmastery	60	11994	12725	gear	2.82	spi:3:spi:0.94:2.82
-R	hunter/beastmastery	60	11994	12726	gear	5.82	agi:3:agi:1:3,spi:3:spi:0.94:2.82
+R	hunter/beastmastery	60	11994	12718	gear	2.0340000000000003	int:3:int:0.67:2.01,sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12719	gear	4.524	spi:3:spi:1.5:4.5,sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12720	gear	6.51	int:3:int:0.67:2.01,spi:3:spi:1.5:4.5
+R	hunter/beastmastery	60	11994	12721	gear	3.024	agi:3:agi:1:3,sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12722	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12723	gear	2.0100000000000002	int:3:int:0.67:2.01
+R	hunter/beastmastery	60	11994	12724	gear	5.01	agi:3:agi:1:3,int:3:int:0.67:2.01
+R	hunter/beastmastery	60	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
+R	hunter/beastmastery	60	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
 R	hunter/beastmastery	60	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/beastmastery	60	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/beastmastery	60	11994	12729	gear	9.0	int:5:int:1.8:9
-R	hunter/beastmastery	60	11994	12730	gear	4.699999999999999	spi:5:spi:0.94:4.7
-R	hunter/beastmastery	60	11994	12731	gear	0.015	sta:5:sta:0.003:0.015
+R	hunter/beastmastery	60	11994	12729	gear	3.35	int:5:int:0.67:3.35
+R	hunter/beastmastery	60	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
+R	hunter/beastmastery	60	11994	12731	gear	0.04	sta:5:sta:0.008:0.04
 R	hunter/beastmastery	60	11994	12732	gear	0.0	
 R	hunter/beastmastery	60	11994	12733	gear	3.82	ap:10:ap:0.002:0.02,ap:10:rap:0.38:3.8
 R	hunter/beastmastery	60	11994	12737	gear	0.0	
-R	hunter/beastmastery	60	11994	12738	gear	4.6	mp5:2:mp5:2.3:4.6
+R	hunter/beastmastery	60	11994	12738	gear	6.6	mp5:2:mp5:3.3:6.6
 R	hunter/beastmastery	60	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/beastmastery	60	11994	12740	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12741	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12742	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12743	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	11994	12744	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/beastmastery	60	12790	0	mh	20.989800000000002	dps:53.82:dps:0.39:20.99
-R	hunter/beastmastery	60	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12718	gear	3.6479999999999997	int:2:int:1.8:3.6,sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12719	gear	1.928	spi:2:spi:0.94:1.88,sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12720	gear	5.522	int:2:int:1.8:3.6,spi:2:spi:0.94:1.88,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12729	gear	5.442	int:3:int:1.8:5.4,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12730	gear	2.8619999999999997	spi:3:spi:0.94:2.82,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12731	gear	0.051000000000000004	sta:3:sta:0.003:0.009,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12740	gear	0.048	sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12741	gear	0.048	sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12742	gear	0.048	sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12743	gear	0.048	sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12744	gear	0.048	sta:2:sta:0.003:0.006,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12745	gear	3.645	int:2:int:1.8:3.6,sta:1:sta:0.003:0.003,armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/beastmastery	60	14340	0	gear	0.321	sta:19:sta:0.003:0.057,armor:88:armor:0.003:0.264
-R	hunter/beastmastery	60	14673	0	gear	9.117	agi:9:agi:1:9,sta:5:sta:0.003:0.015,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	60	15235	0	mh	11.1423	dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12718	mh	20.1573	int:5:int:1.8:9,sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12719	mh	15.857299999999999	spi:5:spi:0.94:4.7,sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12720	mh	24.8423	int:5:int:1.8:9,spi:5:spi:0.94:4.7,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12721	mh	16.1573	agi:5:agi:1:5,sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12722	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12723	mh	20.1423	int:5:int:1.8:9,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12724	mh	25.1423	agi:5:agi:1:5,int:5:int:1.8:9,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12725	mh	15.8423	spi:5:spi:0.94:4.7,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12726	mh	20.8423	agi:5:agi:1:5,spi:5:spi:0.94:4.7,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12727	mh	16.1423	agi:5:agi:1:5,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12728	mh	19.1423	agi:8:agi:1:8,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12729	mh	25.5423	int:8:int:1.8:14.4,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12730	mh	18.662300000000002	spi:8:spi:0.94:7.52,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12731	mh	11.1663	sta:8:sta:0.003:0.024,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12732	mh	11.1423	dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12733	mh	17.2543	ap:16:ap:0.002:0.032,ap:16:rap:0.38:6.08,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12736	mh	11.1423	dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12740	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12741	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12742	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12743	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12744	mh	11.157300000000001	sta:5:sta:0.003:0.015,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12751	mh	16.8343	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.38:2.66,sta:6:sta:0.003:0.018,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12752	mh	14.1603	agi:3:agi:1:3,sta:6:sta:0.003:0.018,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12753	mh	11.160300000000001	sta:6:sta:0.003:0.018,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12754	mh	11.160300000000001	sta:6:sta:0.003:0.018,dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12759	mh	11.1423	dps:28.57:dps:0.39:11.142
-R	hunter/beastmastery	60	15235	12906	mh	18.241500000000002	int:6:int:1.8:10.8,sta:4:sta:0.003:0.012,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12908	mh	21.9895	int:6:int:1.8:10.8,spi:4:spi:0.94:3.76,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12910	mh	11.2075	spi:4:spi:0.94:3.76,sta:6:sta:0.003:0.018,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12912	mh	14.6475	int:4:int:1.8:7.2,sta:6:sta:0.003:0.018,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12913	mh	21.9895	int:6:int:1.8:10.8,spi:4:spi:0.94:3.76,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12916	mh	11.2075	spi:4:spi:0.94:3.76,sta:6:sta:0.003:0.018,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12917	mh	21.829500000000003	int:8:int:1.8:14.4,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15235	12920	mh	21.829500000000003	int:8:int:1.8:14.4,dps:19.05:dps:0.39:7.43
-R	hunter/beastmastery	60	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12718	gear	2.106	int:1:int:1.8:1.8,sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12719	gear	1.246	spi:1:spi:0.94:0.94,sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12720	gear	3.043	int:1:int:1.8:1.8,spi:1:spi:0.94:0.94,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12721	gear	1.3059999999999998	agi:1:agi:1:1,sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12722	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12723	gear	2.103	int:1:int:1.8:1.8,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12724	gear	3.1029999999999998	agi:1:agi:1:1,int:1:int:1.8:1.8,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12725	gear	1.2429999999999999	spi:1:spi:0.94:0.94,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12726	gear	2.243	agi:1:agi:1:1,spi:1:spi:0.94:0.94,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12729	gear	3.903	int:2:int:1.8:3.6,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12730	gear	2.183	spi:2:spi:0.94:1.88,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12731	gear	0.309	sta:2:sta:0.003:0.006,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12733	gear	1.831	ap:4:ap:0.002:0.008,ap:4:rap:0.38:1.52,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12740	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12741	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12742	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12743	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12744	gear	0.306	sta:1:sta:0.003:0.003,armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/beastmastery	60	15691	0	ranged	54.759	agi:3:agi:1:3,rdps:16.03:rdps:3.3:52.899,rspeed:0.6:rspeed:-1.9:-1.14
-R	hunter/beastmastery	60	15945	0	oh	1.886	sta:2:sta:0.003:0.006,spi:2:spi:0.94:1.88
-R	hunter/beastmastery	60	16711	0	gear	24.672	agi:21:agi:1:21,sta:9:sta:0.003:0.027,hit:0.3:hit:11:3.3,armor:115:armor:0.003:0.345
-R	hunter/beastmastery	60	18726	0	gear	0.264	sta:15:sta:0.003:0.045,armor:73:armor:0.003:0.219
-R	hunter/beastmastery	60	19557	0	mh	8.316	sta:3:sta:0.003:0.009,dps:21.3:dps:0.39:8.307
-R	hunter/beastmastery	60	20129	0	gear	6.489	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.003:0.471
-R	hunter/beastmastery	60	20437	0	ranged	40.33	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3.3:38.511,rspeed:0.1:rspeed:-1.9:-0.19
+R	hunter/beastmastery	60	11994	12740	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12741	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12742	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12743	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	11994	12744	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/beastmastery	60	12790	0	mh	12.3786	dps:53.82:dps:0.23:12.379
+R	hunter/beastmastery	60	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12718	gear	1.37	int:2:int:0.67:1.34,sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12719	gear	3.03	spi:2:spi:1.5:3,sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12720	gear	4.354	int:2:int:0.67:1.34,spi:2:spi:1.5:3,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12729	gear	2.024	int:3:int:0.67:2.01,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12730	gear	4.514	spi:3:spi:1.5:4.5,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12731	gear	0.038	sta:3:sta:0.008:0.024,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12740	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12741	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12742	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12743	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12744	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12745	gear	1.362	int:2:int:0.67:1.34,sta:1:sta:0.008:0.008,armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/beastmastery	60	14340	0	gear	0.24	sta:19:sta:0.008:0.152,armor:88:armor:0.001:0.088
+R	hunter/beastmastery	60	14673	0	gear	9.074	agi:9:agi:1:9,sta:5:sta:0.008:0.04,armor:34:armor:0.001:0.034
+R	hunter/beastmastery	60	15235	0	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12718	mh	9.9611	int:5:int:0.67:3.35,sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12719	mh	14.1111	spi:5:spi:1.5:7.5,sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12720	mh	17.4211	int:5:int:0.67:3.35,spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12721	mh	11.6111	agi:5:agi:1:5,sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12722	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12723	mh	9.921100000000001	int:5:int:0.67:3.35,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12724	mh	14.9211	agi:5:agi:1:5,int:5:int:0.67:3.35,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12725	mh	14.071100000000001	spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12726	mh	19.0711	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12727	mh	11.571100000000001	agi:5:agi:1:5,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12728	mh	14.571100000000001	agi:8:agi:1:8,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12729	mh	11.9311	int:8:int:0.67:5.36,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12730	mh	18.5711	spi:8:spi:1.5:12,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12731	mh	6.6351	sta:8:sta:0.008:0.064,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12732	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12733	mh	12.6831	ap:16:ap:0.002:0.032,ap:16:rap:0.38:6.08,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12736	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12740	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12741	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12742	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12743	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12744	mh	6.6111	sta:5:sta:0.008:0.04,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12751	mh	12.293099999999999	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.38:2.66,sta:6:sta:0.008:0.048,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12752	mh	9.6191	agi:3:agi:1:3,sta:6:sta:0.008:0.048,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12753	mh	6.6191	sta:6:sta:0.008:0.048,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12754	mh	6.6191	sta:6:sta:0.008:0.048,dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12759	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/beastmastery	60	15235	12906	mh	8.4335	int:6:int:0.67:4.02,sta:4:sta:0.008:0.032,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12908	mh	14.401499999999999	int:6:int:0.67:4.02,spi:4:spi:1.5:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12910	mh	10.4295	spi:4:spi:1.5:6,sta:6:sta:0.008:0.048,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12912	mh	7.109500000000001	int:4:int:0.67:2.68,sta:6:sta:0.008:0.048,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12913	mh	14.401499999999999	int:6:int:0.67:4.02,spi:4:spi:1.5:6,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12916	mh	10.4295	spi:4:spi:1.5:6,sta:6:sta:0.008:0.048,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12917	mh	9.7415	int:8:int:0.67:5.36,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15235	12920	mh	9.7415	int:8:int:0.67:5.36,dps:19.05:dps:0.23:4.381
+R	hunter/beastmastery	60	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12718	gear	0.779	int:1:int:0.67:0.67,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12719	gear	1.609	spi:1:spi:1.5:1.5,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12720	gear	2.271	int:1:int:0.67:0.67,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12721	gear	1.109	agi:1:agi:1:1,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12722	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12723	gear	0.771	int:1:int:0.67:0.67,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12724	gear	1.771	agi:1:agi:1:1,int:1:int:0.67:0.67,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12725	gear	1.601	spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12726	gear	2.601	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12729	gear	1.441	int:2:int:0.67:1.34,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12730	gear	3.101	spi:2:spi:1.5:3,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12731	gear	0.117	sta:2:sta:0.008:0.016,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12733	gear	1.629	ap:4:ap:0.002:0.008,ap:4:rap:0.38:1.52,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12740	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12741	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12742	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12743	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12744	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/beastmastery	60	15691	0	ranged	58.188	agi:3:agi:1:3,rdps:16.03:rdps:3.6:57.708,rspeed:0.6:rspeed:-4.2:-2.52
+R	hunter/beastmastery	60	15945	0	oh	3.016	sta:2:sta:0.008:0.016,spi:2:spi:1.5:3
+R	hunter/beastmastery	60	16711	0	gear	24.487	agi:21:agi:1:21,sta:9:sta:0.008:0.072,hit:0.3:hit:11:3.3,armor:115:armor:0.001:0.115
+R	hunter/beastmastery	60	18726	0	gear	0.193	sta:15:sta:0.008:0.12,armor:73:armor:0.001:0.073
+R	hunter/beastmastery	60	19557	0	mh	4.923	sta:3:sta:0.008:0.024,dps:21.3:dps:0.23:4.899
+R	hunter/beastmastery	60	20129	0	gear	6.205	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:157:armor:0.001:0.157
+R	hunter/beastmastery	60	20437	0	ranged	43.616	agi:2:agi:1:2,sta:3:sta:0.008:0.024,rdps:11.67:rdps:3.6:42.012,rspeed:0.1:rspeed:-4.2:-0.42
 R	hunter/beastmastery	60	22321	0	gear	27.0	effect:1:Flame Lash proc (~1.95 PPM):27:27
-R	hunter/beastmastery	60	22967	0	gear	1.254	sta:25:sta:0.003:0.075,armor:393:armor:0.003:1.179
-R	hunter/beastmastery	60	250490	0	gear	0.5730000000000001	sta:7:sta:0.003:0.021,armor:184:armor:0.003:0.552
-R	hunter/beastmastery	60	252506	0	gear	8.717999999999998	sta:10:sta:0.003:0.03,spi:9:spi:0.94:8.46,armor:76:armor:0.003:0.228
-R	hunter/beastmastery	60	254109	0	gear	16.401	int:9:int:1.8:16.2,sta:13:sta:0.003:0.039,armor:54:armor:0.003:0.162
-R	hunter/beastmastery	60	270032	0	gear	3.973	sta:7:sta:0.003:0.021,ap:10:ap:0.002:0.02,ap:10:rap:0.38:3.8,armor:44:armor:0.003:0.132
-R	hunter/beastmastery	60	271955	0	gear	40.480000000000004	agi:27:agi:1:27,sta:12:sta:0.003:0.036,crit:1:crit:13:13,armor:148:armor:0.003:0.444
-R	hunter/beastmastery	60	272957	0	gear	49.572	int:27:int:1.8:48.6,sta:12:sta:0.003:0.036,armor:312:armor:0.003:0.936
-R	hunter/beastmastery	60	274645	0	gear	0.129	sta:9:sta:0.003:0.027,armor:34:armor:0.003:0.102
-R	hunter/beastmastery	60	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/beastmastery	60	280081	0	gear	6.707	crit:0.5:crit:13:6.5,sta:13:sta:0.003:0.039,armor:56:armor:0.003:0.168
-R	hunter/beastmastery	60	282558	0	gear	26.673	sta:24:sta:0.003:0.072,int:7:int:1.8:12.6,mp5:6:mp5:2.3:13.8,armor:67:armor:0.003:0.201
-R	hunter/beastmastery	60	286597	0	gear	10.34	spi:11:spi:0.94:10.34
-R	hunter/marksmanship	12	25	0	mh	0.02835	dps:1.05:dps:0.027:0.028
-R	hunter/marksmanship	12	1315	0	gear	22.63	sta:10:sta:0.013:0.13,spi:15:spi:1.5:22.5
-R	hunter/marksmanship	12	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/marksmanship	12	2140	0	mh	0.16038000000000002	dps:5.94:dps:0.027:0.16
-R	hunter/marksmanship	12	2140	12718	mh	0.7133800000000001	int:1:int:0.54:0.54,sta:1:sta:0.013:0.013,dps:5.94:dps:0.027:0.16
-R	hunter/marksmanship	12	2140	12917	mh	0.64125	int:1:int:0.54:0.54,dps:3.75:dps:0.027:0.101
-R	hunter/marksmanship	12	2225	0	mh	0.135	dps:5:dps:0.027:0.135
-R	hunter/marksmanship	12	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/marksmanship	12	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/marksmanship	12	4023	0	mh	0.41472	dps:15.36:dps:0.027:0.415
+R	hunter/beastmastery	60	22967	0	gear	0.593	sta:25:sta:0.008:0.2,armor:393:armor:0.001:0.393
+R	hunter/beastmastery	60	250490	0	gear	0.24	sta:7:sta:0.008:0.056,armor:184:armor:0.001:0.184
+R	hunter/beastmastery	60	252506	0	gear	13.656	sta:10:sta:0.008:0.08,spi:9:spi:1.5:13.5,armor:76:armor:0.001:0.076
+R	hunter/beastmastery	60	254109	0	gear	6.188000000000001	int:9:int:0.67:6.03,sta:13:sta:0.008:0.104,armor:54:armor:0.001:0.054
+R	hunter/beastmastery	60	270032	0	gear	3.92	sta:7:sta:0.008:0.056,ap:10:ap:0.002:0.02,ap:10:rap:0.38:3.8,armor:44:armor:0.001:0.044
+R	hunter/beastmastery	60	271955	0	gear	40.24400000000001	agi:27:agi:1:27,sta:12:sta:0.008:0.096,crit:1:crit:13:13,armor:148:armor:0.001:0.148
+R	hunter/beastmastery	60	272957	0	gear	18.498	int:27:int:0.67:18.09,sta:12:sta:0.008:0.096,armor:312:armor:0.001:0.312
+R	hunter/beastmastery	60	274645	0	gear	0.10600000000000001	sta:9:sta:0.008:0.072,armor:34:armor:0.001:0.034
+R	hunter/beastmastery	60	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/beastmastery	60	280081	0	gear	6.66	crit:0.5:crit:13:6.5,sta:13:sta:0.008:0.104,armor:56:armor:0.001:0.056
+R	hunter/beastmastery	60	282558	0	gear	24.749	sta:24:sta:0.008:0.192,int:7:int:0.67:4.69,mp5:6:mp5:3.3:19.8,armor:67:armor:0.001:0.067
+R	hunter/beastmastery	60	286597	0	gear	16.5	spi:11:spi:1.5:16.5
+R	hunter/marksmanship	12	25	0	mh	0.045149999999999996	dps:1.05:dps:0.043:0.045
+R	hunter/marksmanship	12	1315	0	gear	15.13	sta:10:sta:0.013:0.13,spi:15:spi:1:15
+R	hunter/marksmanship	12	1808	0	gear	0.111	armor:74:armor:0.0015:0.111
+R	hunter/marksmanship	12	2140	0	mh	0.25542	dps:5.94:dps:0.043:0.255
+R	hunter/marksmanship	12	2140	12718	mh	1.14842	int:1:int:0.88:0.88,sta:1:sta:0.013:0.013,dps:5.94:dps:0.043:0.255
+R	hunter/marksmanship	12	2140	12917	mh	1.04125	int:1:int:0.88:0.88,dps:3.75:dps:0.043:0.161
+R	hunter/marksmanship	12	2225	0	mh	0.21499999999999997	dps:5:dps:0.043:0.215
+R	hunter/marksmanship	12	2614	0	gear	0.043500000000000004	armor:29:armor:0.0015:0.044
+R	hunter/marksmanship	12	3158	0	gear	0.039	armor:26:armor:0.0015:0.039
+R	hunter/marksmanship	12	4023	0	mh	0.66048	dps:15.36:dps:0.043:0.66
 R	hunter/marksmanship	12	5079	0	gear	0.0	
-R	hunter/marksmanship	12	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/marksmanship	12	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12718	gear	1.743	int:3:int:0.54:1.62,sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12719	gear	4.622999999999999	spi:3:spi:1.5:4.5,sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12720	gear	6.204	int:3:int:0.54:1.62,spi:3:spi:1.5:4.5,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12729	gear	2.7840000000000003	int:5:int:0.54:2.7,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12730	gear	7.584	spi:5:spi:1.5:7.5,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12731	gear	0.14900000000000002	sta:5:sta:0.013:0.065,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12740	gear	0.123	sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12741	gear	0.123	sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12742	gear	0.123	sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12743	gear	0.123	sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12744	gear	0.123	sta:3:sta:0.013:0.039,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12745	gear	2.27	int:4:int:0.54:2.16,sta:2:sta:0.013:0.026,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	12	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12718	gear	1.2530000000000001	int:2:int:0.54:1.08,sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12719	gear	3.1729999999999996	spi:2:spi:1.5:3,sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12720	gear	4.227	int:2:int:0.54:1.08,spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12721	gear	2.1729999999999996	agi:2:agi:1:2,sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12722	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12723	gear	1.227	int:2:int:0.54:1.08,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12724	gear	3.227	agi:2:agi:1:2,int:2:int:0.54:1.08,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12725	gear	3.147	spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12726	gear	5.147	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12729	gear	1.7670000000000001	int:3:int:0.54:1.62,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12730	gear	4.647	spi:3:spi:1.5:4.5,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12731	gear	0.186	sta:3:sta:0.013:0.039,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12733	gear	2.6189999999999998	ap:6:ap:0.002:0.012,ap:6:rap:0.41:2.46,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12740	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12741	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12742	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12743	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12744	gear	0.173	sta:2:sta:0.013:0.026,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	12	7047	0	gear	7.578	spi:5:spi:1.5:7.5,armor:26:armor:0.003:0.078
-R	hunter/marksmanship	12	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12718	gear	7.978	int:13:int:0.54:7.02,sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12719	gear	20.458000000000002	spi:13:spi:1.5:19.5,sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12720	gear	27.309	int:13:int:0.54:7.02,spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12721	gear	13.958	agi:13:agi:1:13,sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12722	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12723	gear	7.809	int:13:int:0.54:7.02,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12724	gear	20.809	agi:13:agi:1:13,int:13:int:0.54:7.02,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12725	gear	20.289	spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12726	gear	33.289	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12729	gear	11.589	int:20:int:0.54:10.8,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12730	gear	30.789	spi:20:spi:1.5:30,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12731	gear	1.049	sta:20:sta:0.013:0.26,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12733	gear	17.269	ap:40:ap:0.002:0.08,ap:40:rap:0.41:16.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12740	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12741	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12742	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12743	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12744	gear	0.958	sta:13:sta:0.013:0.169,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12745	gear	8.993	int:15:int:0.54:8.1,sta:8:sta:0.013:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12746	gear	20.889000000000003	int:15:int:0.54:8.1,spi:8:spi:1.5:12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12747	gear	12.984	spi:8:spi:1.5:12,sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12748	gear	5.304	int:8:int:0.54:4.32,sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12749	gear	20.889000000000003	int:15:int:0.54:8.1,spi:8:spi:1.5:12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12750	gear	12.984	spi:8:spi:1.5:12,sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12751	gear	13.575999999999999	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12752	gear	8.984	agi:8:agi:1:8,sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12755	gear	0.984	sta:15:sta:0.013:0.195,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	12	8192	0	gear	11.323	agi:11:agi:1:11,sta:5:sta:0.013:0.065,armor:86:armor:0.003:0.258
-R	hunter/marksmanship	12	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12718	gear	3.537	int:6:int:0.54:3.24,sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12719	gear	9.296999999999999	spi:6:spi:1.5:9,sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12720	gear	12.459	int:6:int:0.54:3.24,spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12721	gear	6.297000000000001	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12722	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12723	gear	3.459	int:6:int:0.54:3.24,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12724	gear	9.459	agi:6:agi:1:6,int:6:int:0.54:3.24,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12725	gear	9.219	spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12726	gear	15.219	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12729	gear	5.079000000000001	int:9:int:0.54:4.86,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12730	gear	13.719	spi:9:spi:1.5:13.5,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12731	gear	0.33599999999999997	sta:9:sta:0.013:0.117,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12733	gear	7.635	ap:18:ap:0.002:0.036,ap:18:rap:0.41:7.38,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12740	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12741	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12742	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12743	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12744	gear	0.297	sta:6:sta:0.013:0.078,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12745	gear	4.051	int:7:int:0.54:3.78,sta:4:sta:0.013:0.052,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12746	gear	9.999	int:7:int:0.54:3.78,spi:4:spi:1.5:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12747	gear	6.3100000000000005	spi:4:spi:1.5:6,sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12748	gear	2.47	int:4:int:0.54:2.16,sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12749	gear	9.999	int:7:int:0.54:3.78,spi:4:spi:1.5:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12750	gear	6.3100000000000005	spi:4:spi:1.5:6,sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12751	gear	6.194	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12752	gear	4.3100000000000005	agi:4:agi:1:4,sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12753	gear	0.31	sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12755	gear	0.31	sta:7:sta:0.013:0.091,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/marksmanship	12	6063	0	gear	0.0825	armor:55:armor:0.0015:0.083
+R	hunter/marksmanship	12	6540	0	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12718	gear	2.721	int:3:int:0.88:2.64,sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12719	gear	3.081	spi:3:spi:1:3,sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12720	gear	5.682	int:3:int:0.88:2.64,spi:3:spi:1:3,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12729	gear	4.442	int:5:int:0.88:4.4,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12730	gear	5.042	spi:5:spi:1:5,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12731	gear	0.10700000000000001	sta:5:sta:0.013:0.065,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12734	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12735	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12740	gear	0.081	sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12741	gear	0.081	sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12742	gear	0.081	sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12743	gear	0.081	sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12744	gear	0.081	sta:3:sta:0.013:0.039,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12745	gear	3.5879999999999996	int:4:int:0.88:3.52,sta:2:sta:0.013:0.026,armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12756	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12757	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12758	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12759	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6540	12761	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/marksmanship	12	6557	0	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12718	gear	1.8595	int:2:int:0.88:1.76,sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12719	gear	2.0995	spi:2:spi:1:2,sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12720	gear	3.8335	int:2:int:0.88:1.76,spi:2:spi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12721	gear	2.0995	agi:2:agi:1:2,sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12722	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12723	gear	1.8335	int:2:int:0.88:1.76,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12724	gear	3.8335	agi:2:agi:1:2,int:2:int:0.88:1.76,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12725	gear	2.0735	spi:2:spi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12726	gear	4.0735	agi:2:agi:1:2,spi:2:spi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12727	gear	2.0735	agi:2:agi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12728	gear	3.0735	agi:3:agi:1:3,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12729	gear	2.7135000000000002	int:3:int:0.88:2.64,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12730	gear	3.0735	spi:3:spi:1:3,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12731	gear	0.11249999999999999	sta:3:sta:0.013:0.039,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12732	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12733	gear	2.5515	ap:6:ap:0.003:0.018,ap:6:rap:0.41:2.46,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12734	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12735	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12736	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12740	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12741	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12742	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12743	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12744	gear	0.09949999999999999	sta:2:sta:0.013:0.026,armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12756	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	6557	12760	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/marksmanship	12	7047	0	gear	5.039	spi:5:spi:1:5,armor:26:armor:0.0015:0.039
+R	hunter/marksmanship	12	7538	0	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12718	gear	12.0035	int:13:int:0.88:11.44,sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12719	gear	13.563500000000001	spi:13:spi:1:13,sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12720	gear	24.8345	int:13:int:0.88:11.44,spi:13:spi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12721	gear	13.563500000000001	agi:13:agi:1:13,sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12722	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12723	gear	11.8345	int:13:int:0.88:11.44,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12724	gear	24.8345	agi:13:agi:1:13,int:13:int:0.88:11.44,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12725	gear	13.3945	spi:13:spi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12726	gear	26.3945	agi:13:agi:1:13,spi:13:spi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12727	gear	13.3945	agi:13:agi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12728	gear	20.3945	agi:20:agi:1:20,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12729	gear	17.994500000000002	int:20:int:0.88:17.6,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12730	gear	20.3945	spi:20:spi:1:20,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12731	gear	0.6545000000000001	sta:20:sta:0.013:0.26,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12732	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12733	gear	16.9145	ap:40:ap:0.003:0.12,ap:40:rap:0.41:16.4,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12734	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12735	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12740	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12741	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12742	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12743	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12744	gear	0.5635	sta:13:sta:0.013:0.169,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12745	gear	13.6985	int:15:int:0.88:13.2,sta:8:sta:0.013:0.104,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12746	gear	21.5945	int:15:int:0.88:13.2,spi:8:spi:1:8,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12747	gear	8.589500000000001	spi:8:spi:1:8,sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12748	gear	7.6295	int:8:int:0.88:7.04,sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12749	gear	21.5945	int:15:int:0.88:13.2,spi:8:spi:1:8,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12750	gear	8.589500000000001	spi:8:spi:1:8,sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12751	gear	13.197500000000002	agi:6:agi:1:6,ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12752	gear	8.589500000000001	agi:8:agi:1:8,sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12755	gear	0.5895	sta:15:sta:0.013:0.195,armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	7538	12760	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/marksmanship	12	8192	0	gear	11.193999999999999	agi:11:agi:1:11,sta:5:sta:0.013:0.065,armor:86:armor:0.0015:0.129
+R	hunter/marksmanship	12	9834	0	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12718	gear	5.4675	int:6:int:0.88:5.28,sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12719	gear	6.1875	spi:6:spi:1:6,sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12720	gear	11.389500000000002	int:6:int:0.88:5.28,spi:6:spi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12721	gear	6.1875	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12722	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12723	gear	5.3895	int:6:int:0.88:5.28,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12724	gear	11.389500000000002	agi:6:agi:1:6,int:6:int:0.88:5.28,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12725	gear	6.1095	spi:6:spi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12726	gear	12.1095	agi:6:agi:1:6,spi:6:spi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12727	gear	6.1095	agi:6:agi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12728	gear	9.1095	agi:9:agi:1:9,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12729	gear	8.0295	int:9:int:0.88:7.92,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12730	gear	9.1095	spi:9:spi:1:9,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12731	gear	0.22649999999999998	sta:9:sta:0.013:0.117,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12732	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12733	gear	7.5435	ap:18:ap:0.003:0.054,ap:18:rap:0.41:7.38,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12734	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12735	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12736	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12740	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12741	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12742	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12743	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12744	gear	0.1875	sta:6:sta:0.013:0.078,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12745	gear	6.3214999999999995	int:7:int:0.88:6.16,sta:4:sta:0.013:0.052,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12746	gear	10.2695	int:7:int:0.88:6.16,spi:4:spi:1:4,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12747	gear	4.2005	spi:4:spi:1:4,sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12748	gear	3.7205000000000004	int:4:int:0.88:3.52,sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12749	gear	10.2695	int:7:int:0.88:6.16,spi:4:spi:1:4,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12750	gear	4.2005	spi:4:spi:1:4,sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12751	gear	6.0915	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12752	gear	4.2005	agi:4:agi:1:4,sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12753	gear	0.2005	sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12755	gear	0.2005	sta:7:sta:0.013:0.091,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12756	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	9834	12760	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	11187	0	gear	0.006	armor:4:armor:0.0015:0.006
 R	hunter/marksmanship	12	11994	0	gear	0.0	
-R	hunter/marksmanship	12	11994	12718	gear	1.659	int:3:int:0.54:1.62,sta:3:sta:0.013:0.039
-R	hunter/marksmanship	12	11994	12719	gear	4.539	spi:3:spi:1.5:4.5,sta:3:sta:0.013:0.039
-R	hunter/marksmanship	12	11994	12720	gear	6.12	int:3:int:0.54:1.62,spi:3:spi:1.5:4.5
+R	hunter/marksmanship	12	11994	12718	gear	2.6790000000000003	int:3:int:0.88:2.64,sta:3:sta:0.013:0.039
+R	hunter/marksmanship	12	11994	12719	gear	3.039	spi:3:spi:1:3,sta:3:sta:0.013:0.039
+R	hunter/marksmanship	12	11994	12720	gear	5.640000000000001	int:3:int:0.88:2.64,spi:3:spi:1:3
 R	hunter/marksmanship	12	11994	12721	gear	3.039	agi:3:agi:1:3,sta:3:sta:0.013:0.039
 R	hunter/marksmanship	12	11994	12722	gear	0.039	sta:3:sta:0.013:0.039
-R	hunter/marksmanship	12	11994	12723	gear	1.62	int:3:int:0.54:1.62
-R	hunter/marksmanship	12	11994	12724	gear	4.62	agi:3:agi:1:3,int:3:int:0.54:1.62
-R	hunter/marksmanship	12	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
-R	hunter/marksmanship	12	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
+R	hunter/marksmanship	12	11994	12723	gear	2.64	int:3:int:0.88:2.64
+R	hunter/marksmanship	12	11994	12724	gear	5.640000000000001	agi:3:agi:1:3,int:3:int:0.88:2.64
+R	hunter/marksmanship	12	11994	12725	gear	3.0	spi:3:spi:1:3
+R	hunter/marksmanship	12	11994	12726	gear	6.0	agi:3:agi:1:3,spi:3:spi:1:3
 R	hunter/marksmanship	12	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	12	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	12	11994	12729	gear	2.7	int:5:int:0.54:2.7
-R	hunter/marksmanship	12	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
+R	hunter/marksmanship	12	11994	12729	gear	4.4	int:5:int:0.88:4.4
+R	hunter/marksmanship	12	11994	12730	gear	5.0	spi:5:spi:1:5
 R	hunter/marksmanship	12	11994	12731	gear	0.065	sta:5:sta:0.013:0.065
 R	hunter/marksmanship	12	11994	12732	gear	0.0	
-R	hunter/marksmanship	12	11994	12733	gear	4.119999999999999	ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1
+R	hunter/marksmanship	12	11994	12733	gear	4.13	ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1
 R	hunter/marksmanship	12	11994	12737	gear	0.0	
-R	hunter/marksmanship	12	11994	12738	gear	5.0	mp5:2:mp5:2.5:5
+R	hunter/marksmanship	12	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
 R	hunter/marksmanship	12	11994	12739	gear	2.0	agi:2:agi:1:2
 R	hunter/marksmanship	12	11994	12740	gear	0.039	sta:3:sta:0.013:0.039
 R	hunter/marksmanship	12	11994	12741	gear	0.039	sta:3:sta:0.013:0.039
 R	hunter/marksmanship	12	11994	12742	gear	0.039	sta:3:sta:0.013:0.039
 R	hunter/marksmanship	12	11994	12743	gear	0.039	sta:3:sta:0.013:0.039
 R	hunter/marksmanship	12	11994	12744	gear	0.039	sta:3:sta:0.013:0.039
-R	hunter/marksmanship	12	12790	0	mh	1.45314	dps:53.82:dps:0.027:1.453
-R	hunter/marksmanship	12	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12718	gear	1.1480000000000001	int:2:int:0.54:1.08,sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12719	gear	3.0679999999999996	spi:2:spi:1.5:3,sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12720	gear	4.122	int:2:int:0.54:1.08,spi:2:spi:1.5:3,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12729	gear	1.6620000000000001	int:3:int:0.54:1.62,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12730	gear	4.542	spi:3:spi:1.5:4.5,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12731	gear	0.081	sta:3:sta:0.013:0.039,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12740	gear	0.068	sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12741	gear	0.068	sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12742	gear	0.068	sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12743	gear	0.068	sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12744	gear	0.068	sta:2:sta:0.013:0.026,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12745	gear	1.135	int:2:int:0.54:1.08,sta:1:sta:0.013:0.013,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	12	14340	0	gear	0.511	sta:19:sta:0.013:0.247,armor:88:armor:0.003:0.264
-R	hunter/marksmanship	12	14673	0	gear	9.167	agi:9:agi:1:9,sta:5:sta:0.013:0.065,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	12	15235	0	mh	0.77139	dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12718	mh	3.53639	int:5:int:0.54:2.7,sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12719	mh	8.33639	spi:5:spi:1.5:7.5,sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12720	mh	10.97139	int:5:int:0.54:2.7,spi:5:spi:1.5:7.5,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12721	mh	5.836390000000001	agi:5:agi:1:5,sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12722	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12723	mh	3.4713900000000004	int:5:int:0.54:2.7,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12724	mh	8.47139	agi:5:agi:1:5,int:5:int:0.54:2.7,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12725	mh	8.27139	spi:5:spi:1.5:7.5,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12726	mh	13.27139	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12727	mh	5.77139	agi:5:agi:1:5,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12728	mh	8.77139	agi:8:agi:1:8,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12729	mh	5.0913900000000005	int:8:int:0.54:4.32,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12730	mh	12.77139	spi:8:spi:1.5:12,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12731	mh	0.87539	sta:8:sta:0.013:0.104,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12732	mh	0.77139	dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12733	mh	7.36339	ap:16:ap:0.002:0.032,ap:16:rap:0.41:6.56,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12736	mh	0.77139	dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12740	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12741	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12742	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12743	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12744	mh	0.83639	sta:5:sta:0.013:0.065,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12751	mh	6.73339	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.41:2.87,sta:6:sta:0.013:0.078,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12752	mh	3.8493899999999996	agi:3:agi:1:3,sta:6:sta:0.013:0.078,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12753	mh	0.84939	sta:6:sta:0.013:0.078,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12754	mh	0.84939	sta:6:sta:0.013:0.078,dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12759	mh	0.77139	dps:28.57:dps:0.027:0.771
-R	hunter/marksmanship	12	15235	12906	mh	3.80635	int:6:int:0.54:3.24,sta:4:sta:0.013:0.052,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12908	mh	9.75435	int:6:int:0.54:3.24,spi:4:spi:1.5:6,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12910	mh	6.592350000000001	spi:4:spi:1.5:6,sta:6:sta:0.013:0.078,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12912	mh	2.75235	int:4:int:0.54:2.16,sta:6:sta:0.013:0.078,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12913	mh	9.75435	int:6:int:0.54:3.24,spi:4:spi:1.5:6,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12916	mh	6.592350000000001	spi:4:spi:1.5:6,sta:6:sta:0.013:0.078,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12917	mh	4.834350000000001	int:8:int:0.54:4.32,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15235	12920	mh	4.834350000000001	int:8:int:0.54:4.32,dps:19.05:dps:0.027:0.514
-R	hunter/marksmanship	12	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12718	gear	0.8560000000000001	int:1:int:0.54:0.54,sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12719	gear	1.8159999999999998	spi:1:spi:1.5:1.5,sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12720	gear	2.343	int:1:int:0.54:0.54,spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12721	gear	1.3159999999999998	agi:1:agi:1:1,sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12722	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12723	gear	0.843	int:1:int:0.54:0.54,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12724	gear	1.843	agi:1:agi:1:1,int:1:int:0.54:0.54,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12725	gear	1.803	spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12726	gear	2.803	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12729	gear	1.383	int:2:int:0.54:1.08,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12730	gear	3.303	spi:2:spi:1.5:3,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12731	gear	0.329	sta:2:sta:0.013:0.026,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12733	gear	1.9509999999999998	ap:4:ap:0.002:0.008,ap:4:rap:0.41:1.64,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12740	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12741	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12742	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12743	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12744	gear	0.316	sta:1:sta:0.013:0.013,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	12	15691	0	ranged	60.665000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.6:rspeed:2.6:1.56
-R	hunter/marksmanship	12	15945	0	oh	3.026	sta:2:sta:0.013:0.026,spi:2:spi:1.5:3
-R	hunter/marksmanship	12	16711	0	gear	22.152	agi:21:agi:1:21,sta:9:sta:0.013:0.117,hit:0.3:hit:2.3:0.69,armor:115:armor:0.003:0.345
-R	hunter/marksmanship	12	18726	0	gear	0.414	sta:15:sta:0.013:0.195,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	12	19557	0	mh	0.6141000000000001	sta:3:sta:0.013:0.039,dps:21.3:dps:0.027:0.575
-R	hunter/marksmanship	12	20129	0	gear	6.549	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:157:armor:0.003:0.471
-R	hunter/marksmanship	12	20437	0	ranged	43.534	agi:2:agi:1:2,sta:3:sta:0.013:0.039,rdps:11.67:rdps:3.5:40.845,rspeed:0.25:rspeed:2.6:0.65
+R	hunter/marksmanship	12	12790	0	mh	2.31426	dps:53.82:dps:0.043:2.314
+R	hunter/marksmanship	12	14122	0	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12718	gear	1.807	int:2:int:0.88:1.76,sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12719	gear	2.0469999999999997	spi:2:spi:1:2,sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12720	gear	3.7809999999999997	int:2:int:0.88:1.76,spi:2:spi:1:2,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12729	gear	2.661	int:3:int:0.88:2.64,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12730	gear	3.021	spi:3:spi:1:3,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12731	gear	0.06	sta:3:sta:0.013:0.039,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12734	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12735	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12740	gear	0.047	sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12741	gear	0.047	sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12742	gear	0.047	sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12743	gear	0.047	sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12744	gear	0.047	sta:2:sta:0.013:0.026,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12745	gear	1.7939999999999998	int:2:int:0.88:1.76,sta:1:sta:0.013:0.013,armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12756	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12757	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12758	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12759	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14122	12761	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/marksmanship	12	14340	0	gear	0.379	sta:19:sta:0.013:0.247,armor:88:armor:0.0015:0.132
+R	hunter/marksmanship	12	14673	0	gear	9.116	agi:9:agi:1:9,sta:5:sta:0.013:0.065,armor:34:armor:0.0015:0.051
+R	hunter/marksmanship	12	15235	0	mh	1.22851	dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12718	mh	5.693510000000001	int:5:int:0.88:4.4,sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12719	mh	6.29351	spi:5:spi:1:5,sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12720	mh	10.62851	int:5:int:0.88:4.4,spi:5:spi:1:5,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12721	mh	6.29351	agi:5:agi:1:5,sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12722	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12723	mh	5.62851	int:5:int:0.88:4.4,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12724	mh	10.62851	agi:5:agi:1:5,int:5:int:0.88:4.4,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12725	mh	6.22851	spi:5:spi:1:5,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12726	mh	11.22851	agi:5:agi:1:5,spi:5:spi:1:5,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12727	mh	6.22851	agi:5:agi:1:5,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12728	mh	9.22851	agi:8:agi:1:8,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12729	mh	8.26851	int:8:int:0.88:7.04,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12730	mh	9.22851	spi:8:spi:1:8,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12731	mh	1.33251	sta:8:sta:0.013:0.104,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12732	mh	1.22851	dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12733	mh	7.83651	ap:16:ap:0.003:0.048,ap:16:rap:0.41:6.56,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12736	mh	1.22851	dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12740	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12741	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12742	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12743	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12744	mh	1.29351	sta:5:sta:0.013:0.065,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12751	mh	7.19751	agi:3:agi:1:3,ap:7:ap:0.003:0.021,ap:7:rap:0.41:2.87,sta:6:sta:0.013:0.078,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12752	mh	4.306509999999999	agi:3:agi:1:3,sta:6:sta:0.013:0.078,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12753	mh	1.30651	sta:6:sta:0.013:0.078,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12754	mh	1.30651	sta:6:sta:0.013:0.078,dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12759	mh	1.22851	dps:28.57:dps:0.043:1.229
+R	hunter/marksmanship	12	15235	12906	mh	6.1511499999999995	int:6:int:0.88:5.28,sta:4:sta:0.013:0.052,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12908	mh	10.099150000000002	int:6:int:0.88:5.28,spi:4:spi:1:4,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12910	mh	4.89715	spi:4:spi:1:4,sta:6:sta:0.013:0.078,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12912	mh	4.4171499999999995	int:4:int:0.88:3.52,sta:6:sta:0.013:0.078,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12913	mh	10.099150000000002	int:6:int:0.88:5.28,spi:4:spi:1:4,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12916	mh	4.89715	spi:4:spi:1:4,sta:6:sta:0.013:0.078,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12917	mh	7.85915	int:8:int:0.88:7.04,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15235	12920	mh	7.85915	int:8:int:0.88:7.04,dps:19.05:dps:0.043:0.819
+R	hunter/marksmanship	12	15477	0	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12718	gear	1.0445	int:1:int:0.88:0.88,sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12719	gear	1.1644999999999999	spi:1:spi:1:1,sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12720	gear	2.0315	int:1:int:0.88:0.88,spi:1:spi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12721	gear	1.1644999999999999	agi:1:agi:1:1,sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12722	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12723	gear	1.0315	int:1:int:0.88:0.88,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12724	gear	2.0315	agi:1:agi:1:1,int:1:int:0.88:0.88,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12725	gear	1.1515	spi:1:spi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12726	gear	2.1515	agi:1:agi:1:1,spi:1:spi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12727	gear	1.1515	agi:1:agi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12728	gear	2.1515	agi:2:agi:1:2,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12729	gear	1.9115	int:2:int:0.88:1.76,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12730	gear	2.1515	spi:2:spi:1:2,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12731	gear	0.1775	sta:2:sta:0.013:0.026,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12732	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12733	gear	1.8034999999999999	ap:4:ap:0.003:0.012,ap:4:rap:0.41:1.64,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12734	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12735	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12736	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12740	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12741	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12742	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12743	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12744	gear	0.1645	sta:1:sta:0.013:0.013,armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15477	12759	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/marksmanship	12	15691	0	ranged	60.005	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.6:rspeed:1.5:0.9
+R	hunter/marksmanship	12	15945	0	oh	2.026	sta:2:sta:0.013:0.026,spi:2:spi:1:2
+R	hunter/marksmanship	12	16711	0	gear	22.0095	agi:21:agi:1:21,sta:9:sta:0.013:0.117,hit:0.3:hit:2.4:0.72,armor:115:armor:0.0015:0.173
+R	hunter/marksmanship	12	18726	0	gear	0.3045	sta:15:sta:0.013:0.195,armor:73:armor:0.0015:0.11
+R	hunter/marksmanship	12	19557	0	mh	0.9549	sta:3:sta:0.013:0.039,dps:21.3:dps:0.043:0.916
+R	hunter/marksmanship	12	20129	0	gear	6.3135	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:157:armor:0.0015:0.236
+R	hunter/marksmanship	12	20437	0	ranged	43.259	agi:2:agi:1:2,sta:3:sta:0.013:0.039,rdps:11.67:rdps:3.5:40.845,rspeed:0.25:rspeed:1.5:0.375
 R	hunter/marksmanship	12	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	12	22967	0	gear	1.504	sta:25:sta:0.013:0.325,armor:393:armor:0.003:1.179
-R	hunter/marksmanship	12	250490	0	gear	0.643	sta:7:sta:0.013:0.091,armor:184:armor:0.003:0.552
-R	hunter/marksmanship	12	252506	0	gear	13.858	sta:10:sta:0.013:0.13,spi:9:spi:1.5:13.5,armor:76:armor:0.003:0.228
-R	hunter/marksmanship	12	254109	0	gear	5.191	int:9:int:0.54:4.86,sta:13:sta:0.013:0.169,armor:54:armor:0.003:0.162
-R	hunter/marksmanship	12	270032	0	gear	4.342999999999999	sta:7:sta:0.013:0.091,ap:10:ap:0.002:0.02,ap:10:rap:0.41:4.1,armor:44:armor:0.003:0.132
-R	hunter/marksmanship	12	271955	0	gear	29.499999999999996	agi:27:agi:1:27,sta:12:sta:0.013:0.156,crit:1:crit:1.9:1.9,armor:148:armor:0.003:0.444
-R	hunter/marksmanship	12	272957	0	gear	15.672000000000002	int:27:int:0.54:14.58,sta:12:sta:0.013:0.156,armor:312:armor:0.003:0.936
-R	hunter/marksmanship	12	274645	0	gear	0.219	sta:9:sta:0.013:0.117,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	12	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/marksmanship	12	280081	0	gear	1.287	crit:0.5:crit:1.9:0.95,sta:13:sta:0.013:0.169,armor:56:armor:0.003:0.168
-R	hunter/marksmanship	12	282558	0	gear	19.293	sta:24:sta:0.013:0.312,int:7:int:0.54:3.78,mp5:6:mp5:2.5:15,armor:67:armor:0.003:0.201
-R	hunter/marksmanship	12	286597	0	gear	16.5	spi:11:spi:1.5:16.5
-R	hunter/marksmanship	25	25	0	mh	0.17850000000000002	dps:1.05:dps:0.17:0.179
-R	hunter/marksmanship	25	1315	0	gear	8.735	sta:10:sta:0.0035:0.035,spi:15:spi:0.58:8.7
-R	hunter/marksmanship	25	1808	0	gear	0.148	armor:74:armor:0.002:0.148
-R	hunter/marksmanship	25	2140	0	mh	1.0098	dps:5.94:dps:0.17:1.01
-R	hunter/marksmanship	25	2140	12718	mh	2.5133	int:1:int:1.5:1.5,sta:1:sta:0.0035:0.004,dps:5.94:dps:0.17:1.01
-R	hunter/marksmanship	25	2140	12917	mh	2.1375	int:1:int:1.5:1.5,dps:3.75:dps:0.17:0.638
-R	hunter/marksmanship	25	2225	0	mh	0.8500000000000001	dps:5:dps:0.17:0.85
-R	hunter/marksmanship	25	2614	0	gear	0.058	armor:29:armor:0.002:0.058
-R	hunter/marksmanship	25	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
-R	hunter/marksmanship	25	4023	0	mh	2.6112	dps:15.36:dps:0.17:2.611
+R	hunter/marksmanship	12	22967	0	gear	0.9145000000000001	sta:25:sta:0.013:0.325,armor:393:armor:0.0015:0.59
+R	hunter/marksmanship	12	250490	0	gear	0.367	sta:7:sta:0.013:0.091,armor:184:armor:0.0015:0.276
+R	hunter/marksmanship	12	252506	0	gear	9.244000000000002	sta:10:sta:0.013:0.13,spi:9:spi:1:9,armor:76:armor:0.0015:0.114
+R	hunter/marksmanship	12	254109	0	gear	8.17	int:9:int:0.88:7.92,sta:13:sta:0.013:0.169,armor:54:armor:0.0015:0.081
+R	hunter/marksmanship	12	270032	0	gear	4.287	sta:7:sta:0.013:0.091,ap:10:ap:0.003:0.03,ap:10:rap:0.41:4.1,armor:44:armor:0.0015:0.066
+R	hunter/marksmanship	12	271955	0	gear	29.278	agi:27:agi:1:27,sta:12:sta:0.013:0.156,crit:1:crit:1.9:1.9,armor:148:armor:0.0015:0.222
+R	hunter/marksmanship	12	272957	0	gear	24.384	int:27:int:0.88:23.76,sta:12:sta:0.013:0.156,armor:312:armor:0.0015:0.468
+R	hunter/marksmanship	12	274645	0	gear	0.16799999999999998	sta:9:sta:0.013:0.117,armor:34:armor:0.0015:0.051
+R	hunter/marksmanship	12	277234	0	gear	5.198	agi:5:agi:1:5,armor:132:armor:0.0015:0.198
+R	hunter/marksmanship	12	280081	0	gear	1.203	crit:0.5:crit:1.9:0.95,sta:13:sta:0.013:0.169,armor:56:armor:0.0015:0.084
+R	hunter/marksmanship	12	282558	0	gear	16.7725	sta:24:sta:0.013:0.312,int:7:int:0.88:6.16,mp5:6:mp5:1.7:10.2,armor:67:armor:0.0015:0.101
+R	hunter/marksmanship	12	286597	0	gear	11.0	spi:11:spi:1:11
+R	hunter/marksmanship	25	25	0	mh	0.1365	dps:1.05:dps:0.13:0.137
+R	hunter/marksmanship	25	1315	0	gear	19.55	sta:10:sta:0.005:0.05,spi:15:spi:1.3:19.5
+R	hunter/marksmanship	25	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/marksmanship	25	2140	0	mh	0.7722000000000001	dps:5.94:dps:0.13:0.772
+R	hunter/marksmanship	25	2140	12718	mh	1.7572	int:1:int:0.98:0.98,sta:1:sta:0.005:0.005,dps:5.94:dps:0.13:0.772
+R	hunter/marksmanship	25	2140	12917	mh	1.4675	int:1:int:0.98:0.98,dps:3.75:dps:0.13:0.488
+R	hunter/marksmanship	25	2225	0	mh	0.65	dps:5:dps:0.13:0.65
+R	hunter/marksmanship	25	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/marksmanship	25	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/marksmanship	25	4023	0	mh	1.9968	dps:15.36:dps:0.13:1.997
 R	hunter/marksmanship	25	5079	0	gear	0.0	
-R	hunter/marksmanship	25	6063	0	gear	0.11	armor:55:armor:0.002:0.11
-R	hunter/marksmanship	25	6540	0	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12718	gear	4.5665000000000004	int:3:int:1.5:4.5,sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12719	gear	1.8064999999999998	spi:3:spi:0.58:1.74,sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12720	gear	6.296	int:3:int:1.5:4.5,spi:3:spi:0.58:1.74,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12729	gear	7.556	int:5:int:1.5:7.5,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12730	gear	2.956	spi:5:spi:0.58:2.9,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12731	gear	0.07350000000000001	sta:5:sta:0.0035:0.018,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12740	gear	0.0665	sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12741	gear	0.0665	sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12742	gear	0.0665	sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12743	gear	0.0665	sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12744	gear	0.0665	sta:3:sta:0.0035:0.011,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12745	gear	6.063	int:4:int:1.5:6,sta:2:sta:0.0035:0.007,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	25	6557	0	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12718	gear	3.105	int:2:int:1.5:3,sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12719	gear	1.265	spi:2:spi:0.58:1.16,sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12720	gear	4.258	int:2:int:1.5:3,spi:2:spi:0.58:1.16,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12721	gear	2.105	agi:2:agi:1:2,sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12722	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12723	gear	3.098	int:2:int:1.5:3,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12724	gear	5.098	agi:2:agi:1:2,int:2:int:1.5:3,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12725	gear	1.258	spi:2:spi:0.58:1.16,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12726	gear	3.258	agi:2:agi:1:2,spi:2:spi:0.58:1.16,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12729	gear	4.598	int:3:int:1.5:4.5,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12730	gear	1.8379999999999999	spi:3:spi:0.58:1.74,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12731	gear	0.1085	sta:3:sta:0.0035:0.011,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12733	gear	2.5700000000000003	ap:6:ap:0.012:0.072,ap:6:rap:0.4:2.4,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12740	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12741	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12742	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12743	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12744	gear	0.10500000000000001	sta:2:sta:0.0035:0.007,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	25	7047	0	gear	2.952	spi:5:spi:0.58:2.9,armor:26:armor:0.002:0.052
-R	hunter/marksmanship	25	7538	0	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12718	gear	20.0715	int:13:int:1.5:19.5,sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12719	gear	8.1115	spi:13:spi:0.58:7.54,sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12720	gear	27.566	int:13:int:1.5:19.5,spi:13:spi:0.58:7.54,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12721	gear	13.5715	agi:13:agi:1:13,sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12722	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12723	gear	20.026	int:13:int:1.5:19.5,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12724	gear	33.026	agi:13:agi:1:13,int:13:int:1.5:19.5,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12725	gear	8.065999999999999	spi:13:spi:0.58:7.54,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12726	gear	21.066	agi:13:agi:1:13,spi:13:spi:0.58:7.54,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12729	gear	30.526	int:20:int:1.5:30,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12730	gear	12.126	spi:20:spi:0.58:11.6,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12731	gear	0.5960000000000001	sta:20:sta:0.0035:0.07,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12733	gear	17.006	ap:40:ap:0.012:0.48,ap:40:rap:0.4:16,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12740	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12741	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12742	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12743	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12744	gear	0.5715	sta:13:sta:0.0035:0.045,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12745	gear	23.054	int:15:int:1.5:22.5,sta:8:sta:0.0035:0.028,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12746	gear	27.666	int:15:int:1.5:22.5,spi:8:spi:0.58:4.64,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12747	gear	5.2185	spi:8:spi:0.58:4.64,sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12748	gear	12.5785	int:8:int:1.5:12,sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12749	gear	27.666	int:15:int:1.5:22.5,spi:8:spi:0.58:4.64,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12750	gear	5.2185	spi:8:spi:0.58:4.64,sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12751	gear	13.1705	agi:6:agi:1:6,ap:16:ap:0.012:0.192,ap:16:rap:0.4:6.4,sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12752	gear	8.5785	agi:8:agi:1:8,sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12755	gear	0.5785	sta:15:sta:0.0035:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	25	8192	0	gear	11.1895	agi:11:agi:1:11,sta:5:sta:0.0035:0.018,armor:86:armor:0.002:0.172
-R	hunter/marksmanship	25	9834	0	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12718	gear	9.167000000000002	int:6:int:1.5:9,sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12719	gear	3.6469999999999994	spi:6:spi:0.58:3.48,sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12720	gear	12.626000000000001	int:6:int:1.5:9,spi:6:spi:0.58:3.48,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12721	gear	6.167	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12722	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12723	gear	9.146	int:6:int:1.5:9,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12724	gear	15.146	agi:6:agi:1:6,int:6:int:1.5:9,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12725	gear	3.6259999999999994	spi:6:spi:0.58:3.48,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12726	gear	9.626000000000001	agi:6:agi:1:6,spi:6:spi:0.58:3.48,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12729	gear	13.646	int:9:int:1.5:13.5,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12730	gear	5.366	spi:9:spi:0.58:5.22,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12731	gear	0.1775	sta:9:sta:0.0035:0.032,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12733	gear	7.562	ap:18:ap:0.012:0.216,ap:18:rap:0.4:7.2,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12740	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12741	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12742	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12743	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12744	gear	0.16699999999999998	sta:6:sta:0.0035:0.021,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12745	gear	10.66	int:7:int:1.5:10.5,sta:4:sta:0.0035:0.014,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12746	gear	12.966000000000001	int:7:int:1.5:10.5,spi:4:spi:0.58:2.32,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12747	gear	2.4905	spi:4:spi:0.58:2.32,sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12748	gear	6.1705	int:4:int:1.5:6,sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12749	gear	12.966000000000001	int:7:int:1.5:10.5,spi:4:spi:0.58:2.32,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12750	gear	2.4905	spi:4:spi:0.58:2.32,sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12751	gear	6.0545	agi:3:agi:1:3,ap:7:ap:0.012:0.084,ap:7:rap:0.4:2.8,sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12752	gear	4.1705	agi:4:agi:1:4,sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12753	gear	0.17049999999999998	sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12755	gear	0.17049999999999998	sta:7:sta:0.0035:0.025,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	11187	0	gear	0.008	armor:4:armor:0.002:0.008
+R	hunter/marksmanship	25	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/marksmanship	25	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12718	gear	2.983	int:3:int:0.98:2.94,sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12719	gear	3.9430000000000005	spi:3:spi:1.3:3.9,sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12720	gear	6.867999999999999	int:3:int:0.98:2.94,spi:3:spi:1.3:3.9,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12729	gear	4.928	int:5:int:0.98:4.9,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12730	gear	6.528	spi:5:spi:1.3:6.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12731	gear	0.053000000000000005	sta:5:sta:0.005:0.025,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12740	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12741	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12742	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12743	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12744	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12745	gear	3.9579999999999997	int:4:int:0.98:3.92,sta:2:sta:0.005:0.01,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	25	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12718	gear	2.019	int:2:int:0.98:1.96,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12719	gear	2.659	spi:2:spi:1.3:2.6,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12720	gear	4.609000000000001	int:2:int:0.98:1.96,spi:2:spi:1.3:2.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12721	gear	2.0589999999999997	agi:2:agi:1:2,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12722	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12723	gear	2.009	int:2:int:0.98:1.96,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12724	gear	4.009	agi:2:agi:1:2,int:2:int:0.98:1.96,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12725	gear	2.649	spi:2:spi:1.3:2.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12726	gear	4.649	agi:2:agi:1:2,spi:2:spi:1.3:2.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12729	gear	2.989	int:3:int:0.98:2.94,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12730	gear	3.9490000000000003	spi:3:spi:1.3:3.9,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12731	gear	0.064	sta:3:sta:0.005:0.015,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12733	gear	2.4429999999999996	ap:6:ap:0.009:0.054,ap:6:rap:0.39:2.34,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12740	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12741	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12742	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12743	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12744	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	25	7047	0	gear	6.526	spi:5:spi:1.3:6.5,armor:26:armor:0.001:0.026
+R	hunter/marksmanship	25	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12718	gear	13.068	int:13:int:0.98:12.74,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12719	gear	17.228000000000005	spi:13:spi:1.3:16.9,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12720	gear	29.903000000000002	int:13:int:0.98:12.74,spi:13:spi:1.3:16.9,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12721	gear	13.328	agi:13:agi:1:13,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12722	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12723	gear	13.003	int:13:int:0.98:12.74,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12724	gear	26.003000000000004	agi:13:agi:1:13,int:13:int:0.98:12.74,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12725	gear	17.163000000000004	spi:13:spi:1.3:16.9,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12726	gear	30.163000000000004	agi:13:agi:1:13,spi:13:spi:1.3:16.9,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12729	gear	19.863000000000003	int:20:int:0.98:19.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12730	gear	26.263	spi:20:spi:1.3:26,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12731	gear	0.363	sta:20:sta:0.005:0.1,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12733	gear	16.223000000000003	ap:40:ap:0.009:0.36,ap:40:rap:0.39:15.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12740	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12741	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12742	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12743	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12744	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12745	gear	15.002999999999998	int:15:int:0.98:14.7,sta:8:sta:0.005:0.04,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12746	gear	25.363000000000003	int:15:int:0.98:14.7,spi:8:spi:1.3:10.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12747	gear	10.738	spi:8:spi:1.3:10.4,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12748	gear	8.178	int:8:int:0.98:7.84,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12749	gear	25.363000000000003	int:15:int:0.98:14.7,spi:8:spi:1.3:10.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12750	gear	10.738	spi:8:spi:1.3:10.4,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12751	gear	12.722	agi:6:agi:1:6,ap:16:ap:0.009:0.144,ap:16:rap:0.39:6.24,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12752	gear	8.338	agi:8:agi:1:8,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12755	gear	0.338	sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	25	8192	0	gear	11.111	agi:11:agi:1:11,sta:5:sta:0.005:0.025,armor:86:armor:0.001:0.086
+R	hunter/marksmanship	25	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12718	gear	5.9830000000000005	int:6:int:0.98:5.88,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12719	gear	7.903000000000001	spi:6:spi:1.3:7.8,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12720	gear	13.753	int:6:int:0.98:5.88,spi:6:spi:1.3:7.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12721	gear	6.103000000000001	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12722	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12723	gear	5.953	int:6:int:0.98:5.88,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12724	gear	11.953	agi:6:agi:1:6,int:6:int:0.98:5.88,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12725	gear	7.873000000000001	spi:6:spi:1.3:7.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12726	gear	13.873000000000001	agi:6:agi:1:6,spi:6:spi:1.3:7.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12729	gear	8.893	int:9:int:0.98:8.82,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12730	gear	11.773000000000001	spi:9:spi:1.3:11.7,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12731	gear	0.118	sta:9:sta:0.005:0.045,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12733	gear	7.255000000000001	ap:18:ap:0.009:0.162,ap:18:rap:0.39:7.02,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12740	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12741	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12742	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12743	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12744	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12745	gear	6.952999999999999	int:7:int:0.98:6.86,sta:4:sta:0.005:0.02,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12746	gear	12.133	int:7:int:0.98:6.86,spi:4:spi:1.3:5.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12747	gear	5.308000000000001	spi:4:spi:1.3:5.2,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12748	gear	4.0280000000000005	int:4:int:0.98:3.92,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12749	gear	12.133	int:7:int:0.98:6.86,spi:4:spi:1.3:5.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12750	gear	5.308000000000001	spi:4:spi:1.3:5.2,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12751	gear	5.901000000000001	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.39:2.73,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12752	gear	4.1080000000000005	agi:4:agi:1:4,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12753	gear	0.108	sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12755	gear	0.108	sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/marksmanship	25	11994	0	gear	0.0	
-R	hunter/marksmanship	25	11994	12718	gear	4.5105	int:3:int:1.5:4.5,sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12719	gear	1.7504999999999997	spi:3:spi:0.58:1.74,sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12720	gear	6.24	int:3:int:1.5:4.5,spi:3:spi:0.58:1.74
-R	hunter/marksmanship	25	11994	12721	gear	3.0105	agi:3:agi:1:3,sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12722	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12723	gear	4.5	int:3:int:1.5:4.5
-R	hunter/marksmanship	25	11994	12724	gear	7.5	agi:3:agi:1:3,int:3:int:1.5:4.5
-R	hunter/marksmanship	25	11994	12725	gear	1.7399999999999998	spi:3:spi:0.58:1.74
-R	hunter/marksmanship	25	11994	12726	gear	4.74	agi:3:agi:1:3,spi:3:spi:0.58:1.74
+R	hunter/marksmanship	25	11994	12718	gear	2.955	int:3:int:0.98:2.94,sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12719	gear	3.9150000000000005	spi:3:spi:1.3:3.9,sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12720	gear	6.84	int:3:int:0.98:2.94,spi:3:spi:1.3:3.9
+R	hunter/marksmanship	25	11994	12721	gear	3.015	agi:3:agi:1:3,sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12722	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12723	gear	2.94	int:3:int:0.98:2.94
+R	hunter/marksmanship	25	11994	12724	gear	5.9399999999999995	agi:3:agi:1:3,int:3:int:0.98:2.94
+R	hunter/marksmanship	25	11994	12725	gear	3.9000000000000004	spi:3:spi:1.3:3.9
+R	hunter/marksmanship	25	11994	12726	gear	6.9	agi:3:agi:1:3,spi:3:spi:1.3:3.9
 R	hunter/marksmanship	25	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	25	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	25	11994	12729	gear	7.5	int:5:int:1.5:7.5
-R	hunter/marksmanship	25	11994	12730	gear	2.9	spi:5:spi:0.58:2.9
-R	hunter/marksmanship	25	11994	12731	gear	0.0175	sta:5:sta:0.0035:0.018
+R	hunter/marksmanship	25	11994	12729	gear	4.9	int:5:int:0.98:4.9
+R	hunter/marksmanship	25	11994	12730	gear	6.5	spi:5:spi:1.3:6.5
+R	hunter/marksmanship	25	11994	12731	gear	0.025	sta:5:sta:0.005:0.025
 R	hunter/marksmanship	25	11994	12732	gear	0.0	
-R	hunter/marksmanship	25	11994	12733	gear	4.12	ap:10:ap:0.012:0.12,ap:10:rap:0.4:4
+R	hunter/marksmanship	25	11994	12733	gear	3.99	ap:10:ap:0.009:0.09,ap:10:rap:0.39:3.9
 R	hunter/marksmanship	25	11994	12737	gear	0.0	
-R	hunter/marksmanship	25	11994	12738	gear	2.8	mp5:2:mp5:1.4:2.8
+R	hunter/marksmanship	25	11994	12738	gear	6.2	mp5:2:mp5:3.1:6.2
 R	hunter/marksmanship	25	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/marksmanship	25	11994	12740	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12741	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12742	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12743	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	11994	12744	gear	0.0105	sta:3:sta:0.0035:0.011
-R	hunter/marksmanship	25	12790	0	mh	9.1494	dps:53.82:dps:0.17:9.149
-R	hunter/marksmanship	25	14122	0	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12718	gear	3.035	int:2:int:1.5:3,sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12719	gear	1.1949999999999998	spi:2:spi:0.58:1.16,sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12720	gear	4.188	int:2:int:1.5:3,spi:2:spi:0.58:1.16,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12729	gear	4.528	int:3:int:1.5:4.5,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12730	gear	1.7679999999999998	spi:3:spi:0.58:1.74,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12731	gear	0.0385	sta:3:sta:0.0035:0.011,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12740	gear	0.035	sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12741	gear	0.035	sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12742	gear	0.035	sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12743	gear	0.035	sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12744	gear	0.035	sta:2:sta:0.0035:0.007,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12745	gear	3.0315	int:2:int:1.5:3,sta:1:sta:0.0035:0.004,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	25	14340	0	gear	0.2425	sta:19:sta:0.0035:0.067,armor:88:armor:0.002:0.176
-R	hunter/marksmanship	25	14673	0	gear	9.0855	agi:9:agi:1:9,sta:5:sta:0.0035:0.018,armor:34:armor:0.002:0.068
-R	hunter/marksmanship	25	15235	0	mh	4.8569	dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12718	mh	12.374400000000001	int:5:int:1.5:7.5,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12719	mh	7.7744	spi:5:spi:0.58:2.9,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12720	mh	15.256900000000002	int:5:int:1.5:7.5,spi:5:spi:0.58:2.9,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12721	mh	9.874400000000001	agi:5:agi:1:5,sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12722	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12723	mh	12.3569	int:5:int:1.5:7.5,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12724	mh	17.3569	agi:5:agi:1:5,int:5:int:1.5:7.5,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12725	mh	7.7569	spi:5:spi:0.58:2.9,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12726	mh	12.756900000000002	agi:5:agi:1:5,spi:5:spi:0.58:2.9,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12727	mh	9.8569	agi:5:agi:1:5,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12728	mh	12.8569	agi:8:agi:1:8,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12729	mh	16.8569	int:8:int:1.5:12,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12730	mh	9.4969	spi:8:spi:0.58:4.64,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12731	mh	4.8849	sta:8:sta:0.0035:0.028,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12732	mh	4.8569	dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12733	mh	11.448900000000002	ap:16:ap:0.012:0.192,ap:16:rap:0.4:6.4,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12736	mh	4.8569	dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12740	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12741	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12742	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12743	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12744	mh	4.8744000000000005	sta:5:sta:0.0035:0.018,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12751	mh	10.7619	agi:3:agi:1:3,ap:7:ap:0.012:0.084,ap:7:rap:0.4:2.8,sta:6:sta:0.0035:0.021,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12752	mh	7.8779	agi:3:agi:1:3,sta:6:sta:0.0035:0.021,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12753	mh	4.8779	sta:6:sta:0.0035:0.021,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12754	mh	4.8779	sta:6:sta:0.0035:0.021,dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12759	mh	4.8569	dps:28.57:dps:0.17:4.857
-R	hunter/marksmanship	25	15235	12906	mh	12.2525	int:6:int:1.5:9,sta:4:sta:0.0035:0.014,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12908	mh	14.5585	int:6:int:1.5:9,spi:4:spi:0.58:2.32,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12910	mh	5.5794999999999995	spi:4:spi:0.58:2.32,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12912	mh	9.2595	int:4:int:1.5:6,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12913	mh	14.5585	int:6:int:1.5:9,spi:4:spi:0.58:2.32,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12916	mh	5.5794999999999995	spi:4:spi:0.58:2.32,sta:6:sta:0.0035:0.021,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12917	mh	15.2385	int:8:int:1.5:12,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15235	12920	mh	15.2385	int:8:int:1.5:12,dps:19.05:dps:0.17:3.239
-R	hunter/marksmanship	25	15477	0	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12718	gear	1.7055	int:1:int:1.5:1.5,sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12719	gear	0.7854999999999999	spi:1:spi:0.58:0.58,sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12720	gear	2.282	int:1:int:1.5:1.5,spi:1:spi:0.58:0.58,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12721	gear	1.2055	agi:1:agi:1:1,sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12722	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12723	gear	1.702	int:1:int:1.5:1.5,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12724	gear	2.702	agi:1:agi:1:1,int:1:int:1.5:1.5,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12725	gear	0.782	spi:1:spi:0.58:0.58,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12726	gear	1.782	agi:1:agi:1:1,spi:1:spi:0.58:0.58,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12729	gear	3.202	int:2:int:1.5:3,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12730	gear	1.3619999999999999	spi:2:spi:0.58:1.16,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12731	gear	0.20900000000000002	sta:2:sta:0.0035:0.007,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12733	gear	1.85	ap:4:ap:0.012:0.048,ap:4:rap:0.4:1.6,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12740	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12741	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12742	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12743	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12744	gear	0.20550000000000002	sta:1:sta:0.0035:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	25	15691	0	ranged	62.80500000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.5:rspeed:7.4:3.7
-R	hunter/marksmanship	25	15945	0	oh	1.1669999999999998	sta:2:sta:0.0035:0.007,spi:2:spi:0.58:1.16
-R	hunter/marksmanship	25	16711	0	gear	22.491500000000002	agi:21:agi:1:21,sta:9:sta:0.0035:0.032,hit:0.3:hit:4.1:1.23,armor:115:armor:0.002:0.23
-R	hunter/marksmanship	25	18726	0	gear	0.19849999999999998	sta:15:sta:0.0035:0.052,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	25	19557	0	mh	3.6315000000000004	sta:3:sta:0.0035:0.011,dps:21.3:dps:0.17:3.621
-R	hunter/marksmanship	25	20129	0	gear	6.335	agi:6:agi:1:6,sta:6:sta:0.0035:0.021,armor:157:armor:0.002:0.314
-R	hunter/marksmanship	25	20437	0	ranged	42.8555	agi:2:agi:1:2,sta:3:sta:0.0035:0.011,rdps:11.67:rdps:3.5:40.845
+R	hunter/marksmanship	25	11994	12740	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12741	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12742	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12743	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	11994	12744	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/marksmanship	25	12790	0	mh	6.9966	dps:53.82:dps:0.13:6.997
+R	hunter/marksmanship	25	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12718	gear	1.984	int:2:int:0.98:1.96,sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12719	gear	2.6239999999999997	spi:2:spi:1.3:2.6,sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12720	gear	4.574000000000001	int:2:int:0.98:1.96,spi:2:spi:1.3:2.6,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12729	gear	2.9539999999999997	int:3:int:0.98:2.94,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12730	gear	3.914	spi:3:spi:1.3:3.9,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12731	gear	0.028999999999999998	sta:3:sta:0.005:0.015,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12740	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12741	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12742	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12743	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12744	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12745	gear	1.9789999999999999	int:2:int:0.98:1.96,sta:1:sta:0.005:0.005,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	25	14340	0	gear	0.183	sta:19:sta:0.005:0.095,armor:88:armor:0.001:0.088
+R	hunter/marksmanship	25	14673	0	gear	9.059000000000001	agi:9:agi:1:9,sta:5:sta:0.005:0.025,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	25	15235	0	mh	3.7141	dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12718	mh	8.639100000000001	int:5:int:0.98:4.9,sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12719	mh	10.2391	spi:5:spi:1.3:6.5,sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12720	mh	15.1141	int:5:int:0.98:4.9,spi:5:spi:1.3:6.5,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12721	mh	8.7391	agi:5:agi:1:5,sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12722	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12723	mh	8.6141	int:5:int:0.98:4.9,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12724	mh	13.6141	agi:5:agi:1:5,int:5:int:0.98:4.9,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12725	mh	10.2141	spi:5:spi:1.3:6.5,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12726	mh	15.2141	agi:5:agi:1:5,spi:5:spi:1.3:6.5,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12727	mh	8.7141	agi:5:agi:1:5,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12728	mh	11.7141	agi:8:agi:1:8,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12729	mh	11.5541	int:8:int:0.98:7.84,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12730	mh	14.1141	spi:8:spi:1.3:10.4,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12731	mh	3.7541	sta:8:sta:0.005:0.04,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12732	mh	3.7141	dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12733	mh	10.0981	ap:16:ap:0.009:0.144,ap:16:rap:0.39:6.24,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12736	mh	3.7141	dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12740	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12741	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12742	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12743	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12744	mh	3.7391	sta:5:sta:0.005:0.025,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12751	mh	9.5371	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.39:2.73,sta:6:sta:0.005:0.03,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12752	mh	6.7440999999999995	agi:3:agi:1:3,sta:6:sta:0.005:0.03,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12753	mh	3.7441	sta:6:sta:0.005:0.03,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12754	mh	3.7441	sta:6:sta:0.005:0.03,dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12759	mh	3.7141	dps:28.57:dps:0.13:3.714
+R	hunter/marksmanship	25	15235	12906	mh	8.3765	int:6:int:0.98:5.88,sta:4:sta:0.005:0.02,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12908	mh	13.5565	int:6:int:0.98:5.88,spi:4:spi:1.3:5.2,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12910	mh	7.7065	spi:4:spi:1.3:5.2,sta:6:sta:0.005:0.03,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12912	mh	6.4265	int:4:int:0.98:3.92,sta:6:sta:0.005:0.03,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12913	mh	13.5565	int:6:int:0.98:5.88,spi:4:spi:1.3:5.2,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12916	mh	7.7065	spi:4:spi:1.3:5.2,sta:6:sta:0.005:0.03,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12917	mh	10.3165	int:8:int:0.98:7.84,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15235	12920	mh	10.3165	int:8:int:0.98:7.84,dps:19.05:dps:0.13:2.477
+R	hunter/marksmanship	25	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12718	gear	1.086	int:1:int:0.98:0.98,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12719	gear	1.406	spi:1:spi:1.3:1.3,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12720	gear	2.3810000000000002	int:1:int:0.98:0.98,spi:1:spi:1.3:1.3,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12721	gear	1.1059999999999999	agi:1:agi:1:1,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12722	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12723	gear	1.081	int:1:int:0.98:0.98,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12724	gear	2.081	agi:1:agi:1:1,int:1:int:0.98:0.98,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12725	gear	1.401	spi:1:spi:1.3:1.3,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12726	gear	2.401	agi:1:agi:1:1,spi:1:spi:1.3:1.3,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12729	gear	2.061	int:2:int:0.98:1.96,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12730	gear	2.701	spi:2:spi:1.3:2.6,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12731	gear	0.111	sta:2:sta:0.005:0.01,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12733	gear	1.697	ap:4:ap:0.009:0.036,ap:4:rap:0.39:1.56,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12740	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12741	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12742	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12743	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12744	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	25	15691	0	ranged	63.56100000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.7:59.311,rspeed:0.5:rspeed:2.5:1.25
+R	hunter/marksmanship	25	15945	0	oh	2.61	sta:2:sta:0.005:0.01,spi:2:spi:1.3:2.6
+R	hunter/marksmanship	25	16711	0	gear	22.63	agi:21:agi:1:21,sta:9:sta:0.005:0.045,hit:0.3:hit:4.9:1.47,armor:115:armor:0.001:0.115
+R	hunter/marksmanship	25	18726	0	gear	0.148	sta:15:sta:0.005:0.075,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	25	19557	0	mh	2.7840000000000003	sta:3:sta:0.005:0.015,dps:21.3:dps:0.13:2.769
+R	hunter/marksmanship	25	20129	0	gear	6.187	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:157:armor:0.001:0.157
+R	hunter/marksmanship	25	20437	0	ranged	45.194	agi:2:agi:1:2,sta:3:sta:0.005:0.015,rdps:11.67:rdps:3.7:43.179
 R	hunter/marksmanship	25	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	25	22967	0	gear	0.8735	sta:25:sta:0.0035:0.088,armor:393:armor:0.002:0.786
-R	hunter/marksmanship	25	250490	0	gear	0.3925	sta:7:sta:0.0035:0.025,armor:184:armor:0.002:0.368
-R	hunter/marksmanship	25	252506	0	gear	5.407	sta:10:sta:0.0035:0.035,spi:9:spi:0.58:5.22,armor:76:armor:0.002:0.152
-R	hunter/marksmanship	25	254109	0	gear	13.653500000000001	int:9:int:1.5:13.5,sta:13:sta:0.0035:0.045,armor:54:armor:0.002:0.108
-R	hunter/marksmanship	25	270032	0	gear	4.2325	sta:7:sta:0.0035:0.025,ap:10:ap:0.012:0.12,ap:10:rap:0.4:4,armor:44:armor:0.002:0.088
-R	hunter/marksmanship	25	271955	0	gear	30.938000000000002	agi:27:agi:1:27,sta:12:sta:0.0035:0.042,crit:1:crit:3.6:3.6,armor:148:armor:0.002:0.296
-R	hunter/marksmanship	25	272957	0	gear	41.166000000000004	int:27:int:1.5:40.5,sta:12:sta:0.0035:0.042,armor:312:armor:0.002:0.624
-R	hunter/marksmanship	25	274645	0	gear	0.0995	sta:9:sta:0.0035:0.032,armor:34:armor:0.002:0.068
-R	hunter/marksmanship	25	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
-R	hunter/marksmanship	25	280081	0	gear	1.9575000000000002	crit:0.5:crit:3.6:1.8,sta:13:sta:0.0035:0.045,armor:56:armor:0.002:0.112
-R	hunter/marksmanship	25	282558	0	gear	19.118	sta:24:sta:0.0035:0.084,int:7:int:1.5:10.5,mp5:6:mp5:1.4:8.4,armor:67:armor:0.002:0.134
-R	hunter/marksmanship	25	286597	0	gear	6.38	spi:11:spi:0.58:6.38
-R	hunter/marksmanship	34	25	0	mh	0.3885	dps:1.05:dps:0.37:0.389
-R	hunter/marksmanship	34	1315	0	gear	12.53	sta:10:sta:0.008:0.08,spi:15:spi:0.83:12.45
-R	hunter/marksmanship	34	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/marksmanship	34	2140	0	mh	2.1978	dps:5.94:dps:0.37:2.198
-R	hunter/marksmanship	34	2140	12718	mh	3.8058	int:1:int:1.6:1.6,sta:1:sta:0.008:0.008,dps:5.94:dps:0.37:2.198
-R	hunter/marksmanship	34	2140	12917	mh	2.9875	int:1:int:1.6:1.6,dps:3.75:dps:0.37:1.387
-R	hunter/marksmanship	34	2225	0	mh	1.85	dps:5:dps:0.37:1.85
-R	hunter/marksmanship	34	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/marksmanship	34	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/marksmanship	34	4023	0	mh	5.683199999999999	dps:15.36:dps:0.37:5.683
+R	hunter/marksmanship	25	22967	0	gear	0.518	sta:25:sta:0.005:0.125,armor:393:armor:0.001:0.393
+R	hunter/marksmanship	25	250490	0	gear	0.219	sta:7:sta:0.005:0.035,armor:184:armor:0.001:0.184
+R	hunter/marksmanship	25	252506	0	gear	11.826000000000002	sta:10:sta:0.005:0.05,spi:9:spi:1.3:11.7,armor:76:armor:0.001:0.076
+R	hunter/marksmanship	25	254109	0	gear	8.939	int:9:int:0.98:8.82,sta:13:sta:0.005:0.065,armor:54:armor:0.001:0.054
+R	hunter/marksmanship	25	270032	0	gear	4.069	sta:7:sta:0.005:0.035,ap:10:ap:0.009:0.09,ap:10:rap:0.39:3.9,armor:44:armor:0.001:0.044
+R	hunter/marksmanship	25	271955	0	gear	31.107999999999997	agi:27:agi:1:27,sta:12:sta:0.005:0.06,crit:1:crit:3.9:3.9,armor:148:armor:0.001:0.148
+R	hunter/marksmanship	25	272957	0	gear	26.832	int:27:int:0.98:26.46,sta:12:sta:0.005:0.06,armor:312:armor:0.001:0.312
+R	hunter/marksmanship	25	274645	0	gear	0.079	sta:9:sta:0.005:0.045,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	25	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/marksmanship	25	280081	0	gear	2.071	crit:0.5:crit:3.9:1.95,sta:13:sta:0.005:0.065,armor:56:armor:0.001:0.056
+R	hunter/marksmanship	25	282558	0	gear	25.647000000000002	sta:24:sta:0.005:0.12,int:7:int:0.98:6.86,mp5:6:mp5:3.1:18.6,armor:67:armor:0.001:0.067
+R	hunter/marksmanship	25	286597	0	gear	14.3	spi:11:spi:1.3:14.3
+R	hunter/marksmanship	34	25	0	mh	0.2625	dps:1.05:dps:0.25:0.263
+R	hunter/marksmanship	34	1315	0	gear	28.5	spi:15:spi:1.9:28.5
+R	hunter/marksmanship	34	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/marksmanship	34	2140	0	mh	1.485	dps:5.94:dps:0.25:1.485
+R	hunter/marksmanship	34	2140	12718	mh	2.465	int:1:int:0.98:0.98,dps:5.94:dps:0.25:1.485
+R	hunter/marksmanship	34	2140	12917	mh	1.9175	int:1:int:0.98:0.98,dps:3.75:dps:0.25:0.938
+R	hunter/marksmanship	34	2225	0	mh	1.25	dps:5:dps:0.25:1.25
+R	hunter/marksmanship	34	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/marksmanship	34	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/marksmanship	34	4023	0	mh	3.84	dps:15.36:dps:0.25:3.84
 R	hunter/marksmanship	34	5079	0	gear	0.0	
-R	hunter/marksmanship	34	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/marksmanship	34	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12718	gear	4.908	int:3:int:1.6:4.8,sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12719	gear	2.598	spi:3:spi:0.83:2.49,sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12720	gear	7.3740000000000006	int:3:int:1.6:4.8,spi:3:spi:0.83:2.49,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12729	gear	8.084	int:5:int:1.6:8,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12730	gear	4.233999999999999	spi:5:spi:0.83:4.15,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12731	gear	0.124	sta:5:sta:0.008:0.04,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12740	gear	0.10800000000000001	sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12741	gear	0.10800000000000001	sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12742	gear	0.10800000000000001	sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12743	gear	0.10800000000000001	sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12744	gear	0.10800000000000001	sta:3:sta:0.008:0.024,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12745	gear	6.5	int:4:int:1.6:6.4,sta:2:sta:0.008:0.016,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	34	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12718	gear	3.363	int:2:int:1.6:3.2,sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12719	gear	1.823	spi:2:spi:0.83:1.66,sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12720	gear	5.007000000000001	int:2:int:1.6:3.2,spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12721	gear	2.163	agi:2:agi:1:2,sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12722	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12723	gear	3.347	int:2:int:1.6:3.2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12724	gear	5.347	agi:2:agi:1:2,int:2:int:1.6:3.2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12725	gear	1.807	spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12726	gear	3.807	agi:2:agi:1:2,spi:2:spi:0.83:1.66,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12729	gear	4.947000000000001	int:3:int:1.6:4.8,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12730	gear	2.6369999999999996	spi:3:spi:0.83:2.49,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12731	gear	0.17099999999999999	sta:3:sta:0.008:0.024,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12733	gear	2.6489999999999996	ap:6:ap:0.027:0.162,ap:6:rap:0.39:2.34,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12740	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12741	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12742	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12743	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12744	gear	0.16299999999999998	sta:2:sta:0.008:0.016,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	34	7047	0	gear	4.228	spi:5:spi:0.83:4.15,armor:26:armor:0.003:0.078
-R	hunter/marksmanship	34	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12718	gear	21.693	int:13:int:1.6:20.8,sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12719	gear	11.682999999999998	spi:13:spi:0.83:10.79,sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12720	gear	32.379	int:13:int:1.6:20.8,spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12721	gear	13.892999999999999	agi:13:agi:1:13,sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12722	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12723	gear	21.589000000000002	int:13:int:1.6:20.8,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12724	gear	34.589	agi:13:agi:1:13,int:13:int:1.6:20.8,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12725	gear	11.578999999999999	spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12726	gear	24.579	agi:13:agi:1:13,spi:13:spi:0.83:10.79,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12729	gear	32.789	int:20:int:1.6:32,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12730	gear	17.389	spi:20:spi:0.83:16.6,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12731	gear	0.9490000000000001	sta:20:sta:0.008:0.16,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12733	gear	17.469	ap:40:ap:0.027:1.08,ap:40:rap:0.39:15.6,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12740	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12741	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12742	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12743	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12744	gear	0.893	sta:13:sta:0.008:0.104,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12745	gear	24.853	int:15:int:1.6:24,sta:8:sta:0.008:0.064,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12746	gear	31.429000000000002	int:15:int:1.6:24,spi:8:spi:0.83:6.64,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12747	gear	7.5489999999999995	spi:8:spi:0.83:6.64,sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12748	gear	13.709	int:8:int:1.6:12.8,sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12749	gear	31.429000000000002	int:15:int:1.6:24,spi:8:spi:0.83:6.64,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12750	gear	7.5489999999999995	spi:8:spi:0.83:6.64,sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12751	gear	13.581	agi:6:agi:1:6,ap:16:ap:0.027:0.432,ap:16:rap:0.39:6.24,sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12752	gear	8.908999999999999	agi:8:agi:1:8,sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12755	gear	0.909	sta:15:sta:0.008:0.12,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	34	8192	0	gear	11.297999999999998	agi:11:agi:1:11,sta:5:sta:0.008:0.04,armor:86:armor:0.003:0.258
-R	hunter/marksmanship	34	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12718	gear	9.867	int:6:int:1.6:9.6,sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12719	gear	5.247	spi:6:spi:0.83:4.98,sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12720	gear	14.799000000000001	int:6:int:1.6:9.6,spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12721	gear	6.267	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12722	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12723	gear	9.819	int:6:int:1.6:9.6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12724	gear	15.819	agi:6:agi:1:6,int:6:int:1.6:9.6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12725	gear	5.199	spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12726	gear	11.199	agi:6:agi:1:6,spi:6:spi:0.83:4.98,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12729	gear	14.619	int:9:int:1.6:14.4,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12730	gear	7.689	spi:9:spi:0.83:7.47,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12731	gear	0.29100000000000004	sta:9:sta:0.008:0.072,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12733	gear	7.7250000000000005	ap:18:ap:0.027:0.486,ap:18:rap:0.39:7.02,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12740	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12741	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12742	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12743	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12744	gear	0.267	sta:6:sta:0.008:0.048,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12745	gear	11.451	int:7:int:1.6:11.2,sta:4:sta:0.008:0.032,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12746	gear	14.739	int:7:int:1.6:11.2,spi:4:spi:0.83:3.32,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12747	gear	3.5949999999999998	spi:4:spi:0.83:3.32,sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12748	gear	6.675000000000001	int:4:int:1.6:6.4,sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12749	gear	14.739	int:7:int:1.6:11.2,spi:4:spi:0.83:3.32,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12750	gear	3.5949999999999998	spi:4:spi:0.83:3.32,sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12751	gear	6.194000000000001	agi:3:agi:1:3,ap:7:ap:0.027:0.189,ap:7:rap:0.39:2.73,sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12752	gear	4.275	agi:4:agi:1:4,sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12753	gear	0.275	sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12755	gear	0.275	sta:7:sta:0.008:0.056,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/marksmanship	34	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/marksmanship	34	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12718	gear	2.968	int:3:int:0.98:2.94,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12719	gear	5.727999999999999	spi:3:spi:1.9:5.7,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12720	gear	8.668	int:3:int:0.98:2.94,spi:3:spi:1.9:5.7,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12729	gear	4.928	int:5:int:0.98:4.9,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12730	gear	9.528	spi:5:spi:1.9:9.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12731	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12740	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12741	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12742	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12743	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12744	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12745	gear	3.948	int:4:int:0.98:3.92,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	34	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12718	gear	2.009	int:2:int:0.98:1.96,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12719	gear	3.8489999999999998	spi:2:spi:1.9:3.8,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12720	gear	5.809	int:2:int:0.98:1.96,spi:2:spi:1.9:3.8,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12721	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12722	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12723	gear	2.009	int:2:int:0.98:1.96,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12724	gear	4.009	agi:2:agi:1:2,int:2:int:0.98:1.96,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12725	gear	3.8489999999999998	spi:2:spi:1.9:3.8,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12726	gear	5.849	agi:2:agi:1:2,spi:2:spi:1.9:3.8,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12729	gear	2.989	int:3:int:0.98:2.94,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12730	gear	5.749	spi:3:spi:1.9:5.7,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12731	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12733	gear	2.5029999999999997	ap:6:ap:0.019:0.114,ap:6:rap:0.39:2.34,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12740	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12741	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12742	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12743	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12744	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	34	7047	0	gear	9.526	spi:5:spi:1.9:9.5,armor:26:armor:0.001:0.026
+R	hunter/marksmanship	34	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12718	gear	13.003	int:13:int:0.98:12.74,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12719	gear	24.963	spi:13:spi:1.9:24.7,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12720	gear	37.702999999999996	int:13:int:0.98:12.74,spi:13:spi:1.9:24.7,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12721	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12722	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12723	gear	13.003	int:13:int:0.98:12.74,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12724	gear	26.003000000000004	agi:13:agi:1:13,int:13:int:0.98:12.74,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12725	gear	24.963	spi:13:spi:1.9:24.7,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12726	gear	37.963	agi:13:agi:1:13,spi:13:spi:1.9:24.7,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12729	gear	19.863000000000003	int:20:int:0.98:19.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12730	gear	38.263	spi:20:spi:1.9:38,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12731	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12733	gear	16.623000000000005	ap:40:ap:0.019:0.76,ap:40:rap:0.39:15.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12740	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12741	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12742	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12743	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12744	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12745	gear	14.963	int:15:int:0.98:14.7,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12746	gear	30.163	int:15:int:0.98:14.7,spi:8:spi:1.9:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12747	gear	15.463	spi:8:spi:1.9:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12748	gear	8.103	int:8:int:0.98:7.84,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12749	gear	30.163	int:15:int:0.98:14.7,spi:8:spi:1.9:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12750	gear	15.463	spi:8:spi:1.9:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12751	gear	12.807	agi:6:agi:1:6,ap:16:ap:0.019:0.304,ap:16:rap:0.39:6.24,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12752	gear	8.263	agi:8:agi:1:8,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12755	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	34	8192	0	gear	11.086	agi:11:agi:1:11,armor:86:armor:0.001:0.086
+R	hunter/marksmanship	34	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12718	gear	5.953	int:6:int:0.98:5.88,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12719	gear	11.472999999999999	spi:6:spi:1.9:11.4,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12720	gear	17.352999999999998	int:6:int:0.98:5.88,spi:6:spi:1.9:11.4,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12721	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12722	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12723	gear	5.953	int:6:int:0.98:5.88,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12724	gear	11.953	agi:6:agi:1:6,int:6:int:0.98:5.88,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12725	gear	11.472999999999999	spi:6:spi:1.9:11.4,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12726	gear	17.473	agi:6:agi:1:6,spi:6:spi:1.9:11.4,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12729	gear	8.893	int:9:int:0.98:8.82,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12730	gear	17.173	spi:9:spi:1.9:17.1,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12731	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12733	gear	7.4350000000000005	ap:18:ap:0.019:0.342,ap:18:rap:0.39:7.02,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12740	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12741	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12742	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12743	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12744	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12745	gear	6.933	int:7:int:0.98:6.86,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12746	gear	14.533	int:7:int:0.98:6.86,spi:4:spi:1.9:7.6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12747	gear	7.673	spi:4:spi:1.9:7.6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12748	gear	3.993	int:4:int:0.98:3.92,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12749	gear	14.533	int:7:int:0.98:6.86,spi:4:spi:1.9:7.6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12750	gear	7.673	spi:4:spi:1.9:7.6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12751	gear	5.936	agi:3:agi:1:3,ap:7:ap:0.019:0.133,ap:7:rap:0.39:2.73,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12752	gear	4.073	agi:4:agi:1:4,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12753	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12755	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/marksmanship	34	11994	0	gear	0.0	
-R	hunter/marksmanship	34	11994	12718	gear	4.824000000000001	int:3:int:1.6:4.8,sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12719	gear	2.514	spi:3:spi:0.83:2.49,sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12720	gear	7.290000000000001	int:3:int:1.6:4.8,spi:3:spi:0.83:2.49
-R	hunter/marksmanship	34	11994	12721	gear	3.024	agi:3:agi:1:3,sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12722	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12723	gear	4.800000000000001	int:3:int:1.6:4.8
-R	hunter/marksmanship	34	11994	12724	gear	7.800000000000001	agi:3:agi:1:3,int:3:int:1.6:4.8
-R	hunter/marksmanship	34	11994	12725	gear	2.4899999999999998	spi:3:spi:0.83:2.49
-R	hunter/marksmanship	34	11994	12726	gear	5.49	agi:3:agi:1:3,spi:3:spi:0.83:2.49
+R	hunter/marksmanship	34	11994	12718	gear	2.94	int:3:int:0.98:2.94
+R	hunter/marksmanship	34	11994	12719	gear	5.699999999999999	spi:3:spi:1.9:5.7
+R	hunter/marksmanship	34	11994	12720	gear	8.639999999999999	int:3:int:0.98:2.94,spi:3:spi:1.9:5.7
+R	hunter/marksmanship	34	11994	12721	gear	3.0	agi:3:agi:1:3
+R	hunter/marksmanship	34	11994	12722	gear	0.0	
+R	hunter/marksmanship	34	11994	12723	gear	2.94	int:3:int:0.98:2.94
+R	hunter/marksmanship	34	11994	12724	gear	5.9399999999999995	agi:3:agi:1:3,int:3:int:0.98:2.94
+R	hunter/marksmanship	34	11994	12725	gear	5.699999999999999	spi:3:spi:1.9:5.7
+R	hunter/marksmanship	34	11994	12726	gear	8.7	agi:3:agi:1:3,spi:3:spi:1.9:5.7
 R	hunter/marksmanship	34	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	34	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	34	11994	12729	gear	8.0	int:5:int:1.6:8
-R	hunter/marksmanship	34	11994	12730	gear	4.1499999999999995	spi:5:spi:0.83:4.15
-R	hunter/marksmanship	34	11994	12731	gear	0.04	sta:5:sta:0.008:0.04
+R	hunter/marksmanship	34	11994	12729	gear	4.9	int:5:int:0.98:4.9
+R	hunter/marksmanship	34	11994	12730	gear	9.5	spi:5:spi:1.9:9.5
+R	hunter/marksmanship	34	11994	12731	gear	0.0	
 R	hunter/marksmanship	34	11994	12732	gear	0.0	
-R	hunter/marksmanship	34	11994	12733	gear	4.17	ap:10:ap:0.027:0.27,ap:10:rap:0.39:3.9
+R	hunter/marksmanship	34	11994	12733	gear	4.090000000000001	ap:10:ap:0.019:0.19,ap:10:rap:0.39:3.9
 R	hunter/marksmanship	34	11994	12737	gear	0.0	
-R	hunter/marksmanship	34	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
+R	hunter/marksmanship	34	11994	12738	gear	8.4	mp5:2:mp5:4.2:8.4
 R	hunter/marksmanship	34	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/marksmanship	34	11994	12740	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12741	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12742	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12743	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	11994	12744	gear	0.024	sta:3:sta:0.008:0.024
-R	hunter/marksmanship	34	12790	0	mh	19.9134	dps:53.82:dps:0.37:19.913
-R	hunter/marksmanship	34	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12718	gear	3.258	int:2:int:1.6:3.2,sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12719	gear	1.718	spi:2:spi:0.83:1.66,sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12720	gear	4.902	int:2:int:1.6:3.2,spi:2:spi:0.83:1.66,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12729	gear	4.8420000000000005	int:3:int:1.6:4.8,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12730	gear	2.5319999999999996	spi:3:spi:0.83:2.49,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12731	gear	0.066	sta:3:sta:0.008:0.024,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12740	gear	0.058	sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12741	gear	0.058	sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12742	gear	0.058	sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12743	gear	0.058	sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12744	gear	0.058	sta:2:sta:0.008:0.016,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12745	gear	3.25	int:2:int:1.6:3.2,sta:1:sta:0.008:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	34	14340	0	gear	0.41600000000000004	sta:19:sta:0.008:0.152,armor:88:armor:0.003:0.264
-R	hunter/marksmanship	34	14673	0	gear	9.142	agi:9:agi:1:9,sta:5:sta:0.008:0.04,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	34	15235	0	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12718	mh	18.6109	int:5:int:1.6:8,sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12719	mh	14.7609	spi:5:spi:0.83:4.15,sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12720	mh	22.7209	int:5:int:1.6:8,spi:5:spi:0.83:4.15,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12721	mh	15.6109	agi:5:agi:1:5,sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12722	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12723	mh	18.5709	int:5:int:1.6:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12724	mh	23.5709	agi:5:agi:1:5,int:5:int:1.6:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12725	mh	14.7209	spi:5:spi:0.83:4.15,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12726	mh	19.7209	agi:5:agi:1:5,spi:5:spi:0.83:4.15,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12727	mh	15.5709	agi:5:agi:1:5,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12728	mh	18.5709	agi:8:agi:1:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12729	mh	23.3709	int:8:int:1.6:12.8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12730	mh	17.2109	spi:8:spi:0.83:6.64,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12731	mh	10.6349	sta:8:sta:0.008:0.064,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12732	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12733	mh	17.2429	ap:16:ap:0.027:0.432,ap:16:rap:0.39:6.24,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12736	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12740	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12741	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12742	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12743	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12744	mh	10.610899999999999	sta:5:sta:0.008:0.04,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12751	mh	16.5379	agi:3:agi:1:3,ap:7:ap:0.027:0.189,ap:7:rap:0.39:2.73,sta:6:sta:0.008:0.048,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12752	mh	13.6189	agi:3:agi:1:3,sta:6:sta:0.008:0.048,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12753	mh	10.6189	sta:6:sta:0.008:0.048,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12754	mh	10.6189	sta:6:sta:0.008:0.048,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12759	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	34	15235	12906	mh	16.680500000000002	int:6:int:1.6:9.6,sta:4:sta:0.008:0.032,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12908	mh	19.968500000000002	int:6:int:1.6:9.6,spi:4:spi:0.83:3.32,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12910	mh	10.4165	spi:4:spi:0.83:3.32,sta:6:sta:0.008:0.048,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12912	mh	13.496500000000001	int:4:int:1.6:6.4,sta:6:sta:0.008:0.048,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12913	mh	19.968500000000002	int:6:int:1.6:9.6,spi:4:spi:0.83:3.32,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12916	mh	10.4165	spi:4:spi:0.83:3.32,sta:6:sta:0.008:0.048,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12917	mh	19.8485	int:8:int:1.6:12.8,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15235	12920	mh	19.8485	int:8:int:1.6:12.8,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	34	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12718	gear	1.911	int:1:int:1.6:1.6,sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12719	gear	1.141	spi:1:spi:0.83:0.83,sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12720	gear	2.733	int:1:int:1.6:1.6,spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12721	gear	1.311	agi:1:agi:1:1,sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12722	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12723	gear	1.903	int:1:int:1.6:1.6,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12724	gear	2.903	agi:1:agi:1:1,int:1:int:1.6:1.6,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12725	gear	1.133	spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12726	gear	2.133	agi:1:agi:1:1,spi:1:spi:0.83:0.83,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12729	gear	3.503	int:2:int:1.6:3.2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12730	gear	1.9629999999999999	spi:2:spi:0.83:1.66,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12731	gear	0.319	sta:2:sta:0.008:0.016,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12733	gear	1.971	ap:4:ap:0.027:0.108,ap:4:rap:0.39:1.56,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12740	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12741	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12742	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12743	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12744	gear	0.311	sta:1:sta:0.008:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	34	15691	0	ranged	66.305	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.4:rspeed:18:7.2
-R	hunter/marksmanship	34	15945	0	oh	1.676	sta:2:sta:0.008:0.016,spi:2:spi:0.83:1.66
-R	hunter/marksmanship	34	16711	0	gear	23.037	agi:21:agi:1:21,sta:9:sta:0.008:0.072,hit:0.3:hit:5.4:1.62,armor:115:armor:0.003:0.345
-R	hunter/marksmanship	34	18726	0	gear	0.33899999999999997	sta:15:sta:0.008:0.12,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	34	19557	0	mh	7.905	sta:3:sta:0.008:0.024,dps:21.3:dps:0.37:7.881
-R	hunter/marksmanship	34	20129	0	gear	6.519	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:157:armor:0.003:0.471
-R	hunter/marksmanship	34	20437	0	ranged	41.068999999999996	agi:2:agi:1:2,sta:3:sta:0.008:0.024,rdps:11.67:rdps:3.5:40.845,rspeed:-0.1:rspeed:18:-1.8
+R	hunter/marksmanship	34	11994	12740	gear	0.0	
+R	hunter/marksmanship	34	11994	12741	gear	0.0	
+R	hunter/marksmanship	34	11994	12742	gear	0.0	
+R	hunter/marksmanship	34	11994	12743	gear	0.0	
+R	hunter/marksmanship	34	11994	12744	gear	0.0	
+R	hunter/marksmanship	34	12790	0	mh	13.455	dps:53.82:dps:0.25:13.455
+R	hunter/marksmanship	34	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12718	gear	1.974	int:2:int:0.98:1.96,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12719	gear	3.8139999999999996	spi:2:spi:1.9:3.8,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12720	gear	5.774	int:2:int:0.98:1.96,spi:2:spi:1.9:3.8,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12729	gear	2.9539999999999997	int:3:int:0.98:2.94,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12730	gear	5.7139999999999995	spi:3:spi:1.9:5.7,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12731	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12740	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12741	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12742	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12743	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12744	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12745	gear	1.974	int:2:int:0.98:1.96,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	34	14340	0	gear	0.088	armor:88:armor:0.001:0.088
+R	hunter/marksmanship	34	14673	0	gear	9.034	agi:9:agi:1:9,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	34	15235	0	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12718	mh	12.0425	int:5:int:0.98:4.9,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12719	mh	16.6425	spi:5:spi:1.9:9.5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12720	mh	21.5425	int:5:int:0.98:4.9,spi:5:spi:1.9:9.5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12721	mh	12.1425	agi:5:agi:1:5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12722	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12723	mh	12.0425	int:5:int:0.98:4.9,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12724	mh	17.0425	agi:5:agi:1:5,int:5:int:0.98:4.9,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12725	mh	16.6425	spi:5:spi:1.9:9.5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12726	mh	21.6425	agi:5:agi:1:5,spi:5:spi:1.9:9.5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12727	mh	12.1425	agi:5:agi:1:5,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12728	mh	15.1425	agi:8:agi:1:8,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12729	mh	14.9825	int:8:int:0.98:7.84,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12730	mh	22.3425	spi:8:spi:1.9:15.2,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12731	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12732	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12733	mh	13.6865	ap:16:ap:0.019:0.304,ap:16:rap:0.39:6.24,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12736	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12740	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12741	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12742	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12743	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12744	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12751	mh	13.0055	agi:3:agi:1:3,ap:7:ap:0.019:0.133,ap:7:rap:0.39:2.73,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12752	mh	10.1425	agi:3:agi:1:3,dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12753	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12754	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12759	mh	7.1425	dps:28.57:dps:0.25:7.143
+R	hunter/marksmanship	34	15235	12906	mh	10.6425	int:6:int:0.98:5.88,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12908	mh	18.2425	int:6:int:0.98:5.88,spi:4:spi:1.9:7.6,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12910	mh	12.3625	spi:4:spi:1.9:7.6,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12912	mh	8.682500000000001	int:4:int:0.98:3.92,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12913	mh	18.2425	int:6:int:0.98:5.88,spi:4:spi:1.9:7.6,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12916	mh	12.3625	spi:4:spi:1.9:7.6,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12917	mh	12.6025	int:8:int:0.98:7.84,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15235	12920	mh	12.6025	int:8:int:0.98:7.84,dps:19.05:dps:0.25:4.763
+R	hunter/marksmanship	34	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12718	gear	1.081	int:1:int:0.98:0.98,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12719	gear	2.001	spi:1:spi:1.9:1.9,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12720	gear	2.981	int:1:int:0.98:0.98,spi:1:spi:1.9:1.9,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12721	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12722	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12723	gear	1.081	int:1:int:0.98:0.98,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12724	gear	2.081	agi:1:agi:1:1,int:1:int:0.98:0.98,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12725	gear	2.001	spi:1:spi:1.9:1.9,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12726	gear	3.001	agi:1:agi:1:1,spi:1:spi:1.9:1.9,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12729	gear	2.061	int:2:int:0.98:1.96,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12730	gear	3.901	spi:2:spi:1.9:3.8,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12731	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12733	gear	1.737	ap:4:ap:0.019:0.076,ap:4:rap:0.39:1.56,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12740	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12741	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12742	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12743	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12744	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	34	15691	0	ranged	61.099000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.3:52.899,rspeed:0.4:rspeed:13:5.2
+R	hunter/marksmanship	34	15945	0	oh	3.8	spi:2:spi:1.9:3.8
+R	hunter/marksmanship	34	16711	0	gear	23.244999999999997	agi:21:agi:1:21,hit:0.3:hit:7.1:2.13,armor:115:armor:0.001:0.115
+R	hunter/marksmanship	34	18726	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	34	19557	0	mh	5.325	dps:21.3:dps:0.25:5.325
+R	hunter/marksmanship	34	20129	0	gear	6.157	agi:6:agi:1:6,armor:157:armor:0.001:0.157
+R	hunter/marksmanship	34	20437	0	ranged	39.21099999999999	agi:2:agi:1:2,rdps:11.67:rdps:3.3:38.511,rspeed:-0.1:rspeed:13:-1.3
 R	hunter/marksmanship	34	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	34	22967	0	gear	1.379	sta:25:sta:0.008:0.2,armor:393:armor:0.003:1.179
-R	hunter/marksmanship	34	250490	0	gear	0.6080000000000001	sta:7:sta:0.008:0.056,armor:184:armor:0.003:0.552
-R	hunter/marksmanship	34	252506	0	gear	7.778	sta:10:sta:0.008:0.08,spi:9:spi:0.83:7.47,armor:76:armor:0.003:0.228
-R	hunter/marksmanship	34	254109	0	gear	14.666	int:9:int:1.6:14.4,sta:13:sta:0.008:0.104,armor:54:armor:0.003:0.162
-R	hunter/marksmanship	34	270032	0	gear	4.358	sta:7:sta:0.008:0.056,ap:10:ap:0.027:0.27,ap:10:rap:0.39:3.9,armor:44:armor:0.003:0.132
-R	hunter/marksmanship	34	271955	0	gear	32.940000000000005	agi:27:agi:1:27,sta:12:sta:0.008:0.096,crit:1:crit:5.4:5.4,armor:148:armor:0.003:0.444
-R	hunter/marksmanship	34	272957	0	gear	44.232	int:27:int:1.6:43.2,sta:12:sta:0.008:0.096,armor:312:armor:0.003:0.936
-R	hunter/marksmanship	34	274645	0	gear	0.17400000000000002	sta:9:sta:0.008:0.072,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	34	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/marksmanship	34	280081	0	gear	2.9720000000000004	crit:0.5:crit:5.4:2.7,sta:13:sta:0.008:0.104,armor:56:armor:0.003:0.168
-R	hunter/marksmanship	34	282558	0	gear	21.793	sta:24:sta:0.008:0.192,int:7:int:1.6:11.2,mp5:6:mp5:1.7:10.2,armor:67:armor:0.003:0.201
-R	hunter/marksmanship	34	286597	0	gear	9.129999999999999	spi:11:spi:0.83:9.13
-R	hunter/marksmanship	45	25	0	mh	0.3885	dps:1.05:dps:0.37:0.389
-R	hunter/marksmanship	45	1315	0	gear	13.99	sta:10:sta:0.004:0.04,spi:15:spi:0.93:13.95
-R	hunter/marksmanship	45	1808	0	gear	0.148	armor:74:armor:0.002:0.148
-R	hunter/marksmanship	45	2140	0	mh	2.1978	dps:5.94:dps:0.37:2.198
-R	hunter/marksmanship	45	2140	12718	mh	3.8018	int:1:int:1.6:1.6,sta:1:sta:0.004:0.004,dps:5.94:dps:0.37:2.198
-R	hunter/marksmanship	45	2140	12917	mh	2.9875	int:1:int:1.6:1.6,dps:3.75:dps:0.37:1.387
-R	hunter/marksmanship	45	2225	0	mh	1.85	dps:5:dps:0.37:1.85
-R	hunter/marksmanship	45	2614	0	gear	0.058	armor:29:armor:0.002:0.058
-R	hunter/marksmanship	45	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
-R	hunter/marksmanship	45	4023	0	mh	5.683199999999999	dps:15.36:dps:0.37:5.683
+R	hunter/marksmanship	34	22967	0	gear	0.393	armor:393:armor:0.001:0.393
+R	hunter/marksmanship	34	250490	0	gear	0.184	armor:184:armor:0.001:0.184
+R	hunter/marksmanship	34	252506	0	gear	17.176	spi:9:spi:1.9:17.1,armor:76:armor:0.001:0.076
+R	hunter/marksmanship	34	254109	0	gear	8.874	int:9:int:0.98:8.82,armor:54:armor:0.001:0.054
+R	hunter/marksmanship	34	270032	0	gear	4.134	ap:10:ap:0.019:0.19,ap:10:rap:0.39:3.9,armor:44:armor:0.001:0.044
+R	hunter/marksmanship	34	271955	0	gear	32.848000000000006	agi:27:agi:1:27,crit:1:crit:5.7:5.7,armor:148:armor:0.001:0.148
+R	hunter/marksmanship	34	272957	0	gear	26.772000000000002	int:27:int:0.98:26.46,armor:312:armor:0.001:0.312
+R	hunter/marksmanship	34	274645	0	gear	0.034	armor:34:armor:0.001:0.034
+R	hunter/marksmanship	34	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/marksmanship	34	280081	0	gear	2.906	crit:0.5:crit:5.7:2.85,armor:56:armor:0.001:0.056
+R	hunter/marksmanship	34	282558	0	gear	32.127	int:7:int:0.98:6.86,mp5:6:mp5:4.2:25.2,armor:67:armor:0.001:0.067
+R	hunter/marksmanship	34	286597	0	gear	20.9	spi:11:spi:1.9:20.9
+R	hunter/marksmanship	45	25	0	mh	0.3045	dps:1.05:dps:0.29:0.304
+R	hunter/marksmanship	45	1315	0	gear	27.01	sta:10:sta:0.001:0.01,spi:15:spi:1.8:27
+R	hunter/marksmanship	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/marksmanship	45	2140	0	mh	1.7226	dps:5.94:dps:0.29:1.723
+R	hunter/marksmanship	45	2140	12718	mh	2.6536	int:1:int:0.93:0.93,sta:1:sta:0.001:0.001,dps:5.94:dps:0.29:1.723
+R	hunter/marksmanship	45	2140	12917	mh	2.0175	int:1:int:0.93:0.93,dps:3.75:dps:0.29:1.087
+R	hunter/marksmanship	45	2225	0	mh	1.45	dps:5:dps:0.29:1.45
+R	hunter/marksmanship	45	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/marksmanship	45	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/marksmanship	45	4023	0	mh	4.4544	dps:15.36:dps:0.29:4.454
 R	hunter/marksmanship	45	5079	0	gear	0.0	
-R	hunter/marksmanship	45	6063	0	gear	0.11	armor:55:armor:0.002:0.11
-R	hunter/marksmanship	45	6540	0	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12718	gear	4.868	int:3:int:1.6:4.8,sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12719	gear	2.858	spi:3:spi:0.93:2.79,sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12720	gear	7.646000000000001	int:3:int:1.6:4.8,spi:3:spi:0.93:2.79,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12729	gear	8.056	int:5:int:1.6:8,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12730	gear	4.706	spi:5:spi:0.93:4.65,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12731	gear	0.076	sta:5:sta:0.004:0.02,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12740	gear	0.068	sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12741	gear	0.068	sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12742	gear	0.068	sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12743	gear	0.068	sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12744	gear	0.068	sta:3:sta:0.004:0.012,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12745	gear	6.464	int:4:int:1.6:6.4,sta:2:sta:0.004:0.008,armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/marksmanship	45	6557	0	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12718	gear	3.306	int:2:int:1.6:3.2,sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12719	gear	1.9660000000000002	spi:2:spi:0.93:1.86,sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12720	gear	5.158	int:2:int:1.6:3.2,spi:2:spi:0.93:1.86,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12721	gear	2.106	agi:2:agi:1:2,sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12722	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12723	gear	3.298	int:2:int:1.6:3.2,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12724	gear	5.298	agi:2:agi:1:2,int:2:int:1.6:3.2,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12725	gear	1.9580000000000002	spi:2:spi:0.93:1.86,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12726	gear	3.958	agi:2:agi:1:2,spi:2:spi:0.93:1.86,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12729	gear	4.898000000000001	int:3:int:1.6:4.8,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12730	gear	2.888	spi:3:spi:0.93:2.79,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12731	gear	0.11	sta:3:sta:0.004:0.012,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12733	gear	2.4799999999999995	ap:6:ap:0.027:0.162,ap:6:rap:0.37:2.22,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12740	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12741	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12742	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12743	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12744	gear	0.10600000000000001	sta:2:sta:0.004:0.008,armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/marksmanship	45	7047	0	gear	4.702	spi:5:spi:0.93:4.65,armor:26:armor:0.002:0.052
-R	hunter/marksmanship	45	7538	0	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12718	gear	21.378	int:13:int:1.6:20.8,sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12719	gear	12.668	spi:13:spi:0.93:12.09,sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12720	gear	33.416000000000004	int:13:int:1.6:20.8,spi:13:spi:0.93:12.09,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12721	gear	13.578	agi:13:agi:1:13,sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12722	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12723	gear	21.326	int:13:int:1.6:20.8,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12724	gear	34.326	agi:13:agi:1:13,int:13:int:1.6:20.8,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12725	gear	12.616	spi:13:spi:0.93:12.09,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12726	gear	25.616	agi:13:agi:1:13,spi:13:spi:0.93:12.09,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12729	gear	32.526	int:20:int:1.6:32,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12730	gear	19.126	spi:20:spi:0.93:18.6,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12731	gear	0.606	sta:20:sta:0.004:0.08,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12733	gear	16.406000000000002	ap:40:ap:0.027:1.08,ap:40:rap:0.37:14.8,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12740	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12741	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12742	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12743	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12744	gear	0.5780000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12745	gear	24.558	int:15:int:1.6:24,sta:8:sta:0.004:0.032,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12746	gear	31.966	int:15:int:1.6:24,spi:8:spi:0.93:7.44,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12747	gear	8.026	spi:8:spi:0.93:7.44,sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12748	gear	13.386000000000001	int:8:int:1.6:12.8,sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12749	gear	31.966	int:15:int:1.6:24,spi:8:spi:0.93:7.44,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12750	gear	8.026	spi:8:spi:0.93:7.44,sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12751	gear	12.938	agi:6:agi:1:6,ap:16:ap:0.027:0.432,ap:16:rap:0.37:5.92,sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12752	gear	8.586	agi:8:agi:1:8,sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12755	gear	0.5860000000000001	sta:15:sta:0.004:0.06,armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/marksmanship	45	8192	0	gear	11.192	agi:11:agi:1:11,sta:5:sta:0.004:0.02,armor:86:armor:0.002:0.172
-R	hunter/marksmanship	45	9834	0	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12718	gear	9.770000000000001	int:6:int:1.6:9.6,sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12719	gear	5.75	spi:6:spi:0.93:5.58,sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12720	gear	15.326000000000002	int:6:int:1.6:9.6,spi:6:spi:0.93:5.58,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12721	gear	6.17	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12722	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12723	gear	9.746000000000002	int:6:int:1.6:9.6,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12724	gear	15.746000000000002	agi:6:agi:1:6,int:6:int:1.6:9.6,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12725	gear	5.726	spi:6:spi:0.93:5.58,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12726	gear	11.726	agi:6:agi:1:6,spi:6:spi:0.93:5.58,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12729	gear	14.546000000000001	int:9:int:1.6:14.4,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12730	gear	8.516000000000002	spi:9:spi:0.93:8.37,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12731	gear	0.182	sta:9:sta:0.004:0.036,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12733	gear	7.292	ap:18:ap:0.027:0.486,ap:18:rap:0.37:6.66,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12740	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12741	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12742	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12743	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12744	gear	0.16999999999999998	sta:6:sta:0.004:0.024,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12745	gear	11.362000000000002	int:7:int:1.6:11.2,sta:4:sta:0.004:0.016,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12746	gear	15.066000000000003	int:7:int:1.6:11.2,spi:4:spi:0.93:3.72,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12747	gear	3.894	spi:4:spi:0.93:3.72,sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12748	gear	6.574	int:4:int:1.6:6.4,sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12749	gear	15.066000000000003	int:7:int:1.6:11.2,spi:4:spi:0.93:3.72,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12750	gear	3.894	spi:4:spi:0.93:3.72,sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12751	gear	5.952999999999999	agi:3:agi:1:3,ap:7:ap:0.027:0.189,ap:7:rap:0.37:2.59,sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12752	gear	4.1739999999999995	agi:4:agi:1:4,sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12753	gear	0.174	sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12755	gear	0.174	sta:7:sta:0.004:0.028,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	11187	0	gear	0.008	armor:4:armor:0.002:0.008
+R	hunter/marksmanship	45	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/marksmanship	45	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12718	gear	2.821	int:3:int:0.93:2.79,sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12719	gear	5.431	spi:3:spi:1.8:5.4,sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12720	gear	8.218000000000002	int:3:int:0.93:2.79,spi:3:spi:1.8:5.4,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12729	gear	4.678	int:5:int:0.93:4.65,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12730	gear	9.028	spi:5:spi:1.8:9,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12731	gear	0.033	sta:5:sta:0.001:0.005,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12740	gear	0.031	sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12741	gear	0.031	sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12742	gear	0.031	sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12743	gear	0.031	sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12744	gear	0.031	sta:3:sta:0.001:0.003,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12745	gear	3.75	int:4:int:0.93:3.72,sta:2:sta:0.001:0.002,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	45	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12718	gear	1.911	int:2:int:0.93:1.86,sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12719	gear	3.651	spi:2:spi:1.8:3.6,sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12720	gear	5.509	int:2:int:0.93:1.86,spi:2:spi:1.8:3.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12721	gear	2.0509999999999997	agi:2:agi:1:2,sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12722	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12723	gear	1.909	int:2:int:0.93:1.86,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12724	gear	3.9090000000000003	agi:2:agi:1:2,int:2:int:0.93:1.86,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12725	gear	3.649	spi:2:spi:1.8:3.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12726	gear	5.649	agi:2:agi:1:2,spi:2:spi:1.8:3.6,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12729	gear	2.839	int:3:int:0.93:2.79,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12730	gear	5.449000000000001	spi:3:spi:1.8:5.4,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12731	gear	0.052000000000000005	sta:3:sta:0.001:0.003,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12733	gear	2.4610000000000003	ap:6:ap:0.022:0.132,ap:6:rap:0.38:2.28,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12740	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12741	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12742	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12743	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12744	gear	0.051000000000000004	sta:2:sta:0.001:0.002,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	45	7047	0	gear	9.026	spi:5:spi:1.8:9,armor:26:armor:0.001:0.026
+R	hunter/marksmanship	45	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12718	gear	12.366	int:13:int:0.93:12.09,sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12719	gear	23.676000000000005	spi:13:spi:1.8:23.4,sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12720	gear	35.753	int:13:int:0.93:12.09,spi:13:spi:1.8:23.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12721	gear	13.276	agi:13:agi:1:13,sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12722	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12723	gear	12.353	int:13:int:0.93:12.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12724	gear	25.353	agi:13:agi:1:13,int:13:int:0.93:12.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12725	gear	23.663000000000004	spi:13:spi:1.8:23.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12726	gear	36.663000000000004	agi:13:agi:1:13,spi:13:spi:1.8:23.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12729	gear	18.863000000000003	int:20:int:0.93:18.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12730	gear	36.263	spi:20:spi:1.8:36,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12731	gear	0.28300000000000003	sta:20:sta:0.001:0.02,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12733	gear	16.343	ap:40:ap:0.022:0.88,ap:40:rap:0.38:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12740	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12741	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12742	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12743	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12744	gear	0.276	sta:13:sta:0.001:0.013,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12745	gear	14.221	int:15:int:0.93:13.95,sta:8:sta:0.001:0.008,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12746	gear	28.613000000000003	int:15:int:0.93:13.95,spi:8:spi:1.8:14.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12747	gear	14.678	spi:8:spi:1.8:14.4,sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12748	gear	7.718	int:8:int:0.93:7.44,sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12749	gear	28.613000000000003	int:15:int:0.93:13.95,spi:8:spi:1.8:14.4,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12750	gear	14.678	spi:8:spi:1.8:14.4,sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12751	gear	12.71	agi:6:agi:1:6,ap:16:ap:0.022:0.352,ap:16:rap:0.38:6.08,sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12752	gear	8.278	agi:8:agi:1:8,sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12755	gear	0.278	sta:15:sta:0.001:0.015,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	45	8192	0	gear	11.091000000000001	agi:11:agi:1:11,sta:5:sta:0.001:0.005,armor:86:armor:0.001:0.086
+R	hunter/marksmanship	45	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12718	gear	5.659000000000001	int:6:int:0.93:5.58,sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12719	gear	10.879000000000001	spi:6:spi:1.8:10.8,sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12720	gear	16.453000000000003	int:6:int:0.93:5.58,spi:6:spi:1.8:10.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12721	gear	6.079000000000001	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12722	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12723	gear	5.6530000000000005	int:6:int:0.93:5.58,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12724	gear	11.653	agi:6:agi:1:6,int:6:int:0.93:5.58,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12725	gear	10.873000000000001	spi:6:spi:1.8:10.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12726	gear	16.873	agi:6:agi:1:6,spi:6:spi:1.8:10.8,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12729	gear	8.443000000000001	int:9:int:0.93:8.37,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12730	gear	16.273	spi:9:spi:1.8:16.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12731	gear	0.08199999999999999	sta:9:sta:0.001:0.009,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12733	gear	7.309	ap:18:ap:0.022:0.396,ap:18:rap:0.38:6.84,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12740	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12741	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12742	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12743	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12744	gear	0.079	sta:6:sta:0.001:0.006,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12745	gear	6.587000000000001	int:7:int:0.93:6.51,sta:4:sta:0.001:0.004,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12746	gear	13.783000000000001	int:7:int:0.93:6.51,spi:4:spi:1.8:7.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12747	gear	7.28	spi:4:spi:1.8:7.2,sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12748	gear	3.8000000000000003	int:4:int:0.93:3.72,sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12749	gear	13.783000000000001	int:7:int:0.93:6.51,spi:4:spi:1.8:7.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12750	gear	7.28	spi:4:spi:1.8:7.2,sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12751	gear	5.894	agi:3:agi:1:3,ap:7:ap:0.022:0.154,ap:7:rap:0.38:2.66,sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12752	gear	4.08	agi:4:agi:1:4,sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12753	gear	0.08	sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12755	gear	0.08	sta:7:sta:0.001:0.007,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/marksmanship	45	11994	0	gear	0.0	
-R	hunter/marksmanship	45	11994	12718	gear	4.812	int:3:int:1.6:4.8,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12719	gear	2.802	spi:3:spi:0.93:2.79,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12720	gear	7.590000000000001	int:3:int:1.6:4.8,spi:3:spi:0.93:2.79
-R	hunter/marksmanship	45	11994	12721	gear	3.012	agi:3:agi:1:3,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12722	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12723	gear	4.800000000000001	int:3:int:1.6:4.8
-R	hunter/marksmanship	45	11994	12724	gear	7.800000000000001	agi:3:agi:1:3,int:3:int:1.6:4.8
-R	hunter/marksmanship	45	11994	12725	gear	2.79	spi:3:spi:0.93:2.79
-R	hunter/marksmanship	45	11994	12726	gear	5.79	agi:3:agi:1:3,spi:3:spi:0.93:2.79
+R	hunter/marksmanship	45	11994	12718	gear	2.793	int:3:int:0.93:2.79,sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12719	gear	5.4030000000000005	spi:3:spi:1.8:5.4,sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12720	gear	8.190000000000001	int:3:int:0.93:2.79,spi:3:spi:1.8:5.4
+R	hunter/marksmanship	45	11994	12721	gear	3.003	agi:3:agi:1:3,sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12722	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12723	gear	2.79	int:3:int:0.93:2.79
+R	hunter/marksmanship	45	11994	12724	gear	5.79	agi:3:agi:1:3,int:3:int:0.93:2.79
+R	hunter/marksmanship	45	11994	12725	gear	5.4	spi:3:spi:1.8:5.4
+R	hunter/marksmanship	45	11994	12726	gear	8.4	agi:3:agi:1:3,spi:3:spi:1.8:5.4
 R	hunter/marksmanship	45	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	45	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	45	11994	12729	gear	8.0	int:5:int:1.6:8
-R	hunter/marksmanship	45	11994	12730	gear	4.65	spi:5:spi:0.93:4.65
-R	hunter/marksmanship	45	11994	12731	gear	0.02	sta:5:sta:0.004:0.02
+R	hunter/marksmanship	45	11994	12729	gear	4.65	int:5:int:0.93:4.65
+R	hunter/marksmanship	45	11994	12730	gear	9.0	spi:5:spi:1.8:9
+R	hunter/marksmanship	45	11994	12731	gear	0.005	sta:5:sta:0.001:0.005
 R	hunter/marksmanship	45	11994	12732	gear	0.0	
-R	hunter/marksmanship	45	11994	12733	gear	3.97	ap:10:ap:0.027:0.27,ap:10:rap:0.37:3.7
+R	hunter/marksmanship	45	11994	12733	gear	4.02	ap:10:ap:0.022:0.22,ap:10:rap:0.38:3.8
 R	hunter/marksmanship	45	11994	12737	gear	0.0	
-R	hunter/marksmanship	45	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
+R	hunter/marksmanship	45	11994	12738	gear	7.6	mp5:2:mp5:3.8:7.6
 R	hunter/marksmanship	45	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/marksmanship	45	11994	12740	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12741	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12742	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12743	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	11994	12744	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	45	12790	0	mh	19.9134	dps:53.82:dps:0.37:19.913
-R	hunter/marksmanship	45	14122	0	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12718	gear	3.236	int:2:int:1.6:3.2,sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12719	gear	1.8960000000000001	spi:2:spi:0.93:1.86,sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12720	gear	5.088	int:2:int:1.6:3.2,spi:2:spi:0.93:1.86,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12729	gear	4.828	int:3:int:1.6:4.8,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12730	gear	2.818	spi:3:spi:0.93:2.79,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12731	gear	0.04	sta:3:sta:0.004:0.012,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12740	gear	0.036000000000000004	sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12741	gear	0.036000000000000004	sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12742	gear	0.036000000000000004	sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12743	gear	0.036000000000000004	sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12744	gear	0.036000000000000004	sta:2:sta:0.004:0.008,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12745	gear	3.232	int:2:int:1.6:3.2,sta:1:sta:0.004:0.004,armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/marksmanship	45	14340	0	gear	0.252	sta:19:sta:0.004:0.076,armor:88:armor:0.002:0.176
-R	hunter/marksmanship	45	14673	0	gear	9.088	agi:9:agi:1:9,sta:5:sta:0.004:0.02,armor:34:armor:0.002:0.068
-R	hunter/marksmanship	45	15235	0	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12718	mh	18.590899999999998	int:5:int:1.6:8,sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12719	mh	15.2409	spi:5:spi:0.93:4.65,sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12720	mh	23.2209	int:5:int:1.6:8,spi:5:spi:0.93:4.65,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12721	mh	15.5909	agi:5:agi:1:5,sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12722	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12723	mh	18.5709	int:5:int:1.6:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12724	mh	23.5709	agi:5:agi:1:5,int:5:int:1.6:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12725	mh	15.2209	spi:5:spi:0.93:4.65,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12726	mh	20.2209	agi:5:agi:1:5,spi:5:spi:0.93:4.65,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12727	mh	15.5709	agi:5:agi:1:5,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12728	mh	18.5709	agi:8:agi:1:8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12729	mh	23.3709	int:8:int:1.6:12.8,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12730	mh	18.0109	spi:8:spi:0.93:7.44,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12731	mh	10.6029	sta:8:sta:0.004:0.032,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12732	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12733	mh	16.9229	ap:16:ap:0.027:0.432,ap:16:rap:0.37:5.92,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12736	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12740	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12741	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12742	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12743	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12744	mh	10.5909	sta:5:sta:0.004:0.02,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12751	mh	16.3739	agi:3:agi:1:3,ap:7:ap:0.027:0.189,ap:7:rap:0.37:2.59,sta:6:sta:0.004:0.024,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12752	mh	13.594899999999999	agi:3:agi:1:3,sta:6:sta:0.004:0.024,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12753	mh	10.594899999999999	sta:6:sta:0.004:0.024,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12754	mh	10.594899999999999	sta:6:sta:0.004:0.024,dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12759	mh	10.5709	dps:28.57:dps:0.37:10.571
-R	hunter/marksmanship	45	15235	12906	mh	16.6645	int:6:int:1.6:9.6,sta:4:sta:0.004:0.016,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12908	mh	20.3685	int:6:int:1.6:9.6,spi:4:spi:0.93:3.72,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12910	mh	10.7925	spi:4:spi:0.93:3.72,sta:6:sta:0.004:0.024,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12912	mh	13.4725	int:4:int:1.6:6.4,sta:6:sta:0.004:0.024,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12913	mh	20.3685	int:6:int:1.6:9.6,spi:4:spi:0.93:3.72,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12916	mh	10.7925	spi:4:spi:0.93:3.72,sta:6:sta:0.004:0.024,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12917	mh	19.8485	int:8:int:1.6:12.8,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15235	12920	mh	19.8485	int:8:int:1.6:12.8,dps:19.05:dps:0.37:7.048
-R	hunter/marksmanship	45	15477	0	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12718	gear	1.806	int:1:int:1.6:1.6,sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12719	gear	1.1360000000000001	spi:1:spi:0.93:0.93,sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12720	gear	2.732	int:1:int:1.6:1.6,spi:1:spi:0.93:0.93,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12721	gear	1.206	agi:1:agi:1:1,sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12722	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12723	gear	1.802	int:1:int:1.6:1.6,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12724	gear	2.802	agi:1:agi:1:1,int:1:int:1.6:1.6,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12725	gear	1.1320000000000001	spi:1:spi:0.93:0.93,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12726	gear	2.132	agi:1:agi:1:1,spi:1:spi:0.93:0.93,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12729	gear	3.402	int:2:int:1.6:3.2,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12730	gear	2.0620000000000003	spi:2:spi:0.93:1.86,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12731	gear	0.21000000000000002	sta:2:sta:0.004:0.008,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12733	gear	1.79	ap:4:ap:0.027:0.108,ap:4:rap:0.37:1.48,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12740	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12741	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12742	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12743	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12744	gear	0.20600000000000002	sta:1:sta:0.004:0.004,armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/marksmanship	45	15691	0	ranged	55.88100000000001	agi:3:agi:1:3,rdps:16.03:rdps:2.7:43.281,rspeed:0.6:rspeed:16:9.6
-R	hunter/marksmanship	45	15945	0	oh	1.868	sta:2:sta:0.004:0.008,spi:2:spi:0.93:1.86
-R	hunter/marksmanship	45	16711	0	gear	23.636000000000003	agi:21:agi:1:21,sta:9:sta:0.004:0.036,hit:0.3:hit:7.9:2.37,armor:115:armor:0.002:0.23
-R	hunter/marksmanship	45	18726	0	gear	0.206	sta:15:sta:0.004:0.06,armor:73:armor:0.002:0.146
-R	hunter/marksmanship	45	19557	0	mh	7.893	sta:3:sta:0.004:0.012,dps:21.3:dps:0.37:7.881
-R	hunter/marksmanship	45	20129	0	gear	6.338	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.002:0.314
-R	hunter/marksmanship	45	20437	0	ranged	35.121	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:2.7:31.509,rspeed:0.1:rspeed:16:1.6
+R	hunter/marksmanship	45	11994	12740	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12741	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12742	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12743	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	11994	12744	gear	0.003	sta:3:sta:0.001:0.003
+R	hunter/marksmanship	45	12790	0	mh	15.6078	dps:53.82:dps:0.29:15.608
+R	hunter/marksmanship	45	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12718	gear	1.8760000000000001	int:2:int:0.93:1.86,sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12719	gear	3.6159999999999997	spi:2:spi:1.8:3.6,sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12720	gear	5.474	int:2:int:0.93:1.86,spi:2:spi:1.8:3.6,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12729	gear	2.804	int:3:int:0.93:2.79,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12730	gear	5.414000000000001	spi:3:spi:1.8:5.4,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12731	gear	0.017	sta:3:sta:0.001:0.003,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12740	gear	0.016	sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12741	gear	0.016	sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12742	gear	0.016	sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12743	gear	0.016	sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12744	gear	0.016	sta:2:sta:0.001:0.002,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12745	gear	1.875	int:2:int:0.93:1.86,sta:1:sta:0.001:0.001,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	45	14340	0	gear	0.107	sta:19:sta:0.001:0.019,armor:88:armor:0.001:0.088
+R	hunter/marksmanship	45	14673	0	gear	9.039000000000001	agi:9:agi:1:9,sta:5:sta:0.001:0.005,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	45	15235	0	mh	8.2853	dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12718	mh	12.9403	int:5:int:0.93:4.65,sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12719	mh	17.290300000000002	spi:5:spi:1.8:9,sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12720	mh	21.935299999999998	int:5:int:0.93:4.65,spi:5:spi:1.8:9,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12721	mh	13.290299999999998	agi:5:agi:1:5,sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12722	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12723	mh	12.9353	int:5:int:0.93:4.65,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12724	mh	17.935299999999998	agi:5:agi:1:5,int:5:int:0.93:4.65,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12725	mh	17.2853	spi:5:spi:1.8:9,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12726	mh	22.2853	agi:5:agi:1:5,spi:5:spi:1.8:9,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12727	mh	13.2853	agi:5:agi:1:5,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12728	mh	16.2853	agi:8:agi:1:8,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12729	mh	15.7253	int:8:int:0.93:7.44,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12730	mh	22.685299999999998	spi:8:spi:1.8:14.4,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12731	mh	8.293299999999999	sta:8:sta:0.001:0.008,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12732	mh	8.2853	dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12733	mh	14.7173	ap:16:ap:0.022:0.352,ap:16:rap:0.38:6.08,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12736	mh	8.2853	dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12740	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12741	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12742	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12743	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12744	mh	8.2903	sta:5:sta:0.001:0.005,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12751	mh	14.1053	agi:3:agi:1:3,ap:7:ap:0.022:0.154,ap:7:rap:0.38:2.66,sta:6:sta:0.001:0.006,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12752	mh	11.2913	agi:3:agi:1:3,sta:6:sta:0.001:0.006,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12753	mh	8.2913	sta:6:sta:0.001:0.006,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12754	mh	8.2913	sta:6:sta:0.001:0.006,dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12759	mh	8.2853	dps:28.57:dps:0.29:8.285
+R	hunter/marksmanship	45	15235	12906	mh	11.1085	int:6:int:0.93:5.58,sta:4:sta:0.001:0.004,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12908	mh	18.3045	int:6:int:0.93:5.58,spi:4:spi:1.8:7.2,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12910	mh	12.7305	spi:4:spi:1.8:7.2,sta:6:sta:0.001:0.006,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12912	mh	9.250499999999999	int:4:int:0.93:3.72,sta:6:sta:0.001:0.006,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12913	mh	18.3045	int:6:int:0.93:5.58,spi:4:spi:1.8:7.2,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12916	mh	12.7305	spi:4:spi:1.8:7.2,sta:6:sta:0.001:0.006,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12917	mh	12.964500000000001	int:8:int:0.93:7.44,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15235	12920	mh	12.964500000000001	int:8:int:0.93:7.44,dps:19.05:dps:0.29:5.524
+R	hunter/marksmanship	45	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12718	gear	1.032	int:1:int:0.93:0.93,sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12719	gear	1.902	spi:1:spi:1.8:1.8,sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12720	gear	2.831	int:1:int:0.93:0.93,spi:1:spi:1.8:1.8,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12721	gear	1.1019999999999999	agi:1:agi:1:1,sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12722	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12723	gear	1.0310000000000001	int:1:int:0.93:0.93,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12724	gear	2.031	agi:1:agi:1:1,int:1:int:0.93:0.93,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12725	gear	1.901	spi:1:spi:1.8:1.8,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12726	gear	2.901	agi:1:agi:1:1,spi:1:spi:1.8:1.8,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12729	gear	1.961	int:2:int:0.93:1.86,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12730	gear	3.701	spi:2:spi:1.8:3.6,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12731	gear	0.10300000000000001	sta:2:sta:0.001:0.002,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12733	gear	1.709	ap:4:ap:0.022:0.088,ap:4:rap:0.38:1.52,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12740	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12741	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12742	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12743	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12744	gear	0.10200000000000001	sta:1:sta:0.001:0.001,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	45	15691	0	ranged	55.470000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3:48.09,rspeed:0.6:rspeed:7.3:4.38
+R	hunter/marksmanship	45	15945	0	oh	3.602	sta:2:sta:0.001:0.002,spi:2:spi:1.8:3.6
+R	hunter/marksmanship	45	16711	0	gear	23.674	agi:21:agi:1:21,sta:9:sta:0.001:0.009,hit:0.3:hit:8.5:2.55,armor:115:armor:0.001:0.115
+R	hunter/marksmanship	45	18726	0	gear	0.088	sta:15:sta:0.001:0.015,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	45	19557	0	mh	6.18	sta:3:sta:0.001:0.003,dps:21.3:dps:0.29:6.177
+R	hunter/marksmanship	45	20129	0	gear	6.163	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:157:armor:0.001:0.157
+R	hunter/marksmanship	45	20437	0	ranged	37.743	agi:2:agi:1:2,sta:3:sta:0.001:0.003,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:7.3:0.73
 R	hunter/marksmanship	45	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	45	22967	0	gear	0.886	sta:25:sta:0.004:0.1,armor:393:armor:0.002:0.786
-R	hunter/marksmanship	45	250490	0	gear	0.396	sta:7:sta:0.004:0.028,armor:184:armor:0.002:0.368
-R	hunter/marksmanship	45	252506	0	gear	8.562	sta:10:sta:0.004:0.04,spi:9:spi:0.93:8.37,armor:76:armor:0.002:0.152
-R	hunter/marksmanship	45	254109	0	gear	14.56	int:9:int:1.6:14.4,sta:13:sta:0.004:0.052,armor:54:armor:0.002:0.108
-R	hunter/marksmanship	45	270032	0	gear	4.086	sta:7:sta:0.004:0.028,ap:10:ap:0.027:0.27,ap:10:rap:0.37:3.7,armor:44:armor:0.002:0.088
-R	hunter/marksmanship	45	271955	0	gear	35.443999999999996	agi:27:agi:1:27,sta:12:sta:0.004:0.048,crit:1:crit:8.1:8.1,armor:148:armor:0.002:0.296
-R	hunter/marksmanship	45	272957	0	gear	43.87200000000001	int:27:int:1.6:43.2,sta:12:sta:0.004:0.048,armor:312:armor:0.002:0.624
-R	hunter/marksmanship	45	274645	0	gear	0.10400000000000001	sta:9:sta:0.004:0.036,armor:34:armor:0.002:0.068
-R	hunter/marksmanship	45	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
-R	hunter/marksmanship	45	280081	0	gear	4.2139999999999995	crit:0.5:crit:8.1:4.05,sta:13:sta:0.004:0.052,armor:56:armor:0.002:0.112
-R	hunter/marksmanship	45	282558	0	gear	21.630000000000003	sta:24:sta:0.004:0.096,int:7:int:1.6:11.2,mp5:6:mp5:1.7:10.2,armor:67:armor:0.002:0.134
-R	hunter/marksmanship	45	286597	0	gear	10.23	spi:11:spi:0.93:10.23
-R	hunter/marksmanship	55	25	0	mh	0.4935	dps:1.05:dps:0.47:0.493
-R	hunter/marksmanship	55	1315	0	gear	15.015	sta:10:sta:0.0015:0.015,spi:15:spi:1:15
-R	hunter/marksmanship	55	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/marksmanship	55	2140	0	mh	2.7918	dps:5.94:dps:0.47:2.792
-R	hunter/marksmanship	55	2140	12718	mh	4.5933	int:1:int:1.8:1.8,sta:1:sta:0.0015:0.002,dps:5.94:dps:0.47:2.792
-R	hunter/marksmanship	55	2140	12917	mh	3.5625	int:1:int:1.8:1.8,dps:3.75:dps:0.47:1.762
-R	hunter/marksmanship	55	2225	0	mh	2.3499999999999996	dps:5:dps:0.47:2.35
-R	hunter/marksmanship	55	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/marksmanship	55	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/marksmanship	55	4023	0	mh	7.219199999999999	dps:15.36:dps:0.47:7.219
+R	hunter/marksmanship	45	22967	0	gear	0.41800000000000004	sta:25:sta:0.001:0.025,armor:393:armor:0.001:0.393
+R	hunter/marksmanship	45	250490	0	gear	0.191	sta:7:sta:0.001:0.007,armor:184:armor:0.001:0.184
+R	hunter/marksmanship	45	252506	0	gear	16.286	sta:10:sta:0.001:0.01,spi:9:spi:1.8:16.2,armor:76:armor:0.001:0.076
+R	hunter/marksmanship	45	254109	0	gear	8.437000000000001	int:9:int:0.93:8.37,sta:13:sta:0.001:0.013,armor:54:armor:0.001:0.054
+R	hunter/marksmanship	45	270032	0	gear	4.071	sta:7:sta:0.001:0.007,ap:10:ap:0.022:0.22,ap:10:rap:0.38:3.8,armor:44:armor:0.001:0.044
+R	hunter/marksmanship	45	271955	0	gear	35.46	agi:27:agi:1:27,sta:12:sta:0.001:0.012,crit:1:crit:8.3:8.3,armor:148:armor:0.001:0.148
+R	hunter/marksmanship	45	272957	0	gear	25.434000000000005	int:27:int:0.93:25.11,sta:12:sta:0.001:0.012,armor:312:armor:0.001:0.312
+R	hunter/marksmanship	45	274645	0	gear	0.043000000000000003	sta:9:sta:0.001:0.009,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	45	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/marksmanship	45	280081	0	gear	4.219	crit:0.5:crit:8.3:4.15,sta:13:sta:0.001:0.013,armor:56:armor:0.001:0.056
+R	hunter/marksmanship	45	282558	0	gear	29.400999999999996	sta:24:sta:0.001:0.024,int:7:int:0.93:6.51,mp5:6:mp5:3.8:22.8,armor:67:armor:0.001:0.067
+R	hunter/marksmanship	45	286597	0	gear	19.8	spi:11:spi:1.8:19.8
+R	hunter/marksmanship	55	25	0	mh	0.3675	dps:1.05:dps:0.35:0.367
+R	hunter/marksmanship	55	1315	0	gear	22.53	sta:10:sta:0.003:0.03,spi:15:spi:1.5:22.5
+R	hunter/marksmanship	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/marksmanship	55	2140	0	mh	2.079	dps:5.94:dps:0.35:2.079
+R	hunter/marksmanship	55	2140	12718	mh	2.862	int:1:int:0.78:0.78,sta:1:sta:0.003:0.003,dps:5.94:dps:0.35:2.079
+R	hunter/marksmanship	55	2140	12917	mh	2.0925000000000002	int:1:int:0.78:0.78,dps:3.75:dps:0.35:1.312
+R	hunter/marksmanship	55	2225	0	mh	1.75	dps:5:dps:0.35:1.75
+R	hunter/marksmanship	55	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/marksmanship	55	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/marksmanship	55	4023	0	mh	5.3759999999999994	dps:15.36:dps:0.35:5.376
 R	hunter/marksmanship	55	5079	0	gear	0.0	
-R	hunter/marksmanship	55	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/marksmanship	55	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12718	gear	5.4885	int:3:int:1.8:5.4,sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12719	gear	3.0885000000000002	spi:3:spi:1:3,sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12720	gear	8.484	int:3:int:1.8:5.4,spi:3:spi:1:3,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12729	gear	9.084	int:5:int:1.8:9,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12730	gear	5.084	spi:5:spi:1:5,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12731	gear	0.0915	sta:5:sta:0.0015:0.007,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12740	gear	0.08850000000000001	sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12741	gear	0.08850000000000001	sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12742	gear	0.08850000000000001	sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12743	gear	0.08850000000000001	sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12744	gear	0.08850000000000001	sta:3:sta:0.0015:0.005,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12745	gear	7.287	int:4:int:1.8:7.2,sta:2:sta:0.0015:0.003,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	55	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12718	gear	3.75	int:2:int:1.8:3.6,sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12719	gear	2.15	spi:2:spi:1:2,sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12720	gear	5.747	int:2:int:1.8:3.6,spi:2:spi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12721	gear	2.15	agi:2:agi:1:2,sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12722	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12723	gear	3.747	int:2:int:1.8:3.6,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12724	gear	5.747	agi:2:agi:1:2,int:2:int:1.8:3.6,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12725	gear	2.147	spi:2:spi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12726	gear	4.147	agi:2:agi:1:2,spi:2:spi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12729	gear	5.547000000000001	int:3:int:1.8:5.4,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12730	gear	3.147	spi:3:spi:1:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12731	gear	0.1515	sta:3:sta:0.0015:0.005,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12733	gear	2.541	ap:6:ap:0.019:0.114,ap:6:rap:0.38:2.28,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12740	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12741	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12742	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12743	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12744	gear	0.15	sta:2:sta:0.0015:0.003,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	55	7047	0	gear	5.078	spi:5:spi:1:5,armor:26:armor:0.003:0.078
-R	hunter/marksmanship	55	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12718	gear	24.208500000000004	int:13:int:1.8:23.4,sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12719	gear	13.8085	spi:13:spi:1:13,sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12720	gear	37.18900000000001	int:13:int:1.8:23.4,spi:13:spi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12721	gear	13.8085	agi:13:agi:1:13,sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12722	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12723	gear	24.189000000000004	int:13:int:1.8:23.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12724	gear	37.18900000000001	agi:13:agi:1:13,int:13:int:1.8:23.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12725	gear	13.789	spi:13:spi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12726	gear	26.789	agi:13:agi:1:13,spi:13:spi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12729	gear	36.789	int:20:int:1.8:36,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12730	gear	20.789	spi:20:spi:1:20,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12731	gear	0.8190000000000001	sta:20:sta:0.0015:0.03,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12733	gear	16.749	ap:40:ap:0.019:0.76,ap:40:rap:0.38:15.2,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12740	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12741	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12742	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12743	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12744	gear	0.8085	sta:13:sta:0.0015:0.019,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12745	gear	27.801000000000002	int:15:int:1.8:27,sta:8:sta:0.0015:0.012,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12746	gear	35.789	int:15:int:1.8:27,spi:8:spi:1:8,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12747	gear	8.8115	spi:8:spi:1:8,sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12748	gear	15.211500000000001	int:8:int:1.8:14.4,sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12749	gear	35.789	int:15:int:1.8:27,spi:8:spi:1:8,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12750	gear	8.8115	spi:8:spi:1:8,sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12751	gear	13.195500000000001	agi:6:agi:1:6,ap:16:ap:0.019:0.304,ap:16:rap:0.38:6.08,sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12752	gear	8.8115	agi:8:agi:1:8,sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12755	gear	0.8115	sta:15:sta:0.0015:0.022,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	55	8192	0	gear	11.2655	agi:11:agi:1:11,sta:5:sta:0.0015:0.007,armor:86:armor:0.003:0.258
-R	hunter/marksmanship	55	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12718	gear	11.028	int:6:int:1.8:10.8,sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12719	gear	6.228000000000001	spi:6:spi:1:6,sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12720	gear	17.019000000000002	int:6:int:1.8:10.8,spi:6:spi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12721	gear	6.228000000000001	agi:6:agi:1:6,sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12722	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12723	gear	11.019	int:6:int:1.8:10.8,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12724	gear	17.019000000000002	agi:6:agi:1:6,int:6:int:1.8:10.8,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12725	gear	6.219	spi:6:spi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12726	gear	12.219	agi:6:agi:1:6,spi:6:spi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12729	gear	16.419	int:9:int:1.8:16.2,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12730	gear	9.219	spi:9:spi:1:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12731	gear	0.2325	sta:9:sta:0.0015:0.013,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12733	gear	7.401	ap:18:ap:0.019:0.342,ap:18:rap:0.38:6.84,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12740	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12741	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12742	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12743	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12744	gear	0.228	sta:6:sta:0.0015:0.009,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12745	gear	12.825	int:7:int:1.8:12.6,sta:4:sta:0.0015:0.006,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12746	gear	16.819000000000003	int:7:int:1.8:12.6,spi:4:spi:1:4,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12747	gear	4.229500000000001	spi:4:spi:1:4,sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12748	gear	7.429500000000001	int:4:int:1.8:7.2,sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12749	gear	16.819000000000003	int:7:int:1.8:12.6,spi:4:spi:1:4,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12750	gear	4.229500000000001	spi:4:spi:1:4,sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12751	gear	6.022500000000001	agi:3:agi:1:3,ap:7:ap:0.019:0.133,ap:7:rap:0.38:2.66,sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12752	gear	4.229500000000001	agi:4:agi:1:4,sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12753	gear	0.2295	sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12755	gear	0.2295	sta:7:sta:0.0015:0.011,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/marksmanship	55	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/marksmanship	55	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12718	gear	2.377	int:3:int:0.78:2.34,sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12719	gear	4.537	spi:3:spi:1.5:4.5,sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12720	gear	6.867999999999999	int:3:int:0.78:2.34,spi:3:spi:1.5:4.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12729	gear	3.9280000000000004	int:5:int:0.78:3.9,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12730	gear	7.528	spi:5:spi:1.5:7.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12731	gear	0.043	sta:5:sta:0.003:0.015,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12740	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12741	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12742	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12743	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12744	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12745	gear	3.154	int:4:int:0.78:3.12,sta:2:sta:0.003:0.006,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	55	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12718	gear	1.615	int:2:int:0.78:1.56,sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12719	gear	3.0549999999999997	spi:2:spi:1.5:3,sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12720	gear	4.609000000000001	int:2:int:0.78:1.56,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12721	gear	2.0549999999999997	agi:2:agi:1:2,sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12722	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12723	gear	1.609	int:2:int:0.78:1.56,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12724	gear	3.609	agi:2:agi:1:2,int:2:int:0.78:1.56,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12725	gear	3.049	spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12726	gear	5.049	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12729	gear	2.389	int:3:int:0.78:2.34,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12730	gear	4.549	spi:3:spi:1.5:4.5,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12731	gear	0.058	sta:3:sta:0.003:0.009,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12733	gear	2.4130000000000003	ap:6:ap:0.014:0.084,ap:6:rap:0.38:2.28,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12740	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12741	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12742	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12743	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12744	gear	0.055	sta:2:sta:0.003:0.006,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	55	7047	0	gear	7.526	spi:5:spi:1.5:7.5,armor:26:armor:0.001:0.026
+R	hunter/marksmanship	55	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12718	gear	10.442	int:13:int:0.78:10.14,sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12719	gear	19.802000000000003	spi:13:spi:1.5:19.5,sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12720	gear	29.903000000000002	int:13:int:0.78:10.14,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12721	gear	13.302	agi:13:agi:1:13,sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12722	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12723	gear	10.403	int:13:int:0.78:10.14,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12724	gear	23.403000000000002	agi:13:agi:1:13,int:13:int:0.78:10.14,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12725	gear	19.763	spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12726	gear	32.763	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12729	gear	15.863000000000001	int:20:int:0.78:15.6,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12730	gear	30.263	spi:20:spi:1.5:30,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12731	gear	0.323	sta:20:sta:0.003:0.06,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12733	gear	16.023	ap:40:ap:0.014:0.56,ap:40:rap:0.38:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12740	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12741	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12742	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12743	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12744	gear	0.302	sta:13:sta:0.003:0.039,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12745	gear	11.987	int:15:int:0.78:11.7,sta:8:sta:0.003:0.024,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12746	gear	23.963000000000005	int:15:int:0.78:11.7,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12747	gear	12.308	spi:8:spi:1.5:12,sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12748	gear	6.548	int:8:int:0.78:6.24,sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12749	gear	23.963000000000005	int:15:int:0.78:11.7,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12750	gear	12.308	spi:8:spi:1.5:12,sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12751	gear	12.612	agi:6:agi:1:6,ap:16:ap:0.014:0.224,ap:16:rap:0.38:6.08,sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12752	gear	8.308	agi:8:agi:1:8,sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12755	gear	0.308	sta:15:sta:0.003:0.045,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	55	8192	0	gear	11.101	agi:11:agi:1:11,sta:5:sta:0.003:0.015,armor:86:armor:0.001:0.086
+R	hunter/marksmanship	55	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12718	gear	4.771	int:6:int:0.78:4.68,sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12719	gear	9.091000000000001	spi:6:spi:1.5:9,sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12720	gear	13.753	int:6:int:0.78:4.68,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12721	gear	6.091	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12722	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12723	gear	4.753	int:6:int:0.78:4.68,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12724	gear	10.753	agi:6:agi:1:6,int:6:int:0.78:4.68,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12725	gear	9.073	spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12726	gear	15.073	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12729	gear	7.093000000000001	int:9:int:0.78:7.02,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12730	gear	13.573	spi:9:spi:1.5:13.5,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12731	gear	0.09999999999999999	sta:9:sta:0.003:0.027,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12733	gear	7.165	ap:18:ap:0.014:0.252,ap:18:rap:0.38:6.84,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12740	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12741	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12742	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12743	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12744	gear	0.091	sta:6:sta:0.003:0.018,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12745	gear	5.545	int:7:int:0.78:5.46,sta:4:sta:0.003:0.012,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12746	gear	11.533000000000001	int:7:int:0.78:5.46,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12747	gear	6.094	spi:4:spi:1.5:6,sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12748	gear	3.214	int:4:int:0.78:3.12,sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12749	gear	11.533000000000001	int:7:int:0.78:5.46,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12750	gear	6.094	spi:4:spi:1.5:6,sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12751	gear	5.852	agi:3:agi:1:3,ap:7:ap:0.014:0.098,ap:7:rap:0.38:2.66,sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12752	gear	4.094	agi:4:agi:1:4,sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12753	gear	0.094	sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12755	gear	0.094	sta:7:sta:0.003:0.021,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/marksmanship	55	11994	0	gear	0.0	
-R	hunter/marksmanship	55	11994	12718	gear	5.4045000000000005	int:3:int:1.8:5.4,sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12719	gear	3.0045	spi:3:spi:1:3,sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12720	gear	8.4	int:3:int:1.8:5.4,spi:3:spi:1:3
-R	hunter/marksmanship	55	11994	12721	gear	3.0045	agi:3:agi:1:3,sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12722	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12723	gear	5.4	int:3:int:1.8:5.4
-R	hunter/marksmanship	55	11994	12724	gear	8.4	agi:3:agi:1:3,int:3:int:1.8:5.4
-R	hunter/marksmanship	55	11994	12725	gear	3.0	spi:3:spi:1:3
-R	hunter/marksmanship	55	11994	12726	gear	6.0	agi:3:agi:1:3,spi:3:spi:1:3
+R	hunter/marksmanship	55	11994	12718	gear	2.3489999999999998	int:3:int:0.78:2.34,sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12719	gear	4.509	spi:3:spi:1.5:4.5,sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12720	gear	6.84	int:3:int:0.78:2.34,spi:3:spi:1.5:4.5
+R	hunter/marksmanship	55	11994	12721	gear	3.009	agi:3:agi:1:3,sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12722	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12723	gear	2.34	int:3:int:0.78:2.34
+R	hunter/marksmanship	55	11994	12724	gear	5.34	agi:3:agi:1:3,int:3:int:0.78:2.34
+R	hunter/marksmanship	55	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
+R	hunter/marksmanship	55	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
 R	hunter/marksmanship	55	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	55	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	55	11994	12729	gear	9.0	int:5:int:1.8:9
-R	hunter/marksmanship	55	11994	12730	gear	5.0	spi:5:spi:1:5
-R	hunter/marksmanship	55	11994	12731	gear	0.0075	sta:5:sta:0.0015:0.007
+R	hunter/marksmanship	55	11994	12729	gear	3.9000000000000004	int:5:int:0.78:3.9
+R	hunter/marksmanship	55	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
+R	hunter/marksmanship	55	11994	12731	gear	0.015	sta:5:sta:0.003:0.015
 R	hunter/marksmanship	55	11994	12732	gear	0.0	
-R	hunter/marksmanship	55	11994	12733	gear	3.9899999999999998	ap:10:ap:0.019:0.19,ap:10:rap:0.38:3.8
+R	hunter/marksmanship	55	11994	12733	gear	3.94	ap:10:ap:0.014:0.14,ap:10:rap:0.38:3.8
 R	hunter/marksmanship	55	11994	12737	gear	0.0	
-R	hunter/marksmanship	55	11994	12738	gear	4.6	mp5:2:mp5:2.3:4.6
+R	hunter/marksmanship	55	11994	12738	gear	6.4	mp5:2:mp5:3.2:6.4
 R	hunter/marksmanship	55	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/marksmanship	55	11994	12740	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12741	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12742	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12743	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	11994	12744	gear	0.0045000000000000005	sta:3:sta:0.0015:0.005
-R	hunter/marksmanship	55	12790	0	mh	25.295399999999997	dps:53.82:dps:0.47:25.295
-R	hunter/marksmanship	55	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12718	gear	3.645	int:2:int:1.8:3.6,sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12719	gear	2.045	spi:2:spi:1:2,sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12720	gear	5.6419999999999995	int:2:int:1.8:3.6,spi:2:spi:1:2,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12729	gear	5.442	int:3:int:1.8:5.4,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12730	gear	3.042	spi:3:spi:1:3,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12731	gear	0.0465	sta:3:sta:0.0015:0.005,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12740	gear	0.045000000000000005	sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12741	gear	0.045000000000000005	sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12742	gear	0.045000000000000005	sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12743	gear	0.045000000000000005	sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12744	gear	0.045000000000000005	sta:2:sta:0.0015:0.003,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12745	gear	3.6435	int:2:int:1.8:3.6,sta:1:sta:0.0015:0.002,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	55	14340	0	gear	0.29250000000000004	sta:19:sta:0.0015:0.029,armor:88:armor:0.003:0.264
-R	hunter/marksmanship	55	14673	0	gear	9.1095	agi:9:agi:1:9,sta:5:sta:0.0015:0.007,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	55	15235	0	mh	13.4279	dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12718	mh	22.4354	int:5:int:1.8:9,sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12719	mh	18.4354	spi:5:spi:1:5,sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12720	mh	27.4279	int:5:int:1.8:9,spi:5:spi:1:5,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12721	mh	18.4354	agi:5:agi:1:5,sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12722	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12723	mh	22.4279	int:5:int:1.8:9,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12724	mh	27.4279	agi:5:agi:1:5,int:5:int:1.8:9,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12725	mh	18.4279	spi:5:spi:1:5,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12726	mh	23.4279	agi:5:agi:1:5,spi:5:spi:1:5,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12727	mh	18.4279	agi:5:agi:1:5,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12728	mh	21.4279	agi:8:agi:1:8,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12729	mh	27.8279	int:8:int:1.8:14.4,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12730	mh	21.4279	spi:8:spi:1:8,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12731	mh	13.4399	sta:8:sta:0.0015:0.012,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12732	mh	13.4279	dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12733	mh	19.8119	ap:16:ap:0.019:0.304,ap:16:rap:0.38:6.08,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12736	mh	13.4279	dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12740	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12741	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12742	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12743	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12744	mh	13.4354	sta:5:sta:0.0015:0.007,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12751	mh	19.2299	agi:3:agi:1:3,ap:7:ap:0.019:0.133,ap:7:rap:0.38:2.66,sta:6:sta:0.0015:0.009,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12752	mh	16.436899999999998	agi:3:agi:1:3,sta:6:sta:0.0015:0.009,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12753	mh	13.4369	sta:6:sta:0.0015:0.009,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12754	mh	13.4369	sta:6:sta:0.0015:0.009,dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12759	mh	13.4279	dps:28.57:dps:0.47:13.428
-R	hunter/marksmanship	55	15235	12906	mh	19.759500000000003	int:6:int:1.8:10.8,sta:4:sta:0.0015:0.006,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12908	mh	23.753500000000003	int:6:int:1.8:10.8,spi:4:spi:1:4,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12910	mh	12.9625	spi:4:spi:1:4,sta:6:sta:0.0015:0.009,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12912	mh	16.1625	int:4:int:1.8:7.2,sta:6:sta:0.0015:0.009,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12913	mh	23.753500000000003	int:6:int:1.8:10.8,spi:4:spi:1:4,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12916	mh	12.9625	spi:4:spi:1:4,sta:6:sta:0.0015:0.009,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12917	mh	23.3535	int:8:int:1.8:14.4,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15235	12920	mh	23.3535	int:8:int:1.8:14.4,dps:19.05:dps:0.47:8.954
-R	hunter/marksmanship	55	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12718	gear	2.1045000000000003	int:1:int:1.8:1.8,sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12719	gear	1.3045	spi:1:spi:1:1,sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12720	gear	3.1029999999999998	int:1:int:1.8:1.8,spi:1:spi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12721	gear	1.3045	agi:1:agi:1:1,sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12722	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12723	gear	2.103	int:1:int:1.8:1.8,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12724	gear	3.1029999999999998	agi:1:agi:1:1,int:1:int:1.8:1.8,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12725	gear	1.303	spi:1:spi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12726	gear	2.303	agi:1:agi:1:1,spi:1:spi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12729	gear	3.903	int:2:int:1.8:3.6,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12730	gear	2.303	spi:2:spi:1:2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12731	gear	0.306	sta:2:sta:0.0015:0.003,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12733	gear	1.899	ap:4:ap:0.019:0.076,ap:4:rap:0.38:1.52,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12740	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12741	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12742	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12743	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12744	gear	0.3045	sta:1:sta:0.0015:0.002,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	55	15691	0	ranged	53.52	agi:3:agi:1:3,rdps:16.03:rdps:3:48.09,rspeed:0.45:rspeed:5.4:2.43
-R	hunter/marksmanship	55	15945	0	oh	2.003	sta:2:sta:0.0015:0.003,spi:2:spi:1:2
-R	hunter/marksmanship	55	16711	0	gear	24.3585	agi:21:agi:1:21,sta:9:sta:0.0015:0.013,hit:0.3:hit:10:3,armor:115:armor:0.003:0.345
-R	hunter/marksmanship	55	18726	0	gear	0.2415	sta:15:sta:0.0015:0.022,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	55	19557	0	mh	10.0155	sta:3:sta:0.0015:0.005,dps:21.3:dps:0.47:10.011
-R	hunter/marksmanship	55	20129	0	gear	6.48	agi:6:agi:1:6,sta:6:sta:0.0015:0.009,armor:157:armor:0.003:0.471
-R	hunter/marksmanship	55	20437	0	ranged	36.744499999999995	agi:2:agi:1:2,sta:3:sta:0.0015:0.005,rdps:11.67:rdps:3:35.01,rspeed:-0.05:rspeed:5.4:-0.27
+R	hunter/marksmanship	55	11994	12740	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12741	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12742	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12743	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	11994	12744	gear	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	55	12790	0	mh	18.837	dps:53.82:dps:0.35:18.837
+R	hunter/marksmanship	55	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12718	gear	1.58	int:2:int:0.78:1.56,sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12719	gear	3.0199999999999996	spi:2:spi:1.5:3,sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12720	gear	4.574000000000001	int:2:int:0.78:1.56,spi:2:spi:1.5:3,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12729	gear	2.3539999999999996	int:3:int:0.78:2.34,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12730	gear	4.514	spi:3:spi:1.5:4.5,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12731	gear	0.023	sta:3:sta:0.003:0.009,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12740	gear	0.02	sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12741	gear	0.02	sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12742	gear	0.02	sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12743	gear	0.02	sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12744	gear	0.02	sta:2:sta:0.003:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12745	gear	1.577	int:2:int:0.78:1.56,sta:1:sta:0.003:0.003,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	55	14340	0	gear	0.145	sta:19:sta:0.003:0.057,armor:88:armor:0.001:0.088
+R	hunter/marksmanship	55	14673	0	gear	9.049000000000001	agi:9:agi:1:9,sta:5:sta:0.003:0.015,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	55	15235	0	mh	9.9995	dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12718	mh	13.9145	int:5:int:0.78:3.9,sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12719	mh	17.514499999999998	spi:5:spi:1.5:7.5,sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12720	mh	21.3995	int:5:int:0.78:3.9,spi:5:spi:1.5:7.5,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12721	mh	15.014499999999998	agi:5:agi:1:5,sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12722	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12723	mh	13.8995	int:5:int:0.78:3.9,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12724	mh	18.8995	agi:5:agi:1:5,int:5:int:0.78:3.9,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12725	mh	17.499499999999998	spi:5:spi:1.5:7.5,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12726	mh	22.499499999999998	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12727	mh	14.9995	agi:5:agi:1:5,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12728	mh	17.999499999999998	agi:8:agi:1:8,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12729	mh	16.2395	int:8:int:0.78:6.24,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12730	mh	21.999499999999998	spi:8:spi:1.5:12,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12731	mh	10.023499999999999	sta:8:sta:0.003:0.024,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12732	mh	9.9995	dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12733	mh	16.3035	ap:16:ap:0.014:0.224,ap:16:rap:0.38:6.08,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12736	mh	9.9995	dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12740	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12741	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12742	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12743	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12744	mh	10.0145	sta:5:sta:0.003:0.015,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12751	mh	15.7755	agi:3:agi:1:3,ap:7:ap:0.014:0.098,ap:7:rap:0.38:2.66,sta:6:sta:0.003:0.018,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12752	mh	13.017499999999998	agi:3:agi:1:3,sta:6:sta:0.003:0.018,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12753	mh	10.0175	sta:6:sta:0.003:0.018,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12754	mh	10.0175	sta:6:sta:0.003:0.018,dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12759	mh	9.9995	dps:28.57:dps:0.35:9.999
+R	hunter/marksmanship	55	15235	12906	mh	11.359499999999999	int:6:int:0.78:4.68,sta:4:sta:0.003:0.012,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12908	mh	17.3475	int:6:int:0.78:4.68,spi:4:spi:1.5:6,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12910	mh	12.6855	spi:4:spi:1.5:6,sta:6:sta:0.003:0.018,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12912	mh	9.805499999999999	int:4:int:0.78:3.12,sta:6:sta:0.003:0.018,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12913	mh	17.3475	int:6:int:0.78:4.68,spi:4:spi:1.5:6,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12916	mh	12.6855	spi:4:spi:1.5:6,sta:6:sta:0.003:0.018,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12917	mh	12.907499999999999	int:8:int:0.78:6.24,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15235	12920	mh	12.907499999999999	int:8:int:0.78:6.24,dps:19.05:dps:0.35:6.667
+R	hunter/marksmanship	55	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12718	gear	0.884	int:1:int:0.78:0.78,sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12719	gear	1.6039999999999999	spi:1:spi:1.5:1.5,sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12720	gear	2.3810000000000002	int:1:int:0.78:0.78,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12721	gear	1.1039999999999999	agi:1:agi:1:1,sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12722	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12723	gear	0.881	int:1:int:0.78:0.78,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12724	gear	1.881	agi:1:agi:1:1,int:1:int:0.78:0.78,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12725	gear	1.601	spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12726	gear	2.601	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12729	gear	1.661	int:2:int:0.78:1.56,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12730	gear	3.101	spi:2:spi:1.5:3,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12731	gear	0.10700000000000001	sta:2:sta:0.003:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12733	gear	1.677	ap:4:ap:0.014:0.056,ap:4:rap:0.38:1.52,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12740	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12741	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12742	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12743	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12744	gear	0.10400000000000001	sta:1:sta:0.003:0.003,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	55	15691	0	ranged	51.07300000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.1:49.693,rspeed:0.45:rspeed:-3.6:-1.62
+R	hunter/marksmanship	55	15945	0	oh	3.006	sta:2:sta:0.003:0.006,spi:2:spi:1.5:3
+R	hunter/marksmanship	55	16711	0	gear	24.442	agi:21:agi:1:21,sta:9:sta:0.003:0.027,hit:0.3:hit:11:3.3,armor:115:armor:0.001:0.115
+R	hunter/marksmanship	55	18726	0	gear	0.118	sta:15:sta:0.003:0.045,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	55	19557	0	mh	7.464	sta:3:sta:0.003:0.009,dps:21.3:dps:0.35:7.455
+R	hunter/marksmanship	55	20129	0	gear	6.175	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.001:0.157
+R	hunter/marksmanship	55	20437	0	ranged	38.366	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3.1:36.177,rspeed:-0.05:rspeed:-3.6:0.18
 R	hunter/marksmanship	55	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	55	22967	0	gear	1.2165000000000001	sta:25:sta:0.0015:0.037,armor:393:armor:0.003:1.179
-R	hunter/marksmanship	55	250490	0	gear	0.5625	sta:7:sta:0.0015:0.011,armor:184:armor:0.003:0.552
-R	hunter/marksmanship	55	252506	0	gear	9.243	sta:10:sta:0.0015:0.015,spi:9:spi:1:9,armor:76:armor:0.003:0.228
-R	hunter/marksmanship	55	254109	0	gear	16.3815	int:9:int:1.8:16.2,sta:13:sta:0.0015:0.019,armor:54:armor:0.003:0.162
-R	hunter/marksmanship	55	270032	0	gear	4.132499999999999	sta:7:sta:0.0015:0.011,ap:10:ap:0.019:0.19,ap:10:rap:0.38:3.8,armor:44:armor:0.003:0.132
-R	hunter/marksmanship	55	271955	0	gear	37.462	agi:27:agi:1:27,sta:12:sta:0.0015:0.018,crit:1:crit:10:10,armor:148:armor:0.003:0.444
-R	hunter/marksmanship	55	272957	0	gear	49.554	int:27:int:1.8:48.6,sta:12:sta:0.0015:0.018,armor:312:armor:0.003:0.936
-R	hunter/marksmanship	55	274645	0	gear	0.1155	sta:9:sta:0.0015:0.013,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	55	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/marksmanship	55	280081	0	gear	5.1875	crit:0.5:crit:10:5,sta:13:sta:0.0015:0.019,armor:56:armor:0.003:0.168
-R	hunter/marksmanship	55	282558	0	gear	26.637	sta:24:sta:0.0015:0.036,int:7:int:1.8:12.6,mp5:6:mp5:2.3:13.8,armor:67:armor:0.003:0.201
-R	hunter/marksmanship	55	286597	0	gear	11.0	spi:11:spi:1:11
-R	hunter/marksmanship	60	25	0	mh	0.504	dps:1.05:dps:0.48:0.504
-R	hunter/marksmanship	60	1315	0	gear	12.04	sta:10:sta:0.004:0.04,spi:15:spi:0.8:12
-R	hunter/marksmanship	60	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/marksmanship	60	2140	0	mh	2.8512	dps:5.94:dps:0.48:2.851
-R	hunter/marksmanship	60	2140	12718	mh	4.3552	int:1:int:1.5:1.5,sta:1:sta:0.004:0.004,dps:5.94:dps:0.48:2.851
-R	hunter/marksmanship	60	2140	12917	mh	3.3	int:1:int:1.5:1.5,dps:3.75:dps:0.48:1.8
-R	hunter/marksmanship	60	2225	0	mh	2.4	dps:5:dps:0.48:2.4
-R	hunter/marksmanship	60	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/marksmanship	60	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/marksmanship	60	4023	0	mh	7.3728	dps:15.36:dps:0.48:7.373
+R	hunter/marksmanship	55	22967	0	gear	0.468	sta:25:sta:0.003:0.075,armor:393:armor:0.001:0.393
+R	hunter/marksmanship	55	250490	0	gear	0.205	sta:7:sta:0.003:0.021,armor:184:armor:0.001:0.184
+R	hunter/marksmanship	55	252506	0	gear	13.606	sta:10:sta:0.003:0.03,spi:9:spi:1.5:13.5,armor:76:armor:0.001:0.076
+R	hunter/marksmanship	55	254109	0	gear	7.113	int:9:int:0.78:7.02,sta:13:sta:0.003:0.039,armor:54:armor:0.001:0.054
+R	hunter/marksmanship	55	270032	0	gear	4.005	sta:7:sta:0.003:0.021,ap:10:ap:0.014:0.14,ap:10:rap:0.38:3.8,armor:44:armor:0.001:0.044
+R	hunter/marksmanship	55	271955	0	gear	37.184000000000005	agi:27:agi:1:27,sta:12:sta:0.003:0.036,crit:1:crit:10:10,armor:148:armor:0.001:0.148
+R	hunter/marksmanship	55	272957	0	gear	21.408000000000005	int:27:int:0.78:21.06,sta:12:sta:0.003:0.036,armor:312:armor:0.001:0.312
+R	hunter/marksmanship	55	274645	0	gear	0.061	sta:9:sta:0.003:0.027,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	55	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/marksmanship	55	280081	0	gear	5.095	crit:0.5:crit:10:5,sta:13:sta:0.003:0.039,armor:56:armor:0.001:0.056
+R	hunter/marksmanship	55	282558	0	gear	24.799000000000003	sta:24:sta:0.003:0.072,int:7:int:0.78:5.46,mp5:6:mp5:3.2:19.2,armor:67:armor:0.001:0.067
+R	hunter/marksmanship	55	286597	0	gear	16.5	spi:11:spi:1.5:16.5
+R	hunter/marksmanship	60	25	0	mh	0.399	dps:1.05:dps:0.38:0.399
+R	hunter/marksmanship	60	1315	0	gear	22.56	sta:10:sta:0.006:0.06,spi:15:spi:1.5:22.5
+R	hunter/marksmanship	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/marksmanship	60	2140	0	mh	2.2572	dps:5.94:dps:0.38:2.257
+R	hunter/marksmanship	60	2140	12718	mh	2.9632	int:1:int:0.7:0.7,sta:1:sta:0.006:0.006,dps:5.94:dps:0.38:2.257
+R	hunter/marksmanship	60	2140	12917	mh	2.125	int:1:int:0.7:0.7,dps:3.75:dps:0.38:1.425
+R	hunter/marksmanship	60	2225	0	mh	1.9	dps:5:dps:0.38:1.9
+R	hunter/marksmanship	60	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/marksmanship	60	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/marksmanship	60	4023	0	mh	5.8368	dps:15.36:dps:0.38:5.837
 R	hunter/marksmanship	60	5079	0	gear	0.0	
-R	hunter/marksmanship	60	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/marksmanship	60	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12718	gear	4.595999999999999	int:3:int:1.5:4.5,sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12719	gear	2.4960000000000004	spi:3:spi:0.8:2.4,sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12720	gear	6.984	int:3:int:1.5:4.5,spi:3:spi:0.8:2.4,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12729	gear	7.584	int:5:int:1.5:7.5,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12730	gear	4.084	spi:5:spi:0.8:4,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12731	gear	0.10400000000000001	sta:5:sta:0.004:0.02,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12740	gear	0.096	sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12741	gear	0.096	sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12742	gear	0.096	sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12743	gear	0.096	sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12744	gear	0.096	sta:3:sta:0.004:0.012,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12745	gear	6.092	int:4:int:1.5:6,sta:2:sta:0.004:0.008,armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/marksmanship	60	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12718	gear	3.155	int:2:int:1.5:3,sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12719	gear	1.7550000000000001	spi:2:spi:0.8:1.6,sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12720	gear	4.747	int:2:int:1.5:3,spi:2:spi:0.8:1.6,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12721	gear	2.155	agi:2:agi:1:2,sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12722	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12723	gear	3.147	int:2:int:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12724	gear	5.147	agi:2:agi:1:2,int:2:int:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12725	gear	1.747	spi:2:spi:0.8:1.6,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12726	gear	3.747	agi:2:agi:1:2,spi:2:spi:0.8:1.6,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12729	gear	4.647	int:3:int:1.5:4.5,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12730	gear	2.547	spi:3:spi:0.8:2.4,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12731	gear	0.159	sta:3:sta:0.004:0.012,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12733	gear	2.457	ap:6:ap:0.005:0.03,ap:6:rap:0.38:2.28,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12740	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12741	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12742	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12743	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12744	gear	0.155	sta:2:sta:0.004:0.008,armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/marksmanship	60	7047	0	gear	4.078	spi:5:spi:0.8:4,armor:26:armor:0.003:0.078
-R	hunter/marksmanship	60	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12718	gear	20.341	int:13:int:1.5:19.5,sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12719	gear	11.241	spi:13:spi:0.8:10.4,sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12720	gear	30.689	int:13:int:1.5:19.5,spi:13:spi:0.8:10.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12721	gear	13.841	agi:13:agi:1:13,sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12722	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12723	gear	20.289	int:13:int:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12724	gear	33.289	agi:13:agi:1:13,int:13:int:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12725	gear	11.189	spi:13:spi:0.8:10.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12726	gear	24.189	agi:13:agi:1:13,spi:13:spi:0.8:10.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12729	gear	30.789	int:20:int:1.5:30,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12730	gear	16.789	spi:20:spi:0.8:16,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12731	gear	0.869	sta:20:sta:0.004:0.08,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12733	gear	16.189	ap:40:ap:0.005:0.2,ap:40:rap:0.38:15.2,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12740	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12741	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12742	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12743	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12744	gear	0.8410000000000001	sta:13:sta:0.004:0.052,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12745	gear	23.321	int:15:int:1.5:22.5,sta:8:sta:0.004:0.032,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12746	gear	29.689	int:15:int:1.5:22.5,spi:8:spi:0.8:6.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12747	gear	7.249	spi:8:spi:0.8:6.4,sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12748	gear	12.849	int:8:int:1.5:12,sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12749	gear	29.689	int:15:int:1.5:22.5,spi:8:spi:0.8:6.4,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12750	gear	7.249	spi:8:spi:0.8:6.4,sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12751	gear	13.009	agi:6:agi:1:6,ap:16:ap:0.005:0.08,ap:16:rap:0.38:6.08,sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12752	gear	8.849	agi:8:agi:1:8,sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12755	gear	0.849	sta:15:sta:0.004:0.06,armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/marksmanship	60	8192	0	gear	11.277999999999999	agi:11:agi:1:11,sta:5:sta:0.004:0.02,armor:86:armor:0.003:0.258
-R	hunter/marksmanship	60	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12718	gear	9.242999999999999	int:6:int:1.5:9,sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12719	gear	5.043000000000001	spi:6:spi:0.8:4.8,sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12720	gear	14.019	int:6:int:1.5:9,spi:6:spi:0.8:4.8,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12721	gear	6.243	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12722	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12723	gear	9.219	int:6:int:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12724	gear	15.219	agi:6:agi:1:6,int:6:int:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12725	gear	5.019000000000001	spi:6:spi:0.8:4.8,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12726	gear	11.019	agi:6:agi:1:6,spi:6:spi:0.8:4.8,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12729	gear	13.719	int:9:int:1.5:13.5,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12730	gear	7.4190000000000005	spi:9:spi:0.8:7.2,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12731	gear	0.255	sta:9:sta:0.004:0.036,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12733	gear	7.149	ap:18:ap:0.005:0.09,ap:18:rap:0.38:6.84,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12740	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12741	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12742	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12743	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12744	gear	0.243	sta:6:sta:0.004:0.024,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12745	gear	10.735	int:7:int:1.5:10.5,sta:4:sta:0.004:0.016,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12746	gear	13.918999999999999	int:7:int:1.5:10.5,spi:4:spi:0.8:3.2,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12747	gear	3.447	spi:4:spi:0.8:3.2,sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12748	gear	6.247	int:4:int:1.5:6,sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12749	gear	13.918999999999999	int:7:int:1.5:10.5,spi:4:spi:0.8:3.2,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12750	gear	3.447	spi:4:spi:0.8:3.2,sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12751	gear	5.942	agi:3:agi:1:3,ap:7:ap:0.005:0.035,ap:7:rap:0.38:2.66,sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12752	gear	4.247	agi:4:agi:1:4,sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12753	gear	0.247	sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12755	gear	0.247	sta:7:sta:0.004:0.028,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/marksmanship	60	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/marksmanship	60	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12718	gear	2.1459999999999995	int:3:int:0.7:2.1,sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12719	gear	4.545999999999999	spi:3:spi:1.5:4.5,sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12720	gear	6.627999999999999	int:3:int:0.7:2.1,spi:3:spi:1.5:4.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12729	gear	3.528	int:5:int:0.7:3.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12730	gear	7.528	spi:5:spi:1.5:7.5,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12731	gear	0.057999999999999996	sta:5:sta:0.006:0.03,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12740	gear	0.046	sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12741	gear	0.046	sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12742	gear	0.046	sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12743	gear	0.046	sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12744	gear	0.046	sta:3:sta:0.006:0.018,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12745	gear	2.84	int:4:int:0.7:2.8,sta:2:sta:0.006:0.012,armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/marksmanship	60	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12718	gear	1.4609999999999999	int:2:int:0.7:1.4,sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12719	gear	3.061	spi:2:spi:1.5:3,sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12720	gear	4.449000000000001	int:2:int:0.7:1.4,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12721	gear	2.061	agi:2:agi:1:2,sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12722	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12723	gear	1.4489999999999998	int:2:int:0.7:1.4,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12724	gear	3.449	agi:2:agi:1:2,int:2:int:0.7:1.4,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12725	gear	3.049	spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12726	gear	5.049	agi:2:agi:1:2,spi:2:spi:1.5:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12729	gear	2.1489999999999996	int:3:int:0.7:2.1,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12730	gear	4.549	spi:3:spi:1.5:4.5,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12731	gear	0.067	sta:3:sta:0.006:0.018,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12733	gear	2.365	ap:6:ap:0.006:0.036,ap:6:rap:0.38:2.28,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12740	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12741	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12742	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12743	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12744	gear	0.061	sta:2:sta:0.006:0.012,armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/marksmanship	60	7047	0	gear	7.526	spi:5:spi:1.5:7.5,armor:26:armor:0.001:0.026
+R	hunter/marksmanship	60	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12718	gear	9.440999999999999	int:13:int:0.7:9.1,sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12719	gear	19.841	spi:13:spi:1.5:19.5,sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12720	gear	28.863000000000003	int:13:int:0.7:9.1,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12721	gear	13.341	agi:13:agi:1:13,sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12722	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12723	gear	9.363	int:13:int:0.7:9.1,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12724	gear	22.363000000000003	agi:13:agi:1:13,int:13:int:0.7:9.1,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12725	gear	19.763	spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12726	gear	32.763	agi:13:agi:1:13,spi:13:spi:1.5:19.5,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12729	gear	14.263	int:20:int:0.7:14,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12730	gear	30.263	spi:20:spi:1.5:30,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12731	gear	0.383	sta:20:sta:0.006:0.12,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12733	gear	15.703	ap:40:ap:0.006:0.24,ap:40:rap:0.38:15.2,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12740	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12741	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12742	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12743	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12744	gear	0.341	sta:13:sta:0.006:0.078,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12745	gear	10.811	int:15:int:0.7:10.5,sta:8:sta:0.006:0.048,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12746	gear	22.763	int:15:int:0.7:10.5,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12747	gear	12.353	spi:8:spi:1.5:12,sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12748	gear	5.952999999999999	int:8:int:0.7:5.6,sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12749	gear	22.763	int:15:int:0.7:10.5,spi:8:spi:1.5:12,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12750	gear	12.353	spi:8:spi:1.5:12,sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12751	gear	12.529	agi:6:agi:1:6,ap:16:ap:0.006:0.096,ap:16:rap:0.38:6.08,sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12752	gear	8.353	agi:8:agi:1:8,sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12755	gear	0.353	sta:15:sta:0.006:0.09,armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/marksmanship	60	8192	0	gear	11.116	agi:11:agi:1:11,sta:5:sta:0.006:0.03,armor:86:armor:0.001:0.086
+R	hunter/marksmanship	60	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12718	gear	4.308999999999999	int:6:int:0.7:4.2,sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12719	gear	9.109	spi:6:spi:1.5:9,sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12720	gear	13.273	int:6:int:0.7:4.2,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12721	gear	6.109	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12722	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12723	gear	4.273	int:6:int:0.7:4.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12724	gear	10.273	agi:6:agi:1:6,int:6:int:0.7:4.2,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12725	gear	9.073	spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12726	gear	15.073	agi:6:agi:1:6,spi:6:spi:1.5:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12729	gear	6.373	int:9:int:0.7:6.3,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12730	gear	13.573	spi:9:spi:1.5:13.5,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12731	gear	0.127	sta:9:sta:0.006:0.054,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12733	gear	7.021	ap:18:ap:0.006:0.108,ap:18:rap:0.38:6.84,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12740	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12741	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12742	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12743	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12744	gear	0.109	sta:6:sta:0.006:0.036,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12745	gear	4.997	int:7:int:0.7:4.9,sta:4:sta:0.006:0.024,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12746	gear	10.972999999999999	int:7:int:0.7:4.9,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12747	gear	6.115	spi:4:spi:1.5:6,sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12748	gear	2.9149999999999996	int:4:int:0.7:2.8,sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12749	gear	10.972999999999999	int:7:int:0.7:4.9,spi:4:spi:1.5:6,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12750	gear	6.115	spi:4:spi:1.5:6,sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12751	gear	5.817	agi:3:agi:1:3,ap:7:ap:0.006:0.042,ap:7:rap:0.38:2.66,sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12752	gear	4.115	agi:4:agi:1:4,sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12753	gear	0.11499999999999999	sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12755	gear	0.11499999999999999	sta:7:sta:0.006:0.042,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/marksmanship	60	11994	0	gear	0.0	
-R	hunter/marksmanship	60	11994	12718	gear	4.512	int:3:int:1.5:4.5,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12719	gear	2.4120000000000004	spi:3:spi:0.8:2.4,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12720	gear	6.9	int:3:int:1.5:4.5,spi:3:spi:0.8:2.4
-R	hunter/marksmanship	60	11994	12721	gear	3.012	agi:3:agi:1:3,sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12722	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12723	gear	4.5	int:3:int:1.5:4.5
-R	hunter/marksmanship	60	11994	12724	gear	7.5	agi:3:agi:1:3,int:3:int:1.5:4.5
-R	hunter/marksmanship	60	11994	12725	gear	2.4000000000000004	spi:3:spi:0.8:2.4
-R	hunter/marksmanship	60	11994	12726	gear	5.4	agi:3:agi:1:3,spi:3:spi:0.8:2.4
+R	hunter/marksmanship	60	11994	12718	gear	2.1179999999999994	int:3:int:0.7:2.1,sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12719	gear	4.518	spi:3:spi:1.5:4.5,sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12720	gear	6.6	int:3:int:0.7:2.1,spi:3:spi:1.5:4.5
+R	hunter/marksmanship	60	11994	12721	gear	3.018	agi:3:agi:1:3,sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12722	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12723	gear	2.0999999999999996	int:3:int:0.7:2.1
+R	hunter/marksmanship	60	11994	12724	gear	5.1	agi:3:agi:1:3,int:3:int:0.7:2.1
+R	hunter/marksmanship	60	11994	12725	gear	4.5	spi:3:spi:1.5:4.5
+R	hunter/marksmanship	60	11994	12726	gear	7.5	agi:3:agi:1:3,spi:3:spi:1.5:4.5
 R	hunter/marksmanship	60	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/marksmanship	60	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/marksmanship	60	11994	12729	gear	7.5	int:5:int:1.5:7.5
-R	hunter/marksmanship	60	11994	12730	gear	4.0	spi:5:spi:0.8:4
-R	hunter/marksmanship	60	11994	12731	gear	0.02	sta:5:sta:0.004:0.02
+R	hunter/marksmanship	60	11994	12729	gear	3.5	int:5:int:0.7:3.5
+R	hunter/marksmanship	60	11994	12730	gear	7.5	spi:5:spi:1.5:7.5
+R	hunter/marksmanship	60	11994	12731	gear	0.03	sta:5:sta:0.006:0.03
 R	hunter/marksmanship	60	11994	12732	gear	0.0	
-R	hunter/marksmanship	60	11994	12733	gear	3.8499999999999996	ap:10:ap:0.005:0.05,ap:10:rap:0.38:3.8
+R	hunter/marksmanship	60	11994	12733	gear	3.86	ap:10:ap:0.006:0.06,ap:10:rap:0.38:3.8
 R	hunter/marksmanship	60	11994	12737	gear	0.0	
-R	hunter/marksmanship	60	11994	12738	gear	3.4	mp5:2:mp5:1.7:3.4
+R	hunter/marksmanship	60	11994	12738	gear	6.4	mp5:2:mp5:3.2:6.4
 R	hunter/marksmanship	60	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/marksmanship	60	11994	12740	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12741	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12742	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12743	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	11994	12744	gear	0.012	sta:3:sta:0.004:0.012
-R	hunter/marksmanship	60	12790	0	mh	25.8336	dps:53.82:dps:0.48:25.834
-R	hunter/marksmanship	60	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12718	gear	3.05	int:2:int:1.5:3,sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12719	gear	1.6500000000000001	spi:2:spi:0.8:1.6,sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12720	gear	4.6419999999999995	int:2:int:1.5:3,spi:2:spi:0.8:1.6,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12729	gear	4.542	int:3:int:1.5:4.5,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12730	gear	2.442	spi:3:spi:0.8:2.4,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12731	gear	0.054000000000000006	sta:3:sta:0.004:0.012,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12740	gear	0.05	sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12741	gear	0.05	sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12742	gear	0.05	sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12743	gear	0.05	sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12744	gear	0.05	sta:2:sta:0.004:0.008,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12745	gear	3.046	int:2:int:1.5:3,sta:1:sta:0.004:0.004,armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/marksmanship	60	14340	0	gear	0.34	sta:19:sta:0.004:0.076,armor:88:armor:0.003:0.264
-R	hunter/marksmanship	60	14673	0	gear	9.122	agi:9:agi:1:9,sta:5:sta:0.004:0.02,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	60	15235	0	mh	13.7136	dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12718	mh	21.2336	int:5:int:1.5:7.5,sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12719	mh	17.7336	spi:5:spi:0.8:4,sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12720	mh	25.2136	int:5:int:1.5:7.5,spi:5:spi:0.8:4,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12721	mh	18.7336	agi:5:agi:1:5,sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12722	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12723	mh	21.2136	int:5:int:1.5:7.5,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12724	mh	26.2136	agi:5:agi:1:5,int:5:int:1.5:7.5,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12725	mh	17.7136	spi:5:spi:0.8:4,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12726	mh	22.7136	agi:5:agi:1:5,spi:5:spi:0.8:4,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12727	mh	18.7136	agi:5:agi:1:5,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12728	mh	21.7136	agi:8:agi:1:8,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12729	mh	25.7136	int:8:int:1.5:12,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12730	mh	20.113599999999998	spi:8:spi:0.8:6.4,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12731	mh	13.7456	sta:8:sta:0.004:0.032,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12732	mh	13.7136	dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12733	mh	19.8736	ap:16:ap:0.005:0.08,ap:16:rap:0.38:6.08,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12736	mh	13.7136	dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12740	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12741	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12742	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12743	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12744	mh	13.7336	sta:5:sta:0.004:0.02,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12751	mh	19.4326	agi:3:agi:1:3,ap:7:ap:0.005:0.035,ap:7:rap:0.38:2.66,sta:6:sta:0.004:0.024,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12752	mh	16.7376	agi:3:agi:1:3,sta:6:sta:0.004:0.024,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12753	mh	13.737599999999999	sta:6:sta:0.004:0.024,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12754	mh	13.737599999999999	sta:6:sta:0.004:0.024,dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12759	mh	13.7136	dps:28.57:dps:0.48:13.714
-R	hunter/marksmanship	60	15235	12906	mh	18.16	int:6:int:1.5:9,sta:4:sta:0.004:0.016,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12908	mh	21.344	int:6:int:1.5:9,spi:4:spi:0.8:3.2,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12910	mh	12.368	spi:4:spi:0.8:3.2,sta:6:sta:0.004:0.024,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12912	mh	15.168	int:4:int:1.5:6,sta:6:sta:0.004:0.024,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12913	mh	21.344	int:6:int:1.5:9,spi:4:spi:0.8:3.2,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12916	mh	12.368	spi:4:spi:0.8:3.2,sta:6:sta:0.004:0.024,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12917	mh	21.144	int:8:int:1.5:12,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15235	12920	mh	21.144	int:8:int:1.5:12,dps:19.05:dps:0.48:9.144
-R	hunter/marksmanship	60	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12718	gear	1.807	int:1:int:1.5:1.5,sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12719	gear	1.107	spi:1:spi:0.8:0.8,sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12720	gear	2.6029999999999998	int:1:int:1.5:1.5,spi:1:spi:0.8:0.8,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12721	gear	1.307	agi:1:agi:1:1,sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12722	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12723	gear	1.803	int:1:int:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12724	gear	2.803	agi:1:agi:1:1,int:1:int:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12725	gear	1.103	spi:1:spi:0.8:0.8,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12726	gear	2.103	agi:1:agi:1:1,spi:1:spi:0.8:0.8,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12729	gear	3.303	int:2:int:1.5:3,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12730	gear	1.903	spi:2:spi:0.8:1.6,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12731	gear	0.311	sta:2:sta:0.004:0.008,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12733	gear	1.843	ap:4:ap:0.005:0.02,ap:4:rap:0.38:1.52,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12740	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12741	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12742	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12743	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12744	gear	0.307	sta:1:sta:0.004:0.004,armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/marksmanship	60	15691	0	ranged	46.77	agi:3:agi:1:3,rdps:16.03:rdps:3:48.09,rspeed:0.6:rspeed:-7.2:-4.32
-R	hunter/marksmanship	60	15945	0	oh	1.608	sta:2:sta:0.004:0.008,spi:2:spi:0.8:1.6
-R	hunter/marksmanship	60	16711	0	gear	24.681	agi:21:agi:1:21,sta:9:sta:0.004:0.036,hit:0.3:hit:11:3.3,armor:115:armor:0.003:0.345
-R	hunter/marksmanship	60	18726	0	gear	0.279	sta:15:sta:0.004:0.06,armor:73:armor:0.003:0.219
-R	hunter/marksmanship	60	19557	0	mh	10.236	sta:3:sta:0.004:0.012,dps:21.3:dps:0.48:10.224
-R	hunter/marksmanship	60	20129	0	gear	6.495	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.003:0.471
-R	hunter/marksmanship	60	20437	0	ranged	36.302	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:-7.2:-0.72
+R	hunter/marksmanship	60	11994	12740	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12741	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12742	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12743	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	11994	12744	gear	0.018000000000000002	sta:3:sta:0.006:0.018
+R	hunter/marksmanship	60	12790	0	mh	20.4516	dps:53.82:dps:0.38:20.452
+R	hunter/marksmanship	60	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12718	gear	1.426	int:2:int:0.7:1.4,sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12719	gear	3.026	spi:2:spi:1.5:3,sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12720	gear	4.414000000000001	int:2:int:0.7:1.4,spi:2:spi:1.5:3,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12729	gear	2.1139999999999994	int:3:int:0.7:2.1,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12730	gear	4.514	spi:3:spi:1.5:4.5,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12731	gear	0.032	sta:3:sta:0.006:0.018,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12740	gear	0.026000000000000002	sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12741	gear	0.026000000000000002	sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12742	gear	0.026000000000000002	sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12743	gear	0.026000000000000002	sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12744	gear	0.026000000000000002	sta:2:sta:0.006:0.012,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12745	gear	1.42	int:2:int:0.7:1.4,sta:1:sta:0.006:0.006,armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/marksmanship	60	14340	0	gear	0.202	sta:19:sta:0.006:0.114,armor:88:armor:0.001:0.088
+R	hunter/marksmanship	60	14673	0	gear	9.064	agi:9:agi:1:9,sta:5:sta:0.006:0.03,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	60	15235	0	mh	10.8566	dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12718	mh	14.3866	int:5:int:0.7:3.5,sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12719	mh	18.3866	spi:5:spi:1.5:7.5,sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12720	mh	21.8566	int:5:int:0.7:3.5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12721	mh	15.886600000000001	agi:5:agi:1:5,sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12722	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12723	mh	14.3566	int:5:int:0.7:3.5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12724	mh	19.3566	agi:5:agi:1:5,int:5:int:0.7:3.5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12725	mh	18.3566	spi:5:spi:1.5:7.5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12726	mh	23.3566	agi:5:agi:1:5,spi:5:spi:1.5:7.5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12727	mh	15.8566	agi:5:agi:1:5,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12728	mh	18.8566	agi:8:agi:1:8,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12729	mh	16.4566	int:8:int:0.7:5.6,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12730	mh	22.8566	spi:8:spi:1.5:12,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12731	mh	10.9046	sta:8:sta:0.006:0.048,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12732	mh	10.8566	dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12733	mh	17.032600000000002	ap:16:ap:0.006:0.096,ap:16:rap:0.38:6.08,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12736	mh	10.8566	dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12740	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12741	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12742	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12743	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12744	mh	10.8866	sta:5:sta:0.006:0.03,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12751	mh	16.5946	agi:3:agi:1:3,ap:7:ap:0.006:0.042,ap:7:rap:0.38:2.66,sta:6:sta:0.006:0.036,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12752	mh	13.8926	agi:3:agi:1:3,sta:6:sta:0.006:0.036,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12753	mh	10.8926	sta:6:sta:0.006:0.036,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12754	mh	10.8926	sta:6:sta:0.006:0.036,dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12759	mh	10.8566	dps:28.57:dps:0.38:10.857
+R	hunter/marksmanship	60	15235	12906	mh	11.463000000000001	int:6:int:0.7:4.2,sta:4:sta:0.006:0.024,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12908	mh	17.439	int:6:int:0.7:4.2,spi:4:spi:1.5:6,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12910	mh	13.275	spi:4:spi:1.5:6,sta:6:sta:0.006:0.036,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12912	mh	10.075000000000001	int:4:int:0.7:2.8,sta:6:sta:0.006:0.036,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12913	mh	17.439	int:6:int:0.7:4.2,spi:4:spi:1.5:6,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12916	mh	13.275	spi:4:spi:1.5:6,sta:6:sta:0.006:0.036,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12917	mh	12.839	int:8:int:0.7:5.6,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15235	12920	mh	12.839	int:8:int:0.7:5.6,dps:19.05:dps:0.38:7.239
+R	hunter/marksmanship	60	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12718	gear	0.8069999999999999	int:1:int:0.7:0.7,sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12719	gear	1.607	spi:1:spi:1.5:1.5,sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12720	gear	2.301	int:1:int:0.7:0.7,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12721	gear	1.107	agi:1:agi:1:1,sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12722	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12723	gear	0.8009999999999999	int:1:int:0.7:0.7,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12724	gear	1.801	agi:1:agi:1:1,int:1:int:0.7:0.7,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12725	gear	1.601	spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12726	gear	2.601	agi:1:agi:1:1,spi:1:spi:1.5:1.5,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12729	gear	1.501	int:2:int:0.7:1.4,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12730	gear	3.101	spi:2:spi:1.5:3,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12731	gear	0.113	sta:2:sta:0.006:0.012,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12733	gear	1.645	ap:4:ap:0.006:0.024,ap:4:rap:0.38:1.52,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12740	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12741	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12742	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12743	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12744	gear	0.10700000000000001	sta:1:sta:0.006:0.006,armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/marksmanship	60	15691	0	ranged	48.596000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.2:51.296,rspeed:0.6:rspeed:-9.5:-5.7
+R	hunter/marksmanship	60	15945	0	oh	3.012	sta:2:sta:0.006:0.012,spi:2:spi:1.5:3
+R	hunter/marksmanship	60	16711	0	gear	24.768999999999995	agi:21:agi:1:21,sta:9:sta:0.006:0.054,hit:0.3:hit:12:3.6,armor:115:armor:0.001:0.115
+R	hunter/marksmanship	60	18726	0	gear	0.16299999999999998	sta:15:sta:0.006:0.09,armor:73:armor:0.001:0.073
+R	hunter/marksmanship	60	19557	0	mh	8.112000000000002	sta:3:sta:0.006:0.018,dps:21.3:dps:0.38:8.094
+R	hunter/marksmanship	60	20129	0	gear	6.193	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:157:armor:0.001:0.157
+R	hunter/marksmanship	60	20437	0	ranged	38.412	agi:2:agi:1:2,sta:3:sta:0.006:0.018,rdps:11.67:rdps:3.2:37.344,rspeed:0.1:rspeed:-9.5:-0.95
 R	hunter/marksmanship	60	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
-R	hunter/marksmanship	60	22967	0	gear	1.2790000000000001	sta:25:sta:0.004:0.1,armor:393:armor:0.003:1.179
-R	hunter/marksmanship	60	250490	0	gear	0.5800000000000001	sta:7:sta:0.004:0.028,armor:184:armor:0.003:0.552
-R	hunter/marksmanship	60	252506	0	gear	7.468	sta:10:sta:0.004:0.04,spi:9:spi:0.8:7.2,armor:76:armor:0.003:0.228
-R	hunter/marksmanship	60	254109	0	gear	13.714	int:9:int:1.5:13.5,sta:13:sta:0.004:0.052,armor:54:armor:0.003:0.162
-R	hunter/marksmanship	60	270032	0	gear	4.01	sta:7:sta:0.004:0.028,ap:10:ap:0.005:0.05,ap:10:rap:0.38:3.8,armor:44:armor:0.003:0.132
-R	hunter/marksmanship	60	271955	0	gear	39.492000000000004	agi:27:agi:1:27,sta:12:sta:0.004:0.048,crit:1:crit:12:12,armor:148:armor:0.003:0.444
-R	hunter/marksmanship	60	272957	0	gear	41.484	int:27:int:1.5:40.5,sta:12:sta:0.004:0.048,armor:312:armor:0.003:0.936
-R	hunter/marksmanship	60	274645	0	gear	0.138	sta:9:sta:0.004:0.036,armor:34:armor:0.003:0.102
-R	hunter/marksmanship	60	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/marksmanship	60	280081	0	gear	6.22	crit:0.5:crit:12:6,sta:13:sta:0.004:0.052,armor:56:armor:0.003:0.168
-R	hunter/marksmanship	60	282558	0	gear	20.997	sta:24:sta:0.004:0.096,int:7:int:1.5:10.5,mp5:6:mp5:1.7:10.2,armor:67:armor:0.003:0.201
-R	hunter/marksmanship	60	286597	0	gear	8.8	spi:11:spi:0.8:8.8
-R	hunter/survival	12	25	0	mh	0.462	dps:1.05:dps:0.44:0.462
-R	hunter/survival	12	1315	0	gear	33.055	sta:10:sta:0.0055:0.055,spi:15:spi:2.2:33
-R	hunter/survival	12	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/survival	12	2140	0	mh	2.6136000000000004	dps:5.94:dps:0.44:2.614
-R	hunter/survival	12	2140	12718	mh	3.2491000000000003	int:1:int:0.63:0.63,sta:1:sta:0.0055:0.005,dps:5.94:dps:0.44:2.614
-R	hunter/survival	12	2140	12917	mh	2.28	int:1:int:0.63:0.63,dps:3.75:dps:0.44:1.65
-R	hunter/survival	12	2225	0	mh	2.2	dps:5:dps:0.44:2.2
-R	hunter/survival	12	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/survival	12	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/survival	12	4023	0	mh	6.7584	dps:15.36:dps:0.44:6.758
+R	hunter/marksmanship	60	22967	0	gear	0.543	sta:25:sta:0.006:0.15,armor:393:armor:0.001:0.393
+R	hunter/marksmanship	60	250490	0	gear	0.226	sta:7:sta:0.006:0.042,armor:184:armor:0.001:0.184
+R	hunter/marksmanship	60	252506	0	gear	13.636000000000001	sta:10:sta:0.006:0.06,spi:9:spi:1.5:13.5,armor:76:armor:0.001:0.076
+R	hunter/marksmanship	60	254109	0	gear	6.432	int:9:int:0.7:6.3,sta:13:sta:0.006:0.078,armor:54:armor:0.001:0.054
+R	hunter/marksmanship	60	270032	0	gear	3.9459999999999997	sta:7:sta:0.006:0.042,ap:10:ap:0.006:0.06,ap:10:rap:0.38:3.8,armor:44:armor:0.001:0.044
+R	hunter/marksmanship	60	271955	0	gear	39.220000000000006	agi:27:agi:1:27,sta:12:sta:0.006:0.072,crit:1:crit:12:12,armor:148:armor:0.001:0.148
+R	hunter/marksmanship	60	272957	0	gear	19.284	int:27:int:0.7:18.9,sta:12:sta:0.006:0.072,armor:312:armor:0.001:0.312
+R	hunter/marksmanship	60	274645	0	gear	0.088	sta:9:sta:0.006:0.054,armor:34:armor:0.001:0.034
+R	hunter/marksmanship	60	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/marksmanship	60	280081	0	gear	6.134	crit:0.5:crit:12:6,sta:13:sta:0.006:0.078,armor:56:armor:0.001:0.056
+R	hunter/marksmanship	60	282558	0	gear	24.311000000000003	sta:24:sta:0.006:0.144,int:7:int:0.7:4.9,mp5:6:mp5:3.2:19.2,armor:67:armor:0.001:0.067
+R	hunter/marksmanship	60	286597	0	gear	16.5	spi:11:spi:1.5:16.5
+R	hunter/survival	12	25	0	mh	0.24150000000000002	dps:1.05:dps:0.23:0.242
+R	hunter/survival	12	1315	0	gear	16.64	sta:10:sta:0.014:0.14,spi:15:spi:1.1:16.5
+R	hunter/survival	12	1808	0	gear	0.111	armor:74:armor:0.0015:0.111
+R	hunter/survival	12	2140	0	mh	1.3662	dps:5.94:dps:0.23:1.366
+R	hunter/survival	12	2140	12718	mh	2.1902	int:1:int:0.81:0.81,sta:1:sta:0.014:0.014,dps:5.94:dps:0.23:1.366
+R	hunter/survival	12	2140	12917	mh	1.6725	int:1:int:0.81:0.81,dps:3.75:dps:0.23:0.863
+R	hunter/survival	12	2225	0	mh	1.1500000000000001	dps:5:dps:0.23:1.15
+R	hunter/survival	12	2614	0	gear	0.043500000000000004	armor:29:armor:0.0015:0.044
+R	hunter/survival	12	3158	0	gear	0.039	armor:26:armor:0.0015:0.039
+R	hunter/survival	12	4023	0	mh	3.5328	dps:15.36:dps:0.23:3.533
 R	hunter/survival	12	5079	0	gear	0.0	
-R	hunter/survival	12	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/survival	12	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12718	gear	1.9905000000000002	int:3:int:0.63:1.89,sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12719	gear	6.7005	spi:3:spi:2.2:6.6,sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12720	gear	8.574	int:3:int:0.63:1.89,spi:3:spi:2.2:6.6,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12729	gear	3.234	int:5:int:0.63:3.15,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12730	gear	11.084	spi:5:spi:2.2:11,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12731	gear	0.1115	sta:5:sta:0.0055:0.027,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12740	gear	0.1005	sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12741	gear	0.1005	sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12742	gear	0.1005	sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12743	gear	0.1005	sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12744	gear	0.1005	sta:3:sta:0.0055:0.017,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12745	gear	2.615	int:4:int:0.63:2.52,sta:2:sta:0.0055:0.011,armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	12	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12718	gear	1.418	int:2:int:0.63:1.26,sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12719	gear	4.558000000000001	spi:2:spi:2.2:4.4,sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12720	gear	5.807	int:2:int:0.63:1.26,spi:2:spi:2.2:4.4,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12721	gear	2.158	agi:2:agi:1:2,sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12722	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12723	gear	1.407	int:2:int:0.63:1.26,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12724	gear	3.4069999999999996	agi:2:agi:1:2,int:2:int:0.63:1.26,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12725	gear	4.547000000000001	spi:2:spi:2.2:4.4,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12726	gear	6.547000000000001	agi:2:agi:1:2,spi:2:spi:2.2:4.4,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12729	gear	2.037	int:3:int:0.63:1.89,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12730	gear	6.747000000000001	spi:3:spi:2.2:6.6,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12731	gear	0.16349999999999998	sta:3:sta:0.0055:0.017,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12733	gear	2.667	ap:6:ap:0.03:0.18,ap:6:rap:0.39:2.34,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12740	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12741	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12742	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12743	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12744	gear	0.158	sta:2:sta:0.0055:0.011,armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	12	7047	0	gear	11.078	spi:5:spi:2.2:11,armor:26:armor:0.003:0.078
-R	hunter/survival	12	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12718	gear	9.0505	int:13:int:0.63:8.19,sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12719	gear	29.460500000000003	spi:13:spi:2.2:28.6,sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12720	gear	37.579	int:13:int:0.63:8.19,spi:13:spi:2.2:28.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12721	gear	13.8605	agi:13:agi:1:13,sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12722	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12723	gear	8.979	int:13:int:0.63:8.19,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12724	gear	21.979	agi:13:agi:1:13,int:13:int:0.63:8.19,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12725	gear	29.389000000000003	spi:13:spi:2.2:28.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12726	gear	42.389	agi:13:agi:1:13,spi:13:spi:2.2:28.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12729	gear	13.389	int:20:int:0.63:12.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12730	gear	44.789	spi:20:spi:2.2:44,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12731	gear	0.899	sta:20:sta:0.0055:0.11,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12733	gear	17.589000000000002	ap:40:ap:0.03:1.2,ap:40:rap:0.39:15.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12740	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12741	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12742	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12743	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12744	gear	0.8605	sta:13:sta:0.0055:0.071,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12745	gear	10.283	int:15:int:0.63:9.45,sta:8:sta:0.0055:0.044,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12746	gear	27.839000000000002	int:15:int:0.63:9.45,spi:8:spi:2.2:17.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12747	gear	18.471500000000002	spi:8:spi:2.2:17.6,sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12748	gear	5.911499999999999	int:8:int:0.63:5.04,sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12749	gear	27.839000000000002	int:15:int:0.63:9.45,spi:8:spi:2.2:17.6,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12750	gear	18.471500000000002	spi:8:spi:2.2:17.6,sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12751	gear	13.5915	agi:6:agi:1:6,ap:16:ap:0.03:0.48,ap:16:rap:0.39:6.24,sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12752	gear	8.8715	agi:8:agi:1:8,sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12755	gear	0.8715	sta:15:sta:0.0055:0.082,armor:263:armor:0.003:0.789
-R	hunter/survival	12	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	12	8192	0	gear	11.285499999999999	agi:11:agi:1:11,sta:5:sta:0.0055:0.027,armor:86:armor:0.003:0.258
-R	hunter/survival	12	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12718	gear	4.032	int:6:int:0.63:3.78,sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12719	gear	13.452	spi:6:spi:2.2:13.2,sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12720	gear	17.199	int:6:int:0.63:3.78,spi:6:spi:2.2:13.2,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12721	gear	6.252000000000001	agi:6:agi:1:6,sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12722	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12723	gear	3.999	int:6:int:0.63:3.78,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12724	gear	9.999	agi:6:agi:1:6,int:6:int:0.63:3.78,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12725	gear	13.419	spi:6:spi:2.2:13.2,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12726	gear	19.419000000000004	agi:6:agi:1:6,spi:6:spi:2.2:13.2,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12729	gear	5.889	int:9:int:0.63:5.67,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12730	gear	20.019000000000002	spi:9:spi:2.2:19.8,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12731	gear	0.2685	sta:9:sta:0.0055:0.049,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12733	gear	7.779000000000001	ap:18:ap:0.03:0.54,ap:18:rap:0.39:7.02,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12740	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12741	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12742	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12743	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12744	gear	0.252	sta:6:sta:0.0055:0.033,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12745	gear	4.651000000000001	int:7:int:0.63:4.41,sta:4:sta:0.0055:0.022,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12746	gear	13.429	int:7:int:0.63:4.41,spi:4:spi:2.2:8.8,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12747	gear	9.057500000000001	spi:4:spi:2.2:8.8,sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12748	gear	2.7775	int:4:int:0.63:2.52,sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12749	gear	13.429	int:7:int:0.63:4.41,spi:4:spi:2.2:8.8,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12750	gear	9.057500000000001	spi:4:spi:2.2:8.8,sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12751	gear	6.1975	agi:3:agi:1:3,ap:7:ap:0.03:0.21,ap:7:rap:0.39:2.73,sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12752	gear	4.2575	agi:4:agi:1:4,sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12753	gear	0.2575	sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12755	gear	0.2575	sta:7:sta:0.0055:0.038,armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	12	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/survival	12	6063	0	gear	0.0825	armor:55:armor:0.0015:0.083
+R	hunter/survival	12	6540	0	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12718	gear	2.514	int:3:int:0.81:2.43,sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12719	gear	3.384	spi:3:spi:1.1:3.3,sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12720	gear	5.772	int:3:int:0.81:2.43,spi:3:spi:1.1:3.3,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12729	gear	4.0920000000000005	int:5:int:0.81:4.05,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12730	gear	5.542	spi:5:spi:1.1:5.5,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12731	gear	0.11200000000000002	sta:5:sta:0.014:0.07,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12734	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12735	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12740	gear	0.084	sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12741	gear	0.084	sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12742	gear	0.084	sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12743	gear	0.084	sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12744	gear	0.084	sta:3:sta:0.014:0.042,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12745	gear	3.31	int:4:int:0.81:3.24,sta:2:sta:0.014:0.028,armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12756	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12757	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12758	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12759	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6540	12761	gear	0.042	armor:28:armor:0.0015:0.042
+R	hunter/survival	12	6557	0	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12718	gear	1.7215	int:2:int:0.81:1.62,sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12719	gear	2.3015000000000003	spi:2:spi:1.1:2.2,sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12720	gear	3.8935000000000004	int:2:int:0.81:1.62,spi:2:spi:1.1:2.2,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12721	gear	2.1015	agi:2:agi:1:2,sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12722	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12723	gear	1.6935	int:2:int:0.81:1.62,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12724	gear	3.6935000000000002	agi:2:agi:1:2,int:2:int:0.81:1.62,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12725	gear	2.2735000000000003	spi:2:spi:1.1:2.2,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12726	gear	4.2735	agi:2:agi:1:2,spi:2:spi:1.1:2.2,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12727	gear	2.0735	agi:2:agi:1:2,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12728	gear	3.0735	agi:3:agi:1:3,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12729	gear	2.5035000000000003	int:3:int:0.81:2.43,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12730	gear	3.3735000000000004	spi:3:spi:1.1:3.3,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12731	gear	0.11549999999999999	sta:3:sta:0.014:0.042,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12732	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12733	gear	2.5755000000000003	ap:6:ap:0.017:0.102,ap:6:rap:0.4:2.4,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12734	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12735	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12736	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12740	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12741	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12742	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12743	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12744	gear	0.10149999999999999	sta:2:sta:0.014:0.028,armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12756	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	6557	12760	gear	0.0735	armor:49:armor:0.0015:0.073
+R	hunter/survival	12	7047	0	gear	5.539	spi:5:spi:1.1:5.5,armor:26:armor:0.0015:0.039
+R	hunter/survival	12	7538	0	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12718	gear	11.106500000000002	int:13:int:0.81:10.53,sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12719	gear	14.876500000000002	spi:13:spi:1.1:14.3,sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12720	gear	25.224500000000003	int:13:int:0.81:10.53,spi:13:spi:1.1:14.3,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12721	gear	13.576500000000001	agi:13:agi:1:13,sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12722	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12723	gear	10.924500000000002	int:13:int:0.81:10.53,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12724	gear	23.924500000000002	agi:13:agi:1:13,int:13:int:0.81:10.53,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12725	gear	14.694500000000001	spi:13:spi:1.1:14.3,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12726	gear	27.6945	agi:13:agi:1:13,spi:13:spi:1.1:14.3,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12727	gear	13.3945	agi:13:agi:1:13,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12728	gear	20.3945	agi:20:agi:1:20,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12729	gear	16.594500000000004	int:20:int:0.81:16.2,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12730	gear	22.3945	spi:20:spi:1.1:22,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12731	gear	0.6745000000000001	sta:20:sta:0.014:0.28,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12732	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12733	gear	17.0745	ap:40:ap:0.017:0.68,ap:40:rap:0.4:16,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12734	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12735	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12740	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12741	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12742	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12743	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12744	gear	0.5765	sta:13:sta:0.014:0.182,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12745	gear	12.656500000000001	int:15:int:0.81:12.15,sta:8:sta:0.014:0.112,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12746	gear	21.344500000000004	int:15:int:0.81:12.15,spi:8:spi:1.1:8.8,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12747	gear	9.404500000000002	spi:8:spi:1.1:8.8,sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12748	gear	7.0845	int:8:int:0.81:6.48,sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12749	gear	21.344500000000004	int:15:int:0.81:12.15,spi:8:spi:1.1:8.8,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12750	gear	9.404500000000002	spi:8:spi:1.1:8.8,sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12751	gear	13.276500000000002	agi:6:agi:1:6,ap:16:ap:0.017:0.272,ap:16:rap:0.4:6.4,sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12752	gear	8.604500000000002	agi:8:agi:1:8,sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12755	gear	0.6045	sta:15:sta:0.014:0.21,armor:263:armor:0.0015:0.395
+R	hunter/survival	12	7538	12760	gear	0.3945	armor:263:armor:0.0015:0.395
+R	hunter/survival	12	8192	0	gear	11.199	agi:11:agi:1:11,sta:5:sta:0.014:0.07,armor:86:armor:0.0015:0.129
+R	hunter/survival	12	9834	0	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12718	gear	5.0535	int:6:int:0.81:4.86,sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12719	gear	6.7935	spi:6:spi:1.1:6.6,sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12720	gear	11.569500000000001	int:6:int:0.81:4.86,spi:6:spi:1.1:6.6,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12721	gear	6.193499999999999	agi:6:agi:1:6,sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12722	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12723	gear	4.9695	int:6:int:0.81:4.86,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12724	gear	10.9695	agi:6:agi:1:6,int:6:int:0.81:4.86,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12725	gear	6.7095	spi:6:spi:1.1:6.6,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12726	gear	12.709500000000002	agi:6:agi:1:6,spi:6:spi:1.1:6.6,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12727	gear	6.1095	agi:6:agi:1:6,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12728	gear	9.1095	agi:9:agi:1:9,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12729	gear	7.399500000000001	int:9:int:0.81:7.29,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12730	gear	10.009500000000001	spi:9:spi:1.1:9.9,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12731	gear	0.2355	sta:9:sta:0.014:0.126,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12732	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12733	gear	7.6155	ap:18:ap:0.017:0.306,ap:18:rap:0.4:7.2,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12734	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12735	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12736	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12740	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12741	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12742	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12743	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12744	gear	0.1935	sta:6:sta:0.014:0.084,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12745	gear	5.8355	int:7:int:0.81:5.67,sta:4:sta:0.014:0.056,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12746	gear	10.1795	int:7:int:0.81:5.67,spi:4:spi:1.1:4.4,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12747	gear	4.6075	spi:4:spi:1.1:4.4,sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12748	gear	3.4475000000000002	int:4:int:0.81:3.24,sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12749	gear	10.1795	int:7:int:0.81:5.67,spi:4:spi:1.1:4.4,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12750	gear	4.6075	spi:4:spi:1.1:4.4,sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12751	gear	6.1265	agi:3:agi:1:3,ap:7:ap:0.017:0.119,ap:7:rap:0.4:2.8,sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12752	gear	4.2075	agi:4:agi:1:4,sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12753	gear	0.20750000000000002	sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12755	gear	0.20750000000000002	sta:7:sta:0.014:0.098,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12756	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	9834	12760	gear	0.1095	armor:73:armor:0.0015:0.11
+R	hunter/survival	12	11187	0	gear	0.006	armor:4:armor:0.0015:0.006
 R	hunter/survival	12	11994	0	gear	0.0	
-R	hunter/survival	12	11994	12718	gear	1.9065	int:3:int:0.63:1.89,sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12719	gear	6.6165	spi:3:spi:2.2:6.6,sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12720	gear	8.49	int:3:int:0.63:1.89,spi:3:spi:2.2:6.6
-R	hunter/survival	12	11994	12721	gear	3.0165	agi:3:agi:1:3,sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12722	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12723	gear	1.8900000000000001	int:3:int:0.63:1.89
-R	hunter/survival	12	11994	12724	gear	4.890000000000001	agi:3:agi:1:3,int:3:int:0.63:1.89
-R	hunter/survival	12	11994	12725	gear	6.6000000000000005	spi:3:spi:2.2:6.6
-R	hunter/survival	12	11994	12726	gear	9.600000000000001	agi:3:agi:1:3,spi:3:spi:2.2:6.6
+R	hunter/survival	12	11994	12718	gear	2.472	int:3:int:0.81:2.43,sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12719	gear	3.342	spi:3:spi:1.1:3.3,sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12720	gear	5.73	int:3:int:0.81:2.43,spi:3:spi:1.1:3.3
+R	hunter/survival	12	11994	12721	gear	3.042	agi:3:agi:1:3,sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12722	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12723	gear	2.43	int:3:int:0.81:2.43
+R	hunter/survival	12	11994	12724	gear	5.43	agi:3:agi:1:3,int:3:int:0.81:2.43
+R	hunter/survival	12	11994	12725	gear	3.3000000000000003	spi:3:spi:1.1:3.3
+R	hunter/survival	12	11994	12726	gear	6.300000000000001	agi:3:agi:1:3,spi:3:spi:1.1:3.3
 R	hunter/survival	12	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	12	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	12	11994	12729	gear	3.15	int:5:int:0.63:3.15
-R	hunter/survival	12	11994	12730	gear	11.0	spi:5:spi:2.2:11
-R	hunter/survival	12	11994	12731	gear	0.027499999999999997	sta:5:sta:0.0055:0.027
+R	hunter/survival	12	11994	12729	gear	4.050000000000001	int:5:int:0.81:4.05
+R	hunter/survival	12	11994	12730	gear	5.5	spi:5:spi:1.1:5.5
+R	hunter/survival	12	11994	12731	gear	0.07	sta:5:sta:0.014:0.07
 R	hunter/survival	12	11994	12732	gear	0.0	
-R	hunter/survival	12	11994	12733	gear	4.2	ap:10:ap:0.03:0.3,ap:10:rap:0.39:3.9
+R	hunter/survival	12	11994	12733	gear	4.17	ap:10:ap:0.017:0.17,ap:10:rap:0.4:4
 R	hunter/survival	12	11994	12737	gear	0.0	
-R	hunter/survival	12	11994	12738	gear	8.4	mp5:2:mp5:4.2:8.4
+R	hunter/survival	12	11994	12738	gear	4.0	mp5:2:mp5:2:4
 R	hunter/survival	12	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	12	11994	12740	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12741	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12742	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12743	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	11994	12744	gear	0.0165	sta:3:sta:0.0055:0.017
-R	hunter/survival	12	12790	0	mh	23.6808	dps:53.82:dps:0.44:23.681
-R	hunter/survival	12	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12718	gear	1.313	int:2:int:0.63:1.26,sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12719	gear	4.453	spi:2:spi:2.2:4.4,sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12720	gear	5.702	int:2:int:0.63:1.26,spi:2:spi:2.2:4.4,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12729	gear	1.9320000000000002	int:3:int:0.63:1.89,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12730	gear	6.642	spi:3:spi:2.2:6.6,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12731	gear	0.0585	sta:3:sta:0.0055:0.017,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12740	gear	0.053000000000000005	sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12741	gear	0.053000000000000005	sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12742	gear	0.053000000000000005	sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12743	gear	0.053000000000000005	sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12744	gear	0.053000000000000005	sta:2:sta:0.0055:0.011,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12745	gear	1.3075	int:2:int:0.63:1.26,sta:1:sta:0.0055:0.005,armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	12	14340	0	gear	0.3685	sta:19:sta:0.0055:0.104,armor:88:armor:0.003:0.264
-R	hunter/survival	12	14673	0	gear	9.1295	agi:9:agi:1:9,sta:5:sta:0.0055:0.027,armor:34:armor:0.003:0.102
-R	hunter/survival	12	15235	0	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12718	mh	15.7483	int:5:int:0.63:3.15,sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12719	mh	23.598300000000002	spi:5:spi:2.2:11,sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12720	mh	26.7208	int:5:int:0.63:3.15,spi:5:spi:2.2:11,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12721	mh	17.598300000000002	agi:5:agi:1:5,sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12722	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12723	mh	15.7208	int:5:int:0.63:3.15,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12724	mh	20.7208	agi:5:agi:1:5,int:5:int:0.63:3.15,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12725	mh	23.5708	spi:5:spi:2.2:11,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12726	mh	28.5708	agi:5:agi:1:5,spi:5:spi:2.2:11,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12727	mh	17.5708	agi:5:agi:1:5,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12728	mh	20.5708	agi:8:agi:1:8,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12729	mh	17.6108	int:8:int:0.63:5.04,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12730	mh	30.1708	spi:8:spi:2.2:17.6,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12731	mh	12.6148	sta:8:sta:0.0055:0.044,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12732	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12733	mh	19.2908	ap:16:ap:0.03:0.48,ap:16:rap:0.39:6.24,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12736	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12740	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12741	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12742	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12743	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12744	mh	12.5983	sta:5:sta:0.0055:0.027,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12751	mh	18.5438	agi:3:agi:1:3,ap:7:ap:0.03:0.21,ap:7:rap:0.39:2.73,sta:6:sta:0.0055:0.033,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12752	mh	15.6038	agi:3:agi:1:3,sta:6:sta:0.0055:0.033,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12753	mh	12.6038	sta:6:sta:0.0055:0.033,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12754	mh	12.6038	sta:6:sta:0.0055:0.033,dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12759	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	12	15235	12906	mh	12.184	int:6:int:0.63:3.78,sta:4:sta:0.0055:0.022,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12908	mh	20.962000000000003	int:6:int:0.63:3.78,spi:4:spi:2.2:8.8,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12910	mh	17.215	spi:4:spi:2.2:8.8,sta:6:sta:0.0055:0.033,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12912	mh	10.934999999999999	int:4:int:0.63:2.52,sta:6:sta:0.0055:0.033,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12913	mh	20.962000000000003	int:6:int:0.63:3.78,spi:4:spi:2.2:8.8,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12916	mh	17.215	spi:4:spi:2.2:8.8,sta:6:sta:0.0055:0.033,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12917	mh	13.422	int:8:int:0.63:5.04,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15235	12920	mh	13.422	int:8:int:0.63:5.04,dps:19.05:dps:0.44:8.382
-R	hunter/survival	12	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12718	gear	0.9384999999999999	int:1:int:0.63:0.63,sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12719	gear	2.5085	spi:1:spi:2.2:2.2,sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12720	gear	3.133	int:1:int:0.63:0.63,spi:1:spi:2.2:2.2,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12721	gear	1.3085	agi:1:agi:1:1,sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12722	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12723	gear	0.933	int:1:int:0.63:0.63,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12724	gear	1.9329999999999998	agi:1:agi:1:1,int:1:int:0.63:0.63,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12725	gear	2.503	spi:1:spi:2.2:2.2,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12726	gear	3.503	agi:1:agi:1:1,spi:1:spi:2.2:2.2,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12729	gear	1.563	int:2:int:0.63:1.26,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12730	gear	4.703	spi:2:spi:2.2:4.4,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12731	gear	0.314	sta:2:sta:0.0055:0.011,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12733	gear	1.983	ap:4:ap:0.03:0.12,ap:4:rap:0.39:1.56,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12740	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12741	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12742	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12743	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12744	gear	0.3085	sta:1:sta:0.0055:0.005,armor:101:armor:0.003:0.303
-R	hunter/survival	12	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	12	15691	0	ranged	50.927	agi:3:agi:1:3,rdps:16.03:rdps:2.9:46.487,rspeed:0.6:rspeed:2.4:1.44
-R	hunter/survival	12	15945	0	oh	4.4110000000000005	sta:2:sta:0.0055:0.011,spi:2:spi:2.2:4.4
-R	hunter/survival	12	16711	0	gear	22.114499999999996	agi:21:agi:1:21,sta:9:sta:0.0055:0.049,hit:0.3:hit:2.4:0.72,armor:115:armor:0.003:0.345
-R	hunter/survival	12	18726	0	gear	0.3015	sta:15:sta:0.0055:0.082,armor:73:armor:0.003:0.219
-R	hunter/survival	12	19557	0	mh	9.3885	sta:3:sta:0.0055:0.017,dps:21.3:dps:0.44:9.372
-R	hunter/survival	12	20129	0	gear	6.5040000000000004	agi:6:agi:1:6,sta:6:sta:0.0055:0.033,armor:157:armor:0.003:0.471
-R	hunter/survival	12	20437	0	ranged	36.4595	agi:2:agi:1:2,sta:3:sta:0.0055:0.017,rdps:11.67:rdps:2.9:33.843,rspeed:0.25:rspeed:2.4:0.6
+R	hunter/survival	12	11994	12740	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12741	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12742	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12743	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	11994	12744	gear	0.042	sta:3:sta:0.014:0.042
+R	hunter/survival	12	12790	0	mh	12.3786	dps:53.82:dps:0.23:12.379
+R	hunter/survival	12	14122	0	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12718	gear	1.669	int:2:int:0.81:1.62,sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12719	gear	2.249	spi:2:spi:1.1:2.2,sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12720	gear	3.841	int:2:int:0.81:1.62,spi:2:spi:1.1:2.2,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12729	gear	2.451	int:3:int:0.81:2.43,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12730	gear	3.321	spi:3:spi:1.1:3.3,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12731	gear	0.063	sta:3:sta:0.014:0.042,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12734	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12735	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12740	gear	0.049	sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12741	gear	0.049	sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12742	gear	0.049	sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12743	gear	0.049	sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12744	gear	0.049	sta:2:sta:0.014:0.028,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12745	gear	1.655	int:2:int:0.81:1.62,sta:1:sta:0.014:0.014,armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12756	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12757	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12758	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12759	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14122	12761	gear	0.021	armor:14:armor:0.0015:0.021
+R	hunter/survival	12	14340	0	gear	0.398	sta:19:sta:0.014:0.266,armor:88:armor:0.0015:0.132
+R	hunter/survival	12	14673	0	gear	9.121	agi:9:agi:1:9,sta:5:sta:0.014:0.07,armor:34:armor:0.0015:0.051
+R	hunter/survival	12	15235	0	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12718	mh	10.691100000000002	int:5:int:0.81:4.05,sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12719	mh	12.141100000000002	spi:5:spi:1.1:5.5,sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12720	mh	16.121100000000002	int:5:int:0.81:4.05,spi:5:spi:1.1:5.5,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12721	mh	11.641100000000002	agi:5:agi:1:5,sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12722	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12723	mh	10.621100000000002	int:5:int:0.81:4.05,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12724	mh	15.621100000000002	agi:5:agi:1:5,int:5:int:0.81:4.05,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12725	mh	12.071100000000001	spi:5:spi:1.1:5.5,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12726	mh	17.0711	agi:5:agi:1:5,spi:5:spi:1.1:5.5,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12727	mh	11.571100000000001	agi:5:agi:1:5,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12728	mh	14.571100000000001	agi:8:agi:1:8,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12729	mh	13.051100000000002	int:8:int:0.81:6.48,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12730	mh	15.371100000000002	spi:8:spi:1.1:8.8,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12731	mh	6.6831000000000005	sta:8:sta:0.014:0.112,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12732	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12733	mh	13.243100000000002	ap:16:ap:0.017:0.272,ap:16:rap:0.4:6.4,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12736	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12740	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12741	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12742	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12743	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12744	mh	6.641100000000001	sta:5:sta:0.014:0.07,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12751	mh	12.574100000000001	agi:3:agi:1:3,ap:7:ap:0.017:0.119,ap:7:rap:0.4:2.8,sta:6:sta:0.014:0.084,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12752	mh	9.655100000000001	agi:3:agi:1:3,sta:6:sta:0.014:0.084,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12753	mh	6.6551	sta:6:sta:0.014:0.084,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12754	mh	6.6551	sta:6:sta:0.014:0.084,dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12759	mh	6.5711	dps:28.57:dps:0.23:6.571
+R	hunter/survival	12	15235	12906	mh	9.2975	int:6:int:0.81:4.86,sta:4:sta:0.014:0.056,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12908	mh	13.6415	int:6:int:0.81:4.86,spi:4:spi:1.1:4.4,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12910	mh	8.8655	spi:4:spi:1.1:4.4,sta:6:sta:0.014:0.084,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12912	mh	7.705500000000001	int:4:int:0.81:3.24,sta:6:sta:0.014:0.084,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12913	mh	13.6415	int:6:int:0.81:4.86,spi:4:spi:1.1:4.4,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12916	mh	8.8655	spi:4:spi:1.1:4.4,sta:6:sta:0.014:0.084,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12917	mh	10.8615	int:8:int:0.81:6.48,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15235	12920	mh	10.8615	int:8:int:0.81:6.48,dps:19.05:dps:0.23:4.381
+R	hunter/survival	12	15477	0	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12718	gear	0.9755	int:1:int:0.81:0.81,sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12719	gear	1.2655	spi:1:spi:1.1:1.1,sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12720	gear	2.0615	int:1:int:0.81:0.81,spi:1:spi:1.1:1.1,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12721	gear	1.1655	agi:1:agi:1:1,sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12722	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12723	gear	0.9615	int:1:int:0.81:0.81,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12724	gear	1.9615	agi:1:agi:1:1,int:1:int:0.81:0.81,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12725	gear	1.2515	spi:1:spi:1.1:1.1,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12726	gear	2.2515	agi:1:agi:1:1,spi:1:spi:1.1:1.1,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12727	gear	1.1515	agi:1:agi:1:1,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12728	gear	2.1515	agi:2:agi:1:2,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12729	gear	1.7715	int:2:int:0.81:1.62,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12730	gear	2.3515	spi:2:spi:1.1:2.2,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12731	gear	0.1795	sta:2:sta:0.014:0.028,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12732	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12733	gear	1.8195000000000001	ap:4:ap:0.017:0.068,ap:4:rap:0.4:1.6,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12734	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12735	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12736	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12740	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12741	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12742	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12743	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12744	gear	0.1655	sta:1:sta:0.014:0.014,armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15477	12759	gear	0.1515	armor:101:armor:0.0015:0.151
+R	hunter/survival	12	15691	0	ranged	57.339	agi:3:agi:1:3,rdps:16.03:rdps:3.3:52.899,rspeed:0.6:rspeed:2.4:1.44
+R	hunter/survival	12	15945	0	oh	2.228	sta:2:sta:0.014:0.028,spi:2:spi:1.1:2.2
+R	hunter/survival	12	16711	0	gear	21.988500000000002	agi:21:agi:1:21,sta:9:sta:0.014:0.126,hit:0.3:hit:2.3:0.69,armor:115:armor:0.0015:0.173
+R	hunter/survival	12	18726	0	gear	0.3195	sta:15:sta:0.014:0.21,armor:73:armor:0.0015:0.11
+R	hunter/survival	12	19557	0	mh	4.941	sta:3:sta:0.014:0.042,dps:21.3:dps:0.23:4.899
+R	hunter/survival	12	20129	0	gear	6.3195	agi:6:agi:1:6,sta:6:sta:0.014:0.084,armor:157:armor:0.0015:0.236
+R	hunter/survival	12	20437	0	ranged	41.153	agi:2:agi:1:2,sta:3:sta:0.014:0.042,rdps:11.67:rdps:3.3:38.511,rspeed:0.25:rspeed:2.4:0.6
 R	hunter/survival	12	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	12	22967	0	gear	1.3165	sta:25:sta:0.0055:0.137,armor:393:armor:0.003:1.179
-R	hunter/survival	12	250490	0	gear	0.5905	sta:7:sta:0.0055:0.038,armor:184:armor:0.003:0.552
-R	hunter/survival	12	252506	0	gear	20.083000000000002	sta:10:sta:0.0055:0.055,spi:9:spi:2.2:19.8,armor:76:armor:0.003:0.228
-R	hunter/survival	12	254109	0	gear	5.9035	int:9:int:0.63:5.67,sta:13:sta:0.0055:0.071,armor:54:armor:0.003:0.162
-R	hunter/survival	12	270032	0	gear	4.3705	sta:7:sta:0.0055:0.038,ap:10:ap:0.03:0.3,ap:10:rap:0.39:3.9,armor:44:armor:0.003:0.132
-R	hunter/survival	12	271955	0	gear	29.509999999999998	agi:27:agi:1:27,sta:12:sta:0.0055:0.066,crit:1:crit:2:2,armor:148:armor:0.003:0.444
-R	hunter/survival	12	272957	0	gear	18.012	int:27:int:0.63:17.01,sta:12:sta:0.0055:0.066,armor:312:armor:0.003:0.936
-R	hunter/survival	12	274645	0	gear	0.1515	sta:9:sta:0.0055:0.049,armor:34:armor:0.003:0.102
-R	hunter/survival	12	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/survival	12	280081	0	gear	1.2394999999999998	crit:0.5:crit:2:1,sta:13:sta:0.0055:0.071,armor:56:armor:0.003:0.168
-R	hunter/survival	12	282558	0	gear	29.943000000000005	sta:24:sta:0.0055:0.132,int:7:int:0.63:4.41,mp5:6:mp5:4.2:25.2,armor:67:armor:0.003:0.201
-R	hunter/survival	12	286597	0	gear	24.200000000000003	spi:11:spi:2.2:24.2
-R	hunter/survival	25	25	0	mh	0.1365	dps:1.05:dps:0.13:0.137
-R	hunter/survival	25	1315	0	gear	7.505	sta:10:sta:0.0005:0.005,spi:15:spi:0.5:7.5
-R	hunter/survival	25	1808	0	gear	0.148	armor:74:armor:0.002:0.148
-R	hunter/survival	25	2140	0	mh	0.7722000000000001	dps:5.94:dps:0.13:0.772
-R	hunter/survival	25	2140	12718	mh	1.7227000000000001	int:1:int:0.95:0.95,sta:1:sta:0.0005:0.001,dps:5.94:dps:0.13:0.772
-R	hunter/survival	25	2140	12917	mh	1.4375	int:1:int:0.95:0.95,dps:3.75:dps:0.13:0.488
-R	hunter/survival	25	2225	0	mh	0.65	dps:5:dps:0.13:0.65
-R	hunter/survival	25	2614	0	gear	0.058	armor:29:armor:0.002:0.058
-R	hunter/survival	25	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
-R	hunter/survival	25	4023	0	mh	1.9968	dps:15.36:dps:0.13:1.997
+R	hunter/survival	12	22967	0	gear	0.9395	sta:25:sta:0.014:0.35,armor:393:armor:0.0015:0.59
+R	hunter/survival	12	250490	0	gear	0.374	sta:7:sta:0.014:0.098,armor:184:armor:0.0015:0.276
+R	hunter/survival	12	252506	0	gear	10.154000000000002	sta:10:sta:0.014:0.14,spi:9:spi:1.1:9.9,armor:76:armor:0.0015:0.114
+R	hunter/survival	12	254109	0	gear	7.553000000000002	int:9:int:0.81:7.29,sta:13:sta:0.014:0.182,armor:54:armor:0.0015:0.081
+R	hunter/survival	12	270032	0	gear	4.334	sta:7:sta:0.014:0.098,ap:10:ap:0.017:0.17,ap:10:rap:0.4:4,armor:44:armor:0.0015:0.066
+R	hunter/survival	12	271955	0	gear	29.39	agi:27:agi:1:27,sta:12:sta:0.014:0.168,crit:1:crit:2:2,armor:148:armor:0.0015:0.222
+R	hunter/survival	12	272957	0	gear	22.506	int:27:int:0.81:21.87,sta:12:sta:0.014:0.168,armor:312:armor:0.0015:0.468
+R	hunter/survival	12	274645	0	gear	0.177	sta:9:sta:0.014:0.126,armor:34:armor:0.0015:0.051
+R	hunter/survival	12	277234	0	gear	5.198	agi:5:agi:1:5,armor:132:armor:0.0015:0.198
+R	hunter/survival	12	280081	0	gear	1.266	crit:0.5:crit:2:1,sta:13:sta:0.014:0.182,armor:56:armor:0.0015:0.084
+R	hunter/survival	12	282558	0	gear	18.1065	sta:24:sta:0.014:0.336,int:7:int:0.81:5.67,mp5:6:mp5:2:12,armor:67:armor:0.0015:0.101
+R	hunter/survival	12	286597	0	gear	12.100000000000001	spi:11:spi:1.1:12.1
+R	hunter/survival	25	25	0	mh	0.08505	dps:1.05:dps:0.081:0.085
+R	hunter/survival	25	1315	0	gear	18.05	sta:10:sta:0.005:0.05,spi:15:spi:1.2:18
+R	hunter/survival	25	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/survival	25	2140	0	mh	0.48114000000000007	dps:5.94:dps:0.081:0.481
+R	hunter/survival	25	2140	12718	mh	0.95614	int:1:int:0.47:0.47,sta:1:sta:0.005:0.005,dps:5.94:dps:0.081:0.481
+R	hunter/survival	25	2140	12917	mh	0.7737499999999999	int:1:int:0.47:0.47,dps:3.75:dps:0.081:0.304
+R	hunter/survival	25	2225	0	mh	0.405	dps:5:dps:0.081:0.405
+R	hunter/survival	25	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/survival	25	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/survival	25	4023	0	mh	1.24416	dps:15.36:dps:0.081:1.244
 R	hunter/survival	25	5079	0	gear	0.0	
-R	hunter/survival	25	6063	0	gear	0.11	armor:55:armor:0.002:0.11
-R	hunter/survival	25	6540	0	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12718	gear	2.9074999999999998	int:3:int:0.95:2.85,sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12719	gear	1.5575	spi:3:spi:0.5:1.5,sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12720	gear	4.406	int:3:int:0.95:2.85,spi:3:spi:0.5:1.5,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12729	gear	4.806	int:5:int:0.95:4.75,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12730	gear	2.556	spi:5:spi:0.5:2.5,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12731	gear	0.0585	sta:5:sta:0.0005:0.003,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12740	gear	0.0575	sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12741	gear	0.0575	sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12742	gear	0.0575	sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12743	gear	0.0575	sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12744	gear	0.0575	sta:3:sta:0.0005:0.002,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12745	gear	3.8569999999999998	int:4:int:0.95:3.8,sta:2:sta:0.0005:0.001,armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	25	6557	0	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12718	gear	1.9989999999999999	int:2:int:0.95:1.9,sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12719	gear	1.099	spi:2:spi:0.5:1,sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12720	gear	2.9979999999999998	int:2:int:0.95:1.9,spi:2:spi:0.5:1,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12721	gear	2.0989999999999998	agi:2:agi:1:2,sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12722	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12723	gear	1.998	int:2:int:0.95:1.9,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12724	gear	3.9979999999999998	agi:2:agi:1:2,int:2:int:0.95:1.9,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12725	gear	1.098	spi:2:spi:0.5:1,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12726	gear	3.098	agi:2:agi:1:2,spi:2:spi:0.5:1,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12729	gear	2.9479999999999995	int:3:int:0.95:2.85,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12730	gear	1.598	spi:3:spi:0.5:1.5,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12731	gear	0.0995	sta:3:sta:0.0005:0.002,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12733	gear	2.609	ap:6:ap:0.0085:0.051,ap:6:rap:0.41:2.46,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12740	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12741	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12742	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12743	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12744	gear	0.099	sta:2:sta:0.0005:0.001,armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	25	7047	0	gear	2.552	spi:5:spi:0.5:2.5,armor:26:armor:0.002:0.052
-R	hunter/survival	25	7538	0	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12718	gear	12.8825	int:13:int:0.95:12.35,sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12719	gear	7.0325	spi:13:spi:0.5:6.5,sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12720	gear	19.376	int:13:int:0.95:12.35,spi:13:spi:0.5:6.5,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12721	gear	13.5325	agi:13:agi:1:13,sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12722	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12723	gear	12.876	int:13:int:0.95:12.35,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12724	gear	25.876	agi:13:agi:1:13,int:13:int:0.95:12.35,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12725	gear	7.026	spi:13:spi:0.5:6.5,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12726	gear	20.026	agi:13:agi:1:13,spi:13:spi:0.5:6.5,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12729	gear	19.526	int:20:int:0.95:19,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12730	gear	10.526	spi:20:spi:0.5:10,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12731	gear	0.536	sta:20:sta:0.0005:0.01,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12733	gear	17.266	ap:40:ap:0.0085:0.34,ap:40:rap:0.41:16.4,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12740	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12741	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12742	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12743	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12744	gear	0.5325	sta:13:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12745	gear	14.78	int:15:int:0.95:14.25,sta:8:sta:0.0005:0.004,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12746	gear	18.776	int:15:int:0.95:14.25,spi:8:spi:0.5:4,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12747	gear	4.5335	spi:8:spi:0.5:4,sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12748	gear	8.1335	int:8:int:0.95:7.6,sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12749	gear	18.776	int:15:int:0.95:14.25,spi:8:spi:0.5:4,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12750	gear	4.5335	spi:8:spi:0.5:4,sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12751	gear	13.2295	agi:6:agi:1:6,ap:16:ap:0.0085:0.136,ap:16:rap:0.41:6.56,sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12752	gear	8.5335	agi:8:agi:1:8,sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12755	gear	0.5335	sta:15:sta:0.0005:0.007,armor:263:armor:0.002:0.526
-R	hunter/survival	25	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	25	8192	0	gear	11.1745	agi:11:agi:1:11,sta:5:sta:0.0005:0.003,armor:86:armor:0.002:0.172
-R	hunter/survival	25	9834	0	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12718	gear	5.848999999999999	int:6:int:0.95:5.7,sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12719	gear	3.149	spi:6:spi:0.5:3,sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12720	gear	8.846	int:6:int:0.95:5.7,spi:6:spi:0.5:3,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12721	gear	6.149	agi:6:agi:1:6,sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12722	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12723	gear	5.845999999999999	int:6:int:0.95:5.7,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12724	gear	11.846	agi:6:agi:1:6,int:6:int:0.95:5.7,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12725	gear	3.146	spi:6:spi:0.5:3,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12726	gear	9.146	agi:6:agi:1:6,spi:6:spi:0.5:3,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12729	gear	8.696	int:9:int:0.95:8.55,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12730	gear	4.646	spi:9:spi:0.5:4.5,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12731	gear	0.1505	sta:9:sta:0.0005:0.005,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12733	gear	7.678999999999999	ap:18:ap:0.0085:0.153,ap:18:rap:0.41:7.38,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12740	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12741	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12742	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12743	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12744	gear	0.149	sta:6:sta:0.0005:0.003,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12745	gear	6.797999999999999	int:7:int:0.95:6.65,sta:4:sta:0.0005:0.002,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12746	gear	8.796	int:7:int:0.95:6.65,spi:4:spi:0.5:2,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12747	gear	2.1494999999999997	spi:4:spi:0.5:2,sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12748	gear	3.9494999999999996	int:4:int:0.95:3.8,sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12749	gear	8.796	int:7:int:0.95:6.65,spi:4:spi:0.5:2,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12750	gear	2.1494999999999997	spi:4:spi:0.5:2,sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12751	gear	6.078999999999999	agi:3:agi:1:3,ap:7:ap:0.0085:0.06,ap:7:rap:0.41:2.87,sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12752	gear	4.1495	agi:4:agi:1:4,sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12753	gear	0.1495	sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12755	gear	0.1495	sta:7:sta:0.0005:0.004,armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	25	11187	0	gear	0.008	armor:4:armor:0.002:0.008
+R	hunter/survival	25	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/survival	25	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12718	gear	1.4529999999999998	int:3:int:0.47:1.41,sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12719	gear	3.643	spi:3:spi:1.2:3.6,sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12720	gear	5.037999999999999	int:3:int:0.47:1.41,spi:3:spi:1.2:3.6,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12729	gear	2.3779999999999997	int:5:int:0.47:2.35,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12730	gear	6.028	spi:5:spi:1.2:6,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12731	gear	0.053000000000000005	sta:5:sta:0.005:0.025,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12740	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12741	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12742	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12743	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12744	gear	0.043	sta:3:sta:0.005:0.015,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12745	gear	1.918	int:4:int:0.47:1.88,sta:2:sta:0.005:0.01,armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	25	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12718	gear	0.999	int:2:int:0.47:0.94,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12719	gear	2.4589999999999996	spi:2:spi:1.2:2.4,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12720	gear	3.389	int:2:int:0.47:0.94,spi:2:spi:1.2:2.4,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12721	gear	2.0589999999999997	agi:2:agi:1:2,sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12722	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12723	gear	0.989	int:2:int:0.47:0.94,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12724	gear	2.989	agi:2:agi:1:2,int:2:int:0.47:0.94,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12725	gear	2.449	spi:2:spi:1.2:2.4,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12726	gear	4.449000000000001	agi:2:agi:1:2,spi:2:spi:1.2:2.4,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12729	gear	1.4589999999999999	int:3:int:0.47:1.41,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12730	gear	3.6489999999999996	spi:3:spi:1.2:3.6,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12731	gear	0.064	sta:3:sta:0.005:0.015,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12733	gear	2.542	ap:6:ap:0.0055:0.033,ap:6:rap:0.41:2.46,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12740	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12741	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12742	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12743	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12744	gear	0.059000000000000004	sta:2:sta:0.005:0.01,armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	25	7047	0	gear	6.026	spi:5:spi:1.2:6,armor:26:armor:0.001:0.026
+R	hunter/survival	25	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12718	gear	6.438	int:13:int:0.47:6.11,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12719	gear	15.927999999999999	spi:13:spi:1.2:15.6,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12720	gear	21.973000000000003	int:13:int:0.47:6.11,spi:13:spi:1.2:15.6,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12721	gear	13.328	agi:13:agi:1:13,sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12722	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12723	gear	6.372999999999999	int:13:int:0.47:6.11,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12724	gear	19.373	agi:13:agi:1:13,int:13:int:0.47:6.11,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12725	gear	15.863	spi:13:spi:1.2:15.6,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12726	gear	28.863000000000003	agi:13:agi:1:13,spi:13:spi:1.2:15.6,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12729	gear	9.662999999999998	int:20:int:0.47:9.4,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12730	gear	24.263	spi:20:spi:1.2:24,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12731	gear	0.363	sta:20:sta:0.005:0.1,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12733	gear	16.883	ap:40:ap:0.0055:0.22,ap:40:rap:0.41:16.4,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12740	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12741	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12742	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12743	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12744	gear	0.328	sta:13:sta:0.005:0.065,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12745	gear	7.353	int:15:int:0.47:7.05,sta:8:sta:0.005:0.04,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12746	gear	16.913	int:15:int:0.47:7.05,spi:8:spi:1.2:9.6,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12747	gear	9.937999999999999	spi:8:spi:1.2:9.6,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12748	gear	4.098	int:8:int:0.47:3.76,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12749	gear	16.913	int:15:int:0.47:7.05,spi:8:spi:1.2:9.6,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12750	gear	9.937999999999999	spi:8:spi:1.2:9.6,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12751	gear	12.985999999999999	agi:6:agi:1:6,ap:16:ap:0.0055:0.088,ap:16:rap:0.41:6.56,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12752	gear	8.338	agi:8:agi:1:8,sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12755	gear	0.338	sta:15:sta:0.005:0.075,armor:263:armor:0.001:0.263
+R	hunter/survival	25	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	25	8192	0	gear	11.111	agi:11:agi:1:11,sta:5:sta:0.005:0.025,armor:86:armor:0.001:0.086
+R	hunter/survival	25	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12718	gear	2.9229999999999996	int:6:int:0.47:2.82,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12719	gear	7.303	spi:6:spi:1.2:7.2,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12720	gear	10.093	int:6:int:0.47:2.82,spi:6:spi:1.2:7.2,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12721	gear	6.103000000000001	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12722	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12723	gear	2.893	int:6:int:0.47:2.82,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12724	gear	8.893	agi:6:agi:1:6,int:6:int:0.47:2.82,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12725	gear	7.273	spi:6:spi:1.2:7.2,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12726	gear	13.273	agi:6:agi:1:6,spi:6:spi:1.2:7.2,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12729	gear	4.303	int:9:int:0.47:4.23,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12730	gear	10.873	spi:9:spi:1.2:10.8,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12731	gear	0.118	sta:9:sta:0.005:0.045,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12733	gear	7.5520000000000005	ap:18:ap:0.0055:0.099,ap:18:rap:0.41:7.38,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12740	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12741	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12742	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12743	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12744	gear	0.103	sta:6:sta:0.005:0.03,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12745	gear	3.383	int:7:int:0.47:3.29,sta:4:sta:0.005:0.02,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12746	gear	8.163	int:7:int:0.47:3.29,spi:4:spi:1.2:4.8,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12747	gear	4.908	spi:4:spi:1.2:4.8,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12748	gear	1.9879999999999998	int:4:int:0.47:1.88,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12749	gear	8.163	int:7:int:0.47:3.29,spi:4:spi:1.2:4.8,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12750	gear	4.908	spi:4:spi:1.2:4.8,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12751	gear	6.016500000000001	agi:3:agi:1:3,ap:7:ap:0.0055:0.038,ap:7:rap:0.41:2.87,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12752	gear	4.1080000000000005	agi:4:agi:1:4,sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12753	gear	0.108	sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12755	gear	0.108	sta:7:sta:0.005:0.035,armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	25	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/survival	25	11994	0	gear	0.0	
-R	hunter/survival	25	11994	12718	gear	2.8514999999999997	int:3:int:0.95:2.85,sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12719	gear	1.5015	spi:3:spi:0.5:1.5,sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12720	gear	4.35	int:3:int:0.95:2.85,spi:3:spi:0.5:1.5
-R	hunter/survival	25	11994	12721	gear	3.0015	agi:3:agi:1:3,sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12722	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12723	gear	2.8499999999999996	int:3:int:0.95:2.85
-R	hunter/survival	25	11994	12724	gear	5.85	agi:3:agi:1:3,int:3:int:0.95:2.85
-R	hunter/survival	25	11994	12725	gear	1.5	spi:3:spi:0.5:1.5
-R	hunter/survival	25	11994	12726	gear	4.5	agi:3:agi:1:3,spi:3:spi:0.5:1.5
+R	hunter/survival	25	11994	12718	gear	1.4249999999999998	int:3:int:0.47:1.41,sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12719	gear	3.6149999999999998	spi:3:spi:1.2:3.6,sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12720	gear	5.01	int:3:int:0.47:1.41,spi:3:spi:1.2:3.6
+R	hunter/survival	25	11994	12721	gear	3.015	agi:3:agi:1:3,sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12722	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12723	gear	1.41	int:3:int:0.47:1.41
+R	hunter/survival	25	11994	12724	gear	4.41	agi:3:agi:1:3,int:3:int:0.47:1.41
+R	hunter/survival	25	11994	12725	gear	3.5999999999999996	spi:3:spi:1.2:3.6
+R	hunter/survival	25	11994	12726	gear	6.6	agi:3:agi:1:3,spi:3:spi:1.2:3.6
 R	hunter/survival	25	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	25	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	25	11994	12729	gear	4.75	int:5:int:0.95:4.75
-R	hunter/survival	25	11994	12730	gear	2.5	spi:5:spi:0.5:2.5
-R	hunter/survival	25	11994	12731	gear	0.0025	sta:5:sta:0.0005:0.003
+R	hunter/survival	25	11994	12729	gear	2.3499999999999996	int:5:int:0.47:2.35
+R	hunter/survival	25	11994	12730	gear	6.0	spi:5:spi:1.2:6
+R	hunter/survival	25	11994	12731	gear	0.025	sta:5:sta:0.005:0.025
 R	hunter/survival	25	11994	12732	gear	0.0	
-R	hunter/survival	25	11994	12733	gear	4.185	ap:10:ap:0.0085:0.085,ap:10:rap:0.41:4.1
+R	hunter/survival	25	11994	12733	gear	4.154999999999999	ap:10:ap:0.0055:0.055,ap:10:rap:0.41:4.1
 R	hunter/survival	25	11994	12737	gear	0.0	
-R	hunter/survival	25	11994	12738	gear	2.6	mp5:2:mp5:1.3:2.6
+R	hunter/survival	25	11994	12738	gear	5.6	mp5:2:mp5:2.8:5.6
 R	hunter/survival	25	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	25	11994	12740	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12741	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12742	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12743	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	11994	12744	gear	0.0015	sta:3:sta:0.0005:0.002
-R	hunter/survival	25	12790	0	mh	6.9966	dps:53.82:dps:0.13:6.997
-R	hunter/survival	25	14122	0	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12718	gear	1.9289999999999998	int:2:int:0.95:1.9,sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12719	gear	1.029	spi:2:spi:0.5:1,sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12720	gear	2.928	int:2:int:0.95:1.9,spi:2:spi:0.5:1,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12729	gear	2.8779999999999997	int:3:int:0.95:2.85,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12730	gear	1.528	spi:3:spi:0.5:1.5,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12731	gear	0.029500000000000002	sta:3:sta:0.0005:0.002,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12740	gear	0.029	sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12741	gear	0.029	sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12742	gear	0.029	sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12743	gear	0.029	sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12744	gear	0.029	sta:2:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12745	gear	1.9284999999999999	int:2:int:0.95:1.9,sta:1:sta:0.0005:0.001,armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	25	14340	0	gear	0.1855	sta:19:sta:0.0005:0.009,armor:88:armor:0.002:0.176
-R	hunter/survival	25	14673	0	gear	9.0705	agi:9:agi:1:9,sta:5:sta:0.0005:0.003,armor:34:armor:0.002:0.068
-R	hunter/survival	25	15235	0	mh	3.7141	dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12718	mh	8.4666	int:5:int:0.95:4.75,sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12719	mh	6.2166	spi:5:spi:0.5:2.5,sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12720	mh	10.9641	int:5:int:0.95:4.75,spi:5:spi:0.5:2.5,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12721	mh	8.7166	agi:5:agi:1:5,sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12722	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12723	mh	8.4641	int:5:int:0.95:4.75,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12724	mh	13.4641	agi:5:agi:1:5,int:5:int:0.95:4.75,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12725	mh	6.2141	spi:5:spi:0.5:2.5,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12726	mh	11.2141	agi:5:agi:1:5,spi:5:spi:0.5:2.5,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12727	mh	8.7141	agi:5:agi:1:5,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12728	mh	11.7141	agi:8:agi:1:8,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12729	mh	11.3141	int:8:int:0.95:7.6,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12730	mh	7.7141	spi:8:spi:0.5:4,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12731	mh	3.7181	sta:8:sta:0.0005:0.004,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12732	mh	3.7141	dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12733	mh	10.4101	ap:16:ap:0.0085:0.136,ap:16:rap:0.41:6.56,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12736	mh	3.7141	dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12740	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12741	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12742	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12743	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12744	mh	3.7166	sta:5:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12751	mh	9.6466	agi:3:agi:1:3,ap:7:ap:0.0085:0.06,ap:7:rap:0.41:2.87,sta:6:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12752	mh	6.7171	agi:3:agi:1:3,sta:6:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12753	mh	3.7171000000000003	sta:6:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12754	mh	3.7171000000000003	sta:6:sta:0.0005:0.003,dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12759	mh	3.7141	dps:28.57:dps:0.13:3.714
-R	hunter/survival	25	15235	12906	mh	8.1785	int:6:int:0.95:5.7,sta:4:sta:0.0005:0.002,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12908	mh	10.176499999999999	int:6:int:0.95:5.7,spi:4:spi:0.5:2,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12910	mh	4.4795	spi:4:spi:0.5:2,sta:6:sta:0.0005:0.003,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12912	mh	6.2795000000000005	int:4:int:0.95:3.8,sta:6:sta:0.0005:0.003,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12913	mh	10.176499999999999	int:6:int:0.95:5.7,spi:4:spi:0.5:2,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12916	mh	4.4795	spi:4:spi:0.5:2,sta:6:sta:0.0005:0.003,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12917	mh	10.0765	int:8:int:0.95:7.6,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15235	12920	mh	10.0765	int:8:int:0.95:7.6,dps:19.05:dps:0.13:2.477
-R	hunter/survival	25	15477	0	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12718	gear	1.1524999999999999	int:1:int:0.95:0.95,sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12719	gear	0.7024999999999999	spi:1:spi:0.5:0.5,sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12720	gear	1.652	int:1:int:0.95:0.95,spi:1:spi:0.5:0.5,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12721	gear	1.2025	agi:1:agi:1:1,sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12722	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12723	gear	1.152	int:1:int:0.95:0.95,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12724	gear	2.152	agi:1:agi:1:1,int:1:int:0.95:0.95,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12725	gear	0.702	spi:1:spi:0.5:0.5,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12726	gear	1.702	agi:1:agi:1:1,spi:1:spi:0.5:0.5,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12729	gear	2.102	int:2:int:0.95:1.9,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12730	gear	1.202	spi:2:spi:0.5:1,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12731	gear	0.203	sta:2:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12733	gear	1.876	ap:4:ap:0.0085:0.034,ap:4:rap:0.41:1.64,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12740	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12741	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12742	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12743	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12744	gear	0.2025	sta:1:sta:0.0005:0.001,armor:101:armor:0.002:0.202
-R	hunter/survival	25	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	25	15691	0	ranged	62.705000000000005	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.5:rspeed:7.2:3.6
-R	hunter/survival	25	15945	0	oh	1.001	sta:2:sta:0.0005:0.001,spi:2:spi:0.5:1
-R	hunter/survival	25	16711	0	gear	21.5285	agi:21:agi:1:21,sta:9:sta:0.0005:0.005,hit:0.3:hit:0.98:0.294,armor:115:armor:0.002:0.23
-R	hunter/survival	25	18726	0	gear	0.1535	sta:15:sta:0.0005:0.007,armor:73:armor:0.002:0.146
-R	hunter/survival	25	19557	0	mh	2.7705	sta:3:sta:0.0005:0.002,dps:21.3:dps:0.13:2.769
-R	hunter/survival	25	20129	0	gear	6.317	agi:6:agi:1:6,sta:6:sta:0.0005:0.003,armor:157:armor:0.002:0.314
-R	hunter/survival	25	20437	0	ranged	42.8465	agi:2:agi:1:2,sta:3:sta:0.0005:0.002,rdps:11.67:rdps:3.5:40.845
+R	hunter/survival	25	11994	12740	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12741	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12742	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12743	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	11994	12744	gear	0.015	sta:3:sta:0.005:0.015
+R	hunter/survival	25	12790	0	mh	4.35942	dps:53.82:dps:0.081:4.359
+R	hunter/survival	25	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12718	gear	0.964	int:2:int:0.47:0.94,sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12719	gear	2.4239999999999995	spi:2:spi:1.2:2.4,sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12720	gear	3.3539999999999996	int:2:int:0.47:0.94,spi:2:spi:1.2:2.4,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12729	gear	1.424	int:3:int:0.47:1.41,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12730	gear	3.6139999999999994	spi:3:spi:1.2:3.6,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12731	gear	0.028999999999999998	sta:3:sta:0.005:0.015,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12740	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12741	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12742	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12743	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12744	gear	0.024	sta:2:sta:0.005:0.01,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12745	gear	0.959	int:2:int:0.47:0.94,sta:1:sta:0.005:0.005,armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	25	14340	0	gear	0.183	sta:19:sta:0.005:0.095,armor:88:armor:0.001:0.088
+R	hunter/survival	25	14673	0	gear	9.059000000000001	agi:9:agi:1:9,sta:5:sta:0.005:0.025,armor:34:armor:0.001:0.034
+R	hunter/survival	25	15235	0	mh	2.3141700000000003	dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12718	mh	4.68917	int:5:int:0.47:2.35,sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12719	mh	8.339170000000001	spi:5:spi:1.2:6,sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12720	mh	10.66417	int:5:int:0.47:2.35,spi:5:spi:1.2:6,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12721	mh	7.339170000000001	agi:5:agi:1:5,sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12722	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12723	mh	4.66417	int:5:int:0.47:2.35,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12724	mh	9.66417	agi:5:agi:1:5,int:5:int:0.47:2.35,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12725	mh	8.31417	spi:5:spi:1.2:6,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12726	mh	13.31417	agi:5:agi:1:5,spi:5:spi:1.2:6,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12727	mh	7.314170000000001	agi:5:agi:1:5,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12728	mh	10.31417	agi:8:agi:1:8,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12729	mh	6.0741700000000005	int:8:int:0.47:3.76,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12730	mh	11.91417	spi:8:spi:1.2:9.6,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12731	mh	2.3541700000000003	sta:8:sta:0.005:0.04,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12732	mh	2.3141700000000003	dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12733	mh	8.96217	ap:16:ap:0.0055:0.088,ap:16:rap:0.41:6.56,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12736	mh	2.3141700000000003	dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12740	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12741	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12742	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12743	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12744	mh	2.33917	sta:5:sta:0.005:0.025,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12751	mh	8.25267	agi:3:agi:1:3,ap:7:ap:0.0055:0.038,ap:7:rap:0.41:2.87,sta:6:sta:0.005:0.03,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12752	mh	5.34417	agi:3:agi:1:3,sta:6:sta:0.005:0.03,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12753	mh	2.34417	sta:6:sta:0.005:0.03,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12754	mh	2.34417	sta:6:sta:0.005:0.03,dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12759	mh	2.3141700000000003	dps:28.57:dps:0.081:2.314
+R	hunter/survival	25	15235	12906	mh	4.38305	int:6:int:0.47:2.82,sta:4:sta:0.005:0.02,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12908	mh	9.163049999999998	int:6:int:0.47:2.82,spi:4:spi:1.2:4.8,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12910	mh	6.37305	spi:4:spi:1.2:4.8,sta:6:sta:0.005:0.03,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12912	mh	3.45305	int:4:int:0.47:1.88,sta:6:sta:0.005:0.03,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12913	mh	9.163049999999998	int:6:int:0.47:2.82,spi:4:spi:1.2:4.8,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12916	mh	6.37305	spi:4:spi:1.2:4.8,sta:6:sta:0.005:0.03,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12917	mh	5.30305	int:8:int:0.47:3.76,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15235	12920	mh	5.30305	int:8:int:0.47:3.76,dps:19.05:dps:0.081:1.543
+R	hunter/survival	25	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12718	gear	0.576	int:1:int:0.47:0.47,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12719	gear	1.3059999999999998	spi:1:spi:1.2:1.2,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12720	gear	1.771	int:1:int:0.47:0.47,spi:1:spi:1.2:1.2,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12721	gear	1.1059999999999999	agi:1:agi:1:1,sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12722	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12723	gear	0.571	int:1:int:0.47:0.47,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12724	gear	1.571	agi:1:agi:1:1,int:1:int:0.47:0.47,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12725	gear	1.301	spi:1:spi:1.2:1.2,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12726	gear	2.301	agi:1:agi:1:1,spi:1:spi:1.2:1.2,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12729	gear	1.041	int:2:int:0.47:0.94,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12730	gear	2.501	spi:2:spi:1.2:2.4,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12731	gear	0.111	sta:2:sta:0.005:0.01,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12733	gear	1.763	ap:4:ap:0.0055:0.022,ap:4:rap:0.41:1.64,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12740	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12741	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12742	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12743	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12744	gear	0.10600000000000001	sta:1:sta:0.005:0.005,armor:101:armor:0.001:0.101
+R	hunter/survival	25	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	25	15691	0	ranged	65.71100000000001	agi:3:agi:1:3,rdps:16.03:rdps:3.7:59.311,rspeed:0.5:rspeed:6.8:3.4
+R	hunter/survival	25	15945	0	oh	2.4099999999999997	sta:2:sta:0.005:0.01,spi:2:spi:1.2:2.4
+R	hunter/survival	25	16711	0	gear	21.49	agi:21:agi:1:21,sta:9:sta:0.005:0.045,hit:0.3:hit:1.1:0.33,armor:115:armor:0.001:0.115
+R	hunter/survival	25	18726	0	gear	0.148	sta:15:sta:0.005:0.075,armor:73:armor:0.001:0.073
+R	hunter/survival	25	19557	0	mh	1.7403	sta:3:sta:0.005:0.015,dps:21.3:dps:0.081:1.725
+R	hunter/survival	25	20129	0	gear	6.187	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:157:armor:0.001:0.157
+R	hunter/survival	25	20437	0	ranged	45.194	agi:2:agi:1:2,sta:3:sta:0.005:0.015,rdps:11.67:rdps:3.7:43.179
 R	hunter/survival	25	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	25	22967	0	gear	0.7985	sta:25:sta:0.0005:0.013,armor:393:armor:0.002:0.786
-R	hunter/survival	25	250490	0	gear	0.3715	sta:7:sta:0.0005:0.004,armor:184:armor:0.002:0.368
-R	hunter/survival	25	252506	0	gear	4.657	sta:10:sta:0.0005:0.005,spi:9:spi:0.5:4.5,armor:76:armor:0.002:0.152
-R	hunter/survival	25	254109	0	gear	8.6645	int:9:int:0.95:8.55,sta:13:sta:0.0005:0.007,armor:54:armor:0.002:0.108
-R	hunter/survival	25	270032	0	gear	4.2764999999999995	sta:7:sta:0.0005:0.004,ap:10:ap:0.0085:0.085,ap:10:rap:0.41:4.1,armor:44:armor:0.002:0.088
-R	hunter/survival	25	271955	0	gear	30.602	agi:27:agi:1:27,sta:12:sta:0.0005:0.006,crit:1:crit:3.3:3.3,armor:148:armor:0.002:0.296
-R	hunter/survival	25	272957	0	gear	26.279999999999998	int:27:int:0.95:25.65,sta:12:sta:0.0005:0.006,armor:312:armor:0.002:0.624
-R	hunter/survival	25	274645	0	gear	0.07250000000000001	sta:9:sta:0.0005:0.005,armor:34:armor:0.002:0.068
-R	hunter/survival	25	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
-R	hunter/survival	25	280081	0	gear	1.7685	crit:0.5:crit:3.3:1.65,sta:13:sta:0.0005:0.007,armor:56:armor:0.002:0.112
-R	hunter/survival	25	282558	0	gear	14.596	sta:24:sta:0.0005:0.012,int:7:int:0.95:6.65,mp5:6:mp5:1.3:7.8,armor:67:armor:0.002:0.134
-R	hunter/survival	25	286597	0	gear	5.5	spi:11:spi:0.5:5.5
-R	hunter/survival	34	25	0	mh	0.34650000000000003	dps:1.05:dps:0.33:0.347
-R	hunter/survival	34	1315	0	gear	7.05	spi:15:spi:0.47:7.05
-R	hunter/survival	34	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/survival	34	2140	0	mh	1.9602000000000002	dps:5.94:dps:0.33:1.96
-R	hunter/survival	34	2140	12718	mh	3.1602	int:1:int:1.2:1.2,dps:5.94:dps:0.33:1.96
-R	hunter/survival	34	2140	12917	mh	2.4375	int:1:int:1.2:1.2,dps:3.75:dps:0.33:1.238
-R	hunter/survival	34	2225	0	mh	1.6500000000000001	dps:5:dps:0.33:1.65
-R	hunter/survival	34	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/survival	34	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/survival	34	4023	0	mh	5.0688	dps:15.36:dps:0.33:5.069
+R	hunter/survival	25	22967	0	gear	0.518	sta:25:sta:0.005:0.125,armor:393:armor:0.001:0.393
+R	hunter/survival	25	250490	0	gear	0.219	sta:7:sta:0.005:0.035,armor:184:armor:0.001:0.184
+R	hunter/survival	25	252506	0	gear	10.926	sta:10:sta:0.005:0.05,spi:9:spi:1.2:10.8,armor:76:armor:0.001:0.076
+R	hunter/survival	25	254109	0	gear	4.349	int:9:int:0.47:4.23,sta:13:sta:0.005:0.065,armor:54:armor:0.001:0.054
+R	hunter/survival	25	270032	0	gear	4.233999999999999	sta:7:sta:0.005:0.035,ap:10:ap:0.0055:0.055,ap:10:rap:0.41:4.1,armor:44:armor:0.001:0.044
+R	hunter/survival	25	271955	0	gear	30.407999999999998	agi:27:agi:1:27,sta:12:sta:0.005:0.06,crit:1:crit:3.2:3.2,armor:148:armor:0.001:0.148
+R	hunter/survival	25	272957	0	gear	13.062	int:27:int:0.47:12.69,sta:12:sta:0.005:0.06,armor:312:armor:0.001:0.312
+R	hunter/survival	25	274645	0	gear	0.079	sta:9:sta:0.005:0.045,armor:34:armor:0.001:0.034
+R	hunter/survival	25	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/survival	25	280081	0	gear	1.721	crit:0.5:crit:3.2:1.6,sta:13:sta:0.005:0.065,armor:56:armor:0.001:0.056
+R	hunter/survival	25	282558	0	gear	20.276999999999997	sta:24:sta:0.005:0.12,int:7:int:0.47:3.29,mp5:6:mp5:2.8:16.8,armor:67:armor:0.001:0.067
+R	hunter/survival	25	286597	0	gear	13.2	spi:11:spi:1.2:13.2
+R	hunter/survival	34	25	0	mh	0.126	dps:1.05:dps:0.12:0.126
+R	hunter/survival	34	1315	0	gear	13.389999999999999	sta:10:sta:0.004:0.04,spi:15:spi:0.89:13.35
+R	hunter/survival	34	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/survival	34	2140	0	mh	0.7128	dps:5.94:dps:0.12:0.713
+R	hunter/survival	34	2140	12718	mh	1.0968	int:1:int:0.38:0.38,sta:1:sta:0.004:0.004,dps:5.94:dps:0.12:0.713
+R	hunter/survival	34	2140	12917	mh	0.83	int:1:int:0.38:0.38,dps:3.75:dps:0.12:0.45
+R	hunter/survival	34	2225	0	mh	0.6	dps:5:dps:0.12:0.6
+R	hunter/survival	34	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/survival	34	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/survival	34	4023	0	mh	1.8432	dps:15.36:dps:0.12:1.843
 R	hunter/survival	34	5079	0	gear	0.0	
-R	hunter/survival	34	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/survival	34	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12718	gear	3.6839999999999997	int:3:int:1.2:3.6,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12719	gear	1.494	spi:3:spi:0.47:1.41,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12720	gear	5.093999999999999	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12729	gear	6.084	int:5:int:1.2:6,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12730	gear	2.4339999999999997	spi:5:spi:0.47:2.35,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12731	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12740	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12741	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12742	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12743	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12744	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12745	gear	4.8839999999999995	int:4:int:1.2:4.8,armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	34	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12718	gear	2.5469999999999997	int:2:int:1.2:2.4,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12719	gear	1.087	spi:2:spi:0.47:0.94,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12720	gear	3.4869999999999997	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12721	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12722	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12723	gear	2.5469999999999997	int:2:int:1.2:2.4,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12724	gear	4.547000000000001	agi:2:agi:1:2,int:2:int:1.2:2.4,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12725	gear	1.087	spi:2:spi:0.47:0.94,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12726	gear	3.0869999999999997	agi:2:agi:1:2,spi:2:spi:0.47:0.94,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12729	gear	3.7469999999999994	int:3:int:1.2:3.6,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12730	gear	1.557	spi:3:spi:0.47:1.41,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12731	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12733	gear	2.6249999999999996	ap:6:ap:0.023:0.138,ap:6:rap:0.39:2.34,armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12740	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12741	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12742	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12743	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12744	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	34	7047	0	gear	2.4279999999999995	spi:5:spi:0.47:2.35,armor:26:armor:0.003:0.078
-R	hunter/survival	34	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12718	gear	16.389	int:13:int:1.2:15.6,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12719	gear	6.898999999999999	spi:13:spi:0.47:6.11,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12720	gear	22.499000000000002	int:13:int:1.2:15.6,spi:13:spi:0.47:6.11,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12721	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12722	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12723	gear	16.389	int:13:int:1.2:15.6,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12724	gear	29.389000000000003	agi:13:agi:1:13,int:13:int:1.2:15.6,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12725	gear	6.898999999999999	spi:13:spi:0.47:6.11,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12726	gear	19.899	agi:13:agi:1:13,spi:13:spi:0.47:6.11,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12729	gear	24.789	int:20:int:1.2:24,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12730	gear	10.188999999999998	spi:20:spi:0.47:9.4,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12731	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12733	gear	17.309000000000005	ap:40:ap:0.023:0.92,ap:40:rap:0.39:15.6,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12740	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12741	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12742	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12743	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12744	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12745	gear	18.789	int:15:int:1.2:18,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12746	gear	22.549	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12747	gear	4.5489999999999995	spi:8:spi:0.47:3.76,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12748	gear	10.389	int:8:int:1.2:9.6,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12749	gear	22.549	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12750	gear	4.5489999999999995	spi:8:spi:0.47:3.76,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12751	gear	13.397	agi:6:agi:1:6,ap:16:ap:0.023:0.368,ap:16:rap:0.39:6.24,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12752	gear	8.789	agi:8:agi:1:8,armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12755	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	34	8192	0	gear	11.258	agi:11:agi:1:11,armor:86:armor:0.003:0.258
-R	hunter/survival	34	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12718	gear	7.419	int:6:int:1.2:7.2,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12719	gear	3.0389999999999997	spi:6:spi:0.47:2.82,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12720	gear	10.238999999999999	int:6:int:1.2:7.2,spi:6:spi:0.47:2.82,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12721	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12722	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12723	gear	7.419	int:6:int:1.2:7.2,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12724	gear	13.418999999999999	agi:6:agi:1:6,int:6:int:1.2:7.2,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12725	gear	3.0389999999999997	spi:6:spi:0.47:2.82,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12726	gear	9.039	agi:6:agi:1:6,spi:6:spi:0.47:2.82,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12729	gear	11.018999999999998	int:9:int:1.2:10.8,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12730	gear	4.449	spi:9:spi:0.47:4.23,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12731	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12733	gear	7.6530000000000005	ap:18:ap:0.023:0.414,ap:18:rap:0.39:7.02,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12740	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12741	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12742	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12743	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12744	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12745	gear	8.619	int:7:int:1.2:8.4,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12746	gear	10.499	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12747	gear	2.0989999999999998	spi:4:spi:0.47:1.88,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12748	gear	5.019	int:4:int:1.2:4.8,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12749	gear	10.499	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12750	gear	2.0989999999999998	spi:4:spi:0.47:1.88,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12751	gear	6.11	agi:3:agi:1:3,ap:7:ap:0.023:0.161,ap:7:rap:0.39:2.73,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12752	gear	4.219	agi:4:agi:1:4,armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12753	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12755	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/survival	34	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/survival	34	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12718	gear	1.1800000000000002	int:3:int:0.38:1.14,sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12719	gear	2.71	spi:3:spi:0.89:2.67,sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12720	gear	3.838	int:3:int:0.38:1.14,spi:3:spi:0.89:2.67,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12729	gear	1.928	int:5:int:0.38:1.9,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12730	gear	4.478	spi:5:spi:0.89:4.45,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12731	gear	0.048	sta:5:sta:0.004:0.02,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12740	gear	0.04	sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12741	gear	0.04	sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12742	gear	0.04	sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12743	gear	0.04	sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12744	gear	0.04	sta:3:sta:0.004:0.012,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12745	gear	1.556	int:4:int:0.38:1.52,sta:2:sta:0.004:0.008,armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	34	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12718	gear	0.8170000000000001	int:2:int:0.38:0.76,sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12719	gear	1.837	spi:2:spi:0.89:1.78,sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12720	gear	2.589	int:2:int:0.38:0.76,spi:2:spi:0.89:1.78,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12721	gear	2.057	agi:2:agi:1:2,sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12722	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12723	gear	0.809	int:2:int:0.38:0.76,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12724	gear	2.8089999999999997	agi:2:agi:1:2,int:2:int:0.38:0.76,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12725	gear	1.829	spi:2:spi:0.89:1.78,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12726	gear	3.829	agi:2:agi:1:2,spi:2:spi:0.89:1.78,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12729	gear	1.189	int:3:int:0.38:1.14,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12730	gear	2.719	spi:3:spi:0.89:2.67,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12731	gear	0.061	sta:3:sta:0.004:0.012,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12733	gear	2.5629999999999997	ap:6:ap:0.009:0.054,ap:6:rap:0.41:2.46,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12740	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12741	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12742	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12743	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12744	gear	0.057	sta:2:sta:0.004:0.008,armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	34	7047	0	gear	4.476	spi:5:spi:0.89:4.45,armor:26:armor:0.001:0.026
+R	hunter/survival	34	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12718	gear	5.255	int:13:int:0.38:4.94,sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12719	gear	11.885	spi:13:spi:0.89:11.57,sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12720	gear	16.773000000000003	int:13:int:0.38:4.94,spi:13:spi:0.89:11.57,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12721	gear	13.315	agi:13:agi:1:13,sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12722	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12723	gear	5.203	int:13:int:0.38:4.94,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12724	gear	18.203000000000003	agi:13:agi:1:13,int:13:int:0.38:4.94,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12725	gear	11.833	spi:13:spi:0.89:11.57,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12726	gear	24.833000000000002	agi:13:agi:1:13,spi:13:spi:0.89:11.57,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12729	gear	7.8629999999999995	int:20:int:0.38:7.6,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12730	gear	18.063000000000002	spi:20:spi:0.89:17.8,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12731	gear	0.343	sta:20:sta:0.004:0.08,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12733	gear	17.023	ap:40:ap:0.009:0.36,ap:40:rap:0.41:16.4,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12740	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12741	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12742	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12743	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12744	gear	0.315	sta:13:sta:0.004:0.052,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12745	gear	5.995	int:15:int:0.38:5.7,sta:8:sta:0.004:0.032,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12746	gear	13.083	int:15:int:0.38:5.7,spi:8:spi:0.89:7.12,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12747	gear	7.443	spi:8:spi:0.89:7.12,sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12748	gear	3.363	int:8:int:0.38:3.04,sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12749	gear	13.083	int:15:int:0.38:5.7,spi:8:spi:0.89:7.12,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12750	gear	7.443	spi:8:spi:0.89:7.12,sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12751	gear	13.027000000000001	agi:6:agi:1:6,ap:16:ap:0.009:0.144,ap:16:rap:0.41:6.56,sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12752	gear	8.323	agi:8:agi:1:8,sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12755	gear	0.323	sta:15:sta:0.004:0.06,armor:263:armor:0.001:0.263
+R	hunter/survival	34	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	34	8192	0	gear	11.106	agi:11:agi:1:11,sta:5:sta:0.004:0.02,armor:86:armor:0.001:0.086
+R	hunter/survival	34	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12718	gear	2.3770000000000002	int:6:int:0.38:2.28,sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12719	gear	5.437	spi:6:spi:0.89:5.34,sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12720	gear	7.6930000000000005	int:6:int:0.38:2.28,spi:6:spi:0.89:5.34,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12721	gear	6.097	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12722	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12723	gear	2.353	int:6:int:0.38:2.28,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12724	gear	8.353000000000002	agi:6:agi:1:6,int:6:int:0.38:2.28,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12725	gear	5.413	spi:6:spi:0.89:5.34,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12726	gear	11.413	agi:6:agi:1:6,spi:6:spi:0.89:5.34,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12729	gear	3.493	int:9:int:0.38:3.42,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12730	gear	8.083	spi:9:spi:0.89:8.01,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12731	gear	0.109	sta:9:sta:0.004:0.036,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12733	gear	7.615	ap:18:ap:0.009:0.162,ap:18:rap:0.41:7.38,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12740	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12741	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12742	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12743	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12744	gear	0.097	sta:6:sta:0.004:0.024,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12745	gear	2.749	int:7:int:0.38:2.66,sta:4:sta:0.004:0.016,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12746	gear	6.293000000000001	int:7:int:0.38:2.66,spi:4:spi:0.89:3.56,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12747	gear	3.661	spi:4:spi:0.89:3.56,sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12748	gear	1.621	int:4:int:0.38:1.52,sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12749	gear	6.293000000000001	int:7:int:0.38:2.66,spi:4:spi:0.89:3.56,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12750	gear	3.661	spi:4:spi:0.89:3.56,sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12751	gear	6.034	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.41:2.87,sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12752	gear	4.101	agi:4:agi:1:4,sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12753	gear	0.10099999999999999	sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12755	gear	0.10099999999999999	sta:7:sta:0.004:0.028,armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	34	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/survival	34	11994	0	gear	0.0	
-R	hunter/survival	34	11994	12718	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/survival	34	11994	12719	gear	1.41	spi:3:spi:0.47:1.41
-R	hunter/survival	34	11994	12720	gear	5.01	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41
-R	hunter/survival	34	11994	12721	gear	3.0	agi:3:agi:1:3
-R	hunter/survival	34	11994	12722	gear	0.0	
-R	hunter/survival	34	11994	12723	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/survival	34	11994	12724	gear	6.6	agi:3:agi:1:3,int:3:int:1.2:3.6
-R	hunter/survival	34	11994	12725	gear	1.41	spi:3:spi:0.47:1.41
-R	hunter/survival	34	11994	12726	gear	4.41	agi:3:agi:1:3,spi:3:spi:0.47:1.41
+R	hunter/survival	34	11994	12718	gear	1.1520000000000001	int:3:int:0.38:1.14,sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12719	gear	2.682	spi:3:spi:0.89:2.67,sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12720	gear	3.81	int:3:int:0.38:1.14,spi:3:spi:0.89:2.67
+R	hunter/survival	34	11994	12721	gear	3.012	agi:3:agi:1:3,sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12722	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12723	gear	1.1400000000000001	int:3:int:0.38:1.14
+R	hunter/survival	34	11994	12724	gear	4.140000000000001	agi:3:agi:1:3,int:3:int:0.38:1.14
+R	hunter/survival	34	11994	12725	gear	2.67	spi:3:spi:0.89:2.67
+R	hunter/survival	34	11994	12726	gear	5.67	agi:3:agi:1:3,spi:3:spi:0.89:2.67
 R	hunter/survival	34	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	34	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	34	11994	12729	gear	6.0	int:5:int:1.2:6
-R	hunter/survival	34	11994	12730	gear	2.3499999999999996	spi:5:spi:0.47:2.35
-R	hunter/survival	34	11994	12731	gear	0.0	
+R	hunter/survival	34	11994	12729	gear	1.9	int:5:int:0.38:1.9
+R	hunter/survival	34	11994	12730	gear	4.45	spi:5:spi:0.89:4.45
+R	hunter/survival	34	11994	12731	gear	0.02	sta:5:sta:0.004:0.02
 R	hunter/survival	34	11994	12732	gear	0.0	
-R	hunter/survival	34	11994	12733	gear	4.130000000000001	ap:10:ap:0.023:0.23,ap:10:rap:0.39:3.9
+R	hunter/survival	34	11994	12733	gear	4.1899999999999995	ap:10:ap:0.009:0.09,ap:10:rap:0.41:4.1
 R	hunter/survival	34	11994	12737	gear	0.0	
-R	hunter/survival	34	11994	12738	gear	3.6	mp5:2:mp5:1.8:3.6
+R	hunter/survival	34	11994	12738	gear	5.8	mp5:2:mp5:2.9:5.8
 R	hunter/survival	34	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	34	11994	12740	gear	0.0	
-R	hunter/survival	34	11994	12741	gear	0.0	
-R	hunter/survival	34	11994	12742	gear	0.0	
-R	hunter/survival	34	11994	12743	gear	0.0	
-R	hunter/survival	34	11994	12744	gear	0.0	
-R	hunter/survival	34	12790	0	mh	17.7606	dps:53.82:dps:0.33:17.761
-R	hunter/survival	34	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12718	gear	2.4419999999999997	int:2:int:1.2:2.4,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12719	gear	0.982	spi:2:spi:0.47:0.94,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12720	gear	3.3819999999999997	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12729	gear	3.6419999999999995	int:3:int:1.2:3.6,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12730	gear	1.452	spi:3:spi:0.47:1.41,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12731	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12740	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12741	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12742	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12743	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12744	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12745	gear	2.4419999999999997	int:2:int:1.2:2.4,armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	34	14340	0	gear	0.264	armor:88:armor:0.003:0.264
-R	hunter/survival	34	14673	0	gear	9.102	agi:9:agi:1:9,armor:34:armor:0.003:0.102
-R	hunter/survival	34	15235	0	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12718	mh	15.4281	int:5:int:1.2:6,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12719	mh	11.7781	spi:5:spi:0.47:2.35,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12720	mh	17.778100000000002	int:5:int:1.2:6,spi:5:spi:0.47:2.35,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12721	mh	14.4281	agi:5:agi:1:5,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12722	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12723	mh	15.4281	int:5:int:1.2:6,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12724	mh	20.4281	agi:5:agi:1:5,int:5:int:1.2:6,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12725	mh	11.7781	spi:5:spi:0.47:2.35,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12726	mh	16.778100000000002	agi:5:agi:1:5,spi:5:spi:0.47:2.35,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12727	mh	14.4281	agi:5:agi:1:5,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12728	mh	17.4281	agi:8:agi:1:8,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12729	mh	19.028100000000002	int:8:int:1.2:9.6,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12730	mh	13.1881	spi:8:spi:0.47:3.76,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12731	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12732	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12733	mh	16.0361	ap:16:ap:0.023:0.368,ap:16:rap:0.39:6.24,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12736	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12740	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12741	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12742	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12743	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12744	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12751	mh	15.3191	agi:3:agi:1:3,ap:7:ap:0.023:0.161,ap:7:rap:0.39:2.73,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12752	mh	12.4281	agi:3:agi:1:3,dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12753	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12754	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12759	mh	9.4281	dps:28.57:dps:0.33:9.428
-R	hunter/survival	34	15235	12906	mh	13.4865	int:6:int:1.2:7.2,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12908	mh	15.366499999999998	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12910	mh	8.1665	spi:4:spi:0.47:1.88,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12912	mh	11.086500000000001	int:4:int:1.2:4.8,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12913	mh	15.366499999999998	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12916	mh	8.1665	spi:4:spi:0.47:1.88,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12917	mh	15.8865	int:8:int:1.2:9.6,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15235	12920	mh	15.8865	int:8:int:1.2:9.6,dps:19.05:dps:0.33:6.287
-R	hunter/survival	34	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12718	gear	1.503	int:1:int:1.2:1.2,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12719	gear	0.7729999999999999	spi:1:spi:0.47:0.47,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12720	gear	1.9729999999999999	int:1:int:1.2:1.2,spi:1:spi:0.47:0.47,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12721	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12722	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12723	gear	1.503	int:1:int:1.2:1.2,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12724	gear	2.503	agi:1:agi:1:1,int:1:int:1.2:1.2,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12725	gear	0.7729999999999999	spi:1:spi:0.47:0.47,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12726	gear	1.773	agi:1:agi:1:1,spi:1:spi:0.47:0.47,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12729	gear	2.703	int:2:int:1.2:2.4,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12730	gear	1.2429999999999999	spi:2:spi:0.47:0.94,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12731	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12733	gear	1.955	ap:4:ap:0.023:0.092,ap:4:rap:0.39:1.56,armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12740	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12741	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12742	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12743	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12744	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	34	15691	0	ranged	62.945	agi:3:agi:1:3,rdps:16.03:rdps:3.5:56.105,rspeed:0.4:rspeed:9.6:3.84
-R	hunter/survival	34	15945	0	oh	0.94	spi:2:spi:0.47:0.94
-R	hunter/survival	34	16711	0	gear	21.590999999999998	agi:21:agi:1:21,hit:0.3:hit:0.82:0.246,armor:115:armor:0.003:0.345
-R	hunter/survival	34	18726	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	34	19557	0	mh	7.029000000000001	dps:21.3:dps:0.33:7.029
-R	hunter/survival	34	20129	0	gear	6.471	agi:6:agi:1:6,armor:157:armor:0.003:0.471
-R	hunter/survival	34	20437	0	ranged	41.885	agi:2:agi:1:2,rdps:11.67:rdps:3.5:40.845,rspeed:-0.1:rspeed:9.6:-0.96
+R	hunter/survival	34	11994	12740	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12741	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12742	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12743	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	11994	12744	gear	0.012	sta:3:sta:0.004:0.012
+R	hunter/survival	34	12790	0	mh	6.4584	dps:53.82:dps:0.12:6.458
+R	hunter/survival	34	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12718	gear	0.782	int:2:int:0.38:0.76,sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12719	gear	1.802	spi:2:spi:0.89:1.78,sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12720	gear	2.554	int:2:int:0.38:0.76,spi:2:spi:0.89:1.78,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12729	gear	1.1540000000000001	int:3:int:0.38:1.14,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12730	gear	2.6839999999999997	spi:3:spi:0.89:2.67,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12731	gear	0.026000000000000002	sta:3:sta:0.004:0.012,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12740	gear	0.022	sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12741	gear	0.022	sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12742	gear	0.022	sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12743	gear	0.022	sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12744	gear	0.022	sta:2:sta:0.004:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12745	gear	0.778	int:2:int:0.38:0.76,sta:1:sta:0.004:0.004,armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	34	14340	0	gear	0.16399999999999998	sta:19:sta:0.004:0.076,armor:88:armor:0.001:0.088
+R	hunter/survival	34	14673	0	gear	9.054	agi:9:agi:1:9,sta:5:sta:0.004:0.02,armor:34:armor:0.001:0.034
+R	hunter/survival	34	15235	0	mh	3.4284	dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12718	mh	5.3484	int:5:int:0.38:1.9,sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12719	mh	7.8984	spi:5:spi:0.89:4.45,sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12720	mh	9.7784	int:5:int:0.38:1.9,spi:5:spi:0.89:4.45,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12721	mh	8.4484	agi:5:agi:1:5,sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12722	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12723	mh	5.3284	int:5:int:0.38:1.9,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12724	mh	10.3284	agi:5:agi:1:5,int:5:int:0.38:1.9,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12725	mh	7.8784	spi:5:spi:0.89:4.45,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12726	mh	12.8784	agi:5:agi:1:5,spi:5:spi:0.89:4.45,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12727	mh	8.4284	agi:5:agi:1:5,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12728	mh	11.4284	agi:8:agi:1:8,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12729	mh	6.4684	int:8:int:0.38:3.04,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12730	mh	10.5484	spi:8:spi:0.89:7.12,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12731	mh	3.4604	sta:8:sta:0.004:0.032,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12732	mh	3.4284	dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12733	mh	10.1324	ap:16:ap:0.009:0.144,ap:16:rap:0.41:6.56,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12736	mh	3.4284	dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12740	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12741	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12742	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12743	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12744	mh	3.4484	sta:5:sta:0.004:0.02,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12751	mh	9.3854	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.41:2.87,sta:6:sta:0.004:0.024,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12752	mh	6.4524	agi:3:agi:1:3,sta:6:sta:0.004:0.024,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12753	mh	3.4524	sta:6:sta:0.004:0.024,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12754	mh	3.4524	sta:6:sta:0.004:0.024,dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12759	mh	3.4284	dps:28.57:dps:0.12:3.428
+R	hunter/survival	34	15235	12906	mh	4.582000000000001	int:6:int:0.38:2.28,sta:4:sta:0.004:0.016,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12908	mh	8.126	int:6:int:0.38:2.28,spi:4:spi:0.89:3.56,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12910	mh	5.87	spi:4:spi:0.89:3.56,sta:6:sta:0.004:0.024,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12912	mh	3.83	int:4:int:0.38:1.52,sta:6:sta:0.004:0.024,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12913	mh	8.126	int:6:int:0.38:2.28,spi:4:spi:0.89:3.56,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12916	mh	5.87	spi:4:spi:0.89:3.56,sta:6:sta:0.004:0.024,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12917	mh	5.3260000000000005	int:8:int:0.38:3.04,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15235	12920	mh	5.3260000000000005	int:8:int:0.38:3.04,dps:19.05:dps:0.12:2.286
+R	hunter/survival	34	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12718	gear	0.485	int:1:int:0.38:0.38,sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12719	gear	0.995	spi:1:spi:0.89:0.89,sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12720	gear	1.371	int:1:int:0.38:0.38,spi:1:spi:0.89:0.89,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12721	gear	1.105	agi:1:agi:1:1,sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12722	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12723	gear	0.481	int:1:int:0.38:0.38,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12724	gear	1.4809999999999999	agi:1:agi:1:1,int:1:int:0.38:0.38,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12725	gear	0.991	spi:1:spi:0.89:0.89,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12726	gear	1.991	agi:1:agi:1:1,spi:1:spi:0.89:0.89,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12729	gear	0.861	int:2:int:0.38:0.76,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12730	gear	1.881	spi:2:spi:0.89:1.78,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12731	gear	0.10900000000000001	sta:2:sta:0.004:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12733	gear	1.777	ap:4:ap:0.009:0.036,ap:4:rap:0.41:1.64,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12740	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12741	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12742	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12743	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12744	gear	0.10500000000000001	sta:1:sta:0.004:0.004,armor:101:armor:0.001:0.101
+R	hunter/survival	34	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	34	15691	0	ranged	60.708000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3.6:57.708
+R	hunter/survival	34	15945	0	oh	1.788	sta:2:sta:0.004:0.008,spi:2:spi:0.89:1.78
+R	hunter/survival	34	16711	0	gear	21.451	agi:21:agi:1:21,sta:9:sta:0.004:0.036,hit:0.3:hit:1:0.3,armor:115:armor:0.001:0.115
+R	hunter/survival	34	18726	0	gear	0.133	sta:15:sta:0.004:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	34	19557	0	mh	2.568	sta:3:sta:0.004:0.012,dps:21.3:dps:0.12:2.556
+R	hunter/survival	34	20129	0	gear	6.181	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.001:0.157
+R	hunter/survival	34	20437	0	ranged	44.024	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:3.6:42.012
 R	hunter/survival	34	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	34	22967	0	gear	1.179	armor:393:armor:0.003:1.179
-R	hunter/survival	34	250490	0	gear	0.552	armor:184:armor:0.003:0.552
-R	hunter/survival	34	252506	0	gear	4.457999999999999	spi:9:spi:0.47:4.23,armor:76:armor:0.003:0.228
-R	hunter/survival	34	254109	0	gear	10.962	int:9:int:1.2:10.8,armor:54:armor:0.003:0.162
-R	hunter/survival	34	270032	0	gear	4.2620000000000005	ap:10:ap:0.023:0.23,ap:10:rap:0.39:3.9,armor:44:armor:0.003:0.132
-R	hunter/survival	34	271955	0	gear	32.344	agi:27:agi:1:27,crit:1:crit:4.9:4.9,armor:148:armor:0.003:0.444
-R	hunter/survival	34	272957	0	gear	33.336	int:27:int:1.2:32.4,armor:312:armor:0.003:0.936
-R	hunter/survival	34	274645	0	gear	0.10200000000000001	armor:34:armor:0.003:0.102
-R	hunter/survival	34	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/survival	34	280081	0	gear	2.6180000000000003	crit:0.5:crit:4.9:2.45,armor:56:armor:0.003:0.168
-R	hunter/survival	34	282558	0	gear	19.401000000000003	int:7:int:1.2:8.4,mp5:6:mp5:1.8:10.8,armor:67:armor:0.003:0.201
-R	hunter/survival	34	286597	0	gear	5.17	spi:11:spi:0.47:5.17
-R	hunter/survival	45	25	0	mh	0.28350000000000003	dps:1.05:dps:0.27:0.284
-R	hunter/survival	45	1315	0	gear	9.6	spi:15:spi:0.64:9.6
-R	hunter/survival	45	1808	0	gear	0.222	armor:74:armor:0.003:0.222
-R	hunter/survival	45	2140	0	mh	1.6038000000000001	dps:5.94:dps:0.27:1.604
-R	hunter/survival	45	2140	12718	mh	3.1038	int:1:int:1.5:1.5,dps:5.94:dps:0.27:1.604
-R	hunter/survival	45	2140	12917	mh	2.5125	int:1:int:1.5:1.5,dps:3.75:dps:0.27:1.013
-R	hunter/survival	45	2225	0	mh	1.35	dps:5:dps:0.27:1.35
-R	hunter/survival	45	2614	0	gear	0.08700000000000001	armor:29:armor:0.003:0.087
-R	hunter/survival	45	3158	0	gear	0.078	armor:26:armor:0.003:0.078
-R	hunter/survival	45	4023	0	mh	4.1472	dps:15.36:dps:0.27:4.147
+R	hunter/survival	34	22967	0	gear	0.493	sta:25:sta:0.004:0.1,armor:393:armor:0.001:0.393
+R	hunter/survival	34	250490	0	gear	0.212	sta:7:sta:0.004:0.028,armor:184:armor:0.001:0.184
+R	hunter/survival	34	252506	0	gear	8.126	sta:10:sta:0.004:0.04,spi:9:spi:0.89:8.01,armor:76:armor:0.001:0.076
+R	hunter/survival	34	254109	0	gear	3.526	int:9:int:0.38:3.42,sta:13:sta:0.004:0.052,armor:54:armor:0.001:0.054
+R	hunter/survival	34	270032	0	gear	4.262	sta:7:sta:0.004:0.028,ap:10:ap:0.009:0.09,ap:10:rap:0.41:4.1,armor:44:armor:0.001:0.044
+R	hunter/survival	34	271955	0	gear	32.096000000000004	agi:27:agi:1:27,sta:12:sta:0.004:0.048,crit:1:crit:4.9:4.9,armor:148:armor:0.001:0.148
+R	hunter/survival	34	272957	0	gear	10.62	int:27:int:0.38:10.26,sta:12:sta:0.004:0.048,armor:312:armor:0.001:0.312
+R	hunter/survival	34	274645	0	gear	0.07	sta:9:sta:0.004:0.036,armor:34:armor:0.001:0.034
+R	hunter/survival	34	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/survival	34	280081	0	gear	2.5580000000000003	crit:0.5:crit:4.9:2.45,sta:13:sta:0.004:0.052,armor:56:armor:0.001:0.056
+R	hunter/survival	34	282558	0	gear	20.223	sta:24:sta:0.004:0.096,int:7:int:0.38:2.66,mp5:6:mp5:2.9:17.4,armor:67:armor:0.001:0.067
+R	hunter/survival	34	286597	0	gear	9.790000000000001	spi:11:spi:0.89:9.79
+R	hunter/survival	45	25	0	mh	0.08925000000000001	dps:1.05:dps:0.085:0.089
+R	hunter/survival	45	1315	0	gear	9.68	sta:10:sta:0.008:0.08,spi:15:spi:0.64:9.6
+R	hunter/survival	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/survival	45	2140	0	mh	0.5049	dps:5.94:dps:0.085:0.505
+R	hunter/survival	45	2140	12718	mh	0.7329	int:1:int:0.22:0.22,sta:1:sta:0.008:0.008,dps:5.94:dps:0.085:0.505
+R	hunter/survival	45	2140	12917	mh	0.5387500000000001	int:1:int:0.22:0.22,dps:3.75:dps:0.085:0.319
+R	hunter/survival	45	2225	0	mh	0.42500000000000004	dps:5:dps:0.085:0.425
+R	hunter/survival	45	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/survival	45	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/survival	45	4023	0	mh	1.3056	dps:15.36:dps:0.085:1.306
 R	hunter/survival	45	5079	0	gear	0.0	
-R	hunter/survival	45	6063	0	gear	0.165	armor:55:armor:0.003:0.165
-R	hunter/survival	45	6540	0	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12718	gear	4.584	int:3:int:1.5:4.5,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12719	gear	2.004	spi:3:spi:0.64:1.92,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12720	gear	6.504	int:3:int:1.5:4.5,spi:3:spi:0.64:1.92,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12729	gear	7.584	int:5:int:1.5:7.5,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12730	gear	3.2840000000000003	spi:5:spi:0.64:3.2,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12731	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12734	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12735	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12740	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12741	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12742	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12743	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12744	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12745	gear	6.084	int:4:int:1.5:6,armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12756	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12757	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12758	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12759	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6540	12761	gear	0.084	armor:28:armor:0.003:0.084
-R	hunter/survival	45	6557	0	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12718	gear	3.147	int:2:int:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12719	gear	1.427	spi:2:spi:0.64:1.28,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12720	gear	4.4270000000000005	int:2:int:1.5:3,spi:2:spi:0.64:1.28,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12721	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12722	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12723	gear	3.147	int:2:int:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12724	gear	5.147	agi:2:agi:1:2,int:2:int:1.5:3,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12725	gear	1.427	spi:2:spi:0.64:1.28,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12726	gear	3.427	agi:2:agi:1:2,spi:2:spi:0.64:1.28,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12727	gear	2.147	agi:2:agi:1:2,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12728	gear	3.147	agi:3:agi:1:3,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12729	gear	4.647	int:3:int:1.5:4.5,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12730	gear	2.0669999999999997	spi:3:spi:0.64:1.92,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12731	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12732	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12733	gear	2.187	ap:6:ap:0.02:0.12,ap:6:rap:0.32:1.92,armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12734	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12735	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12736	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12740	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12741	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12742	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12743	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12744	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12756	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	6557	12760	gear	0.147	armor:49:armor:0.003:0.147
-R	hunter/survival	45	7047	0	gear	3.278	spi:5:spi:0.64:3.2,armor:26:armor:0.003:0.078
-R	hunter/survival	45	7538	0	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12718	gear	20.289	int:13:int:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12719	gear	9.109	spi:13:spi:0.64:8.32,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12720	gear	28.609	int:13:int:1.5:19.5,spi:13:spi:0.64:8.32,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12721	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12722	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12723	gear	20.289	int:13:int:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12724	gear	33.289	agi:13:agi:1:13,int:13:int:1.5:19.5,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12725	gear	9.109	spi:13:spi:0.64:8.32,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12726	gear	22.109	agi:13:agi:1:13,spi:13:spi:0.64:8.32,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12727	gear	13.789	agi:13:agi:1:13,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12728	gear	20.789	agi:20:agi:1:20,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12729	gear	30.789	int:20:int:1.5:30,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12730	gear	13.589	spi:20:spi:0.64:12.8,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12731	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12732	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12733	gear	14.389000000000001	ap:40:ap:0.02:0.8,ap:40:rap:0.32:12.8,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12734	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12735	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12740	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12741	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12742	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12743	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12744	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12745	gear	23.289	int:15:int:1.5:22.5,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12746	gear	28.409000000000002	int:15:int:1.5:22.5,spi:8:spi:0.64:5.12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12747	gear	5.909	spi:8:spi:0.64:5.12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12748	gear	12.789	int:8:int:1.5:12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12749	gear	28.409000000000002	int:15:int:1.5:22.5,spi:8:spi:0.64:5.12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12750	gear	5.909	spi:8:spi:0.64:5.12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12751	gear	12.229000000000001	agi:6:agi:1:6,ap:16:ap:0.02:0.32,ap:16:rap:0.32:5.12,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12752	gear	8.789	agi:8:agi:1:8,armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12755	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	7538	12760	gear	0.789	armor:263:armor:0.003:0.789
-R	hunter/survival	45	8192	0	gear	11.258	agi:11:agi:1:11,armor:86:armor:0.003:0.258
-R	hunter/survival	45	9834	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12718	gear	9.219	int:6:int:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12719	gear	4.059	spi:6:spi:0.64:3.84,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12720	gear	13.059	int:6:int:1.5:9,spi:6:spi:0.64:3.84,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12721	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12722	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12723	gear	9.219	int:6:int:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12724	gear	15.219	agi:6:agi:1:6,int:6:int:1.5:9,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12725	gear	4.059	spi:6:spi:0.64:3.84,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12726	gear	10.059	agi:6:agi:1:6,spi:6:spi:0.64:3.84,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12727	gear	6.219	agi:6:agi:1:6,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12728	gear	9.219	agi:9:agi:1:9,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12729	gear	13.719	int:9:int:1.5:13.5,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12730	gear	5.979	spi:9:spi:0.64:5.76,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12731	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12732	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12733	gear	6.339	ap:18:ap:0.02:0.36,ap:18:rap:0.32:5.76,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12734	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12735	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12736	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12740	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12741	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12742	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12743	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12744	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12745	gear	10.719	int:7:int:1.5:10.5,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12746	gear	13.279	int:7:int:1.5:10.5,spi:4:spi:0.64:2.56,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12747	gear	2.779	spi:4:spi:0.64:2.56,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12748	gear	6.219	int:4:int:1.5:6,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12749	gear	13.279	int:7:int:1.5:10.5,spi:4:spi:0.64:2.56,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12750	gear	2.779	spi:4:spi:0.64:2.56,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12751	gear	5.599000000000001	agi:3:agi:1:3,ap:7:ap:0.02:0.14,ap:7:rap:0.32:2.24,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12752	gear	4.219	agi:4:agi:1:4,armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12753	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12755	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12756	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	9834	12760	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	11187	0	gear	0.012	armor:4:armor:0.003:0.012
+R	hunter/survival	45	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/survival	45	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12718	gear	0.7120000000000001	int:3:int:0.22:0.66,sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12719	gear	1.972	spi:3:spi:0.64:1.92,sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12720	gear	2.608	int:3:int:0.22:0.66,spi:3:spi:0.64:1.92,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12729	gear	1.1280000000000001	int:5:int:0.22:1.1,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12730	gear	3.228	spi:5:spi:0.64:3.2,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12731	gear	0.068	sta:5:sta:0.008:0.04,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12740	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12741	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12742	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12743	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12744	gear	0.052000000000000005	sta:3:sta:0.008:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12745	gear	0.924	int:4:int:0.22:0.88,sta:2:sta:0.008:0.016,armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	45	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12718	gear	0.505	int:2:int:0.22:0.44,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12719	gear	1.345	spi:2:spi:0.64:1.28,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12720	gear	1.769	int:2:int:0.22:0.44,spi:2:spi:0.64:1.28,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12721	gear	2.065	agi:2:agi:1:2,sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12722	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12723	gear	0.489	int:2:int:0.22:0.44,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12724	gear	2.489	agi:2:agi:1:2,int:2:int:0.22:0.44,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12725	gear	1.329	spi:2:spi:0.64:1.28,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12726	gear	3.329	agi:2:agi:1:2,spi:2:spi:0.64:1.28,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12729	gear	0.7090000000000001	int:3:int:0.22:0.66,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12730	gear	1.9689999999999999	spi:3:spi:0.64:1.92,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12731	gear	0.07300000000000001	sta:3:sta:0.008:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12733	gear	2.125	ap:6:ap:0.006:0.036,ap:6:rap:0.34:2.04,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12740	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12741	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12742	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12743	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12744	gear	0.065	sta:2:sta:0.008:0.016,armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	45	7047	0	gear	3.226	spi:5:spi:0.64:3.2,armor:26:armor:0.001:0.026
+R	hunter/survival	45	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12718	gear	3.227	int:13:int:0.22:2.86,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12719	gear	8.687	spi:13:spi:0.64:8.32,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12720	gear	11.443	int:13:int:0.22:2.86,spi:13:spi:0.64:8.32,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12721	gear	13.366999999999999	agi:13:agi:1:13,sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12722	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12723	gear	3.1229999999999998	int:13:int:0.22:2.86,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12724	gear	16.123	agi:13:agi:1:13,int:13:int:0.22:2.86,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12725	gear	8.583	spi:13:spi:0.64:8.32,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12726	gear	21.583000000000002	agi:13:agi:1:13,spi:13:spi:0.64:8.32,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12729	gear	4.663	int:20:int:0.22:4.4,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12730	gear	13.063	spi:20:spi:0.64:12.8,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12731	gear	0.42300000000000004	sta:20:sta:0.008:0.16,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12733	gear	14.103000000000002	ap:40:ap:0.006:0.24,ap:40:rap:0.34:13.6,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12740	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12741	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12742	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12743	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12744	gear	0.367	sta:13:sta:0.008:0.104,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12745	gear	3.627	int:15:int:0.22:3.3,sta:8:sta:0.008:0.064,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12746	gear	8.683	int:15:int:0.22:3.3,spi:8:spi:0.64:5.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12747	gear	5.503	spi:8:spi:0.64:5.12,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12748	gear	2.143	int:8:int:0.22:1.76,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12749	gear	8.683	int:15:int:0.22:3.3,spi:8:spi:0.64:5.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12750	gear	5.503	spi:8:spi:0.64:5.12,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12751	gear	11.919	agi:6:agi:1:6,ap:16:ap:0.006:0.096,ap:16:rap:0.34:5.44,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12752	gear	8.383	agi:8:agi:1:8,sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12755	gear	0.383	sta:15:sta:0.008:0.12,armor:263:armor:0.001:0.263
+R	hunter/survival	45	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	45	8192	0	gear	11.126	agi:11:agi:1:11,sta:5:sta:0.008:0.04,armor:86:armor:0.001:0.086
+R	hunter/survival	45	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12718	gear	1.441	int:6:int:0.22:1.32,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12719	gear	3.961	spi:6:spi:0.64:3.84,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12720	gear	5.2330000000000005	int:6:int:0.22:1.32,spi:6:spi:0.64:3.84,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12721	gear	6.121	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12722	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12723	gear	1.393	int:6:int:0.22:1.32,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12724	gear	7.393000000000001	agi:6:agi:1:6,int:6:int:0.22:1.32,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12725	gear	3.913	spi:6:spi:0.64:3.84,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12726	gear	9.913	agi:6:agi:1:6,spi:6:spi:0.64:3.84,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12729	gear	2.053	int:9:int:0.22:1.98,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12730	gear	5.833	spi:9:spi:0.64:5.76,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12731	gear	0.14500000000000002	sta:9:sta:0.008:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12733	gear	6.301	ap:18:ap:0.006:0.108,ap:18:rap:0.34:6.12,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12740	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12741	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12742	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12743	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12744	gear	0.121	sta:6:sta:0.008:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12745	gear	1.645	int:7:int:0.22:1.54,sta:4:sta:0.008:0.032,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12746	gear	4.173	int:7:int:0.22:1.54,spi:4:spi:0.64:2.56,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12747	gear	2.689	spi:4:spi:0.64:2.56,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12748	gear	1.0090000000000001	int:4:int:0.22:0.88,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12749	gear	4.173	int:7:int:0.22:1.54,spi:4:spi:0.64:2.56,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12750	gear	2.689	spi:4:spi:0.64:2.56,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12751	gear	5.551000000000001	agi:3:agi:1:3,ap:7:ap:0.006:0.042,ap:7:rap:0.34:2.38,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12752	gear	4.1290000000000004	agi:4:agi:1:4,sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12753	gear	0.129	sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12755	gear	0.129	sta:7:sta:0.008:0.056,armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	45	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/survival	45	11994	0	gear	0.0	
-R	hunter/survival	45	11994	12718	gear	4.5	int:3:int:1.5:4.5
-R	hunter/survival	45	11994	12719	gear	1.92	spi:3:spi:0.64:1.92
-R	hunter/survival	45	11994	12720	gear	6.42	int:3:int:1.5:4.5,spi:3:spi:0.64:1.92
-R	hunter/survival	45	11994	12721	gear	3.0	agi:3:agi:1:3
-R	hunter/survival	45	11994	12722	gear	0.0	
-R	hunter/survival	45	11994	12723	gear	4.5	int:3:int:1.5:4.5
-R	hunter/survival	45	11994	12724	gear	7.5	agi:3:agi:1:3,int:3:int:1.5:4.5
+R	hunter/survival	45	11994	12718	gear	0.684	int:3:int:0.22:0.66,sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12719	gear	1.944	spi:3:spi:0.64:1.92,sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12720	gear	2.58	int:3:int:0.22:0.66,spi:3:spi:0.64:1.92
+R	hunter/survival	45	11994	12721	gear	3.024	agi:3:agi:1:3,sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12722	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12723	gear	0.66	int:3:int:0.22:0.66
+R	hunter/survival	45	11994	12724	gear	3.66	agi:3:agi:1:3,int:3:int:0.22:0.66
 R	hunter/survival	45	11994	12725	gear	1.92	spi:3:spi:0.64:1.92
 R	hunter/survival	45	11994	12726	gear	4.92	agi:3:agi:1:3,spi:3:spi:0.64:1.92
 R	hunter/survival	45	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	45	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	45	11994	12729	gear	7.5	int:5:int:1.5:7.5
+R	hunter/survival	45	11994	12729	gear	1.1	int:5:int:0.22:1.1
 R	hunter/survival	45	11994	12730	gear	3.2	spi:5:spi:0.64:3.2
-R	hunter/survival	45	11994	12731	gear	0.0	
+R	hunter/survival	45	11994	12731	gear	0.04	sta:5:sta:0.008:0.04
 R	hunter/survival	45	11994	12732	gear	0.0	
-R	hunter/survival	45	11994	12733	gear	3.4000000000000004	ap:10:ap:0.02:0.2,ap:10:rap:0.32:3.2
+R	hunter/survival	45	11994	12733	gear	3.4600000000000004	ap:10:ap:0.006:0.06,ap:10:rap:0.34:3.4
 R	hunter/survival	45	11994	12737	gear	0.0	
-R	hunter/survival	45	11994	12738	gear	5.0	mp5:2:mp5:2.5:5
+R	hunter/survival	45	11994	12738	gear	4.0	mp5:2:mp5:2:4
 R	hunter/survival	45	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	45	11994	12740	gear	0.0	
-R	hunter/survival	45	11994	12741	gear	0.0	
-R	hunter/survival	45	11994	12742	gear	0.0	
-R	hunter/survival	45	11994	12743	gear	0.0	
-R	hunter/survival	45	11994	12744	gear	0.0	
-R	hunter/survival	45	12790	0	mh	14.531400000000001	dps:53.82:dps:0.27:14.531
-R	hunter/survival	45	14122	0	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12718	gear	3.042	int:2:int:1.5:3,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12719	gear	1.322	spi:2:spi:0.64:1.28,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12720	gear	4.322	int:2:int:1.5:3,spi:2:spi:0.64:1.28,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12729	gear	4.542	int:3:int:1.5:4.5,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12730	gear	1.962	spi:3:spi:0.64:1.92,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12731	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12734	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12735	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12740	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12741	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12742	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12743	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12744	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12745	gear	3.042	int:2:int:1.5:3,armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12756	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12757	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12758	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12759	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14122	12761	gear	0.042	armor:14:armor:0.003:0.042
-R	hunter/survival	45	14340	0	gear	0.264	armor:88:armor:0.003:0.264
-R	hunter/survival	45	14673	0	gear	9.102	agi:9:agi:1:9,armor:34:armor:0.003:0.102
-R	hunter/survival	45	15235	0	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12718	mh	15.2139	int:5:int:1.5:7.5,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12719	mh	10.913900000000002	spi:5:spi:0.64:3.2,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12720	mh	18.413899999999998	int:5:int:1.5:7.5,spi:5:spi:0.64:3.2,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12721	mh	12.7139	agi:5:agi:1:5,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12722	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12723	mh	15.2139	int:5:int:1.5:7.5,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12724	mh	20.213900000000002	agi:5:agi:1:5,int:5:int:1.5:7.5,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12725	mh	10.913900000000002	spi:5:spi:0.64:3.2,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12726	mh	15.9139	agi:5:agi:1:5,spi:5:spi:0.64:3.2,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12727	mh	12.7139	agi:5:agi:1:5,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12728	mh	15.7139	agi:8:agi:1:8,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12729	mh	19.713900000000002	int:8:int:1.5:12,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12730	mh	12.8339	spi:8:spi:0.64:5.12,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12731	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12732	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12733	mh	13.1539	ap:16:ap:0.02:0.32,ap:16:rap:0.32:5.12,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12736	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12740	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12741	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12742	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12743	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12744	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12751	mh	13.093900000000001	agi:3:agi:1:3,ap:7:ap:0.02:0.14,ap:7:rap:0.32:2.24,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12752	mh	10.7139	agi:3:agi:1:3,dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12753	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12754	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12759	mh	7.713900000000001	dps:28.57:dps:0.27:7.714
-R	hunter/survival	45	15235	12906	mh	14.1435	int:6:int:1.5:9,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12908	mh	16.703500000000002	int:6:int:1.5:9,spi:4:spi:0.64:2.56,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12910	mh	7.7035	spi:4:spi:0.64:2.56,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12912	mh	11.1435	int:4:int:1.5:6,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12913	mh	16.703500000000002	int:6:int:1.5:9,spi:4:spi:0.64:2.56,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12916	mh	7.7035	spi:4:spi:0.64:2.56,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12917	mh	17.1435	int:8:int:1.5:12,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15235	12920	mh	17.1435	int:8:int:1.5:12,dps:19.05:dps:0.27:5.144
-R	hunter/survival	45	15477	0	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12718	gear	1.803	int:1:int:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12719	gear	0.9430000000000001	spi:1:spi:0.64:0.64,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12720	gear	2.443	int:1:int:1.5:1.5,spi:1:spi:0.64:0.64,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12721	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12722	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12723	gear	1.803	int:1:int:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12724	gear	2.803	agi:1:agi:1:1,int:1:int:1.5:1.5,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12725	gear	0.9430000000000001	spi:1:spi:0.64:0.64,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12726	gear	1.943	agi:1:agi:1:1,spi:1:spi:0.64:0.64,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12727	gear	1.303	agi:1:agi:1:1,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12728	gear	2.303	agi:2:agi:1:2,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12729	gear	3.303	int:2:int:1.5:3,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12730	gear	1.583	spi:2:spi:0.64:1.28,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12731	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12732	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12733	gear	1.663	ap:4:ap:0.02:0.08,ap:4:rap:0.32:1.28,armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12734	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12735	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12736	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12740	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12741	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12742	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12743	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12744	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15477	12759	gear	0.303	armor:101:armor:0.003:0.303
-R	hunter/survival	45	15691	0	ranged	47.095	agi:3:agi:1:3,rdps:16.03:rdps:2.5:40.075,rspeed:0.6:rspeed:6.7:4.02
-R	hunter/survival	45	15945	0	oh	1.28	spi:2:spi:0.64:1.28
-R	hunter/survival	45	16711	0	gear	21.705	agi:21:agi:1:21,hit:0.3:hit:1.2:0.36,armor:115:armor:0.003:0.345
-R	hunter/survival	45	18726	0	gear	0.219	armor:73:armor:0.003:0.219
-R	hunter/survival	45	19557	0	mh	5.751	dps:21.3:dps:0.27:5.751
-R	hunter/survival	45	20129	0	gear	6.471	agi:6:agi:1:6,armor:157:armor:0.003:0.471
-R	hunter/survival	45	20437	0	ranged	31.845000000000002	agi:2:agi:1:2,rdps:11.67:rdps:2.5:29.175,rspeed:0.1:rspeed:6.7:0.67
+R	hunter/survival	45	11994	12740	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12741	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12742	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12743	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	11994	12744	gear	0.024	sta:3:sta:0.008:0.024
+R	hunter/survival	45	12790	0	mh	4.5747	dps:53.82:dps:0.085:4.575
+R	hunter/survival	45	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12718	gear	0.47000000000000003	int:2:int:0.22:0.44,sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12719	gear	1.31	spi:2:spi:0.64:1.28,sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12720	gear	1.734	int:2:int:0.22:0.44,spi:2:spi:0.64:1.28,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12729	gear	0.674	int:3:int:0.22:0.66,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12730	gear	1.934	spi:3:spi:0.64:1.92,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12731	gear	0.038	sta:3:sta:0.008:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12740	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12741	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12742	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12743	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12744	gear	0.03	sta:2:sta:0.008:0.016,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12745	gear	0.462	int:2:int:0.22:0.44,sta:1:sta:0.008:0.008,armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	45	14340	0	gear	0.24	sta:19:sta:0.008:0.152,armor:88:armor:0.001:0.088
+R	hunter/survival	45	14673	0	gear	9.074	agi:9:agi:1:9,sta:5:sta:0.008:0.04,armor:34:armor:0.001:0.034
+R	hunter/survival	45	15235	0	mh	2.42845	dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12718	mh	3.5684500000000003	int:5:int:0.22:1.1,sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12719	mh	5.66845	spi:5:spi:0.64:3.2,sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12720	mh	6.7284500000000005	int:5:int:0.22:1.1,spi:5:spi:0.64:3.2,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12721	mh	7.468450000000001	agi:5:agi:1:5,sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12722	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12723	mh	3.5284500000000003	int:5:int:0.22:1.1,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12724	mh	8.52845	agi:5:agi:1:5,int:5:int:0.22:1.1,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12725	mh	5.628450000000001	spi:5:spi:0.64:3.2,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12726	mh	10.628449999999999	agi:5:agi:1:5,spi:5:spi:0.64:3.2,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12727	mh	7.42845	agi:5:agi:1:5,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12728	mh	10.42845	agi:8:agi:1:8,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12729	mh	4.1884500000000005	int:8:int:0.22:1.76,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12730	mh	7.548450000000001	spi:8:spi:0.64:5.12,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12731	mh	2.4924500000000003	sta:8:sta:0.008:0.064,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12732	mh	2.42845	dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12733	mh	7.964450000000001	ap:16:ap:0.006:0.096,ap:16:rap:0.34:5.44,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12736	mh	2.42845	dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12740	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12741	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12742	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12743	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12744	mh	2.4684500000000003	sta:5:sta:0.008:0.04,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12751	mh	7.89845	agi:3:agi:1:3,ap:7:ap:0.006:0.042,ap:7:rap:0.34:2.38,sta:6:sta:0.008:0.048,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12752	mh	5.47645	agi:3:agi:1:3,sta:6:sta:0.008:0.048,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12753	mh	2.4764500000000003	sta:6:sta:0.008:0.048,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12754	mh	2.4764500000000003	sta:6:sta:0.008:0.048,dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12759	mh	2.42845	dps:28.57:dps:0.085:2.428
+R	hunter/survival	45	15235	12906	mh	2.9712500000000004	int:6:int:0.22:1.32,sta:4:sta:0.008:0.032,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12908	mh	5.49925	int:6:int:0.22:1.32,spi:4:spi:0.64:2.56,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12910	mh	4.22725	spi:4:spi:0.64:2.56,sta:6:sta:0.008:0.048,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12912	mh	2.54725	int:4:int:0.22:0.88,sta:6:sta:0.008:0.048,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12913	mh	5.49925	int:6:int:0.22:1.32,spi:4:spi:0.64:2.56,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12916	mh	4.22725	spi:4:spi:0.64:2.56,sta:6:sta:0.008:0.048,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12917	mh	3.37925	int:8:int:0.22:1.76,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15235	12920	mh	3.37925	int:8:int:0.22:1.76,dps:19.05:dps:0.085:1.619
+R	hunter/survival	45	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12718	gear	0.329	int:1:int:0.22:0.22,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12719	gear	0.749	spi:1:spi:0.64:0.64,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12720	gear	0.961	int:1:int:0.22:0.22,spi:1:spi:0.64:0.64,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12721	gear	1.109	agi:1:agi:1:1,sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12722	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12723	gear	0.321	int:1:int:0.22:0.22,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12724	gear	1.321	agi:1:agi:1:1,int:1:int:0.22:0.22,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12725	gear	0.741	spi:1:spi:0.64:0.64,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12726	gear	1.741	agi:1:agi:1:1,spi:1:spi:0.64:0.64,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12729	gear	0.541	int:2:int:0.22:0.44,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12730	gear	1.381	spi:2:spi:0.64:1.28,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12731	gear	0.117	sta:2:sta:0.008:0.016,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12733	gear	1.485	ap:4:ap:0.006:0.024,ap:4:rap:0.34:1.36,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12740	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12741	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12742	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12743	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12744	gear	0.10900000000000001	sta:1:sta:0.008:0.008,armor:101:armor:0.001:0.101
+R	hunter/survival	45	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	45	15691	0	ranged	56.979	agi:3:agi:1:3,rdps:16.03:rdps:3.3:52.899,rspeed:0.6:rspeed:1.8:1.08
+R	hunter/survival	45	15945	0	oh	1.296	sta:2:sta:0.008:0.016,spi:2:spi:0.64:1.28
+R	hunter/survival	45	16711	0	gear	21.516999999999996	agi:21:agi:1:21,sta:9:sta:0.008:0.072,hit:0.3:hit:1.1:0.33,armor:115:armor:0.001:0.115
+R	hunter/survival	45	18726	0	gear	0.193	sta:15:sta:0.008:0.12,armor:73:armor:0.001:0.073
+R	hunter/survival	45	19557	0	mh	1.8345000000000002	sta:3:sta:0.008:0.024,dps:21.3:dps:0.085:1.811
+R	hunter/survival	45	20129	0	gear	6.205	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:157:armor:0.001:0.157
+R	hunter/survival	45	20437	0	ranged	40.714999999999996	agi:2:agi:1:2,sta:3:sta:0.008:0.024,rdps:11.67:rdps:3.3:38.511,rspeed:0.1:rspeed:1.8:0.18
 R	hunter/survival	45	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	45	22967	0	gear	1.179	armor:393:armor:0.003:1.179
-R	hunter/survival	45	250490	0	gear	0.552	armor:184:armor:0.003:0.552
-R	hunter/survival	45	252506	0	gear	5.9879999999999995	spi:9:spi:0.64:5.76,armor:76:armor:0.003:0.228
-R	hunter/survival	45	254109	0	gear	13.662	int:9:int:1.5:13.5,armor:54:armor:0.003:0.162
-R	hunter/survival	45	270032	0	gear	3.5320000000000005	ap:10:ap:0.02:0.2,ap:10:rap:0.32:3.2,armor:44:armor:0.003:0.132
-R	hunter/survival	45	271955	0	gear	34.444	agi:27:agi:1:27,crit:1:crit:7:7,armor:148:armor:0.003:0.444
-R	hunter/survival	45	272957	0	gear	41.436	int:27:int:1.5:40.5,armor:312:armor:0.003:0.936
-R	hunter/survival	45	274645	0	gear	0.10200000000000001	armor:34:armor:0.003:0.102
-R	hunter/survival	45	277234	0	gear	5.396	agi:5:agi:1:5,armor:132:armor:0.003:0.396
-R	hunter/survival	45	280081	0	gear	3.668	crit:0.5:crit:7:3.5,armor:56:armor:0.003:0.168
-R	hunter/survival	45	282558	0	gear	25.701	int:7:int:1.5:10.5,mp5:6:mp5:2.5:15,armor:67:armor:0.003:0.201
+R	hunter/survival	45	22967	0	gear	0.593	sta:25:sta:0.008:0.2,armor:393:armor:0.001:0.393
+R	hunter/survival	45	250490	0	gear	0.24	sta:7:sta:0.008:0.056,armor:184:armor:0.001:0.184
+R	hunter/survival	45	252506	0	gear	5.9159999999999995	sta:10:sta:0.008:0.08,spi:9:spi:0.64:5.76,armor:76:armor:0.001:0.076
+R	hunter/survival	45	254109	0	gear	2.138	int:9:int:0.22:1.98,sta:13:sta:0.008:0.104,armor:54:armor:0.001:0.054
+R	hunter/survival	45	270032	0	gear	3.5600000000000005	sta:7:sta:0.008:0.056,ap:10:ap:0.006:0.06,ap:10:rap:0.34:3.4,armor:44:armor:0.001:0.044
+R	hunter/survival	45	271955	0	gear	33.544000000000004	agi:27:agi:1:27,sta:12:sta:0.008:0.096,crit:1:crit:6.3:6.3,armor:148:armor:0.001:0.148
+R	hunter/survival	45	272957	0	gear	6.348000000000001	int:27:int:0.22:5.94,sta:12:sta:0.008:0.096,armor:312:armor:0.001:0.312
+R	hunter/survival	45	274645	0	gear	0.10600000000000001	sta:9:sta:0.008:0.072,armor:34:armor:0.001:0.034
+R	hunter/survival	45	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/survival	45	280081	0	gear	3.31	crit:0.5:crit:6.3:3.15,sta:13:sta:0.008:0.104,armor:56:armor:0.001:0.056
+R	hunter/survival	45	282558	0	gear	13.799	sta:24:sta:0.008:0.192,int:7:int:0.22:1.54,mp5:6:mp5:2:12,armor:67:armor:0.001:0.067
 R	hunter/survival	45	286597	0	gear	7.04	spi:11:spi:0.64:7.04
-R	hunter/survival	55	25	0	mh	0.336	dps:1.05:dps:0.32:0.336
-R	hunter/survival	55	1315	0	gear	7.08	sta:10:sta:0.003:0.03,spi:15:spi:0.47:7.05
-R	hunter/survival	55	1808	0	gear	0.148	armor:74:armor:0.002:0.148
-R	hunter/survival	55	2140	0	mh	1.9008000000000003	dps:5.94:dps:0.32:1.901
-R	hunter/survival	55	2140	12718	mh	3.1038	int:1:int:1.2:1.2,sta:1:sta:0.003:0.003,dps:5.94:dps:0.32:1.901
-R	hunter/survival	55	2140	12917	mh	2.4	int:1:int:1.2:1.2,dps:3.75:dps:0.32:1.2
-R	hunter/survival	55	2225	0	mh	1.6	dps:5:dps:0.32:1.6
-R	hunter/survival	55	2614	0	gear	0.058	armor:29:armor:0.002:0.058
-R	hunter/survival	55	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
-R	hunter/survival	55	4023	0	mh	4.9152	dps:15.36:dps:0.32:4.915
+R	hunter/survival	55	25	0	mh	0.21000000000000002	dps:1.05:dps:0.2:0.21
+R	hunter/survival	55	1315	0	gear	9.985000000000001	sta:10:sta:0.0085:0.085,spi:15:spi:0.66:9.9
+R	hunter/survival	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/survival	55	2140	0	mh	1.1880000000000002	dps:5.94:dps:0.2:1.188
+R	hunter/survival	55	2140	12718	mh	1.4565000000000001	int:1:int:0.26:0.26,sta:1:sta:0.0085:0.009,dps:5.94:dps:0.2:1.188
+R	hunter/survival	55	2140	12917	mh	1.01	int:1:int:0.26:0.26,dps:3.75:dps:0.2:0.75
+R	hunter/survival	55	2225	0	mh	1.0	dps:5:dps:0.2:1
+R	hunter/survival	55	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/survival	55	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/survival	55	4023	0	mh	3.072	dps:15.36:dps:0.2:3.072
 R	hunter/survival	55	5079	0	gear	0.0	
-R	hunter/survival	55	6063	0	gear	0.11	armor:55:armor:0.002:0.11
-R	hunter/survival	55	6540	0	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12718	gear	3.6649999999999996	int:3:int:1.2:3.6,sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12719	gear	1.4749999999999999	spi:3:spi:0.47:1.41,sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12720	gear	5.066	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12729	gear	6.056	int:5:int:1.2:6,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12730	gear	2.4059999999999997	spi:5:spi:0.47:2.35,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12731	gear	0.07100000000000001	sta:5:sta:0.003:0.015,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12740	gear	0.065	sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12741	gear	0.065	sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12742	gear	0.065	sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12743	gear	0.065	sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12744	gear	0.065	sta:3:sta:0.003:0.009,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12745	gear	4.862	int:4:int:1.2:4.8,sta:2:sta:0.003:0.006,armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	55	6557	0	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12718	gear	2.5039999999999996	int:2:int:1.2:2.4,sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12719	gear	1.044	spi:2:spi:0.47:0.94,sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12720	gear	3.4379999999999997	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12721	gear	2.1039999999999996	agi:2:agi:1:2,sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12722	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12723	gear	2.4979999999999998	int:2:int:1.2:2.4,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12724	gear	4.498	agi:2:agi:1:2,int:2:int:1.2:2.4,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12725	gear	1.038	spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12726	gear	3.038	agi:2:agi:1:2,spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12729	gear	3.6979999999999995	int:3:int:1.2:3.6,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12730	gear	1.508	spi:3:spi:0.47:1.41,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12731	gear	0.10700000000000001	sta:3:sta:0.003:0.009,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12733	gear	2.2519999999999993	ap:6:ap:0.009:0.054,ap:6:rap:0.35:2.1,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12740	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12741	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12742	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12743	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12744	gear	0.10400000000000001	sta:2:sta:0.003:0.006,armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	55	7047	0	gear	2.4019999999999997	spi:5:spi:0.47:2.35,armor:26:armor:0.002:0.052
-R	hunter/survival	55	7538	0	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12718	gear	16.165	int:13:int:1.2:15.6,sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12719	gear	6.674999999999999	spi:13:spi:0.47:6.11,sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12720	gear	22.236	int:13:int:1.2:15.6,spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12721	gear	13.565	agi:13:agi:1:13,sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12722	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12723	gear	16.126	int:13:int:1.2:15.6,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12724	gear	29.126	agi:13:agi:1:13,int:13:int:1.2:15.6,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12725	gear	6.635999999999999	spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12726	gear	19.636	agi:13:agi:1:13,spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12729	gear	24.526	int:20:int:1.2:24,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12730	gear	9.925999999999998	spi:20:spi:0.47:9.4,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12731	gear	0.5860000000000001	sta:20:sta:0.003:0.06,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12733	gear	14.886	ap:40:ap:0.009:0.36,ap:40:rap:0.35:14,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12740	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12741	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12742	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12743	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12744	gear	0.5650000000000001	sta:13:sta:0.003:0.039,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12745	gear	18.55	int:15:int:1.2:18,sta:8:sta:0.003:0.024,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12746	gear	22.285999999999998	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12747	gear	4.3309999999999995	spi:8:spi:0.47:3.76,sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12748	gear	10.171	int:8:int:1.2:9.6,sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12749	gear	22.285999999999998	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12750	gear	4.3309999999999995	spi:8:spi:0.47:3.76,sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12751	gear	12.315	agi:6:agi:1:6,ap:16:ap:0.009:0.144,ap:16:rap:0.35:5.6,sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12752	gear	8.571	agi:8:agi:1:8,sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12755	gear	0.5710000000000001	sta:15:sta:0.003:0.045,armor:263:armor:0.002:0.526
-R	hunter/survival	55	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	55	8192	0	gear	11.187000000000001	agi:11:agi:1:11,sta:5:sta:0.003:0.015,armor:86:armor:0.002:0.172
-R	hunter/survival	55	9834	0	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12718	gear	7.363999999999999	int:6:int:1.2:7.2,sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12719	gear	2.9839999999999995	spi:6:spi:0.47:2.82,sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12720	gear	10.166	int:6:int:1.2:7.2,spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12721	gear	6.164	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12722	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12723	gear	7.345999999999999	int:6:int:1.2:7.2,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12724	gear	13.346	agi:6:agi:1:6,int:6:int:1.2:7.2,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12725	gear	2.9659999999999997	spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12726	gear	8.966000000000001	agi:6:agi:1:6,spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12729	gear	10.946	int:9:int:1.2:10.8,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12730	gear	4.3759999999999994	spi:9:spi:0.47:4.23,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12731	gear	0.173	sta:9:sta:0.003:0.027,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12733	gear	6.608	ap:18:ap:0.009:0.162,ap:18:rap:0.35:6.3,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12740	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12741	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12742	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12743	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12744	gear	0.16399999999999998	sta:6:sta:0.003:0.018,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12745	gear	8.558000000000002	int:7:int:1.2:8.4,sta:4:sta:0.003:0.012,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12746	gear	10.426000000000002	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12747	gear	2.0469999999999997	spi:4:spi:0.47:1.88,sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12748	gear	4.967	int:4:int:1.2:4.8,sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12749	gear	10.426000000000002	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12750	gear	2.0469999999999997	spi:4:spi:0.47:1.88,sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12751	gear	5.68	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.35:2.45,sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12752	gear	4.167	agi:4:agi:1:4,sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12753	gear	0.16699999999999998	sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12755	gear	0.16699999999999998	sta:7:sta:0.003:0.021,armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	55	11187	0	gear	0.008	armor:4:armor:0.002:0.008
+R	hunter/survival	55	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/survival	55	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12718	gear	0.8335	int:3:int:0.26:0.78,sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12719	gear	2.0335	spi:3:spi:0.66:1.98,sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12720	gear	2.788	int:3:int:0.26:0.78,spi:3:spi:0.66:1.98,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12729	gear	1.328	int:5:int:0.26:1.3,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12730	gear	3.3280000000000003	spi:5:spi:0.66:3.3,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12731	gear	0.07050000000000001	sta:5:sta:0.0085:0.043,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12740	gear	0.053500000000000006	sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12741	gear	0.053500000000000006	sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12742	gear	0.053500000000000006	sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12743	gear	0.053500000000000006	sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12744	gear	0.053500000000000006	sta:3:sta:0.0085:0.026,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12745	gear	1.085	int:4:int:0.26:1.04,sta:2:sta:0.0085:0.017,armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	55	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12718	gear	0.5860000000000001	int:2:int:0.26:0.52,sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12719	gear	1.386	spi:2:spi:0.66:1.32,sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12720	gear	1.889	int:2:int:0.26:0.52,spi:2:spi:0.66:1.32,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12721	gear	2.066	agi:2:agi:1:2,sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12722	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12723	gear	0.5690000000000001	int:2:int:0.26:0.52,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12724	gear	2.569	agi:2:agi:1:2,int:2:int:0.26:0.52,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12725	gear	1.369	spi:2:spi:0.66:1.32,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12726	gear	3.369	agi:2:agi:1:2,spi:2:spi:0.66:1.32,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12729	gear	0.8290000000000001	int:3:int:0.26:0.78,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12730	gear	2.029	spi:3:spi:0.66:1.98,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12731	gear	0.07450000000000001	sta:3:sta:0.0085:0.026,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12733	gear	2.1789999999999994	ap:6:ap:0.005:0.03,ap:6:rap:0.35:2.1,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12740	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12741	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12742	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12743	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12744	gear	0.066	sta:2:sta:0.0085:0.017,armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	55	7047	0	gear	3.326	spi:5:spi:0.66:3.3,armor:26:armor:0.001:0.026
+R	hunter/survival	55	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12718	gear	3.7535	int:13:int:0.26:3.38,sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12719	gear	8.9535	spi:13:spi:0.66:8.58,sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12720	gear	12.223	int:13:int:0.26:3.38,spi:13:spi:0.66:8.58,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12721	gear	13.3735	agi:13:agi:1:13,sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12722	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12723	gear	3.643	int:13:int:0.26:3.38,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12724	gear	16.643	agi:13:agi:1:13,int:13:int:0.26:3.38,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12725	gear	8.843	spi:13:spi:0.66:8.58,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12726	gear	21.843	agi:13:agi:1:13,spi:13:spi:0.66:8.58,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12729	gear	5.463	int:20:int:0.26:5.2,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12730	gear	13.463000000000001	spi:20:spi:0.66:13.2,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12731	gear	0.43300000000000005	sta:20:sta:0.0085:0.17,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12733	gear	14.463	ap:40:ap:0.005:0.2,ap:40:rap:0.35:14,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12740	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12741	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12742	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12743	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12744	gear	0.37350000000000005	sta:13:sta:0.0085:0.111,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12745	gear	4.231000000000001	int:15:int:0.26:3.9,sta:8:sta:0.0085:0.068,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12746	gear	9.443	int:15:int:0.26:3.9,spi:8:spi:0.66:5.28,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12747	gear	5.6705000000000005	spi:8:spi:0.66:5.28,sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12748	gear	2.4705	int:8:int:0.26:2.08,sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12749	gear	9.443	int:15:int:0.26:3.9,spi:8:spi:0.66:5.28,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12750	gear	5.6705000000000005	spi:8:spi:0.66:5.28,sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12751	gear	12.0705	agi:6:agi:1:6,ap:16:ap:0.005:0.08,ap:16:rap:0.35:5.6,sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12752	gear	8.3905	agi:8:agi:1:8,sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12755	gear	0.3905	sta:15:sta:0.0085:0.128,armor:263:armor:0.001:0.263
+R	hunter/survival	55	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	55	8192	0	gear	11.1285	agi:11:agi:1:11,sta:5:sta:0.0085:0.043,armor:86:armor:0.001:0.086
+R	hunter/survival	55	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12718	gear	1.684	int:6:int:0.26:1.56,sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12719	gear	4.0840000000000005	spi:6:spi:0.66:3.96,sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12720	gear	5.593	int:6:int:0.26:1.56,spi:6:spi:0.66:3.96,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12721	gear	6.1240000000000006	agi:6:agi:1:6,sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12722	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12723	gear	1.633	int:6:int:0.26:1.56,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12724	gear	7.633000000000001	agi:6:agi:1:6,int:6:int:0.26:1.56,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12725	gear	4.033	spi:6:spi:0.66:3.96,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12726	gear	10.033000000000001	agi:6:agi:1:6,spi:6:spi:0.66:3.96,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12729	gear	2.413	int:9:int:0.26:2.34,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12730	gear	6.013000000000001	spi:9:spi:0.66:5.94,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12731	gear	0.14950000000000002	sta:9:sta:0.0085:0.077,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12733	gear	6.463	ap:18:ap:0.005:0.09,ap:18:rap:0.35:6.3,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12740	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12741	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12742	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12743	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12744	gear	0.124	sta:6:sta:0.0085:0.051,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12745	gear	1.927	int:7:int:0.26:1.82,sta:4:sta:0.0085:0.034,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12746	gear	4.533	int:7:int:0.26:1.82,spi:4:spi:0.66:2.64,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12747	gear	2.7725	spi:4:spi:0.66:2.64,sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12748	gear	1.1725	int:4:int:0.26:1.04,sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12749	gear	4.533	int:7:int:0.26:1.82,spi:4:spi:0.66:2.64,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12750	gear	2.7725	spi:4:spi:0.66:2.64,sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12751	gear	5.6175	agi:3:agi:1:3,ap:7:ap:0.005:0.035,ap:7:rap:0.35:2.45,sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12752	gear	4.1325	agi:4:agi:1:4,sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12753	gear	0.1325	sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12755	gear	0.1325	sta:7:sta:0.0085:0.06,armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	55	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/survival	55	11994	0	gear	0.0	
-R	hunter/survival	55	11994	12718	gear	3.6089999999999995	int:3:int:1.2:3.6,sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12719	gear	1.4189999999999998	spi:3:spi:0.47:1.41,sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12720	gear	5.01	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41
-R	hunter/survival	55	11994	12721	gear	3.009	agi:3:agi:1:3,sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12722	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12723	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/survival	55	11994	12724	gear	6.6	agi:3:agi:1:3,int:3:int:1.2:3.6
-R	hunter/survival	55	11994	12725	gear	1.41	spi:3:spi:0.47:1.41
-R	hunter/survival	55	11994	12726	gear	4.41	agi:3:agi:1:3,spi:3:spi:0.47:1.41
+R	hunter/survival	55	11994	12718	gear	0.8055	int:3:int:0.26:0.78,sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12719	gear	2.0055	spi:3:spi:0.66:1.98,sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12720	gear	2.76	int:3:int:0.26:0.78,spi:3:spi:0.66:1.98
+R	hunter/survival	55	11994	12721	gear	3.0255	agi:3:agi:1:3,sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12722	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12723	gear	0.78	int:3:int:0.26:0.78
+R	hunter/survival	55	11994	12724	gear	3.7800000000000002	agi:3:agi:1:3,int:3:int:0.26:0.78
+R	hunter/survival	55	11994	12725	gear	1.98	spi:3:spi:0.66:1.98
+R	hunter/survival	55	11994	12726	gear	4.98	agi:3:agi:1:3,spi:3:spi:0.66:1.98
 R	hunter/survival	55	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	55	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	55	11994	12729	gear	6.0	int:5:int:1.2:6
-R	hunter/survival	55	11994	12730	gear	2.3499999999999996	spi:5:spi:0.47:2.35
-R	hunter/survival	55	11994	12731	gear	0.015	sta:5:sta:0.003:0.015
+R	hunter/survival	55	11994	12729	gear	1.3	int:5:int:0.26:1.3
+R	hunter/survival	55	11994	12730	gear	3.3000000000000003	spi:5:spi:0.66:3.3
+R	hunter/survival	55	11994	12731	gear	0.0425	sta:5:sta:0.0085:0.043
 R	hunter/survival	55	11994	12732	gear	0.0	
-R	hunter/survival	55	11994	12733	gear	3.59	ap:10:ap:0.009:0.09,ap:10:rap:0.35:3.5
+R	hunter/survival	55	11994	12733	gear	3.55	ap:10:ap:0.005:0.05,ap:10:rap:0.35:3.5
 R	hunter/survival	55	11994	12737	gear	0.0	
 R	hunter/survival	55	11994	12738	gear	4.0	mp5:2:mp5:2:4
 R	hunter/survival	55	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	55	11994	12740	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12741	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12742	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12743	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	11994	12744	gear	0.009000000000000001	sta:3:sta:0.003:0.009
-R	hunter/survival	55	12790	0	mh	17.2224	dps:53.82:dps:0.32:17.222
-R	hunter/survival	55	14122	0	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12718	gear	2.4339999999999997	int:2:int:1.2:2.4,sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12719	gear	0.974	spi:2:spi:0.47:0.94,sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12720	gear	3.368	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12729	gear	3.6279999999999997	int:3:int:1.2:3.6,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12730	gear	1.438	spi:3:spi:0.47:1.41,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12731	gear	0.037000000000000005	sta:3:sta:0.003:0.009,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12740	gear	0.034	sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12741	gear	0.034	sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12742	gear	0.034	sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12743	gear	0.034	sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12744	gear	0.034	sta:2:sta:0.003:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12745	gear	2.431	int:2:int:1.2:2.4,sta:1:sta:0.003:0.003,armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	55	14340	0	gear	0.23299999999999998	sta:19:sta:0.003:0.057,armor:88:armor:0.002:0.176
-R	hunter/survival	55	14673	0	gear	9.083	agi:9:agi:1:9,sta:5:sta:0.003:0.015,armor:34:armor:0.002:0.068
-R	hunter/survival	55	15235	0	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12718	mh	15.157399999999999	int:5:int:1.2:6,sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12719	mh	11.5074	spi:5:spi:0.47:2.35,sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12720	mh	17.4924	int:5:int:1.2:6,spi:5:spi:0.47:2.35,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12721	mh	14.157399999999999	agi:5:agi:1:5,sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12722	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12723	mh	15.1424	int:5:int:1.2:6,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12724	mh	20.142400000000002	agi:5:agi:1:5,int:5:int:1.2:6,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12725	mh	11.4924	spi:5:spi:0.47:2.35,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12726	mh	16.4924	agi:5:agi:1:5,spi:5:spi:0.47:2.35,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12727	mh	14.1424	agi:5:agi:1:5,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12728	mh	17.142400000000002	agi:8:agi:1:8,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12729	mh	18.7424	int:8:int:1.2:9.6,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12730	mh	12.9024	spi:8:spi:0.47:3.76,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12731	mh	9.1664	sta:8:sta:0.003:0.024,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12732	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12733	mh	14.8864	ap:16:ap:0.009:0.144,ap:16:rap:0.35:5.6,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12736	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12740	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12741	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12742	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12743	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12744	mh	9.1574	sta:5:sta:0.003:0.015,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12751	mh	14.6734	agi:3:agi:1:3,ap:7:ap:0.009:0.063,ap:7:rap:0.35:2.45,sta:6:sta:0.003:0.018,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12752	mh	12.1604	agi:3:agi:1:3,sta:6:sta:0.003:0.018,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12753	mh	9.160400000000001	sta:6:sta:0.003:0.018,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12754	mh	9.160400000000001	sta:6:sta:0.003:0.018,dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12759	mh	9.1424	dps:28.57:dps:0.32:9.142
-R	hunter/survival	55	15235	12906	mh	13.308	int:6:int:1.2:7.2,sta:4:sta:0.003:0.012,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12908	mh	15.175999999999998	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12910	mh	7.994	spi:4:spi:0.47:1.88,sta:6:sta:0.003:0.018,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12912	mh	10.914	int:4:int:1.2:4.8,sta:6:sta:0.003:0.018,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12913	mh	15.175999999999998	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12916	mh	7.994	spi:4:spi:0.47:1.88,sta:6:sta:0.003:0.018,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12917	mh	15.696	int:8:int:1.2:9.6,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15235	12920	mh	15.696	int:8:int:1.2:9.6,dps:19.05:dps:0.32:6.096
-R	hunter/survival	55	15477	0	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12718	gear	1.4049999999999998	int:1:int:1.2:1.2,sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12719	gear	0.675	spi:1:spi:0.47:0.47,sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12720	gear	1.8719999999999999	int:1:int:1.2:1.2,spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12721	gear	1.2049999999999998	agi:1:agi:1:1,sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12722	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12723	gear	1.402	int:1:int:1.2:1.2,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12724	gear	2.402	agi:1:agi:1:1,int:1:int:1.2:1.2,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12725	gear	0.6719999999999999	spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12726	gear	1.672	agi:1:agi:1:1,spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12729	gear	2.602	int:2:int:1.2:2.4,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12730	gear	1.142	spi:2:spi:0.47:0.94,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12731	gear	0.20800000000000002	sta:2:sta:0.003:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12733	gear	1.638	ap:4:ap:0.009:0.036,ap:4:rap:0.35:1.4,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12740	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12741	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12742	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12743	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12744	gear	0.20500000000000002	sta:1:sta:0.003:0.003,armor:101:armor:0.002:0.202
-R	hunter/survival	55	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	55	15691	0	ranged	51.09	agi:3:agi:1:3,rdps:16.03:rdps:3:48.09
-R	hunter/survival	55	15945	0	oh	0.946	sta:2:sta:0.003:0.006,spi:2:spi:0.47:0.94
-R	hunter/survival	55	16711	0	gear	21.677000000000003	agi:21:agi:1:21,sta:9:sta:0.003:0.027,hit:0.3:hit:1.4:0.42,armor:115:armor:0.002:0.23
-R	hunter/survival	55	18726	0	gear	0.191	sta:15:sta:0.003:0.045,armor:73:armor:0.002:0.146
-R	hunter/survival	55	19557	0	mh	6.825000000000001	sta:3:sta:0.003:0.009,dps:21.3:dps:0.32:6.816
-R	hunter/survival	55	20129	0	gear	6.332	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.002:0.314
-R	hunter/survival	55	20437	0	ranged	37.019	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3:35.01
+R	hunter/survival	55	11994	12740	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12741	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12742	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12743	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	11994	12744	gear	0.025500000000000002	sta:3:sta:0.0085:0.026
+R	hunter/survival	55	12790	0	mh	10.764000000000001	dps:53.82:dps:0.2:10.764
+R	hunter/survival	55	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12718	gear	0.551	int:2:int:0.26:0.52,sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12719	gear	1.351	spi:2:spi:0.66:1.32,sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12720	gear	1.854	int:2:int:0.26:0.52,spi:2:spi:0.66:1.32,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12729	gear	0.794	int:3:int:0.26:0.78,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12730	gear	1.994	spi:3:spi:0.66:1.98,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12731	gear	0.0395	sta:3:sta:0.0085:0.026,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12740	gear	0.031	sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12741	gear	0.031	sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12742	gear	0.031	sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12743	gear	0.031	sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12744	gear	0.031	sta:2:sta:0.0085:0.017,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12745	gear	0.5425	int:2:int:0.26:0.52,sta:1:sta:0.0085:0.009,armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	55	14340	0	gear	0.2495	sta:19:sta:0.0085:0.162,armor:88:armor:0.001:0.088
+R	hunter/survival	55	14673	0	gear	9.076500000000001	agi:9:agi:1:9,sta:5:sta:0.0085:0.043,armor:34:armor:0.001:0.034
+R	hunter/survival	55	15235	0	mh	5.714	dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12718	mh	7.056500000000001	int:5:int:0.26:1.3,sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12719	mh	9.0565	spi:5:spi:0.66:3.3,sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12720	mh	10.314	int:5:int:0.26:1.3,spi:5:spi:0.66:3.3,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12721	mh	10.7565	agi:5:agi:1:5,sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12722	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12723	mh	7.014	int:5:int:0.26:1.3,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12724	mh	12.014	agi:5:agi:1:5,int:5:int:0.26:1.3,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12725	mh	9.014000000000001	spi:5:spi:0.66:3.3,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12726	mh	14.014000000000001	agi:5:agi:1:5,spi:5:spi:0.66:3.3,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12727	mh	10.714	agi:5:agi:1:5,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12728	mh	13.714	agi:8:agi:1:8,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12729	mh	7.7940000000000005	int:8:int:0.26:2.08,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12730	mh	10.994	spi:8:spi:0.66:5.28,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12731	mh	5.782	sta:8:sta:0.0085:0.068,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12732	mh	5.714	dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12733	mh	11.394	ap:16:ap:0.005:0.08,ap:16:rap:0.35:5.6,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12736	mh	5.714	dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12740	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12741	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12742	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12743	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12744	mh	5.756500000000001	sta:5:sta:0.0085:0.043,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12751	mh	11.25	agi:3:agi:1:3,ap:7:ap:0.005:0.035,ap:7:rap:0.35:2.45,sta:6:sta:0.0085:0.051,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12752	mh	8.765	agi:3:agi:1:3,sta:6:sta:0.0085:0.051,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12753	mh	5.765000000000001	sta:6:sta:0.0085:0.051,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12754	mh	5.765000000000001	sta:6:sta:0.0085:0.051,dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12759	mh	5.714	dps:28.57:dps:0.2:5.714
+R	hunter/survival	55	15235	12906	mh	5.404000000000001	int:6:int:0.26:1.56,sta:4:sta:0.0085:0.034,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12908	mh	8.010000000000002	int:6:int:0.26:1.56,spi:4:spi:0.66:2.64,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12910	mh	6.501000000000001	spi:4:spi:0.66:2.64,sta:6:sta:0.0085:0.051,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12912	mh	4.901000000000001	int:4:int:0.26:1.04,sta:6:sta:0.0085:0.051,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12913	mh	8.010000000000002	int:6:int:0.26:1.56,spi:4:spi:0.66:2.64,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12916	mh	6.501000000000001	spi:4:spi:0.66:2.64,sta:6:sta:0.0085:0.051,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12917	mh	5.890000000000001	int:8:int:0.26:2.08,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15235	12920	mh	5.890000000000001	int:8:int:0.26:2.08,dps:19.05:dps:0.2:3.81
+R	hunter/survival	55	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12718	gear	0.36950000000000005	int:1:int:0.26:0.26,sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12719	gear	0.7695	spi:1:spi:0.66:0.66,sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12720	gear	1.0210000000000001	int:1:int:0.26:0.26,spi:1:spi:0.66:0.66,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12721	gear	1.1095	agi:1:agi:1:1,sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12722	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12723	gear	0.361	int:1:int:0.26:0.26,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12724	gear	1.361	agi:1:agi:1:1,int:1:int:0.26:0.26,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12725	gear	0.761	spi:1:spi:0.66:0.66,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12726	gear	1.7610000000000001	agi:1:agi:1:1,spi:1:spi:0.66:0.66,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12729	gear	0.621	int:2:int:0.26:0.52,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12730	gear	1.421	spi:2:spi:0.66:1.32,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12731	gear	0.11800000000000001	sta:2:sta:0.0085:0.017,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12733	gear	1.521	ap:4:ap:0.005:0.02,ap:4:rap:0.35:1.4,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12740	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12741	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12742	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12743	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12744	gear	0.10950000000000001	sta:1:sta:0.0085:0.009,armor:101:armor:0.001:0.101
+R	hunter/survival	55	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	55	15691	0	ranged	52.586000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3.2:51.296,rspeed:0.45:rspeed:-3.8:-1.71
+R	hunter/survival	55	15945	0	oh	1.337	sta:2:sta:0.0085:0.017,spi:2:spi:0.66:1.32
+R	hunter/survival	55	16711	0	gear	21.5815	agi:21:agi:1:21,sta:9:sta:0.0085:0.077,hit:0.3:hit:1.3:0.39,armor:115:armor:0.001:0.115
+R	hunter/survival	55	18726	0	gear	0.2005	sta:15:sta:0.0085:0.128,armor:73:armor:0.001:0.073
+R	hunter/survival	55	19557	0	mh	4.285500000000001	sta:3:sta:0.0085:0.026,dps:21.3:dps:0.2:4.26
+R	hunter/survival	55	20129	0	gear	6.208	agi:6:agi:1:6,sta:6:sta:0.0085:0.051,armor:157:armor:0.001:0.157
+R	hunter/survival	55	20437	0	ranged	39.5595	agi:2:agi:1:2,sta:3:sta:0.0085:0.026,rdps:11.67:rdps:3.2:37.344,rspeed:-0.05:rspeed:-3.8:0.19
 R	hunter/survival	55	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	55	22967	0	gear	0.861	sta:25:sta:0.003:0.075,armor:393:armor:0.002:0.786
-R	hunter/survival	55	250490	0	gear	0.389	sta:7:sta:0.003:0.021,armor:184:armor:0.002:0.368
-R	hunter/survival	55	252506	0	gear	4.412	sta:10:sta:0.003:0.03,spi:9:spi:0.47:4.23,armor:76:armor:0.002:0.152
-R	hunter/survival	55	254109	0	gear	10.947	int:9:int:1.2:10.8,sta:13:sta:0.003:0.039,armor:54:armor:0.002:0.108
-R	hunter/survival	55	270032	0	gear	3.6990000000000003	sta:7:sta:0.003:0.021,ap:10:ap:0.009:0.09,ap:10:rap:0.35:3.5,armor:44:armor:0.002:0.088
-R	hunter/survival	55	271955	0	gear	35.032000000000004	agi:27:agi:1:27,sta:12:sta:0.003:0.036,crit:1:crit:7.7:7.7,armor:148:armor:0.002:0.296
-R	hunter/survival	55	272957	0	gear	33.06	int:27:int:1.2:32.4,sta:12:sta:0.003:0.036,armor:312:armor:0.002:0.624
-R	hunter/survival	55	274645	0	gear	0.095	sta:9:sta:0.003:0.027,armor:34:armor:0.002:0.068
-R	hunter/survival	55	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
-R	hunter/survival	55	280081	0	gear	4.001	crit:0.5:crit:7.7:3.85,sta:13:sta:0.003:0.039,armor:56:armor:0.002:0.112
-R	hunter/survival	55	282558	0	gear	20.606	sta:24:sta:0.003:0.072,int:7:int:1.2:8.4,mp5:6:mp5:2:12,armor:67:armor:0.002:0.134
-R	hunter/survival	55	286597	0	gear	5.17	spi:11:spi:0.47:5.17
-R	hunter/survival	60	25	0	mh	0.462	dps:1.05:dps:0.44:0.462
-R	hunter/survival	60	1315	0	gear	7.109999999999999	sta:10:sta:0.006:0.06,spi:15:spi:0.47:7.05
-R	hunter/survival	60	1808	0	gear	0.148	armor:74:armor:0.002:0.148
-R	hunter/survival	60	2140	0	mh	2.6136000000000004	dps:5.94:dps:0.44:2.614
-R	hunter/survival	60	2140	12718	mh	3.8196000000000003	int:1:int:1.2:1.2,sta:1:sta:0.006:0.006,dps:5.94:dps:0.44:2.614
-R	hunter/survival	60	2140	12917	mh	2.8499999999999996	int:1:int:1.2:1.2,dps:3.75:dps:0.44:1.65
-R	hunter/survival	60	2225	0	mh	2.2	dps:5:dps:0.44:2.2
-R	hunter/survival	60	2614	0	gear	0.058	armor:29:armor:0.002:0.058
-R	hunter/survival	60	3158	0	gear	0.052000000000000005	armor:26:armor:0.002:0.052
-R	hunter/survival	60	4023	0	mh	6.7584	dps:15.36:dps:0.44:6.758
+R	hunter/survival	55	22967	0	gear	0.6055	sta:25:sta:0.0085:0.213,armor:393:armor:0.001:0.393
+R	hunter/survival	55	250490	0	gear	0.2435	sta:7:sta:0.0085:0.06,armor:184:armor:0.001:0.184
+R	hunter/survival	55	252506	0	gear	6.101	sta:10:sta:0.0085:0.085,spi:9:spi:0.66:5.94,armor:76:armor:0.001:0.076
+R	hunter/survival	55	254109	0	gear	2.5044999999999997	int:9:int:0.26:2.34,sta:13:sta:0.0085:0.111,armor:54:armor:0.001:0.054
+R	hunter/survival	55	270032	0	gear	3.6535	sta:7:sta:0.0085:0.06,ap:10:ap:0.005:0.05,ap:10:rap:0.35:3.5,armor:44:armor:0.001:0.044
+R	hunter/survival	55	271955	0	gear	34.85	agi:27:agi:1:27,sta:12:sta:0.0085:0.102,crit:1:crit:7.6:7.6,armor:148:armor:0.001:0.148
+R	hunter/survival	55	272957	0	gear	7.434000000000001	int:27:int:0.26:7.02,sta:12:sta:0.0085:0.102,armor:312:armor:0.001:0.312
+R	hunter/survival	55	274645	0	gear	0.11050000000000001	sta:9:sta:0.0085:0.077,armor:34:armor:0.001:0.034
+R	hunter/survival	55	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/survival	55	280081	0	gear	3.9665	crit:0.5:crit:7.6:3.8,sta:13:sta:0.0085:0.111,armor:56:armor:0.001:0.056
+R	hunter/survival	55	282558	0	gear	14.091000000000001	sta:24:sta:0.0085:0.204,int:7:int:0.26:1.82,mp5:6:mp5:2:12,armor:67:armor:0.001:0.067
+R	hunter/survival	55	286597	0	gear	7.260000000000001	spi:11:spi:0.66:7.26
+R	hunter/survival	60	25	0	mh	0.29400000000000004	dps:1.05:dps:0.28:0.294
+R	hunter/survival	60	1315	0	gear	10.769999999999998	sta:10:sta:0.012:0.12,spi:15:spi:0.71:10.65
+R	hunter/survival	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
+R	hunter/survival	60	2140	0	mh	1.6632000000000002	dps:5.94:dps:0.28:1.663
+R	hunter/survival	60	2140	12718	mh	1.8752000000000002	int:1:int:0.2:0.2,sta:1:sta:0.012:0.012,dps:5.94:dps:0.28:1.663
+R	hunter/survival	60	2140	12917	mh	1.25	int:1:int:0.2:0.2,dps:3.75:dps:0.28:1.05
+R	hunter/survival	60	2225	0	mh	1.4000000000000001	dps:5:dps:0.28:1.4
+R	hunter/survival	60	2614	0	gear	0.029	armor:29:armor:0.001:0.029
+R	hunter/survival	60	3158	0	gear	0.026000000000000002	armor:26:armor:0.001:0.026
+R	hunter/survival	60	4023	0	mh	4.300800000000001	dps:15.36:dps:0.28:4.301
 R	hunter/survival	60	5079	0	gear	0.0	
-R	hunter/survival	60	6063	0	gear	0.11	armor:55:armor:0.002:0.11
-R	hunter/survival	60	6540	0	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12718	gear	3.6739999999999995	int:3:int:1.2:3.6,sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12719	gear	1.484	spi:3:spi:0.47:1.41,sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12720	gear	5.066	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12729	gear	6.056	int:5:int:1.2:6,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12730	gear	2.4059999999999997	spi:5:spi:0.47:2.35,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12731	gear	0.086	sta:5:sta:0.006:0.03,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12734	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12735	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12740	gear	0.07400000000000001	sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12741	gear	0.07400000000000001	sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12742	gear	0.07400000000000001	sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12743	gear	0.07400000000000001	sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12744	gear	0.07400000000000001	sta:3:sta:0.006:0.018,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12745	gear	4.867999999999999	int:4:int:1.2:4.8,sta:2:sta:0.006:0.012,armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12756	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12757	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12758	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12759	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6540	12761	gear	0.056	armor:28:armor:0.002:0.056
-R	hunter/survival	60	6557	0	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12718	gear	2.51	int:2:int:1.2:2.4,sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12719	gear	1.05	spi:2:spi:0.47:0.94,sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12720	gear	3.4379999999999997	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12721	gear	2.11	agi:2:agi:1:2,sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12722	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12723	gear	2.4979999999999998	int:2:int:1.2:2.4,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12724	gear	4.498	agi:2:agi:1:2,int:2:int:1.2:2.4,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12725	gear	1.038	spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12726	gear	3.038	agi:2:agi:1:2,spi:2:spi:0.47:0.94,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12727	gear	2.098	agi:2:agi:1:2,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12728	gear	3.098	agi:3:agi:1:3,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12729	gear	3.6979999999999995	int:3:int:1.2:3.6,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12730	gear	1.508	spi:3:spi:0.47:1.41,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12731	gear	0.116	sta:3:sta:0.006:0.018,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12732	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12733	gear	2.2219999999999995	ap:6:ap:0.004:0.024,ap:6:rap:0.35:2.1,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12734	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12735	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12736	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12740	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12741	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12742	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12743	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12744	gear	0.11	sta:2:sta:0.006:0.012,armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12756	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	6557	12760	gear	0.098	armor:49:armor:0.002:0.098
-R	hunter/survival	60	7047	0	gear	2.4019999999999997	spi:5:spi:0.47:2.35,armor:26:armor:0.002:0.052
-R	hunter/survival	60	7538	0	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12718	gear	16.204	int:13:int:1.2:15.6,sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12719	gear	6.7139999999999995	spi:13:spi:0.47:6.11,sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12720	gear	22.236	int:13:int:1.2:15.6,spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12721	gear	13.604	agi:13:agi:1:13,sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12722	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12723	gear	16.126	int:13:int:1.2:15.6,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12724	gear	29.126	agi:13:agi:1:13,int:13:int:1.2:15.6,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12725	gear	6.635999999999999	spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12726	gear	19.636	agi:13:agi:1:13,spi:13:spi:0.47:6.11,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12727	gear	13.526	agi:13:agi:1:13,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12728	gear	20.526	agi:20:agi:1:20,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12729	gear	24.526	int:20:int:1.2:24,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12730	gear	9.925999999999998	spi:20:spi:0.47:9.4,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12731	gear	0.646	sta:20:sta:0.006:0.12,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12732	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12733	gear	14.686	ap:40:ap:0.004:0.16,ap:40:rap:0.35:14,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12734	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12735	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12740	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12741	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12742	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12743	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12744	gear	0.604	sta:13:sta:0.006:0.078,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12745	gear	18.573999999999998	int:15:int:1.2:18,sta:8:sta:0.006:0.048,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12746	gear	22.285999999999998	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12747	gear	4.3759999999999994	spi:8:spi:0.47:3.76,sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12748	gear	10.216	int:8:int:1.2:9.6,sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12749	gear	22.285999999999998	int:15:int:1.2:18,spi:8:spi:0.47:3.76,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12750	gear	4.3759999999999994	spi:8:spi:0.47:3.76,sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12751	gear	12.28	agi:6:agi:1:6,ap:16:ap:0.004:0.064,ap:16:rap:0.35:5.6,sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12752	gear	8.616	agi:8:agi:1:8,sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12755	gear	0.616	sta:15:sta:0.006:0.09,armor:263:armor:0.002:0.526
-R	hunter/survival	60	7538	12760	gear	0.526	armor:263:armor:0.002:0.526
-R	hunter/survival	60	8192	0	gear	11.202	agi:11:agi:1:11,sta:5:sta:0.006:0.03,armor:86:armor:0.002:0.172
-R	hunter/survival	60	9834	0	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12718	gear	7.381999999999999	int:6:int:1.2:7.2,sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12719	gear	3.002	spi:6:spi:0.47:2.82,sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12720	gear	10.166	int:6:int:1.2:7.2,spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12721	gear	6.1819999999999995	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12722	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12723	gear	7.345999999999999	int:6:int:1.2:7.2,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12724	gear	13.346	agi:6:agi:1:6,int:6:int:1.2:7.2,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12725	gear	2.9659999999999997	spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12726	gear	8.966000000000001	agi:6:agi:1:6,spi:6:spi:0.47:2.82,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12727	gear	6.146	agi:6:agi:1:6,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12728	gear	9.146	agi:9:agi:1:9,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12729	gear	10.946	int:9:int:1.2:10.8,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12730	gear	4.3759999999999994	spi:9:spi:0.47:4.23,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12731	gear	0.19999999999999998	sta:9:sta:0.006:0.054,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12732	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12733	gear	6.518	ap:18:ap:0.004:0.072,ap:18:rap:0.35:6.3,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12734	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12735	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12736	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12740	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12741	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12742	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12743	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12744	gear	0.182	sta:6:sta:0.006:0.036,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12745	gear	8.57	int:7:int:1.2:8.4,sta:4:sta:0.006:0.024,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12746	gear	10.426000000000002	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12747	gear	2.068	spi:4:spi:0.47:1.88,sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12748	gear	4.9879999999999995	int:4:int:1.2:4.8,sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12749	gear	10.426000000000002	int:7:int:1.2:8.4,spi:4:spi:0.47:1.88,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12750	gear	2.068	spi:4:spi:0.47:1.88,sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12751	gear	5.6659999999999995	agi:3:agi:1:3,ap:7:ap:0.004:0.028,ap:7:rap:0.35:2.45,sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12752	gear	4.188	agi:4:agi:1:4,sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12753	gear	0.188	sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12755	gear	0.188	sta:7:sta:0.006:0.042,armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12756	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	9834	12760	gear	0.146	armor:73:armor:0.002:0.146
-R	hunter/survival	60	11187	0	gear	0.008	armor:4:armor:0.002:0.008
+R	hunter/survival	60	6063	0	gear	0.055	armor:55:armor:0.001:0.055
+R	hunter/survival	60	6540	0	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12718	gear	0.6640000000000001	int:3:int:0.2:0.6,sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12719	gear	2.194	spi:3:spi:0.71:2.13,sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12720	gear	2.758	int:3:int:0.2:0.6,spi:3:spi:0.71:2.13,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12729	gear	1.028	int:5:int:0.2:1,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12730	gear	3.578	spi:5:spi:0.71:3.55,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12731	gear	0.088	sta:5:sta:0.012:0.06,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12734	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12735	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12740	gear	0.064	sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12741	gear	0.064	sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12742	gear	0.064	sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12743	gear	0.064	sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12744	gear	0.064	sta:3:sta:0.012:0.036,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12745	gear	0.8520000000000001	int:4:int:0.2:0.8,sta:2:sta:0.012:0.024,armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12756	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12757	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12758	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12759	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6540	12761	gear	0.028	armor:28:armor:0.001:0.028
+R	hunter/survival	60	6557	0	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12718	gear	0.47300000000000003	int:2:int:0.2:0.4,sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12719	gear	1.4929999999999999	spi:2:spi:0.71:1.42,sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12720	gear	1.8689999999999998	int:2:int:0.2:0.4,spi:2:spi:0.71:1.42,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12721	gear	2.073	agi:2:agi:1:2,sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12722	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12723	gear	0.449	int:2:int:0.2:0.4,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12724	gear	2.449	agi:2:agi:1:2,int:2:int:0.2:0.4,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12725	gear	1.4689999999999999	spi:2:spi:0.71:1.42,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12726	gear	3.469	agi:2:agi:1:2,spi:2:spi:0.71:1.42,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12727	gear	2.049	agi:2:agi:1:2,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12728	gear	3.049	agi:3:agi:1:3,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12729	gear	0.6490000000000001	int:3:int:0.2:0.6,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12730	gear	2.179	spi:3:spi:0.71:2.13,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12731	gear	0.085	sta:3:sta:0.012:0.036,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12732	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12733	gear	2.1609999999999996	ap:6:ap:0.002:0.012,ap:6:rap:0.35:2.1,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12734	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12735	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12736	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12740	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12741	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12742	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12743	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12744	gear	0.07300000000000001	sta:2:sta:0.012:0.024,armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12756	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	6557	12760	gear	0.049	armor:49:armor:0.001:0.049
+R	hunter/survival	60	7047	0	gear	3.5759999999999996	spi:5:spi:0.71:3.55,armor:26:armor:0.001:0.026
+R	hunter/survival	60	7538	0	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12718	gear	3.019	int:13:int:0.2:2.6,sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12719	gear	9.649000000000001	spi:13:spi:0.71:9.23,sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12720	gear	12.093	int:13:int:0.2:2.6,spi:13:spi:0.71:9.23,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12721	gear	13.419	agi:13:agi:1:13,sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12722	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12723	gear	2.863	int:13:int:0.2:2.6,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12724	gear	15.863	agi:13:agi:1:13,int:13:int:0.2:2.6,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12725	gear	9.493	spi:13:spi:0.71:9.23,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12726	gear	22.493000000000002	agi:13:agi:1:13,spi:13:spi:0.71:9.23,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12727	gear	13.263	agi:13:agi:1:13,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12728	gear	20.263	agi:20:agi:1:20,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12729	gear	4.263	int:20:int:0.2:4,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12730	gear	14.463	spi:20:spi:0.71:14.2,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12731	gear	0.503	sta:20:sta:0.012:0.24,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12732	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12733	gear	14.343	ap:40:ap:0.002:0.08,ap:40:rap:0.35:14,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12734	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12735	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12740	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12741	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12742	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12743	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12744	gear	0.41900000000000004	sta:13:sta:0.012:0.156,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12745	gear	3.359	int:15:int:0.2:3,sta:8:sta:0.012:0.096,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12746	gear	8.943	int:15:int:0.2:3,spi:8:spi:0.71:5.68,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12747	gear	6.122999999999999	spi:8:spi:0.71:5.68,sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12748	gear	2.043	int:8:int:0.2:1.6,sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12749	gear	8.943	int:15:int:0.2:3,spi:8:spi:0.71:5.68,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12750	gear	6.122999999999999	spi:8:spi:0.71:5.68,sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12751	gear	12.075	agi:6:agi:1:6,ap:16:ap:0.002:0.032,ap:16:rap:0.35:5.6,sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12752	gear	8.443	agi:8:agi:1:8,sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12755	gear	0.443	sta:15:sta:0.012:0.18,armor:263:armor:0.001:0.263
+R	hunter/survival	60	7538	12760	gear	0.263	armor:263:armor:0.001:0.263
+R	hunter/survival	60	8192	0	gear	11.146	agi:11:agi:1:11,sta:5:sta:0.012:0.06,armor:86:armor:0.001:0.086
+R	hunter/survival	60	9834	0	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12718	gear	1.3450000000000002	int:6:int:0.2:1.2,sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12719	gear	4.405	spi:6:spi:0.71:4.26,sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12720	gear	5.533	int:6:int:0.2:1.2,spi:6:spi:0.71:4.26,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12721	gear	6.1450000000000005	agi:6:agi:1:6,sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12722	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12723	gear	1.2730000000000001	int:6:int:0.2:1.2,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12724	gear	7.273000000000001	agi:6:agi:1:6,int:6:int:0.2:1.2,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12725	gear	4.333	spi:6:spi:0.71:4.26,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12726	gear	10.333	agi:6:agi:1:6,spi:6:spi:0.71:4.26,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12727	gear	6.073	agi:6:agi:1:6,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12728	gear	9.073	agi:9:agi:1:9,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12729	gear	1.873	int:9:int:0.2:1.8,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12730	gear	6.463	spi:9:spi:0.71:6.39,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12731	gear	0.181	sta:9:sta:0.012:0.108,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12732	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12733	gear	6.409	ap:18:ap:0.002:0.036,ap:18:rap:0.35:6.3,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12734	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12735	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12736	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12740	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12741	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12742	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12743	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12744	gear	0.14500000000000002	sta:6:sta:0.012:0.072,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12745	gear	1.5210000000000001	int:7:int:0.2:1.4,sta:4:sta:0.012:0.048,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12746	gear	4.313000000000001	int:7:int:0.2:1.4,spi:4:spi:0.71:2.84,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12747	gear	2.997	spi:4:spi:0.71:2.84,sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12748	gear	0.957	int:4:int:0.2:0.8,sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12749	gear	4.313000000000001	int:7:int:0.2:1.4,spi:4:spi:0.71:2.84,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12750	gear	2.997	spi:4:spi:0.71:2.84,sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12751	gear	5.6209999999999996	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.35:2.45,sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12752	gear	4.157	agi:4:agi:1:4,sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12753	gear	0.157	sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12755	gear	0.157	sta:7:sta:0.012:0.084,armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12756	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	9834	12760	gear	0.073	armor:73:armor:0.001:0.073
+R	hunter/survival	60	11187	0	gear	0.004	armor:4:armor:0.001:0.004
 R	hunter/survival	60	11994	0	gear	0.0	
-R	hunter/survival	60	11994	12718	gear	3.6179999999999994	int:3:int:1.2:3.6,sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12719	gear	1.428	spi:3:spi:0.47:1.41,sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12720	gear	5.01	int:3:int:1.2:3.6,spi:3:spi:0.47:1.41
-R	hunter/survival	60	11994	12721	gear	3.018	agi:3:agi:1:3,sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12722	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12723	gear	3.5999999999999996	int:3:int:1.2:3.6
-R	hunter/survival	60	11994	12724	gear	6.6	agi:3:agi:1:3,int:3:int:1.2:3.6
-R	hunter/survival	60	11994	12725	gear	1.41	spi:3:spi:0.47:1.41
-R	hunter/survival	60	11994	12726	gear	4.41	agi:3:agi:1:3,spi:3:spi:0.47:1.41
+R	hunter/survival	60	11994	12718	gear	0.6360000000000001	int:3:int:0.2:0.6,sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12719	gear	2.166	spi:3:spi:0.71:2.13,sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12720	gear	2.73	int:3:int:0.2:0.6,spi:3:spi:0.71:2.13
+R	hunter/survival	60	11994	12721	gear	3.036	agi:3:agi:1:3,sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12722	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12723	gear	0.6000000000000001	int:3:int:0.2:0.6
+R	hunter/survival	60	11994	12724	gear	3.6	agi:3:agi:1:3,int:3:int:0.2:0.6
+R	hunter/survival	60	11994	12725	gear	2.13	spi:3:spi:0.71:2.13
+R	hunter/survival	60	11994	12726	gear	5.13	agi:3:agi:1:3,spi:3:spi:0.71:2.13
 R	hunter/survival	60	11994	12727	gear	3.0	agi:3:agi:1:3
 R	hunter/survival	60	11994	12728	gear	5.0	agi:5:agi:1:5
-R	hunter/survival	60	11994	12729	gear	6.0	int:5:int:1.2:6
-R	hunter/survival	60	11994	12730	gear	2.3499999999999996	spi:5:spi:0.47:2.35
-R	hunter/survival	60	11994	12731	gear	0.03	sta:5:sta:0.006:0.03
+R	hunter/survival	60	11994	12729	gear	1.0	int:5:int:0.2:1
+R	hunter/survival	60	11994	12730	gear	3.55	spi:5:spi:0.71:3.55
+R	hunter/survival	60	11994	12731	gear	0.06	sta:5:sta:0.012:0.06
 R	hunter/survival	60	11994	12732	gear	0.0	
-R	hunter/survival	60	11994	12733	gear	3.54	ap:10:ap:0.004:0.04,ap:10:rap:0.35:3.5
+R	hunter/survival	60	11994	12733	gear	3.52	ap:10:ap:0.002:0.02,ap:10:rap:0.35:3.5
 R	hunter/survival	60	11994	12737	gear	0.0	
-R	hunter/survival	60	11994	12738	gear	4.0	mp5:2:mp5:2:4
+R	hunter/survival	60	11994	12738	gear	4.4	mp5:2:mp5:2.2:4.4
 R	hunter/survival	60	11994	12739	gear	2.0	agi:2:agi:1:2
-R	hunter/survival	60	11994	12740	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12741	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12742	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12743	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	11994	12744	gear	0.018000000000000002	sta:3:sta:0.006:0.018
-R	hunter/survival	60	12790	0	mh	23.6808	dps:53.82:dps:0.44:23.681
-R	hunter/survival	60	14122	0	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12718	gear	2.44	int:2:int:1.2:2.4,sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12719	gear	0.98	spi:2:spi:0.47:0.94,sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12720	gear	3.368	int:2:int:1.2:2.4,spi:2:spi:0.47:0.94,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12729	gear	3.6279999999999997	int:3:int:1.2:3.6,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12730	gear	1.438	spi:3:spi:0.47:1.41,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12731	gear	0.046	sta:3:sta:0.006:0.018,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12734	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12735	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12740	gear	0.04	sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12741	gear	0.04	sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12742	gear	0.04	sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12743	gear	0.04	sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12744	gear	0.04	sta:2:sta:0.006:0.012,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12745	gear	2.4339999999999997	int:2:int:1.2:2.4,sta:1:sta:0.006:0.006,armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12756	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12757	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12758	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12759	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14122	12761	gear	0.028	armor:14:armor:0.002:0.028
-R	hunter/survival	60	14340	0	gear	0.29	sta:19:sta:0.006:0.114,armor:88:armor:0.002:0.176
-R	hunter/survival	60	14673	0	gear	9.097999999999999	agi:9:agi:1:9,sta:5:sta:0.006:0.03,armor:34:armor:0.002:0.068
-R	hunter/survival	60	15235	0	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12718	mh	18.6008	int:5:int:1.2:6,sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12719	mh	14.9508	spi:5:spi:0.47:2.35,sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12720	mh	20.9208	int:5:int:1.2:6,spi:5:spi:0.47:2.35,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12721	mh	17.6008	agi:5:agi:1:5,sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12722	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12723	mh	18.5708	int:5:int:1.2:6,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12724	mh	23.5708	agi:5:agi:1:5,int:5:int:1.2:6,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12725	mh	14.9208	spi:5:spi:0.47:2.35,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12726	mh	19.9208	agi:5:agi:1:5,spi:5:spi:0.47:2.35,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12727	mh	17.5708	agi:5:agi:1:5,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12728	mh	20.5708	agi:8:agi:1:8,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12729	mh	22.1708	int:8:int:1.2:9.6,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12730	mh	16.3308	spi:8:spi:0.47:3.76,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12731	mh	12.6188	sta:8:sta:0.006:0.048,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12732	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12733	mh	18.2348	ap:16:ap:0.004:0.064,ap:16:rap:0.35:5.6,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12736	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12740	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12741	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12742	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12743	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12744	mh	12.6008	sta:5:sta:0.006:0.03,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12751	mh	18.0848	agi:3:agi:1:3,ap:7:ap:0.004:0.028,ap:7:rap:0.35:2.45,sta:6:sta:0.006:0.036,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12752	mh	15.6068	agi:3:agi:1:3,sta:6:sta:0.006:0.036,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12753	mh	12.6068	sta:6:sta:0.006:0.036,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12754	mh	12.6068	sta:6:sta:0.006:0.036,dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12759	mh	12.5708	dps:28.57:dps:0.44:12.571
-R	hunter/survival	60	15235	12906	mh	15.605999999999998	int:6:int:1.2:7.2,sta:4:sta:0.006:0.024,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12908	mh	17.461999999999996	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12910	mh	10.298	spi:4:spi:0.47:1.88,sta:6:sta:0.006:0.036,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12912	mh	13.218	int:4:int:1.2:4.8,sta:6:sta:0.006:0.036,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12913	mh	17.461999999999996	int:6:int:1.2:7.2,spi:4:spi:0.47:1.88,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12916	mh	10.298	spi:4:spi:0.47:1.88,sta:6:sta:0.006:0.036,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12917	mh	17.982	int:8:int:1.2:9.6,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15235	12920	mh	17.982	int:8:int:1.2:9.6,dps:19.05:dps:0.44:8.382
-R	hunter/survival	60	15477	0	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12718	gear	1.408	int:1:int:1.2:1.2,sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12719	gear	0.6779999999999999	spi:1:spi:0.47:0.47,sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12720	gear	1.8719999999999999	int:1:int:1.2:1.2,spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12721	gear	1.208	agi:1:agi:1:1,sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12722	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12723	gear	1.402	int:1:int:1.2:1.2,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12724	gear	2.402	agi:1:agi:1:1,int:1:int:1.2:1.2,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12725	gear	0.6719999999999999	spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12726	gear	1.672	agi:1:agi:1:1,spi:1:spi:0.47:0.47,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12727	gear	1.202	agi:1:agi:1:1,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12728	gear	2.202	agi:2:agi:1:2,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12729	gear	2.602	int:2:int:1.2:2.4,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12730	gear	1.142	spi:2:spi:0.47:0.94,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12731	gear	0.21400000000000002	sta:2:sta:0.006:0.012,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12732	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12733	gear	1.6179999999999999	ap:4:ap:0.004:0.016,ap:4:rap:0.35:1.4,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12734	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12735	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12736	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12740	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12741	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12742	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12743	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12744	gear	0.20800000000000002	sta:1:sta:0.006:0.006,armor:101:armor:0.002:0.202
-R	hunter/survival	60	15477	12759	gear	0.202	armor:101:armor:0.002:0.202
-R	hunter/survival	60	15691	0	ranged	47.790000000000006	agi:3:agi:1:3,rdps:16.03:rdps:3:48.09,rspeed:0.6:rspeed:-5.5:-3.3
-R	hunter/survival	60	15945	0	oh	0.952	sta:2:sta:0.006:0.012,spi:2:spi:0.47:0.94
-R	hunter/survival	60	16711	0	gear	21.764	agi:21:agi:1:21,sta:9:sta:0.006:0.054,hit:0.3:hit:1.6:0.48,armor:115:armor:0.002:0.23
-R	hunter/survival	60	18726	0	gear	0.236	sta:15:sta:0.006:0.09,armor:73:armor:0.002:0.146
-R	hunter/survival	60	19557	0	mh	9.39	sta:3:sta:0.006:0.018,dps:21.3:dps:0.44:9.372
-R	hunter/survival	60	20129	0	gear	6.35	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:157:armor:0.002:0.314
-R	hunter/survival	60	20437	0	ranged	36.478	agi:2:agi:1:2,sta:3:sta:0.006:0.018,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:-5.5:-0.55
+R	hunter/survival	60	11994	12740	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12741	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12742	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12743	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	11994	12744	gear	0.036000000000000004	sta:3:sta:0.012:0.036
+R	hunter/survival	60	12790	0	mh	15.069600000000001	dps:53.82:dps:0.28:15.07
+R	hunter/survival	60	14122	0	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12718	gear	0.43800000000000006	int:2:int:0.2:0.4,sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12719	gear	1.458	spi:2:spi:0.71:1.42,sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12720	gear	1.8339999999999999	int:2:int:0.2:0.4,spi:2:spi:0.71:1.42,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12729	gear	0.6140000000000001	int:3:int:0.2:0.6,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12730	gear	2.1439999999999997	spi:3:spi:0.71:2.13,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12731	gear	0.05	sta:3:sta:0.012:0.036,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12734	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12735	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12740	gear	0.038	sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12741	gear	0.038	sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12742	gear	0.038	sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12743	gear	0.038	sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12744	gear	0.038	sta:2:sta:0.012:0.024,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12745	gear	0.42600000000000005	int:2:int:0.2:0.4,sta:1:sta:0.012:0.012,armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12756	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12757	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12758	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12759	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14122	12761	gear	0.014	armor:14:armor:0.001:0.014
+R	hunter/survival	60	14340	0	gear	0.316	sta:19:sta:0.012:0.228,armor:88:armor:0.001:0.088
+R	hunter/survival	60	14673	0	gear	9.094000000000001	agi:9:agi:1:9,sta:5:sta:0.012:0.06,armor:34:armor:0.001:0.034
+R	hunter/survival	60	15235	0	mh	7.999600000000001	dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12718	mh	9.059600000000001	int:5:int:0.2:1,sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12719	mh	11.6096	spi:5:spi:0.71:3.55,sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12720	mh	12.549600000000002	int:5:int:0.2:1,spi:5:spi:0.71:3.55,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12721	mh	13.0596	agi:5:agi:1:5,sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12722	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12723	mh	8.999600000000001	int:5:int:0.2:1,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12724	mh	13.999600000000001	agi:5:agi:1:5,int:5:int:0.2:1,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12725	mh	11.549600000000002	spi:5:spi:0.71:3.55,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12726	mh	16.5496	agi:5:agi:1:5,spi:5:spi:0.71:3.55,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12727	mh	12.999600000000001	agi:5:agi:1:5,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12728	mh	15.999600000000001	agi:8:agi:1:8,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12729	mh	9.5996	int:8:int:0.2:1.6,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12730	mh	13.6796	spi:8:spi:0.71:5.68,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12731	mh	8.095600000000001	sta:8:sta:0.012:0.096,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12732	mh	7.999600000000001	dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12733	mh	13.6316	ap:16:ap:0.002:0.032,ap:16:rap:0.35:5.6,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12736	mh	7.999600000000001	dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12740	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12741	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12742	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12743	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12744	mh	8.059600000000001	sta:5:sta:0.012:0.06,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12751	mh	13.5356	agi:3:agi:1:3,ap:7:ap:0.002:0.014,ap:7:rap:0.35:2.45,sta:6:sta:0.012:0.072,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12752	mh	11.0716	agi:3:agi:1:3,sta:6:sta:0.012:0.072,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12753	mh	8.0716	sta:6:sta:0.012:0.072,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12754	mh	8.0716	sta:6:sta:0.012:0.072,dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12759	mh	7.999600000000001	dps:28.57:dps:0.28:8
+R	hunter/survival	60	15235	12906	mh	6.582000000000001	int:6:int:0.2:1.2,sta:4:sta:0.012:0.048,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12908	mh	9.374	int:6:int:0.2:1.2,spi:4:spi:0.71:2.84,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12910	mh	8.246	spi:4:spi:0.71:2.84,sta:6:sta:0.012:0.072,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12912	mh	6.206	int:4:int:0.2:0.8,sta:6:sta:0.012:0.072,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12913	mh	9.374	int:6:int:0.2:1.2,spi:4:spi:0.71:2.84,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12916	mh	8.246	spi:4:spi:0.71:2.84,sta:6:sta:0.012:0.072,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12917	mh	6.934000000000001	int:8:int:0.2:1.6,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15235	12920	mh	6.934000000000001	int:8:int:0.2:1.6,dps:19.05:dps:0.28:5.334
+R	hunter/survival	60	15477	0	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12718	gear	0.31300000000000006	int:1:int:0.2:0.2,sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12719	gear	0.823	spi:1:spi:0.71:0.71,sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12720	gear	1.011	int:1:int:0.2:0.2,spi:1:spi:0.71:0.71,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12721	gear	1.113	agi:1:agi:1:1,sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12722	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12723	gear	0.30100000000000005	int:1:int:0.2:0.2,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12724	gear	1.301	agi:1:agi:1:1,int:1:int:0.2:0.2,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12725	gear	0.8109999999999999	spi:1:spi:0.71:0.71,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12726	gear	1.811	agi:1:agi:1:1,spi:1:spi:0.71:0.71,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12727	gear	1.101	agi:1:agi:1:1,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12728	gear	2.101	agi:2:agi:1:2,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12729	gear	0.501	int:2:int:0.2:0.4,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12730	gear	1.521	spi:2:spi:0.71:1.42,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12731	gear	0.125	sta:2:sta:0.012:0.024,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12732	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12733	gear	1.509	ap:4:ap:0.002:0.008,ap:4:rap:0.35:1.4,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12734	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12735	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12736	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12740	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12741	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12742	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12743	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12744	gear	0.113	sta:1:sta:0.012:0.012,armor:101:armor:0.001:0.101
+R	hunter/survival	60	15477	12759	gear	0.101	armor:101:armor:0.001:0.101
+R	hunter/survival	60	15691	0	ranged	51.416000000000004	agi:3:agi:1:3,rdps:16.03:rdps:3.2:51.296,rspeed:0.6:rspeed:-4.8:-2.88
+R	hunter/survival	60	15945	0	oh	1.444	sta:2:sta:0.012:0.024,spi:2:spi:0.71:1.42
+R	hunter/survival	60	16711	0	gear	21.673	agi:21:agi:1:21,sta:9:sta:0.012:0.108,hit:0.3:hit:1.5:0.45,armor:115:armor:0.001:0.115
+R	hunter/survival	60	18726	0	gear	0.253	sta:15:sta:0.012:0.18,armor:73:armor:0.001:0.073
+R	hunter/survival	60	19557	0	mh	6.0	sta:3:sta:0.012:0.036,dps:21.3:dps:0.28:5.964
+R	hunter/survival	60	20129	0	gear	6.229	agi:6:agi:1:6,sta:6:sta:0.012:0.072,armor:157:armor:0.001:0.157
+R	hunter/survival	60	20437	0	ranged	38.900000000000006	agi:2:agi:1:2,sta:3:sta:0.012:0.036,rdps:11.67:rdps:3.2:37.344,rspeed:0.1:rspeed:-4.8:-0.48
 R	hunter/survival	60	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
-R	hunter/survival	60	22967	0	gear	0.936	sta:25:sta:0.006:0.15,armor:393:armor:0.002:0.786
-R	hunter/survival	60	250490	0	gear	0.41	sta:7:sta:0.006:0.042,armor:184:armor:0.002:0.368
-R	hunter/survival	60	252506	0	gear	4.441999999999999	sta:10:sta:0.006:0.06,spi:9:spi:0.47:4.23,armor:76:armor:0.002:0.152
-R	hunter/survival	60	254109	0	gear	10.985999999999999	int:9:int:1.2:10.8,sta:13:sta:0.006:0.078,armor:54:armor:0.002:0.108
-R	hunter/survival	60	270032	0	gear	3.67	sta:7:sta:0.006:0.042,ap:10:ap:0.004:0.04,ap:10:rap:0.35:3.5,armor:44:armor:0.002:0.088
-R	hunter/survival	60	271955	0	gear	36.368	agi:27:agi:1:27,sta:12:sta:0.006:0.072,crit:1:crit:9:9,armor:148:armor:0.002:0.296
-R	hunter/survival	60	272957	0	gear	33.096000000000004	int:27:int:1.2:32.4,sta:12:sta:0.006:0.072,armor:312:armor:0.002:0.624
-R	hunter/survival	60	274645	0	gear	0.122	sta:9:sta:0.006:0.054,armor:34:armor:0.002:0.068
-R	hunter/survival	60	277234	0	gear	5.264	agi:5:agi:1:5,armor:132:armor:0.002:0.264
-R	hunter/survival	60	280081	0	gear	4.69	crit:0.5:crit:9:4.5,sta:13:sta:0.006:0.078,armor:56:armor:0.002:0.112
-R	hunter/survival	60	282558	0	gear	20.678	sta:24:sta:0.006:0.144,int:7:int:1.2:8.4,mp5:6:mp5:2:12,armor:67:armor:0.002:0.134
-R	hunter/survival	60	286597	0	gear	5.17	spi:11:spi:0.47:5.17
+R	hunter/survival	60	22967	0	gear	0.6930000000000001	sta:25:sta:0.012:0.3,armor:393:armor:0.001:0.393
+R	hunter/survival	60	250490	0	gear	0.268	sta:7:sta:0.012:0.084,armor:184:armor:0.001:0.184
+R	hunter/survival	60	252506	0	gear	6.585999999999999	sta:10:sta:0.012:0.12,spi:9:spi:0.71:6.39,armor:76:armor:0.001:0.076
+R	hunter/survival	60	254109	0	gear	2.01	int:9:int:0.2:1.8,sta:13:sta:0.012:0.156,armor:54:armor:0.001:0.054
+R	hunter/survival	60	270032	0	gear	3.648	sta:7:sta:0.012:0.084,ap:10:ap:0.002:0.02,ap:10:rap:0.35:3.5,armor:44:armor:0.001:0.044
+R	hunter/survival	60	271955	0	gear	35.992	agi:27:agi:1:27,sta:12:sta:0.012:0.144,crit:1:crit:8.7:8.7,armor:148:armor:0.001:0.148
+R	hunter/survival	60	272957	0	gear	5.856000000000001	int:27:int:0.2:5.4,sta:12:sta:0.012:0.144,armor:312:armor:0.001:0.312
+R	hunter/survival	60	274645	0	gear	0.14200000000000002	sta:9:sta:0.012:0.108,armor:34:armor:0.001:0.034
+R	hunter/survival	60	277234	0	gear	5.132	agi:5:agi:1:5,armor:132:armor:0.001:0.132
+R	hunter/survival	60	280081	0	gear	4.561999999999999	crit:0.5:crit:8.7:4.35,sta:13:sta:0.012:0.156,armor:56:armor:0.001:0.056
+R	hunter/survival	60	282558	0	gear	14.955000000000002	sta:24:sta:0.012:0.288,int:7:int:0.2:1.4,mp5:6:mp5:2.2:13.2,armor:67:armor:0.001:0.067
+R	hunter/survival	60	286597	0	gear	7.81	spi:11:spi:0.71:7.81
 B	priest/shadow	12	1315	gear	0	11.35
 B	priest/shadow	12	2140	mh	12917	5.089
 B	priest/shadow	12	2225	mh	0	0.0
@@ -42022,798 +42022,798 @@ B	rogue/subtlety	60	276398	mh	0	251.895
 B	rogue/subtlety	60	280081	gear	0	9.756
 B	rogue/subtlety	60	282558	gear	0	11.247
 B	rogue/subtlety	60	286597	gear	0	5.61
-B	hunter/beastmastery	12	25	mh	0	0.029400000000000003
-B	hunter/beastmastery	12	1315	gear	0	22.71
-B	hunter/beastmastery	12	1808	gear	0	0.222
-B	hunter/beastmastery	12	2140	mh	12726	2.66632
-B	hunter/beastmastery	12	2225	mh	0	0.14
-B	hunter/beastmastery	12	2614	gear	0	0.08700000000000001
-B	hunter/beastmastery	12	3158	gear	0	0.078
-B	hunter/beastmastery	12	4023	mh	0	0.43008
+B	hunter/beastmastery	12	25	mh	0	0.03885
+B	hunter/beastmastery	12	1315	gear	0	12.95
+B	hunter/beastmastery	12	1808	gear	0	0.148
+B	hunter/beastmastery	12	2140	mh	12726	2.05978
+B	hunter/beastmastery	12	2225	mh	0	0.185
+B	hunter/beastmastery	12	2614	gear	0	0.058
+B	hunter/beastmastery	12	3158	gear	0	0.052000000000000005
+B	hunter/beastmastery	12	4023	mh	0	0.5683199999999999
 B	hunter/beastmastery	12	5079	gear	0	0.0
-B	hunter/beastmastery	12	6063	gear	0	0.165
-B	hunter/beastmastery	12	6540	gear	12730	7.584
-B	hunter/beastmastery	12	6557	gear	12726	5.147
-B	hunter/beastmastery	12	7047	gear	0	7.578
-B	hunter/beastmastery	12	7538	gear	12726	33.289
-B	hunter/beastmastery	12	8192	gear	0	11.363
-B	hunter/beastmastery	12	9834	gear	12726	15.219
-B	hunter/beastmastery	12	11187	gear	0	0.012
-B	hunter/beastmastery	12	11994	gear	12726	7.5
-B	hunter/beastmastery	12	12790	mh	0	1.50696
-B	hunter/beastmastery	12	14122	gear	12730	4.542
-B	hunter/beastmastery	12	14340	gear	0	0.663
-B	hunter/beastmastery	12	14673	gear	0	9.207
-B	hunter/beastmastery	12	15235	mh	12726	13.29996
-B	hunter/beastmastery	12	15477	gear	12730	3.303
-B	hunter/beastmastery	12	15691	ranged	0	61.608000000000004
-B	hunter/beastmastery	12	15945	oh	0	3.042
-B	hunter/beastmastery	12	16711	gear	0	22.224
-B	hunter/beastmastery	12	18726	gear	0	0.534
-B	hunter/beastmastery	12	19557	mh	0	0.6594
-B	hunter/beastmastery	12	20129	gear	0	6.597
-B	hunter/beastmastery	12	20437	ranged	0	44.45
+B	hunter/beastmastery	12	6063	gear	0	0.11
+B	hunter/beastmastery	12	6540	gear	12720	4.376
+B	hunter/beastmastery	12	6557	gear	12726	3.7779999999999996
+B	hunter/beastmastery	12	7047	gear	0	4.252
+B	hunter/beastmastery	12	7538	gear	12726	24.446
+B	hunter/beastmastery	12	8192	gear	0	11.347000000000001
+B	hunter/beastmastery	12	9834	gear	12726	11.186
+B	hunter/beastmastery	12	11187	gear	0	0.008
+B	hunter/beastmastery	12	11994	gear	12726	5.52
+B	hunter/beastmastery	12	12790	mh	0	1.9913399999999999
+B	hunter/beastmastery	12	14122	gear	12720	2.908
+B	hunter/beastmastery	12	14340	gear	0	0.841
+B	hunter/beastmastery	12	14673	gear	0	9.243
+B	hunter/beastmastery	12	15235	mh	12726	10.25709
+B	hunter/beastmastery	12	15477	gear	12728	2.202
+B	hunter/beastmastery	12	15691	ranged	0	61.30800000000001
+B	hunter/beastmastery	12	15945	oh	0	1.75
+B	hunter/beastmastery	12	16711	gear	0	22.265
+B	hunter/beastmastery	12	18726	gear	0	0.671
+B	hunter/beastmastery	12	19557	mh	0	0.8931
+B	hunter/beastmastery	12	20129	gear	0	6.524
+B	hunter/beastmastery	12	20437	ranged	0	44.367
 B	hunter/beastmastery	12	22321	gear	0	27.0
-B	hunter/beastmastery	12	22967	gear	0	1.7040000000000002
-B	hunter/beastmastery	12	250490	gear	0	0.6990000000000001
-B	hunter/beastmastery	12	252506	gear	0	13.938
-B	hunter/beastmastery	12	254109	gear	0	4.035
-B	hunter/beastmastery	12	270032	gear	0	4.398999999999999
-B	hunter/beastmastery	12	271955	gear	0	29.595999999999997
-B	hunter/beastmastery	12	272957	gear	0	11.988000000000001
-B	hunter/beastmastery	12	274645	gear	0	0.29100000000000004
-B	hunter/beastmastery	12	277234	gear	0	5.396
-B	hunter/beastmastery	12	280081	gear	0	1.3909999999999998
-B	hunter/beastmastery	12	282558	gear	0	19.705000000000005
-B	hunter/beastmastery	12	286597	gear	0	16.5
-B	hunter/beastmastery	25	25	mh	0	0.29400000000000004
-B	hunter/beastmastery	25	1315	gear	0	9.75
-B	hunter/beastmastery	25	1808	gear	0	0.185
-B	hunter/beastmastery	25	2140	mh	12724	3.8632000000000004
-B	hunter/beastmastery	25	2225	mh	0	1.4000000000000001
-B	hunter/beastmastery	25	2614	gear	0	0.0725
-B	hunter/beastmastery	25	3158	gear	0	0.065
-B	hunter/beastmastery	25	4023	mh	0	4.300800000000001
+B	hunter/beastmastery	12	22967	gear	0	1.661
+B	hunter/beastmastery	12	250490	gear	0	0.613
+B	hunter/beastmastery	12	252506	gear	0	8.062
+B	hunter/beastmastery	12	254109	gear	0	5.962999999999999
+B	hunter/beastmastery	12	270032	gear	0	4.463
+B	hunter/beastmastery	12	271955	gear	0	29.616
+B	hunter/beastmastery	12	272957	gear	0	17.244
+B	hunter/beastmastery	12	274645	gear	0	0.38300000000000006
+B	hunter/beastmastery	12	277234	gear	0	5.264
+B	hunter/beastmastery	12	280081	gear	0	1.5170000000000001
+B	hunter/beastmastery	12	282558	gear	0	13.573999999999998
+B	hunter/beastmastery	12	286597	gear	0	9.24
+B	hunter/beastmastery	25	25	mh	0	0.252
+B	hunter/beastmastery	25	1315	gear	0	18.1
+B	hunter/beastmastery	25	1808	gear	0	0.148
+B	hunter/beastmastery	25	2140	mh	12726	3.6256000000000004
+B	hunter/beastmastery	25	2225	mh	0	1.2
+B	hunter/beastmastery	25	2614	gear	0	0.058
+B	hunter/beastmastery	25	3158	gear	0	0.052000000000000005
+B	hunter/beastmastery	25	4023	mh	0	3.6864
 B	hunter/beastmastery	25	5079	gear	0	0.0
-B	hunter/beastmastery	25	6063	gear	0	0.1375
-B	hunter/beastmastery	25	6540	gear	12729	6.07
-B	hunter/beastmastery	25	6557	gear	12724	4.5225
-B	hunter/beastmastery	25	7047	gear	0	3.315
-B	hunter/beastmastery	25	7538	gear	12724	29.2575
-B	hunter/beastmastery	25	8192	gear	0	11.215
-B	hunter/beastmastery	25	9834	gear	12724	13.382499999999999
-B	hunter/beastmastery	25	11187	gear	0	0.01
-B	hunter/beastmastery	25	11994	gear	12724	6.6
-B	hunter/beastmastery	25	12790	mh	0	15.069600000000001
-B	hunter/beastmastery	25	14122	gear	12720	3.7350000000000003
-B	hunter/beastmastery	25	14340	gear	0	0.22
-B	hunter/beastmastery	25	14673	gear	0	9.085
-B	hunter/beastmastery	25	15235	mh	12724	18.9996
-B	hunter/beastmastery	25	15477	gear	12729	2.6525
-B	hunter/beastmastery	25	15691	ranged	0	62.858000000000004
-B	hunter/beastmastery	25	15945	oh	0	1.3
-B	hunter/beastmastery	25	16711	gear	0	22.4875
-B	hunter/beastmastery	25	18726	gear	0	0.1825
-B	hunter/beastmastery	25	19557	mh	0	5.964
-B	hunter/beastmastery	25	20129	gear	0	6.3925
-B	hunter/beastmastery	25	20437	ranged	0	44.012
+B	hunter/beastmastery	25	6063	gear	0	0.11
+B	hunter/beastmastery	25	6540	gear	12730	6.056
+B	hunter/beastmastery	25	6557	gear	12726	4.498
+B	hunter/beastmastery	25	7047	gear	0	6.052
+B	hunter/beastmastery	25	7538	gear	12726	29.126
+B	hunter/beastmastery	25	8192	gear	0	11.222000000000001
+B	hunter/beastmastery	25	9834	gear	12726	13.346
+B	hunter/beastmastery	25	11187	gear	0	0.008
+B	hunter/beastmastery	25	11994	gear	12726	6.6
+B	hunter/beastmastery	25	12790	mh	0	12.9168
+B	hunter/beastmastery	25	14122	gear	12730	3.6279999999999997
+B	hunter/beastmastery	25	14340	gear	0	0.366
+B	hunter/beastmastery	25	14673	gear	0	9.118
+B	hunter/beastmastery	25	15235	mh	12726	17.8568
+B	hunter/beastmastery	25	15477	gear	12730	2.602
+B	hunter/beastmastery	25	15691	ranged	0	67.67
+B	hunter/beastmastery	25	15945	oh	0	2.42
+B	hunter/beastmastery	25	16711	gear	0	22.64
+B	hunter/beastmastery	25	18726	gear	0	0.296
+B	hunter/beastmastery	25	19557	mh	0	5.142
+B	hunter/beastmastery	25	20129	gear	0	6.374
+B	hunter/beastmastery	25	20437	ranged	0	48.71
 B	hunter/beastmastery	25	22321	gear	0	27.0
-B	hunter/beastmastery	25	22967	gear	0	0.9825
-B	hunter/beastmastery	25	250490	gear	0	0.46
-B	hunter/beastmastery	25	252506	gear	0	6.040000000000001
-B	hunter/beastmastery	25	254109	gear	0	10.934999999999999
-B	hunter/beastmastery	25	270032	gear	0	4.2
-B	hunter/beastmastery	25	271955	gear	0	30.57
-B	hunter/beastmastery	25	272957	gear	0	33.18
-B	hunter/beastmastery	25	274645	gear	0	0.085
-B	hunter/beastmastery	25	277234	gear	0	5.33
-B	hunter/beastmastery	25	280081	gear	0	1.7400000000000002
-B	hunter/beastmastery	25	282558	gear	0	17.5675
-B	hunter/beastmastery	25	286597	gear	0	7.15
-B	hunter/beastmastery	34	25	mh	0	0.378
-B	hunter/beastmastery	34	1315	gear	0	13.36
-B	hunter/beastmastery	34	1808	gear	0	0.296
-B	hunter/beastmastery	34	2140	mh	12724	4.6384
-B	hunter/beastmastery	34	2225	mh	0	1.7999999999999998
-B	hunter/beastmastery	34	2614	gear	0	0.116
-B	hunter/beastmastery	34	3158	gear	0	0.10400000000000001
-B	hunter/beastmastery	34	4023	mh	0	5.529599999999999
+B	hunter/beastmastery	25	22967	gear	0	1.036
+B	hunter/beastmastery	25	250490	gear	0	0.438
+B	hunter/beastmastery	25	252506	gear	0	11.051999999999998
+B	hunter/beastmastery	25	254109	gear	0	5.098
+B	hunter/beastmastery	25	270032	gear	0	4.223
+B	hunter/beastmastery	25	271955	gear	0	30.816
+B	hunter/beastmastery	25	272957	gear	0	15.324000000000002
+B	hunter/beastmastery	25	274645	gear	0	0.158
+B	hunter/beastmastery	25	277234	gear	0	5.264
+B	hunter/beastmastery	25	280081	gear	0	1.9420000000000002
+B	hunter/beastmastery	25	282558	gear	0	20.953999999999997
+B	hunter/beastmastery	25	286597	gear	0	13.2
+B	hunter/beastmastery	34	25	mh	0	0.35700000000000004
+B	hunter/beastmastery	34	1315	gear	0	18.29
+B	hunter/beastmastery	34	1808	gear	0	0.222
+B	hunter/beastmastery	34	2140	mh	12726	4.2196
+B	hunter/beastmastery	34	2225	mh	0	1.7000000000000002
+B	hunter/beastmastery	34	2614	gear	0	0.08700000000000001
+B	hunter/beastmastery	34	3158	gear	0	0.078
+B	hunter/beastmastery	34	4023	mh	0	5.2224
 B	hunter/beastmastery	34	5079	gear	0	0.0
-B	hunter/beastmastery	34	6063	gear	0	0.22
-B	hunter/beastmastery	34	6540	gear	12729	7.612
-B	hunter/beastmastery	34	6557	gear	12724	5.196
-B	hunter/beastmastery	34	7047	gear	0	4.554
-B	hunter/beastmastery	34	7538	gear	12724	33.552
-B	hunter/beastmastery	34	8192	gear	0	11.349
-B	hunter/beastmastery	34	9834	gear	12724	15.292
-B	hunter/beastmastery	34	11187	gear	0	0.016
-B	hunter/beastmastery	34	11994	gear	12724	7.5
-B	hunter/beastmastery	34	12790	mh	0	19.3752
-B	hunter/beastmastery	34	14122	gear	12720	4.836
-B	hunter/beastmastery	34	14340	gear	0	0.371
-B	hunter/beastmastery	34	14673	gear	0	9.141
-B	hunter/beastmastery	34	15235	mh	12724	22.7852
-B	hunter/beastmastery	34	15477	gear	12729	3.404
-B	hunter/beastmastery	34	15691	ranged	0	66.794
-B	hunter/beastmastery	34	15945	oh	0	1.782
-B	hunter/beastmastery	34	16711	gear	0	23.239
-B	hunter/beastmastery	34	18726	gear	0	0.307
-B	hunter/beastmastery	34	19557	mh	0	7.671
-B	hunter/beastmastery	34	20129	gear	0	6.634
-B	hunter/beastmastery	34	20437	ranged	0	45.629
+B	hunter/beastmastery	34	6063	gear	0	0.165
+B	hunter/beastmastery	34	6540	gear	12730	6.084
+B	hunter/beastmastery	34	6557	gear	12726	4.547000000000001
+B	hunter/beastmastery	34	7047	gear	0	6.078
+B	hunter/beastmastery	34	7538	gear	12726	29.389000000000003
+B	hunter/beastmastery	34	8192	gear	0	11.402999999999999
+B	hunter/beastmastery	34	9834	gear	12726	13.418999999999999
+B	hunter/beastmastery	34	11187	gear	0	0.012
+B	hunter/beastmastery	34	11994	gear	12726	6.6
+B	hunter/beastmastery	34	12790	mh	0	18.2988
+B	hunter/beastmastery	34	14122	gear	12730	3.6419999999999995
+B	hunter/beastmastery	34	14340	gear	0	0.8150000000000001
+B	hunter/beastmastery	34	14673	gear	0	9.247
+B	hunter/beastmastery	34	15235	mh	12726	20.7138
+B	hunter/beastmastery	34	15477	gear	12730	2.703
+B	hunter/beastmastery	34	15691	ranged	0	72.369
+B	hunter/beastmastery	34	15945	oh	0	2.4579999999999997
+B	hunter/beastmastery	34	16711	gear	0	23.285999999999998
+B	hunter/beastmastery	34	18726	gear	0	0.654
+B	hunter/beastmastery	34	19557	mh	0	7.329000000000001
+B	hunter/beastmastery	34	20129	gear	0	6.6450000000000005
+B	hunter/beastmastery	34	20437	ranged	0	52.158
 B	hunter/beastmastery	34	22321	gear	0	27.0
-B	hunter/beastmastery	34	22967	gear	0	1.597
-B	hunter/beastmastery	34	250490	gear	0	0.743
-B	hunter/beastmastery	34	252506	gear	0	8.324
-B	hunter/beastmastery	34	254109	gear	0	13.729
-B	hunter/beastmastery	34	270032	gear	0	4.313
-B	hunter/beastmastery	34	271955	gear	0	32.304
-B	hunter/beastmastery	34	272957	gear	0	41.76
-B	hunter/beastmastery	34	274645	gear	0	0.14500000000000002
-B	hunter/beastmastery	34	277234	gear	0	5.5280000000000005
-B	hunter/beastmastery	34	280081	gear	0	2.587
-B	hunter/beastmastery	34	282558	gear	0	22.192
-B	hunter/beastmastery	34	286597	gear	0	9.790000000000001
-B	hunter/beastmastery	45	25	mh	0	0.336
-B	hunter/beastmastery	45	1315	gear	0	12.469999999999999
+B	hunter/beastmastery	34	22967	gear	0	1.9040000000000001
+B	hunter/beastmastery	34	250490	gear	0	0.7550000000000001
+B	hunter/beastmastery	34	252506	gear	0	11.318
+B	hunter/beastmastery	34	254109	gear	0	3.779
+B	hunter/beastmastery	34	270032	gear	0	4.454999999999999
+B	hunter/beastmastery	34	271955	gear	0	32.592
+B	hunter/beastmastery	34	272957	gear	0	11.004
+B	hunter/beastmastery	34	274645	gear	0	0.363
+B	hunter/beastmastery	34	277234	gear	0	5.396
+B	hunter/beastmastery	34	280081	gear	0	2.9450000000000003
+B	hunter/beastmastery	34	282558	gear	0	20.217
+B	hunter/beastmastery	34	286597	gear	0	13.2
+B	hunter/beastmastery	45	25	mh	0	0.14700000000000002
+B	hunter/beastmastery	45	1315	gear	0	19.85
 B	hunter/beastmastery	45	1808	gear	0	0.222
-B	hunter/beastmastery	45	2140	mh	12724	4.2008
-B	hunter/beastmastery	45	2225	mh	0	1.6
+B	hunter/beastmastery	45	2140	mh	12726	3.1315999999999997
+B	hunter/beastmastery	45	2225	mh	0	0.7000000000000001
 B	hunter/beastmastery	45	2614	gear	0	0.08700000000000001
 B	hunter/beastmastery	45	3158	gear	0	0.078
-B	hunter/beastmastery	45	4023	mh	0	4.9152
+B	hunter/beastmastery	45	4023	mh	0	2.1504000000000003
 B	hunter/beastmastery	45	5079	gear	0	0.0
 B	hunter/beastmastery	45	6063	gear	0	0.165
-B	hunter/beastmastery	45	6540	gear	12729	6.584
-B	hunter/beastmastery	45	6557	gear	12724	4.747
-B	hunter/beastmastery	45	7047	gear	0	4.228
-B	hunter/beastmastery	45	7538	gear	12724	30.689000000000004
-B	hunter/beastmastery	45	8192	gear	0	11.268
-B	hunter/beastmastery	45	9834	gear	12724	14.019
+B	hunter/beastmastery	45	6540	gear	12730	6.584
+B	hunter/beastmastery	45	6557	gear	12726	4.747
+B	hunter/beastmastery	45	7047	gear	0	6.578
+B	hunter/beastmastery	45	7538	gear	12726	30.689000000000004
+B	hunter/beastmastery	45	8192	gear	0	11.433
+B	hunter/beastmastery	45	9834	gear	12726	14.019
 B	hunter/beastmastery	45	11187	gear	0	0.012
-B	hunter/beastmastery	45	11994	gear	12724	6.9
-B	hunter/beastmastery	45	12790	mh	0	17.2224
-B	hunter/beastmastery	45	14122	gear	12720	4.302
-B	hunter/beastmastery	45	14340	gear	0	0.302
-B	hunter/beastmastery	45	14673	gear	0	9.112
-B	hunter/beastmastery	45	15235	mh	12724	20.642400000000002
-B	hunter/beastmastery	45	15477	gear	12729	2.903
-B	hunter/beastmastery	45	15691	ranged	0	60.845000000000006
-B	hunter/beastmastery	45	15945	oh	0	1.664
-B	hunter/beastmastery	45	16711	gear	0	23.733
-B	hunter/beastmastery	45	18726	gear	0	0.249
-B	hunter/beastmastery	45	19557	mh	0	6.822000000000001
-B	hunter/beastmastery	45	20129	gear	0	6.483
-B	hunter/beastmastery	45	20437	ranged	0	43.141
+B	hunter/beastmastery	45	11994	gear	12726	6.9
+B	hunter/beastmastery	45	12790	mh	0	7.534800000000001
+B	hunter/beastmastery	45	14122	gear	12730	3.942
+B	hunter/beastmastery	45	14340	gear	0	0.929
+B	hunter/beastmastery	45	14673	gear	0	9.277000000000001
+B	hunter/beastmastery	45	15235	mh	12726	15.4998
+B	hunter/beastmastery	45	15477	gear	12730	2.903
+B	hunter/beastmastery	45	15691	ranged	0	70.523
+B	hunter/beastmastery	45	15945	oh	0	2.67
+B	hunter/beastmastery	45	16711	gear	0	24.03
+B	hunter/beastmastery	45	18726	gear	0	0.744
+B	hunter/beastmastery	45	19557	mh	0	3.087
+B	hunter/beastmastery	45	20129	gear	0	6.681
+B	hunter/beastmastery	45	20437	ranged	0	50.25199999999999
 B	hunter/beastmastery	45	22321	gear	0	27.0
-B	hunter/beastmastery	45	22967	gear	0	1.229
-B	hunter/beastmastery	45	250490	gear	0	0.5660000000000001
-B	hunter/beastmastery	45	252506	gear	0	7.717999999999999
-B	hunter/beastmastery	45	254109	gear	0	11.888000000000002
-B	hunter/beastmastery	45	270032	gear	0	4.0760000000000005
-B	hunter/beastmastery	45	271955	gear	0	35.168000000000006
-B	hunter/beastmastery	45	272957	gear	0	36.06
-B	hunter/beastmastery	45	274645	gear	0	0.12000000000000001
+B	hunter/beastmastery	45	22967	gear	0	2.0540000000000003
+B	hunter/beastmastery	45	250490	gear	0	0.797
+B	hunter/beastmastery	45	252506	gear	0	12.278
+B	hunter/beastmastery	45	254109	gear	0	3.1370000000000005
+B	hunter/beastmastery	45	270032	gear	0	4.287
+B	hunter/beastmastery	45	271955	gear	0	35.664
+B	hunter/beastmastery	45	272957	gear	0	8.916
+B	hunter/beastmastery	45	274645	gear	0	0.41700000000000004
 B	hunter/beastmastery	45	277234	gear	0	5.396
-B	hunter/beastmastery	45	280081	gear	0	4.044
-B	hunter/beastmastery	45	282558	gear	0	21.349
-B	hunter/beastmastery	45	286597	gear	0	9.129999999999999
-B	hunter/beastmastery	55	25	mh	0	0.399
-B	hunter/beastmastery	55	1315	gear	0	12.635
-B	hunter/beastmastery	55	1808	gear	0	0.222
-B	hunter/beastmastery	55	2140	mh	12724	4.9572
-B	hunter/beastmastery	55	2225	mh	0	1.9
-B	hunter/beastmastery	55	2614	gear	0	0.08700000000000001
-B	hunter/beastmastery	55	3158	gear	0	0.078
-B	hunter/beastmastery	55	4023	mh	0	5.8368
+B	hunter/beastmastery	45	280081	gear	0	4.523000000000001
+B	hunter/beastmastery	45	282558	gear	0	21.001
+B	hunter/beastmastery	45	286597	gear	0	14.3
+B	hunter/beastmastery	55	25	mh	0	0.24150000000000002
+B	hunter/beastmastery	55	1315	gear	0	22.67
+B	hunter/beastmastery	55	1808	gear	0	0.111
+B	hunter/beastmastery	55	2140	mh	12726	3.8662
+B	hunter/beastmastery	55	2225	mh	0	1.1500000000000001
+B	hunter/beastmastery	55	2614	gear	0	0.043500000000000004
+B	hunter/beastmastery	55	3158	gear	0	0.039
+B	hunter/beastmastery	55	4023	mh	0	3.5328
 B	hunter/beastmastery	55	5079	gear	0	0.0
-B	hunter/beastmastery	55	6063	gear	0	0.165
-B	hunter/beastmastery	55	6540	gear	12729	8.584
-B	hunter/beastmastery	55	6557	gear	12724	5.547000000000001
-B	hunter/beastmastery	55	7047	gear	0	4.2780000000000005
-B	hunter/beastmastery	55	7538	gear	12724	35.888999999999996
-B	hunter/beastmastery	55	8192	gear	0	11.275500000000001
-B	hunter/beastmastery	55	9834	gear	12724	16.419
-B	hunter/beastmastery	55	11187	gear	0	0.012
-B	hunter/beastmastery	55	11994	gear	12729	8.5
-B	hunter/beastmastery	55	12790	mh	0	20.4516
-B	hunter/beastmastery	55	14122	gear	12729	5.1419999999999995
-B	hunter/beastmastery	55	14340	gear	0	0.3305
-B	hunter/beastmastery	55	14673	gear	0	9.1195
-B	hunter/beastmastery	55	15235	mh	12729	24.4566
-B	hunter/beastmastery	55	15477	gear	12729	3.703
-B	hunter/beastmastery	55	15691	ranged	0	58.492000000000004
-B	hunter/beastmastery	55	15945	oh	0	1.6869999999999998
-B	hunter/beastmastery	55	16711	gear	0	24.3165
-B	hunter/beastmastery	55	18726	gear	0	0.2715
-B	hunter/beastmastery	55	19557	mh	0	8.104500000000002
-B	hunter/beastmastery	55	20129	gear	0	6.492
-B	hunter/beastmastery	55	20437	ranged	0	41.5785
+B	hunter/beastmastery	55	6063	gear	0	0.0825
+B	hunter/beastmastery	55	6540	gear	12730	7.542
+B	hunter/beastmastery	55	6557	gear	12726	5.0735
+B	hunter/beastmastery	55	7047	gear	0	7.539
+B	hunter/beastmastery	55	7538	gear	12726	32.8945
+B	hunter/beastmastery	55	8192	gear	0	11.214
+B	hunter/beastmastery	55	9834	gear	12726	15.1095
+B	hunter/beastmastery	55	11187	gear	0	0.006
+B	hunter/beastmastery	55	11994	gear	12726	7.5
+B	hunter/beastmastery	55	12790	mh	0	12.3786
+B	hunter/beastmastery	55	14122	gear	12720	4.521
+B	hunter/beastmastery	55	14340	gear	0	0.455
+B	hunter/beastmastery	55	14673	gear	0	9.136000000000001
+B	hunter/beastmastery	55	15235	mh	12726	19.0711
+B	hunter/beastmastery	55	15477	gear	12730	3.1515
+B	hunter/beastmastery	55	15691	ranged	0	62.31100000000001
+B	hunter/beastmastery	55	15945	oh	0	3.034
+B	hunter/beastmastery	55	16711	gear	0	24.325499999999998
+B	hunter/beastmastery	55	18726	gear	0	0.3645
+B	hunter/beastmastery	55	19557	mh	0	4.95
+B	hunter/beastmastery	55	20129	gear	0	6.3375
+B	hunter/beastmastery	55	20437	ranged	0	45.230000000000004
 B	hunter/beastmastery	55	22321	gear	0	27.0
-B	hunter/beastmastery	55	22967	gear	0	1.2665
-B	hunter/beastmastery	55	250490	gear	0	0.5765
-B	hunter/beastmastery	55	252506	gear	0	7.8229999999999995
-B	hunter/beastmastery	55	254109	gear	0	15.5075
-B	hunter/beastmastery	55	270032	gear	0	3.9865
-B	hunter/beastmastery	55	271955	gear	0	37.486000000000004
-B	hunter/beastmastery	55	272957	gear	0	46.878
-B	hunter/beastmastery	55	274645	gear	0	0.1335
-B	hunter/beastmastery	55	277234	gear	0	5.396
-B	hunter/beastmastery	55	280081	gear	0	5.2135
-B	hunter/beastmastery	55	282558	gear	0	24.785000000000004
-B	hunter/beastmastery	55	286597	gear	0	9.24
-B	hunter/beastmastery	60	25	mh	0	0.40950000000000003
-B	hunter/beastmastery	60	1315	gear	0	14.129999999999999
-B	hunter/beastmastery	60	1808	gear	0	0.222
-B	hunter/beastmastery	60	2140	mh	12724	5.1166
-B	hunter/beastmastery	60	2225	mh	0	1.9500000000000002
-B	hunter/beastmastery	60	2614	gear	0	0.08700000000000001
-B	hunter/beastmastery	60	3158	gear	0	0.078
-B	hunter/beastmastery	60	4023	mh	0	5.9904
+B	hunter/beastmastery	55	22967	gear	0	1.0145
+B	hunter/beastmastery	55	250490	gear	0	0.395
+B	hunter/beastmastery	55	252506	gear	0	13.784
+B	hunter/beastmastery	55	254109	gear	0	7.0520000000000005
+B	hunter/beastmastery	55	270032	gear	0	4.105
+B	hunter/beastmastery	55	271955	gear	0	37.426
+B	hunter/beastmastery	55	272957	gear	0	20.922
+B	hunter/beastmastery	55	274645	gear	0	0.20400000000000001
+B	hunter/beastmastery	55	277234	gear	0	5.198
+B	hunter/beastmastery	55	280081	gear	0	5.305
+B	hunter/beastmastery	55	282558	gear	0	25.5585
+B	hunter/beastmastery	55	286597	gear	0	16.5
+B	hunter/beastmastery	60	25	mh	0	0.24150000000000002
+B	hunter/beastmastery	60	1315	gear	0	22.58
+B	hunter/beastmastery	60	1808	gear	0	0.074
+B	hunter/beastmastery	60	2140	mh	12726	3.8662
+B	hunter/beastmastery	60	2225	mh	0	1.1500000000000001
+B	hunter/beastmastery	60	2614	gear	0	0.029
+B	hunter/beastmastery	60	3158	gear	0	0.026000000000000002
+B	hunter/beastmastery	60	4023	mh	0	3.5328
 B	hunter/beastmastery	60	5079	gear	0	0.0
-B	hunter/beastmastery	60	6063	gear	0	0.165
-B	hunter/beastmastery	60	6540	gear	12729	9.084
-B	hunter/beastmastery	60	6557	gear	12724	5.747
-B	hunter/beastmastery	60	7047	gear	0	4.778
-B	hunter/beastmastery	60	7538	gear	12724	37.18900000000001
-B	hunter/beastmastery	60	8192	gear	0	11.273
-B	hunter/beastmastery	60	9834	gear	12724	17.019000000000002
-B	hunter/beastmastery	60	11187	gear	0	0.012
-B	hunter/beastmastery	60	11994	gear	12729	9.0
-B	hunter/beastmastery	60	12790	mh	0	20.989800000000002
-B	hunter/beastmastery	60	14122	gear	12720	5.522
-B	hunter/beastmastery	60	14340	gear	0	0.321
-B	hunter/beastmastery	60	14673	gear	0	9.117
-B	hunter/beastmastery	60	15235	mh	12729	25.5423
-B	hunter/beastmastery	60	15477	gear	12729	3.903
-B	hunter/beastmastery	60	15691	ranged	0	54.759
-B	hunter/beastmastery	60	15945	oh	0	1.886
-B	hunter/beastmastery	60	16711	gear	0	24.672
-B	hunter/beastmastery	60	18726	gear	0	0.264
-B	hunter/beastmastery	60	19557	mh	0	8.316
-B	hunter/beastmastery	60	20129	gear	0	6.489
-B	hunter/beastmastery	60	20437	ranged	0	40.33
+B	hunter/beastmastery	60	6063	gear	0	0.055
+B	hunter/beastmastery	60	6540	gear	12730	7.528
+B	hunter/beastmastery	60	6557	gear	12726	5.049
+B	hunter/beastmastery	60	7047	gear	0	7.526
+B	hunter/beastmastery	60	7538	gear	12726	32.763
+B	hunter/beastmastery	60	8192	gear	0	11.126
+B	hunter/beastmastery	60	9834	gear	12726	15.073
+B	hunter/beastmastery	60	11187	gear	0	0.004
+B	hunter/beastmastery	60	11994	gear	12726	7.5
+B	hunter/beastmastery	60	12790	mh	0	12.3786
+B	hunter/beastmastery	60	14122	gear	12730	4.514
+B	hunter/beastmastery	60	14340	gear	0	0.24
+B	hunter/beastmastery	60	14673	gear	0	9.074
+B	hunter/beastmastery	60	15235	mh	12726	19.0711
+B	hunter/beastmastery	60	15477	gear	12730	3.101
+B	hunter/beastmastery	60	15691	ranged	0	58.188
+B	hunter/beastmastery	60	15945	oh	0	3.016
+B	hunter/beastmastery	60	16711	gear	0	24.487
+B	hunter/beastmastery	60	18726	gear	0	0.193
+B	hunter/beastmastery	60	19557	mh	0	4.923
+B	hunter/beastmastery	60	20129	gear	0	6.205
+B	hunter/beastmastery	60	20437	ranged	0	43.616
 B	hunter/beastmastery	60	22321	gear	0	27.0
-B	hunter/beastmastery	60	22967	gear	0	1.254
-B	hunter/beastmastery	60	250490	gear	0	0.5730000000000001
-B	hunter/beastmastery	60	252506	gear	0	8.717999999999998
-B	hunter/beastmastery	60	254109	gear	0	16.401
-B	hunter/beastmastery	60	270032	gear	0	3.973
-B	hunter/beastmastery	60	271955	gear	0	40.480000000000004
-B	hunter/beastmastery	60	272957	gear	0	49.572
-B	hunter/beastmastery	60	274645	gear	0	0.129
-B	hunter/beastmastery	60	277234	gear	0	5.396
-B	hunter/beastmastery	60	280081	gear	0	6.707
-B	hunter/beastmastery	60	282558	gear	0	26.673
-B	hunter/beastmastery	60	286597	gear	0	10.34
-B	hunter/marksmanship	12	25	mh	0	0.02835
-B	hunter/marksmanship	12	1315	gear	0	22.63
-B	hunter/marksmanship	12	1808	gear	0	0.222
-B	hunter/marksmanship	12	2140	mh	12726	2.66038
-B	hunter/marksmanship	12	2225	mh	0	0.135
-B	hunter/marksmanship	12	2614	gear	0	0.08700000000000001
-B	hunter/marksmanship	12	3158	gear	0	0.078
-B	hunter/marksmanship	12	4023	mh	0	0.41472
+B	hunter/beastmastery	60	22967	gear	0	0.593
+B	hunter/beastmastery	60	250490	gear	0	0.24
+B	hunter/beastmastery	60	252506	gear	0	13.656
+B	hunter/beastmastery	60	254109	gear	0	6.188000000000001
+B	hunter/beastmastery	60	270032	gear	0	3.92
+B	hunter/beastmastery	60	271955	gear	0	40.24400000000001
+B	hunter/beastmastery	60	272957	gear	0	18.498
+B	hunter/beastmastery	60	274645	gear	0	0.10600000000000001
+B	hunter/beastmastery	60	277234	gear	0	5.132
+B	hunter/beastmastery	60	280081	gear	0	6.66
+B	hunter/beastmastery	60	282558	gear	0	24.749
+B	hunter/beastmastery	60	286597	gear	0	16.5
+B	hunter/marksmanship	12	25	mh	0	0.045149999999999996
+B	hunter/marksmanship	12	1315	gear	0	15.13
+B	hunter/marksmanship	12	1808	gear	0	0.111
+B	hunter/marksmanship	12	2140	mh	12726	2.25542
+B	hunter/marksmanship	12	2225	mh	0	0.21499999999999997
+B	hunter/marksmanship	12	2614	gear	0	0.043500000000000004
+B	hunter/marksmanship	12	3158	gear	0	0.039
+B	hunter/marksmanship	12	4023	mh	0	0.66048
 B	hunter/marksmanship	12	5079	gear	0	0.0
-B	hunter/marksmanship	12	6063	gear	0	0.165
-B	hunter/marksmanship	12	6540	gear	12730	7.584
-B	hunter/marksmanship	12	6557	gear	12726	5.147
-B	hunter/marksmanship	12	7047	gear	0	7.578
-B	hunter/marksmanship	12	7538	gear	12726	33.289
-B	hunter/marksmanship	12	8192	gear	0	11.323
-B	hunter/marksmanship	12	9834	gear	12726	15.219
-B	hunter/marksmanship	12	11187	gear	0	0.012
-B	hunter/marksmanship	12	11994	gear	12726	7.5
-B	hunter/marksmanship	12	12790	mh	0	1.45314
-B	hunter/marksmanship	12	14122	gear	12730	4.542
-B	hunter/marksmanship	12	14340	gear	0	0.511
-B	hunter/marksmanship	12	14673	gear	0	9.167
-B	hunter/marksmanship	12	15235	mh	12726	13.27139
-B	hunter/marksmanship	12	15477	gear	12730	3.303
-B	hunter/marksmanship	12	15691	ranged	0	60.665000000000006
-B	hunter/marksmanship	12	15945	oh	0	3.026
-B	hunter/marksmanship	12	16711	gear	0	22.152
-B	hunter/marksmanship	12	18726	gear	0	0.414
-B	hunter/marksmanship	12	19557	mh	0	0.6141000000000001
-B	hunter/marksmanship	12	20129	gear	0	6.549
-B	hunter/marksmanship	12	20437	ranged	0	43.534
+B	hunter/marksmanship	12	6063	gear	0	0.0825
+B	hunter/marksmanship	12	6540	gear	12720	5.682
+B	hunter/marksmanship	12	6557	gear	12726	4.0735
+B	hunter/marksmanship	12	7047	gear	0	5.039
+B	hunter/marksmanship	12	7538	gear	12726	26.3945
+B	hunter/marksmanship	12	8192	gear	0	11.193999999999999
+B	hunter/marksmanship	12	9834	gear	12726	12.1095
+B	hunter/marksmanship	12	11187	gear	0	0.006
+B	hunter/marksmanship	12	11994	gear	12726	6.0
+B	hunter/marksmanship	12	12790	mh	0	2.31426
+B	hunter/marksmanship	12	14122	gear	12720	3.7809999999999997
+B	hunter/marksmanship	12	14340	gear	0	0.379
+B	hunter/marksmanship	12	14673	gear	0	9.116
+B	hunter/marksmanship	12	15235	mh	12726	11.22851
+B	hunter/marksmanship	12	15477	gear	12726	2.1515
+B	hunter/marksmanship	12	15691	ranged	0	60.005
+B	hunter/marksmanship	12	15945	oh	0	2.026
+B	hunter/marksmanship	12	16711	gear	0	22.0095
+B	hunter/marksmanship	12	18726	gear	0	0.3045
+B	hunter/marksmanship	12	19557	mh	0	0.9549
+B	hunter/marksmanship	12	20129	gear	0	6.3135
+B	hunter/marksmanship	12	20437	ranged	0	43.259
 B	hunter/marksmanship	12	22321	gear	0	32.0
-B	hunter/marksmanship	12	22967	gear	0	1.504
-B	hunter/marksmanship	12	250490	gear	0	0.643
-B	hunter/marksmanship	12	252506	gear	0	13.858
-B	hunter/marksmanship	12	254109	gear	0	5.191
-B	hunter/marksmanship	12	270032	gear	0	4.342999999999999
-B	hunter/marksmanship	12	271955	gear	0	29.499999999999996
-B	hunter/marksmanship	12	272957	gear	0	15.672000000000002
-B	hunter/marksmanship	12	274645	gear	0	0.219
-B	hunter/marksmanship	12	277234	gear	0	5.396
-B	hunter/marksmanship	12	280081	gear	0	1.287
-B	hunter/marksmanship	12	282558	gear	0	19.293
-B	hunter/marksmanship	12	286597	gear	0	16.5
-B	hunter/marksmanship	25	25	mh	0	0.17850000000000002
-B	hunter/marksmanship	25	1315	gear	0	8.735
-B	hunter/marksmanship	25	1808	gear	0	0.148
-B	hunter/marksmanship	25	2140	mh	12724	3.5098000000000003
-B	hunter/marksmanship	25	2225	mh	0	0.8500000000000001
-B	hunter/marksmanship	25	2614	gear	0	0.058
-B	hunter/marksmanship	25	3158	gear	0	0.052000000000000005
-B	hunter/marksmanship	25	4023	mh	0	2.6112
+B	hunter/marksmanship	12	22967	gear	0	0.9145000000000001
+B	hunter/marksmanship	12	250490	gear	0	0.367
+B	hunter/marksmanship	12	252506	gear	0	9.244000000000002
+B	hunter/marksmanship	12	254109	gear	0	8.17
+B	hunter/marksmanship	12	270032	gear	0	4.287
+B	hunter/marksmanship	12	271955	gear	0	29.278
+B	hunter/marksmanship	12	272957	gear	0	24.384
+B	hunter/marksmanship	12	274645	gear	0	0.16799999999999998
+B	hunter/marksmanship	12	277234	gear	0	5.198
+B	hunter/marksmanship	12	280081	gear	0	1.203
+B	hunter/marksmanship	12	282558	gear	0	16.7725
+B	hunter/marksmanship	12	286597	gear	0	11.0
+B	hunter/marksmanship	25	25	mh	0	0.1365
+B	hunter/marksmanship	25	1315	gear	0	19.55
+B	hunter/marksmanship	25	1808	gear	0	0.074
+B	hunter/marksmanship	25	2140	mh	12726	3.0722
+B	hunter/marksmanship	25	2225	mh	0	0.65
+B	hunter/marksmanship	25	2614	gear	0	0.029
+B	hunter/marksmanship	25	3158	gear	0	0.026000000000000002
+B	hunter/marksmanship	25	4023	mh	0	1.9968
 B	hunter/marksmanship	25	5079	gear	0	0.0
-B	hunter/marksmanship	25	6063	gear	0	0.11
-B	hunter/marksmanship	25	6540	gear	12729	7.556
-B	hunter/marksmanship	25	6557	gear	12724	5.098
-B	hunter/marksmanship	25	7047	gear	0	2.952
-B	hunter/marksmanship	25	7538	gear	12724	33.026
-B	hunter/marksmanship	25	8192	gear	0	11.1895
-B	hunter/marksmanship	25	9834	gear	12724	15.146
-B	hunter/marksmanship	25	11187	gear	0	0.008
-B	hunter/marksmanship	25	11994	gear	12724	7.5
-B	hunter/marksmanship	25	12790	mh	0	9.1494
-B	hunter/marksmanship	25	14122	gear	12729	4.528
-B	hunter/marksmanship	25	14340	gear	0	0.2425
-B	hunter/marksmanship	25	14673	gear	0	9.0855
-B	hunter/marksmanship	25	15235	mh	12724	17.3569
-B	hunter/marksmanship	25	15477	gear	12729	3.202
-B	hunter/marksmanship	25	15691	ranged	0	62.80500000000001
-B	hunter/marksmanship	25	15945	oh	0	1.1669999999999998
-B	hunter/marksmanship	25	16711	gear	0	22.491500000000002
-B	hunter/marksmanship	25	18726	gear	0	0.19849999999999998
-B	hunter/marksmanship	25	19557	mh	0	3.6315000000000004
-B	hunter/marksmanship	25	20129	gear	0	6.335
-B	hunter/marksmanship	25	20437	ranged	0	42.8555
+B	hunter/marksmanship	25	6063	gear	0	0.055
+B	hunter/marksmanship	25	6540	gear	12720	6.867999999999999
+B	hunter/marksmanship	25	6557	gear	12726	4.649
+B	hunter/marksmanship	25	7047	gear	0	6.526
+B	hunter/marksmanship	25	7538	gear	12726	30.163000000000004
+B	hunter/marksmanship	25	8192	gear	0	11.111
+B	hunter/marksmanship	25	9834	gear	12726	13.873000000000001
+B	hunter/marksmanship	25	11187	gear	0	0.004
+B	hunter/marksmanship	25	11994	gear	12726	6.9
+B	hunter/marksmanship	25	12790	mh	0	6.9966
+B	hunter/marksmanship	25	14122	gear	12720	4.574000000000001
+B	hunter/marksmanship	25	14340	gear	0	0.183
+B	hunter/marksmanship	25	14673	gear	0	9.059000000000001
+B	hunter/marksmanship	25	15235	mh	12726	15.2141
+B	hunter/marksmanship	25	15477	gear	12730	2.701
+B	hunter/marksmanship	25	15691	ranged	0	63.56100000000001
+B	hunter/marksmanship	25	15945	oh	0	2.61
+B	hunter/marksmanship	25	16711	gear	0	22.63
+B	hunter/marksmanship	25	18726	gear	0	0.148
+B	hunter/marksmanship	25	19557	mh	0	2.7840000000000003
+B	hunter/marksmanship	25	20129	gear	0	6.187
+B	hunter/marksmanship	25	20437	ranged	0	45.194
 B	hunter/marksmanship	25	22321	gear	0	32.0
-B	hunter/marksmanship	25	22967	gear	0	0.8735
-B	hunter/marksmanship	25	250490	gear	0	0.3925
-B	hunter/marksmanship	25	252506	gear	0	5.407
-B	hunter/marksmanship	25	254109	gear	0	13.653500000000001
-B	hunter/marksmanship	25	270032	gear	0	4.2325
-B	hunter/marksmanship	25	271955	gear	0	30.938000000000002
-B	hunter/marksmanship	25	272957	gear	0	41.166000000000004
-B	hunter/marksmanship	25	274645	gear	0	0.0995
-B	hunter/marksmanship	25	277234	gear	0	5.264
-B	hunter/marksmanship	25	280081	gear	0	1.9575000000000002
-B	hunter/marksmanship	25	282558	gear	0	19.118
-B	hunter/marksmanship	25	286597	gear	0	6.38
-B	hunter/marksmanship	34	25	mh	0	0.3885
-B	hunter/marksmanship	34	1315	gear	0	12.53
-B	hunter/marksmanship	34	1808	gear	0	0.222
-B	hunter/marksmanship	34	2140	mh	12724	4.7978000000000005
-B	hunter/marksmanship	34	2225	mh	0	1.85
-B	hunter/marksmanship	34	2614	gear	0	0.08700000000000001
-B	hunter/marksmanship	34	3158	gear	0	0.078
-B	hunter/marksmanship	34	4023	mh	0	5.683199999999999
+B	hunter/marksmanship	25	22967	gear	0	0.518
+B	hunter/marksmanship	25	250490	gear	0	0.219
+B	hunter/marksmanship	25	252506	gear	0	11.826000000000002
+B	hunter/marksmanship	25	254109	gear	0	8.939
+B	hunter/marksmanship	25	270032	gear	0	4.069
+B	hunter/marksmanship	25	271955	gear	0	31.107999999999997
+B	hunter/marksmanship	25	272957	gear	0	26.832
+B	hunter/marksmanship	25	274645	gear	0	0.079
+B	hunter/marksmanship	25	277234	gear	0	5.132
+B	hunter/marksmanship	25	280081	gear	0	2.071
+B	hunter/marksmanship	25	282558	gear	0	25.647000000000002
+B	hunter/marksmanship	25	286597	gear	0	14.3
+B	hunter/marksmanship	34	25	mh	0	0.2625
+B	hunter/marksmanship	34	1315	gear	0	28.5
+B	hunter/marksmanship	34	1808	gear	0	0.074
+B	hunter/marksmanship	34	2140	mh	12726	4.385
+B	hunter/marksmanship	34	2225	mh	0	1.25
+B	hunter/marksmanship	34	2614	gear	0	0.029
+B	hunter/marksmanship	34	3158	gear	0	0.026000000000000002
+B	hunter/marksmanship	34	4023	mh	0	3.84
 B	hunter/marksmanship	34	5079	gear	0	0.0
-B	hunter/marksmanship	34	6063	gear	0	0.165
-B	hunter/marksmanship	34	6540	gear	12729	8.084
-B	hunter/marksmanship	34	6557	gear	12724	5.347
-B	hunter/marksmanship	34	7047	gear	0	4.228
-B	hunter/marksmanship	34	7538	gear	12724	34.589
-B	hunter/marksmanship	34	8192	gear	0	11.297999999999998
-B	hunter/marksmanship	34	9834	gear	12724	15.819
-B	hunter/marksmanship	34	11187	gear	0	0.012
-B	hunter/marksmanship	34	11994	gear	12729	8.0
-B	hunter/marksmanship	34	12790	mh	0	19.9134
-B	hunter/marksmanship	34	14122	gear	12720	4.902
-B	hunter/marksmanship	34	14340	gear	0	0.41600000000000004
-B	hunter/marksmanship	34	14673	gear	0	9.142
-B	hunter/marksmanship	34	15235	mh	12724	23.5709
-B	hunter/marksmanship	34	15477	gear	12729	3.503
-B	hunter/marksmanship	34	15691	ranged	0	66.305
-B	hunter/marksmanship	34	15945	oh	0	1.676
-B	hunter/marksmanship	34	16711	gear	0	23.037
-B	hunter/marksmanship	34	18726	gear	0	0.33899999999999997
-B	hunter/marksmanship	34	19557	mh	0	7.905
-B	hunter/marksmanship	34	20129	gear	0	6.519
-B	hunter/marksmanship	34	20437	ranged	0	41.068999999999996
+B	hunter/marksmanship	34	6063	gear	0	0.055
+B	hunter/marksmanship	34	6540	gear	12730	9.528
+B	hunter/marksmanship	34	6557	gear	12726	5.849
+B	hunter/marksmanship	34	7047	gear	0	9.526
+B	hunter/marksmanship	34	7538	gear	12730	38.263
+B	hunter/marksmanship	34	8192	gear	0	11.086
+B	hunter/marksmanship	34	9834	gear	12726	17.473
+B	hunter/marksmanship	34	11187	gear	0	0.004
+B	hunter/marksmanship	34	11994	gear	12730	9.5
+B	hunter/marksmanship	34	12790	mh	0	13.455
+B	hunter/marksmanship	34	14122	gear	12720	5.774
+B	hunter/marksmanship	34	14340	gear	0	0.088
+B	hunter/marksmanship	34	14673	gear	0	9.034
+B	hunter/marksmanship	34	15235	mh	12730	22.3425
+B	hunter/marksmanship	34	15477	gear	12730	3.901
+B	hunter/marksmanship	34	15691	ranged	0	61.099000000000004
+B	hunter/marksmanship	34	15945	oh	0	3.8
+B	hunter/marksmanship	34	16711	gear	0	23.244999999999997
+B	hunter/marksmanship	34	18726	gear	0	0.073
+B	hunter/marksmanship	34	19557	mh	0	5.325
+B	hunter/marksmanship	34	20129	gear	0	6.157
+B	hunter/marksmanship	34	20437	ranged	0	39.21099999999999
 B	hunter/marksmanship	34	22321	gear	0	32.0
-B	hunter/marksmanship	34	22967	gear	0	1.379
-B	hunter/marksmanship	34	250490	gear	0	0.6080000000000001
-B	hunter/marksmanship	34	252506	gear	0	7.778
-B	hunter/marksmanship	34	254109	gear	0	14.666
-B	hunter/marksmanship	34	270032	gear	0	4.358
-B	hunter/marksmanship	34	271955	gear	0	32.940000000000005
-B	hunter/marksmanship	34	272957	gear	0	44.232
-B	hunter/marksmanship	34	274645	gear	0	0.17400000000000002
-B	hunter/marksmanship	34	277234	gear	0	5.396
-B	hunter/marksmanship	34	280081	gear	0	2.9720000000000004
-B	hunter/marksmanship	34	282558	gear	0	21.793
-B	hunter/marksmanship	34	286597	gear	0	9.129999999999999
-B	hunter/marksmanship	45	25	mh	0	0.3885
-B	hunter/marksmanship	45	1315	gear	0	13.99
-B	hunter/marksmanship	45	1808	gear	0	0.148
-B	hunter/marksmanship	45	2140	mh	12724	4.7978000000000005
-B	hunter/marksmanship	45	2225	mh	0	1.85
-B	hunter/marksmanship	45	2614	gear	0	0.058
-B	hunter/marksmanship	45	3158	gear	0	0.052000000000000005
-B	hunter/marksmanship	45	4023	mh	0	5.683199999999999
+B	hunter/marksmanship	34	22967	gear	0	0.393
+B	hunter/marksmanship	34	250490	gear	0	0.184
+B	hunter/marksmanship	34	252506	gear	0	17.176
+B	hunter/marksmanship	34	254109	gear	0	8.874
+B	hunter/marksmanship	34	270032	gear	0	4.134
+B	hunter/marksmanship	34	271955	gear	0	32.848000000000006
+B	hunter/marksmanship	34	272957	gear	0	26.772000000000002
+B	hunter/marksmanship	34	274645	gear	0	0.034
+B	hunter/marksmanship	34	277234	gear	0	5.132
+B	hunter/marksmanship	34	280081	gear	0	2.906
+B	hunter/marksmanship	34	282558	gear	0	32.127
+B	hunter/marksmanship	34	286597	gear	0	20.9
+B	hunter/marksmanship	45	25	mh	0	0.3045
+B	hunter/marksmanship	45	1315	gear	0	27.01
+B	hunter/marksmanship	45	1808	gear	0	0.074
+B	hunter/marksmanship	45	2140	mh	12726	4.5226
+B	hunter/marksmanship	45	2225	mh	0	1.45
+B	hunter/marksmanship	45	2614	gear	0	0.029
+B	hunter/marksmanship	45	3158	gear	0	0.026000000000000002
+B	hunter/marksmanship	45	4023	mh	0	4.4544
 B	hunter/marksmanship	45	5079	gear	0	0.0
-B	hunter/marksmanship	45	6063	gear	0	0.11
-B	hunter/marksmanship	45	6540	gear	12729	8.056
-B	hunter/marksmanship	45	6557	gear	12724	5.298
-B	hunter/marksmanship	45	7047	gear	0	4.702
-B	hunter/marksmanship	45	7538	gear	12724	34.326
-B	hunter/marksmanship	45	8192	gear	0	11.192
-B	hunter/marksmanship	45	9834	gear	12724	15.746000000000002
-B	hunter/marksmanship	45	11187	gear	0	0.008
-B	hunter/marksmanship	45	11994	gear	12729	8.0
-B	hunter/marksmanship	45	12790	mh	0	19.9134
-B	hunter/marksmanship	45	14122	gear	12720	5.088
-B	hunter/marksmanship	45	14340	gear	0	0.252
-B	hunter/marksmanship	45	14673	gear	0	9.088
-B	hunter/marksmanship	45	15235	mh	12724	23.5709
-B	hunter/marksmanship	45	15477	gear	12729	3.402
-B	hunter/marksmanship	45	15691	ranged	0	55.88100000000001
-B	hunter/marksmanship	45	15945	oh	0	1.868
-B	hunter/marksmanship	45	16711	gear	0	23.636000000000003
-B	hunter/marksmanship	45	18726	gear	0	0.206
-B	hunter/marksmanship	45	19557	mh	0	7.893
-B	hunter/marksmanship	45	20129	gear	0	6.338
-B	hunter/marksmanship	45	20437	ranged	0	35.121
+B	hunter/marksmanship	45	6063	gear	0	0.055
+B	hunter/marksmanship	45	6540	gear	12730	9.028
+B	hunter/marksmanship	45	6557	gear	12726	5.649
+B	hunter/marksmanship	45	7047	gear	0	9.026
+B	hunter/marksmanship	45	7538	gear	12726	36.663000000000004
+B	hunter/marksmanship	45	8192	gear	0	11.091000000000001
+B	hunter/marksmanship	45	9834	gear	12726	16.873
+B	hunter/marksmanship	45	11187	gear	0	0.004
+B	hunter/marksmanship	45	11994	gear	12730	9.0
+B	hunter/marksmanship	45	12790	mh	0	15.6078
+B	hunter/marksmanship	45	14122	gear	12720	5.474
+B	hunter/marksmanship	45	14340	gear	0	0.107
+B	hunter/marksmanship	45	14673	gear	0	9.039000000000001
+B	hunter/marksmanship	45	15235	mh	12730	22.685299999999998
+B	hunter/marksmanship	45	15477	gear	12730	3.701
+B	hunter/marksmanship	45	15691	ranged	0	55.470000000000006
+B	hunter/marksmanship	45	15945	oh	0	3.602
+B	hunter/marksmanship	45	16711	gear	0	23.674
+B	hunter/marksmanship	45	18726	gear	0	0.088
+B	hunter/marksmanship	45	19557	mh	0	6.18
+B	hunter/marksmanship	45	20129	gear	0	6.163
+B	hunter/marksmanship	45	20437	ranged	0	37.743
 B	hunter/marksmanship	45	22321	gear	0	32.0
-B	hunter/marksmanship	45	22967	gear	0	0.886
-B	hunter/marksmanship	45	250490	gear	0	0.396
-B	hunter/marksmanship	45	252506	gear	0	8.562
-B	hunter/marksmanship	45	254109	gear	0	14.56
-B	hunter/marksmanship	45	270032	gear	0	4.086
-B	hunter/marksmanship	45	271955	gear	0	35.443999999999996
-B	hunter/marksmanship	45	272957	gear	0	43.87200000000001
-B	hunter/marksmanship	45	274645	gear	0	0.10400000000000001
-B	hunter/marksmanship	45	277234	gear	0	5.264
-B	hunter/marksmanship	45	280081	gear	0	4.2139999999999995
-B	hunter/marksmanship	45	282558	gear	0	21.630000000000003
-B	hunter/marksmanship	45	286597	gear	0	10.23
-B	hunter/marksmanship	55	25	mh	0	0.4935
-B	hunter/marksmanship	55	1315	gear	0	15.015
-B	hunter/marksmanship	55	1808	gear	0	0.222
-B	hunter/marksmanship	55	2140	mh	12720	5.591799999999999
-B	hunter/marksmanship	55	2225	mh	0	2.3499999999999996
-B	hunter/marksmanship	55	2614	gear	0	0.08700000000000001
-B	hunter/marksmanship	55	3158	gear	0	0.078
-B	hunter/marksmanship	55	4023	mh	0	7.219199999999999
+B	hunter/marksmanship	45	22967	gear	0	0.41800000000000004
+B	hunter/marksmanship	45	250490	gear	0	0.191
+B	hunter/marksmanship	45	252506	gear	0	16.286
+B	hunter/marksmanship	45	254109	gear	0	8.437000000000001
+B	hunter/marksmanship	45	270032	gear	0	4.071
+B	hunter/marksmanship	45	271955	gear	0	35.46
+B	hunter/marksmanship	45	272957	gear	0	25.434000000000005
+B	hunter/marksmanship	45	274645	gear	0	0.043000000000000003
+B	hunter/marksmanship	45	277234	gear	0	5.132
+B	hunter/marksmanship	45	280081	gear	0	4.219
+B	hunter/marksmanship	45	282558	gear	0	29.400999999999996
+B	hunter/marksmanship	45	286597	gear	0	19.8
+B	hunter/marksmanship	55	25	mh	0	0.3675
+B	hunter/marksmanship	55	1315	gear	0	22.53
+B	hunter/marksmanship	55	1808	gear	0	0.074
+B	hunter/marksmanship	55	2140	mh	12726	4.579000000000001
+B	hunter/marksmanship	55	2225	mh	0	1.75
+B	hunter/marksmanship	55	2614	gear	0	0.029
+B	hunter/marksmanship	55	3158	gear	0	0.026000000000000002
+B	hunter/marksmanship	55	4023	mh	0	5.3759999999999994
 B	hunter/marksmanship	55	5079	gear	0	0.0
-B	hunter/marksmanship	55	6063	gear	0	0.165
-B	hunter/marksmanship	55	6540	gear	12729	9.084
-B	hunter/marksmanship	55	6557	gear	12720	5.747
-B	hunter/marksmanship	55	7047	gear	0	5.078
-B	hunter/marksmanship	55	7538	gear	12720	37.18900000000001
-B	hunter/marksmanship	55	8192	gear	0	11.2655
-B	hunter/marksmanship	55	9834	gear	12720	17.019000000000002
-B	hunter/marksmanship	55	11187	gear	0	0.012
-B	hunter/marksmanship	55	11994	gear	12729	9.0
-B	hunter/marksmanship	55	12790	mh	0	25.295399999999997
-B	hunter/marksmanship	55	14122	gear	12720	5.6419999999999995
-B	hunter/marksmanship	55	14340	gear	0	0.29250000000000004
-B	hunter/marksmanship	55	14673	gear	0	9.1095
-B	hunter/marksmanship	55	15235	mh	12729	27.8279
-B	hunter/marksmanship	55	15477	gear	12729	3.903
-B	hunter/marksmanship	55	15691	ranged	0	53.52
-B	hunter/marksmanship	55	15945	oh	0	2.003
-B	hunter/marksmanship	55	16711	gear	0	24.3585
-B	hunter/marksmanship	55	18726	gear	0	0.2415
-B	hunter/marksmanship	55	19557	mh	0	10.0155
-B	hunter/marksmanship	55	20129	gear	0	6.48
-B	hunter/marksmanship	55	20437	ranged	0	36.744499999999995
+B	hunter/marksmanship	55	6063	gear	0	0.055
+B	hunter/marksmanship	55	6540	gear	12730	7.528
+B	hunter/marksmanship	55	6557	gear	12726	5.049
+B	hunter/marksmanship	55	7047	gear	0	7.526
+B	hunter/marksmanship	55	7538	gear	12726	32.763
+B	hunter/marksmanship	55	8192	gear	0	11.101
+B	hunter/marksmanship	55	9834	gear	12726	15.073
+B	hunter/marksmanship	55	11187	gear	0	0.004
+B	hunter/marksmanship	55	11994	gear	12726	7.5
+B	hunter/marksmanship	55	12790	mh	0	18.837
+B	hunter/marksmanship	55	14122	gear	12720	4.574000000000001
+B	hunter/marksmanship	55	14340	gear	0	0.145
+B	hunter/marksmanship	55	14673	gear	0	9.049000000000001
+B	hunter/marksmanship	55	15235	mh	12726	22.499499999999998
+B	hunter/marksmanship	55	15477	gear	12730	3.101
+B	hunter/marksmanship	55	15691	ranged	0	51.07300000000001
+B	hunter/marksmanship	55	15945	oh	0	3.006
+B	hunter/marksmanship	55	16711	gear	0	24.442
+B	hunter/marksmanship	55	18726	gear	0	0.118
+B	hunter/marksmanship	55	19557	mh	0	7.464
+B	hunter/marksmanship	55	20129	gear	0	6.175
+B	hunter/marksmanship	55	20437	ranged	0	38.366
 B	hunter/marksmanship	55	22321	gear	0	32.0
-B	hunter/marksmanship	55	22967	gear	0	1.2165000000000001
-B	hunter/marksmanship	55	250490	gear	0	0.5625
-B	hunter/marksmanship	55	252506	gear	0	9.243
-B	hunter/marksmanship	55	254109	gear	0	16.3815
-B	hunter/marksmanship	55	270032	gear	0	4.132499999999999
-B	hunter/marksmanship	55	271955	gear	0	37.462
-B	hunter/marksmanship	55	272957	gear	0	49.554
-B	hunter/marksmanship	55	274645	gear	0	0.1155
-B	hunter/marksmanship	55	277234	gear	0	5.396
-B	hunter/marksmanship	55	280081	gear	0	5.1875
-B	hunter/marksmanship	55	282558	gear	0	26.637
-B	hunter/marksmanship	55	286597	gear	0	11.0
-B	hunter/marksmanship	60	25	mh	0	0.504
-B	hunter/marksmanship	60	1315	gear	0	12.04
-B	hunter/marksmanship	60	1808	gear	0	0.222
-B	hunter/marksmanship	60	2140	mh	12724	5.3512
-B	hunter/marksmanship	60	2225	mh	0	2.4
-B	hunter/marksmanship	60	2614	gear	0	0.08700000000000001
-B	hunter/marksmanship	60	3158	gear	0	0.078
-B	hunter/marksmanship	60	4023	mh	0	7.3728
+B	hunter/marksmanship	55	22967	gear	0	0.468
+B	hunter/marksmanship	55	250490	gear	0	0.205
+B	hunter/marksmanship	55	252506	gear	0	13.606
+B	hunter/marksmanship	55	254109	gear	0	7.113
+B	hunter/marksmanship	55	270032	gear	0	4.005
+B	hunter/marksmanship	55	271955	gear	0	37.184000000000005
+B	hunter/marksmanship	55	272957	gear	0	21.408000000000005
+B	hunter/marksmanship	55	274645	gear	0	0.061
+B	hunter/marksmanship	55	277234	gear	0	5.132
+B	hunter/marksmanship	55	280081	gear	0	5.095
+B	hunter/marksmanship	55	282558	gear	0	24.799000000000003
+B	hunter/marksmanship	55	286597	gear	0	16.5
+B	hunter/marksmanship	60	25	mh	0	0.399
+B	hunter/marksmanship	60	1315	gear	0	22.56
+B	hunter/marksmanship	60	1808	gear	0	0.074
+B	hunter/marksmanship	60	2140	mh	12726	4.7572
+B	hunter/marksmanship	60	2225	mh	0	1.9
+B	hunter/marksmanship	60	2614	gear	0	0.029
+B	hunter/marksmanship	60	3158	gear	0	0.026000000000000002
+B	hunter/marksmanship	60	4023	mh	0	5.8368
 B	hunter/marksmanship	60	5079	gear	0	0.0
-B	hunter/marksmanship	60	6063	gear	0	0.165
-B	hunter/marksmanship	60	6540	gear	12729	7.584
-B	hunter/marksmanship	60	6557	gear	12724	5.147
-B	hunter/marksmanship	60	7047	gear	0	4.078
-B	hunter/marksmanship	60	7538	gear	12724	33.289
-B	hunter/marksmanship	60	8192	gear	0	11.277999999999999
-B	hunter/marksmanship	60	9834	gear	12724	15.219
-B	hunter/marksmanship	60	11187	gear	0	0.012
-B	hunter/marksmanship	60	11994	gear	12724	7.5
-B	hunter/marksmanship	60	12790	mh	0	25.8336
-B	hunter/marksmanship	60	14122	gear	12720	4.6419999999999995
-B	hunter/marksmanship	60	14340	gear	0	0.34
-B	hunter/marksmanship	60	14673	gear	0	9.122
-B	hunter/marksmanship	60	15235	mh	12724	26.2136
-B	hunter/marksmanship	60	15477	gear	12729	3.303
-B	hunter/marksmanship	60	15691	ranged	0	46.77
-B	hunter/marksmanship	60	15945	oh	0	1.608
-B	hunter/marksmanship	60	16711	gear	0	24.681
-B	hunter/marksmanship	60	18726	gear	0	0.279
-B	hunter/marksmanship	60	19557	mh	0	10.236
-B	hunter/marksmanship	60	20129	gear	0	6.495
-B	hunter/marksmanship	60	20437	ranged	0	36.302
+B	hunter/marksmanship	60	6063	gear	0	0.055
+B	hunter/marksmanship	60	6540	gear	12730	7.528
+B	hunter/marksmanship	60	6557	gear	12726	5.049
+B	hunter/marksmanship	60	7047	gear	0	7.526
+B	hunter/marksmanship	60	7538	gear	12726	32.763
+B	hunter/marksmanship	60	8192	gear	0	11.116
+B	hunter/marksmanship	60	9834	gear	12726	15.073
+B	hunter/marksmanship	60	11187	gear	0	0.004
+B	hunter/marksmanship	60	11994	gear	12726	7.5
+B	hunter/marksmanship	60	12790	mh	0	20.4516
+B	hunter/marksmanship	60	14122	gear	12730	4.514
+B	hunter/marksmanship	60	14340	gear	0	0.202
+B	hunter/marksmanship	60	14673	gear	0	9.064
+B	hunter/marksmanship	60	15235	mh	12726	23.3566
+B	hunter/marksmanship	60	15477	gear	12730	3.101
+B	hunter/marksmanship	60	15691	ranged	0	48.596000000000004
+B	hunter/marksmanship	60	15945	oh	0	3.012
+B	hunter/marksmanship	60	16711	gear	0	24.768999999999995
+B	hunter/marksmanship	60	18726	gear	0	0.16299999999999998
+B	hunter/marksmanship	60	19557	mh	0	8.112000000000002
+B	hunter/marksmanship	60	20129	gear	0	6.193
+B	hunter/marksmanship	60	20437	ranged	0	38.412
 B	hunter/marksmanship	60	22321	gear	0	32.0
-B	hunter/marksmanship	60	22967	gear	0	1.2790000000000001
-B	hunter/marksmanship	60	250490	gear	0	0.5800000000000001
-B	hunter/marksmanship	60	252506	gear	0	7.468
-B	hunter/marksmanship	60	254109	gear	0	13.714
-B	hunter/marksmanship	60	270032	gear	0	4.01
-B	hunter/marksmanship	60	271955	gear	0	39.492000000000004
-B	hunter/marksmanship	60	272957	gear	0	41.484
-B	hunter/marksmanship	60	274645	gear	0	0.138
-B	hunter/marksmanship	60	277234	gear	0	5.396
-B	hunter/marksmanship	60	280081	gear	0	6.22
-B	hunter/marksmanship	60	282558	gear	0	20.997
-B	hunter/marksmanship	60	286597	gear	0	8.8
-B	hunter/survival	12	25	mh	0	0.462
-B	hunter/survival	12	1315	gear	0	33.055
-B	hunter/survival	12	1808	gear	0	0.222
-B	hunter/survival	12	2140	mh	12726	5.813600000000001
-B	hunter/survival	12	2225	mh	0	2.2
-B	hunter/survival	12	2614	gear	0	0.08700000000000001
-B	hunter/survival	12	3158	gear	0	0.078
-B	hunter/survival	12	4023	mh	0	6.7584
+B	hunter/marksmanship	60	22967	gear	0	0.543
+B	hunter/marksmanship	60	250490	gear	0	0.226
+B	hunter/marksmanship	60	252506	gear	0	13.636000000000001
+B	hunter/marksmanship	60	254109	gear	0	6.432
+B	hunter/marksmanship	60	270032	gear	0	3.9459999999999997
+B	hunter/marksmanship	60	271955	gear	0	39.220000000000006
+B	hunter/marksmanship	60	272957	gear	0	19.284
+B	hunter/marksmanship	60	274645	gear	0	0.088
+B	hunter/marksmanship	60	277234	gear	0	5.132
+B	hunter/marksmanship	60	280081	gear	0	6.134
+B	hunter/marksmanship	60	282558	gear	0	24.311000000000003
+B	hunter/marksmanship	60	286597	gear	0	16.5
+B	hunter/survival	12	25	mh	0	0.24150000000000002
+B	hunter/survival	12	1315	gear	0	16.64
+B	hunter/survival	12	1808	gear	0	0.111
+B	hunter/survival	12	2140	mh	12726	3.4662
+B	hunter/survival	12	2225	mh	0	1.1500000000000001
+B	hunter/survival	12	2614	gear	0	0.043500000000000004
+B	hunter/survival	12	3158	gear	0	0.039
+B	hunter/survival	12	4023	mh	0	3.5328
 B	hunter/survival	12	5079	gear	0	0.0
-B	hunter/survival	12	6063	gear	0	0.165
-B	hunter/survival	12	6540	gear	12730	11.084
-B	hunter/survival	12	6557	gear	12730	6.747000000000001
-B	hunter/survival	12	7047	gear	0	11.078
-B	hunter/survival	12	7538	gear	12730	44.789
-B	hunter/survival	12	8192	gear	0	11.285499999999999
-B	hunter/survival	12	9834	gear	12730	20.019000000000002
-B	hunter/survival	12	11187	gear	0	0.012
-B	hunter/survival	12	11994	gear	12730	11.0
-B	hunter/survival	12	12790	mh	0	23.6808
-B	hunter/survival	12	14122	gear	12730	6.642
-B	hunter/survival	12	14340	gear	0	0.3685
-B	hunter/survival	12	14673	gear	0	9.1295
-B	hunter/survival	12	15235	mh	12730	30.1708
-B	hunter/survival	12	15477	gear	12730	4.703
-B	hunter/survival	12	15691	ranged	0	50.927
-B	hunter/survival	12	15945	oh	0	4.4110000000000005
-B	hunter/survival	12	16711	gear	0	22.114499999999996
-B	hunter/survival	12	18726	gear	0	0.3015
-B	hunter/survival	12	19557	mh	0	9.3885
-B	hunter/survival	12	20129	gear	0	6.5040000000000004
-B	hunter/survival	12	20437	ranged	0	36.4595
+B	hunter/survival	12	6063	gear	0	0.0825
+B	hunter/survival	12	6540	gear	12720	5.772
+B	hunter/survival	12	6557	gear	12726	4.2735
+B	hunter/survival	12	7047	gear	0	5.539
+B	hunter/survival	12	7538	gear	12726	27.6945
+B	hunter/survival	12	8192	gear	0	11.199
+B	hunter/survival	12	9834	gear	12726	12.709500000000002
+B	hunter/survival	12	11187	gear	0	0.006
+B	hunter/survival	12	11994	gear	12726	6.300000000000001
+B	hunter/survival	12	12790	mh	0	12.3786
+B	hunter/survival	12	14122	gear	12720	3.841
+B	hunter/survival	12	14340	gear	0	0.398
+B	hunter/survival	12	14673	gear	0	9.121
+B	hunter/survival	12	15235	mh	12726	17.0711
+B	hunter/survival	12	15477	gear	12730	2.3515
+B	hunter/survival	12	15691	ranged	0	57.339
+B	hunter/survival	12	15945	oh	0	2.228
+B	hunter/survival	12	16711	gear	0	21.988500000000002
+B	hunter/survival	12	18726	gear	0	0.3195
+B	hunter/survival	12	19557	mh	0	4.941
+B	hunter/survival	12	20129	gear	0	6.3195
+B	hunter/survival	12	20437	ranged	0	41.153
 B	hunter/survival	12	22321	gear	0	23.6
-B	hunter/survival	12	22967	gear	0	1.3165
-B	hunter/survival	12	250490	gear	0	0.5905
-B	hunter/survival	12	252506	gear	0	20.083000000000002
-B	hunter/survival	12	254109	gear	0	5.9035
-B	hunter/survival	12	270032	gear	0	4.3705
-B	hunter/survival	12	271955	gear	0	29.509999999999998
-B	hunter/survival	12	272957	gear	0	18.012
-B	hunter/survival	12	274645	gear	0	0.1515
-B	hunter/survival	12	277234	gear	0	5.396
-B	hunter/survival	12	280081	gear	0	1.2394999999999998
-B	hunter/survival	12	282558	gear	0	29.943000000000005
-B	hunter/survival	12	286597	gear	0	24.200000000000003
-B	hunter/survival	25	25	mh	0	0.1365
-B	hunter/survival	25	1315	gear	0	7.505
-B	hunter/survival	25	1808	gear	0	0.148
-B	hunter/survival	25	2140	mh	12724	2.7222
-B	hunter/survival	25	2225	mh	0	0.65
-B	hunter/survival	25	2614	gear	0	0.058
-B	hunter/survival	25	3158	gear	0	0.052000000000000005
-B	hunter/survival	25	4023	mh	0	1.9968
+B	hunter/survival	12	22967	gear	0	0.9395
+B	hunter/survival	12	250490	gear	0	0.374
+B	hunter/survival	12	252506	gear	0	10.154000000000002
+B	hunter/survival	12	254109	gear	0	7.553000000000002
+B	hunter/survival	12	270032	gear	0	4.334
+B	hunter/survival	12	271955	gear	0	29.39
+B	hunter/survival	12	272957	gear	0	22.506
+B	hunter/survival	12	274645	gear	0	0.177
+B	hunter/survival	12	277234	gear	0	5.198
+B	hunter/survival	12	280081	gear	0	1.266
+B	hunter/survival	12	282558	gear	0	18.1065
+B	hunter/survival	12	286597	gear	0	12.100000000000001
+B	hunter/survival	25	25	mh	0	0.08505
+B	hunter/survival	25	1315	gear	0	18.05
+B	hunter/survival	25	1808	gear	0	0.074
+B	hunter/survival	25	2140	mh	12726	2.68114
+B	hunter/survival	25	2225	mh	0	0.405
+B	hunter/survival	25	2614	gear	0	0.029
+B	hunter/survival	25	3158	gear	0	0.026000000000000002
+B	hunter/survival	25	4023	mh	0	1.24416
 B	hunter/survival	25	5079	gear	0	0.0
-B	hunter/survival	25	6063	gear	0	0.11
-B	hunter/survival	25	6540	gear	12729	4.806
-B	hunter/survival	25	6557	gear	12724	3.9979999999999998
-B	hunter/survival	25	7047	gear	0	2.552
-B	hunter/survival	25	7538	gear	12724	25.876
-B	hunter/survival	25	8192	gear	0	11.1745
-B	hunter/survival	25	9834	gear	12724	11.846
-B	hunter/survival	25	11187	gear	0	0.008
-B	hunter/survival	25	11994	gear	12724	5.85
-B	hunter/survival	25	12790	mh	0	6.9966
-B	hunter/survival	25	14122	gear	12720	2.928
-B	hunter/survival	25	14340	gear	0	0.1855
-B	hunter/survival	25	14673	gear	0	9.0705
-B	hunter/survival	25	15235	mh	12724	13.4641
-B	hunter/survival	25	15477	gear	12728	2.202
-B	hunter/survival	25	15691	ranged	0	62.705000000000005
-B	hunter/survival	25	15945	oh	0	1.001
-B	hunter/survival	25	16711	gear	0	21.5285
-B	hunter/survival	25	18726	gear	0	0.1535
-B	hunter/survival	25	19557	mh	0	2.7705
-B	hunter/survival	25	20129	gear	0	6.317
-B	hunter/survival	25	20437	ranged	0	42.8465
+B	hunter/survival	25	6063	gear	0	0.055
+B	hunter/survival	25	6540	gear	12730	6.028
+B	hunter/survival	25	6557	gear	12726	4.449000000000001
+B	hunter/survival	25	7047	gear	0	6.026
+B	hunter/survival	25	7538	gear	12726	28.863000000000003
+B	hunter/survival	25	8192	gear	0	11.111
+B	hunter/survival	25	9834	gear	12726	13.273
+B	hunter/survival	25	11187	gear	0	0.004
+B	hunter/survival	25	11994	gear	12726	6.6
+B	hunter/survival	25	12790	mh	0	4.35942
+B	hunter/survival	25	14122	gear	12730	3.6139999999999994
+B	hunter/survival	25	14340	gear	0	0.183
+B	hunter/survival	25	14673	gear	0	9.059000000000001
+B	hunter/survival	25	15235	mh	12726	13.31417
+B	hunter/survival	25	15477	gear	12730	2.501
+B	hunter/survival	25	15691	ranged	0	65.71100000000001
+B	hunter/survival	25	15945	oh	0	2.4099999999999997
+B	hunter/survival	25	16711	gear	0	21.49
+B	hunter/survival	25	18726	gear	0	0.148
+B	hunter/survival	25	19557	mh	0	1.7403
+B	hunter/survival	25	20129	gear	0	6.187
+B	hunter/survival	25	20437	ranged	0	45.194
 B	hunter/survival	25	22321	gear	0	23.6
-B	hunter/survival	25	22967	gear	0	0.7985
-B	hunter/survival	25	250490	gear	0	0.3715
-B	hunter/survival	25	252506	gear	0	4.657
-B	hunter/survival	25	254109	gear	0	8.6645
-B	hunter/survival	25	270032	gear	0	4.2764999999999995
-B	hunter/survival	25	271955	gear	0	30.602
-B	hunter/survival	25	272957	gear	0	26.279999999999998
-B	hunter/survival	25	274645	gear	0	0.07250000000000001
-B	hunter/survival	25	277234	gear	0	5.264
-B	hunter/survival	25	280081	gear	0	1.7685
-B	hunter/survival	25	282558	gear	0	14.596
-B	hunter/survival	25	286597	gear	0	5.5
-B	hunter/survival	34	25	mh	0	0.34650000000000003
-B	hunter/survival	34	1315	gear	0	7.05
-B	hunter/survival	34	1808	gear	0	0.222
-B	hunter/survival	34	2140	mh	12724	4.160200000000001
-B	hunter/survival	34	2225	mh	0	1.6500000000000001
-B	hunter/survival	34	2614	gear	0	0.08700000000000001
-B	hunter/survival	34	3158	gear	0	0.078
-B	hunter/survival	34	4023	mh	0	5.0688
+B	hunter/survival	25	22967	gear	0	0.518
+B	hunter/survival	25	250490	gear	0	0.219
+B	hunter/survival	25	252506	gear	0	10.926
+B	hunter/survival	25	254109	gear	0	4.349
+B	hunter/survival	25	270032	gear	0	4.233999999999999
+B	hunter/survival	25	271955	gear	0	30.407999999999998
+B	hunter/survival	25	272957	gear	0	13.062
+B	hunter/survival	25	274645	gear	0	0.079
+B	hunter/survival	25	277234	gear	0	5.132
+B	hunter/survival	25	280081	gear	0	1.721
+B	hunter/survival	25	282558	gear	0	20.276999999999997
+B	hunter/survival	25	286597	gear	0	13.2
+B	hunter/survival	34	25	mh	0	0.126
+B	hunter/survival	34	1315	gear	0	13.389999999999999
+B	hunter/survival	34	1808	gear	0	0.074
+B	hunter/survival	34	2140	mh	12726	2.6028000000000002
+B	hunter/survival	34	2225	mh	0	0.6
+B	hunter/survival	34	2614	gear	0	0.029
+B	hunter/survival	34	3158	gear	0	0.026000000000000002
+B	hunter/survival	34	4023	mh	0	1.8432
 B	hunter/survival	34	5079	gear	0	0.0
-B	hunter/survival	34	6063	gear	0	0.165
-B	hunter/survival	34	6540	gear	12729	6.084
-B	hunter/survival	34	6557	gear	12724	4.547000000000001
-B	hunter/survival	34	7047	gear	0	2.4279999999999995
-B	hunter/survival	34	7538	gear	12724	29.389000000000003
-B	hunter/survival	34	8192	gear	0	11.258
-B	hunter/survival	34	9834	gear	12724	13.418999999999999
-B	hunter/survival	34	11187	gear	0	0.012
-B	hunter/survival	34	11994	gear	12724	6.6
-B	hunter/survival	34	12790	mh	0	17.7606
-B	hunter/survival	34	14122	gear	12729	3.6419999999999995
-B	hunter/survival	34	14340	gear	0	0.264
-B	hunter/survival	34	14673	gear	0	9.102
-B	hunter/survival	34	15235	mh	12724	20.4281
-B	hunter/survival	34	15477	gear	12729	2.703
-B	hunter/survival	34	15691	ranged	0	62.945
-B	hunter/survival	34	15945	oh	0	0.94
-B	hunter/survival	34	16711	gear	0	21.590999999999998
-B	hunter/survival	34	18726	gear	0	0.219
-B	hunter/survival	34	19557	mh	0	7.029000000000001
-B	hunter/survival	34	20129	gear	0	6.471
-B	hunter/survival	34	20437	ranged	0	41.885
+B	hunter/survival	34	6063	gear	0	0.055
+B	hunter/survival	34	6540	gear	12730	4.478
+B	hunter/survival	34	6557	gear	12726	3.829
+B	hunter/survival	34	7047	gear	0	4.476
+B	hunter/survival	34	7538	gear	12726	24.833000000000002
+B	hunter/survival	34	8192	gear	0	11.106
+B	hunter/survival	34	9834	gear	12726	11.413
+B	hunter/survival	34	11187	gear	0	0.004
+B	hunter/survival	34	11994	gear	12738	5.8
+B	hunter/survival	34	12790	mh	0	6.4584
+B	hunter/survival	34	14122	gear	12730	2.6839999999999997
+B	hunter/survival	34	14340	gear	0	0.16399999999999998
+B	hunter/survival	34	14673	gear	0	9.054
+B	hunter/survival	34	15235	mh	12726	12.8784
+B	hunter/survival	34	15477	gear	12728	2.101
+B	hunter/survival	34	15691	ranged	0	60.708000000000006
+B	hunter/survival	34	15945	oh	0	1.788
+B	hunter/survival	34	16711	gear	0	21.451
+B	hunter/survival	34	18726	gear	0	0.133
+B	hunter/survival	34	19557	mh	0	2.568
+B	hunter/survival	34	20129	gear	0	6.181
+B	hunter/survival	34	20437	ranged	0	44.024
 B	hunter/survival	34	22321	gear	0	23.6
-B	hunter/survival	34	22967	gear	0	1.179
-B	hunter/survival	34	250490	gear	0	0.552
-B	hunter/survival	34	252506	gear	0	4.457999999999999
-B	hunter/survival	34	254109	gear	0	10.962
-B	hunter/survival	34	270032	gear	0	4.2620000000000005
-B	hunter/survival	34	271955	gear	0	32.344
-B	hunter/survival	34	272957	gear	0	33.336
-B	hunter/survival	34	274645	gear	0	0.10200000000000001
-B	hunter/survival	34	277234	gear	0	5.396
-B	hunter/survival	34	280081	gear	0	2.6180000000000003
-B	hunter/survival	34	282558	gear	0	19.401000000000003
-B	hunter/survival	34	286597	gear	0	5.17
-B	hunter/survival	45	25	mh	0	0.28350000000000003
-B	hunter/survival	45	1315	gear	0	9.6
-B	hunter/survival	45	1808	gear	0	0.222
-B	hunter/survival	45	2140	mh	12724	4.1038
-B	hunter/survival	45	2225	mh	0	1.35
-B	hunter/survival	45	2614	gear	0	0.08700000000000001
-B	hunter/survival	45	3158	gear	0	0.078
-B	hunter/survival	45	4023	mh	0	4.1472
+B	hunter/survival	34	22967	gear	0	0.493
+B	hunter/survival	34	250490	gear	0	0.212
+B	hunter/survival	34	252506	gear	0	8.126
+B	hunter/survival	34	254109	gear	0	3.526
+B	hunter/survival	34	270032	gear	0	4.262
+B	hunter/survival	34	271955	gear	0	32.096000000000004
+B	hunter/survival	34	272957	gear	0	10.62
+B	hunter/survival	34	274645	gear	0	0.07
+B	hunter/survival	34	277234	gear	0	5.132
+B	hunter/survival	34	280081	gear	0	2.5580000000000003
+B	hunter/survival	34	282558	gear	0	20.223
+B	hunter/survival	34	286597	gear	0	9.790000000000001
+B	hunter/survival	45	25	mh	0	0.08925000000000001
+B	hunter/survival	45	1315	gear	0	9.68
+B	hunter/survival	45	1808	gear	0	0.074
+B	hunter/survival	45	2140	mh	12726	2.1449000000000003
+B	hunter/survival	45	2225	mh	0	0.42500000000000004
+B	hunter/survival	45	2614	gear	0	0.029
+B	hunter/survival	45	3158	gear	0	0.026000000000000002
+B	hunter/survival	45	4023	mh	0	1.3056
 B	hunter/survival	45	5079	gear	0	0.0
-B	hunter/survival	45	6063	gear	0	0.165
-B	hunter/survival	45	6540	gear	12729	7.584
-B	hunter/survival	45	6557	gear	12724	5.147
-B	hunter/survival	45	7047	gear	0	3.278
-B	hunter/survival	45	7538	gear	12724	33.289
-B	hunter/survival	45	8192	gear	0	11.258
-B	hunter/survival	45	9834	gear	12724	15.219
-B	hunter/survival	45	11187	gear	0	0.012
-B	hunter/survival	45	11994	gear	12724	7.5
-B	hunter/survival	45	12790	mh	0	14.531400000000001
-B	hunter/survival	45	14122	gear	12729	4.542
-B	hunter/survival	45	14340	gear	0	0.264
-B	hunter/survival	45	14673	gear	0	9.102
-B	hunter/survival	45	15235	mh	12724	20.213900000000002
-B	hunter/survival	45	15477	gear	12729	3.303
-B	hunter/survival	45	15691	ranged	0	47.095
-B	hunter/survival	45	15945	oh	0	1.28
-B	hunter/survival	45	16711	gear	0	21.705
-B	hunter/survival	45	18726	gear	0	0.219
-B	hunter/survival	45	19557	mh	0	5.751
-B	hunter/survival	45	20129	gear	0	6.471
-B	hunter/survival	45	20437	ranged	0	31.845000000000002
+B	hunter/survival	45	6063	gear	0	0.055
+B	hunter/survival	45	6540	gear	12730	3.228
+B	hunter/survival	45	6557	gear	12726	3.329
+B	hunter/survival	45	7047	gear	0	3.226
+B	hunter/survival	45	7538	gear	12726	21.583000000000002
+B	hunter/survival	45	8192	gear	0	11.126
+B	hunter/survival	45	9834	gear	12726	9.913
+B	hunter/survival	45	11187	gear	0	0.004
+B	hunter/survival	45	11994	gear	12728	5.0
+B	hunter/survival	45	12790	mh	0	4.5747
+B	hunter/survival	45	14122	gear	12730	1.934
+B	hunter/survival	45	14340	gear	0	0.24
+B	hunter/survival	45	14673	gear	0	9.074
+B	hunter/survival	45	15235	mh	12726	10.628449999999999
+B	hunter/survival	45	15477	gear	12728	2.101
+B	hunter/survival	45	15691	ranged	0	56.979
+B	hunter/survival	45	15945	oh	0	1.296
+B	hunter/survival	45	16711	gear	0	21.516999999999996
+B	hunter/survival	45	18726	gear	0	0.193
+B	hunter/survival	45	19557	mh	0	1.8345000000000002
+B	hunter/survival	45	20129	gear	0	6.205
+B	hunter/survival	45	20437	ranged	0	40.714999999999996
 B	hunter/survival	45	22321	gear	0	23.6
-B	hunter/survival	45	22967	gear	0	1.179
-B	hunter/survival	45	250490	gear	0	0.552
-B	hunter/survival	45	252506	gear	0	5.9879999999999995
-B	hunter/survival	45	254109	gear	0	13.662
-B	hunter/survival	45	270032	gear	0	3.5320000000000005
-B	hunter/survival	45	271955	gear	0	34.444
-B	hunter/survival	45	272957	gear	0	41.436
-B	hunter/survival	45	274645	gear	0	0.10200000000000001
-B	hunter/survival	45	277234	gear	0	5.396
-B	hunter/survival	45	280081	gear	0	3.668
-B	hunter/survival	45	282558	gear	0	25.701
+B	hunter/survival	45	22967	gear	0	0.593
+B	hunter/survival	45	250490	gear	0	0.24
+B	hunter/survival	45	252506	gear	0	5.9159999999999995
+B	hunter/survival	45	254109	gear	0	2.138
+B	hunter/survival	45	270032	gear	0	3.5600000000000005
+B	hunter/survival	45	271955	gear	0	33.544000000000004
+B	hunter/survival	45	272957	gear	0	6.348000000000001
+B	hunter/survival	45	274645	gear	0	0.10600000000000001
+B	hunter/survival	45	277234	gear	0	5.132
+B	hunter/survival	45	280081	gear	0	3.31
+B	hunter/survival	45	282558	gear	0	13.799
 B	hunter/survival	45	286597	gear	0	7.04
-B	hunter/survival	55	25	mh	0	0.336
-B	hunter/survival	55	1315	gear	0	7.08
-B	hunter/survival	55	1808	gear	0	0.148
-B	hunter/survival	55	2140	mh	12724	4.1008000000000004
-B	hunter/survival	55	2225	mh	0	1.6
-B	hunter/survival	55	2614	gear	0	0.058
-B	hunter/survival	55	3158	gear	0	0.052000000000000005
-B	hunter/survival	55	4023	mh	0	4.9152
+B	hunter/survival	55	25	mh	0	0.21000000000000002
+B	hunter/survival	55	1315	gear	0	9.985000000000001
+B	hunter/survival	55	1808	gear	0	0.074
+B	hunter/survival	55	2140	mh	12726	2.8480000000000003
+B	hunter/survival	55	2225	mh	0	1.0
+B	hunter/survival	55	2614	gear	0	0.029
+B	hunter/survival	55	3158	gear	0	0.026000000000000002
+B	hunter/survival	55	4023	mh	0	3.072
 B	hunter/survival	55	5079	gear	0	0.0
-B	hunter/survival	55	6063	gear	0	0.11
-B	hunter/survival	55	6540	gear	12729	6.056
-B	hunter/survival	55	6557	gear	12724	4.498
-B	hunter/survival	55	7047	gear	0	2.4019999999999997
-B	hunter/survival	55	7538	gear	12724	29.126
-B	hunter/survival	55	8192	gear	0	11.187000000000001
-B	hunter/survival	55	9834	gear	12724	13.346
-B	hunter/survival	55	11187	gear	0	0.008
-B	hunter/survival	55	11994	gear	12724	6.6
-B	hunter/survival	55	12790	mh	0	17.2224
-B	hunter/survival	55	14122	gear	12729	3.6279999999999997
-B	hunter/survival	55	14340	gear	0	0.23299999999999998
-B	hunter/survival	55	14673	gear	0	9.083
-B	hunter/survival	55	15235	mh	12724	20.142400000000002
-B	hunter/survival	55	15477	gear	12729	2.602
-B	hunter/survival	55	15691	ranged	0	51.09
-B	hunter/survival	55	15945	oh	0	0.946
-B	hunter/survival	55	16711	gear	0	21.677000000000003
-B	hunter/survival	55	18726	gear	0	0.191
-B	hunter/survival	55	19557	mh	0	6.825000000000001
-B	hunter/survival	55	20129	gear	0	6.332
-B	hunter/survival	55	20437	ranged	0	37.019
+B	hunter/survival	55	6063	gear	0	0.055
+B	hunter/survival	55	6540	gear	12730	3.3280000000000003
+B	hunter/survival	55	6557	gear	12726	3.369
+B	hunter/survival	55	7047	gear	0	3.326
+B	hunter/survival	55	7538	gear	12726	21.843
+B	hunter/survival	55	8192	gear	0	11.1285
+B	hunter/survival	55	9834	gear	12726	10.033000000000001
+B	hunter/survival	55	11187	gear	0	0.004
+B	hunter/survival	55	11994	gear	12728	5.0
+B	hunter/survival	55	12790	mh	0	10.764000000000001
+B	hunter/survival	55	14122	gear	12730	1.994
+B	hunter/survival	55	14340	gear	0	0.2495
+B	hunter/survival	55	14673	gear	0	9.076500000000001
+B	hunter/survival	55	15235	mh	12726	14.014000000000001
+B	hunter/survival	55	15477	gear	12728	2.101
+B	hunter/survival	55	15691	ranged	0	52.586000000000006
+B	hunter/survival	55	15945	oh	0	1.337
+B	hunter/survival	55	16711	gear	0	21.5815
+B	hunter/survival	55	18726	gear	0	0.2005
+B	hunter/survival	55	19557	mh	0	4.285500000000001
+B	hunter/survival	55	20129	gear	0	6.208
+B	hunter/survival	55	20437	ranged	0	39.5595
 B	hunter/survival	55	22321	gear	0	23.6
-B	hunter/survival	55	22967	gear	0	0.861
-B	hunter/survival	55	250490	gear	0	0.389
-B	hunter/survival	55	252506	gear	0	4.412
-B	hunter/survival	55	254109	gear	0	10.947
-B	hunter/survival	55	270032	gear	0	3.6990000000000003
-B	hunter/survival	55	271955	gear	0	35.032000000000004
-B	hunter/survival	55	272957	gear	0	33.06
-B	hunter/survival	55	274645	gear	0	0.095
-B	hunter/survival	55	277234	gear	0	5.264
-B	hunter/survival	55	280081	gear	0	4.001
-B	hunter/survival	55	282558	gear	0	20.606
-B	hunter/survival	55	286597	gear	0	5.17
-B	hunter/survival	60	25	mh	0	0.462
-B	hunter/survival	60	1315	gear	0	7.109999999999999
-B	hunter/survival	60	1808	gear	0	0.148
-B	hunter/survival	60	2140	mh	12724	4.813600000000001
-B	hunter/survival	60	2225	mh	0	2.2
-B	hunter/survival	60	2614	gear	0	0.058
-B	hunter/survival	60	3158	gear	0	0.052000000000000005
-B	hunter/survival	60	4023	mh	0	6.7584
+B	hunter/survival	55	22967	gear	0	0.6055
+B	hunter/survival	55	250490	gear	0	0.2435
+B	hunter/survival	55	252506	gear	0	6.101
+B	hunter/survival	55	254109	gear	0	2.5044999999999997
+B	hunter/survival	55	270032	gear	0	3.6535
+B	hunter/survival	55	271955	gear	0	34.85
+B	hunter/survival	55	272957	gear	0	7.434000000000001
+B	hunter/survival	55	274645	gear	0	0.11050000000000001
+B	hunter/survival	55	277234	gear	0	5.132
+B	hunter/survival	55	280081	gear	0	3.9665
+B	hunter/survival	55	282558	gear	0	14.091000000000001
+B	hunter/survival	55	286597	gear	0	7.260000000000001
+B	hunter/survival	60	25	mh	0	0.29400000000000004
+B	hunter/survival	60	1315	gear	0	10.769999999999998
+B	hunter/survival	60	1808	gear	0	0.074
+B	hunter/survival	60	2140	mh	12726	3.3732
+B	hunter/survival	60	2225	mh	0	1.4000000000000001
+B	hunter/survival	60	2614	gear	0	0.029
+B	hunter/survival	60	3158	gear	0	0.026000000000000002
+B	hunter/survival	60	4023	mh	0	4.300800000000001
 B	hunter/survival	60	5079	gear	0	0.0
-B	hunter/survival	60	6063	gear	0	0.11
-B	hunter/survival	60	6540	gear	12729	6.056
-B	hunter/survival	60	6557	gear	12724	4.498
-B	hunter/survival	60	7047	gear	0	2.4019999999999997
-B	hunter/survival	60	7538	gear	12724	29.126
-B	hunter/survival	60	8192	gear	0	11.202
-B	hunter/survival	60	9834	gear	12724	13.346
-B	hunter/survival	60	11187	gear	0	0.008
-B	hunter/survival	60	11994	gear	12724	6.6
-B	hunter/survival	60	12790	mh	0	23.6808
-B	hunter/survival	60	14122	gear	12729	3.6279999999999997
-B	hunter/survival	60	14340	gear	0	0.29
-B	hunter/survival	60	14673	gear	0	9.097999999999999
-B	hunter/survival	60	15235	mh	12724	23.5708
-B	hunter/survival	60	15477	gear	12729	2.602
-B	hunter/survival	60	15691	ranged	0	47.790000000000006
-B	hunter/survival	60	15945	oh	0	0.952
-B	hunter/survival	60	16711	gear	0	21.764
-B	hunter/survival	60	18726	gear	0	0.236
-B	hunter/survival	60	19557	mh	0	9.39
-B	hunter/survival	60	20129	gear	0	6.35
-B	hunter/survival	60	20437	ranged	0	36.478
+B	hunter/survival	60	6063	gear	0	0.055
+B	hunter/survival	60	6540	gear	12730	3.578
+B	hunter/survival	60	6557	gear	12726	3.469
+B	hunter/survival	60	7047	gear	0	3.5759999999999996
+B	hunter/survival	60	7538	gear	12726	22.493000000000002
+B	hunter/survival	60	8192	gear	0	11.146
+B	hunter/survival	60	9834	gear	12726	10.333
+B	hunter/survival	60	11187	gear	0	0.004
+B	hunter/survival	60	11994	gear	12726	5.13
+B	hunter/survival	60	12790	mh	0	15.069600000000001
+B	hunter/survival	60	14122	gear	12730	2.1439999999999997
+B	hunter/survival	60	14340	gear	0	0.316
+B	hunter/survival	60	14673	gear	0	9.094000000000001
+B	hunter/survival	60	15235	mh	12726	16.5496
+B	hunter/survival	60	15477	gear	12728	2.101
+B	hunter/survival	60	15691	ranged	0	51.416000000000004
+B	hunter/survival	60	15945	oh	0	1.444
+B	hunter/survival	60	16711	gear	0	21.673
+B	hunter/survival	60	18726	gear	0	0.253
+B	hunter/survival	60	19557	mh	0	6.0
+B	hunter/survival	60	20129	gear	0	6.229
+B	hunter/survival	60	20437	ranged	0	38.900000000000006
 B	hunter/survival	60	22321	gear	0	23.6
-B	hunter/survival	60	22967	gear	0	0.936
-B	hunter/survival	60	250490	gear	0	0.41
-B	hunter/survival	60	252506	gear	0	4.441999999999999
-B	hunter/survival	60	254109	gear	0	10.985999999999999
-B	hunter/survival	60	270032	gear	0	3.67
-B	hunter/survival	60	271955	gear	0	36.368
-B	hunter/survival	60	272957	gear	0	33.096000000000004
-B	hunter/survival	60	274645	gear	0	0.122
-B	hunter/survival	60	277234	gear	0	5.264
-B	hunter/survival	60	280081	gear	0	4.69
-B	hunter/survival	60	282558	gear	0	20.678
-B	hunter/survival	60	286597	gear	0	5.17
+B	hunter/survival	60	22967	gear	0	0.6930000000000001
+B	hunter/survival	60	250490	gear	0	0.268
+B	hunter/survival	60	252506	gear	0	6.585999999999999
+B	hunter/survival	60	254109	gear	0	2.01
+B	hunter/survival	60	270032	gear	0	3.648
+B	hunter/survival	60	271955	gear	0	35.992
+B	hunter/survival	60	272957	gear	0	5.856000000000001
+B	hunter/survival	60	274645	gear	0	0.14200000000000002
+B	hunter/survival	60	277234	gear	0	5.132
+B	hunter/survival	60	280081	gear	0	4.561999999999999
+B	hunter/survival	60	282558	gear	0	14.955000000000002
+B	hunter/survival	60	286597	gear	0	7.81
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6505	0	0	0	26.21	412.2
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	1484	0	0	0	26.19	411.8
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	5201	0	0	0	24.44	384.4
