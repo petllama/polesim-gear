@@ -60,7 +60,7 @@ return {
 	all_mode = function()
 		local ns = load()
 		local es = ns.View.PlanEntries(model(), worn, { spec = "shadow", filters = ALL, ahead = 0, show = "all" })
-		T.eq(#es, #ns.Browser.SLOTS, "every slot")
+		T.eq(#es, #ns.Browser.PLAN_SLOTS, "every slot")
 		T.eq(es[1].def.key, "neck"); T.eq(es[2].def.key, "head")
 		T.eq(es[3].entry.plan, nil, "then the rest in slot order, no upgrade"); T.eq(es[3].priority, nil)
 		T.eq(es[3].def.key, "shoulder")
@@ -77,7 +77,7 @@ return {
 		local m = model()
 		local st = { spec = "shadow", filters = ALL, ahead = 0, show = "upgrades" }
 		local done, total = ns.View.Progress(m, worn, st)
-		T.eq(total, #ns.Browser.SLOTS - 1, "main + off hand count once"); T.eq(done, total - 2, "head and neck have upgrades now")
+		T.eq(total, #ns.Browser.PLAN_SLOTS - 1, "main + off hand count once"); T.eq(done, total - 2, "head and neck have upgrades now")
 		st.filters = { quest = true }
 		done = ns.View.Progress(m, worn, st)
 		T.eq(done, total - 1, "vendor off: the neck counts as done")
@@ -246,7 +246,7 @@ return {
 		st.show = "upgrades"
 		for _, e in ipairs(ns.View.PlanEntries(m, worn, st)) do T.ok(e.def.key ~= "offhand", "no off-hand row") end
 		local done, total = ns.View.Progress(m, worn, st)
-		T.eq(total, #ns.Browser.SLOTS - 1, "main and off hand: one weapon set"); T.eq(done, total - 1)
+		T.eq(total, #ns.Browser.PLAN_SLOTS - 1, "main and off hand: one weapon set"); T.eq(done, total - 1)
 		st.filters = { quest = true }
 		done = ns.View.Progress(m, worn, st)
 		T.eq(done, total, "the staff is the best set from quests")
@@ -263,5 +263,59 @@ return {
 		T.eq(of[2], neck, "the entry behind the dot (the slot tooltip names its item)"); T.eq(of[1], nil)
 		T.eq(b[2], "pick"); T.eq(b[12], "suggestion", "the weaker ring"); T.eq(b[14], "suggestion", "the empty trinket slot")
 		T.eq(b[1], nil, "no plan")
+	end,
+	paired_rings_and_trinkets = function()
+		local ns = load()
+		local function ringRow(id, score, unique)
+			return {
+				c = { id = id, score = score, inst = { id = id, bonus = 0, name = "Ring " .. id, unique = unique }, kinds = { dungeon = true }, sources = { { kind = "dungeon" } } },
+				gain = score, base = 0, slot = { key = "finger", slot = 11 },
+			}
+		end
+		local m = {
+			level = 60,
+			now = {
+				finger = { ringRow(101, 30.5, true), ringRow(102, 28.0, true), ringRow(103, 20.0, false) },
+				trinket = {
+					{ c = { id = 201, score = 34.0, inst = { id = 201, bonus = 0, name = "Heart", unique = true }, kinds = { dungeon = true }, sources = { { kind = "dungeon" } } }, gain = 34.0, base = 0, slot = { key = "trinket", slot = 13 } },
+					{ c = { id = 202, score = 25.0, inst = { id = 202, bonus = 0, name = "Breadth", unique = true }, kinds = { quest = true }, sources = { { kind = "quest" } } }, gain = 25.0, base = 0, slot = { key = "trinket", slot = 13 } },
+				},
+			},
+			coming = {},
+		}
+		-- Wearing Ring 1 = 21.0 (strong), Ring 2 = 6.0 (weak), both trinkets empty
+		local w = {
+			[11] = { inst = { id = 901, bonus = 0, name = "Elven" }, score = 21.0 },
+			[12] = { inst = { id = 902, bonus = 0, name = "Green" }, score = 6.0 },
+		}
+		local st = { spec = "marksmanship", filters = ALL, ahead = 0, show = "upgrades" }
+		local es = ns.View.PlanEntries(m, w, st)
+		local by = {}
+		for _, e in ipairs(es) do by[e.def.key] = e end
+		-- Both rings and both trinkets appear with distinct upgrades
+		T.ok(by.finger and by.finger2, "Ring 1 and Ring 2 both planned")
+		T.ok(by.trinket and by.trinket2, "Trinket 1 and Trinket 2 both planned")
+		-- Weaker Ring 2 gets #1 (101, +24.5), Ring 1 gets #2 (102, +7.0) without duplicating 101
+		T.eq(by.finger2.entry.plan.c.id, 101)
+		T.near(by.finger2.entry.plan.gain, 24.5, 1e-6)
+		T.eq(by.finger.entry.plan.c.id, 102)
+		T.near(by.finger.entry.plan.gain, 7.0, 1e-6)
+		-- Both trinkets get distinct top two trinkets
+		T.eq(by.trinket.entry.plan.c.id, 201)
+		T.eq(by.trinket2.entry.plan.c.id, 202)
+		-- Paperdoll badges mark all 4 slots (11, 12, 13, 14)
+		local badges = ns.View.BadgeSlots(es, w)
+		T.eq(badges[11], "suggestion"); T.eq(badges[12], "suggestion")
+		T.eq(badges[13], "suggestion"); T.eq(badges[14], "suggestion")
+		-- Explicit pick on Ring 1 (101) shifts Ring 2 to 102
+		ns.Plan.Set("marksmanship", "finger", { id = 101, bonus = 0 })
+		local e1, e2 = ns.View.PairedSlots(m, w, st, "finger", 0)
+		T.eq(e1.entry.plan.c.id, 101); T.eq(e1.entry.isPick, true)
+		T.eq(e2.entry.plan.c.id, 102)
+		-- ClearWorn clears a finger2 pick when equipped into either ring slot (11 or 12)
+		ns.Plan.Set("marksmanship", "finger2", { id = 102, bonus = 0 })
+		local cleared = ns.Plan.ClearWorn({ [11] = { inst = { id = 102, bonus = 0 } } })
+		T.eq(cleared, 1)
+		T.eq(ns.Plan.Get("marksmanship", "finger2"), nil)
 	end,
 }

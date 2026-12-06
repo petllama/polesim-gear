@@ -143,11 +143,9 @@ Win.TABS_BY = {}
 for _, t in ipairs(Win.TABS) do Win.TABS_BY[t.key] = t end
 
 -- Slot Upgrades on one slot (a Gear Plan row, a "Choose").
--- An equipped slot (inventory id) -> its Slot Upgrades key (both rings: "finger"; both trinkets: "trinket")
-local PAIR = { [12] = 11, [14] = 13 }
+-- An equipped slot (inventory id) -> its Slot Upgrades key (ring 1: "finger", ring 2: "finger2", trinkets: "trinket"/"trinket2")
 function Win.SlotKeyOf(inv)
-	inv = PAIR[inv] or inv
-	for _, def in ipairs(ns.Browser.SLOTS) do
+	for _, def in ipairs(ns.Browser.PLAN_SLOTS or ns.Browser.SLOTS) do
 		if def.slot == inv then return def.key end
 	end
 	return nil
@@ -1179,6 +1177,15 @@ function Win.SuggestedKey(key)
 		e = key == "mainhand" and mh or oh
 		local r = e.isPick and e.suggestion or e.plan
 		return r and ns.Browser.KeyOf(r.c.inst) or nil, e.near
+	end
+	local baseKey = ns.Browser.PAIR_BASE and ns.Browser.PAIR_BASE[key]
+	if baseKey and ns.View and ns.View.PairedSlots then
+		local ctx = ns.Context.View()
+		local e1, e2 = ns.View.PairedSlots(m, ctx and ctx.worn or {}, st, baseKey, st.ahead)
+		local picked = (key == baseKey) and e1 or e2
+		local ent = picked and picked.entry
+		local r = ent and (ent.isPick and ent.suggestion or ent.plan)
+		return r and ns.Browser.KeyOf(r.c.inst) or nil, ent and ent.near
 	end
 	e = ns.Plan.Resolve(ns.Browser.SlotRows(m, key, st.ahead, st.filters), nil, st.preferQuest and m.level or nil)
 	return e.suggestion and ns.Browser.KeyOf(e.suggestion.c.inst) or nil, e.near

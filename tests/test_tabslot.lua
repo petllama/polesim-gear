@@ -73,7 +73,7 @@ return {
 		local p = ns.Window.Panel("slot")
 		T.ok(p:IsShown())
 		local items = U.menu(p.picker)
-		T.eq(#items, #ns.Browser.SLOTS); T.ok(items[5].isSelected(), "Chest")
+		T.eq(#items, #ns.Browser.PLAN_SLOTS); T.ok(items[5].isSelected(), "Chest")
 		items[1].select()
 		T.eq(ns.Window.state.slot, "head")
 		T.ok(p.count.text:match("^%d+ upgrades?"), p.count.text)

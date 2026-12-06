@@ -16,6 +16,17 @@ function Tab.Rows()
 	-- weapons pair with the other hand's pick when there is one; All gear also lists the pairs that do
 	-- not beat a worn two-hander (negative)
 	local ctx = ns.Context.View()
+	local baseKey = ns.Browser.PAIR_BASE and ns.Browser.PAIR_BASE[key]
+	if baseKey and ns.View and ns.View.PairedSlots then
+		local raw
+		if st.all and st.all.key == key then
+			local now = { [baseKey] = st.all.rows }
+			raw = ns.Browser.SlotRows({ level = m.level, now = now, coming = m.coming, under2h = m.under2h }, baseKey, v.ahead, v.filters)
+		end
+		local e1, e2 = ns.View.PairedSlots(m, ctx and ctx.worn or {}, ns.Window.St(), baseKey, v.ahead, raw)
+		local picked = (key == baseKey) and e1 or e2
+		return picked and picked.rows or {}
+	end
 	local other = key == "mainhand" and "offhand" or key == "offhand" and "mainhand" or nil
 	local opts = { partner = other and ctx and ns.Plan.Get(ctx.spec, other) or nil, all = v.show == "all" }
 	if st.all and st.all.key == key then
@@ -50,7 +61,7 @@ function Tab.Create(parent)
 	S.Fill(bar, C.head)
 	p.picker = S.Dropdown(bar, 160, 24, function()
 		local out = {}
-		for _, d in ipairs(ns.Browser.SLOTS) do out[#out + 1] = { text = d.label, value = d.key } end
+		for _, d in ipairs(ns.Browser.PLAN_SLOTS or ns.Browser.SLOTS) do out[#out + 1] = { text = d.label, value = d.key } end
 		return out
 	end, function(k) return ns.Window.state.slot == k end, function(k) ns.Window.OpenSlot(k) end)
 	p.picker:SetPoint("LEFT", 6, 0)

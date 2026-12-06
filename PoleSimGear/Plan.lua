@@ -127,12 +127,13 @@ Plan.KIND_LABEL = { quest = "Quests", dungeon = "Dungeons", crafted = "Crafting"
 
 -- Why a pick (not among the slot's shown rows) is unavailable: looked up in the whole model.
 function Plan.Why(model, key, pick, ahead, filters)
+	local baseKey = (ns.Browser.PAIR_BASE and ns.Browser.PAIR_BASE[key]) or key
 	local function find(list)
 		for _, r in ipairs(list or {}) do
 			if ns.Browser.KeyOf(r.c.inst) == pick then return r end
 		end
 	end
-	local r = find(model.now[key]) or find((model.coming or {})[key]) or find((model.under2h or {})[key])
+	local r = find(model.now[baseKey]) or find((model.coming or {})[baseKey]) or find((model.under2h or {})[baseKey])
 	if not r and (key == "mainhand" or key == "offhand") then
 		-- weapon swap: the pick is the owned weapon in the bags the weapons are compared with
 		local ctx = ns.Context and ns.Context.View()
@@ -156,6 +157,8 @@ local WORN_SLOTS = {} -- slotKey -> inventory slots it covers
 for _, def in ipairs(ns.Browser.SLOTS) do
 	WORN_SLOTS[def.key] = (def.key == "finger" or def.key == "trinket") and { def.slot, def.slot + 1 } or { def.slot }
 end
+WORN_SLOTS.finger2 = { 11, 12 }
+WORN_SLOTS.trinket2 = { 13, 14 }
 
 -- worn: Context's slot -> { inst }. Clears every spec's pick that is worn in its slot -> how many.
 function Plan.ClearWorn(worn)

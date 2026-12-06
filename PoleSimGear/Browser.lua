@@ -15,6 +15,29 @@ Browser.SLOTS = {
 	{ key = "mainhand", label = "Main hand", slot = 16 }, { key = "offhand", label = "Off hand", slot = 17 },
 	{ key = "ranged", label = "Ranged / wand", short = "Ranged", slot = 18, invs = { 15, 25, 26, 28 } },
 }
+-- Paired slots (two rings, two trinkets): scanned once under Browser.SLOTS ("finger"/"trinket")
+-- and split into two independent Gear Plan / Slot Upgrades rows ("Ring 1"/"Ring 2", "Trinket 1"/"Trinket 2").
+Browser.PAIRED = {
+	finger = {
+		def1 = { key = "finger", label = "Ring 1", slot = 11, invs = { 11 }, pair = "finger" },
+		def2 = { key = "finger2", label = "Ring 2", slot = 12, invs = { 11 }, pair = "finger" },
+	},
+	trinket = {
+		def1 = { key = "trinket", label = "Trinket 1", slot = 13, invs = { 12 }, pair = "trinket" },
+		def2 = { key = "trinket2", label = "Trinket 2", slot = 14, invs = { 12 }, pair = "trinket" },
+	},
+}
+Browser.PAIR_BASE = { finger = "finger", finger2 = "finger", trinket = "trinket", trinket2 = "trinket" }
+Browser.PLAN_SLOTS = {}
+for _, def in ipairs(Browser.SLOTS) do
+	local p = Browser.PAIRED[def.key]
+	if p then
+		Browser.PLAN_SLOTS[#Browser.PLAN_SLOTS + 1] = p.def1
+		Browser.PLAN_SLOTS[#Browser.PLAN_SLOTS + 1] = p.def2
+	else
+		Browser.PLAN_SLOTS[#Browser.PLAN_SLOTS + 1] = def
+	end
+end
 
 -- The weapons PoleSim gives the spec at that band (armory: mh_invs / oh_invs by weapon style; casters
 -- "any"). Dual wield ("dw" bands, once the class has Dual Wield: canDw): one-handers and off-hand weapons
@@ -425,12 +448,14 @@ end
 
 -- How many upgrades a slot has under a source filter (before the model's trim).
 function Browser.Count(model, key, filter)
+	key = Browser.PAIR_BASE and Browser.PAIR_BASE[key] or key
 	local c = model.counts and model.counts[key]
 	return c and c[filter] or 0
 end
 
 -- How many of a slot's upgrades now pass a kinds filter (nil = every kind), before the model's trim.
 function Browser.CountPassing(model, key, filters)
+	key = Browser.PAIR_BASE and Browser.PAIR_BASE[key] or key
 	local c = model.counts and model.counts[key]
 	if not c then return 0 end
 	if not filters then return c.all end
@@ -449,6 +474,7 @@ end
 -- Every upgrade of one slot now (the drill-down's "Show all"): that slot scored again, untrimmed (the
 -- weapons together: a two-hander is weighed against the pair).
 function Browser.SlotAll(env, key, yield)
+	key = Browser.PAIR_BASE and Browser.PAIR_BASE[key] or key
 	local only = { [key] = true }
 	if key == "mainhand" or key == "offhand" then only.mainhand, only.offhand = true, true end
 	local cands, band = Browser.Collect(env, env.level, 0, env.level, env.level, yield, only)

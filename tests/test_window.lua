@@ -178,7 +178,7 @@ return {
 		for _, fr in ipairs({ f.iconFrame, f.header.classFrame }) do
 			T.near(fr.border[1].color[1], gold[1]); T.near(fr.border[1].color[3], gold[3])
 		end
-		T.ok(text:match("%d+ / 14 %(%d+%%%)"), "progress text: main + off hand are one weapon set")
+		T.ok(text:match("%d+ / 16 %(%d+%%%)"), "progress text: main + off hand are one weapon set")
 		local items = U.menu(f.header.ahead)
 		T.eq(#items, 6); T.eq(items[1].text, "Now"); T.ok(items[1].isSelected())
 		items[4].select()
@@ -227,15 +227,15 @@ return {
 		local ns = fx.ns
 		local f = fx.open()
 		local want = { [1] = "head", [2] = "neck", [3] = "shoulder", [15] = "back", [5] = "chest", [9] = "wrist",
-			[10] = "hands", [6] = "waist", [7] = "legs", [8] = "feet", [11] = "finger", [12] = "finger",
-			[13] = "trinket", [14] = "trinket", [16] = "mainhand", [17] = "offhand", [18] = "ranged" }
+			[10] = "hands", [6] = "waist", [7] = "legs", [8] = "feet", [11] = "finger", [12] = "finger2",
+			[13] = "trinket", [14] = "trinket2", [16] = "mainhand", [17] = "offhand", [18] = "ranged" }
 		for _, b in ipairs(f.slots) do
 			T.eq(ns.Window.SlotKeyOf(b.slot), want[b.slot], "slot " .. b.slot)
 		end
 		f.slots[5]:Click()
 		T.eq(ns.Options.View().tab, "slot"); T.eq(ns.Window.state.slot, "chest")
 		f.slots[12]:Click()
-		T.eq(ns.Window.state.slot, "finger")
+		T.eq(ns.Window.state.slot, "finger2")
 		fx.done()
 	end,
 	-- The dots explained: a legend under the icons, and the slot's tooltip names the plan item.

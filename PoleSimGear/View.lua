@@ -19,22 +19,97 @@ end
 --  wishlist:     { def|nil, row|nil, missing|nil, why|nil, key }
 -- Main and off hand come from View.Weapons (one weapon set); an off hand that "uses the two-hander"
 -- (entry.twoHander) is listed only under All gear, with no priority.
+local function copy(r, t)
+	local o = { c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot, vs2h = r.vs2h, pairWith = r.pairWith }
+	for k, v in pairs(t) do o[k] = v end
+	return o
+end
+
+-- Paired slots (Ring 1 & Ring 2, Trinket 1 & Trinket 2): split the single scanned candidate list
+-- ("finger" / "trinket") into two independent slot entries backed by the two physical inventory slots.
+-- Respects Unique items already worn in the other slot, avoids recommending the exact same item for
+-- both slots, honors explicit player picks first, and gives the weaker worn slot first dibs otherwise.
+function View.PairedSlots(model, worn, st, baseKey, ahead, rawRows)
+	local p = B.PAIRED and B.PAIRED[baseKey]
+	if not p then return nil, nil end
+	local def1, def2 = p.def1, p.def2
+	local w1, w2 = worn[def1.slot], worn[def2.slot]
+	local s1, s2 = w1 and w1.score or 0, w2 and w2.score or 0
+	local allRows = rawRows or B.SlotRows(model, baseKey, ahead, st.filters)
+	local pick1 = ns.Plan.Get(st.spec, def1.key)
+	local pick2 = ns.Plan.Get(st.spec, def2.key)
+	local level = st.preferQuest and model.level or nil
+
+	local function rowsFor(def, myWorn, otherWorn, excludeId, pick)
+		local myBase = myWorn and myWorn.score or 0
+		local myId = myWorn and myWorn.inst and myWorn.inst.id
+		local otherId = otherWorn and otherWorn.inst and otherWorn.inst.id
+		local out = {}
+		for _, r in ipairs(allRows) do
+			local inst = r.c.inst
+			local k = B.KeyOf(inst)
+			local isPick = pick ~= nil and k == pick
+			local blockedUnique = inst.unique and otherId and otherId == r.c.id and (not myId or myId ~= r.c.id)
+			local blockedDup = excludeId ~= nil and r.c.id == excludeId and not isPick
+			if not blockedUnique and not blockedDup then
+				local gain = r.c.score - myBase
+				if gain > 1e-6 or isPick then
+					out[#out + 1] = copy(r, { slot = def, base = myBase, gain = gain })
+				end
+			end
+		end
+		table.sort(out, B.ByGain)
+		return out
+	end
+
+	-- Picked slot gets first dibs; otherwise the weaker worn slot gets first dibs on the #1 upgrade.
+	local firstIs2 = (pick2 and not pick1) or (not (pick1 and not pick2) and s2 < s1)
+	local rows1, rows2, e1, e2
+	if firstIs2 then
+		rows2 = rowsFor(def2, w2, w1, nil, pick2)
+		e2 = ns.Plan.Resolve(rows2, pick2, level)
+		local ex = e2.plan and e2.plan.c.id or nil
+		rows1 = rowsFor(def1, w1, w2, ex, pick1)
+		e1 = ns.Plan.Resolve(rows1, pick1, level)
+	else
+		rows1 = rowsFor(def1, w1, w2, nil, pick1)
+		e1 = ns.Plan.Resolve(rows1, pick1, level)
+		local ex = e1.plan and e1.plan.c.id or nil
+		rows2 = rowsFor(def2, w2, w1, ex, pick2)
+		e2 = ns.Plan.Resolve(rows2, pick2, level)
+	end
+	local out1 = { def = def1, worn = w1, rows = rows1, entry = e1 }
+	local out2 = { def = def2, worn = w2, rows = rows2, entry = e2 }
+	if e1.missing then out1.why = ns.Plan.Why(model, def1.key, pick1, ahead, st.filters) end
+	if e2.missing then out2.why = ns.Plan.Why(model, def2.key, pick2, ahead, st.filters) end
+	return out1, out2
+end
+
 function View.PlanEntries(model, worn, st)
 	if st.show == "wishlist" then return View.WishEntries(model, st) end
 	local withPlan, rest = {}, {}
 	local wmh, woh = View.Weapons(model, worn, st, st.ahead)
+	local function add(e)
+		if e.entry.plan or e.entry.missing then withPlan[#withPlan + 1] = e else rest[#rest + 1] = e end
+	end
 	for _, def in ipairs(B.SLOTS) do
-		local rows, entry
-		if def.key == "mainhand" or def.key == "offhand" then
-			entry = def.key == "mainhand" and wmh or woh
-			rows = entry.rows
+		if B.PAIRED and B.PAIRED[def.key] then
+			local e1, e2 = View.PairedSlots(model, worn, st, def.key, st.ahead)
+			if e1 then add(e1) end
+			if e2 then add(e2) end
 		else
-			rows = B.SlotRows(model, def.key, st.ahead, st.filters)
-			entry = ns.Plan.Resolve(rows, ns.Plan.Get(st.spec, def.key), st.preferQuest and model.level or nil)
+			local rows, entry
+			if def.key == "mainhand" or def.key == "offhand" then
+				entry = def.key == "mainhand" and wmh or woh
+				rows = entry.rows
+			else
+				rows = B.SlotRows(model, def.key, st.ahead, st.filters)
+				entry = ns.Plan.Resolve(rows, ns.Plan.Get(st.spec, def.key), st.preferQuest and model.level or nil)
+			end
+			local e = { def = def, worn = B.WornFor(def, worn), rows = rows, entry = entry }
+			if entry.missing then e.why = ns.Plan.Why(model, def.key, ns.Plan.Get(st.spec, def.key), st.ahead, st.filters) end
+			add(e)
 		end
-		local e = { def = def, worn = B.WornFor(def, worn), rows = rows, entry = entry }
-		if entry.missing then e.why = ns.Plan.Why(model, def.key, ns.Plan.Get(st.spec, def.key), st.ahead, st.filters) end
-		if entry.plan or entry.missing then withPlan[#withPlan + 1] = e else rest[#rest + 1] = e end
 	end
 	-- the weapon rows rank by their set's gain (they are one decision; a one-hander replacing a staff
 	-- may gain less than the staff alone)
@@ -85,8 +160,24 @@ end
 -- (ClearWorn reads ctx.equipped).
 function View.Progress(model, worn, st)
 	local done, total = 0, 1
+	local function countPaired(e)
+		total = total + 1
+		local pick = ns.Plan.Get(st.spec, e.def.key)
+		local wornPick = false
+		if pick then
+			for _, slot in ipairs(e.def.pair == "finger" and { 11, 12 } or { 13, 14 }) do
+				local w = worn[slot]
+				if w and w.inst and B.KeyOf(w.inst) == pick then wornPick = true break end
+			end
+		end
+		if wornPick or #e.rows == 0 then done = done + 1 end
+	end
 	for _, def in ipairs(B.SLOTS) do
-		if def.key ~= "mainhand" and def.key ~= "offhand" then
+		if B.PAIRED and B.PAIRED[def.key] then
+			local e1, e2 = View.PairedSlots(model, worn, st, def.key, 0)
+			if e1 then countPaired(e1) end
+			if e2 then countPaired(e2) end
+		elseif def.key ~= "mainhand" and def.key ~= "offhand" then
 			total = total + 1
 			local rows = B.SlotRows(model, def.key, 0, st.filters)
 			local pick = ns.Plan.Get(st.spec, def.key)
@@ -110,12 +201,7 @@ function View.Progress(model, worn, st)
 	return done, total
 end
 
-local function copy(r, t)
-	local o = { c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot, vs2h = r.vs2h, pairWith = r.pairWith }
-	for k, v in pairs(t) do o[k] = v end
-	return o
-end
-local function isTwo(inst) return inst ~= nil and inst.inv == 17 end
+local isTwo = function(inst) return inst ~= nil and inst.inv == 17 end
 local function rowsWith(all, pick)
 	local out = {}
 	for _, r in ipairs(all) do
@@ -255,7 +341,8 @@ function View.BadgeSlots(entries, worn)
 	for _, e in ipairs(entries) do
 		if e.entry and (e.entry.plan or e.entry.missing) then
 			local def, slot = e.def, e.def.slot
-			if def.key == "finger" or def.key == "trinket" then
+			-- Legacy single-def entries (without def.pair) still badge the weaker ring/trinket slot.
+			if not def.pair and (def.key == "finger" or def.key == "trinket") then
 				local a, b = worn[def.slot], worn[def.slot + 1]
 				if a and (not b or b.score < a.score) then slot = def.slot + 1 end
 			end

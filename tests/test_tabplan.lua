@@ -252,7 +252,7 @@ return {
 		ns.Options.View().filters.quest = false
 		U.button(f, "All gear"):Click()
 		local rows = rowsOf(fx)
-		T.eq(#rows, #ns.Browser.SLOTS, "every slot")
+		T.eq(#rows, #ns.Browser.PLAN_SLOTS, "every slot")
 		T.ok(rows[1].plan.sub.text:find("nothing better now", 1, true), "no source ticked: no upgrades")
 		T.ok(rows[1].cur.name.text:find("Old Hat", 1, true), "the current item is shown")
 		local first = ns.Window.state.model.now.head[1]
