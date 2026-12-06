@@ -517,8 +517,15 @@ function Win.CreateHeader(f)
 		S.SetBorder(self.border, C.gold)
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
 		local line = Win.SpecViewTip()
-		GameTooltip:AddLine(line and "Spec & weight type" or "Spec & weight type", 1, 1, 1)
-		GameTooltip:AddLine("Click: switch weight type (Open World Questing, Dungeon Healing, Dungeon DPS) or spec.", 0.8, 0.8, 0.8, true)
+		local ctx = ns.Context and ns.Context.View and ns.Context.View()
+		local endgame = ctx and ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(ctx.level)
+			and not (ns.Bands.IsTankSpec and ns.Bands.IsTankSpec(ctx.cls, ctx.spec))
+		GameTooltip:AddLine("Spec & weight type", 1, 1, 1)
+		if endgame then
+			GameTooltip:AddLine("Level 60 uses endgame weights only (Dungeon DPS / Healing). Click to switch spec or view.", 0.8, 0.8, 0.8, true)
+		else
+			GameTooltip:AddLine("Click: switch weight type (Open World Questing, Dungeon Healing, Dungeon DPS) or spec.", 0.8, 0.8, 0.8, true)
+		end
 		if line then GameTooltip:AddLine(line, 0.7, 0.85, 1, true) end
 		GameTooltip:Show()
 	end)

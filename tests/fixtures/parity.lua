@@ -33404,7 +33404,7 @@ R	hunter/marksmanship	12	18726	0	gear	0.3045	sta:15:sta:0.013:0.195,armor:73:arm
 R	hunter/marksmanship	12	19557	0	mh	0.9549	sta:3:sta:0.013:0.039,dps:21.3:dps:0.043:0.916
 R	hunter/marksmanship	12	20129	0	gear	6.3135	agi:6:agi:1:6,sta:6:sta:0.013:0.078,armor:157:armor:0.0015:0.236
 R	hunter/marksmanship	12	20437	0	ranged	43.259	agi:2:agi:1:2,sta:3:sta:0.013:0.039,rdps:11.67:rdps:3.5:40.845,rspeed:0.25:rspeed:1.5:0.375
-R	hunter/marksmanship	12	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	12	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	12	22967	0	gear	0.9145000000000001	sta:25:sta:0.013:0.325,armor:393:armor:0.0015:0.59
 R	hunter/marksmanship	12	250490	0	gear	0.367	sta:7:sta:0.013:0.091,armor:184:armor:0.0015:0.276
 R	hunter/marksmanship	12	252506	0	gear	9.244000000000002	sta:10:sta:0.013:0.13,spi:9:spi:1:9,armor:76:armor:0.0015:0.114
@@ -33667,7 +33667,7 @@ R	hunter/marksmanship	25	18726	0	gear	0.148	sta:15:sta:0.005:0.075,armor:73:armo
 R	hunter/marksmanship	25	19557	0	mh	2.7840000000000003	sta:3:sta:0.005:0.015,dps:21.3:dps:0.13:2.769
 R	hunter/marksmanship	25	20129	0	gear	6.187	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:157:armor:0.001:0.157
 R	hunter/marksmanship	25	20437	0	ranged	45.194	agi:2:agi:1:2,sta:3:sta:0.005:0.015,rdps:11.67:rdps:3.7:43.179
-R	hunter/marksmanship	25	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	25	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	25	22967	0	gear	0.518	sta:25:sta:0.005:0.125,armor:393:armor:0.001:0.393
 R	hunter/marksmanship	25	250490	0	gear	0.219	sta:7:sta:0.005:0.035,armor:184:armor:0.001:0.184
 R	hunter/marksmanship	25	252506	0	gear	11.826000000000002	sta:10:sta:0.005:0.05,spi:9:spi:1.3:11.7,armor:76:armor:0.001:0.076
@@ -33930,7 +33930,7 @@ R	hunter/marksmanship	34	18726	0	gear	0.073	armor:73:armor:0.001:0.073
 R	hunter/marksmanship	34	19557	0	mh	5.325	dps:21.3:dps:0.25:5.325
 R	hunter/marksmanship	34	20129	0	gear	6.157	agi:6:agi:1:6,armor:157:armor:0.001:0.157
 R	hunter/marksmanship	34	20437	0	ranged	39.21099999999999	agi:2:agi:1:2,rdps:11.67:rdps:3.3:38.511,rspeed:-0.1:rspeed:13:-1.3
-R	hunter/marksmanship	34	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	34	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	34	22967	0	gear	0.393	armor:393:armor:0.001:0.393
 R	hunter/marksmanship	34	250490	0	gear	0.184	armor:184:armor:0.001:0.184
 R	hunter/marksmanship	34	252506	0	gear	17.176	spi:9:spi:1.9:17.1,armor:76:armor:0.001:0.076
@@ -34193,7 +34193,7 @@ R	hunter/marksmanship	45	18726	0	gear	0.088	sta:15:sta:0.001:0.015,armor:73:armo
 R	hunter/marksmanship	45	19557	0	mh	6.18	sta:3:sta:0.001:0.003,dps:21.3:dps:0.29:6.177
 R	hunter/marksmanship	45	20129	0	gear	6.163	agi:6:agi:1:6,sta:6:sta:0.001:0.006,armor:157:armor:0.001:0.157
 R	hunter/marksmanship	45	20437	0	ranged	37.743	agi:2:agi:1:2,sta:3:sta:0.001:0.003,rdps:11.67:rdps:3:35.01,rspeed:0.1:rspeed:7.3:0.73
-R	hunter/marksmanship	45	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	45	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	45	22967	0	gear	0.41800000000000004	sta:25:sta:0.001:0.025,armor:393:armor:0.001:0.393
 R	hunter/marksmanship	45	250490	0	gear	0.191	sta:7:sta:0.001:0.007,armor:184:armor:0.001:0.184
 R	hunter/marksmanship	45	252506	0	gear	16.286	sta:10:sta:0.001:0.01,spi:9:spi:1.8:16.2,armor:76:armor:0.001:0.076
@@ -34456,7 +34456,7 @@ R	hunter/marksmanship	55	18726	0	gear	0.118	sta:15:sta:0.003:0.045,armor:73:armo
 R	hunter/marksmanship	55	19557	0	mh	7.464	sta:3:sta:0.003:0.009,dps:21.3:dps:0.35:7.455
 R	hunter/marksmanship	55	20129	0	gear	6.175	agi:6:agi:1:6,sta:6:sta:0.003:0.018,armor:157:armor:0.001:0.157
 R	hunter/marksmanship	55	20437	0	ranged	38.366	agi:2:agi:1:2,sta:3:sta:0.003:0.009,rdps:11.67:rdps:3.1:36.177,rspeed:-0.05:rspeed:-3.6:0.18
-R	hunter/marksmanship	55	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	55	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	55	22967	0	gear	0.468	sta:25:sta:0.003:0.075,armor:393:armor:0.001:0.393
 R	hunter/marksmanship	55	250490	0	gear	0.205	sta:7:sta:0.003:0.021,armor:184:armor:0.001:0.184
 R	hunter/marksmanship	55	252506	0	gear	13.606	sta:10:sta:0.003:0.03,spi:9:spi:1.5:13.5,armor:76:armor:0.001:0.076
@@ -34719,7 +34719,7 @@ R	hunter/marksmanship	60	18726	0	gear	0.16299999999999998	sta:15:sta:0.006:0.09,
 R	hunter/marksmanship	60	19557	0	mh	8.112000000000002	sta:3:sta:0.006:0.018,dps:21.3:dps:0.38:8.094
 R	hunter/marksmanship	60	20129	0	gear	6.193	agi:6:agi:1:6,sta:6:sta:0.006:0.036,armor:157:armor:0.001:0.157
 R	hunter/marksmanship	60	20437	0	ranged	38.412	agi:2:agi:1:2,sta:3:sta:0.006:0.018,rdps:11.67:rdps:3.2:37.344,rspeed:0.1:rspeed:-9.5:-0.95
-R	hunter/marksmanship	60	22321	0	gear	32.0	effect:1:Flame Lash proc (~1.95 PPM):32:32
+R	hunter/marksmanship	60	22321	0	gear	34.1	effect:1:Flame Lash proc (~1.95 PPM):34.1:34.1
 R	hunter/marksmanship	60	22967	0	gear	0.543	sta:25:sta:0.006:0.15,armor:393:armor:0.001:0.393
 R	hunter/marksmanship	60	250490	0	gear	0.226	sta:7:sta:0.006:0.042,armor:184:armor:0.001:0.184
 R	hunter/marksmanship	60	252506	0	gear	13.636000000000001	sta:10:sta:0.006:0.06,spi:9:spi:1.5:13.5,armor:76:armor:0.001:0.076
@@ -34982,7 +34982,7 @@ R	hunter/survival	12	18726	0	gear	0.3195	sta:15:sta:0.014:0.21,armor:73:armor:0.
 R	hunter/survival	12	19557	0	mh	4.941	sta:3:sta:0.014:0.042,dps:21.3:dps:0.23:4.899
 R	hunter/survival	12	20129	0	gear	6.3195	agi:6:agi:1:6,sta:6:sta:0.014:0.084,armor:157:armor:0.0015:0.236
 R	hunter/survival	12	20437	0	ranged	41.153	agi:2:agi:1:2,sta:3:sta:0.014:0.042,rdps:11.67:rdps:3.3:38.511,rspeed:0.25:rspeed:2.4:0.6
-R	hunter/survival	12	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	12	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	12	22967	0	gear	0.9395	sta:25:sta:0.014:0.35,armor:393:armor:0.0015:0.59
 R	hunter/survival	12	250490	0	gear	0.374	sta:7:sta:0.014:0.098,armor:184:armor:0.0015:0.276
 R	hunter/survival	12	252506	0	gear	10.154000000000002	sta:10:sta:0.014:0.14,spi:9:spi:1.1:9.9,armor:76:armor:0.0015:0.114
@@ -35245,7 +35245,7 @@ R	hunter/survival	25	18726	0	gear	0.148	sta:15:sta:0.005:0.075,armor:73:armor:0.
 R	hunter/survival	25	19557	0	mh	1.7403	sta:3:sta:0.005:0.015,dps:21.3:dps:0.081:1.725
 R	hunter/survival	25	20129	0	gear	6.187	agi:6:agi:1:6,sta:6:sta:0.005:0.03,armor:157:armor:0.001:0.157
 R	hunter/survival	25	20437	0	ranged	45.194	agi:2:agi:1:2,sta:3:sta:0.005:0.015,rdps:11.67:rdps:3.7:43.179
-R	hunter/survival	25	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	25	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	25	22967	0	gear	0.518	sta:25:sta:0.005:0.125,armor:393:armor:0.001:0.393
 R	hunter/survival	25	250490	0	gear	0.219	sta:7:sta:0.005:0.035,armor:184:armor:0.001:0.184
 R	hunter/survival	25	252506	0	gear	10.926	sta:10:sta:0.005:0.05,spi:9:spi:1.2:10.8,armor:76:armor:0.001:0.076
@@ -35508,7 +35508,7 @@ R	hunter/survival	34	18726	0	gear	0.133	sta:15:sta:0.004:0.06,armor:73:armor:0.0
 R	hunter/survival	34	19557	0	mh	2.568	sta:3:sta:0.004:0.012,dps:21.3:dps:0.12:2.556
 R	hunter/survival	34	20129	0	gear	6.181	agi:6:agi:1:6,sta:6:sta:0.004:0.024,armor:157:armor:0.001:0.157
 R	hunter/survival	34	20437	0	ranged	44.024	agi:2:agi:1:2,sta:3:sta:0.004:0.012,rdps:11.67:rdps:3.6:42.012
-R	hunter/survival	34	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	34	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	34	22967	0	gear	0.493	sta:25:sta:0.004:0.1,armor:393:armor:0.001:0.393
 R	hunter/survival	34	250490	0	gear	0.212	sta:7:sta:0.004:0.028,armor:184:armor:0.001:0.184
 R	hunter/survival	34	252506	0	gear	8.126	sta:10:sta:0.004:0.04,spi:9:spi:0.89:8.01,armor:76:armor:0.001:0.076
@@ -35771,7 +35771,7 @@ R	hunter/survival	45	18726	0	gear	0.193	sta:15:sta:0.008:0.12,armor:73:armor:0.0
 R	hunter/survival	45	19557	0	mh	1.8345000000000002	sta:3:sta:0.008:0.024,dps:21.3:dps:0.085:1.811
 R	hunter/survival	45	20129	0	gear	6.205	agi:6:agi:1:6,sta:6:sta:0.008:0.048,armor:157:armor:0.001:0.157
 R	hunter/survival	45	20437	0	ranged	40.714999999999996	agi:2:agi:1:2,sta:3:sta:0.008:0.024,rdps:11.67:rdps:3.3:38.511,rspeed:0.1:rspeed:1.8:0.18
-R	hunter/survival	45	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	45	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	45	22967	0	gear	0.593	sta:25:sta:0.008:0.2,armor:393:armor:0.001:0.393
 R	hunter/survival	45	250490	0	gear	0.24	sta:7:sta:0.008:0.056,armor:184:armor:0.001:0.184
 R	hunter/survival	45	252506	0	gear	5.9159999999999995	sta:10:sta:0.008:0.08,spi:9:spi:0.64:5.76,armor:76:armor:0.001:0.076
@@ -36034,7 +36034,7 @@ R	hunter/survival	55	18726	0	gear	0.2005	sta:15:sta:0.0085:0.128,armor:73:armor:
 R	hunter/survival	55	19557	0	mh	4.285500000000001	sta:3:sta:0.0085:0.026,dps:21.3:dps:0.2:4.26
 R	hunter/survival	55	20129	0	gear	6.208	agi:6:agi:1:6,sta:6:sta:0.0085:0.051,armor:157:armor:0.001:0.157
 R	hunter/survival	55	20437	0	ranged	39.5595	agi:2:agi:1:2,sta:3:sta:0.0085:0.026,rdps:11.67:rdps:3.2:37.344,rspeed:-0.05:rspeed:-3.8:0.19
-R	hunter/survival	55	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	55	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	55	22967	0	gear	0.6055	sta:25:sta:0.0085:0.213,armor:393:armor:0.001:0.393
 R	hunter/survival	55	250490	0	gear	0.2435	sta:7:sta:0.0085:0.06,armor:184:armor:0.001:0.184
 R	hunter/survival	55	252506	0	gear	6.101	sta:10:sta:0.0085:0.085,spi:9:spi:0.66:5.94,armor:76:armor:0.001:0.076
@@ -36297,7 +36297,7 @@ R	hunter/survival	60	18726	0	gear	0.253	sta:15:sta:0.012:0.18,armor:73:armor:0.0
 R	hunter/survival	60	19557	0	mh	6.0	sta:3:sta:0.012:0.036,dps:21.3:dps:0.28:5.964
 R	hunter/survival	60	20129	0	gear	6.229	agi:6:agi:1:6,sta:6:sta:0.012:0.072,armor:157:armor:0.001:0.157
 R	hunter/survival	60	20437	0	ranged	38.900000000000006	agi:2:agi:1:2,sta:3:sta:0.012:0.036,rdps:11.67:rdps:3.2:37.344,rspeed:0.1:rspeed:-4.8:-0.48
-R	hunter/survival	60	22321	0	gear	23.6	effect:1:Flame Lash proc (~1.95 PPM):23.6:23.6
+R	hunter/survival	60	22321	0	gear	31.6	effect:1:Flame Lash proc (~1.95 PPM):31.6:31.6
 R	hunter/survival	60	22967	0	gear	0.6930000000000001	sta:25:sta:0.012:0.3,armor:393:armor:0.001:0.393
 R	hunter/survival	60	250490	0	gear	0.268	sta:7:sta:0.012:0.084,armor:184:armor:0.001:0.184
 R	hunter/survival	60	252506	0	gear	6.585999999999999	sta:10:sta:0.012:0.12,spi:9:spi:0.71:6.39,armor:76:armor:0.001:0.076
@@ -42317,7 +42317,7 @@ B	hunter/marksmanship	12	18726	gear	0	0.3045
 B	hunter/marksmanship	12	19557	mh	0	0.9549
 B	hunter/marksmanship	12	20129	gear	0	6.3135
 B	hunter/marksmanship	12	20437	ranged	0	43.259
-B	hunter/marksmanship	12	22321	gear	0	32.0
+B	hunter/marksmanship	12	22321	gear	0	34.1
 B	hunter/marksmanship	12	22967	gear	0	0.9145000000000001
 B	hunter/marksmanship	12	250490	gear	0	0.367
 B	hunter/marksmanship	12	252506	gear	0	9.244000000000002
@@ -42361,7 +42361,7 @@ B	hunter/marksmanship	25	18726	gear	0	0.148
 B	hunter/marksmanship	25	19557	mh	0	2.7840000000000003
 B	hunter/marksmanship	25	20129	gear	0	6.187
 B	hunter/marksmanship	25	20437	ranged	0	45.194
-B	hunter/marksmanship	25	22321	gear	0	32.0
+B	hunter/marksmanship	25	22321	gear	0	34.1
 B	hunter/marksmanship	25	22967	gear	0	0.518
 B	hunter/marksmanship	25	250490	gear	0	0.219
 B	hunter/marksmanship	25	252506	gear	0	11.826000000000002
@@ -42405,7 +42405,7 @@ B	hunter/marksmanship	34	18726	gear	0	0.073
 B	hunter/marksmanship	34	19557	mh	0	5.325
 B	hunter/marksmanship	34	20129	gear	0	6.157
 B	hunter/marksmanship	34	20437	ranged	0	39.21099999999999
-B	hunter/marksmanship	34	22321	gear	0	32.0
+B	hunter/marksmanship	34	22321	gear	0	34.1
 B	hunter/marksmanship	34	22967	gear	0	0.393
 B	hunter/marksmanship	34	250490	gear	0	0.184
 B	hunter/marksmanship	34	252506	gear	0	17.176
@@ -42449,7 +42449,7 @@ B	hunter/marksmanship	45	18726	gear	0	0.088
 B	hunter/marksmanship	45	19557	mh	0	6.18
 B	hunter/marksmanship	45	20129	gear	0	6.163
 B	hunter/marksmanship	45	20437	ranged	0	37.743
-B	hunter/marksmanship	45	22321	gear	0	32.0
+B	hunter/marksmanship	45	22321	gear	0	34.1
 B	hunter/marksmanship	45	22967	gear	0	0.41800000000000004
 B	hunter/marksmanship	45	250490	gear	0	0.191
 B	hunter/marksmanship	45	252506	gear	0	16.286
@@ -42493,7 +42493,7 @@ B	hunter/marksmanship	55	18726	gear	0	0.118
 B	hunter/marksmanship	55	19557	mh	0	7.464
 B	hunter/marksmanship	55	20129	gear	0	6.175
 B	hunter/marksmanship	55	20437	ranged	0	38.366
-B	hunter/marksmanship	55	22321	gear	0	32.0
+B	hunter/marksmanship	55	22321	gear	0	34.1
 B	hunter/marksmanship	55	22967	gear	0	0.468
 B	hunter/marksmanship	55	250490	gear	0	0.205
 B	hunter/marksmanship	55	252506	gear	0	13.606
@@ -42537,7 +42537,7 @@ B	hunter/marksmanship	60	18726	gear	0	0.16299999999999998
 B	hunter/marksmanship	60	19557	mh	0	8.112000000000002
 B	hunter/marksmanship	60	20129	gear	0	6.193
 B	hunter/marksmanship	60	20437	ranged	0	38.412
-B	hunter/marksmanship	60	22321	gear	0	32.0
+B	hunter/marksmanship	60	22321	gear	0	34.1
 B	hunter/marksmanship	60	22967	gear	0	0.543
 B	hunter/marksmanship	60	250490	gear	0	0.226
 B	hunter/marksmanship	60	252506	gear	0	13.636000000000001
@@ -42581,7 +42581,7 @@ B	hunter/survival	12	18726	gear	0	0.3195
 B	hunter/survival	12	19557	mh	0	4.941
 B	hunter/survival	12	20129	gear	0	6.3195
 B	hunter/survival	12	20437	ranged	0	41.153
-B	hunter/survival	12	22321	gear	0	23.6
+B	hunter/survival	12	22321	gear	0	31.6
 B	hunter/survival	12	22967	gear	0	0.9395
 B	hunter/survival	12	250490	gear	0	0.374
 B	hunter/survival	12	252506	gear	0	10.154000000000002
@@ -42625,7 +42625,7 @@ B	hunter/survival	25	18726	gear	0	0.148
 B	hunter/survival	25	19557	mh	0	1.7403
 B	hunter/survival	25	20129	gear	0	6.187
 B	hunter/survival	25	20437	ranged	0	45.194
-B	hunter/survival	25	22321	gear	0	23.6
+B	hunter/survival	25	22321	gear	0	31.6
 B	hunter/survival	25	22967	gear	0	0.518
 B	hunter/survival	25	250490	gear	0	0.219
 B	hunter/survival	25	252506	gear	0	10.926
@@ -42669,7 +42669,7 @@ B	hunter/survival	34	18726	gear	0	0.133
 B	hunter/survival	34	19557	mh	0	2.568
 B	hunter/survival	34	20129	gear	0	6.181
 B	hunter/survival	34	20437	ranged	0	44.024
-B	hunter/survival	34	22321	gear	0	23.6
+B	hunter/survival	34	22321	gear	0	31.6
 B	hunter/survival	34	22967	gear	0	0.493
 B	hunter/survival	34	250490	gear	0	0.212
 B	hunter/survival	34	252506	gear	0	8.126
@@ -42713,7 +42713,7 @@ B	hunter/survival	45	18726	gear	0	0.193
 B	hunter/survival	45	19557	mh	0	1.8345000000000002
 B	hunter/survival	45	20129	gear	0	6.205
 B	hunter/survival	45	20437	ranged	0	40.714999999999996
-B	hunter/survival	45	22321	gear	0	23.6
+B	hunter/survival	45	22321	gear	0	31.6
 B	hunter/survival	45	22967	gear	0	0.593
 B	hunter/survival	45	250490	gear	0	0.24
 B	hunter/survival	45	252506	gear	0	5.9159999999999995
@@ -42757,7 +42757,7 @@ B	hunter/survival	55	18726	gear	0	0.2005
 B	hunter/survival	55	19557	mh	0	4.285500000000001
 B	hunter/survival	55	20129	gear	0	6.208
 B	hunter/survival	55	20437	ranged	0	39.5595
-B	hunter/survival	55	22321	gear	0	23.6
+B	hunter/survival	55	22321	gear	0	31.6
 B	hunter/survival	55	22967	gear	0	0.6055
 B	hunter/survival	55	250490	gear	0	0.2435
 B	hunter/survival	55	252506	gear	0	6.101
@@ -42801,7 +42801,7 @@ B	hunter/survival	60	18726	gear	0	0.253
 B	hunter/survival	60	19557	mh	0	6.0
 B	hunter/survival	60	20129	gear	0	6.229
 B	hunter/survival	60	20437	ranged	0	38.900000000000006
-B	hunter/survival	60	22321	gear	0	23.6
+B	hunter/survival	60	22321	gear	0	31.6
 B	hunter/survival	60	22967	gear	0	0.6930000000000001
 B	hunter/survival	60	250490	gear	0	0.268
 B	hunter/survival	60	252506	gear	0	6.585999999999999

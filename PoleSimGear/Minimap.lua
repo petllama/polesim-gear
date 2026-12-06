@@ -105,6 +105,11 @@ local function create()
 	b:SetScript("OnEnter", function(self)
 		GameTooltip:SetOwner(self, "ANCHOR_LEFT")
 		GameTooltip:SetText("PoleSim Gear")
+		local ctx = ns.Context and ns.Context.Get and ns.Context.Get()
+		if ctx and ctx.spec then
+			local modeLbl = (ns.Bands and ns.Bands.ModeLabel and ns.Bands.ModeLabel(ctx.mode)) or "Open World Questing"
+			GameTooltip:AddLine(string.format("Level %d %s - %s", ctx.level or 0, ns.Spec.Title(ctx.cls, ctx.spec), modeLbl), 0.90, 0.78, 0.35)
+		end
 		GameTooltip:AddLine("Left-click: open or close the window", 1, 1, 1)
 		GameTooltip:AddLine("Drag: move", 1, 1, 1)
 		GameTooltip:Show()
