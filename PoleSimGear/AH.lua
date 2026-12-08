@@ -84,6 +84,17 @@ local function slotDef(inv)
 		end
 	end
 end
+-- When Equip.Compare / CompareHand picked a specific weapon hand (16 = main hand, 17 = off hand),
+-- use that hand's Browser.SLOTS entry so dual-wield one-handers (inv 13) scored in the off hand
+-- are labeled and filtered as Off hand, not Main hand.
+local function slotDefFor(inv, slot)
+	if slot == 16 or slot == 17 then
+		for _, def in ipairs(ns.Browser.SLOTS) do
+			if def.slot == slot then return def end
+		end
+	end
+	return slotDef(inv)
+end
 
 local function itemKeyName(itemKey)
 	local api = _G.C_AuctionHouse
@@ -162,16 +173,45 @@ local function candidate(f, ctx, top, bandAt)
 				if not inst or s > bestScore + 1e-9 then inst, bestScore = i, s end
 				if not worst or s < worstScore - 1e-9 then worst, worstScore = i, s end
 			end
-			anySuffix = { best = inst.suffix, worstName = worst.suffix, worstScore = worstScore }
+			anySuffix = { best = inst.suffix, worstName = worst.suffix, worstScore = worstScore, worstInst = worst }
 		end
 	else
 		inst = ns.Score.Instance(rec)
 	end
-	local cmp = ns.Equip.Compare(inst, band.w, ctx.cls, band.worn, band.canDw, ctx.rules, band)
-	if not cmp or cmp.equipped then return nil, "worn" end
+	local worn16 = band.worn[16]
+	local under2h = worn16 and worn16.inst and worn16.inst.inv == 17
+	local cmp, altCmp, ohScore
+	if band.canDw and rec.inv == 13 and not under2h then
+		-- Dual wield one-hander: score both Main hand and Off hand independently so the primary row
+		-- takes whichever hand gains more (labeled Main hand or Off hand), and the alternate hand is
+		-- kept for slot-filtered views (e.g. filtering by Off hand shows every 1H off-hand upgrade).
+		local mhCmp = ns.Equip.CompareHand(inst, band.w, ctx.cls, band.worn, 16, ctx.rules, band)
+		local ohCmp = ns.Equip.CompareHand(inst, band.w, ctx.cls, band.worn, 17, ctx.rules, band)
+		local mhOk = mhCmp ~= nil and not mhCmp.equipped and not mhCmp.blocked
+		local ohOk = ohCmp ~= nil and not ohCmp.equipped and not ohCmp.blocked
+		if not mhOk and not ohOk then return nil, "worn" end
+		if mhOk and ohOk then
+			if ohCmp.gain > mhCmp.gain then
+				cmp, altCmp = ohCmp, mhCmp
+			else
+				cmp, altCmp = mhCmp, ohCmp
+			end
+		elseif mhOk then
+			cmp = mhCmp
+		else
+			cmp = ohCmp
+		end
+	else
+		cmp = ns.Equip.Compare(inst, band.w, ctx.cls, band.worn, band.canDw, ctx.rules, band)
+		if not cmp or cmp.equipped then return nil, "worn" end
+		if band.canDw and rec.inv == 13 and under2h and not ns.Equip.RuleWhy(ctx.rules, "oh", inst) then
+			ohScore = ns.Score.Score(inst, band.w, ctx.cls, "oh")
+		end
+	end
+	def = slotDefFor(rec.inv, cmp.slot)
 	return { key = ns.Browser.KeyOf(inst), c = { id = id, inst = inst, score = cmp.score, sources = {}, kinds = {} },
-		cmp = cmp, def = def, at = L > ctx.level and L or nil, price = f.minPrice or 0, quantity = f.totalQuantity,
-		result = f.result, itemKey = f.itemKey, anySuffix = anySuffix, band = band }
+		cmp = cmp, altCmp = altCmp, ohScore = ohScore, def = def, at = L > ctx.level and L or nil, price = f.minPrice or 0,
+		quantity = f.totalQuantity, result = f.result, itemKey = f.itemKey, anySuffix = anySuffix, band = band }
 end
 
 local function perGold(gain, price) return gain / (math.max(price or 0, 1) / 10000) end
@@ -328,46 +368,107 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		end
 	end
 	-- the best one-hander and off hand by their own score (the partners under a worn two-hander)
+	-- For dual-wield specs under a two-hander, inv 13 one-handers can also serve as the off-hand partner
+	-- (scored with ohScore); keep top 2 OH options so a one-hander never pairs with itself.
 	local best = {}
+	local function ohScoreOf(c) return c.ohScore or c.c.score end
 	for _, c in ipairs(cands) do
-		local hand = (c.c.inst.inv == 13 or c.c.inst.inv == 21) and "mh" or (OFF_INV[c.c.inst.inv] and "oh") or nil
-		if hand and (not best[hand] or c.c.score > best[hand].c.score) then best[hand] = c end
+		local inv = c.c.inst.inv
+		if (inv == 13 or inv == 21) and not c.cmp.blocked then
+			if not best.mh or c.c.score > best.mh.c.score then best.mh = c end
+		end
+		if OFF_INV[inv] or c.ohScore then
+			local sc = ohScoreOf(c)
+			if not best.oh or sc > ohScoreOf(best.oh) then
+				if best.oh and not (c.c.inst.unique and best.oh.c.id == c.c.id) then best.oh2 = best.oh end
+				best.oh = c
+			elseif c ~= best.oh and not (best.oh.c.inst.unique and c.c.id == best.oh.c.id)
+				and (not best.oh2 or sc > ohScoreOf(best.oh2)) then
+				best.oh2 = c
+			end
+		end
+	end
+	local function makeRow(c, cObj, gain, base, note, def, partner, isEmpty)
+		local anySfx
+		if c.anySuffix then
+			local wScore = c.anySuffix.worstScore
+			if c.anySuffix.worstInst and def and (def.slot == 16 or def.slot == 17) then
+				wScore = ns.Score.Score(c.anySuffix.worstInst, c.band.w, ctx.cls, def.slot == 17 and "oh" or "mh")
+			end
+			anySfx = { best = c.anySuffix.best, worstName = c.anySuffix.worstName,
+				worst = gain - (cObj.score - wScore) }
+		end
+		local r = { key = c.key, c = cObj, gain = gain, base = base, empty = isEmpty or nil, slot = def, note = note, at = c.at,
+			price = c.price, quantity = c.quantity, result = c.result, itemKey = c.itemKey, anySuffix = anySfx,
+			suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix }
+		r.setPrice = partner and (c.price + partner.price) or nil
+		r.value = perGold(gain, r.setPrice or c.price)
+		r.partnerCand = partner
+		r.hkey = AH.HistKey(c.itemKey)
+		if opts.hist and opts.day then
+			r.history = AH.Deal(opts.hist, r.hkey, c.price, opts.day)
+			r.deal = r.history and r.history.deal and r.history or nil
+		end
+		return r
 	end
 	local rowOf = {}
 	for _, c in ipairs(cands) do
 		local worn16 = c.band.worn[16]
 		local under2h = worn16 and worn16.inst and worn16.inst.inv == 17
 		local inv = c.c.inst.inv
-		local gain, base, note, partner = c.cmp.gain, c.cmp.base, c.cmp.note, nil
+		local gain, base, note, def, partner = c.cmp.gain, c.cmp.base, c.cmp.note, c.def, nil
 		-- under a two-hander an off hand only counts as the best one-hander's partner: every other one
 		-- would ride on that one-hander's score (and flood the list with frills)
 		local skip = under2h and OFF_INV[inv] and c ~= best.oh
 		if skip then
 			gain = 0
 		elseif under2h and (inv == 13 or inv == 21 or OFF_INV[inv]) then
-			partner = (inv == 13 or inv == 21) and best.oh or best.mh
-			base = worn16.score
-			gain = c.c.score + (partner and partner.c.score or 0) - base
-			note = partner and ("with " .. (partner.c.inst.name or "?") .. " (AH) over your two-hander")
-				or (OFF_INV[inv] and "needs a one-hander" or "leaves the off hand empty")
+			if OFF_INV[inv] then
+				partner = best.mh
+				base = worn16.score
+				gain = c.c.score + (partner and partner.c.score or 0) - base
+				note = partner and ("with " .. (partner.c.inst.name or "?") .. " (AH) over your two-hander")
+					or "needs a one-hander"
+			elseif not c.cmp.blocked then
+				partner = (best.oh ~= c and not (c.c.inst.unique and best.oh and best.oh.c.id == c.c.id)) and best.oh or best.oh2
+				base = worn16.score
+				gain = c.c.score + (partner and ohScoreOf(partner) or 0) - base
+				note = partner and ("with " .. (partner.c.inst.name or "?") .. " (AH) over your two-hander")
+					or "leaves the off hand empty"
+			else
+				gain = 0
+			end
 		end
 		if gain > 1e-6 then
 			local isEmpty = (not under2h or (inv ~= 13 and inv ~= 21 and not OFF_INV[inv]))
 				and (c.cmp.slot ~= nil and ctx.worn[c.cmp.slot] == nil)
-			local r = { key = c.key, c = c.c, gain = gain, base = base, empty = isEmpty or nil, slot = c.def, note = note, at = c.at,
-				price = c.price, quantity = c.quantity, result = c.result, itemKey = c.itemKey, anySuffix = c.anySuffix,
-				suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix }
-			if c.anySuffix then c.anySuffix.worst = gain - (c.c.score - c.anySuffix.worstScore) end
-			r.setPrice = partner and (c.price + partner.price) or nil
-			r.value = perGold(gain, r.setPrice or c.price)
-			r.partnerCand = partner
-			r.hkey = AH.HistKey(c.itemKey)
-			if opts.hist and opts.day then
-				r.history = AH.Deal(opts.hist, r.hkey, c.price, opts.day)
-				r.deal = r.history and r.history.deal and r.history or nil
+			local r = makeRow(c, c.c, gain, base, note, def, partner, isEmpty)
+			if not under2h and c.altCmp and c.altCmp.gain > 1e-6 then
+				local altC = { id = c.c.id, inst = c.c.inst, score = c.altCmp.score, sources = {}, kinds = {} }
+				local altEmpty = c.altCmp.slot ~= nil and ctx.worn[c.altCmp.slot] == nil
+				local alt = makeRow(c, altC, c.altCmp.gain, c.altCmp.base, c.altCmp.note, slotDefFor(inv, c.altCmp.slot), nil, altEmpty)
+				r.alt = alt
+				alt.alt = r
 			end
 			rowOf[c] = r
 			out[#out + 1] = r
+		end
+	end
+	-- Dual wield under a two-hander: if the best off-hand partner is an inv 13 one-hander that was
+	-- not listed as a main hand (e.g. blocked in MH or weaker as MH), list it in the off hand paired
+	-- with best.mh so the weapon set has both halves.
+	if best.oh and best.oh.ohScore and not rowOf[best.oh] and best.mh and best.mh ~= best.oh then
+		local worn16 = best.oh.band.worn[16]
+		if worn16 and worn16.inst and worn16.inst.inv == 17 then
+			local base = worn16.score
+			local gain = best.oh.ohScore + best.mh.c.score - base
+			if gain > 1e-6 then
+				local ohC = { id = best.oh.c.id, inst = best.oh.c.inst, score = best.oh.ohScore, sources = {}, kinds = {} }
+				local note = "with " .. (best.mh.c.inst.name or "?") .. " (AH) over your two-hander"
+				local r = makeRow(best.oh, ohC, gain, base, note, slotDefFor(best.oh.c.inst.inv, 17), best.mh, false)
+				rowOf[best.oh] = r
+				out[#out + 1] = r
+			end
 		end
 	end
 	for _, r in ipairs(out) do
@@ -490,11 +591,28 @@ function AH.PriceOf(inst)
 	return nil
 end
 
+-- Rows matching a Browser.SLOTS key (nil = all primary rows). Dual-wield one-handers that
+-- upgrade both hands carry their alternate hand on `r.alt`, so filtering by Main hand or Off hand
+-- returns every weapon that upgrades that hand with that hand's score, gain and Gain/g.
+function AH.ForSlot(slotKey, list)
+	list = list or rows
+	if not slotKey then return list end
+	local out = {}
+	for _, r in ipairs(list) do
+		if r.slot and r.slot.key == slotKey then
+			out[#out + 1] = r
+		elseif r.alt and r.alt.slot and r.alt.slot.key == slotKey then
+			out[#out + 1] = r.alt
+		end
+	end
+	return out
+end
+
 -- The scan's biggest upgrade for a slot (Browser.SLOTS key) | nil
 function AH.BestFor(slotKey)
 	local best
-	for _, r in ipairs(rows) do
-		if r.slot and r.slot.key == slotKey and (not best or r.gain > best.gain) then best = r end
+	for _, r in ipairs(AH.ForSlot(slotKey)) do
+		if not best or r.gain > best.gain then best = r end
 	end
 	return best
 end

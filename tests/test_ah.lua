@@ -422,4 +422,123 @@ return {
 		for _ = 1, 20 do W.flush() end
 		T.eq(#ns.AH.Rows(), 0, "nothing scored after cancel")
 	end,
+	-- Dual-wield specs (Rogue, Fury Warrior): one-handers (inv 13) get the hand they were scored for
+	-- (Off hand when off-hand gain wins, Main hand when main-hand gain wins), never hardcoded to Main
+	-- hand; one-handers that upgrade both hands carry `r.alt` so AH.ForSlot("offhand") / ("mainhand")
+	-- lists every upgrade for that hand with that hand's score, gain, Gain/g and anySuffix.worst.
+	-- Assassination/Subtlety non-daggers (blocked in MH) list cleanly in Off hand; non-DW specs never
+	-- put inv 13 in Off hand; Fury wearing a 2H pairs two inv 13 one-handers together.
+	dual_wield_offhand_slot_and_filter = function()
+		local function dwAddon(cls, spec, L, wornIds)
+			local ns = T.addon(FILES)
+			require("wow").level = L
+			local p = ns.DATA.proficiency[cls]
+			local rules = ns.DATA.specs[cls][spec].rules
+			local function at(level)
+				local band, lo = ns.Bands.For(cls, spec, level)
+				local canDw = p ~= nil and p.dw ~= nil and level >= p.dw and band ~= nil and band.style == "dw"
+				local worn = {}
+				for slot, id in pairs(wornIds or {}) do
+					local inst = ns.Score.Instance(ns.Items.Get(id))
+					worn[slot] = { inst = inst, score = ns.Score.Score(inst, band.w, cls, ns.Equip.ROLE_OF_SLOT[slot] or "gear") }
+				end
+				return { cls = cls, spec = spec, level = level, band = band, lo = lo, w = band.w, worn = worn,
+					canDw = canDw, rules = rules }
+			end
+			ns.Context = { Get = function() return at(L) end, At = at, ClassKey = function() return cls end }
+			return ns
+		end
+		local function mkFound(list)
+			local found = {}
+			for _, e in ipairs(list) do
+				local r = result(e[1], e[2], e[3])
+				found[e[1] .. ":" .. (e[3] or 0) .. ":0"] = { itemKey = r.itemKey, minPrice = e[2], result = r }
+			end
+			return found
+		end
+		_G.C_AuctionHouse = stubAH({})
+		-- 1) Combat Rogue L20 wearing Cruel Barb (5191, strong slow sword) in MH and Worn Dagger (2092) in OH:
+		-- Blackwater Cutlass (1951, 1H sword) and Goblin Screwdriver (1936, fast 1.4s 1H dagger) only upgrade OH
+		-- and MUST be labeled Off hand (slot 17), not Main hand!
+		local ns = dwAddon("rogue", "combat", 20, { [16] = 5191, [17] = 2092 })
+		local ctx = ns.Context.Get()
+		T.eq(ctx.canDw, true)
+		local rows = ns.AH.Build(mkFound({ { 1951, 9999 }, { 1936, 40000 }, { 1440, 1500 } }), ctx, 0)
+		local by = {}
+		for _, r in ipairs(rows) do by[r.c.id] = r end
+		T.ok(by[1951] and by[1936], "both 1H weapons upgrade the weak off hand")
+		T.eq(by[1951].slot.key, "offhand", "Blackwater Cutlass labeled Off hand")
+		T.eq(by[1936].slot.key, "offhand", "Goblin Screwdriver labeled Off hand")
+		T.eq(by[1440], nil, "Gnoll Skull Basher (inv 21 MH-only) is worse than Cruel Barb and cannot go in OH")
+		local wantOh = ns.Score.Score(ns.Score.Instance(ns.Items.Get(1936)), ctx.w, "rogue", "oh") - ctx.worn[17].score
+		T.near(by[1936].gain, wantOh, 1e-9, "scored with off-hand weights against worn OH")
+		T.eq(by[1936].alt, nil, "not a MH upgrade")
+		-- 2) Combat Rogue L23 wearing Worn Dagger (2092) in BOTH hands: Blackwater Cutlass (1951),
+		-- Goblin Screwdriver (1936), Cross Dagger (2819, any-suffix 1.3s dagger) upgrade BOTH hands,
+		-- while Gnoll Skull Basher (1440, inv 21) upgrades MH only.
+		local ns2 = dwAddon("rogue", "combat", 23, { [16] = 2092, [17] = 2092 })
+		local ctx2 = ns2.Context.Get()
+		local rows2 = ns2.AH.Build(mkFound({ { 1951, 9999 }, { 1936, 40000 }, { 2819, 12000 }, { 1440, 1500 } }), ctx2, 0)
+		local by2 = {}
+		for _, r in ipairs(rows2) do by2[r.c.id] = r end
+		T.eq(by2[1951].slot.key, "mainhand", "Cutlass gains more in MH when both hands are Worn Dagger")
+		T.ok(by2[1951].alt and by2[1951].alt.slot.key == "offhand", "Cutlass carries OH alt row")
+		T.eq(by2[1951].alt.alt, by2[1951], "alt links back to primary")
+		T.eq(by2[1440].slot.key, "mainhand"); T.eq(by2[1440].alt, nil, "inv 21 MH-only has no OH alt")
+		-- AH.ForSlot("offhand") returns all 3 inv-13 weapons with OH scores/gains, NOT inv-21 Basher
+		local ohList = ns2.AH.ForSlot("offhand", rows2)
+		local ohBy = {}
+		for _, r in ipairs(ohList) do ohBy[r.c.id] = r end
+		T.eq(#ohList, 3, "all three 1H weapons appear in Off hand filter")
+		T.eq(ohBy[1440], nil, "MH-only excluded from Off hand")
+		T.near(ohBy[1951].c.score, ns2.Score.Score(ohBy[1951].c.inst, ctx2.w, "rogue", "oh"), 1e-9, "OH score used")
+		T.near(ohBy[1951].gain, ohBy[1951].c.score - ctx2.worn[17].score, 1e-9, "OH gain used")
+		-- any-suffix Cross Dagger: worst gain on OH row uses OH score of weakest suffix (not MH score)
+		local cdOh = ohBy[2819]
+		T.ok(cdOh and cdOh.anySuffix and cdOh.anySuffix.worst < cdOh.gain, "anySuffix worst valid on OH row")
+		T.ok(cdOh.anySuffix.worst > -50, "OH worst not corrupted by MH score offset: " .. tostring(cdOh.anySuffix.worst))
+		-- AH.ForSlot("mainhand") returns all 4 weapons with MH scores/gains
+		local mhList = ns2.AH.ForSlot("mainhand", rows2)
+		T.eq(#mhList, 4, "all four weapons appear in Main hand filter")
+		-- 3) Assassination Rogue L20 (MH requires dagger): 1H sword (1951) is blocked in MH but allowed in OH!
+		local ns3 = dwAddon("rogue", "assassination", 20, { [16] = 2092, [17] = 2092 })
+		local rows3 = ns3.AH.Build(mkFound({ { 1951, 9999 }, { 1936, 40000 }, { 1440, 1500 } }), ns3.Context.Get(), 0)
+		local by3 = {}
+		for _, r in ipairs(rows3) do by3[r.c.id] = r end
+		T.ok(by3[1951], "Assassination Rogue: 1H sword allowed in Off hand")
+		T.eq(by3[1951].slot.key, "offhand"); T.eq(by3[1951].alt, nil, "blocked in MH -> no MH alt")
+		T.eq(by3[1440], nil, "MH-only mace blocked in MH and cannot go in OH -> omitted")
+		T.ok(by3[1936] and by3[1936].alt, "1H dagger allowed in both hands for Assassination")
+		-- 4) Rogue below Dual Wield level (L8, canDw = false): inv 13 never appears as Off hand
+		local ns4 = dwAddon("rogue", "combat", 8, {})
+		T.eq(ns4.Context.Get().canDw, false)
+		local rows4 = ns4.AH.Build(mkFound({ { 727, 500 } }), ns4.Context.Get(), 0) -- Notched Shortsword (inv 13, rl 5)
+		T.eq(#rows4, 1); T.eq(rows4[1].slot.key, "mainhand"); T.eq(rows4[1].alt, nil)
+		-- 5) Unique-equipped 1H worn in MH cannot be suggested for OH
+		local ns5 = dwAddon("rogue", "combat", 20, { [16] = 1951, [17] = 2092 })
+		local ctx5 = ns5.Context.Get()
+		ctx5.worn[16].inst.unique = true
+		local rec1951 = ns5.Items.Get(1951)
+		local oldU = rec1951.u
+		rec1951.u = true
+		local rows5 = ns5.AH.Build(mkFound({ { 1951, 9999 } }), ctx5, 0)
+		rec1951.u = oldU
+		T.eq(#rows5, 0, "unique 1H worn in MH is not offered for OH")
+		-- 6) Fury Warrior L25 (canDw = true) wearing a weak 2H weapon: two inv 13 one-handers pair as a set!
+		local ns6 = dwAddon("warrior", "fury", 25, { [16] = 2499 }) -- 2499: Two-Handed Axe? check with any 2H: 2489 Two-handed Sword
+		local twoH
+		for id = 1, 5000 do
+			local it = ns6.Items.Peek(id)
+			if it and it.inv == 17 and it.rl <= 15 and it.dps > 0 and it.dps < 10 and ns6.Equip.CanUse(it, "warrior", 25) then
+				twoH = id break
+			end
+		end
+		T.ok(twoH, "found a weak 2H weapon for Fury Warrior")
+		local ns6b = dwAddon("warrior", "fury", 25, { [16] = twoH })
+		local rows6 = ns6b.AH.Build(mkFound({ { 5191, 5000 }, { 1936, 4000 } }), ns6b.Context.Get(), 0)
+		local by6 = {}
+		for _, r in ipairs(rows6) do by6[r.c.id] = r end
+		T.ok(by6[5191] and by6[5191].partner == by6[1936], "Fury under 2H pairs 1H MH with 1H OH partner")
+		T.eq(by6[5191].setPrice, 9000)
+	end,
 }

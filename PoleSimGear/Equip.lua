@@ -44,8 +44,7 @@ local function blocked(s, base, slot, why) return { score = s, gain = 0, base = 
 -- never an upgrade), owned (equipped = the owned weapon in the bags the weapons are compared with:
 -- Equip.OwnedBase), vsOwned (a weapon compared with an owned set that has a bag item) }
 local compare
-function Equip.Compare(inst, w, cls, worn, canDw, rules, hitCtx)
-	local r = compare(inst, w, cls, worn, canDw, rules)
+local function finishCompare(r, inst, w, worn, hitCtx)
 	if r and (r.slot == 16 or r.slot == 17) then
 		local e = worn[r.slot]
 		if r.equipped then
@@ -97,6 +96,30 @@ function Equip.Compare(inst, w, cls, worn, canDw, rules, hitCtx)
 		end
 	end
 	return r
+end
+function Equip.Compare(inst, w, cls, worn, canDw, rules, hitCtx)
+	return finishCompare(compare(inst, w, cls, worn, canDw, rules), inst, w, worn, hitCtx)
+end
+-- Compare a one-hander (inv 13) specifically in one hand (slot 16 = main hand, 17 = off hand)
+-- when dual wielding (not under a worn two-hander): returns nil if a unique copy is already worn
+-- in the other hand, else the same comparison shape as Equip.Compare (including Hit-cap adjustment).
+function Equip.CompareHand(inst, w, cls, worn, slot, rules, hitCtx)
+	if not (inst and (slot == 16 or slot == 17)) then return nil end
+	local role = slot == 17 and "oh" or "mh"
+	local s = ns.Score.Score(inst, w, cls, role)
+	local e = worn[slot]
+	local base = e and e.score or 0
+	if same(e and e.inst, inst) then
+		return finishCompare({ score = s, gain = 0, base = s, slot = slot, equipped = true }, inst, w, worn, hitCtx)
+	end
+	local other = worn[slot == 17 and 16 or 17]
+	if inst.unique and other and other.inst and other.inst.id == inst.id then
+		return nil
+	end
+	local why = Equip.RuleWhy(rules, role, inst)
+	if why then return blocked(s, base, slot, why) end
+	local r = { score = s, gain = s - base, base = base, slot = slot, note = slot == 17 and "in the off hand" or nil }
+	return finishCompare(r, inst, w, worn, hitCtx)
 end
 compare = function(inst, w, cls, worn, canDw, rules)
 	if not inst then return nil end

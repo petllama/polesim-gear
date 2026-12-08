@@ -129,6 +129,10 @@ function P.CardDetails(r, ctx)
 		out[#out + 1] = { text = format("+ %s (%s)", partnerName(r), S.Money(r.partner.price)),
 			c = { 0.62, 0.88, 0.84 }, size = 10 }
 	end
+	if r.alt and r.alt.slot then
+		out[#out + 1] = { left = "Also upgrades " .. r.alt.slot.label, right = S.Signed(r.alt.gain),
+			lc = C.label, rc = C.green, size = 10 }
+	end
 	local h = r.history
 	if h and h.deal then
 		out[#out + 1] = { left = format("Deal: %d%% below usual", math.floor(h.pct * 100 + 0.5)),
@@ -191,6 +195,9 @@ function P.Tooltip(row)
 	end
 	if r.partner then
 		extra[#extra + 1] = format("Weapon set with %s (%s): %s together", r.partner.c.inst.name or "?", S.Money(r.partner.price), S.Money(r.setPrice or r.price))
+	end
+	if r.alt and r.alt.slot then
+		extra[#extra + 1] = format("Also upgrades %s (%s)", r.alt.slot.label, S.Signed(r.alt.gain))
 	end
 	extra[#extra + 1] = format("Gain per gold: %+.2f", r.value)
 	local h = r.history
@@ -392,12 +399,15 @@ function P.SetSpec(key)
 	P.Refresh(true)
 end
 
--- Rows per slot key in the results -> counts
+-- Rows per slot key in the results -> counts (dual-wield one-handers that upgrade both hands count
+-- under both Main hand and Off hand so either slot can be filtered cleanly).
 local function slotCounts()
 	local n = {}
 	for _, r in ipairs(ns.AH.Rows()) do
 		local k = r.slot and r.slot.key
 		if k then n[k] = (n[k] or 0) + 1 end
+		local ak = r.alt and r.alt.slot and r.alt.slot.key
+		if ak and ak ~= k then n[ak] = (n[ak] or 0) + 1 end
 	end
 	return n
 end
@@ -461,8 +471,9 @@ function P.Refresh(top)
 	f.spec:Update()
 	f.spec.tip = P.SpecTip()
 	if f.deals then S.SetColours(f.deals, sortBy == "deal" and S.SORT_ON or S.SORT) end
+	local src = ns.AH.ForSlot and ns.AH.ForSlot(slotFilter) or ns.AH.Rows()
 	local list = {}
-	for _, r in ipairs(ns.AH.Sort(ns.AH.Rows(), sortBy, sortAsc)) do
+	for _, r in ipairs(ns.AH.Sort(src, sortBy, sortAsc)) do
 		if not slotFilter or (r.slot and r.slot.key == slotFilter) then
 			list[#list + 1] = r
 			r.index = #list

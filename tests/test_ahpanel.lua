@@ -514,4 +514,65 @@ return {
 		U.tip.GetObjectType = nil
 		fx.cleanup()
 	end,
+	-- Dual-wield Rogue: Off hand appears in the Slot dropdown and row subtitles for 1H off-hand
+	-- upgrades; filtering by Off hand shows every 1H weapon that upgrades the off hand sorted by
+	-- off-hand gain, and dual-hand rows note their alternate hand in the hover tooltip and card.
+	dual_wield_offhand_dropdown_and_tooltip = function()
+		local fx = setup(
+			{ A.result(1951, 9999), A.result(1936, 40000), A.result(1440, 1500) },
+			{ cls = "rogue", spec = "combat", level = 20 }
+		)
+		local ns = fx.ns
+		local w = ns.Context.Get().w
+		local barb = ns.Score.Instance(ns.Items.Get(5191)) -- Cruel Barb (MH)
+		local wornD = ns.Score.Instance(ns.Items.Get(2092)) -- Worn Dagger (OH)
+		fx.worn[16] = { inst = barb, score = ns.Score.Score(barb, w, "rogue", "mh") }
+		fx.worn[17] = { inst = wornD, score = ns.Score.Score(wornD, w, "rogue", "oh") }
+		local P, U = scanned(fx), fx.U
+		local rows = U.rows(P.list)
+		T.eq(#rows, 2, "Cutlass and Screwdriver upgrade OH; Basher cannot beat Cruel Barb")
+		for _, r in ipairs(rows) do
+			T.ok(r.item.sub.text:find("^Off hand"), "row labeled Off hand: " .. r.item.sub.text)
+		end
+		local items = U.menu(P.frame.slot)
+		local texts = {}
+		for i, it in ipairs(items) do texts[i] = it.text end
+		T.eq(table.concat(texts, "|"), "All slots|Off hand (2)", "Off hand in Slot dropdown")
+		ns.Style.ClosePopup()
+		-- Now weaken MH too so Cutlass & Screwdriver upgrade BOTH hands (MH primary, OH alt)
+		fx.worn[16] = { inst = wornD, score = ns.Score.Score(wornD, w, "rogue", "mh") }
+		ns.Fire("SCORES_CHANGED")
+		fx.settle()
+		items = U.menu(P.frame.slot)
+		texts = {}
+		for i, it in ipairs(items) do texts[i] = it.text end
+		T.eq(table.concat(texts, "|"), "All slots|Main hand (3)|Off hand (2)", "both Main hand and Off hand in dropdown")
+		-- Hovering Cutlass in All slots notes that it also upgrades Off hand
+		local cutlass
+		for _, r in ipairs(U.rows(P.list)) do if r.d.c.id == 1951 then cutlass = r end end
+		T.ok(cutlass and cutlass.item.sub.text:find("^Main hand"), "Cutlass primary is Main hand")
+		cutlass.scripts.OnEnter(cutlass)
+		local tip = table.concat(U.tip.lines, "\n")
+		T.ok(tip:find("Also upgrades Off hand", 1, true), tip)
+		-- Docked card also shows "Also upgrades Off hand"
+		U.tip.GetObjectType = function() return "GameTooltip" end
+		cutlass.scripts.OnEnter(cutlass)
+		local card = _G.UIParent.children[#_G.UIParent.children]
+		T.ok(card and card.detailBox and U.texts(card.detailBox):find("Also upgrades Off hand", 1, true),
+			card and card.detailBox and U.texts(card.detailBox) or "no card")
+		U.tip.GetObjectType = nil
+		-- Filter to Off hand: shows the 2 inv-13 weapons labeled Off hand, sorted by OH gain
+		items = U.menu(P.frame.slot)
+		items[3].select()
+		T.eq(P.frame.slot.label.text, "Off hand (2)")
+		local ohRows = U.rows(P.list)
+		T.eq(#ohRows, 2, "two 1H off-hand upgrades (Basher excluded)")
+		for _, r in ipairs(ohRows) do
+			T.eq(r.d.slot.key, "offhand")
+			T.ok(r.item.sub.text:find("^Off hand"), r.item.sub.text)
+		end
+		T.ok(ohRows[1].d.gain >= ohRows[2].d.gain, "sorted by Off hand gain")
+		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
+		fx.cleanup()
+	end,
 }
