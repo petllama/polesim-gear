@@ -510,6 +510,44 @@ local function onDied(guid, byPlayer)
 	end
 end
 
+-- Convert a Blizzard COMBATLOG_XPGAIN_* format string into an anchored Lua pattern that captures
+-- only argument 2 (the XP gained). Handles standard (%s, %d), positional (%1$s, %2$d), reordered
+-- arguments, literal %% and Lua pattern metacharacters without producing invalid capture indices.
+function Record.XPPattern(f)
+	if type(f) ~= "string" or f == "" then return nil end
+	local parts, i, arg, hasCap = {}, 1, 0, false
+	while i <= #f do
+		local tail = f:sub(i)
+		local n, kind = tail:match("^%%(%d+)%$([sdui])")
+		local width
+		if n then
+			arg, width = tonumber(n), #n + 3
+		else
+			kind = tail:match("^%%([sdui])")
+			if kind then arg, width = arg + 1, 2 end
+		end
+		if kind then
+			if kind == "s" then
+				parts[#parts + 1] = ".-"
+			elseif arg == 2 then
+				parts[#parts + 1] = "(%d+)"
+				hasCap = true
+			else
+				parts[#parts + 1] = "%d+"
+			end
+			i = i + width
+		elseif tail:sub(1, 2) == "%%" then
+			parts[#parts + 1] = "%%"
+			i = i + 2
+		else
+			parts[#parts + 1] = f:sub(i, i):gsub("([%(%)%.%%%+%-%*%?%[%]%^%$])", "%%%1")
+			i = i + 1
+		end
+	end
+	if not hasCap then return nil end
+	return "^" .. table.concat(parts) .. "$"
+end
+
 -- The kill XP line: its number only (the line names the mob: never kept).
 local xpPatterns
 function Record.ParseXP(text)
@@ -519,24 +557,14 @@ function Record.ParseXP(text)
 		xpPatterns = {}
 		for _, name in ipairs({ "COMBATLOG_XPGAIN_EXHAUSTION1", "COMBATLOG_XPGAIN_EXHAUSTION2", "COMBATLOG_XPGAIN_EXHAUSTION1_GROUP",
 			"COMBATLOG_XPGAIN_EXHAUSTION2_GROUP", "COMBATLOG_XPGAIN_FIRSTPERSON_GROUP", "COMBATLOG_XPGAIN_FIRSTPERSON" }) do
-			local f = _G[name]
-			if type(f) == "string" then
-				local pat = f:gsub("([%(%)%.%+%-%*%?%[%]%^%$])", "%%%1")
-				-- the first number argument after the first string is the XP
-				pat = pat:gsub("%%%%%d%$s", "(.-)"):gsub("%%%%%d%$d", "(%%d+)"):gsub("%%%%s", "(.-)"):gsub("%%%%d", "(%%d+)")
-				xpPatterns[#xpPatterns + 1] = "^" .. pat .. "$"
-			end
+			local pat = Record.XPPattern(_G[name])
+			if pat then xpPatterns[#xpPatterns + 1] = pat end
 		end
 		xpPatterns[#xpPatterns + 1] = "dies, you gain (%d+) experience"
 	end
 	for _, pat in ipairs(xpPatterns) do
-		local caps = { text:match(pat) }
-		if caps[1] then
-			for _, v in ipairs(caps) do
-				local n = tonumber(v)
-				if n then return n end
-			end
-		end
+		local n = tonumber(text:match(pat))
+		if n then return n end
 	end
 	return nil
 end

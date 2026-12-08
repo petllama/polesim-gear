@@ -467,4 +467,52 @@ return {
 		end
 		R.done()
 	end,
+
+	-- Issue #2: localized COMBATLOG_XPGAIN_* format strings (positional %1$s / %2$d, reordered args,
+	-- bonuses, literal %%, Lua pattern metacharacters, numeric mob names) parse cleanly without
+	-- throwing "invalid capture index" and always return argument 2 (the XP gained).
+	parse_xp_localized_and_positional_formats = function()
+		local saved = {}
+		local keys = { "COMBATLOG_XPGAIN_EXHAUSTION1", "COMBATLOG_XPGAIN_EXHAUSTION2", "COMBATLOG_XPGAIN_EXHAUSTION1_GROUP",
+			"COMBATLOG_XPGAIN_EXHAUSTION2_GROUP", "COMBATLOG_XPGAIN_FIRSTPERSON_GROUP", "COMBATLOG_XPGAIN_FIRSTPERSON" }
+		for _, k in ipairs(keys) do saved[k] = _G[k] end
+		local function restore()
+			for _, k in ipairs(keys) do _G[k] = saved[k] end
+		end
+		local ok, err = pcall(function()
+			-- End-to-end with localized positional GlobalStrings (deDE / reordered / bonus / literal %%)
+			local R = RF.setup({ record = true })
+			_G.COMBATLOG_XPGAIN_FIRSTPERSON = "%1$s stirbt, Ihr bekommt %2$d Erfahrung."
+			_G.COMBATLOG_XPGAIN_EXHAUSTION1 = "%1$s stirbt, Ihr bekommt %2$d Erfahrung. (+%3$d EP %4$s-Bonus, 100%%)"
+			_G.COMBATLOG_XPGAIN_FIRSTPERSON_GROUP = "Ihr erhaltet %2$d Erfahrung [+%3$d Gruppe] von %1$s."
+			_G.COMBATLOG_XPGAIN_EXHAUSTION2 = nil
+			_G.COMBATLOG_XPGAIN_EXHAUSTION1_GROUP = nil
+			_G.COMBATLOG_XPGAIN_EXHAUSTION2_GROUP = nil
+			local P = R.ns.Record.ParseXP
+			local X = R.ns.Record.XPPattern
+			-- 1) Localized positional placeholders (deDE)
+			T.eq(P("Kobold stirbt, Ihr bekommt 145 Erfahrung."), 145, "positional %1$s / %2$d")
+			-- 2) Rested + bonus XP with literal %% and parentheses/plus/dash metacharacters
+			T.eq(P("Kobold stirbt, Ihr bekommt 290 Erfahrung. (+145 EP Erholt-Bonus, 100%)"), 290, "bonus + literal %")
+			-- 3) Reordered arguments (%2$d before %3$d and %1$s) + bracket metacharacters
+			T.eq(P("Ihr erhaltet 180 Erfahrung [+25 Gruppe] von Defias-Bandit."), 180, "reordered args")
+			-- 4) Numeric mob name: must return arg 2 (XP), never arg 1 (mob name)
+			T.eq(P("404 stirbt, Ihr bekommt 95 Erfahrung."), 95, "numeric mob name")
+			-- 5) Standard English message (via fallback and via XPPattern)
+			T.eq(P("Murloc dies, you gain 120 experience."), 120, "English fallback")
+			local enPat = X("%s dies, you gain %d experience.")
+			T.eq(tonumber(("Murloc dies, you gain 215 experience."):match(enPat)), 215, "standard %s / %d")
+			-- 6) Bonus appearing before XP in a reordered format: still captures arg 2, not arg 3
+			local bonusFirst = X("(+%3$d bonus) You gain %2$d experience from %1$s.")
+			T.eq(tonumber(("(+50 bonus) You gain 310 experience from Wolf."):match(bonusFirst)), 310, "arg 2 when %3$d comes first")
+			-- 7) Stray single % and missing arg 2 capture are handled safely
+			T.eq(tonumber(("Mob 50% -> 77 XP"):match(X("%1$s 50% -> %2$d XP"))), 77, "stray % escaped safely")
+			T.eq(X("You gain experience."), nil, "format without arg 2 returns nil")
+			-- 8) Unrelated message rejected
+			T.eq(P("You receive loot: [Linen Cloth]."), nil, "unrelated chat message")
+			R.done()
+		end)
+		restore()
+		if not ok then error(err, 0) end
+	end,
 }
