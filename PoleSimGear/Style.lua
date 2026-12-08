@@ -71,7 +71,7 @@ function Style.PlanCols(w)
 end
 -- Slot Upgrades columns for a row w px wide.
 function Style.SlotCols(w)
-	local kindW = math.min(160, math.max(118, math.floor((w - 596) * 0.20) + 118))
+	local kindW = w >= 660 and math.min(160, math.max(118, math.floor((w - 596) * 0.20) + 118)) or 104
 	local c = { star = 4, item = 24, levelW = 40, deltaW = 48, pctW = 54, kindW = kindW, actionW = 72 }
 	c.action = w - 4 - c.actionW
 	c.kind = c.action - 4 - c.kindW

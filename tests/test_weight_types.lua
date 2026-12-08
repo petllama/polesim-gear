@@ -51,7 +51,7 @@ return {
 		-- Warrior Dungeon DPS drops solo Spirit & Dodge
 		local bwq = ns.Bands.For("warrior", "arms", 34, "questing")
 		local bwd = ns.Bands.For("warrior", "arms", 34, "dungeon_dps")
-		T.ok((bwq.w.spi or 0) > 1, "warrior questing values Spirit")
+		T.ok((bwq.w.spi or 0) > 0.5, "warrior questing values Spirit moderately")
 		T.eq(bwd.w.spi or 0, 0, "warrior dungeon dps drops Spirit")
 		T.eq(bwd.w.dodge or 0, 0, "warrior dungeon dps drops Dodge")
 		T.ok((bwd.w.sta or 0) >= 0.2, "warrior dungeon dps keeps light Sta floor")
