@@ -64,7 +64,13 @@ function Arrows.OtherEquipVerdict(link)
 			if p then
 				local s = ns.Score.Score(inst, o.w, o.cls, ns.Equip.ROLE_OF_SLOT[p] or "gear")
 				local b = base[p] and base[p].score or 0
-				cmp = { score = s, gain = s - b, base = b, slot = p }
+				local rep = base[p] and base[p].inst and { base[p].inst } or {}
+				local sd, sparts = 0, nil
+				if ns.Score.SetBonusDelta and ns.Score.WornSetCounts then
+					sd, sparts = ns.Score.SetBonusDelta(inst, rep, ns.Score.WornSetCounts(base), o.w)
+				end
+				cmp = { score = s, gain = (s - b) + sd, base = b, slot = p,
+					setDelta = sd ~= 0 and sd or nil, setParts = (sparts and #sparts > 0) and sparts or nil }
 			end
 		end
 	end
@@ -96,12 +102,35 @@ function Arrows.VerdictByID(id)
 	return Arrows.Verdict("item:" .. id)
 end
 
+-- Consumable score badge verdict: link (or numeric itemID) -> statEquiv | nil.
+-- When allowAboveLevel is true (e.g. crafting recipes), shows the value even for items above current level.
+function Arrows.ConsumableVerdict(link, allowAboveLevel)
+	if not (link and ns.Consumables and ns.Consumables.Lookup and ns.Context and ns.Context.Get) then return nil end
+	local ctx = ns.Context.Get()
+	if not ctx then return nil end
+	local id = type(link) == "number" and link or tonumber(tostring(link):match("item:(%d+)"))
+	if not id then return nil end
+	local r = ns.Consumables.Lookup(id, ctx)
+	if not (r and r.eq and r.eq > 0.05) then return nil end
+	if not allowAboveLevel and (r.meta and (r.meta.lvl or 0) > (ctx.level or 60)) then return nil end
+	return r.eq
+end
+
+local function fmtConsBadge(v)
+	if v >= 10 then return string.format("|cff4cff4c+%d|r", math.floor(v + 0.5)) end
+	return string.format("|cff4cff4c+%.1f|r", v)
+end
+
 local marks = setmetatable({}, { __mode = "k" })
 local gains = setmetatable({}, { __mode = "k" })
+local consBadges = setmetatable({}, { __mode = "k" })
+function Arrows.ConsumableBadge(button) return consBadges[button] end
 -- Our arrow sits top-right (Polestar's own sits top-left, so both stay readable if the player keeps both).
 -- gain (optional): an upgrade's gain, in green at the icon's bottom as on quest rewards (no text for a
 -- non-upgrade: no minus numbers). other: an upgrade only for the other spec (dual spec): arrow and gain in blue.
-function Arrows.Mark(button, show, gain, other)
+-- consGain (optional): when not a gear upgrade, a scored consumable's stat-equivalent value at the icon's top
+-- (clear of stack counts at bottom-right).
+function Arrows.Mark(button, show, gain, other, consGain)
 	local t = marks[button]
 	if show and not t then
 		t = button:CreateTexture(nil, "OVERLAY", nil, 4)
@@ -127,12 +156,23 @@ function Arrows.Mark(button, show, gain, other)
 		if text then fs:SetText(string.format(other and "|cff66b3ff%+.1f|r" or "|cff4cff4c%+.1f|r", gain)) end
 		fs:SetShown(text and true or false)
 	end
+	local cfs = consBadges[button]
+	local showCons = not show and type(consGain) == "number" and consGain > 0
+	if showCons and not cfs and button.CreateFontString then
+		cfs = button:CreateFontString(nil, "OVERLAY", "NumberFontNormalSmall")
+		cfs:SetPoint("TOP", button, "TOP", 0, -2)
+		consBadges[button] = cfs
+	end
+	if cfs then
+		if showCons then cfs:SetText(fmtConsBadge(consGain)) end
+		cfs:SetShown(showCons and true or false)
+	end
 end
 
 -- Paint one button for one link (verdict: Arrows.Verdict, or another function of the link). An error
 -- is trapped per button, so the other buttons still paint; it is reported once per link per session
 -- (shared with the tooltip's reporter), and the button keeps no arrow.
-local function paint(button, link, verdict)
+local function paint(button, link, verdict, allowAboveLevel)
 	if not link then return Arrows.Mark(button, false) end
 	local show, gain = (verdict or Arrows.Verdict)(link)
 	local other = false
@@ -140,11 +180,15 @@ local function paint(button, link, verdict)
 		show, gain = Arrows.OtherVerdict(link)
 		other = show and true or false
 	end
-	Arrows.Mark(button, show, gain, other)
+	local consGain
+	if not show and not verdict then
+		consGain = Arrows.ConsumableVerdict(link, allowAboveLevel)
+	end
+	Arrows.Mark(button, show, gain, other, consGain)
 end
-function Arrows.Paint(button, link, verdict)
+function Arrows.Paint(button, link, verdict, allowAboveLevel)
 	if ns.Options and ns.Options.Get("arrows") == false then pcall(Arrows.Mark, button, false) return end
-	local ok, err = pcall(paint, button, link, verdict)
+	local ok, err = pcall(paint, button, link, verdict, allowAboveLevel)
 	if ok then return end
 	pcall(Arrows.Mark, button, false)
 	ns.ReportOnce(link or "?", err)
@@ -380,11 +424,122 @@ Arrows.OnRedraw(function()
 	end
 end)
 
+-- Crafting / Professions: Classic TradeSkillFrame + CraftFrame + Mainline ProfessionsFrame.
+local function paintTradeSkill()
+	if not (TradeSkillFrame and TradeSkillFrame:IsShown()) then return end
+	local sel = GetTradeSkillSelectionIndex and GetTradeSkillSelectionIndex()
+	if TradeSkillSkillIcon then
+		local link = sel and sel > 0 and GetTradeSkillItemLink and GetTradeSkillItemLink(sel) or nil
+		Arrows.Paint(TradeSkillSkillIcon, link, nil, true)
+	end
+	local numR = (sel and sel > 0 and GetTradeSkillNumReagents and GetTradeSkillNumReagents(sel)) or 0
+	for i = 1, 8 do
+		local b = _G["TradeSkillReagent" .. i]
+		if b then
+			local rlink = (i <= numR and b:IsShown() and GetTradeSkillReagentItemLink and GetTradeSkillReagentItemLink(sel, i)) or nil
+			Arrows.Paint(b, rlink, nil, true)
+		end
+	end
+end
+local function hookTradeSkill()
+	if hooked.tradeskill then return end
+	if type(TradeSkillFrame_SetSelection) == "function" then
+		hooksecurefunc("TradeSkillFrame_SetSelection", paintTradeSkill)
+		if type(TradeSkillFrame_Update) == "function" then
+			hooksecurefunc("TradeSkillFrame_Update", paintTradeSkill)
+		end
+		hooked.tradeskill = true
+	end
+end
+
+local function paintProfessions(form)
+	local sf = form or (ProfessionsFrame and ProfessionsFrame.CraftingPage and ProfessionsFrame.CraftingPage.SchematicForm)
+	if not (sf and sf.OutputIcon) then return end
+	local info = sf.GetRecipeInfo and sf:GetRecipeInfo()
+	local link = info and info.recipeID and C_TradeSkillUI and C_TradeSkillUI.GetRecipeItemLink and C_TradeSkillUI.GetRecipeItemLink(info.recipeID)
+	Arrows.Paint(sf.OutputIcon, link or nil, nil, true)
+end
+local function hookProfessions()
+	if hooked.professions then return end
+	local sf = ProfessionsFrame and ProfessionsFrame.CraftingPage and ProfessionsFrame.CraftingPage.SchematicForm
+	if sf and type(sf.Init) == "function" then
+		hooksecurefunc(sf, "Init", paintProfessions)
+		hooked.professions = true
+	end
+end
+
+-- Bank slots (BankFrameItem1..28; bank bags already go through ContainerFrameContainer).
+local function paintBank()
+	if not (BankFrame and BankFrame:IsShown() and C_Container and C_Container.GetContainerItemLink) then return end
+	for i = 1, 28 do
+		local b = _G["BankFrameItem" .. i]
+		if b and b:IsShown() then
+			Arrows.Paint(b, C_Container.GetContainerItemLink(-1, b:GetID() or i))
+		end
+	end
+end
+local function hookBank()
+	if hooked.bank then return end
+	if type(BankFrameItemButton_Update) == "function" then
+		hooksecurefunc("BankFrameItemButton_Update", function(b)
+			if b and b.GetID and not b.isBag and C_Container and C_Container.GetContainerItemLink then
+				Arrows.Paint(b, C_Container.GetContainerItemLink(-1, b:GetID()))
+			end
+		end)
+		hooked.bank = true
+	end
+end
+
+-- Loot window (Classic LootButton1..4 and Mainline LootFrame.ScrollBox).
+local function paintLootClassic()
+	if not (LootFrame and LootFrame:IsShown() and GetLootSlotLink) then return end
+	local n = LOOTFRAME_NUMBUTTONS or 4
+	for i = 1, n do
+		local b = _G["LootButton" .. i]
+		if b and b:IsShown() and b.slot then
+			Arrows.Paint(b, GetLootSlotLink(b.slot))
+		end
+	end
+end
+local function hookLoot()
+	if hooked.loot then return end
+	if LootFrame and LootFrame.ScrollBox and ScrollUtil and ScrollUtil.AddInitializedFrameCallback then
+		ScrollUtil.AddInitializedFrameCallback(LootFrame.ScrollBox, function(_, row, data)
+			local slot = type(data) == "table" and data.slotIndex
+			if row and row.Item then
+				Arrows.Paint(row.Item, slot and GetLootSlotLink and GetLootSlotLink(slot) or nil)
+			end
+		end, Arrows)
+		hooked.loot = true
+	elseif type(LootFrame_UpdateButton) == "function" then
+		hooksecurefunc("LootFrame_UpdateButton", function(index)
+			local b = _G["LootButton" .. tostring(index)]
+			if b and b:IsShown() and b.slot and GetLootSlotLink then
+				Arrows.Paint(b, GetLootSlotLink(b.slot))
+			end
+		end)
+		hooked.loot = true
+	end
+end
+
+Arrows.OnRedraw(function()
+	paintTradeSkill()
+	paintProfessions()
+	paintBank()
+	paintLootClassic()
+end)
+
 ns.RegisterEvent("PLAYER_LOGIN", function()
 	hookMail()
 	hookAuctionHouse()
+	hookTradeSkill()
+	hookProfessions()
+	hookBank()
+	hookLoot()
 end)
 ns.RegisterEvent("ADDON_LOADED", function(name)
 	if name == "Blizzard_MailFrame" then hookMail() end
 	if name == "Blizzard_AuctionHouseUI" then hookAuctionHouse() end
+	if name == "Blizzard_TradeSkillUI" then hookTradeSkill() end
+	if name == "Blizzard_Professions" then hookProfessions() end
 end)

@@ -8,7 +8,7 @@ local S = ns.Style
 local C = S.C
 local format = string.format
 
-Tab.KINDS = { { "dungeon", "Dungeons" }, { "quest", "Quests" }, { "crafted", "Crafting" }, { "vendor", "Vendors" }, { "world", "BoE / World" } }
+Tab.KINDS = { { "dungeon", "Dungeons" }, { "raid", "Raids" }, { "quest", "Quests" }, { "crafted", "Crafting" }, { "vendor", "Vendors" }, { "world", "BoE / World" } }
 local view = { kind = "dungeon", group = nil } -- the tab's own selection (not saved)
 Tab.view = view
 
@@ -18,7 +18,8 @@ function Tab.Groups()
 	local st = ns.Window.state
 	if not st.model then return nil end
 	if not st.groups then
-		st.groups = ns.Groups.Build(st.model, ns.Options.View().ahead, st.codex or {})
+		local ahead = ns.Window and ns.Window.AheadNum and ns.Window.AheadNum() or (type(ns.Options.View().ahead) == "number" and ns.Options.View().ahead or 0)
+		st.groups = ns.Groups.Build(st.model, ahead, st.codex or {})
 	end
 	return st.groups
 end
@@ -34,7 +35,7 @@ end
 
 local function plural(n, word) return format("%d %s%s", n, word, n == 1 and "" or "s") end
 local function groupSub(kind, g)
-	if kind == "dungeon" then return (g.levels and ("levels " .. g.levels .. " · ") or "") .. plural(g.count, "upgrade") end
+	if kind == "dungeon" or kind == "raid" then return (g.levels and ("levels " .. g.levels .. " · ") or "") .. plural(g.count, "upgrade") end
 	if kind == "quest" then return plural(g.count, "quest") end
 	if kind == "crafted" then return plural(g.count, "craft") end
 	return plural(g.count, "upgrade")
@@ -68,8 +69,9 @@ end
 -- the line under an item: where exactly it comes from in this place
 local function srcLine(s)
 	if not s then return "" end
-	if s.kind == "dungeon" then
-		return (s.npcName and (s.npcName .. (s.boss and " (boss)" or "")) or s.container or "?") .. (s.chance and format(", %g%%", s.chance) or "")
+	if s.kind == "dungeon" or s.kind == "raid" then
+		if s.questId then return s.text or ("Quest: " .. (s.title or "?")) end
+		return (s.npcName and (s.npcName .. (s.boss and " (boss)" or "")) or s.container or s.text or "?") .. (s.chance and format(", %g%%", s.chance) or "")
 	elseif s.kind == "crafted" then
 		return (s.profession or "Crafted") .. (s.skill and (" " .. s.skill) or "")
 	elseif s.kind == "vendor" then
@@ -177,7 +179,7 @@ end
 function Tab.QuestOf(d)
 	if not d then return nil end
 	if d.quest and d.quest.questId then return d.quest end
-	if d.src and d.src.kind == "quest" and d.src.questId then return d.src end
+	if d.src and (d.src.kind == "quest" or d.src.kind == "raid") and d.src.questId then return d.src end
 	return nil
 end
 
@@ -268,7 +270,7 @@ function Tab.RefreshDetail(p, g)
 				addRows(out, q.rows)
 			end
 		elseif grp then
-			if view.kind == "dungeon" then out[1] = { dungeon = grp, index = 1 } end
+			if view.kind == "dungeon" or view.kind == "raid" then out[1] = { dungeon = grp, index = 1 } end
 			addRows(out, grp.rows)
 		end
 	end
@@ -285,11 +287,11 @@ function Tab.Create(parent)
 	S.Fill(topBar, C.head)
 	p.pills = {}
 	for i, k in ipairs(Tab.KINDS) do
-		local b = S.Button(topBar, k[2], 112, 22, function()
+		local b = S.Button(topBar, k[2], 95, 22, function()
 			view.kind, view.group = k[1], nil
 			ns.Window.Refresh()
 		end, S.SORT)
-		b:SetPoint("TOPLEFT", 6 + (i - 1) * 118, -4)
+		b:SetPoint("TOPLEFT", 6 + (i - 1) * 99, -4)
 		b.kind, b.base = k[1], k[2]
 		p.pills[i] = b
 	end
@@ -304,6 +306,14 @@ end
 
 -- the places list keeps its width; the detail list takes the rest; both stretch down
 function Tab.Layout(p, w, h)
+	local n = #(p.pills or {})
+	if n > 0 then
+		local gap = 4
+		local pw = math.min(116, math.max(82, math.floor((w - 12 - (n - 1) * gap) / n)))
+		for i, b in ipairs(p.pills) do
+			S.Place(b, "TOPLEFT", 6 + (i - 1) * (pw + gap), -4, pw)
+		end
+	end
 	S.PlaceList(p.groups, 0, -30, 210, h - 30)
 	p.split:SetSize(1, h - 30)
 	S.PlaceList(p.detail, 218, -30, w - 218, h - 30)

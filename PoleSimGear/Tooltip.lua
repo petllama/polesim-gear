@@ -38,6 +38,12 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	end
 	if cmp.blocked then lines[#lines + 1] = { cmp.blocked, nil, RED } end
 	if cmp.hitCapNote then lines[#lines + 1] = { cmp.hitCapNote, nil, { 0.98, 0.78, 0.28 } } end
+	if cmp.setParts and #cmp.setParts > 0 and not cmp.equipped and not cmp.blocked then
+		for _, sp in ipairs(cmp.setParts) do
+			local sc = (sp[5] or 0) >= 0 and GREEN or { 1, 0.5, 0.25 }
+			lines[#lines + 1] = { format("%s (%+.1f)", sp[3], sp[5] or 0), nil, sc }
+		end
+	end
 	local eff, edef = 0, nil
 	if ns.Score and ns.Score.EffectBonus then eff, edef = ns.Score.EffectBonus(inst, ctx.w) end
 	if eff ~= 0 and edef and edef.note then
@@ -64,6 +70,12 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	if not cmp.equipped and not cmp.blocked then
 		if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
 			lines[#lines + 1] = { "  Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 }, { 0.98, 0.78, 0.28 } }
+		end
+		if cmp.setParts and #cmp.setParts > 0 then
+			for _, sp in ipairs(cmp.setParts) do
+				local sc = (sp[5] or 0) >= 0 and GREEN or { 1, 0.5, 0.25 }
+				lines[#lines + 1] = { "  " .. sp[3], format("%+.2f", sp[5] or 0), sc, sc }
+			end
 		end
 		lines[#lines + 1] = { cmp.vsOwned and "  minus best owned" or "  minus worn", format("%.2f", cmp.base), GREY, GREY }
 		lines[#lines + 1] = { "  gain", format("%+.2f", cmp.gain), GREY, color }
@@ -290,11 +302,16 @@ local function buildCardInterior(c, host)
 	if m.vs.SetJustifyH then m.vs:SetJustifyH("RIGHT") end
 	if m.vs.SetWordWrap then m.vs:SetWordWrap(false) end
 
-	m.sub = makeText(m, "GameFontHighlightSmall", 10, 0.64, 0.66, 0.72)
-	m.sub:SetPoint("BOTTOMLEFT", 8, 6)
-
 	m.hint = makeText(m, "GameFontHighlightSmall", 10, 0.56, 0.58, 0.64)
 	m.hint:SetPoint("BOTTOMRIGHT", -8, 6)
+	if m.hint.SetJustifyH then m.hint:SetJustifyH("RIGHT") end
+	if m.hint.SetWordWrap then m.hint:SetWordWrap(false) end
+
+	m.sub = makeText(m, "GameFontHighlightSmall", 10, 0.64, 0.66, 0.72)
+	m.sub:SetPoint("BOTTOMLEFT", 8, 6)
+	m.sub:SetPoint("RIGHT", m.hint, "LEFT", -6, 0)
+	if m.sub.SetJustifyH then m.sub:SetJustifyH("LEFT") end
+	if m.sub.SetWordWrap then m.sub:SetWordWrap(false) end
 
 	-- Secondary compact off-spec / other-spec card
 	local o = makeBox(host)
@@ -391,6 +408,12 @@ function Tooltip.BreakdownRows(cmp, inst, ctx, isOff)
 		if cmp.hitCapAdj and math.abs(cmp.hitCapAdj) > 1e-4 then
 			rows[#rows + 1] = { "Hit cap adjustment", format("%+.2f", cmp.hitCapAdj), { 0.98, 0.78, 0.28 }, { 0.98, 0.78, 0.28 } }
 		end
+		if cmp.setParts and #cmp.setParts > 0 then
+			for _, sp in ipairs(cmp.setParts) do
+				local sc = (sp[5] or 0) >= 0 and GREEN or { 1, 0.5, 0.25 }
+				rows[#rows + 1] = { sp[3], format("%+.2f", sp[5] or 0), sc, sc }
+			end
+		end
 		rows[#rows + 1] = { (isOff or cmp.vsOwned) and "Minus best owned" or "Minus worn", format("%.2f", cmp.base), { 0.58, 0.63, 0.72 } }
 		local upColor = isOff and BLUE or GREEN
 		local dc = cmp.gain > 1e-6 and upColor or (cmp.gain < -1e-6 and RED or GREY)
@@ -467,6 +490,11 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 	elseif cmp.hitCapNote then
 		m.sub:SetTextColor(0.98, 0.78, 0.28)
 		m.sub:SetText(shortName(cmp.hitCapNote, 36))
+	elseif cmp.setParts and #cmp.setParts > 0 and not cmp.equipped then
+		local sp = cmp.setParts[1]
+		local sc = (sp[5] or 0) >= 0 and GREEN or { 1, 0.5, 0.25 }
+		m.sub:SetTextColor(sc[1], sc[2], sc[3])
+		m.sub:SetText(shortName(format("%s (%+.1f)", sp[3], sp[5] or 0), 36))
 	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
 		m.sub:SetTextColor(0.70, 0.72, 0.78)
 		m.sub:SetText(shortName(cmp.note, 34))
@@ -579,6 +607,54 @@ local function renderPartBlock(body, div, pool, rows, yStart)
 	return y
 end
 
+-- Both equipped rings compared against a hovered ring (inv == 11), so players can see at a glance
+-- how a ring stacks up against Ring 1 and Ring 2 (not only the weaker one).
+function Tooltip.RingRows(cmp, inst, ctx)
+	local rows = {}
+	if not (inst and inst.inv == 11 and cmp and not cmp.equipped and not cmp.blocked and ctx and ctx.worn) then
+		return rows
+	end
+	local uniqueMatch = cmp.note == "unique: replaces the one you wear"
+	for idx = 1, 2 do
+		local slot = 10 + idx
+		local e = ctx.worn[slot]
+		local name = (e and e.inst and e.inst.name) or "(empty)"
+		local base = e and e.score or 0
+		local right, rc
+		if uniqueMatch and slot ~= cmp.slot then
+			right, rc = "unique", { 0.58, 0.62, 0.70 }
+		else
+			local adj = 0
+			local rep = e and e.inst and { e.inst } or {}
+			if ctx.w and ns.Score and ns.Score.HitCapAdjust then
+				adj = ns.Score.HitCapAdjust(inst, rep, ctx.w, ctx) or 0
+			end
+			local sd = 0
+			if ctx.w and ns.Score and ns.Score.SetBonusDelta then
+				local wc = ctx.wornSetCounts or (ns.Score.WornSetCounts and ns.Score.WornSetCounts(ctx.worn))
+				sd = ns.Score.SetBonusDelta(inst, rep, wc, ctx.w) or 0
+			end
+			local gain = (cmp.score - base) + adj + sd
+			local pct = base > 0.01 and format(" (%+.0f%%)", 100 * gain / base) or ""
+			if gain > 1e-6 then
+				right, rc = format("%+.1f", gain) .. pct, { 0.30, 1, 0.50 }
+			elseif gain < -1e-6 then
+				right, rc = format("%+.1f", gain) .. pct, { 1, 0.44, 0.44 }
+			else
+				right, rc = "0.0", { 0.70, 0.72, 0.76 }
+			end
+		end
+		rows[#rows + 1] = {
+			left = format("Ring %d: %s", idx, name),
+			right = right,
+			lc = slot == cmp.slot and { 0.90, 0.92, 0.96 } or { 0.65, 0.70, 0.78 },
+			rc = rc,
+			size = 10,
+		}
+	end
+	return rows
+end
+
 function Tooltip.DockCard(tooltip) return dockCards[tooltip] end
 
 local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
@@ -600,6 +676,16 @@ local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 	else
 		c.offPartDiv:Hide()
 		for i = 1, #c.offParts do c.offParts[i].l:Hide(); c.offParts[i].r:Hide() end
+	end
+	local ringRows = Tooltip.RingRows(cmp, inst, ctx)
+	if #ringRows > 0 then
+		local merged = {}
+		for _, rr in ipairs(ringRows) do merged[#merged + 1] = rr end
+		if details and #details > 0 then
+			merged[#merged + 1] = { divider = true }
+			for _, d in ipairs(details) do merged[#merged + 1] = d end
+		end
+		details = merged
 	end
 	if details and #details > 0 then
 		local box = c.detailBox
@@ -732,6 +818,10 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 		note = r.note,
 		vsOwned = vsOwned and true or false,
 		reqLevel = (inst.rl or 0) > (ctx.level or 0) and inst.rl or nil,
+		setDelta = r.setDelta,
+		setParts = r.setParts,
+		hitCapAdj = r.hitCapAdj,
+		hitCapNote = r.hitCapNote,
 	}
 	local o = not ctx.other and ns.Context.Other and ns.Context.Other()
 	local ohit
@@ -750,7 +840,22 @@ local function scoreLines(tooltip, link)
 	local ctx = ns.Context.Get()
 	if not ctx then return end
 	local hit = lookup(link, ctx)
-	if not hit then return end
+	if not hit then
+		local id = tonumber(link:match("item:(%d+)"))
+		local clines = id and ns.Consumables and ns.Consumables.TooltipLines and ns.Consumables.TooltipLines(id, ctx, ns.Coexist and ns.Coexist.Label() or false)
+		if clines then
+			for _, l in ipairs(clines) do
+				local a, b = l[3] or GREY, l[4] or GREY
+				if l[2] then
+					tooltip:AddDoubleLine(l[1], l[2], a[1], a[2], a[3], b[1], b[2], b[3])
+				else
+					tooltip:AddLine(l[1], a[1], a[2], a[3], true)
+				end
+			end
+			drawn[tooltip] = link
+		end
+		return
+	end
 	local inst, cmp = hit[1], hit[2]
 	local o = ns.Context.Other and ns.Context.Other()
 	local ohit = o and lookup(link, o)

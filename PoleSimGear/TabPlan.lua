@@ -111,6 +111,11 @@ local function fill(row, e)
 			-- the name would be cut here: the row tooltip says which item ("Best overall: ...")
 			sub = sub .. "  BiS " .. S.Colour(C.green) .. S.Signed(bis.gain) .. "|r"
 		end
+		local setTag = r.setTag or e.setTag or (entry and entry.setTag)
+		if setTag then
+			local stag = S.Colour(C.green) .. setTag .. "|r"
+			sub = sub and (sub .. "  " .. stag) or stag
+		end
 		local route
 		for _, s in ipairs(r.c.sources) do route = route or s.route end
 		if route then -- "in 12 steps": the first source on the Polestar route
@@ -130,6 +135,9 @@ local function fill(row, e)
 			local full, short = ns.Reagents.RowTags(r.c)
 			if full then ns.Reagents.FitText(row.plan.sub, sub, ns.Reagents.Gold(full), ns.Reagents.Gold(short), "  ") end
 		end
+		local dc = (r.gain or 0) < -1e-6 and C.gold or C.green
+		row.delta:SetTextColor(dc[1], dc[2], dc[3])
+		row.pct:SetTextColor(dc[1], dc[2], dc[3])
 		row.delta:SetText(S.Signed(r.gain))
 		row.pct:SetText(S.Pct(r.gain, r.base)) -- over everything it replaces (main + off hand for a staff)
 		row.srcIcon:SetTexture(k and S.KIND_ICON[k])
@@ -248,8 +256,16 @@ function Tab.Entries()
 	return es
 end
 
-function Tab.Refresh(p) S.SetList(p.list, Tab.Entries()) end
-function Tab.Release(p) S.SetList(p.list, {}) end
+function Tab.Refresh(p)
+	local es = Tab.Entries()
+	p.activeSets = es.activeSets
+	p.activeSetsText = ns.View and ns.View.ActiveSetsText and ns.View.ActiveSetsText(es.activeSets) or nil
+	S.SetList(p.list, es)
+end
+function Tab.Release(p)
+	p.activeSets, p.activeSetsText = nil, nil
+	S.SetList(p.list, {})
+end
 
 function Tab.Star(row)
 	local e = row.e
@@ -271,6 +287,11 @@ function Tab.Tooltip(row)
 			src and src.text and (" (" .. src.text .. ")") or "") or nil
 		-- a weapon of a planned set: the set's whole gain (the other hand is planned with it)
 		local extra = r.setText and { r.setText } or {}
+		local setTag = r.setTag or e.setTag or (entry and entry.setTag)
+		local setBonus = r.setBonus or e.setBonus or (entry and entry.setBonus)
+		if setTag then
+			extra[#extra + 1] = format("Set bonus: %s (%+.1f)", setTag, setBonus or 0)
+		end
 		if better then extra[#extra + 1] = better end
 		-- an upcoming guide quest that was under half of the best (Plan.NEAR_SHARE): named, not suggested
 		local alt = entry and not entry.isPick and entry.nearAlt

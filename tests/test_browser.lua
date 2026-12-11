@@ -339,7 +339,7 @@ return {
 	end,
 	trim_five_kinds_and_keep = function()
 		local B = T.addon(FILES).Browser
-		T.eq(table.concat(B.KINDS, ","), "quest,dungeon,crafted,vendor,world")
+		T.eq(table.concat(B.KINDS, ","), "quest,dungeon,crafted,vendor,world,raid")
 		local rows = {}
 		for i = 1, 6 do rows[i] = { c = { id = i, inst = { id = i }, kinds = { vendor = true } }, gain = 10 - i } end
 		rows[7] = { c = { id = 7, inst = { id = 7, bonus = 5 }, kinds = { world = true } }, gain = 1 }
@@ -477,5 +477,98 @@ return {
 		T.eq(B.CountPassing(m, "head", { quest = true, dungeon = true }), 2)
 		T.eq(B.CountPassing(m, "head", { crafted = true }), 0)
 		T.eq(B.CountPassing(m, "neck", nil), 0)
+	end,
+	-- Defense-in-depth: even if an rl = 1 high-ilvl item has an unknown-level world drop in the Codex,
+	-- Browser.Candidate blocks it via LevelLessGate at low levels (level 19 BM Hunter / level 20 Ret Paladin).
+	rl1_high_ilvl_world_drop_blocked_in_browser = function()
+		local ns = T.addon({
+			"Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua",
+			"Items.lua", "Score.lua", "Bands.lua", "Equip.lua", "Sources.lua", "Browser.lua",
+		})
+		local fakeItems = {
+			[289303] = rec(289303, 15, 0, 1, {
+				name = "Rhok'delar, Longbow of the Ancient Keepers", q = 4, il = 40, c = 2, sc = 2,
+				dps = 24.14, s = { crit = 0.57, rap = 10 }, cm = 4, u = true, bd = 2, speed = 2.9,
+			}),
+			[288900] = rec(288900, 17, 0, 1, {
+				name = "Earthshaker", q = 4, il = 30, c = 2, sc = 5,
+				dps = 31.29, s = { ap = 11 }, cm = 0, bd = 2, speed = 3.5,
+			}),
+		}
+		local worldCodex = {
+			Item = function(id) return fakeItems[id] and { quality = 4, sources = { { type = "world" } } } or nil end,
+		}
+		local itemsApi = {
+			Get = function(id) return fakeItems[id] end,
+			Rl = function(id) return fakeItems[id] and fakeItems[id].rl end,
+		}
+
+		local hBand, _, hSd = ns.Bands.For("hunter", "beastmastery", 19)
+		local hEnv = {
+			cls = "hunter", level = 19, ahead = 0, rules = hSd.rules,
+			items = itemsApi, codex = worldCodex, routeStep = function() return nil end,
+			player = { faction = "H", classBit = ns.DATA.proficiency.hunter.bit, raceBit = 2, completed = function() return false end },
+		}
+		T.eq(ns.Browser.Candidate(289303, hEnv, 19, hBand.w, "ranged"), nil, "L19 BM Hunter does not get rl=1 il=40 Rhok'delar")
+
+		local pBand, _, pSd = ns.Bands.For("paladin", "retribution", 20)
+		local pEnv = {
+			cls = "paladin", level = 20, ahead = 0, rules = pSd.rules,
+			items = itemsApi, codex = worldCodex, routeStep = function() return nil end,
+			player = { faction = "A", classBit = ns.DATA.proficiency.paladin.bit, raceBit = 1, completed = function() return false end },
+		}
+		T.eq(ns.Browser.Candidate(288900, pEnv, 20, pBand.w, "mh"), nil, "L20 Ret Paladin does not get rl=1 il=30 Earthshaker")
+	end,
+	-- Regression: unobtainable/test items are excluded from shipped Data/Items.lua, and neither a
+	-- level 19 BM Hunter (289303) nor a level 20 Ret Paladin (288900) sees them in Browser.Build.
+	excluded_unobtainable_and_test_items = function()
+		local ns = T.addon({
+			"Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Data/Sources.lua",
+			"Items.lua", "Score.lua", "Bands.lua", "Equip.lua", "LocalCodex.lua", "Sources.lua", "Browser.lua",
+		})
+		local excluded = {
+			{ 289303, "Rhok'delar" },
+			{ 288900, "Earthshaker" },
+			{ 289296, "Benediction" },
+			{ 289297, "Anathema" },
+			{ 12947, "Alex's Ring of Audacity" },
+			{ 12468, "Chilton Wand" },
+		}
+		for _, e in ipairs(excluded) do
+			T.eq(ns.Items.Get(e[1]), nil, e[2] .. " (" .. e[1] .. ") must not be in Items.Get")
+		end
+
+		local function hasId(model, targetId)
+			for _, bucket in ipairs({ model.now, model.coming }) do
+				for _, rows in pairs(bucket) do
+					for _, r in ipairs(rows) do
+						if r.c.id == targetId then return true end
+					end
+				end
+			end
+			return false
+		end
+
+		local function realEnv(cls, spec, level, faction, raceBit)
+			local _, _, sd = ns.Bands.For(cls, spec, level)
+			return {
+				cls = cls, level = level, ahead = 5, rules = sd.rules,
+				items = ns.Items, codex = ns.LocalCodex, routeStep = function() return nil end,
+				player = {
+					faction = faction, classBit = ns.DATA.proficiency[cls].bit, raceBit = raceBit,
+					completed = function() return false end,
+				},
+				at = function(L)
+					local b = ns.Bands.For(cls, spec, L)
+					return { w = b.w, style = b.style, canDw = false, worn = {} }
+				end,
+			}
+		end
+
+		local hModel = ns.Browser.Build(realEnv("hunter", "beastmastery", 19, "H", 2))
+		T.eq(hasId(hModel, 289303), false, "L19 BM Hunter must not get 289303 (Rhok'delar)")
+
+		local pModel = ns.Browser.Build(realEnv("paladin", "retribution", 20, "A", 1))
+		T.eq(hasId(pModel, 288900), false, "L20 Ret Paladin must not get 288900 (Earthshaker)")
 	end,
 }

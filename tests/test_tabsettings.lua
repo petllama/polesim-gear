@@ -13,7 +13,8 @@ return {
 		T.eq(ns.Options.Get("tooltip"), false); T.eq(U.button(p, "Score line in item tooltips").on, false)
 		local pq = U.button(p, "Prefer upcoming guide quests (within 2 levels, when at least half as good)")
 		T.ok(pq.tip:find("at least half as much", 1, true), "the switch says the rule on hover")
-		T.eq(pq.on, true); pq:Click(); T.eq(ns.Options.Get("preferQuest"), false)
+		T.eq(pq.on, false); pq:Click(); T.eq(ns.Options.Get("preferQuest"), true); T.eq(pq.on, true)
+		pq:Click(); T.eq(ns.Options.Get("preferQuest"), false); T.eq(pq.on, false)
 		for _, l in ipairs({ "Minimap button", "Upgrade arrows on bags, merchants, mail and the auction house", "Mark the best quest reward" }) do
 			T.eq(U.button(p, l).on, true, l)
 		end

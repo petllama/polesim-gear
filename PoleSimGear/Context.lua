@@ -16,6 +16,7 @@ local none = false -- Get found no weights or no band: kept like current (until 
 local other, otherNone, ownedAll = nil, false, nil
 local forSpec = {} -- AH spec picker: contexts for other class specs, cleared on STATE / ClearForSpec
 local viewOther = false
+local previewMode, previewCtx = nil, nil -- window-only Level 60 (Endgame) Look Ahead preview
 local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, PLAYER_TALENT_UPDATE = true,
 	PLAYER_ENTERING_WORLD = true, SPEC = true, MODE = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
 	ACTIVE_TALENT_GROUP_CHANGED = true }
@@ -32,13 +33,17 @@ ns.On("STATE", function(event, arg)
 	owned, bases = nil, {}
 	other, otherNone, ownedAll = nil, false, nil
 	forSpec = {}
+	previewCtx = nil
+	if SPEC_EVENTS[event] or (event == "PLAYER_LEVEL_UP" and type(arg) == "number" and arg >= (ns.Bands and ns.Bands.ENDGAME_LEVEL or 60)) then
+		previewMode = nil
+	end
 	-- the window shows the other spec: check now that one still exists (Other clears the view when not), so
 	-- a spec that goes and comes back while nothing asked never brings the old view back
 	if viewOther then Context.Other() end
 	ns.Score.ClearCache()
 	ns.Fire("SCORES_CHANGED")
 end)
-ns.On("DB_READY", function() spec, current, none, other, otherNone, forSpec = nil, nil, false, nil, false, {} end) -- the saved spec choice is known now
+ns.On("DB_READY", function() spec, current, none, other, otherNone, forSpec, previewMode, previewCtx = nil, nil, false, nil, false, {}, nil, nil end) -- the saved spec choice is known now
 
 -- A worn item the client had not loaded yet: score again once it has (this event fires for every
 -- item the client loads, so only for those).
@@ -316,6 +321,9 @@ function Context.Get()
 	if ns.Score and ns.Score.WornHit then
 		current.wornHit, current.wornSpellHit = ns.Score.WornHit(current.worn, band)
 	end
+	if ns.Score and ns.Score.WornSetCounts then
+		current.wornSetCounts = ns.Score.WornSetCounts(current.worn)
+	end
 	return current
 end
 
@@ -361,6 +369,9 @@ function Context.Other()
 	other.baseKey = Context.BaseKey(base)
 	if ns.Score and ns.Score.WornHit then
 		other.wornHit, other.wornSpellHit = ns.Score.WornHit(base, band)
+	end
+	if ns.Score and ns.Score.WornSetCounts then
+		other.wornSetCounts = ns.Score.WornSetCounts(base)
 	end
 	return other
 end
@@ -413,6 +424,9 @@ function Context.ForSpec(key, mode)
 	if ns.Score and ns.Score.WornHit then
 		c.wornHit, c.wornSpellHit = ns.Score.WornHit(base, band)
 	end
+	if ns.Score and ns.Score.WornSetCounts then
+		c.wornSetCounts = ns.Score.WornSetCounts(base)
+	end
 	forSpec[cacheKey] = c
 	return c
 end
@@ -430,18 +444,77 @@ function Context.OtherWithout(link)
 	return ns.Equip.BestOwned(Context.WornAt(o.cls, o.band), list, ownedOpts(o.cls, o.band, o.canDw, o.rules, Context.Level()))
 end
 
--- What the window shows: the other spec while the player switched to it (SetViewOther) and it exists, else
--- the active spec. Tooltips, arrows, the prompt and the AH always use Get.
-function Context.View()
-	if viewOther then
-		local o = Context.Other()
-		if o then return o end
+-- Window-only Level 60 (Endgame) Look Ahead preview: active only below level 60 when the window's
+-- Look Ahead is set to Options.AHEAD_ENDGAME. Never affects Context.Get / Other / ForSpec.
+function Context.IsEndgamePreview()
+	local endLvl = ns.Bands and ns.Bands.ENDGAME_LEVEL or 60
+	return ns.Options and ns.Options.IsEndgamePreview and ns.Options.IsEndgamePreview()
+		and Context.Level() < endLvl or false
+end
+function Context.PreviewMode() return previewMode end
+function Context.SetPreviewMode(mode, silent)
+	previewMode = mode
+	previewCtx = nil
+	if not silent then ns.Fire("VIEW_SPEC") end
+end
+
+local function inList(list, val)
+	for _, v in ipairs(list or {}) do
+		if v == val then return true end
 	end
-	return Context.Get()
+	return false
+end
+
+function Context.EndgameView(base)
+	if not base then return nil end
+	local lvl = ns.Bands and ns.Bands.ENDGAME_LEVEL or 60
+	local avail = (ns.Bands and ns.Bands.Modes and ns.Bands.Modes(base.cls, base.spec, lvl)) or { "questing" }
+	local mode = (previewMode and inList(avail, previewMode)) and previewMode
+		or (base.mode and inList(avail, base.mode) and base.mode)
+		or avail[1] or "questing"
+	if previewCtx and previewCtx._base == base and previewCtx.mode == mode then return previewCtx end
+	local band, lo, sd = ns.Bands.For(base.cls, base.spec, lvl, mode)
+	if not band then return base end
+	local canDw = Context.CanDw(base.cls, lvl, band)
+	local equipped = Context.WornAt(base.cls, band)
+	local worn = base.other and otherBase(base.cls, band, canDw, sd.rules)
+		or Context.BaseAt(base.cls, band, canDw, sd.rules)
+	local c = {
+		_base = base, preview = true, realLevel = base.level,
+		cls = base.cls, spec = base.spec, specSource = base.specSource, group = base.group, other = base.other,
+		mode = mode, modeLabel = ns.Spec.ModeLabel and ns.Spec.ModeLabel(mode) or "Open World Questing",
+		profile = ns.Bands.Profile(base.cls, base.spec, mode, lvl),
+		level = lvl, band = band, lo = lo, ref = sd.ref, w = band.w,
+		faction = base.faction, classBit = base.classBit, raceBit = base.raceBit,
+		canDw = canDw, rules = sd.rules, worn = worn, equipped = equipped,
+		baseKey = Context.BaseKey(worn),
+	}
+	if ns.Score and ns.Score.WornHit then
+		c.wornHit, c.wornSpellHit = ns.Score.WornHit(worn, band)
+	end
+	if ns.Score and ns.Score.WornSetCounts then
+		c.wornSetCounts = ns.Score.WornSetCounts(worn)
+	end
+	previewCtx = c
+	return c
+end
+
+-- What the window shows: the other spec while the player switched to it (SetViewOther) and it exists, else
+-- the active spec, wrapped in the Level 60 endgame preview when Look Ahead is set to "endgame".
+-- Tooltips, arrows, rewards, the prompt and the AH always use Get / Other / ForSpec.
+function Context.View()
+	local base
+	if viewOther then
+		base = Context.Other()
+	end
+	base = base or Context.Get()
+	if not base or not Context.IsEndgamePreview() then return base end
+	return Context.EndgameView(base)
 end
 function Context.Viewing() return viewOther and Context.Other() ~= nil or false end
 function Context.SetViewOther(on)
 	viewOther = on and true or false
+	previewMode, previewCtx = nil, nil
 	ns.Fire("VIEW_SPEC")
 end
 function Context.ViewAt(level) return Context.At(level, Context.View()) end
@@ -457,12 +530,14 @@ function Context.At(level, base)
 	if ctx.other then
 		local worn = otherBase(ctx.cls, band, canDw, ctx.rules)
 		local wh, wsh = ns.Score and ns.Score.WornHit and ns.Score.WornHit(worn, band) or nil, nil
+		local wsc = ns.Score and ns.Score.WornSetCounts and ns.Score.WornSetCounts(worn) or nil
 		return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
-			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh }
+			worn = worn, equipped = worn, canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh, wornSetCounts = wsc }
 	end
 	local worn = Context.BaseAt(ctx.cls, band, canDw, ctx.rules)
 	local wh, wsh = ns.Score and ns.Score.WornHit and ns.Score.WornHit(worn, band) or nil, nil
+	local wsc = ns.Score and ns.Score.WornSetCounts and ns.Score.WornSetCounts(worn) or nil
 	return { cls = ctx.cls, spec = ctx.spec, mode = ctx.mode, level = level, band = band, lo = lo, w = band.w,
 		worn = worn, equipped = Context.WornAt(ctx.cls, band),
-		canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh }
+		canDw = canDw, rules = ctx.rules, wornHit = wh, wornSpellHit = wsh, wornSetCounts = wsc }
 end

@@ -90,13 +90,13 @@ local function byCount(a, b)
 	return (a.name or "") < (b.name or "")
 end
 
--- -> { dungeon = groups, quest = zones (each with quests), crafted = groups, vendor = zones, world = rows }
+-- -> { dungeon = groups, raid = groups, quest = zones (each with quests), crafted = groups, vendor = zones, world = rows }
 -- Groups: by count desc, then best gain desc, then name; quests in a zone by best gain; rows by gain.
 -- One row per item per group (and per quest): { c, gain, at, note, slot, src = the likeliest source,
 -- others = the next OTHERS sources, otherCount = how many other sources, rare = Groups.Rare(src) }.
 function Groups.Build(model, ahead, codex)
-	local out = { dungeon = {}, quest = {}, crafted = {}, vendor = {}, world = {} }
-	local idx = { dungeon = {}, quest = {}, crafted = {}, vendor = {} }
+	local out = { dungeon = {}, raid = {}, quest = {}, crafted = {}, vendor = {}, world = {} }
+	local idx = { dungeon = {}, raid = {}, quest = {}, crafted = {}, vendor = {} }
 	for _, def in ipairs(ns.Browser.SLOTS) do
 		for _, r in ipairs(ns.Browser.SlotRows(model, def.key, ahead, nil)) do
 			local worldDone = false
@@ -106,6 +106,16 @@ function Groups.Build(model, ahead, codex)
 					if not g then
 						local inst = type(codex.Instance) == "function" and select(2, pcall(codex.Instance, s.instanceKey)) or nil
 						g = bucket(out.dungeon, idx.dungeon, s.instanceKey, type(inst) == "table" and inst.name or s.where or s.instanceKey)
+						local lv = type(inst) == "table" and inst.levels
+						if lv and lv[2] then g.levels = lv[2] .. "-" .. (lv[3] or lv[2]) end
+					end
+					add(g, r, s, r.c.id)
+				elseif s.kind == "raid" then
+					local rkey = s.instanceKey or s.where or (ns.Sources and ns.Sources.P1_RAID_KEY) or "phase1-raid-tbd"
+					local g = idx.raid[rkey]
+					if not g then
+						local inst = type(codex.Instance) == "function" and select(2, pcall(codex.Instance, rkey)) or nil
+						g = bucket(out.raid, idx.raid, rkey, type(inst) == "table" and inst.name or s.where or rkey)
 						local lv = type(inst) == "table" and inst.levels
 						if lv and lv[2] then g.levels = lv[2] .. "-" .. (lv[3] or lv[2]) end
 					end
@@ -138,7 +148,7 @@ function Groups.Build(model, ahead, codex)
 			end
 		end
 	end
-	for _, kind in ipairs({ "dungeon", "quest", "crafted", "vendor" }) do
+	for _, kind in ipairs({ "dungeon", "raid", "quest", "crafted", "vendor" }) do
 		for _, g in ipairs(out[kind]) do
 			for _, e in ipairs(g.rows) do finish(e) end
 			table.sort(g.rows, byGain)

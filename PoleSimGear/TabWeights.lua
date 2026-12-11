@@ -108,8 +108,15 @@ function Tab.ModeList()
 end
 
 function Tab.SetMode(m)
-	if not ns.char then return end
 	local c = ns.Context.View()
+	if c and c.preview then
+		view.band = nil
+		if ns.TabConsumables and ns.TabConsumables.view then ns.TabConsumables.view.bandIdx = nil end
+		ns.Context.SetPreviewMode(m)
+		ns.Window.Refresh()
+		return
+	end
+	if not ns.char then return end
 	ns.Spec.SetMode((c and c.group) or ns.Spec.ActiveGroup(), m)
 	view.band = nil
 	ns.Fire("STATE", "MODE")

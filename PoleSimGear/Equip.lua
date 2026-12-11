@@ -53,46 +53,100 @@ local function finishCompare(r, inst, w, worn, hitCtx)
 			r.vsOwned = true
 		end
 	end
-	if r and not r.blocked and hitCtx and ns.Score and ns.Score.HitCapAdjust then
+	local dwAlt = r and r._dwAlt
+	if r then r._dwAlt = nil end
+	if r and not r.blocked and hitCtx and ns.Score then
+		local wornCounts
+		if ns.Score.SetBonusDelta then
+			if hitCtx.wornSetCounts and (hitCtx.worn == nil or hitCtx.worn == worn) then
+				wornCounts = hitCtx.wornSetCounts
+			elseif ns.Score.WornSetCounts then
+				wornCounts = ns.Score.WornSetCounts(worn)
+			end
+		end
 		if r.equipped then
-			local _, hnote = ns.Score.HitCapAdjust(inst, { inst }, w, hitCtx)
-			if hnote then r.hitCapNote = hnote end
+			if ns.Score.HitCapAdjust then
+				local _, hnote = ns.Score.HitCapAdjust(inst, { inst }, w, hitCtx)
+				if hnote then r.hitCapNote = hnote end
+			end
 		elseif inst.inv == 11 or inst.inv == 12 then
-			-- For rings/trinkets, pick whichever slot yields the better Hit-cap-adjusted gain
-			-- (so dropping a redundant over-cap Hit ring beats replacing a stronger non-Hit ring).
+			-- For rings/trinkets, pick whichever slot yields the better Hit-cap + set-bonus adjusted gain
+			-- (so keeping a set piece or dropping redundant over-cap Hit beats replacing a stronger slot).
 			local a, b = inst.inv == 11 and 11 or 13, inst.inv == 11 and 12 or 14
 			local candidates = (r.note == "unique: replaces the one you wear") and { r.slot } or { a, b }
-			local bestSlot, bestBase, bestGain, bestAdj, bestNote
+			local bestSlot, bestBase, bestGain, bestAdj, bestNote, bestSd, bestSparts
 			for _, sl in ipairs(candidates) do
 				local e = worn[sl]
 				local base = e and e.score or 0
 				local rep = e and e.inst and { e.inst } or {}
-				local adj, hnote = ns.Score.HitCapAdjust(inst, rep, w, hitCtx)
-				local g = (r.score - base) + adj
+				local adj, hnote = 0, nil
+				if ns.Score.HitCapAdjust then adj, hnote = ns.Score.HitCapAdjust(inst, rep, w, hitCtx) end
+				local sd, sparts = 0, nil
+				if wornCounts and ns.Score.SetBonusDelta then sd, sparts = ns.Score.SetBonusDelta(inst, rep, wornCounts, w) end
+				local g = (r.score - base) + adj + sd
 				if not bestGain or g > bestGain + 1e-6 then
-					bestSlot, bestBase, bestGain, bestAdj, bestNote = sl, base, g, adj, hnote
+					bestSlot, bestBase, bestGain, bestAdj, bestNote, bestSd, bestSparts = sl, base, g, adj, hnote, sd, sparts
 				end
 			end
 			r.slot, r.base, r.gain = bestSlot, bestBase, bestGain
 			if bestAdj and bestAdj ~= 0 then r.hitCapAdj = bestAdj end
 			if bestNote then r.hitCapNote = bestNote end
+			if bestSd and bestSd ~= 0 then r.setDelta = bestSd end
+			if bestSparts and #bestSparts > 0 then r.setParts = bestSparts end
+		elseif dwAlt then
+			-- Dual-wield one-hander: re-pick MH vs OH after Hit-cap + set-bonus adjustments.
+			local opts = {
+				{ slot = r.slot, score = r.score, base = r.base, note = r.note },
+				dwAlt,
+			}
+			local bestOpt, bestGain, bestAdj, bestNote, bestSd, bestSparts
+			for _, o in ipairs(opts) do
+				local e = worn[o.slot]
+				local rep = e and e.inst and { e.inst } or {}
+				local adj, hnote = 0, nil
+				if ns.Score.HitCapAdjust then adj, hnote = ns.Score.HitCapAdjust(inst, rep, w, hitCtx) end
+				local sd, sparts = 0, nil
+				if wornCounts and ns.Score.SetBonusDelta then sd, sparts = ns.Score.SetBonusDelta(inst, rep, wornCounts, w) end
+				local g = (o.score - o.base) + adj + sd
+				if not bestGain or g > bestGain + 1e-6 then
+					bestOpt, bestGain, bestAdj, bestNote, bestSd, bestSparts = o, g, adj, hnote, sd, sparts
+				end
+			end
+			r.slot, r.score, r.base, r.note, r.gain = bestOpt.slot, bestOpt.score, bestOpt.base, bestOpt.note, bestGain
+			if bestAdj and bestAdj ~= 0 then r.hitCapAdj = bestAdj end
+			if bestNote then r.hitCapNote = bestNote end
+			if bestSd and bestSd ~= 0 then r.setDelta = bestSd end
+			if bestSparts and #bestSparts > 0 then r.setParts = bestSparts end
 		else
 			local replaced = {}
+			local mh = worn[16]
+			local mh2h = mh and mh.inst and mh.inst.inv == 17
 			if inst.inv == 17 then
-				local mh = worn[16]
 				if mh and mh.inst then replaced[#replaced + 1] = mh.inst end
-				if not (mh and mh.inst and mh.inst.inv == 17) and worn[17] and worn[17].inst then
+				if not mh2h and worn[17] and worn[17].inst then
 					replaced[#replaced + 1] = worn[17].inst
 				end
+			elseif r.slot == 17 and mh2h then
+				replaced[1] = mh.inst
 			elseif r.slot and worn[r.slot] and worn[r.slot].inst then
 				replaced[1] = worn[r.slot].inst
 			end
-			local adj, hnote = ns.Score.HitCapAdjust(inst, replaced, w, hitCtx)
-			if adj ~= 0 then
-				r.hitCapAdj = adj
-				r.gain = r.gain + adj
+			if ns.Score.HitCapAdjust then
+				local adj, hnote = ns.Score.HitCapAdjust(inst, replaced, w, hitCtx)
+				if adj ~= 0 then
+					r.hitCapAdj = adj
+					r.gain = r.gain + adj
+				end
+				if hnote then r.hitCapNote = hnote end
 			end
-			if hnote then r.hitCapNote = hnote end
+			if wornCounts and ns.Score.SetBonusDelta then
+				local sd, sparts = ns.Score.SetBonusDelta(inst, replaced, wornCounts, w)
+				if sd ~= 0 then
+					r.setDelta = sd
+					r.gain = r.gain + sd
+				end
+				if sparts and #sparts > 0 then r.setParts = sparts end
+			end
 		end
 	end
 	return r
@@ -168,8 +222,14 @@ compare = function(inst, w, cls, worn, canDw, rules)
 		if canDw and inv == ONE_HAND_INV and not mh2h then
 			local so = S.Score(inst, w, cls, "oh")
 			if same(oh and oh.inst, inst) then return { score = so, gain = 0, base = so, slot = 17, equipped = true } end
-			if not Equip.RuleWhy(rules, "oh", inst) and (not asMh or so - ohScore > asMh.gain) then
-				return { score = so, gain = so - ohScore, base = ohScore, slot = 17, note = "in the off hand" }
+			if not Equip.RuleWhy(rules, "oh", inst) then
+				local asOh = { score = so, gain = so - ohScore, base = ohScore, slot = 17, note = "in the off hand" }
+				if not asMh or asOh.gain > asMh.gain then
+					if asMh then asOh._dwAlt = { slot = 16, score = asMh.score, base = asMh.base, note = asMh.note } end
+					return asOh
+				elseif asMh then
+					asMh._dwAlt = { slot = 17, score = asOh.score, base = asOh.base, note = asOh.note }
+				end
 			end
 		end
 		return asMh or blocked(s, mhScore, 16, whyMh)

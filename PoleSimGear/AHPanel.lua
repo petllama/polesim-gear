@@ -35,6 +35,7 @@ P.DEAL = C.orange
 local DEFAULT_ASC = { name = true, gain = false, price = true, value = false }
 local sortBy, sortAsc = "gain", false
 local slotFilter -- a Browser.SLOTS key, nil = all slots
+local minGain = 0 -- minimum row gain to display (0 = show all)
 local topNext = false -- scroll back to the top once a spec switch finishes scoring
 
 local function ctxNow() return ns.AH.Context() end
@@ -50,7 +51,7 @@ local function isPlan(r)
 	local pick = ns.Plan.Get(ctx.spec, r.slot.key)
 	if pick then return pick == r.key end
 	local v = ns.Context.View and ns.Context.View()
-	if not (v and v.spec == ctx.spec) then return false end
+	if not (v and not v.preview and v.spec == ctx.spec) then return false end
 	local ok, sk = pcall(ns.Window.SuggestedKey, r.slot.key)
 	return ok and sk == r.key or false
 end
@@ -62,6 +63,10 @@ P.SET = S.hex("6fd6c4")
 local function slotLine(row, r)
 	local slot = r.slot and (r.slot.short or r.slot.label) or ""
 	local tags = ""
+	if r.consumable and r.consumable.slotRank == 1 then tags = tags .. "  " .. S.Colour(C.gold) .. "#1|r" end
+	if r.consumable and r.consumable.meta and r.consumable.meta.reqProf then
+		tags = tags .. "  " .. S.Colour(C.orange) .. r.consumable.meta.reqProf .. "|r"
+	end
 	if r.empty then tags = tags .. "  " .. S.Colour(C.pick) .. "empty slot|r" end
 	if r.deal then tags = tags .. "  " .. S.Colour(P.DEAL) .. "deal|r" end
 	if (r.at or 0) > 0 then tags = tags .. "  " .. S.Colour(C.gold) .. "lvl " .. r.at .. "|r" end
@@ -91,7 +96,7 @@ local function fill(row, r)
 	local sub = slotLine(row, r)
 	row.item:Set(r.c.inst, sub)
 	row.gain:SetText(S.Signed(r.gain))
-	local pct = S.Pct(r.gain, r.base)
+	local pct = r.consumable and "" or S.Pct(r.gain, r.base)
 	local subGain = pct ~= "" and pct or (r.empty and "empty" or "")
 	local hasSub = subGain ~= ""
 	S.Place(row.gain, "LEFT", COL.gain, hasSub and 6 or 0, COL.gainW)
@@ -187,6 +192,37 @@ function P.Tooltip(row)
 	local r = row.d
 	local ctx = ctxNow()
 	if not (r and ctx) then return end
+	if r.consumable and GameTooltip then
+		local m = r.consumable.meta
+		row.psgItemTip = true
+		GameTooltip:SetOwner(row, "ANCHOR_RIGHT")
+		if GameTooltip.SetItemByID then
+			GameTooltip:SetItemByID(r.c.inst.id)
+		else
+			GameTooltip:SetText(m.name, 1, 0.82, 0)
+		end
+		local clines = ns.Consumables and ns.Consumables.TooltipLines(r.c.inst.id, ctx, true)
+		if clines then
+			GameTooltip:AddLine(" ")
+			for _, l in ipairs(clines) do
+				local a, b = l[3] or C.sub, l[4] or C.sub
+				if l[2] then
+					GameTooltip:AddDoubleLine(l[1], l[2], a[1], a[2], a[3], b[1], b[2], b[3])
+				else
+					GameTooltip:AddLine(l[1], a[1], a[2], a[3], true)
+				end
+			end
+		end
+		GameTooltip:AddDoubleLine("Auction (cheapest)", S.Money(r.price), C.label[1], C.label[2], C.label[3], 1, 1, 1)
+		GameTooltip:AddDoubleLine("Gain per gold", format("%+.2f", r.value or 0), C.label[1], C.label[2], C.label[3], C.green[1], C.green[2], C.green[3])
+		if m.dur and m.dur > 0 and r.price > 0 then
+			local perHr = math.floor(r.price * (60 / m.dur) + 0.5)
+			GameTooltip:AddDoubleLine("Cost per hour (" .. m.dur .. "m buff)", S.Money(perHr), C.label[1], C.label[2], C.label[3], C.gold[1], C.gold[2], C.gold[3])
+		end
+		GameTooltip:AddLine("Click: open listings in the auction house", C.label[1], C.label[2], C.label[3], true)
+		GameTooltip:Show()
+		return
+	end
 	local band = r.at and ns.Context.At(r.at, ctx) or ctx
 	local extra = { "Auction house: " .. S.Money(r.price) .. (r.quantity and r.quantity > 1 and format(" (cheapest of %d)", r.quantity) or " (cheapest)") }
 	if r.empty then extra[#extra + 1] = "Fills an empty equipment slot" end
@@ -253,6 +289,7 @@ function P.SetNext(r)
 		b.tip = "The other half of the weapon set: " .. name .. "'s listings"
 	end
 	b:SetShown(r ~= nil)
+	if P.frame and P.frame.minGainBox then P.frame.minGainBox:SetShown(r == nil) end
 end
 
 local function make(row)
@@ -322,7 +359,7 @@ function P.StatusText()
 	if s then return s end
 	local ctx = ctxNow()
 	if not ctx then return "No weights for this character." end
-	local ahead = ns.Options.View().ahead
+	local ahead = ns.Options.NumericAhead and ns.Options.NumericAhead() or (type(ns.Options.View().ahead) == "number" and ns.Options.View().ahead or 0)
 	return format("Gear you can wear up to level %d (look ahead %d)", math.min(60, ctx.level + ahead), ahead)
 end
 
@@ -401,13 +438,21 @@ end
 
 -- Rows per slot key in the results -> counts (dual-wield one-handers that upgrade both hands count
 -- under both Main hand and Off hand so either slot can be filtered cleanly).
+local function passesMinGain(r)
+	return minGain <= 0 or ((r.gain or 0) >= minGain - 1e-6)
+end
 local function slotCounts()
 	local n = {}
 	for _, r in ipairs(ns.AH.Rows()) do
-		local k = r.slot and r.slot.key
-		if k then n[k] = (n[k] or 0) + 1 end
-		local ak = r.alt and r.alt.slot and r.alt.slot.key
-		if ak and ak ~= k then n[ak] = (n[ak] or 0) + 1 end
+		if passesMinGain(r) then
+			local k = r.slot and r.slot.key
+			if k then n[k] = (n[k] or 0) + 1 end
+		end
+		if r.alt and passesMinGain(r.alt) then
+			local k = r.slot and r.slot.key
+			local ak = r.alt.slot and r.alt.slot.key
+			if ak and ak ~= k then n[ak] = (n[ak] or 0) + 1 end
+		end
 	end
 	return n
 end
@@ -416,6 +461,14 @@ end
 function P.SlotList()
 	local n = slotCounts()
 	local out = { { text = "All slots", value = "all" } }
+	if ns.AH.ScanKind and ns.AH.ScanKind() == "consumables" and ns.Consumables then
+		for _, cdef in ipairs(ns.Consumables.Categories()) do
+			if n[cdef.key] or cdef.key == slotFilter then
+				out[#out + 1] = { text = format("%s (%d)", cdef.label, n[cdef.key] or 0), value = cdef.key }
+			end
+		end
+		return out
+	end
 	for _, def in ipairs(ns.Browser.SLOTS) do
 		if n[def.key] or def.key == slotFilter then
 			out[#out + 1] = { text = format("%s (%d)", def.short or def.label, n[def.key] or 0), value = def.key }
@@ -429,16 +482,43 @@ function P.SetSlot(key)
 	P.Refresh(true)
 end
 
+local function syncMinGainUI(skipText)
+	local f = P.frame
+	if not (f and f.minGain) then return end
+	if not skipText then
+		local txt = minGain > 0 and format("%g", minGain) or ""
+		if f.minGain:GetText() ~= txt then f.minGain:SetText(txt) end
+	end
+	local active = minGain > 0
+	local focused = f.minGain.HasFocus and f.minGain:HasFocus()
+	S.SetBorder(f.minGain.border, (focused or active) and C.gold or C.ddBorder)
+	if f.minGainPlaceholder then
+		local t = f.minGain:GetText() or ""
+		f.minGainPlaceholder:SetShown(t == "" and not focused)
+	end
+	if f.minGainClear then f.minGainClear:SetShown(active) end
+end
+function P.MinGain() return minGain end
+function P.SetMinGain(v, skipText)
+	local n = tonumber(v)
+	minGain = (n and n > 0) and n or 0
+	syncMinGainUI(skipText)
+	P.Refresh(true)
+end
+
 -- top: back to the top of the list (a new slot filter); else the scroll position stays
 function P.Refresh(top)
 	local f = P.frame
 	if not (f and f:IsShown()) then return end
 	local scanning = ns.AH.Scanning()
+	local isCons = ns.AH.ScanKind and ns.AH.ScanKind() == "consumables"
 	local stale = not scanning and ns.AH.IsStale()
-	-- the chosen slot has nothing left after a scan: all slots again
-	if slotFilter and not scanning and not slotCounts()[slotFilter] then slotFilter = nil end
-	f.scan.label:SetText(scanning and "Cancel" or (stale and "Refresh scan" or "Scan for upgrades"))
+	-- the chosen slot has nothing left after a scan: all slots again (keep when filtering by min gain)
+	if slotFilter and not scanning and minGain <= 0 and not slotCounts()[slotFilter] then slotFilter = nil end
+	local idleLabel = isCons and "Scan consumables" or "Scan for upgrades"
+	f.scan.label:SetText(scanning and "Cancel" or (stale and "Refresh scan" or idleLabel))
 	S.SetColours(f.scan, scanning and S.CTA_CANCEL or (stale and S.CTA_STALE or S.CTA))
+	if f.consBtn then S.SetColours(f.consBtn, isCons and S.SORT_ON or S.SORT) end
 	f.scan.tip = scanning and "Stop the scan (what it found so far stays)"
 		or (stale and "These prices are from an earlier scan — click to run a fresh auction house scan"
 			or "Search the auction house for gear you can wear (a few searches, one at a time); upgrades are listed here")
@@ -474,7 +554,7 @@ function P.Refresh(top)
 	local src = ns.AH.ForSlot and ns.AH.ForSlot(slotFilter) or ns.AH.Rows()
 	local list = {}
 	for _, r in ipairs(ns.AH.Sort(src, sortBy, sortAsc)) do
-		if not slotFilter or (r.slot and r.slot.key == slotFilter) then
+		if (not slotFilter or (r.slot and r.slot.key == slotFilter)) and passesMinGain(r) then
 			list[#list + 1] = r
 			r.index = #list
 		end
@@ -487,6 +567,11 @@ function P.Refresh(top)
 	if f.slot:IsEnabled() ~= ready then S.SetEnabled(f.slot, ready) end
 	f.slot.tip = ready and "Show the upgrades for one slot (the sort still applies)"
 		or "Scan first: then pick a slot to show"
+	if minGain > 0 and #ns.AH.Rows() > 0 then
+		f.empty:SetText(format("No items with gain >= %g.", minGain))
+	else
+		f.empty:SetText("No upgrades for sale right now.")
+	end
 	f.empty:SetShown(#list == 0 and not scanning and ns.AH.Status() ~= nil)
 end
 
@@ -576,9 +661,74 @@ local function create(ahf)
 	f.slot = S.Dropdown(f, P.SLOT_W, 22, P.SlotList, function(v) return (slotFilter or "all") == v end, P.SetSlot)
 	f.slot:SetPoint("TOPLEFT", P.SLOT_X, -76)
 	f.slot.tip = "Show the upgrades for one slot (the sort still applies)"
-	f.next = S.Button(f, "", P.NEXT_W, 22, function() if P.nextFor then P.OpenPartner(P.nextFor) end end, S.ACTION)
+	f.next = S.Button(f, "", P.NEXT_W - 96, 22, function() if P.nextFor then P.OpenPartner(P.nextFor) end end, S.ACTION)
 	f.next:SetPoint("TOPLEFT", P.NEXT_X, -76)
 	f.next:Hide()
+
+	-- Min gain filter tucked neatly between Slot dropdown and Consumables toggle (swaps out when Next partner shows)
+	local mgBox = CreateFrame("Frame", nil, f)
+	mgBox:SetPoint("TOPLEFT", P.NEXT_X, -76)
+	mgBox:SetSize(178, 22)
+	f.minGainBox = mgBox
+	local mgLbl = S.Text(mgBox, 11, C.label)
+	mgLbl:SetPoint("LEFT", 4, 0)
+	mgLbl:SetText("Min gain")
+	local mg = CreateFrame("EditBox", nil, mgBox)
+	mg:SetPoint("LEFT", 58, 0)
+	mg:SetSize(64, 22)
+	if mg.SetAutoFocus then mg:SetAutoFocus(false) end
+	if mg.SetMaxLetters then mg:SetMaxLetters(6) end
+	if mg.SetTextInsets then mg:SetTextInsets(6, 6, 0, 0) end
+	if mg.SetFont then mg:SetFont(S.FONT, 11, "") end
+	if mg.SetTextColor then mg:SetTextColor(C.text[1], C.text[2], C.text[3]) end
+	if mg.SetJustifyH then mg:SetJustifyH("CENTER") end
+	mg.bg = S.Fill(mg, C.dd, 1)
+	mg.border = S.Border(mg, C.ddBorder)
+	local mgPh = S.Text(mg, 11, C.dim)
+	mgPh:SetPoint("CENTER", 0, 0)
+	mgPh:SetText("0")
+	f.minGainPlaceholder = mgPh
+	mg:SetScript("OnTextChanged", function(self, user)
+		if not user then return end
+		local raw = self:GetText() or ""
+		local clean = raw:gsub("[^%d%.]", "")
+		-- allow at most one decimal point
+		local dot = clean:find(".", 1, true)
+		if dot then clean = clean:sub(1, dot) .. clean:sub(dot + 1):gsub("%.", "") end
+		if clean ~= raw then self:SetText(clean) end
+		P.SetMinGain(clean, true)
+	end)
+	mg:SetScript("OnEnterPressed", function(self) self:ClearFocus() end)
+	mg:SetScript("OnEscapePressed", function(self) self:ClearFocus() end)
+	mg:SetScript("OnEditFocusGained", function(self)
+		self:HighlightText()
+		syncMinGainUI(true)
+	end)
+	mg:SetScript("OnEditFocusLost", function() syncMinGainUI(true) end)
+	mg:SetScript("OnEnter", function(self)
+		GameTooltip:SetOwner(self, "ANCHOR_TOP")
+		GameTooltip:AddLine("Minimum upgrade gain to show (points of your spec's main stat, e.g. 5 or 10). Helpful when sorting by Gain/g or Price.", 1, 1, 1, true)
+		GameTooltip:Show()
+	end)
+	mg:SetScript("OnLeave", GameTooltip_Hide)
+	f.minGain = mg
+	f.minGainClear = S.Button(mgBox, "X", 20, 22, function()
+		if f.minGain.ClearFocus then f.minGain:ClearFocus() end
+		P.SetMinGain(0)
+	end, S.CLOSE)
+	f.minGainClear:SetPoint("LEFT", 126, 0)
+	f.minGainClear.tip = "Clear minimum gain filter"
+	f.minGainClear:Hide()
+
+	f.consBtn = S.Button(f, "Consumables", 90, 22, function()
+		if not (ns.AH and ns.AH.SetScanKind) then return end
+		P.SetNext(nil)
+		slotFilter = nil
+		ns.AH.SetScanKind(ns.AH.ScanKind() == "consumables" and "gear" or "consumables")
+		P.Refresh(true)
+	end, S.SORT)
+	f.consBtn:SetPoint("TOPRIGHT", -8, -76)
+	f.consBtn.tip = "Switch between Gear upgrades and simulated Consumable deals (Gain per gold)"
 
 	local head = CreateFrame("Frame", nil, f)
 	head:SetPoint("TOPLEFT", 4, -104)
@@ -692,6 +842,8 @@ ns.On("AH_CHANGED", function()
 		ns.Window.ReleaseItemTip()
 		P.SetNext(nil)
 		slotFilter = nil -- the AH closed: all slots on the next visit
+		minGain = 0
+		syncMinGainUI()
 		topNext = false
 		S.SetList(P.list, {})
 	end

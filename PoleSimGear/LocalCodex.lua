@@ -111,6 +111,8 @@ local function decodeSource(entry, skills)
 		return npc and { type = "vendor", npc = npc, cost = tonumber(p[2]), limited = p[3] == "1" } or nil
 	elseif kind == "w" then
 		return { type = "world", minLevel = tonumber(p[1]), maxLevel = tonumber(p[2]) }
+	elseif kind == "f" then
+		return { type = "raid_tbd", tag = p[1] ~= "" and p[1] or "p1_raid" }
 	end
 	return nil
 end

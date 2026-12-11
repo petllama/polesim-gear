@@ -317,4 +317,71 @@ return {
 		for _, v in ipairs(at46) do if v.ok then anyOk = true end end
 		T.eq(anyOk, true, "available at level 46 (il 51 <= 46 + 5)")
 	end,
+	-- Sentinel rl = 1 items with high item level (e.g. Earthshaker-like rl=1, il=30) from unknown-level
+	-- world drops or other level-less sources are gated by LevelLessGate; quest and craft sources whose
+	-- own level fits are NOT blocked by LevelLessGate.
+	level_less_rl1_sources = function()
+		local S = T.addon(FILES).Sources
+		local worldCodex = {
+			Item = function() return { quality = 4, sources = { { type = "world" } } } end,
+		}
+		local earthshakerLike = { q = 4, rl = 1, il = 30 }
+		local at20 = S.For(288900, worldCodex, player, 20, earthshakerLike)
+		T.eq(#at20, 1)
+		T.eq(at20[1].ok, false, "unknown-level world drop blocked at 20")
+		T.eq(at20[1].why, "item level 30")
+		local at25 = S.For(288900, worldCodex, player, 25, earthshakerLike)
+		T.eq(#at25, 1)
+		T.eq(at25[1].ok, true, "unknown-level world drop allowed at 25 (il 30 <= 25 + 5)")
+		T.eq(at25[1].why, nil)
+
+		-- All other level-less sources (vendor, object, raid_tbd, drop with nil npcLevel) also gate rl = 1.
+		local levelLessCodex = {
+			Item = function()
+				return {
+					quality = 4,
+					sources = {
+						{ type = "vendor", npc = 3 },
+						{ type = "object", object = 10 },
+						{ type = "raid_tbd", tag = "p1_raid" },
+						{ type = "drop", npc = 99, instance = "DM" },
+					},
+				}
+			end,
+			Npc = function(id) return id == 3 and { name = "Vendor" } or nil end,
+			Object = function() return { name = "Chest", instance = "DM" } end,
+			Instance = function() return { name = "The Deadmines", kind = "dungeon" } end,
+		}
+		local rl1Hi = { q = 4, rl = 1, il = 40 }
+		local blocked = S.For(289303, levelLessCodex, player, 19, rl1Hi)
+		T.eq(#blocked, 4)
+		for _, v in ipairs(blocked) do
+			T.eq(v.ok, false, "level-less source blocked at 19: " .. tostring(v.text))
+			T.eq(v.why, "item level 40")
+		end
+		local allowed = S.For(289303, levelLessCodex, player, 35, rl1Hi)
+		T.eq(#allowed, 4)
+		for _, v in ipairs(allowed) do
+			T.eq(v.ok, true, "level-less source allowed at 35: " .. tostring(v.text))
+		end
+
+		-- Quest and craft sources have their own level gate and are NOT blocked by LevelLessGate for rl = 1.
+		local leveledCodex = {
+			Item = function()
+				return {
+					quality = 4,
+					sources = {
+						{ type = "quest", quest = 100 },
+						{ type = "craft", skill = 90, profession = "Blacksmithing" },
+					},
+				}
+			end,
+			Quest = function(id) return { id = id, title = "Low Quest", level = 20, zone = 40 } end,
+			Zone = function() return { name = "Westfall" } end,
+		}
+		local leveled = S.For(999999, leveledCodex, player, 20, rl1Hi)
+		T.eq(#leveled, 2)
+		T.eq(leveled[1].kind, "quest"); T.eq(leveled[1].ok, true, "rl=1 quest reward not blocked by LevelLessGate")
+		T.eq(leveled[2].kind, "crafted"); T.eq(leveled[2].ok, true, "rl=1 craft not blocked by LevelLessGate")
+	end,
 }

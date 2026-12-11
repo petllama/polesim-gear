@@ -575,4 +575,44 @@ return {
 		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
 		fx.cleanup()
 	end,
+	-- Min gain input filters rows by gain >= N, updates slot dropdown counts, swaps with Next partner, and resets on close.
+	min_gain_filter = function()
+		local fx = setup(RESULTS)
+		local P, U = scanned(fx), fx.U
+		local all = U.rows(P.list)
+		T.eq(#all, 3)
+		T.eq(P.MinGain(), 0)
+		T.eq(P.frame.minGainClear:IsShown(), false)
+		-- Set min gain strictly between the middle and top row's gains
+		local cutoff = (all[1].d.gain + all[2].d.gain) / 2
+		P.frame.minGain:SetText(string.format("%.1f", cutoff))
+		P.frame.minGain.scripts.OnTextChanged(P.frame.minGain, true)
+		T.ok(P.MinGain() > 0)
+		T.eq(P.frame.minGainClear:IsShown(), true)
+		local filtered = U.rows(P.list)
+		T.eq(#filtered, 1, "only top upgrade passes min gain")
+		T.eq(filtered[1].d.c.inst.id, all[1].d.c.inst.id)
+		-- Very high min gain shows informative empty message
+		P.SetMinGain(9999)
+		T.eq(#U.rows(P.list), 0)
+		T.eq(P.frame.empty:IsShown(), true)
+		T.ok(P.frame.empty.text:find("9999", 1, true), P.frame.empty.text)
+		-- Clear button resets to 0 and restores all rows
+		P.frame.minGainClear:Click()
+		T.eq(P.MinGain(), 0)
+		T.eq(P.frame.minGainClear:IsShown(), false)
+		T.eq(#U.rows(P.list), 3)
+		-- Next partner button temporarily hides Min gain box so they never overlap
+		P.SetNext({ partner = { c = { inst = { name = "Partner Orb" } } } })
+		T.eq(P.frame.next:IsShown(), true)
+		T.eq(P.frame.minGainBox:IsShown(), false)
+		P.SetNext(nil)
+		T.eq(P.frame.minGainBox:IsShown(), true)
+		-- AH close resets min gain back to 0
+		P.SetMinGain(5)
+		fx.ns._frame.scripts.OnEvent(fx.ns._frame, "AUCTION_HOUSE_CLOSED")
+		T.eq(P.MinGain(), 0)
+		T.eq(#U.overflows(P.frame), 0, table.concat(U.overflows(P.frame), "; "))
+		fx.cleanup()
+	end,
 }

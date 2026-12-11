@@ -451,4 +451,46 @@ return {
 		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
 		unclient()
 	end,
+	-- Ring tooltips compare against BOTH equipped rings (Ring 1 & Ring 2) in the docked card.
+	ring_comparison_shows_both_rings = function()
+		local ns, GT = client()
+		local U = require("ui")
+		local oldCreate, oldParent = _G.CreateFrame, _G.UIParent
+		_G.UIParent = U.new("Frame", nil, "UIParent")
+		_G.CreateFrame = function(kind, name, parent, template) return U.new(kind, parent, name, template) end
+		GT.GetObjectType = function() return "GameTooltip" end
+		local ctx = {
+			cls = "priest", spec = "shadow", mode = "questing", ref = "spShadow",
+			lo = 20, band = { upTo = 29 }, level = 26, w = { sta = 0.525 },
+			worn = {
+				[11] = { inst = { id = 101, name = "Horn Ring", inv = 11 }, score = 2.4 },
+				[12] = { inst = { id = 102, name = "Skull Ring", inv = 11 }, score = 1.6 },
+			},
+		}
+		local ringInst = { id = 103, inv = 11, c = 4, sc = 0, cm = 0, name = "Meadow Ring of Stamina", rl = 17, stats = { sta = 4 }, armor = 0, dps = 0 }
+		local cmp = { score = 2.1, gain = 0.5, base = 1.6, slot = 12, note = "against your weaker one" }
+		local rows = ns.Tooltip.RingRows(cmp, ringInst, ctx)
+		T.eq(#rows, 2, "both rings returned")
+		T.eq(rows[1].left, "Ring 1: Horn Ring")
+		T.eq(rows[1].right, "-0.3 (-12%)")
+		T.eq(rows[2].left, "Ring 2: Skull Ring")
+		T.eq(rows[2].right, "+0.5 (+31%)")
+		-- Unique match marks the non-matching slot as unique
+		local urows = ns.Tooltip.RingRows({ score = 2.5, gain = 0.1, base = 2.4, slot = 11, note = "unique: replaces the one you wear" }, ringInst, ctx)
+		T.eq(urows[1].right, "+0.1 (+4%)")
+		T.eq(urows[2].right, "unique")
+		-- Equipped ring returns empty (no redundant comparison box)
+		T.eq(#ns.Tooltip.RingRows({ score = 2.4, gain = 0, base = 2.4, slot = 11, equipped = true }, ringInst, ctx), 0)
+		-- Docked card renders both ring rows inside detailBox
+		local row = { c = { score = 2.1, inst = ringInst }, gain = 0.5, base = 1.6, slot = { key = "finger2", slot = 12 }, note = "against your weaker one" }
+		T.eq(ns.Tooltip.ShowRowCard(GT, row, ctx, ctx, false), true)
+		local d = _G.UIParent.children[#_G.UIParent.children]
+		T.eq(d.detailBox:IsShown(), true, "detail box shown for ring comparison")
+		T.eq(d.detailRows[1].l.text, "Ring 1: Horn Ring")
+		T.eq(d.detailRows[1].r.text, "-0.3 (-12%)")
+		T.eq(d.detailRows[2].l.text, "Ring 2: Skull Ring")
+		T.eq(d.detailRows[2].r.text, "+0.5 (+31%)")
+		_G.CreateFrame, _G.UIParent = oldCreate, oldParent
+		unclient()
+	end,
 }

@@ -1,5 +1,11 @@
 # In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.8.1 (section Z on a dual-spec character; section W in a dungeon group as a healer)
 
+**1.0.0 over 0.9.6:** **FULL GAME RESTART required** (new files `Consumables.lua`, `Data/Consumables.lua`, `TabConsumables.lua`; `/reload` is not enough). Major 1.0.0 release featuring simulated Consumables across all 7 modes, Phase 1 Raid Loot (`1.60.1.71346`), full Set Bonus scoring & BiS optimization, and Gear Plan / QoL upgrades:
+- **Simulated Consumables (all 7 modes):** New **Consumables** tab with a **Best by Slot** prep checklist covering flasks, elixirs, food, scrolls, weapon imbues, and utility consumables across all 7 weight modes (`Open World Questing`, `Dungeon DPS`, `Dungeon Healing`, `Dungeon Tank`, `Raid DPS`, `Raid Healing`, `Raid Tank`). Includes consumable tooltips with score gains, a dedicated **AH Consumables** scanner with a **Min gain** filter, `+#` score badges across bags, bank, crafting, merchants, mail, loot, and quest rewards, **`Hyjal / Barrow Deeps`** zone tags, and an **`Event: Off/On`** seasonal toggle.
+- **Phase 1 Raid Loot (`1.60.1.71346`) & Clean PvE Database:** Added **+391 Phase 1 items** and **300+ delta-simmed procs/relics** (including newly scored pre-raid relics and trinkets). Enforces a strict **Phase 1 gate** (no AQ/Naxx/MC/P2+ leaks), filters out PvP items and PvP sets, strips QA/DNT/placeholder items, and adds a **Raids** source filter (`p1_raid` drops plus Onyxia's Head quests gated behind Raids).
+- **Set Bonuses (Option A + Option B):** Live **worn-aware marginal complete/break set-bonus math** (Option A) across tooltips, upgrade arrows, Auction House scans, equip prompts, and Gear Plan comparisons, paired with a **from-scratch set-bundle BiS optimizer** (Option B) across **66 Phase 1 PvE sets** (T0.5, Devilsaur, Tier 1, etc.).
+- **Gear Plan & QoL:** Added a **`"Level 60 (Endgame)"` Look Ahead** preview for leveling characters, switched Gear Plan to **straight BiS by default** (`preferQuest` opt-in in Settings, automatically suppressed at 60/endgame), added **dual-ring tooltip comparison**, and refreshed weights with the **Dec 8–9 WoW: Forever hotfixes** (Hunter/Warlock pets, Summon Hawk, Undead Touch of the Grave, and Judgement of Wisdom in Raid DPS).
+
 **0.9.6 over 0.9.5:** No new files: `/reload` is enough. Localized combat XP parser hotfix:
 - **Fixed `Record.lua:533: invalid capture index` on localized WoW clients (Issue #2):** Replaced the regex-chained `COMBATLOG_XPGAIN_*` conversion in `Record.ParseXP` with a proper tokenizing converter (`Record.XPPattern`) that handles standard (`%s`/`%d`), positional (`%1$s`/`%2$d`), and reordered format placeholders, literal `%%`, and Lua pattern metacharacters, capturing only argument 2 (total XP gained) so non-English clients no longer throw a Lua error on mob kills (thanks @Syntax555!).
 
@@ -321,7 +327,7 @@ pick of yours, the Gear Plan suggests an upgrade from an **upcoming quest of you
 turn-in ahead on the active guide, another open tab or the next guide; quest level and the item's level
 at most your level + 2) over the best overall (a dungeon drop, a craft); the row says "near quest" and
 "BiS +N", the tooltip "Best overall: <item> +N (<source>)". Quests not on your guide never replace the
-best. Settings: "Prefer upgrades from upcoming guide quests (within 2 levels)" (on) turns it off. Check:
+best. Settings: "Prefer upcoming guide quests (within 2 levels, when at least half as good)" (off by default) turns it on. Check:
 K23.
 
 **0.3.3 over 0.3.2** (no new files: `tools/install.sh` then `/reload` is enough): a quest reward that one
@@ -805,8 +811,8 @@ Expected: `live 75` (your step) and lines like `1234 in 3 steps`. Then:
   guide your active one hands off to, turns that quest in ahead of where that tab is; then it names the
   guide ("<guide>, in N steps" / "next guide: <guide>"). Nothing on any guide: no tag (as before).
 
-**K23. Upcoming guide quests over BiS (0.3.4).** Polestar's guide on a stretch with quest turn-ins
-ahead (K22), window open (Gear Plan). The slots whose suggestion is a near guide quest:
+**K23. Upcoming guide quests over BiS (0.3.4, opt-in).** Polestar's guide on a stretch with quest turn-ins
+ahead (K22), window open; in Settings, tick "Prefer upcoming guide quests (within 2 levels, when at least half as good)" (off by default), then open Gear Plan. The slots whose suggestion is a near guide quest:
 
 ```
 /run local W=PoleSimGear.Window for _,s in ipairs(PoleSimGear.Browser.SLOTS) do local k,n=W.SuggestedKey(s.key) if n then print(s.key,k,"near quest") end end
@@ -825,7 +831,7 @@ beats what you wear. Then:
   than half the gain of the best, so not suggested)" (the Feral report: Spellshifter Rod +5.9 no longer
   hides a +124.7 BiS);
 - Settings: untick "Prefer upcoming guide quests (within 2 levels, when at least half as good)": the Gear
-  Plan shows the best overall again (no "near quest"); tick it again.
+  Plan shows the best overall again (no "near quest").
 
 **K24. Weapon set (0.3.5).** Wearing a staff (e.g. Wind Rider Staff), window open (Gear Plan, All gear):
 

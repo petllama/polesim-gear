@@ -165,6 +165,9 @@ return {
 		end
 		local _, _, fgY = f.filterGroup:GetPoint(1)
 		T.ok(prevBottom <= -fgY, "nav buttons clear the filter group: " .. prevBottom .. " <= " .. (-fgY))
+		local fgBottom = -fgY + f.filterGroup.h
+		local scoreTop = f.rail.h - 8 - f.header.scoreCard.h
+		T.ok(fgBottom <= scoreTop, "filter group clears gear score card at min height: " .. fgBottom .. " <= " .. scoreTop)
 		fx.done()
 	end,
 	-- Settings switches: every label fits its click area (labels have no width, so U.overflows misses
@@ -193,7 +196,7 @@ return {
 		local f = fx.open()
 		for _, size in ipairs({ { 980, 600 }, { 780, 500 }, { 1300, 760 } }) do
 			resize(f, size[1], size[2])
-			for _, key in ipairs({ "slot", "sources", "weights", "settings" }) do
+			for _, key in ipairs({ "slot", "sources", "weights", "consumables", "settings" }) do
 				local p = fx.tab(key)
 				for _, box in ipairs({ p.list, p.groups, p.detail }) do
 					if box and box.provided then U.rows(box, 12) end
@@ -207,6 +210,8 @@ return {
 			local src = ns.Window.Panel("sources")
 			T.eq(src.detail.w + leftOf(src.detail) + 10, f.content.w, "the detail list takes the rest")
 			T.eq(src.groups.h, f.content.h - 30)
+			local lastPill = src.pills[#src.pills]
+			T.ok(leftOf(lastPill) + lastPill.w <= f.content.w, "sources pills fit width " .. size[1])
 			T.eq(ns.Window.Panel("weights").list.h, f.content.h - 66)
 		end
 		fx.done()

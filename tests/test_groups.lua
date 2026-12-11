@@ -95,4 +95,22 @@ return {
 		local g = G.Build(m, 0, { Zone = function() return nil end })
 		T.eq(g.vendor[1].name, "Unknown zone")
 	end,
+	raid_grouping = function()
+		local G = T.addon(FILES).Groups
+		local r1 = { kind = "raid", instanceKey = "phase1-raid-tbd", where = "Phase 1 Raid (source TBD)", text = "Phase 1 Raid (source TBD)", ok = true }
+		local r2 = { kind = "raid", instanceKey = "onyxias-lair", where = "Onyxia's Lair", questId = 7491, title = "For All To See", level = 60, text = "Quest: For All To See (60), a choice", ok = true }
+		local m = { level = 60, coming = {}, now = { head = { row(279484, 15, { r1 }) }, neck = { row(18404, 12, { r2 }) } } }
+		local raidCodex = {
+			Instance = function(k)
+				if k == "onyxias-lair" then return { name = "Onyxia's Lair", kind = "raid", levels = { 60, 60 } } end
+				return nil
+			end,
+		}
+		local g = G.Build(m, 0, raidCodex)
+		T.eq(#g.dungeon, 0, "raid items are not grouped under dungeons")
+		T.eq(#g.quest, 0, "Onyxia raid quest is not grouped under quests")
+		T.eq(#g.raid, 2, "two raid groups")
+		T.eq(g.raid[1].key, "phase1-raid-tbd"); T.eq(g.raid[1].name, "Phase 1 Raid (source TBD)"); T.eq(g.raid[1].count, 1)
+		T.eq(g.raid[2].key, "onyxias-lair"); T.eq(g.raid[2].name, "Onyxia's Lair"); T.eq(g.raid[2].levels, "60-60"); T.eq(g.raid[2].count, 1)
+	end,
 }

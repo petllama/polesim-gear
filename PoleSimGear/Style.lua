@@ -91,15 +91,15 @@ Style.STAT_SHORT = { sp = "Spell damage", spShadow = "Shadow damage", spHoly = "
 Style.KIND_ICON = {
 	quest = "Interface\\GossipFrame\\AvailableQuestIcon", dungeon = "Interface\\Icons\\INV_Misc_Bone_HumanSkull_01",
 	crafted = "Interface\\Icons\\Trade_BlackSmithing", vendor = "Interface\\Icons\\INV_Misc_Coin_01",
-	world = "Interface\\Icons\\INV_Misc_Bag_10",
+	world = "Interface\\Icons\\INV_Misc_Bag_10", raid = "Interface\\Icons\\INV_Misc_Head_Dragon_01",
 }
-Style.KIND_LABEL = { quest = "Quest", dungeon = "Dungeon", crafted = "Crafting", vendor = "Vendor", world = "BoE / World" }
--- the Source columns (Gear Plan, Slot Upgrades): fallback short words when a dungeon name or profession is absent
-Style.KIND_SHORT = { quest = "Quest", dungeon = "Dungeon", crafted = "Craft", vendor = "Vendor", world = "World" }
--- Display label for a source in Gear Plan / Slot Upgrades: dungeon name for dungeons, profession for crafts, else KIND_SHORT.
+Style.KIND_LABEL = { quest = "Quest", dungeon = "Dungeon", crafted = "Crafting", vendor = "Vendor", world = "BoE / World", raid = "Raid" }
+-- the Source columns (Gear Plan, Slot Upgrades): fallback short words when a dungeon/raid name or profession is absent
+Style.KIND_SHORT = { quest = "Quest", dungeon = "Dungeon", crafted = "Craft", vendor = "Vendor", world = "World", raid = "Raid" }
+-- Display label for a source in Gear Plan / Slot Upgrades: dungeon/raid name for dungeons/raids, profession for crafts, else KIND_SHORT.
 function Style.SourceLabel(s)
 	if not s then return "" end
-	if s.kind == "dungeon" and type(s.where) == "string" and s.where ~= "" then return s.where end
+	if (s.kind == "dungeon" or s.kind == "raid") and type(s.where) == "string" and s.where ~= "" then return s.where end
 	if s.kind == "crafted" and type(s.profession) == "string" and s.profession ~= "" then return s.profession end
 	return Style.KIND_SHORT[s.kind] or ""
 end

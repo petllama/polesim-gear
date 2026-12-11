@@ -180,4 +180,156 @@ return {
 		ns.Fire("SCORES_CHANGED")
 		T.eq(char.plan.shadow.head, nil)
 	end,
+	-- preferQuest applies ONLY when leveling (< 60) in "questing" mode outside endgame preview.
+	-- At level >= 60, Plan.Resolve / Plan.NearQuest / Plan.NearSource must suppress near quests
+	-- (and nearAlt hints) so true BiS is always suggested.
+	near_quest_endgame_and_mode_suppression = function()
+		local ns = T.addon({ "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua",
+			"Score.lua", "Bands.lua", "Equip.lua", "Sources.lua", "Browser.lua", "Plan.lua" })
+		_G.PoleSimGearDB, _G.PoleSimGearCharDB = {}, {}
+		ns._frame.scripts.OnEvent(ns._frame, "ADDON_LOADED", "PoleSimGear")
+		local P = ns.Plan
+
+		-- PreferQuestAllowed truth table
+		T.eq(P.PreferQuestAllowed(26, "questing", false), true, "L26 questing allowed")
+		T.eq(P.PreferQuestAllowed(59, "questing", false), true, "L59 questing allowed")
+		T.eq(P.PreferQuestAllowed(26, nil, false), true, "default mode is questing")
+		T.eq(P.PreferQuestAllowed(60, "questing", false), false, "L60 suppressed")
+		T.eq(P.PreferQuestAllowed(61, "questing", false), false, "L61 suppressed")
+		T.eq(P.PreferQuestAllowed(26, "questing", true), false, "endgame preview suppressed")
+		T.eq(P.PreferQuestAllowed(26, "dungeon_dps", false), false, "dungeon_dps suppressed")
+		T.eq(P.PreferQuestAllowed(26, "dungeon_heal", false), false, "dungeon_heal suppressed")
+		T.eq(P.PreferQuestAllowed(26, "dungeon_tank", false), false, "dungeon_tank suppressed")
+		T.eq(P.PreferQuestAllowed(60, "raid_dps", false), false, "raid_dps suppressed")
+		T.eq(P.PreferQuestAllowed(60, "raid_heal", false), false, "raid_heal suppressed")
+		T.eq(P.PreferQuestAllowed(60, "raid_tank", false), false, "raid_tank suppressed")
+
+		local function mkRow(id, gain, qLevel)
+			local s = qLevel
+				and { kind = "quest", ok = true, questId = 900 + id, level = qLevel, route = { ahead = 2, guide = "G" } }
+				or { kind = "dungeon", ok = true }
+			return {
+				c = { id = id, inst = { id = id, name = "I" .. id }, kinds = { [s.kind] = true }, sources = { s }, rl = qLevel or 60 },
+				gain = gain,
+			}
+		end
+		local bis = mkRow(1, 10)
+		local qStrong = mkRow(2, 8, 60) -- 80% of BiS
+		local qWeak = mkRow(3, 3, 60) -- 30% of BiS (< NEAR_SHARE)
+
+		-- Level 59 still prefers a strong upcoming route quest within 59 + 2
+		T.eq(P.NearQuest({ bis, qStrong }, 59), qStrong)
+		local e59 = P.Resolve({ bis, qStrong }, nil, 59)
+		T.eq(e59.suggestion.c.id, 2); T.eq(e59.plan.c.id, 2); T.eq(e59.near, true)
+
+		-- Level 60 suppresses NearSource, NearQuest, Resolve near override, and nearAlt hint
+		T.eq(P.NearSource(qStrong, 60), nil, "NearSource nil at 60")
+		T.eq(P.NearQuest({ bis, qStrong }, 60), nil, "NearQuest nil at 60")
+		local e60 = P.Resolve({ bis, qStrong }, nil, 60)
+		T.eq(e60.suggestion.c.id, 1, "L60 suggests BiS"); T.eq(e60.plan.c.id, 1)
+		T.eq(e60.best.c.id, 1); T.eq(e60.near, nil); T.eq(e60.nearAlt, nil)
+		local e60Weak = P.Resolve({ bis, qWeak }, nil, 60)
+		T.eq(e60Weak.suggestion.c.id, 1); T.eq(e60Weak.near, nil); T.eq(e60Weak.nearAlt, nil)
+
+		-- Explicit player pick still honored at level 60 while suggestion stays BiS
+		local e60Pick = P.Resolve({ bis, qStrong }, "2:0", 60)
+		T.eq(e60Pick.plan.c.id, 2); T.eq(e60Pick.isPick, true)
+		T.eq(e60Pick.suggestion.c.id, 1); T.eq(e60Pick.near, nil)
+	end,
+	-- Direct View.PlanEntries / View.Weapons / View.PairedSlots calls enforce the same rule even
+	-- when the caller passes st.preferQuest = true directly at level 60, in preview, or in non-questing modes.
+	view_direct_prefer_quest_suppression = function()
+		local ns = T.addon({ "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua",
+			"Score.lua", "Bands.lua", "Equip.lua", "Sources.lua", "Browser.lua", "Plan.lua", "Wishlist.lua", "View.lua" })
+		_G.PoleSimGearDB, _G.PoleSimGearCharDB = {}, {}
+		ns._frame.scripts.OnEvent(ns._frame, "ADDON_LOADED", "PoleSimGear")
+		local ALL = { quest = true, dungeon = true, crafted = true, vendor = true, world = true, raid = true }
+
+		local function makeModel(level)
+			local function item(id, score, inv, key, qLevel)
+				local s = qLevel
+					and { kind = "quest", ok = true, questId = 800 + id, level = qLevel, route = { ahead = 2, guide = "G" } }
+					or { kind = "dungeon", ok = true }
+				return {
+					c = {
+						id = id, score = score,
+						inst = { id = id, inv = inv, name = "I" .. id },
+						kinds = { [s.kind] = true }, sources = { s }, rl = qLevel or level,
+					},
+					gain = score, base = 0, slot = { key = key, label = key },
+				}
+			end
+			return {
+				level = level,
+				coming = {},
+				now = {
+					head = { item(1, 20, 1, "head"), item(2, 16, 1, "head", level) },
+					finger = { item(11, 20, 11, "finger"), item(12, 16, 11, "finger", level), item(13, 10, 11, "finger") },
+					mainhand = { item(21, 50, 17, "mainhand"), item(22, 40, 17, "mainhand", level) },
+					offhand = { item(31, 15, 23, "offhand"), item(32, 12, 23, "offhand", level) },
+				},
+			}
+		end
+
+		local function findSlot(entries, key)
+			for _, e in ipairs(entries) do if e.def.key == key then return e end end
+		end
+
+		-- Level 26 questing: preferQuest overrides head, ring, and weapons to the route quest
+		local m26 = makeModel(26)
+		local st26 = { spec = "shadow", mode = "questing", preview = false, filters = ALL, ahead = 0, show = "upgrades", preferQuest = true }
+		local es26 = ns.View.PlanEntries(m26, {}, st26)
+		T.eq(findSlot(es26, "head").entry.plan.c.id, 2, "L26 questing head prefers route quest")
+		T.eq(findSlot(es26, "head").entry.near, true)
+		T.eq(findSlot(es26, "mainhand").entry.plan.c.id, 22, "L26 questing weapon prefers route quest")
+		local e1, _ = ns.View.PairedSlots(m26, {}, st26, "finger", 0)
+		T.eq(e1.entry.plan.c.id, 12, "L26 questing ring prefers route quest"); T.eq(e1.entry.near, true)
+		local mh26 = ns.View.Weapons(m26, {}, st26, 0)
+		T.eq(mh26.plan.c.id, 22); T.eq(mh26.near, true)
+
+		-- Level 60 even with st.preferQuest = true: BiS everywhere
+		local m60 = makeModel(60)
+		local st60 = { spec = "shadow", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true }
+		local es60 = ns.View.PlanEntries(m60, {}, st60)
+		T.eq(findSlot(es60, "head").entry.plan.c.id, 1, "L60 head keeps BiS")
+		T.eq(findSlot(es60, "head").entry.near, nil)
+		T.eq(findSlot(es60, "mainhand").entry.plan.c.id, 21, "L60 weapon keeps BiS")
+		local r1_60 = ns.View.PairedSlots(m60, {}, st60, "finger", 0)
+		T.eq(r1_60.entry.plan.c.id, 11, "L60 ring keeps BiS"); T.eq(r1_60.entry.near, nil)
+		local mh60 = ns.View.Weapons(m60, {}, st60, 0)
+		T.eq(mh60.plan.c.id, 21); T.eq(mh60.near, nil)
+
+		-- Preview mode (st.preview = true or st.ahead = "endgame") at level 26: BiS everywhere
+		for _, stPrev in ipairs({
+			{ spec = "shadow", preview = true, filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+			{ spec = "shadow", filters = ALL, ahead = "endgame", show = "upgrades", preferQuest = true },
+		}) do
+			local esP = ns.View.PlanEntries(m26, {}, stPrev)
+			T.eq(findSlot(esP, "head").entry.plan.c.id, 1, "preview head keeps BiS")
+			T.eq(findSlot(esP, "head").entry.near, nil)
+			T.eq(findSlot(esP, "mainhand").entry.plan.c.id, 21, "preview weapon keeps BiS")
+			local rp = ns.View.PairedSlots(m26, {}, stPrev, "finger", 0)
+			T.eq(rp.entry.plan.c.id, 11, "preview ring keeps BiS"); T.eq(rp.entry.near, nil)
+			local mhp = ns.View.Weapons(m26, {}, stPrev, 0)
+			T.eq(mhp.plan.c.id, 21); T.eq(mhp.near, nil)
+		end
+
+		-- Non-questing weight modes (via st.mode or "spec:mode" plan key): BiS everywhere
+		for _, stMode in ipairs({
+			{ spec = "shadow", mode = "dungeon_dps", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+			{ spec = "shadow", mode = "raid_dps", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+			{ spec = "shadow", mode = "dungeon_heal", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+			{ spec = "shadow:dungeon_dps", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+			{ spec = "shadow:raid_dps", filters = ALL, ahead = 0, show = "upgrades", preferQuest = true },
+		}) do
+			local esM = ns.View.PlanEntries(m26, {}, stMode)
+			T.eq(findSlot(esM, "head").entry.plan.c.id, 1, "non-questing mode head keeps BiS")
+			T.eq(findSlot(esM, "head").entry.near, nil)
+			T.eq(findSlot(esM, "mainhand").entry.plan.c.id, 21, "non-questing mode weapon keeps BiS")
+			local rm = ns.View.PairedSlots(m26, {}, stMode, "finger", 0)
+			T.eq(rm.entry.plan.c.id, 11, "non-questing mode ring keeps BiS"); T.eq(rm.entry.near, nil)
+			local mhm = ns.View.Weapons(m26, {}, stMode, 0)
+			T.eq(mhm.plan.c.id, 21); T.eq(mhm.near, nil)
+		end
+	end,
 }

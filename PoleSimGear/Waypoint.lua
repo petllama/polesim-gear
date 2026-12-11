@@ -61,7 +61,7 @@ end
 
 -- A source view (Sources.View) -> { map, x, y (0-1), title } | nil
 function Waypoint.SpotOf(src, codex)
-	if src.kind == "dungeon" then
+	if src.kind == "dungeon" or src.kind == "raid" then
 		local inst = call(codex, "Instance", src.instanceKey)
 		return inst and spot(inst.entrance, inst.name)
 	elseif src.kind == "quest" then
@@ -137,7 +137,7 @@ function Lookup.Modifier() return IsShiftKeyDown and IsShiftKeyDown() and true o
 function Lookup.QuestSource(sources)
 	local route, ok, first
 	for _, s in ipairs(sources or {}) do
-		if type(s) == "table" and s.kind == "quest" and s.questId then
+		if type(s) == "table" and (s.kind == "quest" or s.kind == "raid") and s.questId then
 			first = first or s
 			if s.ok ~= false then ok = ok or s end
 			if s.route then route = route or s end

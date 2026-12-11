@@ -11,7 +11,7 @@ return {
 		ns.Window.SetTab("sources")
 		local p = ns.Window.Panel("sources")
 		local text = U.texts(p)
-		for _, l in ipairs({ "Dungeons", "Quests", "Crafting", "Vendors", "BoE / World" }) do T.ok(text:find(l .. " %d+"), l .. " in " .. text) end
+		for _, l in ipairs({ "Dungeons", "Raids", "Quests", "Crafting", "Vendors", "BoE / World" }) do T.ok(text:find(l .. " %d+"), l .. " in " .. text) end
 		T.eq(calls, 1)
 		ns.Window.Refresh()
 		T.eq(calls, 1, "cached")

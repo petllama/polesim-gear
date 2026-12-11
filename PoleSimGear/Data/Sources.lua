@@ -3,7 +3,7 @@
 local _, ns = ...
 ns.DATA = ns.DATA or {}
 ns.DATA.sources = {
-	version = "2026.11.2",
+	version = "2026.12.1",
 	items = [===[
 
 60		q6,1;q3903,1
@@ -49,8 +49,8 @@ ns.DATA.sources = {
 778		d476,5.98,
 781		d97,7.8,;d478,3.18,
 785		v844,80,;v1302,80,;v1313,80,;v3490,80,;v3548,80,;v4083,80,;v4878,80,;v8305,80,;v14846,80,
-789		d1210,0.64,;d3295,0.48,;d4789,0.37,;d4803,0.34,;d436,0.3,;d4073,0.19,;d3654,0.17,wailing-caverns;d4802,0.17,;d644,0.06,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-790		d1210,3.51,;d335,0.35,;d436,0.2,;d433,0.15,;d3865,0.14,shadowfang-keep;d4073,0.14,;d4789,0.14,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+789		d1210,0.64,;d3295,0.48,;d4789,0.37,;d4803,0.34,;d436,0.3,;d4073,0.19,;d3654,0.17,wailing-caverns;d4802,0.17,;d3864,0.14,shadowfang-keep;d644,0.06,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+790		d1210,3.51,;d335,0.35,;d436,0.2,;d433,0.15,;d3865,0.14,shadowfang-keep;d4073,0.14,;d4789,0.14,;d3864,0.01,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 791		d1754,13.33,;d15807,5.56,;d1053,0.59,;d2271,0.39,;d682,0.04,;d688,0.02,;d681,0.01,;d2408,0.01,;d604,0,;d697,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w24,59
 792		v74,207,;v959,207,;v1238,207,;v1291,207,;v2264,207,;v3092,207,;v3530,207,;v3611,207,;v3952,207,;v4164,207,;v4175,207,;v5821,207,;v251981,207,;d2264,25,;d3530,,
 793		v74,139,;v959,139,;v1238,139,;v1291,139,;v2264,139,;v3092,139,;v3530,139,;v3611,139,;v3952,139,;v4164,139,;v4175,139,;v5821,139,;d2264,25,;d3530,,
@@ -120,13 +120,13 @@ ns.DATA.sources = {
 928		v225,9860,;v1287,9860,;v1289,9860,;v1348,9860,;v1441,9860,;v3020,9860,;v3360,9860,;v3409,9860,;v3539,9860,;v4086,9860,;v4203,9860,;v4233,9860,;v4602,9860,;v5121,9860,;v11137,9860,;v256507,9860,;v270570,9860,
 929		v1307,300,;v1453,300,;v1457,300,;v2481,300,;v2805,300,;v3134,300,;v3534,300,;v3956,300,;v4083,300,;v4878,300,;v8305,300,;v13476,300,
 934		d1144,0.41,;d2254,0.21,;d2243,0.18,;d2253,0.04,;d684,0.03,;d689,0.02,;d2569,0.02,;d597,0.01,;d667,0.01,;d2588,0.01,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
-935		d4803,0.34,;d3715,0.22,;d3236,0.15,;d4788,0.05,;d4802,0.03,;d3375,0.02,;w16,26
+935		d4803,0.34,;d3715,0.22,;d3236,0.15,;d4788,0.05,;d4802,0.03,;d3375,0.02,;d3864,,shadowfang-keep;w16,26
 936		d4644,0.21,;d597,0.18,;d2570,0.03,;d772,0.01,;d2246,0.01,;d2287,0.01,;d2588,0.01,;d2893,0.01,;d92,0,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 937		d2558,2.38,;d2256,0.03,;d1114,0.02,;d2287,0.02,;d2570,0.02,;d684,0.01,;d772,0.01,;d1082,0.01,;d2254,0.01,;d2588,0.01,;o153462,0.03;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 940		d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d7274,,zulfarrak;d7795,,zulfarrak;d13739,,maraudon;w41,53
 942		d5256,,sunken-temple;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d8319,,sunken-temple;d8336,,sunken-temple;d9439,,blackrock-depths;w47,57
 943		d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d7274,,zulfarrak;d7795,,zulfarrak;w8,54
-944		d10372,1.69,blackrock-spire;d10371,0.05,blackrock-spire;d10319,0.04,blackrock-spire;d10317,0.02,blackrock-spire;d10318,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d9817,0,blackrock-spire;d13996,0,blackwing-lair;d9096,,blackrock-spire;d9197,,blackrock-spire;d9260,,blackrock-spire;d10429,,blackrock-spire;d12460,,blackwing-lair;w55,63
+944		d10372,1.69,blackrock-spire;d10371,0.05,blackrock-spire;d10319,0.04,blackrock-spire;d10317,0.02,blackrock-spire;d10318,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d9817,0,blackrock-spire;d9096,,blackrock-spire;d9197,,blackrock-spire;d9260,,blackrock-spire;d10429,,blackrock-spire;w55,63
 983		q83,
 1008		q46,1
 1009		q417,1
@@ -143,7 +143,7 @@ ns.DATA.sources = {
 1158		q46,1
 1159		q18,1
 1161		q18,1
-1168		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d13996,,blackwing-lair;w52,63
+1168		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w52,63
 1169		d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d7274,,zulfarrak;d7795,,zulfarrak;d13739,,maraudon;w41,53
 1171		q59,1
 1172		q104,1
@@ -160,7 +160,7 @@ ns.DATA.sources = {
 1200		v2116,82,;v3075,82,;v3161,82,;v4559,82,
 1201		v1249,473,;v2046,473,;v3613,473,;v4240,473,;v5106,473,
 1202		v3319,1839,;v3528,1839,;v4187,1839,;v4559,1839,;v4560,1839,;v5107,1839,;v8360,1839,;d3528,,
-1203		d11502,1.68,molten-core;d6109,1.63,;d12397,1.42,;d11583,1.02,blackwing-lair;d10184,0.98,onyxias-lair;d8897,0.17,blackrock-depths;d1787,0.12,;d9045,0.04,blackrock-spire;d9198,0.03,blackrock-spire;d1785,0.01,;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
+1203		d6109,1.63,;d12397,1.42,;d10184,0.98,onyxias-lair;d8897,0.17,blackrock-depths;d1787,0.12,;d9045,0.04,blackrock-spire;d9198,0.03,blackrock-spire;d1785,0.01,;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
 1204		d1550,0.28,;d1562,0.01,;d92,0,;d1557,0,;d2649,0,;d4302,,scarlet-monastery;d4303,,scarlet-monastery;w38,45
 1207		d2793,4.26,;d768,2.13,;d2417,0.48,;d2566,0.39,;d2571,0.39,;d2570,0.36,;d2585,0.33,;d765,0.28,;d4398,0.28,;d4542,0.05,scarlet-monastery;o153462,0.35;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 1211		d423,1,
@@ -170,7 +170,7 @@ ns.DATA.sources = {
 1218		d445,1,
 1219		d424,1,
 1220		d580,5,
-1263		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;d12460,,blackwing-lair;d13996,,blackwing-lair;w55,63
+1263		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;w55,63
 1264		q378,1
 1265		d2717,4,;d1144,0.34,;d1082,0.08,;d765,0.05,;d769,0.02,;d772,0.01,;d2254,0.01,;d2893,0.01,;d92,0,;d667,0,;o153462,0.04;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 1270		q116,
@@ -193,7 +193,7 @@ ns.DATA.sources = {
 1314		d572,75,
 1315		d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;w44,55
 1317		q386,1
-1318		d3866,0.12,shadowfang-keep;d3868,0.06,shadowfang-keep;d3859,0.04,shadowfang-keep;d3863,0.04,shadowfang-keep;d3873,0.04,shadowfang-keep;d3877,0.04,shadowfang-keep;d3865,0.03,shadowfang-keep;d2529,0.02,shadowfang-keep;d3853,0.02,shadowfang-keep;w19,25
+1318		d3866,0.12,shadowfang-keep;d3868,0.06,shadowfang-keep;d3859,0.04,shadowfang-keep;d3863,0.04,shadowfang-keep;d3873,0.04,shadowfang-keep;d3877,0.04,shadowfang-keep;d3865,0.03,shadowfang-keep;d2529,0.02,shadowfang-keep;d3853,0.02,shadowfang-keep;d3864,0.02,shadowfang-keep;w19,25
 1319		q126,1
 1351		d3808,1,
 1355		d5837,25,
@@ -244,7 +244,7 @@ ns.DATA.sources = {
 1436		q217,1
 1438		d330,0.42,;d1662,0.26,;d1122,0.2,;d1866,0.2,;d6927,0.2,;d6123,0.18,;d46,0.16,;d97,0.14,;d583,0.14,;o2844,;o2847,;o106319,;w7,13
 1440		d446,1.4,
-1443		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;d10429,,blackrock-spire;d12460,,blackwing-lair;d13996,,blackwing-lair;w55,63
+1443		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;d10429,,blackrock-spire;w55,63
 1445		d615,3.12,;d4462,2.27,
 1446		d440,1.1,
 1447		d7795,1.54,zulfarrak;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d7274,,zulfarrak;d13739,,maraudon;w41,53
@@ -266,7 +266,7 @@ ns.DATA.sources = {
 1481		d12876,0.08,blackfathom-deeps;d4813,0.06,blackfathom-deeps;d4819,0.06,blackfathom-deeps;d4810,0.04,blackfathom-deeps;d4814,0.04,blackfathom-deeps;d4820,0.04,blackfathom-deeps;d4827,0.04,blackfathom-deeps;d4798,0.02,blackfathom-deeps;d4799,0.02,blackfathom-deeps;d4805,0.02,blackfathom-deeps;w21,28
 1482		d3863,0.06,shadowfang-keep;d3873,0.06,shadowfang-keep;d2529,0.04,shadowfang-keep;d3859,0.04,shadowfang-keep;d3865,0.04,shadowfang-keep;d3855,0.02,shadowfang-keep;d3857,0.02,shadowfang-keep;d3875,0.02,shadowfang-keep;d3877,0.02,shadowfang-keep
 1483		d3864,0.12,shadowfang-keep;d3865,0.12,shadowfang-keep;d3863,0.08,shadowfang-keep;d3866,0.08,shadowfang-keep;d3873,0.08,shadowfang-keep;d3855,0.06,shadowfang-keep;d2529,0.04,shadowfang-keep;w18,25
-1484		d3854,0.1,shadowfang-keep;d3866,0.08,shadowfang-keep;d3873,0.06,shadowfang-keep;d3855,0.04,shadowfang-keep;d3857,0.04,shadowfang-keep;d3859,0.04,shadowfang-keep;d3875,0.04,shadowfang-keep;d2529,0.02,shadowfang-keep;d3851,0.02,shadowfang-keep;d3853,0.02,shadowfang-keep;d14682,,shadowfang-keep;w18,26
+1484		d3854,0.1,shadowfang-keep;d3866,0.08,shadowfang-keep;d3873,0.06,shadowfang-keep;d3855,0.04,shadowfang-keep;d3857,0.04,shadowfang-keep;d3859,0.04,shadowfang-keep;d3875,0.04,shadowfang-keep;d2529,0.02,shadowfang-keep;d3851,0.02,shadowfang-keep;d3853,0.02,shadowfang-keep;d3864,0.02,shadowfang-keep;d14682,,shadowfang-keep;w18,26
 1485		d232,10,;d2266,10,;d2403,10,;d2451,10,
 1486		d4798,0.04,blackfathom-deeps;d4799,0.04,blackfathom-deeps;d4805,0.04,blackfathom-deeps;d4807,0.04,blackfathom-deeps;d4809,0.04,blackfathom-deeps;d4810,0.04,blackfathom-deeps;d4811,0.04,blackfathom-deeps;d4812,0.04,blackfathom-deeps;d4813,0.04,blackfathom-deeps;d4814,0.04,blackfathom-deeps;d12902,0.04,blackfathom-deeps;w20,27
 1488		d6168,0.08,razorfen-kraul;d4512,0.06,razorfen-kraul;d4525,0.06,razorfen-kraul;d4427,0.04,razorfen-kraul;d4531,0.04,razorfen-kraul;d4532,0.04,razorfen-kraul;d4518,0.03,razorfen-kraul;d4438,0.02,razorfen-kraul;d4440,0.02,razorfen-kraul;d4442,0.02,razorfen-kraul;w27,33
@@ -328,7 +328,7 @@ ns.DATA.sources = {
 1722		d1557,0.05,;d92,0.02,;d676,0.02,;d667,0.01,;d696,0.01,;d769,0.01,;d2287,0.01,;d2725,0.01,;d1564,0,;d1907,0,;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,47
 1726		d2567,0.39,;d694,0.25,;d4644,0.21,;d1152,0.1,;d2562,0.03,;d772,0.02,;d660,0.01,;d741,0.01,;d2242,0.01,;d2243,0.01,;o153462,0.03;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
 1727		d4531,0.18,razorfen-kraul;d6168,0.16,razorfen-kraul;d4516,0.1,razorfen-kraul;d4522,0.1,razorfen-kraul;d4518,0.08,razorfen-kraul;d4512,0.06,razorfen-kraul;d4525,0.06,razorfen-kraul;d4442,0.04,razorfen-kraul;d4438,0.02,razorfen-kraul;w24,33
-1728		d12460,0.01,blackwing-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10417,,stratholme;d10429,,blackrock-spire;d11339,,zulgurub;d11352,,zulgurub;d11356,,zulgurub;w60,63
+1728		d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10417,,stratholme;d10429,,blackrock-spire;w60,63
 1730		d3535,1.23,;d1425,0.52,;d100,0.45,;d5822,0.43,;d594,0.36,;d619,0.36,;d590,0.35,;d589,0.32,;d117,0.31,;d36,0.27,;o2039,0.26;o2847,;o2849,;o2850,;o3714,;o3715,;w9,18
 1731		d3535,3.33,;d2212,2.94,;d5822,0.57,;d619,0.41,;d589,0.34,;o2039,0.32;o2847,;o2849,;o2850,;o3714,;o3715,;w9,18
 1732		d3535,0.7,;d5822,0.57,;d619,0.46,;d594,0.4,;d590,0.35,;d589,0.33,;d117,0.28,;d36,0.27,;o2039,0.8;o2847,;o2849,;o2850,;o3714,;o3715,;w9,18
@@ -523,15 +523,15 @@ ns.DATA.sources = {
 2074		q214,1
 2075		d1961,0.34,;d5822,0.28,;d100,0.22,;d36,0.19,;d1971,0.17,;d117,0.14,;d3051,0.11,;d590,0.09,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.24;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
 2077		d1038,3.57,;d12876,2.22,blackfathom-deeps;d2345,0.5,;d2346,0.4,;d4281,0.4,;d4282,0.39,;d1053,0.38,;d1716,0.35,stormwind-stockade;d4280,0.28,;d4284,0.21,;d1717,0.19,stormwind-stockade;d4438,0.15,razorfen-kraul;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;o153462,0.09;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
-2078		d3295,1.13,;d1179,0.48,;d3655,0.4,;d1726,0.38,;d1725,0.2,deadmines;d619,0.2,;d11517,0.17,ragefire-chasm;d98,0.17,;d11519,0.16,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w12,60
-2079		d1725,0.4,deadmines;d1726,0.27,;d3655,0.26,;d11517,0.22,ragefire-chasm;d594,0.22,;d3634,0.21,;d98,0.19,;d1179,0.18,;d11519,0.16,ragefire-chasm;d619,0.16,;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+2078		d3295,1.13,;d1179,0.48,;d3655,0.4,;d1726,0.38,;d1725,0.2,deadmines;d619,0.2,;d11517,0.17,ragefire-chasm;d98,0.17,;d11519,0.16,ragefire-chasm;d3864,0.08,shadowfang-keep;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w12,60
+2079		d1725,0.4,deadmines;d1726,0.27,;d3655,0.26,;d11517,0.22,ragefire-chasm;d594,0.22,;d3634,0.21,;d98,0.19,;d1179,0.18,;d11519,0.16,ragefire-chasm;d619,0.16,;d3864,,shadowfang-keep;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
 2080		d877,0.42,;d938,0.11,;d4846,0.11,;d2556,0.09,;d595,0.08,;d740,0.08,;o153462,0.45;o75299,;o2852,;o2855,;o2857,;o4095,;w28,60
 2084		d1054,1.9,;d275045,,excavation-site-wetlands
 2087		d830,2.5,
 2088		d831,2.19,
 2089		q214,1
 2098		d1716,1.3,stormwind-stockade;d4041,0.16,;d533,0.04,;d787,0.02,;d210,0.01,;d429,0.01,;d604,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
-2099		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d13996,,blackwing-lair;w52,63
+2099		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w52,63
 2100		d5855,0.09,;d5259,0.01,sunken-temple;d8912,0,blackrock-depths;d8921,0,blackrock-depths;d1783,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5267,,sunken-temple;d7274,,zulfarrak;d7795,,zulfarrak;w8,54
 2108		d706,0.97,
 2109		d808,1,
@@ -620,10 +620,10 @@ ns.DATA.sources = {
 2238		q11,1
 2240		q385,
 2241		d1399,60,
-2243		d10371,1.39,blackrock-spire;d9817,0.01,blackrock-spire;d10317,0.01,blackrock-spire;d12460,0.01,blackwing-lair;d13996,0.01,blackwing-lair;d9096,,blackrock-spire;d9693,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10429,,blackrock-spire;d10503,,scholomance;w57,63
+2243		d10371,1.39,blackrock-spire;d9817,0.01,blackrock-spire;d10317,0.01,blackrock-spire;d9096,,blackrock-spire;d9693,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10429,,blackrock-spire;d10503,,scholomance;w57,63
 2244		d8894,,blackrock-depths;d8895,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w51,63
-2245		d9817,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d13996,0.02,blackwing-lair;d10319,0.01,blackrock-spire;d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w52,63
-2246		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d13996,,blackwing-lair;w52,63
+2245		d9817,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d10319,0.01,blackrock-spire;d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w52,63
+2246		d8898,,blackrock-depths;d8899,,blackrock-depths;d8904,,blackrock-depths;d8907,,blackrock-depths;d8908,,blackrock-depths;d8911,,blackrock-depths;d8915,,blackrock-depths;d8920,,blackrock-depths;d9045,,blackrock-spire;d9096,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w52,63
 2249		q11,1
 2254		d1119,20,
 2256		d15810,1.92,;d4627,0.06,shadowfang-keep;d3472,0.06,;d531,0.02,;d568,0.02,;d4096,0.02,;d6213,0.02,;d48,0.01,;d436,0.01,;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,28
@@ -785,7 +785,7 @@ ns.DATA.sources = {
 2547		q179,1
 2549		d4512,0.12,razorfen-kraul;d4515,0.1,razorfen-kraul;d4517,0.1,razorfen-kraul;d4531,0.1,razorfen-kraul;d4427,0.08,razorfen-kraul;d4440,0.06,razorfen-kraul;d4516,0.06,razorfen-kraul;d4437,0.04,razorfen-kraul;d4514,0.04,razorfen-kraul;d4438,0.03,razorfen-kraul;w24,32
 2562		q34,
-2564		d11502,9.24,molten-core;d12397,6.26,;d6109,5.18,;d11583,4.04,blackwing-lair;d10184,3.79,onyxias-lair;d14889,3.24,;d8897,0.01,blackrock-depths;d8912,0.01,blackrock-depths;d8921,0.01,blackrock-depths;d8892,0,blackrock-depths;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+2564		d12397,6.26,;d6109,5.18,;d10184,3.79,onyxias-lair;d14889,3.24,;d8897,0.01,blackrock-depths;d8912,0.01,blackrock-depths;d8921,0.01,blackrock-depths;d8892,0,blackrock-depths;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 2565		d671,0.31,;d1151,0.26,;d938,0.23,;d740,0.21,;d595,0.16,;d2555,0.06,;d736,0.04,;d2590,0.03,;d597,0.01,;d685,0.01,;o153462,0.02;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
 2566		d397,0.5,
 2567		d4821,0.1,blackfathom-deeps;d4807,0.08,blackfathom-deeps;d4810,0.08,blackfathom-deeps;d4798,0.06,blackfathom-deeps;d4799,0.06,blackfathom-deeps;d4805,0.06,blackfathom-deeps;d4809,0.06,blackfathom-deeps;d4813,0.06,blackfathom-deeps;d4815,0.06,blackfathom-deeps;d4818,0.06,blackfathom-deeps;w20,28
@@ -852,7 +852,7 @@ ns.DATA.sources = {
 2786		d2345,1.05,;d4280,0.93,;d2346,0.92,;d1717,0.87,stormwind-stockade;d1053,0.84,;d533,0.8,;d4282,0.77,;d1716,0.69,stormwind-stockade;d12902,0.67,blackfathom-deeps;d4438,0.62,razorfen-kraul;d6168,0.54,razorfen-kraul;d260808,0.54,excavation-site-wetlands;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3689,;w16,60
 2787		d724,0.9,
 2800		d531,0.37,;d533,0.02,;d6213,0.02,;d210,0.01,;d429,0.01,;d568,0,;d604,0,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
-2801		d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10400,,stratholme;d10417,,stratholme;d11339,,zulgurub;d11352,,zulgurub;d12460,,blackwing-lair;w59,63
+2801		d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10400,,stratholme;d10417,,stratholme;w59,63
 2802		d751,0.01,;d766,0.01,;d1490,0.01,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,47
 2805		q565,
 2807		d3865,0.08,shadowfang-keep;d3863,0.06,shadowfang-keep;d2529,0.04,shadowfang-keep;d3859,0.04,shadowfang-keep;d3877,0.04,shadowfang-keep;d3853,0.02,shadowfang-keep;d3854,0.02,shadowfang-keep;d3855,0.02,shadowfang-keep;d3857,0.02,shadowfang-keep;w20,26
@@ -887,7 +887,7 @@ ns.DATA.sources = {
 2870		c2675,164,120
 2877		d2242,0.78,;d741,0.44,;d2590,0.17,;d2582,0.12,;d2555,0.11,;d681,0.03,;d694,0.01,;d1096,0.01,;d2271,0.01,;d2566,0.01,;d1716,,stormwind-stockade;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w27,59
 2878		d1053,0.03,;d681,0.01,;d2408,0.01,;d2582,0.01,;d940,0,;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4287,,scarlet-monastery;d4438,,razorfen-kraul;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o2857,0.01;w24,59
-2879		d6213,0.55,;d436,0.02,;d433,0.01,;d3374,0.01,;d636,,deadmines;d657,,deadmines;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
+2879		d6213,0.55,;d436,0.02,;d433,0.01,;d3374,0.01,;d636,,deadmines;d657,,deadmines;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
 2880		v66,100,;v372,100,;v777,100,;v790,100,;v843,100,;v960,100,;v989,100,;v1148,100,;v1250,100,;v1286,100,;v1448,100,;v1456,100,;v1465,100,;v1690,100,;v1692,100,;v1694,100,;v2118,100,;v2225,100,;v2381,100,;v2393,100,;v2682,100,;v2683,100,;v2684,100,;v2685,100,;v2687,100,;v2688,100,;v2810,100,;v2821,100,;v2844,100,;v2847,100,;v2999,100,;v3002,100,;v3081,100,;v3133,100,;v3167,100,;v3168,100,;v3187,100,;v3343,100,;v3356,100,;v3358,100,;v3367,100,;v3413,100,;v3477,100,;v3482,100,;v3495,100,;v3499,100,;v3556,100,;v3578,100,;v3614,100,;v3779,100,;v3954,100,;v3955,100,;v4194,100,;v4229,100,;v4256,100,;v4257,100,;v4259,100,;v4453,100,;v4561,100,;v4587,100,;v4597,100,;v4599,100,;v4775,100,;v4877,100,;v4897,100,;v5100,100,;v5135,100,;v5163,100,;v5175,100,;v5411,100,;v5512,100,;v5514,100,;v5519,100,;v5817,100,;v6298,100,;v6300,100,;v6301,100,;v6730,100,;v6777,100,;v7947,100,;v8145,100,;v8161,100,;v8176,100,;v8363,100,;v8678,100,;v8679,100,;v8934,100,;v9179,100,;v9544,100,;v9636,100,;v11185,100,;v11186,100,;v11189,100,;v12022,100,;v12028,100,;v12043,100,;v12245,100,;v12941,100,;v12957,100,;v12958,100,;v14624,100,;v14637,100,;v14737,100,;v15176,100,;v15179,100,;v16376,100,;v243855,100,;v251913,100,;v252020,100,;v252449,100,;v252479,100,;v254360,100,;v255701,100,;v256571,100,;v256739,100,;v257022,100,;v259766,100,;v260559,100,;v260565,100,
 2898		d1196,6.2,
 2899		d1271,2,
@@ -900,7 +900,7 @@ ns.DATA.sources = {
 2907		q283,1
 2908		q283,1
 2910		q126,1
-2911		d4096,0.32,;d4627,0.16,shadowfang-keep;d436,0.03,;d48,0.01,;d434,0.01,;d568,0.01,;d3374,0.01,;d531,0,;d636,,deadmines;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
+2911		d4096,0.32,;d4627,0.16,shadowfang-keep;d436,0.03,;d48,0.01,;d434,0.01,;d568,0.01,;d3374,0.01,;d531,0,;d636,,deadmines;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
 2912		d587,0.17,;d1716,0.02,stormwind-stockade;d2562,0.02,;d595,0.01,;d940,0.01,;d2271,0.01,;d697,0,;d736,0,;d937,0,;d2359,0,;o153462,0.03;o75296,0.01;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;w27,59
 2913		q299,
 2915		d5256,,sunken-temple;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d8319,,sunken-temple;d8336,,sunken-temple;d9439,,blackrock-depths;w47,57
@@ -930,23 +930,23 @@ ns.DATA.sources = {
 2966		d1961,0.22,;d8503,0.18,;d117,0.06,;d36,0.05,;d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2844,;o2847,;o2849,;o2850,;o3714,;w5,44
 2967		d471,0.7,;d1388,0.38,;d1654,0.38,;d99,0.36,;d448,0.36,;d1124,0.34,;d473,0.32,;d1981,0.26,;d79,0.24,;o2844,;o2847,;o2849,;o2850,;o3714,;w6,14
 2968		d1124,0.88,;d1534,0.38,;d330,0.36,;d1122,0.34,;d1538,0.34,;d1662,0.34,;d46,0.32,;d1117,0.32,;d1555,0.32,;d1689,0.32,;o106318,0.21;o2844,;o2847,;o106319,;w6,12
-2969		d1726,0.22,;d594,0.12,;d1725,0.1,deadmines;d1179,0.09,;d98,0.06,;d619,0.06,;d1727,0.06,;d824,0.04,;d589,0.03,;d114,0.02,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
-2970		d619,0.91,;d594,0.65,;d1726,0.49,;d1725,0.47,deadmines;d1727,0.2,;d824,0.19,;d171,0.14,;d114,0.1,;d513,0.1,;d589,0.1,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+2969		d1726,0.22,;d594,0.12,;d1725,0.1,deadmines;d1179,0.09,;d98,0.06,;d619,0.06,;d1727,0.06,;d824,0.04,;d589,0.03,;d114,0.02,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
+2970		d619,0.91,;d594,0.65,;d1726,0.49,;d1725,0.47,deadmines;d1727,0.2,;d824,0.19,;d171,0.14,;d114,0.1,;d513,0.1,;d589,0.1,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
 2971		d3531,2.52,;d1065,1,;d846,0.7,;d3530,0.6,;d3529,0.56,;d3532,0.56,;d3533,0.51,;d2065,0.44,;d1271,0.42,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
 2972		d2068,1.67,;d3532,1,;d3531,0.94,;d3529,0.82,;d3530,0.65,;d2061,0.54,;d12433,0.48,;d2066,0.44,;d3528,0.4,;d472,0.36,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
-2973		d1725,0.3,deadmines;d1726,0.26,;d619,0.2,;d594,0.17,;d98,0.14,;d1179,0.1,;d1727,0.07,;d114,0.05,;d171,0.05,;d589,0.05,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
-2974		d594,0.53,;d619,0.48,;d1726,0.46,;d1725,0.33,deadmines;d1727,0.2,;d824,0.19,;d589,0.11,;d171,0.1,;d98,0.09,;d1971,0.09,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w11,60
+2973		d1725,0.3,deadmines;d1726,0.26,;d619,0.2,;d594,0.17,;d98,0.14,;d1179,0.1,;d1727,0.07,;d114,0.05,;d171,0.05,;d589,0.05,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
+2974		d594,0.53,;d619,0.48,;d1726,0.46,;d1725,0.33,deadmines;d1727,0.2,;d824,0.19,;d589,0.11,;d171,0.1,;d98,0.09,;d1971,0.09,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w11,60
 2975		d3529,0.82,;d2066,0.76,;d3530,0.74,;d1424,0.65,;d5435,0.64,;d3528,0.58,;d846,0.54,;d3532,0.5,;d1896,0.47,;d1892,0.41,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
 2976		d12432,2.17,;d619,0.56,;d594,0.45,;d1726,0.2,;d824,0.18,;d171,0.14,;d589,0.14,;d1425,0.13,;d114,0.1,;d513,0.09,;d1725,0.07,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
-2977		d1725,0.51,deadmines;d619,0.51,;d1726,0.48,;d594,0.45,;d1727,0.14,;d171,0.1,;d824,0.1,;d589,0.09,;d513,0.08,;d114,0.06,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
+2977		d1725,0.51,deadmines;d619,0.51,;d1726,0.48,;d594,0.45,;d1727,0.14,;d171,0.1,;d824,0.1,;d589,0.09,;d513,0.08,;d114,0.06,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
 2978		d594,0.34,;d619,0.34,;d824,0.16,;d589,0.13,;d1726,0.13,;d1725,0.1,deadmines;d114,0.09,;d171,0.09,;d513,0.07,;d590,0.07,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 2979		d3530,0.74,;d1911,0.56,;d12433,0.48,;d3528,0.4,;d1896,0.35,;d1425,0.3,;d1895,0.3,;d1892,0.27,;d3533,0.26,;d1894,0.25,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w9,18
 2980		d1971,11.11,;d100,6.67,;d12432,2.17,;d619,0.41,;d594,0.38,;d824,0.16,;d589,0.12,;d1725,0.11,deadmines;d114,0.1,;d171,0.1,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 2981		d1210,10,;d3864,0.1,shadowfang-keep;d3865,0.1,shadowfang-keep;d434,0.05,;d48,0.04,;d391,0.03,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 2982		d3864,0.36,shadowfang-keep;d391,0.32,;d3865,0.23,shadowfang-keep;d1725,0.18,deadmines;d1763,0.12,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w14,60
-2983		d1725,0.46,deadmines;d594,0.24,;d1726,0.24,;d1179,0.14,;d619,0.13,;d1727,0.13,;d589,0.07,;d824,0.07,;d127,0.06,;d114,0.05,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o176582,0.1;o2847,;o2849,;w11,60
+2983		d1725,0.46,deadmines;d594,0.24,;d1726,0.24,;d1179,0.14,;d619,0.13,;d1727,0.13,;d589,0.07,;d824,0.07,;d127,0.06,;d114,0.05,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o176582,0.1;o2847,;o2849,;w11,60
 2984		d1179,0.54,;d1725,0.33,deadmines;d1726,0.27,;d594,0.23,;d619,0.19,;d644,0.18,deadmines;d127,0.14,;d98,0.13,;d3864,0.12,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w12,60
-2985		d3914,1.49,shadowfang-keep;d1210,0.18,;d3865,0.17,shadowfang-keep;d436,0.13,;d1179,0.13,;d1763,0.03,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+2985		d3914,1.49,shadowfang-keep;d1210,0.18,;d3865,0.17,shadowfang-keep;d436,0.13,;d1179,0.13,;d3864,0.07,shadowfang-keep;d1763,0.03,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 2986		d643,0.24,deadmines;d3865,0.23,shadowfang-keep;d3864,0.21,shadowfang-keep;d3914,0.2,shadowfang-keep;d1179,0.14,;d647,0.08,deadmines;d1725,0.07,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w14,60
 2987		d1179,0.37,;d1725,0.24,deadmines;d619,0.17,;d1726,0.16,;d127,0.15,;d594,0.15,;d3864,0.12,shadowfang-keep;d98,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w12,60
 2988		d1179,0.33,;d3864,0.25,shadowfang-keep;d642,0.11,deadmines;d1725,0.11,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w12,60
@@ -970,7 +970,7 @@ ns.DATA.sources = {
 3027		v228,6349,;v1297,6349,;v1298,6349,;v1459,6349,;v2839,6349,;v3015,6349,;v3410,6349,;v4173,6349,;v4604,6349,;v4892,6349,;v5122,6349,;v9548,6349,;v9551,6349,;v9552,6349,;v9555,6349,;v12029,6349,;v14301,6349,;v28989,6349,
 3036		d1971,11.11,;d594,0.76,;d619,0.46,;d11519,0.44,ragefire-chasm;d3634,0.29,;d11517,0.26,ragefire-chasm;d1425,0.26,;d589,0.21,;d824,0.21,;d1725,0.2,deadmines;o2039,0.02;o2847,;o2849,;o2850,;o3714,;o3715,;w7,60
 3037		d3984,0.81,;d2565,0.26,;d7073,0.22,;d4846,0.09,;d740,0.08,;o153462,0.44;o2714,;o2852,;o2855,;o2857,;o4095,;w28,60
-3039		d1210,1.32,;d335,0.35,;d436,0.21,;d1947,0.17,;d232,0.14,;d3887,0.13,shadowfang-keep;d4789,0.12,;d3375,0.11,;d639,0.06,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+3039		d1210,1.32,;d335,0.35,;d436,0.21,;d1947,0.17,;d232,0.14,;d3887,0.13,shadowfang-keep;d4789,0.12,;d3375,0.11,;d639,0.06,deadmines;d3864,0.05,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 3040		d3295,3.54,;d3864,0.43,shadowfang-keep;d1179,0.42,;d391,0.25,;d1725,0.19,deadmines;d11519,0.14,ragefire-chasm;d11517,0.11,ragefire-chasm;d11520,0.03,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w12,60
 3041		d4284,0.3,;d1054,0.26,;d4285,0.25,;d4282,0.23,;d1053,0.2,;d4041,0.2,;d2345,0.18,;d4438,0.09,razorfen-kraul;d1717,0.08,stormwind-stockade;d1716,0.05,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.53;o75299,;o2852,;o2855,;o2857,;o3703,;w24,60
 3042		d1754,2,;d4284,0.15,;d3984,0.1,;d694,0.09,;d4543,0.06,scarlet-monastery;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.42;o75299,;o2852,;o2855,;o2857,;o3703,;w27,60
@@ -981,10 +981,10 @@ ns.DATA.sources = {
 3053		d2344,1.5,
 3055		d2428,0.55,;d433,0.17,;d6213,0.09,;d6208,0.08,;d232,0.07,;d429,0.06,;d787,0.06,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 3056		d703,2.13,;d433,0.66,;d335,0.26,;d6208,0.2,;d6213,0.13,;d6231,0.11,;d1720,0.09,stormwind-stockade;d429,0.08,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
-3057		d335,0.26,;d2403,0.17,;d6213,0.16,;d436,0.11,;d2428,0.11,;d6208,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-3058		d6208,0.22,;d335,0.18,;d6213,0.17,;d2428,0.07,;d2451,0.06,;d3887,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+3057		d335,0.26,;d2403,0.17,;d6213,0.16,;d436,0.11,;d2428,0.11,;d6208,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+3058		d6208,0.22,;d335,0.18,;d6213,0.17,;d2428,0.07,;d2451,0.06,;d3887,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 3065		d391,0.63,;d232,0.24,;d436,0.19,;d335,0.18,;d1210,0.11,;d2403,0.1,;d3864,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-3066		d335,3.57,;d1947,0.17,;d6213,0.13,;d531,0.11,;d6208,0.08,;d4627,0.07,shadowfang-keep;d3927,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+3066		d335,3.57,;d1947,0.17,;d6213,0.13,;d531,0.11,;d6208,0.08,;d4627,0.07,shadowfang-keep;d3927,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 3067		d4279,0.64,shadowfang-keep;d6213,0.13,;d6208,0.12,;d335,0.09,;d787,0.06,;d210,0.05,;d533,0.05,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.08;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 3069		d787,0.26,;d533,0.06,;d6208,0.06,;d1717,0.05,stormwind-stockade;d1036,0.04,;d210,0.03,;d429,0.03,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 3070		q6,1;q3903,1
@@ -1020,19 +1020,19 @@ ns.DATA.sources = {
 3190		d60,1.2,;d7234,0.58,;d1133,0.5,;d2038,0.48,;d97,0.46,;d1533,0.44,;d2000,0.44,;d2951,0.44,;d2990,0.44,;d1997,0.42,;o2844,;o2847,;o106319,;w5,48
 3191		d4278,33.56,shadowfang-keep
 3192		d1119,11.11,;d1961,0.23,;d3051,0.21,;d3535,0.18,;d117,0.17,;d36,0.12,;d590,0.1,;d1971,0.09,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.3;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
-3193		d3886,33.33,shadowfang-keep;d3295,0.81,;d4789,0.6,;d4788,0.46,;d4803,0.38,;d4802,0.29,;d3865,0.21,shadowfang-keep;d3670,0.09,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
-3194		d3914,1.49,shadowfang-keep;d3849,0.06,shadowfang-keep;d3866,0.06,shadowfang-keep;d3873,0.06,shadowfang-keep;d3877,0.06,shadowfang-keep;d2529,0.04,shadowfang-keep;d3851,0.04,shadowfang-keep;d3853,0.04,shadowfang-keep;w18,26
-3195		d3295,2.58,;d1179,0.66,;d3655,0.37,;d1725,0.22,deadmines;d11519,0.21,ragefire-chasm;d619,0.16,;d594,0.15,;d3634,0.14,;d11517,0.11,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
+3193		d3886,33.33,shadowfang-keep;d3295,0.81,;d4789,0.6,;d4788,0.46,;d4803,0.38,;d4802,0.29,;d3865,0.21,shadowfang-keep;d3864,0.13,shadowfang-keep;d3670,0.09,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+3194		d3914,1.49,shadowfang-keep;d3849,0.06,shadowfang-keep;d3866,0.06,shadowfang-keep;d3873,0.06,shadowfang-keep;d3877,0.06,shadowfang-keep;d2529,0.04,shadowfang-keep;d3851,0.04,shadowfang-keep;d3853,0.04,shadowfang-keep;d3864,0.02,shadowfang-keep;w18,26
+3195		d3295,2.58,;d1179,0.66,;d3655,0.37,;d1725,0.22,deadmines;d11519,0.21,ragefire-chasm;d619,0.16,;d594,0.15,;d3634,0.14,;d3864,0.13,shadowfang-keep;d11517,0.11,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
 3196		d3295,2.09,;d1179,0.6,;d3655,0.26,;d1725,0.23,deadmines;d11519,0.23,ragefire-chasm;d1726,0.22,;d3864,0.2,shadowfang-keep;d594,0.2,;d11517,0.19,ragefire-chasm;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w12,60
 3197		d755,6.67,;d2567,0.53,;d7073,0.46,;d4846,0.24,;d4844,0.21,;d2590,0.17,;d2254,0.15,;d877,0.14,;o153462,0.41;o75296,;o2852,;o2855,;o2857,;o4095,;w28,60
-3198		d335,0.7,;d4073,0.24,;d436,0.22,;d4789,0.2,;d232,0.17,;d4803,0.17,;d4788,0.12,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-3199		d3295,0.48,;d4789,0.43,;d5932,0.34,;d4788,0.25,;d436,0.24,;d1210,0.21,;d4803,0.2,;d3375,0.12,;d3653,0.09,wailing-caverns;d1763,0.08,deadmines;d3886,0.08,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+3198		d335,0.7,;d4073,0.24,;d436,0.22,;d4789,0.2,;d232,0.17,;d4803,0.17,;d4788,0.12,;d3864,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+3199		d3295,0.48,;d4789,0.43,;d5932,0.34,;d4788,0.25,;d436,0.24,;d1210,0.21,;d4803,0.2,;d3375,0.12,;d3653,0.09,wailing-caverns;d1763,0.08,deadmines;d3886,0.08,shadowfang-keep;d3864,0.05,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 3200		d1662,0.48,;d330,0.42,;d583,0.4,;d1133,0.34,;d881,0.26,;d1122,0.22,;d1549,0.2,;d2000,0.2,;d2013,0.2,;d1657,0.18,;o106318,0.39;o2844,;o2847,;o106319,;o626752,;w5,11
 3201		d4280,0.99,;d12902,0.4,blackfathom-deeps;d1717,0.35,stormwind-stockade;d6168,0.23,razorfen-kraul;d1036,0.21,;d2346,0.17,;d1716,0.16,stormwind-stockade;d12876,0.14,blackfathom-deeps;d3987,0.14,;d533,0.12,;d4438,0.07,razorfen-kraul;o153462,0.09;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
-3202		d1696,0.26,stormwind-stockade;d6213,0.14,;d436,0.11,;d2403,0.1,;d2451,0.09,;d1947,0.08,;d4279,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+3202		d1696,0.26,stormwind-stockade;d6213,0.14,;d436,0.11,;d2403,0.1,;d2451,0.09,;d1947,0.08,;d4279,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 3203		d1716,0.91,stormwind-stockade;d6213,0.32,;d1717,0.27,stormwind-stockade;d1053,0.02,;d4096,0.02,;d604,0.01,;d6208,0.01,;d2408,0,;d1708,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 3204		d2372,1.25,
-3205		d1726,0.42,;d1725,0.24,deadmines;d594,0.17,;d619,0.16,;d98,0.12,;d1727,0.11,;d1179,0.1,;d832,0.09,;d513,0.06,;d589,0.06,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
+3205		d1726,0.42,;d1725,0.24,deadmines;d594,0.17,;d619,0.16,;d98,0.12,;d1727,0.11,;d1179,0.1,;d832,0.09,;d513,0.06,;d589,0.06,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
 3206		d4438,3.57,razorfen-kraul;d6168,0.31,razorfen-kraul;d1717,0.29,stormwind-stockade;d14275,0.27,;d1716,0.21,stormwind-stockade;d2346,0.21,;d12876,0.2,blackfathom-deeps;d1038,0.2,;d2345,0.2,;d533,0.18,;d12902,,blackfathom-deeps;o153462,0.09;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 3207		d3533,3.7,;d3531,0.84,;d2068,0.83,;d2063,0.79,;d1892,0.62,;d3528,0.58,;d1894,0.35,;d1896,0.35,;d1424,0.28,;d2149,0.28,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,56
 3208		d10082,1.82,zulfarrak;d7795,0.63,zulfarrak;d7274,0.07,zulfarrak;d5259,0.06,sunken-temple;d5485,0.05,;d7272,0.03,zulfarrak;d5708,,sunken-temple;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.03;o4149,;o153451,;o153453,;w8,62
@@ -1088,17 +1088,17 @@ ns.DATA.sources = {
 3302		d11517,0.17,ragefire-chasm;d11519,0.12,ragefire-chasm;d3634,0.12,;d3051,0.04,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;o2039,0.02;w7,60
 3303		d3243,0.71,;d2166,0.53,;d3141,0.36,;d12138,0.35,;d2968,0.32,;d5785,0.3,;d6909,0.24,;d3415,0.23,;d5823,0.22,;d1993,0.18,;o2039,0.18;w7,17
 3304		d2173,0.66,;d12321,0.41,;d11320,0.3,ragefire-chasm;d5785,0.3,;d3270,0.28,;d7017,0.28,;d11321,0.27,ragefire-chasm;d11323,0.23,ragefire-chasm;d2232,0.23,;d2322,0.22,;o2039,0.08;w9,17
-3305		d11519,0.33,ragefire-chasm;d11517,0.3,ragefire-chasm;d3634,0.16,;d3535,0.09,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-3306		d3295,0.64,;d3634,0.13,;d3655,0.12,;d11517,0.06,ragefire-chasm;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d1725,,deadmines;w12,60
+3305		d11519,0.33,ragefire-chasm;d11517,0.3,ragefire-chasm;d3634,0.16,;d3535,0.09,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+3306		d3295,0.64,;d3634,0.13,;d3655,0.12,;d11517,0.06,ragefire-chasm;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 3307		d11519,0.42,ragefire-chasm;d11517,0.37,ragefire-chasm;d3634,0.22,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;w7,60
 3308		d11519,0.44,ragefire-chasm;d3634,0.23,;d11517,0.22,ragefire-chasm;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.08;w7,60
-3309		d11519,0.53,ragefire-chasm;d11517,0.5,ragefire-chasm;d3634,0.25,;d11518,0.16,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
-3310		d3295,1.29,;d3655,0.15,;d3634,0.1,;d11519,0.09,ragefire-chasm;d11517,0.06,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
+3309		d11519,0.53,ragefire-chasm;d11517,0.5,ragefire-chasm;d3634,0.25,;d11518,0.16,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+3310		d3295,1.29,;d3655,0.15,;d3634,0.1,;d11519,0.09,ragefire-chasm;d11517,0.06,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 3311		d3241,0.76,;d7017,0.75,;d3470,0.47,;d3270,0.46,;d4008,0.46,;d2191,0.34,;d3630,0.31,;d15811,0.31,;d3632,0.3,;d11321,0.29,ragefire-chasm;d11519,0.21,ragefire-chasm;d11517,0.07,ragefire-chasm;w11,60
 3312		d6133,0.77,;d11320,0.37,ragefire-chasm;d2973,0.34,;d3051,0.32,;d12320,0.26,;d3056,0.24,;d3243,0.24,;d3228,0.22,;o2039,0.18;w8,17
-3313		d3295,1.13,;d3655,0.28,;d11519,0.14,ragefire-chasm;d11517,0.11,ragefire-chasm;d3634,0.1,;d3715,0.02,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
+3313		d3295,1.13,;d3655,0.28,;d11519,0.14,ragefire-chasm;d11517,0.11,ragefire-chasm;d3634,0.1,;d3715,0.02,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 3314		d11517,0.24,ragefire-chasm;d5865,0.19,;d3634,0.17,;d11519,0.12,ragefire-chasm;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;o2039,0.06;w7,60
-3315		d3655,0.19,;d11517,0.17,ragefire-chasm;d3634,0.17,;d11519,0.16,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
+3315		d3655,0.19,;d11517,0.17,ragefire-chasm;d3634,0.17,;d11519,0.16,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 3319		d1529,4,
 3321		d1549,4.18,
 3322		d1531,100,
@@ -1180,7 +1180,7 @@ ns.DATA.sources = {
 3472		c3323,164,35
 3473		c3324,164,35
 3474		c3325,164,35
-3475		d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10400,,stratholme;d10417,,stratholme;d10429,,blackrock-spire;d11339,,zulgurub;d11352,,zulgurub;d11356,,zulgurub;d12460,,blackwing-lair;w59,63
+3475		d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10371,,blackrock-spire;d10400,,stratholme;d10417,,stratholme;d10429,,blackrock-spire;w59,63
 3480		c3328,164,85
 3481		c3330,164,100
 3482		c3331,164,105
@@ -1238,8 +1238,8 @@ ns.DATA.sources = {
 3642		d3141,1.1,;d2166,0.7,;d2019,0.63,;d2968,0.63,;d3108,0.59,;d2967,0.53,;d3130,0.44,;d2020,0.38,;d6789,0.36,;w7,17
 3643		d3528,1.35,;d3532,1,;d2068,0.83,;d3531,0.76,;d3530,0.65,;d3529,0.56,;d12433,0.48,;d1983,0.46,;d2062,0.44,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
 3644		d256492,8.16,;d3231,1.79,;d276198,1.6,;d5785,0.88,;d1993,0.72,;d3243,0.71,;d7318,0.63,;d5823,0.44,;o2039,0.18;w7,17
-3645		d619,0.46,;d1725,0.25,deadmines;d594,0.24,;d1727,0.19,;d1726,0.18,;d98,0.14,;d1179,0.13,;d824,0.12,;d513,0.07,;d171,0.06,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
-3647		d436,0.14,;d1696,0.1,stormwind-stockade;d232,0.07,;d2428,0.07,;d391,0.06,;d433,0.06,;d642,0.02,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+3645		d619,0.46,;d1725,0.25,deadmines;d594,0.24,;d1727,0.19,;d1726,0.18,;d98,0.14,;d1179,0.13,;d824,0.12,;d513,0.07,;d171,0.06,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
+3647		d436,0.14,;d1696,0.1,stormwind-stockade;d232,0.07,;d2428,0.07,;d391,0.06,;d433,0.06,;d642,0.02,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 3649		d3105,0.8,;d5823,0.66,;d3108,0.59,;d5785,0.58,;d3243,0.47,;d3131,0.38,;d3226,0.35,;d2014,0.33,;d2070,0.33,;d5807,0.26,;o2039,0.14;w7,17
 3650		d3105,0.6,;d6789,0.47,;d5807,0.32,;d2166,0.26,;d2968,0.26,;d2015,0.14,;d2020,0.14,;d2967,0.14,;d3123,0.14,;d2019,0.13,;w7,17
 3651		d619,0.26,;d594,0.17,;d589,0.11,;d1726,0.11,;d590,0.1,;d824,0.1,;d114,0.07,;d513,0.07,;d171,0.05,;d36,0.03,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
@@ -1252,7 +1252,7 @@ ns.DATA.sources = {
 3732		q567,
 3733		q498,1
 3739		q546,
-3740		d3987,3.57,;d1947,1.52,;d335,0.53,;d1696,0.31,stormwind-stockade;d2428,0.16,;d6213,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+3740		d3987,3.57,;d1947,1.52,;d335,0.53,;d1696,0.31,stormwind-stockade;d2428,0.16,;d6213,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 3741		q501,1
 3742		q567,1
 3743		q567,1
@@ -1614,13 +1614,13 @@ ns.DATA.sources = {
 4564		d3051,1.28,;d590,0.24,;d1971,0.17,;d1961,0.14,;d5822,0.14,;d117,0.09,;d589,0.09,;d513,0.08,;d114,0.07,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.08;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
 4565		v12096,193,;v12097,193,;d2005,0.26,;d390,0.24,;d1531,0.24,;d3107,0.18,;d3126,0.18,;d40,0.17,;d735,0.16,;d1548,0.16,;d1553,0.16,;d1999,0.16,;o106318,1.1;o2844,;o2847,;o106319,;o626752,;w5,11
 4566		d5865,5.26,;d3535,3.33,;d5822,0.36,;d590,0.28,;d1961,0.1,;d117,0.09,;d1971,0.09,;d589,0.08,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.18;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
-4567		d1971,3.85,;d11517,0.76,ragefire-chasm;d11519,0.53,ragefire-chasm;d1726,0.49,;d594,0.44,;d1725,0.41,deadmines;d619,0.36,;d3634,0.25,;d1727,0.22,;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
+4567		d1971,3.85,;d11517,0.76,ragefire-chasm;d11519,0.53,ragefire-chasm;d1726,0.49,;d594,0.44,;d1725,0.41,deadmines;d619,0.36,;d3634,0.25,;d1727,0.22,;d3864,,shadowfang-keep;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
 4568		d3295,1.29,;d4788,0.36,;d4789,0.36,;d4802,0.33,;d4803,0.3,;d3864,0.2,shadowfang-keep;d3673,0.19,wailing-caverns;d3865,0.16,shadowfang-keep;d1179,0.16,;d3653,0.13,wailing-caverns;d1725,0.01,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 4569		d5822,0.43,;d5865,0.37,;d594,0.3,;d513,0.23,;d589,0.22,;d590,0.2,;d619,0.2,;d3634,0.19,;d114,0.16,;d1961,0.16,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.12;o2847,;o2849,;o2850,;o3714,;o3715,;w7,60
 4570		d619,0.71,;d594,0.7,;d11517,0.45,ragefire-chasm;d3634,0.38,;d824,0.31,;d11519,0.3,ragefire-chasm;d1425,0.26,;d589,0.21,;d171,0.18,;d114,0.16,;d1725,0.13,deadmines;d11520,0.13,ragefire-chasm;o2039,0.12;o2847,;o2849,;o2850,;o3714,;o3715,;w7,60
-4571		d1725,0.52,deadmines;d594,0.38,;d1726,0.35,;d3634,0.35,;d619,0.28,;d11519,0.19,ragefire-chasm;d98,0.18,;d3655,0.18,;d11517,0.17,ragefire-chasm;d1727,0.15,;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
+4571		d1725,0.52,deadmines;d594,0.38,;d1726,0.35,;d3634,0.35,;d619,0.28,;d11519,0.19,ragefire-chasm;d98,0.18,;d3655,0.18,;d11517,0.17,ragefire-chasm;d1727,0.15,;d3864,,shadowfang-keep;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
 4575		d3295,4.83,;d1179,0.55,;d3864,0.3,shadowfang-keep;d4788,0.26,;d3865,0.21,shadowfang-keep;d1725,0.18,deadmines;d646,0.17,deadmines;d11517,0.13,ragefire-chasm;d11519,0.12,ragefire-chasm;d11518,0.03,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w12,60
-4576		d3236,4.35,;d3295,0.48,;d3865,0.4,shadowfang-keep;d4788,0.33,;d4802,0.28,;d4789,0.27,;d4803,0.27,;d3914,0.16,shadowfang-keep;d3674,0.15,wailing-caverns;d647,0.13,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+4576		d3236,4.35,;d3295,0.48,;d3865,0.4,shadowfang-keep;d4788,0.33,;d4802,0.28,;d4789,0.27,;d4803,0.27,;d3864,0.16,shadowfang-keep;d3914,0.16,shadowfang-keep;d3674,0.15,wailing-caverns;d647,0.13,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 4577		d5865,5.26,;d11517,0.76,ragefire-chasm;d590,0.26,;d3051,0.25,;d5822,0.21,;d1961,0.13,;d513,0.1,;d589,0.09,;d36,0.07,;d114,0.07,;d1725,,deadmines;d11519,,ragefire-chasm;o2039,0.12;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
 4605		v2803,125,;v3138,125,;v3329,125,;v3544,125,;v3547,125,;v4554,125,;v4571,125,;v5688,125,;v5886,125,;v6739,125,;v6741,125,;v8150,125,;v8152,125,;v10367,125,;v11038,125,;v12096,125,;v12097,125,;v12384,125,;v12785,125,;v254089,125,;v255940,125,
 4614		d587,,;d588,,;d595,,;d597,,;d660,,;d667,,;d671,,;d674,,;d677,,;d694,,;d696,,;d697,,;d699,,;d701,,;d702,,;d755,0.1,;d757,,;d759,,;d760,,;d762,,;d764,,;d765,,;d766,,;d775,0.1,;d780,,;d814,0.2,;d861,0.2,;d862,0.2,;d871,,;d873,0.1,;d875,0.1,;d879,0.1,;d921,0.1,;d937,,;d938,,;d939,,;d940,,;d941,,;d942,,;d943,,;d978,,;d979,,;d1094,0.1,;d1096,,;d1097,,;d1142,,;d1144,,;d1561,,;d1562,,;d2240,,;d2241,0.1,;d2242,,;d2243,0.1,;d2245,,;d2246,0.1,;d2247,,;d2248,,;d2249,,;d2250,,;d2251,,;d2252,,;d2253,,;d2254,,;d2255,0.1,;d2256,,;d2257,0.2,;d2271,,;d2272,,;d2287,,;d2304,0.2,;d2306,0.1,;d2318,0.1,;d2319,0.1,;d2358,,;d2411,0.1,;d2413,,;d2416,0.2,;d2417,,;d2421,0.1,;d2422,,;d2431,0.1,;d2434,0.2,;d2552,0.2,;d2553,0.1,;d2554,,;d2555,,;d2556,,;d2557,,;d2558,0.1,;d2562,,;d2564,,;d2566,,;d2567,,;d2569,0.1,;d2570,,;d2571,,;d2572,,;d2573,,;d2574,,;d2581,0.1,;d2582,,;d2583,0.1,;d2584,,;d2585,,;d2586,,;d2587,,;d2588,,;d2589,,;d2590,0.1,;d2591,,;d2595,,;d2596,,;d2597,0.1,;d2599,,;d2600,0.5,;d2603,0.3,;d2612,0.2,;d2618,,;d2619,,;d2628,0.1,;d2701,,;d2715,0.1,;d2716,,;d2721,,;d2733,0.2,;d2738,0.2,;d2739,,;d2740,,;d2742,,;d2743,,;d2764,0.1,;d2765,0.2,;d2773,0.2,;d2782,0.2,;d2793,0.1,;d2892,,;d2893,,;d2894,,;d2906,,;d2907,,;d2932,0.2,;d3984,0.1,;d4062,,;d4260,,;d4280,,;d4281,,;d4282,0.1,;d4283,,;d4284,0.1,;d4285,,;d4286,,;d4287,,;d4288,,;d4289,,;d4290,,;d4291,,;d4292,,;d4293,,;d4294,,;d4295,,;d4296,0.1,;d4297,0.1,;d4298,,;d4299,,;d4300,0.1,;d4301,,;d4302,,;d4303,0.1,;d4306,,;d4308,,;d4358,0.1,;d4359,,;d4360,0.1,;d4361,,;d4362,,;d4363,,;d4382,0.1,;d4386,0.1,;d4457,0.1,;d4458,,;d4461,0.2,;d4479,0.1,;d4480,0.1,;d4504,0.1,;d4540,,;d4632,0.1,;d4633,,;d4634,,;d4635,,;d4636,,;d4637,,;d4638,0.1,;d4639,0.1,;d4640,0.1,;d4641,,;d4642,,;d4643,0.1,;d4644,0.1,;d4645,0.1,;d4646,,;d4647,0.2,;d4648,,;d4649,0.1,;d4651,0.1,;d4654,0.1,;d4655,0.1,;d4656,,;d4657,,;d4658,0.2,;d4659,0.2,;d4663,0.1,;d4664,,;d4665,,;d4666,,;d4667,,;d4668,,;d4670,,;d4671,,;d4672,,;d4673,,;d4674,,;d4675,,;d4677,,;d4679,0.2,;d4680,,;d4682,0.1,;d4684,0.2,;d4711,0.1,;d4712,0.1,;d4713,0.1,;d4714,,;d4715,0.1,;d4716,0.1,;d4718,,;d4719,,;d4723,0.1,;d4834,,;d4844,,;d4845,,;d4846,,;d4847,,;d4850,0.1,;d4851,,;d4852,,;d4856,0.1,;d5057,,;d5184,,;d5477,0.1,;d5600,0.1,;d5622,0.1,;d5643,0.2,;d5760,0.2,;d5771,0.2,;d5933,0.4,;d6068,0.2,;d6426,,;d6427,,;d6575,,;d6733,0.1,;d7030,,;d7175,0.1,;d7327,0.1,;d7328,0.1,;d7329,,;d7332,,;d7335,,;d7337,,;d7341,,;d7342,,;d7344,,;d7345,0.1,;d7346,,;d7347,,;d7348,,;d7352,,;d7353,,;d7360,0.2,;d7872,0.1,;d7873,,;d7874,,;d11559,0.1,;d11561,,;d11562,,;d11563,,;d11685,,;d11686,,;d14487,5.6,;w28,45
@@ -1654,19 +1654,19 @@ ns.DATA.sources = {
 4690		d2064,1.69,;d3529,1.35,;d2063,0.66,;d3530,0.65,;d2065,0.44,;d1271,0.42,;d6497,0.35,;d1983,0.3,;d1184,0.29,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,18
 4692		d3231,1.19,;d5785,0.88,;d6128,0.76,;d5823,0.74,;d2974,0.38,;d3415,0.35,;d2014,0.33,;d2968,0.32,;d13157,0.3,;d2166,0.28,;o2039,0.18;w7,17
 4693		d259385,3.08,;d3270,0.69,;d8236,0.67,;d12321,0.58,;d11321,0.38,ragefire-chasm;d11320,0.36,ragefire-chasm;d2191,0.34,;d11319,0.29,ragefire-chasm;d11322,0.28,ragefire-chasm;d2039,0.26,;o2039,0.26;w9,17
-4694		d616,0.66,;d3865,0.2,shadowfang-keep;d1398,0.18,;d544,0.14,;d3866,0.13,shadowfang-keep;d3809,0.13,;d3857,0.1,shadowfang-keep;d3868,0.1,shadowfang-keep;d3877,0.1,shadowfang-keep;d1178,0.1,;d12902,0.04,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w17,26
+4694		d616,0.66,;d3865,0.2,shadowfang-keep;d1398,0.18,;d544,0.14,;d3866,0.13,shadowfang-keep;d3809,0.13,;d3857,0.1,shadowfang-keep;d3868,0.1,shadowfang-keep;d3877,0.1,shadowfang-keep;d1178,0.1,;d3864,0.05,shadowfang-keep;d12902,0.04,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w17,26
 4695		d1179,0.39,;d1726,0.2,;d594,0.17,;d619,0.13,;d1725,0.12,deadmines;d3864,0.09,shadowfang-keep;d98,0.09,;d127,0.09,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w12,60
-4696		d12397,1.65,;d6109,1.33,;d11583,1.03,blackwing-lair;d10184,0.98,onyxias-lair;d14890,0.53,;d1884,0.33,;d11032,0.13,stratholme;d1789,0.11,;d13996,0.03,blackwing-lair;d10318,0.01,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d10503,,scholomance;d11502,,molten-core;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
+4696		d12397,1.65,;d6109,1.33,;d10184,0.98,onyxias-lair;d14890,0.53,;d1884,0.33,;d11032,0.13,stratholme;d1789,0.11,;d10318,0.01,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d10503,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
 4697		d3914,0.35,shadowfang-keep;d3865,0.24,shadowfang-keep;d3864,0.23,shadowfang-keep;d1179,0.18,;d391,0.13,;d1725,0.04,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w14,60
 4698		d14269,0.42,;d125,0.34,;d7170,0.34,;d2477,0.32,;d2478,0.3,;d3864,0.26,shadowfang-keep;d1225,0.26,;d3857,0.24,shadowfang-keep;d3877,0.24,shadowfang-keep;d3875,0.22,shadowfang-keep;d12902,0.04,blackfathom-deeps;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w16,26
-4699		d1425,16.67,;d1179,0.59,;d1725,0.3,deadmines;d520,0.27,;d594,0.21,;d98,0.17,;d1726,0.16,;d127,0.15,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
-4700		d4095,1.28,;d2477,0.82,;d1399,0.8,;d3865,0.49,shadowfang-keep;d2478,0.44,;d14267,0.44,;d5683,0.4,;d3735,0.36,;d832,0.3,;d573,0.28,;d643,0.06,deadmines;d1763,0.03,deadmines;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w16,28
-4701		d1726,0.62,;d1725,0.54,deadmines;d619,0.38,;d594,0.31,;d824,0.21,;d513,0.18,;d1727,0.15,;d171,0.14,;d589,0.09,;d590,0.09,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,2.1;o152608,2.1;o152618,2.1;o2847,;o2849,;o2850,;w11,60
+4699		d1425,16.67,;d1179,0.59,;d1725,0.3,deadmines;d520,0.27,;d594,0.21,;d98,0.17,;d1726,0.16,;d127,0.15,;d3864,0.05,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
+4700		d4095,1.28,;d2477,0.82,;d1399,0.8,;d3865,0.49,shadowfang-keep;d2478,0.44,;d14267,0.44,;d5683,0.4,;d3735,0.36,;d832,0.3,;d573,0.28,;d3864,0.22,shadowfang-keep;d643,0.06,deadmines;d1763,0.03,deadmines;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w16,28
+4701		d1726,0.62,;d1725,0.54,deadmines;d619,0.38,;d594,0.31,;d824,0.21,;d513,0.18,;d1727,0.15,;d171,0.14,;d589,0.09,;d590,0.09,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,2.1;o152608,2.1;o152618,2.1;o2847,;o2849,;o2850,;w11,60
 4705		d6208,0.12,;d533,0.11,;d1717,0.09,stormwind-stockade;d787,0.08,;d210,0.07,;d6213,0.05,;d604,0.04,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
-4706		d335,1.72,;d436,0.18,;d1947,0.17,;d1210,0.11,;d6213,0.09,;d6208,0.08,;d3886,0.01,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+4706		d335,1.72,;d436,0.18,;d1947,0.17,;d1210,0.11,;d6213,0.09,;d6208,0.08,;d3886,0.01,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 4707		d703,3.03,;d4278,0.57,shadowfang-keep;d6208,0.16,;d787,0.11,;d1947,0.08,;d6213,0.08,;d6231,0.08,;d429,0.07,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
-4708		d335,0.53,;d4279,0.12,shadowfang-keep;d6213,0.12,;d4278,0.1,shadowfang-keep;d436,0.1,;d6208,0.1,;d568,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-4709		d14682,20,shadowfang-keep;d434,0.19,;d6213,0.17,;d6208,0.16,;d6231,0.16,;d2451,0.15,;d4627,0.08,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+4708		d335,0.53,;d4279,0.12,shadowfang-keep;d6213,0.12,;d4278,0.1,shadowfang-keep;d436,0.1,;d6208,0.1,;d568,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+4709		d14682,20,shadowfang-keep;d434,0.19,;d6213,0.17,;d6208,0.16,;d6231,0.16,;d2451,0.15,;d4627,0.08,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 4710		d1210,11.11,;d436,0.15,;d3865,0.12,shadowfang-keep;d3886,0.12,shadowfang-keep;d3864,0.09,shadowfang-keep;d391,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 4711		d14275,0.27,;d1053,0.09,;d6208,0.09,;d533,0.07,;d2346,0.07,;d1717,0.05,stormwind-stockade;d2345,0.05,;d6231,0.05,;d1716,0.04,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 4712		d4285,0.68,;d4280,0.35,;d2346,0.21,;d1716,0.16,stormwind-stockade;d1053,0.16,;d4282,0.16,;d1054,0.15,;d4281,0.13,;d2345,0.11,;d1717,0.06,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
@@ -1807,7 +1807,7 @@ ns.DATA.sources = {
 4983		q739,
 4984		q737,
 4987		q762,
-4998		d568,0.09,;d6213,0.07,;d4627,0.05,shadowfang-keep;d436,0.05,;d4073,0.05,;d4789,0.05,;d4803,0.05,;d6208,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+4998		d568,0.09,;d6213,0.07,;d4627,0.05,shadowfang-keep;d436,0.05,;d4073,0.05,;d4789,0.05,;d4803,0.05,;d6208,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 4999		d6231,0.11,;d1717,0.1,stormwind-stockade;d6168,0.08,razorfen-kraul;d533,0.06,;d6213,0.06,;d4438,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 5001		d1038,0.06,;d1717,0.05,stormwind-stockade;d533,0.05,;d6208,0.04,;d6213,0.03,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 5002		d688,0.29,;d1054,0.23,;d4284,0.23,;d1053,0.2,;d1716,0.17,stormwind-stockade;d4438,0.16,razorfen-kraul;d1754,0.11,;d2345,0.11,;d1717,0.03,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.06;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
@@ -1852,7 +1852,7 @@ ns.DATA.sources = {
 5209		v1312,3855,;v5133,3855,;v5754,3855,;v5816,3855,;v252019,3855,
 5210		v1312,5808,;v5133,5808,;v5754,5808,;v5816,5808,;v252019,5808,
 5211		v1312,5830,;v5133,5830,;v5754,5830,;v5816,5830,;v252019,5830,
-5212		d1725,0.59,deadmines;d11519,0.32,ragefire-chasm;d619,0.28,;d1726,0.26,;d3634,0.26,;d1179,0.19,;d594,0.17,;d1727,0.16,;d3655,0.15,;d11517,0.13,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w11,60
+5212		d1725,0.59,deadmines;d11519,0.32,ragefire-chasm;d619,0.28,;d1726,0.26,;d3634,0.26,;d1179,0.19,;d594,0.17,;d1727,0.16,;d3655,0.15,;d11517,0.13,ragefire-chasm;d3864,,shadowfang-keep;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w11,60
 5213		d7073,0.46,;d4844,0.23,;d2558,0.22,;d4846,0.2,;d1097,0.14,;d2590,0.13,;d879,0.12,;d2412,0.12,;o153462,0.47;o2714,;o2852,;o2855,;o2857,;o4095,;w28,60
 5214		d4282,1.06,;d2575,0.24,;d4284,0.17,;d3983,0.14,scarlet-monastery;d1716,0.04,stormwind-stockade;d4438,0.02,razorfen-kraul;d1717,,stormwind-stockade;o153462,0.47;o75299,;o2852,;o2855,;o2857,;o3703,;w27,60
 5215		d1081,2.44,;d2247,0.81,;d2763,0.55,;d7023,0.41,uldaman;d2571,0.29,;d13718,0.18,;d742,0.16,;d766,0.15,;d1114,0.1,;d7274,,zulfarrak;o141979,2.4;o142184,0.8;o2855,;o2857,;o4149,;o105570,;w34,60
@@ -1876,8 +1876,8 @@ ns.DATA.sources = {
 5254		d3914,100,shadowfang-keep
 5256		d2603,25,
 5257		d2606,10,
-5266		d12397,1.89,;d6109,1.55,;d11583,1.4,blackwing-lair;d10184,1.36,onyxias-lair;d1787,0.13,;d1791,0.04,;d6199,0.02,;d8897,0.01,blackrock-depths;d1817,0.01,;d4474,0.01,;d9198,,blackrock-spire;d11502,,molten-core;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-5267		d12397,3.6,;d10184,2.45,onyxias-lair;d11583,2.42,blackwing-lair;d6109,1.78,;d11502,1.68,molten-core;d12460,0.12,blackwing-lair;d10319,0.05,blackrock-spire;d10371,0.05,blackrock-spire;d10317,0.01,blackrock-spire;d10318,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d10499,,scholomance;d11032,,stratholme;w57,63
+5266		d12397,1.89,;d6109,1.55,;d10184,1.36,onyxias-lair;d1787,0.13,;d1791,0.04,;d6199,0.02,;d8897,0.01,blackrock-depths;d1817,0.01,;d4474,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+5267		d12397,3.6,;d10184,2.45,onyxias-lair;d6109,1.78,;d10319,0.05,blackrock-spire;d10371,0.05,blackrock-spire;d10317,0.01,blackrock-spire;d10318,0.01,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
 5274		q249,
 5275		q872,1
 5279		q876,1
@@ -2102,10 +2102,10 @@ ns.DATA.sources = {
 6340		d4274,71.41,shadowfang-keep
 6341		d3864,8.24,shadowfang-keep
 6350		c7817,164,70
-6378		d1726,0.38,;d1725,0.37,deadmines;d619,0.24,;d1179,0.14,;d594,0.13,;d1727,0.13,;d12432,0.13,;d824,0.1,;d98,0.07,;d589,0.07,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
-6379		d1725,0.23,deadmines;d594,0.2,;d1726,0.2,;d619,0.13,;d1727,0.11,;d98,0.07,;d1179,0.07,;d589,0.06,;d824,0.06,;d114,0.04,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
-6380		d1725,0.16,deadmines;d619,0.15,;d594,0.13,;d1179,0.13,;d1726,0.13,;d824,0.09,;d1727,0.09,;d171,0.08,;d98,0.07,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w12,60
-6381		d2428,0.44,;d4278,0.13,shadowfang-keep;d436,0.11,;d3865,0.1,shadowfang-keep;d2403,0.07,;d391,0.06,;d6213,0.06,;d3914,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6378		d1726,0.38,;d1725,0.37,deadmines;d619,0.24,;d1179,0.14,;d594,0.13,;d1727,0.13,;d12432,0.13,;d824,0.1,;d98,0.07,;d589,0.07,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
+6379		d1725,0.23,deadmines;d594,0.2,;d1726,0.2,;d619,0.13,;d1727,0.11,;d98,0.07,;d1179,0.07,;d589,0.06,;d824,0.06,;d114,0.04,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+6380		d1725,0.16,deadmines;d619,0.15,;d594,0.13,;d1179,0.13,;d1726,0.13,;d824,0.09,;d1727,0.09,;d171,0.08,;d98,0.07,;d3864,0.03,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w12,60
+6381		d2428,0.44,;d4278,0.13,shadowfang-keep;d436,0.11,;d3865,0.1,shadowfang-keep;d2403,0.07,;d391,0.06,;d6213,0.06,;d3864,0.03,shadowfang-keep;d3914,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6382		d3865,0.52,shadowfang-keep;d335,0.18,;d1947,0.17,;d436,0.14,;d4627,0.07,shadowfang-keep;d433,0.07,;d3864,0.05,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6383		d232,3.23,;d2451,0.68,;d1210,0.11,;d3864,0.1,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 6386		d1754,4.35,;d2345,0.22,;d4284,0.21,;d2346,0.16,;d1054,0.11,;d4282,0.1,;d1053,0.08,;d4285,0.08,;d4280,0.07,;d4281,0.07,;d1716,0.06,stormwind-stockade;d1717,0.06,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
@@ -2196,60 +2196,60 @@ ns.DATA.sources = {
 6525		v3023,5167,;v3359,5167,
 6526		v3023,12487,;v3359,12487,
 6527		d3051,1.28,;d5865,0.37,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;w7,18
-6528		d12432,0.26,;d1726,0.2,;d1725,0.19,deadmines;d619,0.1,;d1727,0.08,;d824,0.07,;d1179,0.07,;d98,0.06,;d594,0.06,;d114,0.03,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o75293,;w11,60
-6531		d3295,0.48,;d3655,0.16,;d3634,0.06,;d11517,0.04,ragefire-chasm;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d1725,,deadmines;w12,60
+6528		d12432,0.26,;d1726,0.2,;d1725,0.19,deadmines;d619,0.1,;d1727,0.08,;d824,0.07,;d1179,0.07,;d98,0.06,;d594,0.06,;d114,0.03,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o75293,;w11,60
+6531		d3295,0.48,;d3655,0.16,;d3634,0.06,;d11517,0.04,ragefire-chasm;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 6536		d3295,1.77,;d391,0.92,;d3864,0.15,shadowfang-keep;d647,0.07,deadmines;d171,0.07,;d1725,0.04,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w12,60
 6537		d5865,0.93,;d12432,0.66,;d619,0.58,;d594,0.55,;d824,0.23,;d589,0.18,;d114,0.12,;d171,0.12,;d513,0.12,;d1725,0.1,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 6538		d3295,5.31,;d1179,0.16,;d3864,0.15,shadowfang-keep;d391,0.07,;d1726,0.07,;d1725,0.04,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w12,60
-6539		d12432,2.12,;d5865,1.12,;d1725,0.6,deadmines;d1726,0.6,;d594,0.52,;d619,0.52,;d824,0.27,;d1727,0.21,;d171,0.13,;d589,0.12,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
+6539		d12432,2.12,;d5865,1.12,;d1725,0.6,deadmines;d1726,0.6,;d594,0.52,;d619,0.52,;d824,0.27,;d1727,0.21,;d171,0.13,;d589,0.12,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w11,60
 6540		d3295,3.38,;d644,0.78,deadmines;d1179,0.47,;d1725,0.34,deadmines;d619,0.3,;d3864,0.26,shadowfang-keep;d1726,0.22,;d127,0.15,;d594,0.13,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w12,60
-6541		d12432,2.51,;d5865,2.23,;d1725,0.56,deadmines;d594,0.52,;d1726,0.51,;d619,0.46,;d1727,0.24,;d824,0.22,;d589,0.16,;d513,0.12,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
+6541		d12432,2.51,;d5865,2.23,;d1725,0.56,deadmines;d594,0.52,;d1726,0.51,;d619,0.46,;d1727,0.24,;d824,0.22,;d589,0.16,;d513,0.12,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.4;o152608,1.4;o152618,1.4;o2847,;o2849,;o2850,;w11,60
 6542		d12432,1.19,;d1911,0.88,;d619,0.67,;d5865,0.56,;d594,0.31,;d513,0.26,;d589,0.18,;d824,0.18,;d114,0.16,;d171,0.11,;d1725,0.1,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 6543		d12432,1.72,;d5865,1.49,;d1911,0.88,;d619,0.4,;d1425,0.39,;d594,0.36,;d1725,0.25,deadmines;d824,0.2,;d589,0.18,;d171,0.15,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 6545		d3295,3.54,;d3864,0.75,shadowfang-keep;d1179,0.38,;d1725,0.19,deadmines;d594,0.16,;d619,0.13,;d1727,0.13,;d98,0.1,;d832,0.1,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w12,60
-6546		d12432,1.32,;d1726,0.24,;d619,0.21,;d1725,0.2,deadmines;d594,0.13,;d98,0.07,;d1179,0.07,;d1727,0.07,;d824,0.05,;d114,0.04,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
-6547		d1425,4.88,;d12432,0.53,;d1726,0.37,;d1725,0.23,deadmines;d832,0.11,;d98,0.1,;d594,0.1,;d1179,0.1,;d619,0.09,;d1727,0.09,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w11,60
-6548		d5865,2.23,;d12432,1.72,;d1726,0.35,;d594,0.34,;d619,0.29,;d1725,0.26,deadmines;d3535,0.18,;d824,0.16,;d1727,0.12,;d1971,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
+6546		d12432,1.32,;d1726,0.24,;d619,0.21,;d1725,0.2,deadmines;d594,0.13,;d98,0.07,;d1179,0.07,;d1727,0.07,;d824,0.05,;d114,0.04,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
+6547		d1425,4.88,;d12432,0.53,;d1726,0.37,;d1725,0.23,deadmines;d832,0.11,;d98,0.1,;d594,0.1,;d1179,0.1,;d619,0.09,;d1727,0.09,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w11,60
+6548		d5865,2.23,;d12432,1.72,;d1726,0.35,;d594,0.34,;d619,0.29,;d1725,0.26,deadmines;d3535,0.18,;d824,0.16,;d1727,0.12,;d1971,0.11,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
 6549		d2191,14.2,;d12432,9.66,;d12433,8.06,;d5837,6.54,;d259388,3.7,;d7017,3.52,;d14268,3.52,;d1911,3.42,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
 6550		d12432,1.59,;d594,0.31,;d619,0.3,;d513,0.15,;d824,0.14,;d100,0.11,;d589,0.11,;d114,0.1,;d1725,0.09,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
-6551		d624,8.33,;d12432,1.19,;d1727,0.19,;d1179,0.18,;d1725,0.16,deadmines;d594,0.16,;d1726,0.16,;d98,0.08,;d589,0.06,;d619,0.05,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+6551		d624,8.33,;d12432,1.19,;d1727,0.19,;d1179,0.18,;d1725,0.16,deadmines;d594,0.16,;d1726,0.16,;d98,0.08,;d589,0.06,;d619,0.05,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
 6552		d520,8.33,;d3295,2.25,;d644,0.81,deadmines;d1179,0.36,;d3864,0.26,shadowfang-keep;d3914,0.16,shadowfang-keep;d1726,0.15,;d391,0.14,;d1725,0.13,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w12,60
 6553		d3295,3.86,;d1179,0.38,;d1725,0.28,deadmines;d1726,0.24,;d520,0.18,;d824,0.16,;d3864,0.14,shadowfang-keep;d127,0.11,;d594,0.1,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,2.3;o152608,2.3;o152618,2.3;o2847,;o2849,;o2850,;w12,60
-6554		d121,9.09,;d12432,1.32,;d1725,0.37,deadmines;d619,0.28,;d1726,0.22,;d594,0.17,;d98,0.15,;d1179,0.12,;d1727,0.12,;d589,0.07,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+6554		d121,9.09,;d12432,1.32,;d1725,0.37,deadmines;d619,0.28,;d1726,0.22,;d594,0.17,;d98,0.15,;d1179,0.12,;d1727,0.12,;d589,0.07,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
 6555		d2191,16.52,;d12433,9.78,;d5837,7.14,;d14268,5.48,;d1130,3.94,;d1911,3.42,;d7017,2.98,;d5823,2.86,;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w10,18
 6556		d12432,1.72,;d5865,0.74,;d1911,0.44,;d619,0.42,;d594,0.34,;d824,0.18,;d589,0.15,;d1726,0.15,;d1725,0.11,deadmines;d171,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
-6557		d12432,2.12,;d5865,1.86,;d619,0.64,;d594,0.46,;d1726,0.46,;d1725,0.37,deadmines;d1727,0.27,;d1425,0.26,;d824,0.19,;d171,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
+6557		d12432,2.12,;d5865,1.86,;d619,0.64,;d594,0.46,;d1726,0.46,;d1725,0.37,deadmines;d1727,0.27,;d1425,0.26,;d824,0.19,;d171,0.11,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.5;o152608,0.5;o152618,0.5;o2847,;o2849,;o2850,;w11,60
 6558		d1119,2.5,;d5865,1.3,;d12432,1.06,;d594,0.45,;d619,0.45,;d589,0.17,;d824,0.17,;d1725,0.11,deadmines;d114,0.11,;d1726,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
-6559		d1725,0.26,deadmines;d1726,0.26,;d594,0.17,;d1179,0.16,;d619,0.13,;d98,0.1,;d171,0.07,;d1727,0.07,;d824,0.06,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o75293,;w11,60
-6560		d1725,0.32,deadmines;d619,0.23,;d1726,0.22,;d594,0.19,;d1727,0.1,;d824,0.06,;d1179,0.06,;d98,0.04,;d171,0.04,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
+6559		d1725,0.26,deadmines;d1726,0.26,;d594,0.17,;d1179,0.16,;d619,0.13,;d98,0.1,;d171,0.07,;d1727,0.07,;d824,0.06,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o75293,;w11,60
+6560		d1725,0.32,deadmines;d619,0.23,;d1726,0.22,;d594,0.19,;d1727,0.1,;d824,0.06,;d1179,0.06,;d98,0.04,;d171,0.04,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
 6561		d434,0.07,;d391,0.06,;d1179,0.06,;d3864,0.05,shadowfang-keep;d2332,0.05,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 6562		d5932,4.06,;d3654,2.46,wailing-caverns;d3295,1.77,;d3865,0.14,shadowfang-keep;d3864,0.13,shadowfang-keep;d1179,0.11,;d434,0.09,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 6563		d5932,4.74,;d3654,2.62,wailing-caverns;d3295,1.93,;d1727,0.34,;d3865,0.28,shadowfang-keep;d3864,0.26,shadowfang-keep;d391,0.24,;d1725,0.02,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w14,60
-6564		d5932,3.89,;d3654,2.76,wailing-caverns;d3295,1.45,;d98,0.58,;d3865,0.23,shadowfang-keep;d3914,0.14,shadowfang-keep;d1179,0.14,;d1210,0.14,;d639,0.11,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+6564		d5932,3.89,;d3654,2.76,wailing-caverns;d3295,1.45,;d98,0.58,;d3865,0.23,shadowfang-keep;d3914,0.14,shadowfang-keep;d1179,0.14,;d1210,0.14,;d3864,0.13,shadowfang-keep;d639,0.11,deadmines;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 6565		d5932,2.88,;d3654,2.37,wailing-caverns;d3865,0.21,shadowfang-keep;d832,0.15,;d436,0.14,;d1210,0.11,;d3864,0.07,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6566		d5864,6.6,;d14279,6.15,;d5931,5.85,;d15807,5.81,;d14425,5.56,;d1948,5.24,;d4511,5,razorfen-kraul;d5832,4.21,;d5849,3.78,;d10641,3.77,;d1696,0.11,stormwind-stockade;d12902,0.02,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w19,41
-6567		d2451,0.93,;d5932,0.85,;d4279,0.64,shadowfang-keep;d6208,0.18,;d6213,0.15,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-6568		d3654,1.04,wailing-caverns;d5932,0.85,;d335,0.26,;d1696,0.21,stormwind-stockade;d3865,0.14,shadowfang-keep;d6208,0.14,;d433,0.13,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-6569		d3654,0.45,wailing-caverns;d433,0.38,;d6208,0.13,;d2451,0.09,;d6231,0.08,;d429,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6567		d2451,0.93,;d5932,0.85,;d4279,0.64,shadowfang-keep;d6208,0.18,;d6213,0.15,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6568		d3654,1.04,wailing-caverns;d5932,0.85,;d335,0.26,;d1696,0.21,stormwind-stockade;d3865,0.14,shadowfang-keep;d6208,0.14,;d433,0.13,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6569		d3654,0.45,wailing-caverns;d433,0.38,;d6208,0.13,;d2451,0.09,;d6231,0.08,;d429,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 6570		d5932,4.74,;d3654,2.64,wailing-caverns;d3295,1.13,;d1179,0.23,;d436,0.2,;d1210,0.18,;d3864,0.15,shadowfang-keep;d3865,0.14,shadowfang-keep;d391,0.11,;d1763,0.06,deadmines;d643,0.03,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-6571		d429,0.53,;d1210,0.28,;d1947,0.17,;d436,0.09,;d232,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6571		d429,0.53,;d1210,0.28,;d1947,0.17,;d436,0.09,;d232,0.07,;d3864,0.02,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6572		d3864,1.45,shadowfang-keep;d436,0.08,;d3865,0.07,shadowfang-keep;d391,0.06,;d434,0.05,;d2428,0.05,;d645,0.01,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-6573		d232,0.94,;d5932,0.68,;d335,0.18,;d436,0.13,;d3865,0.07,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-6574		d5932,4.23,;d3654,2.56,wailing-caverns;d232,1.2,;d3295,0.97,;d1210,0.18,;d436,0.11,;d3865,0.1,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6573		d232,0.94,;d5932,0.68,;d335,0.18,;d436,0.13,;d3865,0.07,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6574		d5932,4.23,;d3654,2.56,wailing-caverns;d232,1.2,;d3295,0.97,;d1210,0.18,;d436,0.11,;d3865,0.1,shadowfang-keep;d3864,0.05,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6575		d3295,2.09,;d3914,0.24,shadowfang-keep;d1763,0.19,deadmines;d391,0.17,;d3864,0.16,shadowfang-keep;d646,0.14,deadmines;d647,0.09,deadmines;d1725,0.02,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
 6576		d3654,2.4,wailing-caverns;d5932,1.86,;d3295,0.97,;d436,0.16,;d3864,0.1,shadowfang-keep;d232,0.07,;d1210,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6577		d5932,0.68,;d3864,0.35,shadowfang-keep;d6213,0.32,;d3865,0.21,shadowfang-keep;d335,0.18,;d1696,0.11,stormwind-stockade;d436,0.11,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-6578		d5932,1.52,;d3654,1.24,wailing-caverns;d3887,0.7,shadowfang-keep;d335,0.18,;d2403,0.17,;d436,0.15,;d232,0.14,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6578		d5932,1.52,;d3654,1.24,wailing-caverns;d3887,0.7,shadowfang-keep;d335,0.18,;d2403,0.17,;d436,0.15,;d232,0.14,;d3864,0.02,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6579		d2377,35,;d15807,7.21,;d10641,5.66,;d14425,5.56,;d5849,5.5,;d1948,4.65,;d5834,4.55,;d5931,4.26,;d5847,3.74,;d5832,3.68,;d12902,0.04,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w19,34
-6580		d5932,1.52,;d3654,1.22,wailing-caverns;d2332,0.23,;d335,0.18,;d436,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+6580		d5932,1.52,;d3654,1.22,wailing-caverns;d2332,0.23,;d335,0.18,;d436,0.16,;d3864,0.02,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6581		d5932,3.05,;d3654,2.59,wailing-caverns;d3295,2.42,;d3586,2.17,deadmines;d3865,0.33,shadowfang-keep;d1179,0.15,;d3864,0.13,shadowfang-keep;d1210,0.11,;d434,0.09,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.18;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
 6582		d5932,5.08,;d3654,2.63,wailing-caverns;d3864,2.08,shadowfang-keep;d3295,0.97,;d3865,0.51,shadowfang-keep;d436,0.19,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 6583		d3654,2.74,wailing-caverns;d5932,2.71,;d3295,2.25,;d3865,0.24,shadowfang-keep;d1179,0.14,;d646,0.1,deadmines;d3864,0.1,shadowfang-keep;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
-6584		d232,0.98,;d6208,0.41,;d5932,0.34,;d335,0.18,;d2403,0.1,;d6213,0.1,;d4627,0.08,shadowfang-keep;d4279,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6584		d232,0.98,;d6208,0.41,;d5932,0.34,;d335,0.18,;d2403,0.1,;d6213,0.1,;d4627,0.08,shadowfang-keep;d4279,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 6585		d3295,1.61,;d3864,0.31,shadowfang-keep;d3865,0.28,shadowfang-keep;d1179,0.15,;d1725,0.03,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
 6586		d232,1.96,;d5932,1.52,;d3654,1.08,wailing-caverns;d3864,0.75,shadowfang-keep;d436,0.12,;d1210,0.11,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-6587		d5932,2.54,;d232,1.2,;d3654,1.08,wailing-caverns;d1947,0.25,;d2403,0.2,;d335,0.18,;d6213,0.18,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-6588		d14281,8.57,;d14425,8.33,;d3736,6.25,;d10643,5.65,;d5828,5.03,;d1948,4.18,;d3735,3.88,;d5931,2.66,;d5832,2.63,;d10559,2.4,;d3654,0.45,wailing-caverns;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6587		d5932,2.54,;d232,1.2,;d3654,1.08,wailing-caverns;d1947,0.25,;d2403,0.2,;d335,0.18,;d6213,0.18,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+6588		d14281,8.57,;d14425,8.33,;d3736,6.25,;d10643,5.65,;d5828,5.03,;d1948,4.18,;d3735,3.88,;d5931,2.66,;d5832,2.63,;d10559,2.4,;d3654,0.45,wailing-caverns;d3864,0.04,shadowfang-keep;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 6590		d14275,2.43,;d210,0.38,;d4280,0.21,;d2346,0.19,;d1053,0.18,;d2345,0.16,;d1716,0.11,stormwind-stockade;d4282,0.1,;d4281,0.09,;d1717,0.05,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 6591		d14275,4.32,;d5932,2.88,;d4627,0.32,shadowfang-keep;d1717,0.11,stormwind-stockade;d6231,0.11,;d4275,0.04,shadowfang-keep;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 6592		d14275,2.43,;d2346,0.23,;d1053,0.17,;d2345,0.16,;d4282,0.16,;d4280,0.14,;d1716,0.13,stormwind-stockade;d1717,0.03,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
@@ -2277,7 +2277,7 @@ ns.DATA.sources = {
 6615		d1038,2.22,;d14275,1.08,;d2346,0.29,;d2108,0.24,;d4280,0.24,;d4281,0.21,;d2345,0.19,;d1716,0.1,stormwind-stockade;d1717,0.08,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 6616		d2577,3.92,;d688,1.12,;d4285,0.15,;d2346,0.12,;d1754,0.11,;d4280,0.07,;d4284,0.06,;d1716,0.04,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.27;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 6617		d14275,1.62,;d1054,0.53,;d2346,0.33,;d4285,0.33,;d4280,0.31,;d4284,0.17,;d4282,0.16,;d1053,0.12,;d1754,0.11,;d1716,0.07,stormwind-stockade;d1717,0.05,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.06;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
-6622		d12397,4.31,;d14890,3.2,;d11583,2.9,blackwing-lair;d14889,2.7,;d10184,2.58,onyxias-lair;d6109,1.78,;d11502,1.68,molten-core;d12460,0.03,blackwing-lair;d13996,0.01,blackwing-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
+6622		d12397,4.31,;d14890,3.2,;d14889,2.7,;d10184,2.58,onyxias-lair;d6109,1.78,;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
 6627		d3654,23.6,wailing-caverns
 6628		d2283,25,
 6629		d5775,20.66,wailing-caverns
@@ -2637,11 +2637,11 @@ ns.DATA.sources = {
 7555		d1062,0.09,;d2691,0.06,;d1489,0.03,;d672,0.02,;d1491,0.02,;d4506,0.02,;d751,0.01,;d1490,0.01,;d1561,0.01,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o142184,0.4;o141979,0.3;o2855,;o2857,;o4149,;o105570,;w38,55
 7556		d4845,1.75,;d2783,1.7,;d7228,1.08,uldaman;d766,0.39,;d1082,0.12,;d2585,0.1,;d772,0.09,;d2569,0.07,;d2570,0.07,;d7023,,uldaman;d7274,,zulfarrak;o141979,1.7;o142184,0.8;o153462,0.05;o2855,;o2857,;o4149,;w34,60
 7557		d5280,0.07,sunken-temple;d5708,0.05,sunken-temple;d8912,0.05,blackrock-depths;d5259,0.03,sunken-temple;d5271,0.02,sunken-temple;d8892,0.02,blackrock-depths;d8921,0.01,blackrock-depths;d1783,0.01,;d1791,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
-7558		d6213,0.09,;d6208,0.05,;d210,0.04,;d533,0.04,;d703,0.04,;d1717,0.03,stormwind-stockade;d1716,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+7558		d6213,0.09,;d6208,0.05,;d210,0.04,;d533,0.04,;d703,0.04,;d1717,0.03,stormwind-stockade;d1716,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 7559		d5838,25,
 7606		q2040,1
 7607		q2040,1
-7608		d1210,1.32,;d1725,0.93,deadmines;d594,0.57,;d1179,0.11,;d3865,0.07,shadowfang-keep;d391,0.07,;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o153462,0.02;o2847,;o2849,;w14,60
+7608		d1210,1.32,;d1725,0.93,deadmines;d594,0.57,;d1179,0.11,;d3865,0.07,shadowfang-keep;d391,0.07,;d3864,0.05,shadowfang-keep;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o153462,0.02;o2847,;o2849,;w14,60
 7609		d2243,0.63,;d702,0.48,;d1144,0.34,;d1114,0.3,;d4846,0.07,;d2590,0.06,;d4844,0.06,;d2254,0.05,;d4845,0.04,;o153462,0.1;o2852,;o2855,;o2857,;o4095,;o4096,;w28,60
 7610		d2246,0.76,;d2243,0.63,;d2570,0.63,;d2255,0.6,;d4506,0.25,;d2588,0.14,;d2571,0.13,;d766,0.06,;d2287,0.06,;d7023,,uldaman;d7274,,zulfarrak;o142184,0.8;o141979,0.3;o153462,0.03;o2855,;o2857,;o4149,;w34,60
 7611		d1551,0.13,;d1653,0.02,;d2656,0.02,;d1491,0.01,;d2929,0.01,;d5855,0.01,;d8921,0,blackrock-depths;d1907,0,;d4848,,uldaman;d4849,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
@@ -2677,7 +2677,7 @@ ns.DATA.sources = {
 7729		d4288,0.04,scarlet-monastery;d4283,0.02,scarlet-monastery;d4286,0.02,scarlet-monastery;d4287,0.02,scarlet-monastery;d4290,0.02,scarlet-monastery;d4291,0.02,scarlet-monastery;d4292,0.02,scarlet-monastery;d4293,0.02,scarlet-monastery;w29,40
 7730		d4292,0.04,scarlet-monastery;d4304,0.04,scarlet-monastery;d6427,0.04,scarlet-monastery;d4283,0.02,scarlet-monastery;d4286,0.02,scarlet-monastery;d4287,0.02,scarlet-monastery;d4288,0.02,scarlet-monastery;d4289,0.02,scarlet-monastery;w30,40
 7731		d6490,33.77,scarlet-monastery
-7734		d11502,25,molten-core;d6109,1.33,;d12397,1.18,;d10184,0.98,onyxias-lair;d11583,0.98,blackwing-lair;d1784,0.01,;d5485,0.01,;d6195,0.01,;d8892,0,blackrock-depths;d8921,0,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+7734		d6109,1.33,;d12397,1.18,;d10184,0.98,onyxias-lair;d1784,0.01,;d5485,0.01,;d6195,0.01,;d8892,0,blackrock-depths;d8921,0,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 7736		d4286,0.02,scarlet-monastery;d4289,0.02,scarlet-monastery;d4290,0.02,scarlet-monastery;d4292,0.02,scarlet-monastery;d4294,0.02,scarlet-monastery;d4295,0.02,scarlet-monastery;d4297,0.02,scarlet-monastery;d4298,0.02,scarlet-monastery;d4299,0.02,scarlet-monastery;d4300,0.02,scarlet-monastery;w34,40
 7738		q2139,1
 7739		q2139,1
@@ -2853,37 +2853,37 @@ ns.DATA.sources = {
 8224		d4132,25,
 8225		d4286,0.02,scarlet-monastery;d4287,0.02,scarlet-monastery;d4288,0.02,scarlet-monastery;d4289,0.02,scarlet-monastery;d4290,0.02,scarlet-monastery;d4291,0.02,scarlet-monastery;d4292,0.02,scarlet-monastery;d4294,0.02,scarlet-monastery;d4295,0.02,scarlet-monastery;d4296,0.02,scarlet-monastery;w31,40
 8226		d4285,0.06,;d4306,0.04,scarlet-monastery;d4308,0.04,scarlet-monastery;d4283,0.02,scarlet-monastery;d4286,0.02,scarlet-monastery;d4287,0.02,scarlet-monastery;d4288,0.02,scarlet-monastery;d4289,0.02,scarlet-monastery;w29,42
-8245		d1812,0.38,;d8905,0.19,blackrock-depths;d9264,0.13,blackrock-spire;d1832,0.13,;d5993,0.08,;d8908,0.07,blackrock-depths;d9266,0.07,blackrock-spire;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.04;o153463,;o153464,;o153468,;o153469,;w50,62
+8245		d1812,0.38,;d8905,0.19,blackrock-depths;d9264,0.13,blackrock-spire;d1832,0.13,;d5993,0.08,;d8908,0.07,blackrock-depths;d9266,0.07,blackrock-spire;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.04;o153463,;o153464,;o153468,;o153469,;w50,62
 8246		d1831,2.33,;d8892,0.11,blackrock-depths;d5280,0.1,sunken-temple;d5271,0.05,sunken-temple;d5708,0.05,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w46,62
 8247		d5280,0.17,sunken-temple;d5708,0.11,sunken-temple;d8892,0.11,blackrock-depths;d8912,0.09,blackrock-depths;d5271,0.08,sunken-temple;d5259,0.05,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w8,63
 8248		d5280,0.35,sunken-temple;d8912,0.15,blackrock-depths;d5259,0.08,sunken-temple;d5271,0.06,sunken-temple;d8892,0.04,blackrock-depths;d5708,0.02,sunken-temple;d8921,0.02,blackrock-depths;d1783,0.02,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;o153454,;w8,63
 8249		d5708,0.27,sunken-temple;d5280,0.14,sunken-temple;d8892,0.12,blackrock-depths;d8912,0.06,blackrock-depths;d5271,0.05,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w46,62
 8250		d5280,0.22,sunken-temple;d5708,0.14,sunken-temple;d1821,0.12,;d8892,0.1,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153451,;o153453,;o153454,;o153463,;o153464,;w46,62
 8251		d1821,0.42,;d9476,0.27,blackrock-depths;d5993,0.24,;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-8252		d4493,0.75,;d8908,0.11,blackrock-depths;d9266,0.1,blackrock-spire;d9198,0.08,blackrock-spire;d4475,0.07,;d9197,0.06,blackrock-spire;d9239,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w50,62
+8252		d4493,0.75,;d8908,0.11,blackrock-depths;d9266,0.1,blackrock-spire;d9198,0.08,blackrock-spire;d4475,0.07,;d9197,0.06,blackrock-spire;d9239,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w50,62
 8253		d1815,0.71,;d5280,0.22,sunken-temple;d5708,0.16,sunken-temple;d8912,0.1,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w8,63
 8254		d1831,1.64,;d5280,0.34,sunken-temple;d8905,0.1,blackrock-depths;d11355,0.1,;d8897,0.06,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
 8255		d5280,0.17,sunken-temple;d5271,0.1,sunken-temple;d5708,0.05,sunken-temple;d8912,0.05,blackrock-depths;d5259,0.04,sunken-temple;d8892,0.03,blackrock-depths;d1783,0.02,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o160845,0.2;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
 8256		d1815,0.5,;d1785,0.15,;d5708,0.11,sunken-temple;d8892,0.11,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w46,62
 8257		d5708,0.37,sunken-temple;d5280,0.29,sunken-temple;d5271,0.1,sunken-temple;d5259,0.08,sunken-temple;d8912,0.08,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;o153454,;w8,63
-8258		d9264,5.26,blackrock-spire;d11355,0.81,;d1793,0.78,;d9678,0.33,blackrock-depths;d4493,0.16,;d9198,0.12,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o153462,0.05;o153453,;o153454,;o179697,;o181798,;w50,62
+8258		d9264,5.26,blackrock-spire;d11355,0.81,;d1793,0.78,;d9678,0.33,blackrock-depths;d4493,0.16,;d9198,0.12,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.05;o153453,;o153454,;o179697,;o181798,;w50,62
 8259		d5280,0.19,sunken-temple;d5708,0.16,sunken-temple;d5271,0.09,sunken-temple;d5259,0.07,sunken-temple;d8912,0.07,blackrock-depths;d8892,0.03,blackrock-depths;d8921,0.02,blackrock-depths;d1783,0.02,;d1791,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
 8260		d5708,0.43,sunken-temple;d5280,0.13,sunken-temple;d8892,0.09,blackrock-depths;d5271,0.04,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 8261		d1831,2.56,;d11355,0.65,;d1816,0.38,;d1806,0.36,;d1785,0.19,;d9045,0.14,blackrock-spire;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
 8262		d1884,0.41,;d11355,0.15,;d9045,0.13,blackrock-spire;d5271,0.08,sunken-temple;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 8263		d1785,0.34,;d5708,0.27,sunken-temple;d7048,0.12,;d8905,0.09,blackrock-depths;d5280,0.07,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 8264		d1815,0.1,;d8892,0.08,blackrock-depths;d5280,0.07,sunken-temple;d8912,0.07,blackrock-depths;d5259,0.04,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.8;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
-8265		d1793,0.45,;d1806,0.36,;d9678,0.22,blackrock-depths;d9045,0.11,blackrock-spire;d9198,0.11,blackrock-spire;d9239,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;o181798,;w50,62
+8265		d1793,0.45,;d1806,0.36,;d9678,0.22,blackrock-depths;d9045,0.11,blackrock-spire;d9198,0.11,blackrock-spire;d9239,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;o181798,;w50,62
 8266		d5708,0.11,sunken-temple;d5271,0.1,sunken-temple;d5280,0.1,sunken-temple;d8892,0.07,blackrock-depths;d8912,0.05,blackrock-depths;d5855,0.05,;d5259,0.04,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w8,63
 8267		d1831,0.8,;d1812,0.77,;d1884,0.33,;d1796,0.3,;d11355,0.1,;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
 8268		d11355,0.81,;d9045,0.18,blackrock-spire;d1812,0.14,;d5993,0.11,;d8905,0.08,blackrock-depths;d5280,0.07,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 8269		d9443,0.68,blackrock-depths;d9266,0.32,blackrock-spire;d9476,0.32,blackrock-depths;d1804,0.3,;d9198,0.14,blackrock-spire;d8908,0.12,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
 8270		d11355,4.17,;d7026,0.61,;d9239,0.12,blackrock-spire;d9045,0.11,blackrock-spire;d9198,0.11,blackrock-spire;d8908,0.07,blackrock-depths;d8911,0.06,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
-8271		d9678,4.35,blackrock-depths;d9198,0.14,blackrock-spire;d1832,0.13,;d8908,0.12,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
+8271		d9678,4.35,blackrock-depths;d9198,0.14,blackrock-spire;d1832,0.13,;d8908,0.12,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
 8272		d9198,0.95,blackrock-spire;d8908,0.86,blackrock-depths;d11355,0.3,;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w47,61
 8273		d2691,0.63,;d4506,0.25,;d751,0.1,;d2929,0.02,;d1489,0.01,;d1551,0.01,;d1907,0.01,;d2692,0.01,;d2656,0,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
 8274		d1815,0.92,;d5280,0.2,sunken-temple;d8892,0.09,blackrock-depths;d8912,0.07,blackrock-depths;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w8,63
-8275		d1804,4.65,;d9198,0.12,blackrock-spire;d9239,0.08,blackrock-spire;d8908,0.06,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o153462,0.03;o153453,;o153454,;o179697,;o181798,;w50,62
+8275		d1804,4.65,;d9198,0.12,blackrock-spire;d9239,0.08,blackrock-spire;d8908,0.06,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.03;o153453,;o153454,;o179697,;o181798,;w50,62
 8276		d1491,0.49,;d4506,0.2,;d1907,0.03,;d2929,0.02,;d1490,0.01,;d1551,0.01,;d1653,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,61
 8277		d1653,1.28,;d2692,0.61,;d2691,0.03,;d751,0.02,;d1551,0.02,;d4506,0.02,;d1490,0.01,;d1491,0.01,;d2656,0.01,;d2929,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
 8278		d2656,0.02,;d672,0.01,;d751,0.01,;d1489,0.01,;d2692,0.01,;d2929,0.01,;d1907,0,;d5855,0,;d4848,,uldaman;d4849,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
@@ -2891,44 +2891,44 @@ ns.DATA.sources = {
 8280		d5708,1.26,sunken-temple;d1822,0.47,;d5280,0.1,sunken-temple;d5259,0.08,sunken-temple;d8912,0.06,blackrock-depths;d5271,0.03,sunken-temple;d8921,0.02,blackrock-depths;d1783,0.01,;d2505,0.01,;d2929,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,62
 8281		d5259,0.02,sunken-temple;d2656,0.01,;d2692,0.01,;d8921,0,blackrock-depths;d2505,0,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,62
 8282		d5708,0.11,sunken-temple;d5280,0.09,sunken-temple;d8912,0.07,blackrock-depths;d5259,0.04,sunken-temple;d5271,0.03,sunken-temple;d8892,0.03,blackrock-depths;d1815,0.02,;d8921,0.01,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o153451,;o153453,;o153454,;o179697,;w8,63
-8283		d10439,0.76,stratholme;d10366,0.21,blackrock-spire;d10317,0.12,blackrock-spire;d10319,0.12,blackrock-spire;d10371,0.12,blackrock-spire;d10318,0.1,blackrock-spire;d13996,0.09,blackwing-lair;d10503,0.08,scholomance;d10499,0.02,scholomance;d11032,,stratholme;d12460,,blackwing-lair;w40,63
-8284		d9264,1.04,blackrock-spire;d9197,0.21,blackrock-spire;d10683,0.16,blackrock-spire;d9266,0.13,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
-8285		d1813,2,;d9266,0.24,blackrock-spire;d9239,0.17,blackrock-spire;d9198,0.15,blackrock-spire;d8908,0.12,blackrock-depths;d9678,0.11,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
+8283		d10439,0.76,stratholme;d10366,0.21,blackrock-spire;d10317,0.12,blackrock-spire;d10319,0.12,blackrock-spire;d10371,0.12,blackrock-spire;d10318,0.1,blackrock-spire;d10503,0.08,scholomance;d10499,0.02,scholomance;d11032,,stratholme;w40,63
+8284		d9264,1.04,blackrock-spire;d9197,0.21,blackrock-spire;d10683,0.16,blackrock-spire;d9266,0.13,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,0.7;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
+8285		d1813,2,;d9266,0.24,blackrock-spire;d9239,0.17,blackrock-spire;d9198,0.15,blackrock-spire;d8908,0.12,blackrock-depths;d9678,0.11,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
 8286		d11355,1.19,;d1802,0.44,;d9678,0.22,blackrock-depths;d9045,0.19,blackrock-spire;d9239,0.16,blackrock-spire;d9198,0.07,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153451,;o153453,;o153454,;o181798,;w47,61
-8287		d10499,0.6,scholomance;d10258,0.27,blackrock-spire;d9197,0.17,blackrock-spire;d1812,0.14,;d9198,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,1.4;o153462,0.07;o153453,;o153454,;o181798,;w50,62
-8288		d12460,1.3,blackwing-lair;d10258,0.54,blackrock-spire;d9817,0.22,blackrock-spire;d13996,0.21,blackwing-lair;d10366,0.13,blackrock-spire;d10499,0.11,scholomance;d11032,0.1,stratholme;d10318,0.08,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,1.6;o176224,0.1;o153462,0.05;o153453,;o153454,;o181798,;w40,63
-8289		d10439,0.92,stratholme;d11120,0.87,stratholme;d10683,0.7,blackrock-spire;d10366,0.4,blackrock-spire;d13996,0.38,blackwing-lair;d10372,0.36,blackrock-spire;d11032,0.33,stratholme;d10319,0.29,blackrock-spire;d10318,0.19,blackrock-spire;d10499,0.08,scholomance;d10503,,scholomance;d12460,,blackwing-lair;o153462,0.1;o153453,;o153454,;o181798,;w40,63
-8290		d10439,0.63,stratholme;d10372,0.16,blackrock-spire;d10318,0.07,blackrock-spire;d13996,0.07,blackwing-lair;d10499,0.03,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;w40,63
-8291		d9442,0.68,blackrock-depths;d9678,0.22,blackrock-depths;d9266,0.19,blackrock-spire;d9239,0.17,blackrock-spire;d8908,0.11,blackrock-depths;d9198,0.11,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;w50,62
-8292		d9678,7.69,blackrock-depths;d1812,1.11,;d9264,1.04,blackrock-spire;d1796,1.01,;d1808,0.84,;d10683,0.47,blackrock-spire;d7026,0.27,;d9197,0.23,blackrock-spire;d10499,0.11,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w40,63
-8293		d7048,13.64,;d9438,0.21,blackrock-depths;d9476,0.16,blackrock-depths;d8908,0.15,blackrock-depths;d9239,0.11,blackrock-spire;d9266,0.11,blackrock-spire;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w50,62
-8294		d9264,0.32,blackrock-spire;d10683,0.16,blackrock-spire;d9197,0.15,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.08;o153453,;o153454,;o153463,;o153464,;w50,62
-8295		d1826,0.58,;d1808,0.21,;d9198,0.19,blackrock-spire;d4493,0.19,;d9266,0.13,blackrock-spire;d9239,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w50,62
-8296		d10683,4,blackrock-spire;d10439,1.28,stratholme;d10372,0.32,blackrock-spire;d10366,0.26,blackrock-spire;d10318,0.24,blackrock-spire;d10503,0.12,scholomance;d13996,0.12,blackwing-lair;d11032,0.03,stratholme;d10499,,scholomance;d12460,,blackwing-lair;w40,63
+8287		d10499,0.6,scholomance;d10258,0.27,blackrock-spire;d9197,0.17,blackrock-spire;d1812,0.14,;d9198,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,1.4;o153462,0.07;o153453,;o153454,;o181798,;w50,62
+8288		d10258,0.54,blackrock-spire;d9817,0.22,blackrock-spire;d10366,0.13,blackrock-spire;d10499,0.11,scholomance;d11032,0.1,stratholme;d10318,0.08,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,1.6;o176224,0.1;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+8289		d10439,0.92,stratholme;d11120,0.87,stratholme;d10683,0.7,blackrock-spire;d10366,0.4,blackrock-spire;d10372,0.36,blackrock-spire;d11032,0.33,stratholme;d10319,0.29,blackrock-spire;d10318,0.19,blackrock-spire;d10499,0.08,scholomance;d10503,,scholomance;o153462,0.1;o153453,;o153454,;o181798,;w40,63
+8290		d10439,0.63,stratholme;d10372,0.16,blackrock-spire;d10318,0.07,blackrock-spire;d10499,0.03,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+8291		d9442,0.68,blackrock-depths;d9678,0.22,blackrock-depths;d9266,0.19,blackrock-spire;d9239,0.17,blackrock-spire;d8908,0.11,blackrock-depths;d9198,0.11,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;w50,62
+8292		d9678,7.69,blackrock-depths;d1812,1.11,;d9264,1.04,blackrock-spire;d1796,1.01,;d1808,0.84,;d10683,0.47,blackrock-spire;d7026,0.27,;d9197,0.23,blackrock-spire;d10499,0.11,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w40,63
+8293		d7048,13.64,;d9438,0.21,blackrock-depths;d9476,0.16,blackrock-depths;d8908,0.15,blackrock-depths;d9239,0.11,blackrock-spire;d9266,0.11,blackrock-spire;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w50,62
+8294		d9264,0.32,blackrock-spire;d10683,0.16,blackrock-spire;d9197,0.15,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.7;o153462,0.08;o153453,;o153454,;o153463,;o153464,;w50,62
+8295		d1826,0.58,;d1808,0.21,;d9198,0.19,blackrock-spire;d4493,0.19,;d9266,0.13,blackrock-spire;d9239,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w50,62
+8296		d10683,4,blackrock-spire;d10439,1.28,stratholme;d10372,0.32,blackrock-spire;d10366,0.26,blackrock-spire;d10318,0.24,blackrock-spire;d10503,0.12,scholomance;d11032,0.03,stratholme;d10499,,scholomance;w40,63
 8297		d1815,0.46,;d1832,0.27,;d9045,0.15,blackrock-spire;d9198,0.11,blackrock-spire;d9476,0.11,blackrock-depths;d9239,0.09,blackrock-spire;d8908,0.08,blackrock-depths;d8911,0.07,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w47,61
-8298		d1884,0.77,;d9264,0.3,blackrock-spire;d10683,0.24,blackrock-spire;d9197,0.21,blackrock-spire;d9198,0.03,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,1;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w50,62
-8299		d7026,0.35,;d9817,0.23,blackrock-spire;d13996,0.18,blackwing-lair;d10366,0.12,blackrock-spire;d10683,0.12,blackrock-spire;d10318,0.07,blackrock-spire;d11032,0.07,stratholme;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
-8300		d11120,2.04,stratholme;d10439,0.81,stratholme;d10366,0.34,blackrock-spire;d13996,0.32,blackwing-lair;d10319,0.29,blackrock-spire;d10372,0.28,blackrock-spire;d11032,0.26,stratholme;d10318,0.21,blackrock-spire;d10503,0.12,scholomance;d10499,0.05,scholomance;d12460,,blackwing-lair;o160845,0.7;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
-8301		d7026,0.84,;d10683,0.24,blackrock-spire;d9817,0.23,blackrock-spire;d13996,0.19,blackwing-lair;d9264,0.13,blackrock-spire;d10318,0.09,blackrock-spire;d10499,0.06,scholomance;d11032,0.03,stratholme;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o160845,1.4;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w40,63
-8302		d4493,0.49,;d9266,0.32,blackrock-spire;d10683,0.2,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
-8303		d10371,0.3,blackrock-spire;d10366,0.16,blackrock-spire;d12460,0.12,blackwing-lair;d10318,0.08,blackrock-spire;d13996,0.06,blackwing-lair;d11032,0.03,stratholme;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-8304		d1808,0.21,;d8897,0.18,blackrock-depths;d1787,0.17,;d9197,0.15,blackrock-spire;d1812,0.14,;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;o181804,;w50,62
-8305		d9266,0.7,blackrock-spire;d10258,0.22,blackrock-spire;d13996,0.15,blackwing-lair;d9817,0.14,blackrock-spire;d11032,0.1,stratholme;d10318,0.07,blackrock-spire;d10499,0.04,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
-8306		d9266,0.32,blackrock-spire;d10258,0.22,blackrock-spire;d13996,0.17,blackwing-lair;d9817,0.15,blackrock-spire;d11032,0.13,stratholme;d10318,0.07,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
-8307		d10439,0.64,stratholme;d10372,0.36,blackrock-spire;d13996,0.25,blackwing-lair;d10366,0.23,blackrock-spire;d11032,0.23,stratholme;d10319,0.21,blackrock-spire;d10318,0.19,blackrock-spire;d10499,0.05,scholomance;d10503,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.5;o153462,0.08;o153453,;o153454,;o153463,;o153464,;w40,63
-8308		d10439,0.86,stratholme;d10372,0.31,blackrock-spire;d13996,0.27,blackwing-lair;d10366,0.26,blackrock-spire;d10503,0.24,scholomance;d9817,0.17,blackrock-spire;d10318,0.17,blackrock-spire;d11032,0.13,stratholme;d10499,0.06,scholomance;d12460,,blackwing-lair;o160845,0.5;o153462,0.07;o153453,;o153454,;o181798,;o181804,;w40,63
-8309		d10439,1.08,stratholme;d10366,0.25,blackrock-spire;d10371,0.21,blackrock-spire;d10317,0.19,blackrock-spire;d10319,0.18,blackrock-spire;d10318,0.14,blackrock-spire;d13996,0.13,blackwing-lair;d10499,0.02,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;w40,63
-8310		d10439,0.7,stratholme;d10372,0.34,blackrock-spire;d10366,0.29,blackrock-spire;d13996,0.27,blackwing-lair;d11032,0.23,stratholme;d10319,0.2,blackrock-spire;d10318,0.18,blackrock-spire;d10499,0.05,scholomance;d10503,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
+8298		d1884,0.77,;d9264,0.3,blackrock-spire;d10683,0.24,blackrock-spire;d9197,0.21,blackrock-spire;d9198,0.03,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,1;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w50,62
+8299		d7026,0.35,;d9817,0.23,blackrock-spire;d10366,0.12,blackrock-spire;d10683,0.12,blackrock-spire;d10318,0.07,blackrock-spire;d11032,0.07,stratholme;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
+8300		d11120,2.04,stratholme;d10439,0.81,stratholme;d10366,0.34,blackrock-spire;d10319,0.29,blackrock-spire;d10372,0.28,blackrock-spire;d11032,0.26,stratholme;d10318,0.21,blackrock-spire;d10503,0.12,scholomance;d10499,0.05,scholomance;o160845,0.7;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
+8301		d7026,0.84,;d10683,0.24,blackrock-spire;d9817,0.23,blackrock-spire;d9264,0.13,blackrock-spire;d10318,0.09,blackrock-spire;d10499,0.06,scholomance;d11032,0.03,stratholme;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o160845,1.4;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w40,63
+8302		d4493,0.49,;d9266,0.32,blackrock-spire;d10683,0.2,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
+8303		d10371,0.3,blackrock-spire;d10366,0.16,blackrock-spire;d10318,0.08,blackrock-spire;d11032,0.03,stratholme;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+8304		d1808,0.21,;d8897,0.18,blackrock-depths;d1787,0.17,;d9197,0.15,blackrock-spire;d1812,0.14,;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;o181804,;w50,62
+8305		d9266,0.7,blackrock-spire;d10258,0.22,blackrock-spire;d9817,0.14,blackrock-spire;d11032,0.1,stratholme;d10318,0.07,blackrock-spire;d10499,0.04,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
+8306		d9266,0.32,blackrock-spire;d10258,0.22,blackrock-spire;d9817,0.15,blackrock-spire;d11032,0.13,stratholme;d10318,0.07,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
+8307		d10439,0.64,stratholme;d10372,0.36,blackrock-spire;d10366,0.23,blackrock-spire;d11032,0.23,stratholme;d10319,0.21,blackrock-spire;d10318,0.19,blackrock-spire;d10499,0.05,scholomance;d10503,,scholomance;d11120,,stratholme;o160845,0.5;o153462,0.08;o153453,;o153454,;o153463,;o153464,;w40,63
+8308		d10439,0.86,stratholme;d10372,0.31,blackrock-spire;d10366,0.26,blackrock-spire;d10503,0.24,scholomance;d9817,0.17,blackrock-spire;d10318,0.17,blackrock-spire;d11032,0.13,stratholme;d10499,0.06,scholomance;o160845,0.5;o153462,0.07;o153453,;o153454,;o181798,;o181804,;w40,63
+8309		d10439,1.08,stratholme;d10366,0.25,blackrock-spire;d10371,0.21,blackrock-spire;d10317,0.19,blackrock-spire;d10319,0.18,blackrock-spire;d10318,0.14,blackrock-spire;d10499,0.02,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+8310		d10439,0.7,stratholme;d10372,0.34,blackrock-spire;d10366,0.29,blackrock-spire;d11032,0.23,stratholme;d10319,0.2,blackrock-spire;d10318,0.18,blackrock-spire;d10499,0.05,scholomance;d10503,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w40,63
 8311		d1815,0.41,;d5280,0.06,sunken-temple;d8905,0.06,blackrock-depths;d8892,0.04,blackrock-depths;d8912,0.04,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
-8312		d9476,1.55,blackrock-depths;d9264,0.62,blackrock-spire;d9045,0.56,blackrock-spire;d8897,0.36,blackrock-depths;d9197,0.15,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
-8313		d11032,1.15,stratholme;d1802,0.21,;d12460,0.14,blackwing-lair;d10366,0.13,blackrock-spire;d10371,0.09,blackrock-spire;d10318,0.08,blackrock-spire;d10499,0.05,scholomance;d13996,0.04,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+8312		d9476,1.55,blackrock-depths;d9264,0.62,blackrock-spire;d9045,0.56,blackrock-spire;d8897,0.36,blackrock-depths;d9197,0.15,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
+8313		d11032,1.15,stratholme;d1802,0.21,;d10366,0.13,blackrock-spire;d10371,0.09,blackrock-spire;d10318,0.08,blackrock-spire;d10499,0.05,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
 8314		d5280,0.07,sunken-temple;d8905,0.06,blackrock-depths;d2505,0.05,;d8892,0.03,blackrock-depths;d8912,0.03,blackrock-depths;d9045,0.03,blackrock-spire;d8897,0.02,blackrock-depths;d1815,0.02,;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w46,62
 8315		d5708,0.27,sunken-temple;d8892,0.07,blackrock-depths;d5280,0.06,sunken-temple;d5271,0.05,sunken-temple;d8897,0.05,blackrock-depths;d8912,0.05,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o153463,;o153464,;o153468,;w46,62
 8316		d9045,0.82,blackrock-spire;d1831,0.8,;d1815,0.71,;d1785,0.19,;d2505,0.14,;d1821,0.11,;d7048,0.08,;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;d11120,,stratholme;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
 8317		d11355,3.45,;d1884,0.16,;d9045,0.08,blackrock-spire;d1789,0.08,;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-8318		d9476,0.11,blackrock-depths;d9239,0.08,blackrock-spire;d9045,0.06,blackrock-spire;d9198,0.06,blackrock-spire;d8911,0.05,blackrock-depths;d9266,0.05,blackrock-spire;d4474,0.05,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.06;o153453,;o153454,;o179697,;o181798,;w50,62
+8318		d9476,0.11,blackrock-depths;d9239,0.08,blackrock-spire;d9045,0.06,blackrock-spire;d9198,0.06,blackrock-spire;d8911,0.05,blackrock-depths;d9266,0.05,blackrock-spire;d4474,0.05,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.06;o153453,;o153454,;o179697,;o181798,;w50,62
 8319		d1802,0.23,;d9239,0.12,blackrock-spire;d1784,0.12,;d9045,0.1,blackrock-spire;d9198,0.06,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
-8320		d7048,2.27,;d1813,0.49,;d1884,0.41,;d1812,0.38,;d9197,0.36,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o179697,0.3;o153462,0.02;o153453,;o153454,;o181798,;w50,62
+8320		d7048,2.27,;d1813,0.49,;d1884,0.41,;d1812,0.38,;d9197,0.36,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o179697,0.3;o153462,0.02;o153453,;o153454,;o181798,;w50,62
 8343		v989,2000,;v1148,2000,;v1286,2000,;v1347,2000,;v1454,2000,;v1474,2000,;v1672,2000,;v2225,2000,;v2394,2000,;v2668,2000,;v2669,2000,;v2670,2000,;v2672,2000,;v2697,2000,;v2698,2000,;v2699,2000,;v2810,2000,;v2816,2000,;v2819,2000,;v2821,2000,;v2846,2000,;v3005,2000,;v3091,2000,;v3096,2000,;v3364,2000,;v3366,2000,;v3367,2000,;v3485,2000,;v3779,2000,;v3954,2000,;v3955,2000,;v3958,2000,;v4168,2000,;v4189,2000,;v4225,2000,;v4229,2000,;v4561,2000,;v4577,2000,;v4589,2000,;v4897,2000,;v5128,2000,;v5135,2000,;v5154,2000,;v5565,2000,;v5783,2000,;v5817,2000,;v5944,2000,;v6301,2000,;v6567,2000,;v6568,2000,;v6574,2000,;v6576,2000,;v6731,2000,;v7852,2000,;v7854,2000,;v7940,2000,;v7947,2000,;v8145,2000,;v8160,2000,;v8363,2000,;v8681,2000,;v8934,2000,;v9636,2000,;v11189,2000,;v11557,2000,;v11874,2000,;v12022,2000,;v12028,2000,;v12245,2000,;v12941,2000,;v12942,2000,;v12943,2000,;v12956,2000,;v12957,2000,;v12958,2000,;v15165,2000,;v15179,2000,;v251973,2000,;v251991,2000,;v251993,2000,;v252020,2000,;v252380,2000,;v255701,2000,;v256575,2000,;v260559,2000,;v260570,2000,
 8345		c10621,165,200
 8346		c10630,165,205
@@ -2987,7 +2987,7 @@ ns.DATA.sources = {
 9398		d6907,,uldaman
 9400		d6906,39.02,uldaman
 9401		d6906,8.84,uldaman
-9402		d12397,6.56,;d6109,4.51,;d11583,4.43,blackwing-lair;d10184,3.95,onyxias-lair;d14890,2.67,;d11502,1.68,molten-core;d9266,1.64,blackrock-spire;d10318,0.04,blackrock-spire;d13996,0.04,blackwing-lair;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
+9402		d12397,6.56,;d6109,4.51,;d10184,3.95,onyxias-lair;d14890,2.67,;d9266,1.64,blackrock-spire;d10318,0.04,blackrock-spire;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
 9403		d6908,77.76,uldaman
 9404		d6908,,uldaman
 9405		d1053,0.74,;d1152,0.17,;d2271,0.12,;d2582,0.12,;d685,0.06,;d682,0.04,;d2408,0.02,;d595,0.01,;d688,0.01,;d1716,,stormwind-stockade;o153462,0.04;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w27,59
@@ -3171,12 +3171,12 @@ ns.DATA.sources = {
 9763		d12432,7.41,;d5865,3.16,;d1911,2.63,;d5822,1.57,;d1119,0.36,;d8503,0.18,;d619,0.15,;d589,0.13,;d590,0.13,;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 9764		d594,0.17,;d589,0.1,;d590,0.1,;d513,0.09,;d619,0.09,;d1971,0.09,;d114,0.08,;d171,0.06,;d1725,0.05,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,20
 9765		d1911,25,;d5865,1.12,;d12432,1.06,;d619,0.34,;d594,0.33,;d824,0.16,;d589,0.13,;d1725,0.09,deadmines;d114,0.09,;d1971,0.09,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
-9766		d3295,4.51,;d15810,3.85,;d4073,1.47,;d4789,0.35,;d5932,0.34,;d3670,0.27,wailing-caverns;d4803,0.26,;d4802,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-9767		d3295,3.86,;d15810,1.92,;d3673,0.31,wailing-caverns;d3669,0.26,wailing-caverns;d4788,0.12,;d4803,0.12,;d4789,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-9768		d3295,4.83,;d4803,0.46,;d4789,0.28,;d4788,0.24,;d4802,0.18,;d5775,0.13,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+9766		d3295,4.51,;d15810,3.85,;d4073,1.47,;d4789,0.35,;d5932,0.34,;d3670,0.27,wailing-caverns;d4803,0.26,;d4802,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+9767		d3295,3.86,;d15810,1.92,;d3673,0.31,wailing-caverns;d3669,0.26,wailing-caverns;d4788,0.12,;d4803,0.12,;d4789,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+9768		d3295,4.83,;d4803,0.46,;d4789,0.28,;d4788,0.24,;d4802,0.18,;d5775,0.13,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
 9769		d6168,0.08,razorfen-kraul;d4041,0.04,;d4096,0.03,;d3374,0,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
-9770		d3295,3.06,;d4788,0.33,;d4802,0.21,;d4789,0.12,;d3669,0.09,wailing-caverns;d3674,0.08,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-9771		d3472,1.11,;d15810,0.79,;d12902,0.27,blackfathom-deeps;d4789,0.07,;d4096,0.06,;d3654,0.02,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w16,34
+9770		d3295,3.06,;d4788,0.33,;d4802,0.21,;d4789,0.12,;d3669,0.09,wailing-caverns;d3674,0.08,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+9771		d3472,1.11,;d15810,0.79,;d12902,0.27,blackfathom-deeps;d4789,0.07,;d4096,0.06,;d3654,0.02,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w16,34
 9772		d15812,4.55,;d5932,4.4,;d3654,2.48,wailing-caverns;d3833,0.17,;d6168,0.16,razorfen-kraul;d12902,0.13,blackfathom-deeps;d12876,0.1,blackfathom-deeps;d1717,,stormwind-stockade;d4438,,razorfen-kraul;w18,38
 9773		d5932,1.69,;d4278,0.75,shadowfang-keep;d4829,0.58,blackfathom-deeps;d4041,0.01,;d4096,0.01,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
 9774		d5932,2.37,;d3654,1.4,wailing-caverns;d4096,0.01,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
@@ -3186,44 +3186,44 @@ ns.DATA.sources = {
 9778		d98,0.58,;d1179,0.24,;d3864,0.1,shadowfang-keep;d3865,0.1,shadowfang-keep;d391,0.1,;d1725,0.06,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,1.2;o152608,1.2;o152618,1.2;o153462,0.02;o2847,;o2849,;w14,60
 9779		d3295,4.67,;d644,0.74,deadmines;d1179,0.42,;d513,0.33,;d1425,0.26,;d3864,0.21,shadowfang-keep;d1725,0.19,deadmines;d1726,0.18,;d98,0.15,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
 9780		d3295,2.25,;d98,0.4,;d3864,0.35,shadowfang-keep;d3865,0.28,shadowfang-keep;d642,0.15,deadmines;d645,0.14,deadmines;d639,0.07,deadmines;d1725,0.04,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w14,60
-9781		d5932,5.75,;d3654,3.19,wailing-caverns;d3295,0.81,;d436,0.14,;d391,0.1,;d3865,0.09,shadowfang-keep;d2332,0.09,;d1763,0.08,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-9782		d3654,1.37,wailing-caverns;d5932,1.02,;d4278,0.71,shadowfang-keep;d335,0.26,;d436,0.17,;d3865,0.07,shadowfang-keep;d1210,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+9781		d5932,5.75,;d3654,3.19,wailing-caverns;d3295,0.81,;d436,0.14,;d391,0.1,;d3865,0.09,shadowfang-keep;d2332,0.09,;d1763,0.08,deadmines;d3864,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+9782		d3654,1.37,wailing-caverns;d5932,1.02,;d4278,0.71,shadowfang-keep;d335,0.26,;d436,0.17,;d3865,0.07,shadowfang-keep;d1210,0.07,;d3864,0.02,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 9783		d3295,1.93,;d1726,0.79,;d391,0.4,;d3864,0.2,shadowfang-keep;d647,0.15,deadmines;d1763,0.14,deadmines;d1725,0.02,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
 9784		d3295,4.19,;d644,0.93,deadmines;d1179,0.31,;d1726,0.26,;d3864,0.23,shadowfang-keep;d391,0.11,;d1725,0.05,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w12,60
-9785		d12432,0.93,;d1725,0.3,deadmines;d1726,0.24,;d594,0.14,;d619,0.14,;d832,0.12,;d1179,0.08,;d98,0.07,;d1727,0.07,;d513,0.05,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w11,60
-9786		d12432,2.12,;d5865,1.12,;d1726,0.68,;d1725,0.4,deadmines;d619,0.37,;d594,0.33,;d1727,0.15,;d824,0.14,;d171,0.11,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
+9785		d12432,0.93,;d1725,0.3,deadmines;d1726,0.24,;d594,0.14,;d619,0.14,;d832,0.12,;d1179,0.08,;d98,0.07,;d1727,0.07,;d513,0.05,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w11,60
+9786		d12432,2.12,;d5865,1.12,;d1726,0.68,;d1725,0.4,deadmines;d619,0.37,;d594,0.33,;d1727,0.15,;d824,0.14,;d171,0.11,;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w11,60
 9787		d3295,2.58,;d644,0.76,deadmines;d1179,0.31,;d3864,0.18,shadowfang-keep;d520,0.18,;d391,0.13,;d3865,0.12,shadowfang-keep;d1726,0.11,;d1725,0.09,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w12,60
 9788		d3295,4.99,;d1179,0.34,;d1725,0.21,deadmines;d1726,0.2,;d98,0.15,;d619,0.13,;d3864,0.12,shadowfang-keep;d127,0.07,;d594,0.07,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.9;o152608,0.9;o152618,0.9;o2847,;o2849,;o2850,;w12,60
 9789		d3295,2.42,;d3864,0.39,shadowfang-keep;d1179,0.23,;d1725,0.1,deadmines;d643,0.05,deadmines;d645,0.04,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w12,60
 9790		d1726,0.79,;d391,0.13,;d1179,0.11,;d3864,0.1,shadowfang-keep;d3865,0.1,shadowfang-keep;d643,0.07,deadmines;d639,0.03,deadmines;d1725,0.02,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.2;o152608,0.2;o152618,0.2;o153462,0.02;o2847,;o2849,;w12,60
 9791		d14275,1.08,;d1038,1.06,;d6213,0.57,;d4280,0.17,;d2346,0.16,;d1716,0.11,stormwind-stockade;d1053,0.11,;d2345,0.09,;d4281,0.09,;d1717,0.03,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
-9792		d3887,0.49,shadowfang-keep;d335,0.35,;d6208,0.19,;d5932,0.17,;d4274,0.14,shadowfang-keep;d6213,0.13,;d429,0.12,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-9793		d1041,1.4,;d5932,0.68,;d3654,0.43,wailing-caverns;d6208,0.25,;d335,0.18,;d6213,0.17,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-9794		d1210,2.7,;d6213,0.35,;d5932,0.34,;d335,0.26,;d48,0.23,;d6208,0.22,;d4275,0.12,shadowfang-keep;d3872,0.05,shadowfang-keep;d1663,0.03,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9792		d3887,0.49,shadowfang-keep;d335,0.35,;d6208,0.19,;d5932,0.17,;d4274,0.14,shadowfang-keep;d6213,0.13,;d429,0.12,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9793		d1041,1.4,;d5932,0.68,;d3654,0.43,wailing-caverns;d6208,0.25,;d335,0.18,;d6213,0.17,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9794		d1210,2.7,;d6213,0.35,;d5932,0.34,;d335,0.26,;d48,0.23,;d6208,0.22,;d4275,0.12,shadowfang-keep;d3872,0.05,shadowfang-keep;d1663,0.03,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9795		d335,7.14,;d703,0.21,;d429,0.17,;d6208,0.16,;d6213,0.13,;d6231,0.11,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.08;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 9796		d14275,3.51,;d533,0.14,;d1717,0.06,stormwind-stockade;d1038,0.06,;d2451,0.06,;d6213,0.06,;d4275,0.05,shadowfang-keep;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2849,;o2850,;o2852,;o2855,;o3714,;w19,45
 9797		d14275,2.43,;d4282,1.06,;d1717,0.2,stormwind-stockade;d4280,0.17,;d2346,0.16,;d2345,0.08,;d6208,0.07,;d1716,0.06,stormwind-stockade;d533,0.06,;d1038,0.06,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 9798		d6208,1.85,;d1038,1.11,;d14275,0.54,;d4282,0.23,;d4280,0.14,;d1053,0.13,;d2346,0.12,;d4281,0.1,;d1716,0.09,stormwind-stockade;d1717,0.03,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 9799		d6231,0.19,;d6208,0.15,;d6213,0.14,;d4627,0.12,shadowfang-keep;d210,0.08,;d429,0.06,;d2451,0.06,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 9800		d4285,1.23,;d6213,0.3,;d1054,0.24,;d2346,0.19,;d2345,0.12,;d1038,0.11,;d1717,0.1,stormwind-stockade;d1053,0.1,;d4280,0.1,;d1716,0.04,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
-9801		d6231,13.33,;d5932,0.34,;d3654,0.31,wailing-caverns;d335,0.18,;d6213,0.18,;d6208,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9801		d6231,13.33,;d5932,0.34,;d3654,0.31,wailing-caverns;d335,0.18,;d6213,0.18,;d6208,0.16,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9802		d433,0.39,;d3872,0.13,shadowfang-keep;d6231,0.11,;d1720,0.09,stormwind-stockade;d4275,0.09,shadowfang-keep;d6213,0.09,;d6208,0.08,;d1666,0.04,stormwind-stockade;d1696,0.02,stormwind-stockade;d4279,0.01,shadowfang-keep;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,62
 9803		d2451,0.93,;d335,0.35,;d6231,0.16,;d6208,0.15,;d787,0.1,;d6213,0.09,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 9804		d4274,0.56,shadowfang-keep;d6208,0.12,;d6213,0.09,;d787,0.06,;d533,0.04,;d2451,0.04,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
-9805		d1947,2.3,;d5932,2.03,;d3654,1.1,wailing-caverns;d335,0.18,;d6213,0.18,;d4279,0.15,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9805		d1947,2.3,;d5932,2.03,;d3654,1.1,wailing-caverns;d335,0.18,;d6213,0.18,;d4279,0.15,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.14;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9806		d14275,2.97,;d1036,0.96,;d1717,0.15,stormwind-stockade;d533,0.12,;d335,0.09,;d787,0.09,;d6213,0.09,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 9807		d14275,5.68,;d1717,0.19,stormwind-stockade;d533,0.11,;d6213,0.09,;d604,0.06,;d787,0.06,;d1038,0.06,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 9808		d14275,3.78,;d1717,0.23,stormwind-stockade;d1053,0.13,;d4280,0.07,;d1716,0.06,stormwind-stockade;d533,0.06,;d1036,0.06,;d1038,0.06,;d2345,0.06,;d4281,0.06,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 9809		d14275,3.24,;d4275,0.41,shadowfang-keep;d1717,0.19,stormwind-stockade;d2346,0.14,;d533,0.13,;d1716,0.11,stormwind-stockade;d1053,0.08,;d4280,0.07,;d604,0.06,;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.06;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
-9810		d232,0.98,;d3654,0.61,wailing-caverns;d5932,0.34,;d6213,0.13,;d6208,0.11,;d2451,0.06,;d436,0.05,;d4279,0.04,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,35
-9811		d5932,1.18,;d3654,1.14,wailing-caverns;d335,0.44,;d4627,0.13,shadowfang-keep;d6213,0.09,;d6208,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9810		d232,0.98,;d3654,0.61,wailing-caverns;d5932,0.34,;d6213,0.13,;d6208,0.11,;d2451,0.06,;d436,0.05,;d4279,0.04,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,35
+9811		d5932,1.18,;d3654,1.14,wailing-caverns;d335,0.44,;d4627,0.13,shadowfang-keep;d6213,0.09,;d6208,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.12;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9812		d1210,3.85,;d5932,3.55,;d3654,2.34,wailing-caverns;d3295,0.64,;d436,0.16,;d3864,0.12,shadowfang-keep;d3865,0.12,shadowfang-keep;d642,0.04,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-9813		d5932,1.02,;d3654,0.52,wailing-caverns;d4278,0.47,shadowfang-keep;d6213,0.16,;d2451,0.11,;d6231,0.11,;d4274,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-9814		d1210,1.92,;d5932,1.18,;d3654,0.96,wailing-caverns;d1947,0.42,;d335,0.26,;d2428,0.2,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-9815		d3654,0.42,wailing-caverns;d6208,0.24,;d2451,0.11,;d6231,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-9816		d3927,16.67,shadowfang-keep;d6213,0.15,;d6208,0.05,;d429,0.04,;d533,0.04,;d787,0.04,;d568,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9813		d5932,1.02,;d3654,0.52,wailing-caverns;d4278,0.47,shadowfang-keep;d6213,0.16,;d2451,0.11,;d6231,0.11,;d4274,0.06,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9814		d1210,1.92,;d5932,1.18,;d3654,0.96,wailing-caverns;d1947,0.42,;d335,0.26,;d2428,0.2,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9815		d3654,0.42,wailing-caverns;d6208,0.24,;d2451,0.11,;d6231,0.08,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.11;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9816		d3927,16.67,shadowfang-keep;d6213,0.15,;d6208,0.05,;d429,0.04,;d533,0.04,;d787,0.04,;d568,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9817		d533,0.2,;d6208,0.13,;d6213,0.13,;d787,0.09,;d2451,0.06,;d2428,0.05,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
-9818		d5932,0.85,;d6208,0.21,;d6213,0.2,;d4274,0.12,shadowfang-keep;d429,0.09,;d4279,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+9818		d5932,0.85,;d6208,0.21,;d6213,0.2,;d4274,0.12,shadowfang-keep;d429,0.09,;d4279,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 9819		d7800,2.63,gnomeregan;d6229,0.79,gnomeregan;d937,0.1,;d4284,0.06,;d740,0.03,;d4844,0.03,;o153462,0.14;o2852,;o2855,;o2857,;o4095,;o4096,;w28,60
 9820		d14275,7.69,;d1754,6.67,;d4284,0.17,;d4281,0.12,;d2271,0.09,;d1053,0.08,;d2562,0.08,;d1716,0.04,stormwind-stockade;d1717,0.04,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.26;o2852,;o2855,;o2857,;o4095,;o4096,;w24,60
 9821		d1754,7.69,;d14275,1.08,;d1036,0.96,;d2108,0.48,;d4284,0.32,;d1054,0.28,;d4281,0.19,;d4282,0.19,;d4285,0.19,;d1716,0.04,stormwind-stockade;d1717,0.04,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.06;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
@@ -3457,33 +3457,33 @@ ns.DATA.sources = {
 10092		d10080,2.92,zulfarrak;d10082,0.77,zulfarrak;d1489,0.57,;d1653,0.57,;d10081,0.46,zulfarrak;d4506,0.2,;d1491,0.11,;d5855,0.04,;d751,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
 10093		d9045,0.08,blackrock-spire;d8905,0.07,blackrock-depths;d8892,0.05,blackrock-depths;d5280,0.04,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w47,61
 10094		d10080,2.05,zulfarrak;d10081,1.12,zulfarrak;d10082,1.12,zulfarrak;d746,0.16,;d1490,0.12,;d751,0.03,;d2692,0.03,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13739,,maraudon;o141979,0.9;o2855,;o2857,;o4149,;o105570,;o105578,;w38,55
-10095		d7104,4.19,;d8538,1.28,;d8298,1.11,;d9438,0.64,blackrock-depths;d9198,0.14,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;o176944,5.8;o160845,0.5;o153462,0.09;o153453,;o153454,;o153463,;w50,62
+10095		d7104,4.19,;d8538,1.28,;d8298,1.11,;d9438,0.64,blackrock-depths;d9198,0.14,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;o176944,5.8;o160845,0.5;o153462,0.09;o153453,;o153454,;o153463,;w50,62
 10096		d8298,1.75,;d9031,0.96,blackrock-depths;d9028,0.89,blackrock-depths;d1796,0.55,;d9056,0.29,blackrock-depths;d11355,0.25,;d9029,0.16,blackrock-depths;d9476,0.11,blackrock-depths;d9016,0.04,blackrock-depths;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9502,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
-10097		d1813,4.76,;d1806,1.18,;d9264,0.25,blackrock-spire;d9197,0.24,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.3;o160845,0.9;o153462,0.09;o153453,;o153454,;o181798,;w50,62
+10097		d1813,4.76,;d1806,1.18,;d9264,0.25,blackrock-spire;d9197,0.24,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,2.3;o160845,0.9;o153462,0.09;o153453,;o153454,;o181798,;w50,62
 10098		d9543,1,blackrock-depths;d5280,0.16,sunken-temple;d8905,0.1,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
 10099		d9442,1.37,blackrock-depths;d1802,0.81,;d9499,0.75,blackrock-depths;d9476,0.21,blackrock-depths;d9239,0.18,blackrock-spire;d9045,0.15,blackrock-spire;d9198,0.11,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-10100		d9264,5.26,blackrock-spire;d9678,4.35,blackrock-depths;d1813,1.05,;d9198,0.08,blackrock-spire;d10499,0.05,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.3;o160845,1.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
-10101		d1826,4.55,;d10499,0.64,scholomance;d7104,0.6,;d10258,0.38,blackrock-spire;d9264,0.2,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,1.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10102		d11032,1.15,stratholme;d10258,0.6,blackrock-spire;d4494,0.21,;d13996,0.13,blackwing-lair;d10318,0.07,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10100		d9264,5.26,blackrock-spire;d9678,4.35,blackrock-depths;d1813,1.05,;d9198,0.08,blackrock-spire;d10499,0.05,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,2.3;o160845,1.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
+10101		d1826,4.55,;d10499,0.64,scholomance;d7104,0.6,;d10258,0.38,blackrock-spire;d9264,0.2,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,1.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10102		d11032,1.15,stratholme;d10258,0.6,blackrock-spire;d4494,0.21,;d10318,0.07,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o153462,0.05;o153453,;o153454,;o181798,;w40,63
 10103		d8298,3.18,;d7048,2.78,;d1784,0.36,;d9045,0.22,blackrock-spire;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
-10104		d11032,7.14,stratholme;d9197,0.36,blackrock-spire;d9264,0.2,blackrock-spire;d13996,0.11,blackwing-lair;d10318,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o176944,1.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
-10105		d10503,1.69,scholomance;d10439,0.87,stratholme;d10258,0.67,blackrock-spire;d11032,0.66,stratholme;d13996,0.35,blackwing-lair;d10318,0.18,blackrock-spire;d10499,0.04,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o176944,3.1;o160845,0.2;o153462,0.1;o153453,;o153454,;o181798,;w40,63
-10106		d9264,4,blackrock-spire;d7104,3.89,;d11355,1.19,;d9198,0.14,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,3.1;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;w50,62
+10104		d11032,7.14,stratholme;d9197,0.36,blackrock-spire;d9264,0.2,blackrock-spire;d10318,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o176944,1.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
+10105		d10503,1.69,scholomance;d10439,0.87,stratholme;d10258,0.67,blackrock-spire;d11032,0.66,stratholme;d10318,0.18,blackrock-spire;d10499,0.04,scholomance;d11120,,stratholme;o176944,3.1;o160845,0.2;o153462,0.1;o153453,;o153454,;o181798,;w40,63
+10106		d9264,4,blackrock-spire;d7104,3.89,;d11355,1.19,;d9198,0.14,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,3.1;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;w50,62
 10107		d8298,3.5,;d11355,0.2,;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
 10108		d8298,1.43,;d9032,0.14,blackrock-depths;d8905,0.1,blackrock-depths;d8892,0.06,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.8;o153451,;o153453,;o153454,;o181798,;w46,62
 10109		d8298,3.18,;d8908,0.09,blackrock-depths;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
 10110		d11355,2.08,;d5710,1.54,sunken-temple;d5709,1.43,sunken-temple;d8298,0.64,;d1821,0.29,;d8908,0.13,blackrock-depths;d9198,0.12,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w47,61
-10111		d7104,1.2,;d1806,0.36,;d1832,0.27,;d9198,0.14,blackrock-spire;d9476,0.11,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.2;o160845,0.2;o176224,0.1;o153462,0.05;o153453,;o153454,;w50,62
-10112		d11355,0.81,;d9264,0.62,blackrock-spire;d10683,0.2,blackrock-spire;d10258,0.16,blackrock-spire;d10499,0.07,scholomance;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,1.2;o176944,0.8;o176224,0.2;o153462,0.07;o153453,;o153454,;w40,63
-10113		d11355,1.19,;d7026,0.35,;d9197,0.17,blackrock-spire;d9198,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;o176944,1.2;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;w50,62
-10118		d9264,6.25,blackrock-spire;d1806,0.58,;d1813,0.49,;d1816,0.28,;d10499,0.09,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,1.9;o160845,0.7;o153462,0.04;o153453,;o153454,;o181798,;w40,63
-10119		d10258,5,blackrock-spire;d9678,4.35,blackrock-depths;d1808,1.52,;d10499,1.28,scholomance;d9045,0.47,blackrock-spire;d7026,0.35,;d9264,0.2,blackrock-spire;d9198,0.07,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,4.6;o160845,1.2;o153462,0.09;o153453,;o153454,;o153463,;w50,62
+10111		d7104,1.2,;d1806,0.36,;d1832,0.27,;d9198,0.14,blackrock-spire;d9476,0.11,blackrock-depths;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,1.2;o160845,0.2;o176224,0.1;o153462,0.05;o153453,;o153454,;w50,62
+10112		d11355,0.81,;d9264,0.62,blackrock-spire;d10683,0.2,blackrock-spire;d10258,0.16,blackrock-spire;d10499,0.07,scholomance;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,1.2;o176944,0.8;o176224,0.2;o153462,0.07;o153453,;o153454,;w40,63
+10113		d11355,1.19,;d7026,0.35,;d9197,0.17,blackrock-spire;d9198,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;o176944,1.2;o160845,0.2;o153462,0.05;o153453,;o153454,;o153463,;w50,62
+10118		d9264,6.25,blackrock-spire;d1806,0.58,;d1813,0.49,;d1816,0.28,;d10499,0.09,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,1.9;o160845,0.7;o153462,0.04;o153453,;o153454,;o181798,;w40,63
+10119		d10258,5,blackrock-spire;d9678,4.35,blackrock-depths;d1808,1.52,;d10499,1.28,scholomance;d9045,0.47,blackrock-spire;d7026,0.35,;d9264,0.2,blackrock-spire;d9198,0.07,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,4.6;o160845,1.2;o153462,0.09;o153453,;o153454,;o153463,;w50,62
 10120		d8298,0.8,;d8905,0.08,blackrock-depths;d5280,0.04,sunken-temple;d9045,0.04,blackrock-spire;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w46,62
-10121		d8977,4.35,;d9678,2.5,blackrock-depths;d7104,1.8,;d9264,1.33,blackrock-spire;d1806,1.03,;d1812,0.77,;d9198,0.19,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.5;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;w50,62
+10121		d8977,4.35,;d9678,2.5,blackrock-depths;d7104,1.8,;d9264,1.33,blackrock-spire;d1806,1.03,;d1812,0.77,;d9198,0.19,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,1.5;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;w50,62
 10122		d9476,2.22,blackrock-depths;d8538,1.25,;d1831,0.8,;d9678,0.22,blackrock-depths;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-10123		d1826,0.58,;d9264,0.19,blackrock-spire;d9266,0.19,blackrock-spire;d9197,0.12,blackrock-spire;d10258,0.11,blackrock-spire;d9198,0.06,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,4.6;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w50,62
-10124		d9264,2.08,blackrock-spire;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.7;o153462,0.05;o153453,;o153454,;o181798,;o181804,;w50,62
-10125		d7104,2.69,;d1817,0.51,;d9678,0.22,blackrock-depths;d9198,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.3;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
+10123		d1826,0.58,;d9264,0.19,blackrock-spire;d9266,0.19,blackrock-spire;d9197,0.12,blackrock-spire;d10258,0.11,blackrock-spire;d9198,0.06,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,4.6;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w50,62
+10124		d9264,2.08,blackrock-spire;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,2.7;o153462,0.05;o153453,;o153454,;o181798,;o181804,;w50,62
+10125		d7104,2.69,;d1817,0.51,;d9678,0.22,blackrock-depths;d9198,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,2.3;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
 10126		d1821,0.29,;d1883,0.16,;d9198,0.07,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
 10127		d8215,0.97,;d2929,0.62,;d5259,0.08,sunken-temple;d5280,0.06,sunken-temple;d5271,0.04,sunken-temple;d2521,0.03,;d8912,0.02,blackrock-depths;d8921,0.02,blackrock-depths;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,62
 10128		d8298,2.71,;d7026,0.61,;d12201,0.27,maraudon;d5280,0.23,sunken-temple;d9045,0.22,blackrock-spire;d9476,0.16,blackrock-depths;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o153463,;o153464,;o153468,;w47,61
@@ -3493,60 +3493,60 @@ ns.DATA.sources = {
 10132		d5280,0.14,sunken-temple;d8892,0.08,blackrock-depths;d8912,0.08,blackrock-depths;d5271,0.07,sunken-temple;d5259,0.02,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w8,63
 10133		d5708,0.26,sunken-temple;d8892,0.08,blackrock-depths;d1831,0.06,;d5271,0.04,sunken-temple;d5280,0.03,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o179697,;o181798,;w45,62
 10134		d1831,2.56,;d8215,0.97,;d5708,0.8,sunken-temple;d8892,0.09,blackrock-depths;d8912,0.08,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w8,63
-10135		d12460,0.21,blackwing-lair;d10371,0.16,blackrock-spire;d10319,0.06,blackrock-spire;d10318,0.03,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10136		d6584,4.35,;d10503,1.5,scholomance;d10439,0.88,stratholme;d11032,0.49,stratholme;d13996,0.37,blackwing-lair;d10318,0.22,blackrock-spire;d11120,0.18,stratholme;d10499,0.13,scholomance;d12460,0.01,blackwing-lair;o176944,2.3;o160845,1.6;o153462,0.07;o153453,;o153454,;o181798,;w40,63
-10137		d10503,1.65,scholomance;d10439,1.48,stratholme;d10366,0.39,blackrock-spire;d10371,0.35,blackrock-spire;d10318,0.24,blackrock-spire;d11032,0.16,stratholme;d13996,0.14,blackwing-lair;d10499,0.05,scholomance;d12460,,blackwing-lair;o176944,3.1;w40,63
-10138		d9264,7.69,blackrock-spire;d10202,3.91,;d8908,1.69,blackrock-depths;d9568,1.22,blackrock-spire;d10258,0.32,blackrock-spire;d11032,0.26,stratholme;d13996,0.2,blackwing-lair;d11120,0.11,stratholme;d10499,0.08,scholomance;d10318,0.04,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o176944,2.7;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;w40,63
-10139		d10371,0.47,blackrock-spire;d10366,0.22,blackrock-spire;d12460,0.2,blackwing-lair;d10318,0.11,blackrock-spire;d13996,0.11,blackwing-lair;d11032,0.1,stratholme;d10499,0.06,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10140		d10439,1.7,stratholme;d10503,1.46,scholomance;d10366,0.31,blackrock-spire;d10371,0.28,blackrock-spire;d10372,0.25,blackrock-spire;d10319,0.24,blackrock-spire;d10318,0.19,blackrock-spire;d12460,0.17,blackwing-lair;d11032,0.16,stratholme;d13996,0.16,blackwing-lair;d10499,,scholomance;o176944,1.9;w40,63
-10141		d12460,0.38,blackwing-lair;d13996,0.09,blackwing-lair;d10318,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10142		d10371,0.44,blackrock-spire;d10366,0.22,blackrock-spire;d12460,0.19,blackwing-lair;d10318,0.18,blackrock-spire;d13996,0.11,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10143		d10371,0.23,blackrock-spire;d12460,0.18,blackwing-lair;d10366,0.14,blackrock-spire;d10318,0.03,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10144		d9269,5.26,blackrock-spire;d6584,4.35,;d10503,1.65,scholomance;d10439,0.85,stratholme;d13996,0.35,blackwing-lair;d11032,0.33,stratholme;d10318,0.23,blackrock-spire;d10499,0.1,scholomance;d11120,0.07,stratholme;d12460,0.01,blackwing-lair;o176944,1.9;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10145		d8908,0.52,blackrock-depths;d10683,0.43,blackrock-spire;d9817,0.24,blackrock-spire;d13996,0.2,blackwing-lair;d10318,0.1,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;o176944,2.7;o160845,0.7;o153462,0.08;o153453,;o153454,;o181798,;w40,63
-10146		d10503,1.84,scholomance;d10439,1.44,stratholme;d10366,0.33,blackrock-spire;d10371,0.19,blackrock-spire;d10318,0.18,blackrock-spire;d13996,0.14,blackwing-lair;d11032,0.1,stratholme;d10499,0.04,scholomance;d12460,,blackwing-lair;o176944,2.3;w40,63
-10147		d6584,2.17,;d10503,1.58,scholomance;d10439,0.93,stratholme;d10372,0.41,blackrock-spire;d13996,0.31,blackwing-lair;d10318,0.16,blackrock-spire;d10499,0.08,scholomance;d12460,0.01,blackwing-lair;d11032,,stratholme;d11120,,stratholme;o176944,5.4;o160845,1;o153462,0.06;o153453,;o153454,;o181798,;w40,63
-10148		d9264,6.25,blackrock-spire;d5709,1,sunken-temple;d10258,0.22,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,3.1;o153462,0.03;o153453,;o153454,;o181798,;w40,63
-10149		d10503,1.73,scholomance;d10439,1.29,stratholme;d11032,0.72,stratholme;d10683,0.47,blackrock-spire;d10366,0.29,blackrock-spire;d10372,0.28,blackrock-spire;d10318,0.16,blackrock-spire;d13996,0.12,blackwing-lair;d10499,0.01,scholomance;d12460,,blackwing-lair;o176944,2.7;w40,63
-10150		d10371,0.35,blackrock-spire;d12460,0.19,blackwing-lair;d10366,0.15,blackrock-spire;d13996,0.1,blackwing-lair;d11032,0.07,stratholme;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10151		d12460,0.34,blackwing-lair;d10371,0.28,blackrock-spire;d10366,0.17,blackrock-spire;d10319,0.06,blackrock-spire;d10318,0.04,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10152		d12460,0.35,blackwing-lair;d10371,0.19,blackrock-spire;d11032,0.13,stratholme;d10366,0.11,blackrock-spire;d10318,0.07,blackrock-spire;d13996,0.07,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10153		d10371,0.4,blackrock-spire;d12460,0.22,blackwing-lair;d10318,0.1,blackrock-spire;d13996,0.09,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10154		d6584,4.35,;d10503,1.65,scholomance;d10439,0.97,stratholme;d10318,0.11,blackrock-spire;d13996,0.1,blackwing-lair;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o176944,2.7;w40,63
-10155		d11032,2.3,stratholme;d10503,1.88,scholomance;d10439,1.07,stratholme;d10366,0.34,blackrock-spire;d10318,0.14,blackrock-spire;d13996,0.1,blackwing-lair;d10499,0.03,scholomance;d12460,,blackwing-lair;o176944,1.2;w40,63
-10156		d6584,33.33,;d11032,1.64,stratholme;d10503,1.38,scholomance;d10439,0.72,stratholme;d10499,0.47,scholomance;d13996,0.3,blackwing-lair;d10318,0.13,blackrock-spire;d11120,,stratholme;d12460,,blackwing-lair;o176944,2.3;o160845,1.2;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10157		d12460,0.3,blackwing-lair;d10371,0.28,blackrock-spire;d10318,0.08,blackrock-spire;d10366,0.07,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10158		d10319,0.22,blackrock-spire;d10371,0.05,blackrock-spire;d12460,0.03,blackwing-lair;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10159		d1813,1.54,;d9239,0.65,blackrock-spire;d9817,0.17,blackrock-spire;d13996,0.15,blackwing-lair;d11032,0.13,stratholme;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o176944,1.9;o160845,0.3;o176224,0.1;o153462,0.04;o153453,;o153454,;w40,63
-10160		d10363,1.16,blackrock-spire;d10371,0.33,blackrock-spire;d12460,0.22,blackwing-lair;d13996,0.09,blackwing-lair;d11032,0.07,stratholme;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10161		d10503,1.92,scholomance;d11032,1.64,stratholme;d10439,0.98,stratholme;d10371,0.33,blackrock-spire;d13996,0.11,blackwing-lair;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;d12460,,blackwing-lair;o176944,3.1;w40,63
-10162		d6584,2.17,;d12460,0.22,blackwing-lair;d10371,0.16,blackrock-spire;d10318,0.08,blackrock-spire;d11032,0.07,stratholme;d13996,0.06,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10163		d10371,0.33,blackrock-spire;d12460,0.12,blackwing-lair;d10318,0.09,blackrock-spire;d13996,0.09,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10164		d1787,0.52,;d9239,0.22,blackrock-spire;d10258,0.16,blackrock-spire;d9197,0.11,blackrock-spire;d10499,0.09,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,3.1;o160845,0.9;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10135		d10371,0.16,blackrock-spire;d10319,0.06,blackrock-spire;d10318,0.03,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
+10136		d6584,4.35,;d10503,1.5,scholomance;d10439,0.88,stratholme;d11032,0.49,stratholme;d10318,0.22,blackrock-spire;d11120,0.18,stratholme;d10499,0.13,scholomance;o176944,2.3;o160845,1.6;o153462,0.07;o153453,;o153454,;o181798,;w40,63
+10137		d10503,1.65,scholomance;d10439,1.48,stratholme;d10366,0.39,blackrock-spire;d10371,0.35,blackrock-spire;d10318,0.24,blackrock-spire;d11032,0.16,stratholme;d10499,0.05,scholomance;o176944,3.1;w40,63
+10138		d9264,7.69,blackrock-spire;d10202,3.91,;d8908,1.69,blackrock-depths;d9568,1.22,blackrock-spire;d10258,0.32,blackrock-spire;d11032,0.26,stratholme;d11120,0.11,stratholme;d10499,0.08,scholomance;d10318,0.04,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o176944,2.7;o160845,0.3;o153462,0.07;o153453,;o153454,;o181798,;w40,63
+10139		d10371,0.47,blackrock-spire;d10366,0.22,blackrock-spire;d10318,0.11,blackrock-spire;d11032,0.1,stratholme;d10499,0.06,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10140		d10439,1.7,stratholme;d10503,1.46,scholomance;d10366,0.31,blackrock-spire;d10371,0.28,blackrock-spire;d10372,0.25,blackrock-spire;d10319,0.24,blackrock-spire;d10318,0.19,blackrock-spire;d11032,0.16,stratholme;d10499,,scholomance;o176944,1.9;w40,63
+10141		d10318,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10142		d10371,0.44,blackrock-spire;d10366,0.22,blackrock-spire;d10318,0.18,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10143		d10371,0.23,blackrock-spire;d10366,0.14,blackrock-spire;d10318,0.03,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
+10144		d9269,5.26,blackrock-spire;d6584,4.35,;d10503,1.65,scholomance;d10439,0.85,stratholme;d11032,0.33,stratholme;d10318,0.23,blackrock-spire;d10499,0.1,scholomance;d11120,0.07,stratholme;o176944,1.9;o160845,0.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10145		d8908,0.52,blackrock-depths;d10683,0.43,blackrock-spire;d9817,0.24,blackrock-spire;d10318,0.1,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;o176944,2.7;o160845,0.7;o153462,0.08;o153453,;o153454,;o181798,;w40,63
+10146		d10503,1.84,scholomance;d10439,1.44,stratholme;d10366,0.33,blackrock-spire;d10371,0.19,blackrock-spire;d10318,0.18,blackrock-spire;d11032,0.1,stratholme;d10499,0.04,scholomance;o176944,2.3;w40,63
+10147		d6584,2.17,;d10503,1.58,scholomance;d10439,0.93,stratholme;d10372,0.41,blackrock-spire;d10318,0.16,blackrock-spire;d10499,0.08,scholomance;d11032,,stratholme;d11120,,stratholme;o176944,5.4;o160845,1;o153462,0.06;o153453,;o153454,;o181798,;w40,63
+10148		d9264,6.25,blackrock-spire;d5709,1,sunken-temple;d10258,0.22,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,3.1;o153462,0.03;o153453,;o153454,;o181798,;w40,63
+10149		d10503,1.73,scholomance;d10439,1.29,stratholme;d11032,0.72,stratholme;d10683,0.47,blackrock-spire;d10366,0.29,blackrock-spire;d10372,0.28,blackrock-spire;d10318,0.16,blackrock-spire;d10499,0.01,scholomance;o176944,2.7;w40,63
+10150		d10371,0.35,blackrock-spire;d10366,0.15,blackrock-spire;d11032,0.07,stratholme;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10151		d10371,0.28,blackrock-spire;d10366,0.17,blackrock-spire;d10319,0.06,blackrock-spire;d10318,0.04,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
+10152		d10371,0.19,blackrock-spire;d11032,0.13,stratholme;d10366,0.11,blackrock-spire;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10153		d10371,0.4,blackrock-spire;d10318,0.1,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10154		d6584,4.35,;d10503,1.65,scholomance;d10439,0.97,stratholme;d10318,0.11,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o176944,2.7;w40,63
+10155		d11032,2.3,stratholme;d10503,1.88,scholomance;d10439,1.07,stratholme;d10366,0.34,blackrock-spire;d10318,0.14,blackrock-spire;d10499,0.03,scholomance;o176944,1.2;w40,63
+10156		d6584,33.33,;d11032,1.64,stratholme;d10503,1.38,scholomance;d10439,0.72,stratholme;d10499,0.47,scholomance;d10318,0.13,blackrock-spire;d11120,,stratholme;o176944,2.3;o160845,1.2;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10157		d10371,0.28,blackrock-spire;d10318,0.08,blackrock-spire;d10366,0.07,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
+10158		d10319,0.22,blackrock-spire;d10371,0.05,blackrock-spire;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d15114,,zulfarrak;w58,63
+10159		d1813,1.54,;d9239,0.65,blackrock-spire;d9817,0.17,blackrock-spire;d11032,0.13,stratholme;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o176944,1.9;o160845,0.3;o176224,0.1;o153462,0.04;o153453,;o153454,;w40,63
+10160		d10363,1.16,blackrock-spire;d10371,0.33,blackrock-spire;d11032,0.07,stratholme;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10161		d10503,1.92,scholomance;d11032,1.64,stratholme;d10439,0.98,stratholme;d10371,0.33,blackrock-spire;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;o176944,3.1;w40,63
+10162		d6584,2.17,;d10371,0.16,blackrock-spire;d10318,0.08,blackrock-spire;d11032,0.07,stratholme;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10163		d10371,0.33,blackrock-spire;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10164		d1787,0.52,;d9239,0.22,blackrock-spire;d10258,0.16,blackrock-spire;d9197,0.11,blackrock-spire;d10499,0.09,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,3.1;o160845,0.9;o153462,0.05;o153453,;o153454,;o153463,;w40,63
 10165		d9476,2.22,blackrock-depths;d1832,0.27,;d1804,0.24,;d9198,0.14,blackrock-spire;d9239,0.08,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 10166		d8298,2.39,;d9476,2.22,blackrock-depths;d1826,1.59,;d4474,0.29,;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 10167		d5709,1.43,sunken-temple;d1816,0.28,;d9678,0.22,blackrock-depths;d9198,0.15,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
-10168		d8538,7.14,;d7104,3.29,;d8298,1.43,;d1808,0.84,;d9266,0.13,blackrock-spire;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.3;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;w50,62
-10169		d9476,3.45,blackrock-depths;d7104,0.9,;d9045,0.38,blackrock-spire;d1796,0.35,;d9678,0.22,blackrock-depths;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.5;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w50,62
-10170		d11355,0.81,;d4493,0.49,;d9197,0.36,blackrock-spire;d9678,0.22,blackrock-depths;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,3.9;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;w50,62
+10168		d8538,7.14,;d7104,3.29,;d8298,1.43,;d1808,0.84,;d9266,0.13,blackrock-spire;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,2.3;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;w50,62
+10169		d9476,3.45,blackrock-depths;d7104,0.9,;d9045,0.38,blackrock-spire;d1796,0.35,;d9678,0.22,blackrock-depths;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,1.5;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w50,62
+10170		d11355,0.81,;d4493,0.49,;d9197,0.36,blackrock-spire;d9678,0.22,blackrock-depths;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,3.9;o160845,0.3;o153462,0.05;o153453,;o153454,;o179697,;w50,62
 10171		d12201,0.26,maraudon;d11355,0.25,;d9045,0.08,blackrock-spire;d8908,0.07,blackrock-depths;d5280,0.06,sunken-temple;d8905,0.05,blackrock-depths;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153451,;o153453,;o153454,;o181798,;w47,61
 10172		d11355,0.65,;d8908,0.19,blackrock-depths;d9198,0.19,blackrock-spire;d9045,0.16,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
 10173		d8298,1.11,;d11355,0.1,;d8905,0.07,blackrock-depths;d5280,0.06,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w46,62
 10174		d1831,6.67,;d5708,0.33,sunken-temple;d5280,0.1,sunken-temple;d8892,0.1,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,1;o153451,;o153453,;o153454,;o181798,;w46,62
 10175		d7048,2.78,;d8298,0.8,;d9441,0.45,blackrock-depths;d9678,0.22,blackrock-depths;d9239,0.17,blackrock-spire;d9198,0.12,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
 10176		d8298,2.87,;d7025,0.55,;d9198,0.15,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
-10177		d7104,3.29,;d1813,1.96,;d4475,0.19,;d9198,0.08,blackrock-spire;d9264,0.06,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.9;o160845,0.7;o153462,0.07;o153453,;o153454,;o179697,;w50,62
-10178		d10258,0.16,blackrock-spire;d9198,0.1,blackrock-spire;d1808,0.1,;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176224,0.1;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10177		d7104,3.29,;d1813,1.96,;d4475,0.19,;d9198,0.08,blackrock-spire;d9264,0.06,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,1.9;o160845,0.7;o153462,0.07;o153453,;o153454,;o179697,;w50,62
+10178		d10258,0.16,blackrock-spire;d9198,0.1,blackrock-spire;d1808,0.1,;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176224,0.1;o153462,0.05;o153453,;o153454,;o181798,;w40,63
 10179		d8298,3.98,;d7025,1.23,;d1812,0.75,;d9439,0.37,blackrock-depths;d1821,0.34,;d9476,0.21,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
 10180		d8892,0.12,blackrock-depths;d5280,0.1,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w46,62
-10181		d8908,0.52,blackrock-depths;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.5;o176944,0.4;o153462,0.02;o153453,;o153454,;o181798,;w40,63
-10182		d10258,0.76,blackrock-spire;d1808,0.21,;d9198,0.11,blackrock-spire;d10499,0.06,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,2.7;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10181		d8908,0.52,blackrock-depths;d9264,0.06,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.5;o176944,0.4;o153462,0.02;o153453,;o153454,;o181798,;w40,63
+10182		d10258,0.76,blackrock-spire;d1808,0.21,;d9198,0.11,blackrock-spire;d10499,0.06,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,2.7;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w40,63
 10183		d8298,3.5,;d7025,1.41,;d1791,0.27,;d9198,0.06,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
 10184		d5708,0.54,sunken-temple;d8892,0.1,blackrock-depths;d5280,0.06,sunken-temple;d8912,0.06,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 10185		d2505,0.18,;d5271,0.08,sunken-temple;d8892,0.08,blackrock-depths;d8912,0.08,blackrock-depths;d5280,0.06,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w8,63
 10186		d8298,1.59,;d1822,0.47,;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 10187		d9476,6.25,blackrock-depths;d8908,0.17,blackrock-depths;d9198,0.08,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w47,61
-10188		d9678,12.5,blackrock-depths;d7104,2.99,;d9239,0.11,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,4.2;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w50,62
+10188		d9678,12.5,blackrock-depths;d7104,2.99,;d9239,0.11,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,4.2;o160845,0.3;o153462,0.07;o153453,;o153454,;o153463,;w50,62
 10189		d9439,2.05,blackrock-depths;d1826,1.61,;d9266,1.3,blackrock-spire;d11355,0.81,;d1804,0.24,;d8908,0.15,blackrock-depths;d9198,0.14,blackrock-spire;d9476,0.11,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o153463,;o153464,;o153468,;w47,61
 10190		d5708,0.28,sunken-temple;d5280,0.12,sunken-temple;d8892,0.09,blackrock-depths;d8905,0.05,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153451,;o153453,;o153454,;o153463,;o153464,;w46,62
 10191		d5708,0.9,sunken-temple;d5280,0.16,sunken-temple;d5271,0.1,sunken-temple;d8892,0.08,blackrock-depths;d8912,0.05,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w8,63
@@ -3568,34 +3568,34 @@ ns.DATA.sources = {
 10207		d5280,0.1,sunken-temple;d5259,0.04,sunken-temple;d5271,0.03,sunken-temple;d8912,0.03,blackrock-depths;d8921,0.02,blackrock-depths;d1822,0.02,;d2505,0.01,;d2929,0.01,;d1783,0,;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,62
 10208		d5708,0.31,sunken-temple;d5280,0.14,sunken-temple;d8912,0.1,blackrock-depths;d5271,0.08,sunken-temple;d5259,0.07,sunken-temple;d8892,0.03,blackrock-depths;d1822,0.03,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;o153454,;o181798,;w8,63
 10209		d5708,0.49,sunken-temple;d5280,0.13,sunken-temple;d8912,0.08,blackrock-depths;d5259,0.07,sunken-temple;d5271,0.05,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;o153454,;w8,63
-10210		d6584,33.33,;d10683,4,blackrock-spire;d9568,2.32,blackrock-spire;d10503,1.34,scholomance;d10439,0.99,stratholme;d10499,0.47,scholomance;d13996,0.36,blackwing-lair;d11032,0.33,stratholme;d10318,0.15,blackrock-spire;d11120,0.15,stratholme;d12460,,blackwing-lair;o176944,2.3;o160845,0.7;o153462,0.09;o153453,;o153454,;o181798,;w40,63
-10211		d6584,2.17,;d9266,1.79,blackrock-spire;d11120,0.83,stratholme;d8908,0.52,blackrock-depths;d13996,0.22,blackwing-lair;d11032,0.17,stratholme;d10499,0.11,scholomance;d10318,0.05,blackrock-spire;d9198,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o176944,1.5;o160845,0.9;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10212		d9442,4.65,blackrock-depths;d9264,2.63,blackrock-spire;d9476,2.22,blackrock-depths;d8897,0.36,blackrock-depths;d9198,0.04,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,2.7;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;w50,62
-10213		d8908,0.85,blackrock-depths;d7026,0.38,;d10683,0.31,blackrock-spire;d9197,0.15,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,1.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10214		d11120,0.66,stratholme;d7104,0.6,;d10258,0.54,blackrock-spire;d10683,0.31,blackrock-spire;d13996,0.23,blackwing-lair;d10318,0.1,blackrock-spire;d10499,0.08,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d12460,,blackwing-lair;o176944,3.5;o160845,0.9;o153462,0.06;o153453,;o153454,;o181798,;w40,63
-10215		d10371,0.09,blackrock-spire;d12460,0.09,blackwing-lair;d13996,0.05,blackwing-lair;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10216		d10683,0.63,blackrock-spire;d10258,0.6,blackrock-spire;d1802,0.42,;d1808,0.21,;d9264,0.19,blackrock-spire;d9198,0.04,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,2.7;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w40,63
-10217		d11032,9.09,stratholme;d10503,1.61,scholomance;d10439,1.57,stratholme;d10366,0.3,blackrock-spire;d10372,0.26,blackrock-spire;d10318,0.2,blackrock-spire;d13996,0.14,blackwing-lair;d10499,0.04,scholomance;d12460,,blackwing-lair;o176944,4.2;w40,63
-10218		d10499,0.47,scholomance;d10371,0.19,blackrock-spire;d12460,0.17,blackwing-lair;d10683,0.16,blackrock-spire;d10319,0.1,blackrock-spire;d11032,0.07,stratholme;d13996,0.06,blackwing-lair;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10219		d9568,2.26,blackrock-spire;d6584,2.17,;d10503,1.19,scholomance;d10439,0.95,stratholme;d11032,0.52,stratholme;d13996,0.4,blackwing-lair;d11120,0.29,stratholme;d10318,0.19,blackrock-spire;d10499,0.06,scholomance;d12460,,blackwing-lair;o176944,2.3;o160845,0.5;o176224,0.1;o153462,0.07;o153453,;o153454,;w40,63
-10220		d11032,1.25,stratholme;d12460,0.43,blackwing-lair;d10371,0.19,blackrock-spire;d10318,0.08,blackrock-spire;d13996,0.06,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10221		d10258,5.88,blackrock-spire;d7104,0.9,;d9264,0.2,blackrock-spire;d10499,0.12,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,2.3;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w40,63
-10222		d10202,3.04,;d10683,0.35,blackrock-spire;d11032,0.23,stratholme;d13996,0.2,blackwing-lair;d9264,0.13,blackrock-spire;d10499,0.07,scholomance;d10318,0.05,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o176944,1.5;o160845,0.5;o153462,0.08;o153453,;o153454,;o153463,;w40,63
-10223		d9678,4.35,blackrock-depths;d10202,2.61,;d9239,1.87,blackrock-spire;d9264,0.62,blackrock-spire;d10683,0.39,blackrock-spire;d1884,0.33,;d10499,0.08,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,0.4;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w40,63
-10224		d9439,0.37,blackrock-depths;d9264,0.13,blackrock-spire;d9198,0.1,blackrock-spire;d10499,0.01,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o176944,3.1;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w50,62
-10225		d10258,0.38,blackrock-spire;d10683,0.31,blackrock-spire;d11032,0.2,stratholme;d13996,0.2,blackwing-lair;d10318,0.1,blackrock-spire;d10499,0.07,scholomance;d11120,0.07,stratholme;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o176944,1.2;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w40,63
-10226		d12496,16.67,;d10499,2.99,scholomance;d10503,1.96,scholomance;d10439,1.21,stratholme;d10371,0.35,blackrock-spire;d10318,0.14,blackrock-spire;d13996,0.12,blackwing-lair;d11032,,stratholme;d12460,,blackwing-lair;o176944,2.3;w40,63
-10227		d12496,50,;d11032,1.15,stratholme;d10499,0.64,scholomance;d10371,0.33,blackrock-spire;d12460,0.2,blackwing-lair;d10318,0.11,blackrock-spire;d13996,0.1,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10228		d10503,1.11,scholomance;d10439,0.85,stratholme;d13996,0.36,blackwing-lair;d11032,0.23,stratholme;d10318,0.18,blackrock-spire;d11120,0.11,stratholme;d10499,0.07,scholomance;d12460,,blackwing-lair;o176944,3.9;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w40,63
-10229		d7104,4.49,;d1832,2.44,;d8298,1.11,;d9678,0.77,blackrock-depths;d9441,0.45,blackrock-depths;d1884,0.41,;d9198,0.29,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.5;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
-10230		d10503,1.08,scholomance;d10439,0.62,stratholme;d11032,0.29,stratholme;d13996,0.28,blackwing-lair;d10318,0.16,blackrock-spire;d11120,0.15,stratholme;d10499,0.08,scholomance;d12460,,blackwing-lair;o176944,1.9;o160845,0.5;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10210		d6584,33.33,;d10683,4,blackrock-spire;d9568,2.32,blackrock-spire;d10503,1.34,scholomance;d10439,0.99,stratholme;d10499,0.47,scholomance;d11032,0.33,stratholme;d10318,0.15,blackrock-spire;d11120,0.15,stratholme;o176944,2.3;o160845,0.7;o153462,0.09;o153453,;o153454,;o181798,;w40,63
+10211		d6584,2.17,;d9266,1.79,blackrock-spire;d11120,0.83,stratholme;d8908,0.52,blackrock-depths;d11032,0.17,stratholme;d10499,0.11,scholomance;d10318,0.05,blackrock-spire;d9198,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o176944,1.5;o160845,0.9;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10212		d9442,4.65,blackrock-depths;d9264,2.63,blackrock-spire;d9476,2.22,blackrock-depths;d8897,0.36,blackrock-depths;d9198,0.04,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,2.7;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;w50,62
+10213		d8908,0.85,blackrock-depths;d7026,0.38,;d10683,0.31,blackrock-spire;d9197,0.15,blackrock-spire;d10499,0.05,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,1.5;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10214		d11120,0.66,stratholme;d7104,0.6,;d10258,0.54,blackrock-spire;d10683,0.31,blackrock-spire;d10318,0.1,blackrock-spire;d10499,0.08,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;o176944,3.5;o160845,0.9;o153462,0.06;o153453,;o153454,;o181798,;w40,63
+10215		d10371,0.09,blackrock-spire;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10216		d10683,0.63,blackrock-spire;d10258,0.6,blackrock-spire;d1802,0.42,;d1808,0.21,;d9264,0.19,blackrock-spire;d9198,0.04,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,2.7;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10217		d11032,9.09,stratholme;d10503,1.61,scholomance;d10439,1.57,stratholme;d10366,0.3,blackrock-spire;d10372,0.26,blackrock-spire;d10318,0.2,blackrock-spire;d10499,0.04,scholomance;o176944,4.2;w40,63
+10218		d10499,0.47,scholomance;d10371,0.19,blackrock-spire;d10683,0.16,blackrock-spire;d10319,0.1,blackrock-spire;d11032,0.07,stratholme;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10219		d9568,2.26,blackrock-spire;d6584,2.17,;d10503,1.19,scholomance;d10439,0.95,stratholme;d11032,0.52,stratholme;d11120,0.29,stratholme;d10318,0.19,blackrock-spire;d10499,0.06,scholomance;o176944,2.3;o160845,0.5;o176224,0.1;o153462,0.07;o153453,;o153454,;w40,63
+10220		d11032,1.25,stratholme;d10371,0.19,blackrock-spire;d10318,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10221		d10258,5.88,blackrock-spire;d7104,0.9,;d9264,0.2,blackrock-spire;d10499,0.12,scholomance;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,2.3;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10222		d10202,3.04,;d10683,0.35,blackrock-spire;d11032,0.23,stratholme;d9264,0.13,blackrock-spire;d10499,0.07,scholomance;d10318,0.05,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o176944,1.5;o160845,0.5;o153462,0.08;o153453,;o153454,;o153463,;w40,63
+10223		d9678,4.35,blackrock-depths;d10202,2.61,;d9239,1.87,blackrock-spire;d9264,0.62,blackrock-spire;d10683,0.39,blackrock-spire;d1884,0.33,;d10499,0.08,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,0.4;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10224		d9439,0.37,blackrock-depths;d9264,0.13,blackrock-spire;d9198,0.1,blackrock-spire;d10499,0.01,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o176944,3.1;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w50,62
+10225		d10258,0.38,blackrock-spire;d10683,0.31,blackrock-spire;d11032,0.2,stratholme;d10318,0.1,blackrock-spire;d10499,0.07,scholomance;d11120,0.07,stratholme;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o176944,1.2;o160845,0.5;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10226		d12496,16.67,;d10499,2.99,scholomance;d10503,1.96,scholomance;d10439,1.21,stratholme;d10371,0.35,blackrock-spire;d10318,0.14,blackrock-spire;d11032,,stratholme;o176944,2.3;w40,63
+10227		d12496,50,;d11032,1.15,stratholme;d10499,0.64,scholomance;d10371,0.33,blackrock-spire;d10318,0.11,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10228		d10503,1.11,scholomance;d10439,0.85,stratholme;d11032,0.23,stratholme;d10318,0.18,blackrock-spire;d11120,0.11,stratholme;d10499,0.07,scholomance;o176944,3.9;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w40,63
+10229		d7104,4.49,;d1832,2.44,;d8298,1.11,;d9678,0.77,blackrock-depths;d9441,0.45,blackrock-depths;d1884,0.41,;d9198,0.29,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,1.5;o160845,0.2;o153462,0.06;o153453,;o153454,;o153463,;w50,62
+10230		d10503,1.08,scholomance;d10439,0.62,stratholme;d11032,0.29,stratholme;d10318,0.16,blackrock-spire;d11120,0.15,stratholme;d10499,0.08,scholomance;o176944,1.9;o160845,0.5;o153462,0.05;o153453,;o153454,;o181798,;w40,63
 10231		d1883,75,;d7048,2.78,;d8298,0.8,;d9438,0.43,blackrock-depths;d9198,0.26,blackrock-spire;d9476,0.21,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,1;o153451,;o153453,;o153454,;o181798,;w47,61
-10232		d7025,2.27,;d1796,0.55,;d10683,0.43,blackrock-spire;d10258,0.27,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,1.9;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;w40,63
-10233		d7025,1.1,;d9476,0.16,blackrock-depths;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,4.2;o160845,0.7;o153462,0.04;o153453,;o153454,;o181798,;w50,62
-10234		d10258,0.16,blackrock-spire;d1883,0.16,;d9197,0.08,blackrock-spire;d9239,0.06,blackrock-spire;d9817,0.05,blackrock-spire;d9198,0.03,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,3.5;o160845,0.9;o153462,0.04;o153453,;o153454,;o153463,;w40,63
-10235		d10683,4,blackrock-spire;d9266,0.32,blackrock-spire;d10258,0.32,blackrock-spire;d9264,0.2,blackrock-spire;d11032,0.16,stratholme;d13996,0.16,blackwing-lair;d10499,0.09,scholomance;d10318,0.04,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o176944,3.9;o153462,0.04;o153453,;o153454,;o153463,;w40,63
-10236		d6584,2.17,;d9264,0.62,blackrock-spire;d1884,0.41,;d13996,0.15,blackwing-lair;d10318,0.05,blackrock-spire;d11120,0.04,stratholme;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d12460,,blackwing-lair;o176944,2.3;o160845,0.2;o176224,0.1;o153462,0.06;o153453,;o153454,;w40,63
-10237		d9197,1.61,blackrock-spire;d8908,0.52,blackrock-depths;d1883,0.46,;d1787,0.17,;d10499,0.07,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,2.3;o160845,1.2;o153462,0.08;o153453,;o153454,;o153463,;w40,63
+10232		d7025,2.27,;d1796,0.55,;d10683,0.43,blackrock-spire;d10258,0.27,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,1.9;o160845,0.5;o153462,0.06;o153453,;o153454,;o153463,;w40,63
+10233		d7025,1.1,;d9476,0.16,blackrock-depths;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,4.2;o160845,0.7;o153462,0.04;o153453,;o153454,;o181798,;w50,62
+10234		d10258,0.16,blackrock-spire;d1883,0.16,;d9197,0.08,blackrock-spire;d9239,0.06,blackrock-spire;d9817,0.05,blackrock-spire;d9198,0.03,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,3.5;o160845,0.9;o153462,0.04;o153453,;o153454,;o153463,;w40,63
+10235		d10683,4,blackrock-spire;d9266,0.32,blackrock-spire;d10258,0.32,blackrock-spire;d9264,0.2,blackrock-spire;d11032,0.16,stratholme;d10499,0.09,scholomance;d10318,0.04,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o176944,3.9;o153462,0.04;o153453,;o153454,;o153463,;w40,63
+10236		d6584,2.17,;d9264,0.62,blackrock-spire;d1884,0.41,;d10318,0.05,blackrock-spire;d11120,0.04,stratholme;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;o176944,2.3;o160845,0.2;o176224,0.1;o153462,0.06;o153453,;o153454,;w40,63
+10237		d9197,1.61,blackrock-spire;d8908,0.52,blackrock-depths;d1883,0.46,;d1787,0.17,;d10499,0.07,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,2.3;o160845,1.2;o153462,0.08;o153453,;o153454,;o153463,;w40,63
 10238		d5280,0.14,sunken-temple;d1821,0.11,;d8892,0.07,blackrock-depths;d2505,0.07,;d1831,0.06,;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.8;o153451,;o153453,;o153454,;o181798,;w46,62
 10239		d5708,0.75,sunken-temple;d5280,0.09,sunken-temple;d8892,0.08,blackrock-depths;d8912,0.07,blackrock-depths;d5259,0.06,sunken-temple;d2505,0.05,;d5271,0.02,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w8,63
 10240		d9198,0.14,blackrock-spire;d9045,0.11,blackrock-spire;d11355,0.1,;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
@@ -3604,43 +3604,43 @@ ns.DATA.sources = {
 10243		d2521,1.85,;d5280,0.33,sunken-temple;d8892,0.08,blackrock-depths;d5259,0.04,sunken-temple;d8912,0.04,blackrock-depths;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153451,;o153453,;o153454,;o179697,;o181798,;w8,63
 10244		d9476,5.56,blackrock-depths;d8298,3.66,;d9442,0.68,blackrock-depths;d1795,0.27,;d9045,0.13,blackrock-spire;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 10245		d5722,0.07,sunken-temple;d8905,0.07,blackrock-depths;d5280,0.06,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
-10246		d11583,3.7,blackwing-lair;d10184,3.48,onyxias-lair;d15114,3.46,zulfarrak;d10363,0.89,blackrock-spire;d12460,0.39,blackwing-lair;d10371,0.33,blackrock-spire;d10318,,blackrock-spire;o181804,;w58,63
-10247		d15114,3.78,zulfarrak;d10184,3.53,onyxias-lair;d11583,3.39,blackwing-lair;d12460,0.43,blackwing-lair;d11032,0.16,stratholme;d13996,0.08,blackwing-lair;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10248		d11583,3.82,blackwing-lair;d10184,3.54,onyxias-lair;d15114,3.32,zulfarrak;d10363,1.12,blackrock-spire;d10371,0.63,blackrock-spire;d12460,0.13,blackwing-lair;d10318,0.11,blackrock-spire;d13996,0.11,blackwing-lair;d11032,0.1,stratholme;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10249		d11583,3.99,blackwing-lair;d10184,3.62,onyxias-lair;d15114,3.26,zulfarrak;d10503,2.04,scholomance;d10439,1.61,stratholme;d11032,0.43,stratholme;d10318,0.16,blackrock-spire;d13996,0.14,blackwing-lair;d10499,0.02,scholomance;d12460,,blackwing-lair;o176944,1.2;w40,63
-10250		d12397,4.11,;d15114,3.75,zulfarrak;d10184,3.57,onyxias-lair;d11583,3.51,blackwing-lair;d12460,0.48,blackwing-lair;d13996,0.09,blackwing-lair;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10251		d11583,3.76,blackwing-lair;d10184,3.41,onyxias-lair;d15114,3.28,zulfarrak;d12460,0.31,blackwing-lair;d10363,0.29,blackrock-spire;d10318,0.09,blackrock-spire;d13996,0.07,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
-10252		d11583,3.83,blackwing-lair;d10184,3.64,onyxias-lair;d15114,3.23,zulfarrak;d10371,0.49,blackrock-spire;d12460,0.42,blackwing-lair;d10318,0.06,blackrock-spire;w58,63
-10253		d11583,3.76,blackwing-lair;d10184,3.57,onyxias-lair;d15114,3.52,zulfarrak;d12460,0.37,blackwing-lair;d10318,0.09,blackrock-spire;d13996,0.08,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10254		d11583,3.66,blackwing-lair;d15114,3.58,zulfarrak;d10184,3.49,onyxias-lair;d12460,0.34,blackwing-lair;d10371,0.23,blackrock-spire;d10318,,blackrock-spire;w58,63
-10255		d6584,6.52,;d11583,3.64,blackwing-lair;d15114,3.37,zulfarrak;d10184,3.28,onyxias-lair;d12460,0.24,blackwing-lair;d13996,0.11,blackwing-lair;d10430,0.09,blackrock-spire;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10256		d15114,3.45,zulfarrak;d10184,3.28,onyxias-lair;d11583,3.2,blackwing-lair;d10503,2.27,scholomance;d10439,1.33,stratholme;d10318,0.17,blackrock-spire;d13996,0.14,blackwing-lair;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o176944,1.2;w40,63
-10257		d11583,3.6,blackwing-lair;d12496,3.57,;d15114,3.47,zulfarrak;d10184,3.26,onyxias-lair;d12460,0.19,blackwing-lair;d13996,0.11,blackwing-lair;d10318,0.1,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10258		d15114,3.44,zulfarrak;d10184,3.37,onyxias-lair;d11583,3.27,blackwing-lair;d10503,0.88,scholomance;d10439,0.76,stratholme;d10506,0.74,scholomance;d11120,0.53,stratholme;d13996,0.32,blackwing-lair;d11032,0.2,stratholme;d10318,0.12,blackrock-spire;d10499,0.06,scholomance;d12460,,blackwing-lair;o160845,0.9;o176944,0.8;o153462,0.07;o153453,;o153454,;o153463,;w40,63
-10259		d11583,3.69,blackwing-lair;d10184,3.41,onyxias-lair;d15114,2.98,zulfarrak;d10499,0.64,scholomance;d12460,0.21,blackwing-lair;d10318,0.1,blackrock-spire;d13996,0.1,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
-10260		d11032,5.56,stratholme;d11583,3.94,blackwing-lair;d10184,3.56,onyxias-lair;d15114,3.53,zulfarrak;d10371,2.27,blackrock-spire;d12460,0.37,blackwing-lair;d10318,0.07,blackrock-spire;d13996,0.07,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10261		d11583,3.42,blackwing-lair;d15114,3.35,zulfarrak;d10184,3.27,onyxias-lair;d12460,0.39,blackwing-lair;d10371,0.21,blackrock-spire;d11032,0.16,stratholme;d13996,0.07,blackwing-lair;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10262		d11583,3.39,blackwing-lair;d10184,3.35,onyxias-lair;d15114,3.31,zulfarrak;d12460,0.24,blackwing-lair;d10318,0.05,blackrock-spire;w58,63
-10263		d10184,3.79,onyxias-lair;d11583,3.17,blackwing-lair;d15114,3.16,zulfarrak;d11032,1.25,stratholme;d12460,0.35,blackwing-lair;d10318,0.08,blackrock-spire;d13996,0.06,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10264		d11583,3.47,blackwing-lair;d10184,3.36,onyxias-lair;d15114,3.03,zulfarrak;d10371,0.44,blackrock-spire;d12460,0.43,blackwing-lair;d10318,,blackrock-spire;w58,63
-10265		d11583,3.3,blackwing-lair;d10184,2.97,onyxias-lair;d15114,2.96,zulfarrak;d12460,0.15,blackwing-lair;d10318,0.11,blackrock-spire;d13996,0.09,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10266		d11583,2.99,blackwing-lair;d10184,2.81,onyxias-lair;d15114,2.72,zulfarrak;d12460,0.57,blackwing-lair;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
-10267		d10202,5.22,;d15114,3.08,zulfarrak;d11583,3.04,blackwing-lair;d10184,2.86,onyxias-lair;d10503,1.69,scholomance;d10439,1.07,stratholme;d10499,0.46,scholomance;d11032,0.16,stratholme;d10318,0.14,blackrock-spire;d13996,0.1,blackwing-lair;d12460,,blackwing-lair;o176944,0.4;w40,63
-10268		d11583,3.11,blackwing-lair;d10184,2.91,onyxias-lair;d15114,2.84,zulfarrak;d12460,0.2,blackwing-lair;d10318,0.07,blackrock-spire;d13996,0.05,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10269		d12496,16.67,;d11583,3.19,blackwing-lair;d15114,2.92,zulfarrak;d10184,2.81,onyxias-lair;d10371,0.51,blackrock-spire;d12460,0.13,blackwing-lair;d13996,0.09,blackwing-lair;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10270		d11032,7.14,stratholme;d10184,2.92,onyxias-lair;d15114,2.82,zulfarrak;d11583,2.73,blackwing-lair;d12460,0.32,blackwing-lair;d13996,0.07,blackwing-lair;d10318,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10271		d10371,0.09,blackrock-spire;d12460,0.07,blackwing-lair;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d10184,,onyxias-lair;d10317,,blackrock-spire;d10366,,blackrock-spire;d10372,,blackrock-spire;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-10272		d12496,20,;d11583,3.29,blackwing-lair;d15114,2.97,zulfarrak;d10184,2.94,onyxias-lair;d10499,0.64,scholomance;d10371,0.36,blackrock-spire;d12460,0.24,blackwing-lair;d10318,0.05,blackrock-spire;d13996,0.05,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10273		d12397,3.8,;d12496,3.57,;d11583,3.03,blackwing-lair;d10184,2.9,onyxias-lair;d15114,2.88,zulfarrak;d12460,0.27,blackwing-lair;d10318,0.02,blackrock-spire;w58,63
-10274		d11583,3.24,blackwing-lair;d10184,2.95,onyxias-lair;d15114,2.64,zulfarrak;d12460,0.29,blackwing-lair;d13996,0.05,blackwing-lair;d10318,0.04,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10275		d11120,2.78,stratholme;d10503,1.46,scholomance;d10439,0.72,stratholme;d10683,0.28,blackrock-spire;d13996,0.27,blackwing-lair;d10366,0.26,blackrock-spire;d11032,0.2,stratholme;d10318,0.18,blackrock-spire;d10499,0.03,scholomance;d12460,,blackwing-lair;o176944,4.6;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;w40,63
-10276		d9438,7.02,blackrock-depths;d7104,2.69,;d8298,0.96,;d7026,0.77,;d11355,0.41,;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,1.5;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w50,62
-10277		d8298,0.8,;d9198,0.67,blackrock-spire;d9264,0.13,blackrock-spire;d9197,0.09,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,3.9;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w50,62
+10246		d10184,3.48,onyxias-lair;d15114,3.46,zulfarrak;d10363,0.89,blackrock-spire;d10371,0.33,blackrock-spire;d10318,,blackrock-spire;o181804,;w58,63
+10247		d15114,3.78,zulfarrak;d10184,3.53,onyxias-lair;d11032,0.16,stratholme;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10248		d10184,3.54,onyxias-lair;d15114,3.32,zulfarrak;d10363,1.12,blackrock-spire;d10371,0.63,blackrock-spire;d10318,0.11,blackrock-spire;d11032,0.1,stratholme;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10249		d10184,3.62,onyxias-lair;d15114,3.26,zulfarrak;d10503,2.04,scholomance;d10439,1.61,stratholme;d11032,0.43,stratholme;d10318,0.16,blackrock-spire;d10499,0.02,scholomance;o176944,1.2;w40,63
+10250		d12397,4.11,;d15114,3.75,zulfarrak;d10184,3.57,onyxias-lair;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10251		d10184,3.41,onyxias-lair;d15114,3.28,zulfarrak;d10363,0.29,blackrock-spire;d10318,0.09,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
+10252		d10184,3.64,onyxias-lair;d15114,3.23,zulfarrak;d10371,0.49,blackrock-spire;d10318,0.06,blackrock-spire;w58,63
+10253		d10184,3.57,onyxias-lair;d15114,3.52,zulfarrak;d10318,0.09,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10254		d15114,3.58,zulfarrak;d10184,3.49,onyxias-lair;d10371,0.23,blackrock-spire;d10318,,blackrock-spire;w58,63
+10255		d6584,6.52,;d15114,3.37,zulfarrak;d10184,3.28,onyxias-lair;d10430,0.09,blackrock-spire;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10256		d15114,3.45,zulfarrak;d10184,3.28,onyxias-lair;d10503,2.27,scholomance;d10439,1.33,stratholme;d10318,0.17,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o176944,1.2;w40,63
+10257		d12496,3.57,;d15114,3.47,zulfarrak;d10184,3.26,onyxias-lair;d10318,0.1,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10258		d15114,3.44,zulfarrak;d10184,3.37,onyxias-lair;d10503,0.88,scholomance;d10439,0.76,stratholme;d10506,0.74,scholomance;d11120,0.53,stratholme;d11032,0.2,stratholme;d10318,0.12,blackrock-spire;d10499,0.06,scholomance;o160845,0.9;o176944,0.8;o153462,0.07;o153453,;o153454,;o153463,;w40,63
+10259		d10184,3.41,onyxias-lair;d15114,2.98,zulfarrak;d10499,0.64,scholomance;d10318,0.1,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
+10260		d11032,5.56,stratholme;d10184,3.56,onyxias-lair;d15114,3.53,zulfarrak;d10371,2.27,blackrock-spire;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10261		d15114,3.35,zulfarrak;d10184,3.27,onyxias-lair;d10371,0.21,blackrock-spire;d11032,0.16,stratholme;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10262		d10184,3.35,onyxias-lair;d15114,3.31,zulfarrak;d10318,0.05,blackrock-spire;w58,63
+10263		d10184,3.79,onyxias-lair;d15114,3.16,zulfarrak;d11032,1.25,stratholme;d10318,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10264		d10184,3.36,onyxias-lair;d15114,3.03,zulfarrak;d10371,0.44,blackrock-spire;d10318,,blackrock-spire;w58,63
+10265		d10184,2.97,onyxias-lair;d15114,2.96,zulfarrak;d10318,0.11,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10266		d10184,2.81,onyxias-lair;d15114,2.72,zulfarrak;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
+10267		d10202,5.22,;d15114,3.08,zulfarrak;d10184,2.86,onyxias-lair;d10503,1.69,scholomance;d10439,1.07,stratholme;d10499,0.46,scholomance;d11032,0.16,stratholme;d10318,0.14,blackrock-spire;o176944,0.4;w40,63
+10268		d10184,2.91,onyxias-lair;d15114,2.84,zulfarrak;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10269		d12496,16.67,;d15114,2.92,zulfarrak;d10184,2.81,onyxias-lair;d10371,0.51,blackrock-spire;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10270		d11032,7.14,stratholme;d10184,2.92,onyxias-lair;d15114,2.82,zulfarrak;d10318,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10271		d10371,0.09,blackrock-spire;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d10184,,onyxias-lair;d10317,,blackrock-spire;d10366,,blackrock-spire;d10372,,blackrock-spire;d15114,,zulfarrak;w58,63
+10272		d12496,20,;d15114,2.97,zulfarrak;d10184,2.94,onyxias-lair;d10499,0.64,scholomance;d10371,0.36,blackrock-spire;d10318,0.05,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10273		d12397,3.8,;d12496,3.57,;d10184,2.9,onyxias-lair;d15114,2.88,zulfarrak;d10318,0.02,blackrock-spire;w58,63
+10274		d10184,2.95,onyxias-lair;d15114,2.64,zulfarrak;d10318,0.04,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10275		d11120,2.78,stratholme;d10503,1.46,scholomance;d10439,0.72,stratholme;d10683,0.28,blackrock-spire;d10366,0.26,blackrock-spire;d11032,0.2,stratholme;d10318,0.18,blackrock-spire;d10499,0.03,scholomance;o176944,4.6;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;w40,63
+10276		d9438,7.02,blackrock-depths;d7104,2.69,;d8298,0.96,;d7026,0.77,;d11355,0.41,;d9198,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,1.5;o160845,0.3;o153462,0.05;o153453,;o153454,;o153463,;w50,62
+10277		d8298,0.8,;d9198,0.67,blackrock-spire;d9264,0.13,blackrock-spire;d9197,0.09,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,3.9;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w50,62
 10278		d9027,5,blackrock-depths;d1817,0.26,;d1883,0.16,;d9198,0.12,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
-10279		d9236,12.5,blackrock-spire;d1826,1.59,;d1812,1.11,;d10683,0.28,blackrock-spire;d9198,0.07,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o176944,0.8;o160845,0.2;o176224,0.2;o153462,0.04;o153453,;o153454,;w40,63
-10280		d6584,100,;d10258,16.67,blackrock-spire;d10681,5.41,blackrock-spire;d13996,0.15,blackwing-lair;d10318,0.07,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.5;o176944,0.4;o153462,0.04;o153453,;o153454,;o153463,;w40,63
-10281		d9239,0.69,blackrock-spire;d10258,0.27,blackrock-spire;d1816,0.27,;d10683,0.2,blackrock-spire;d1883,0.16,;d9198,0.07,blackrock-spire;d10499,0.07,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,1.2;o176944,0.4;o153462,0.05;o153453,;o153454,;o153463,;w40,63
-10282		d7104,2.4,;d1884,1.23,;d8897,0.91,blackrock-depths;d1796,0.56,;d1806,0.42,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o176944,3.1;o160845,1.4;o153462,0.07;o153453,;o153454,;o153463,;w50,62
+10279		d9236,12.5,blackrock-spire;d1826,1.59,;d1812,1.11,;d10683,0.28,blackrock-spire;d9198,0.07,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o176944,0.8;o160845,0.2;o176224,0.2;o153462,0.04;o153453,;o153454,;w40,63
+10280		d6584,100,;d10258,16.67,blackrock-spire;d10681,5.41,blackrock-spire;d10318,0.07,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;o160845,0.5;o176944,0.4;o153462,0.04;o153453,;o153454,;o153463,;w40,63
+10281		d9239,0.69,blackrock-spire;d10258,0.27,blackrock-spire;d1816,0.27,;d10683,0.2,blackrock-spire;d1883,0.16,;d9198,0.07,blackrock-spire;d10499,0.07,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,1.2;o176944,0.4;o153462,0.05;o153453,;o153454,;o153463,;w40,63
+10282		d7104,2.4,;d1884,1.23,;d8897,0.91,blackrock-depths;d1796,0.56,;d1806,0.42,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o176944,3.1;o160845,1.4;o153462,0.07;o153453,;o153454,;o153463,;w50,62
 10287		d5932,6.26,;d3654,2.33,wailing-caverns;d4041,0.55,;d12902,0.13,blackfathom-deeps;d3434,0.04,;d4096,0.04,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 10288		d2577,1.43,;d4284,0.13,;d1054,0.11,;d4282,0.1,;d1717,0.09,stormwind-stockade;d2346,0.09,;d4285,0.08,;d1716,0.03,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.3;o2852,;o2855,;o2857,;o4095,;o4096,;w24,60
 10289		d507,16.67,;d2562,0.88,;d4282,0.16,;d1054,0.13,;d2346,0.1,;d4284,0.08,;d1716,0.04,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.26;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
@@ -3655,45 +3655,45 @@ ns.DATA.sources = {
 10333		d4290,1.35,scarlet-monastery;d4292,1.35,scarlet-monastery
 10358		q2418,1
 10359		q2418,1
-10362		d8908,0.85,blackrock-depths;d4493,0.49,;d10366,0.16,blackrock-spire;d10499,0.07,scholomance;d13996,0.07,blackwing-lair;d9198,0.06,blackrock-spire;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d12460,,blackwing-lair;o160845,0.2;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
-10363		d10258,0.16,blackrock-spire;d10372,0.15,blackrock-spire;d10439,0.14,stratholme;d11032,0.13,stratholme;d13996,0.09,blackwing-lair;d10499,0.08,scholomance;d10318,0.03,blackrock-spire;d10503,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.2;o153462,0.03;o153453,;o153454,;o181798,;o181804,;w40,63
-10364		d10258,5.88,blackrock-spire;d9264,0.62,blackrock-spire;d13996,0.09,blackwing-lair;d9817,0.08,blackrock-spire;d10318,0.07,blackrock-spire;d9198,0.04,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.3;o153462,0.04;o153453,;o153454,;o181798,;w40,63
-10365		d11120,1.28,stratholme;d9264,0.4,blackrock-spire;d13996,0.09,blackwing-lair;d10318,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o160845,0.3;o153462,0.03;o153453,;o153454,;o181798,;w40,63
-10366		d10371,0.26,blackrock-spire;d12460,0.14,blackwing-lair;d10317,0.13,blackrock-spire;d11032,0.13,stratholme;d10318,0.05,blackrock-spire;d13996,0.05,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10367		d11583,2.3,blackwing-lair;d10184,2,onyxias-lair;d15114,1.82,zulfarrak;d12460,0.03,blackwing-lair;d10317,0.02,blackrock-spire;d10318,0.01,blackrock-spire;w58,63
-10368		d11032,2.5,stratholme;d10371,0.23,blackrock-spire;d12460,0.21,blackwing-lair;d13996,0.09,blackwing-lair;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10369		d1813,1.05,;d10683,0.93,blackrock-spire;d1816,0.38,;d8908,0.3,blackrock-depths;d9045,0.27,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w40,63
-10370		d9437,1.22,blackrock-depths;d9197,0.14,blackrock-spire;d9264,0.13,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o176224,0.1;o153462,0.04;o153453,;o153454,;o181798,;w50,62
-10371		d7026,2.13,;d1808,0.91,;d10499,0.46,scholomance;d10683,0.16,blackrock-spire;d9197,0.15,blackrock-spire;d10258,0.11,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.9;o176224,0.1;o153462,0.06;o153453,;o153454,;o181798,;w40,63
-10372		d1812,1.45,;d9239,0.66,blackrock-spire;d9198,0.65,blackrock-spire;d10258,0.65,blackrock-spire;d10683,0.28,blackrock-spire;d13996,0.15,blackwing-lair;d11032,0.1,stratholme;d10499,0.06,scholomance;d10318,0.05,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w40,63
-10373		d12496,3.57,;d10503,1.88,scholomance;d10439,1.21,stratholme;d10372,0.26,blackrock-spire;d10318,0.18,blackrock-spire;d13996,0.11,blackwing-lair;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o176944,1.5;w40,63
-10374		d9264,1.04,blackrock-spire;d8929,0.65,blackrock-depths;d1826,0.59,;d10258,0.32,blackrock-spire;d9237,0.24,blackrock-spire;d10683,0.24,blackrock-spire;d11032,0.23,stratholme;d9817,0.16,blackrock-spire;d10516,0.16,stratholme;d13996,0.16,blackwing-lair;d9568,0.14,blackrock-spire;d10437,0.11,stratholme;d10811,0.06,stratholme;d10318,0.05,blackrock-spire;d10499,0.04,scholomance;d9816,0.03,blackrock-spire;d10502,0.03,scholomance;d9196,0.02,blackrock-spire;d10505,0.02,scholomance;d10507,0.02,scholomance;d11261,0.02,scholomance;d10506,0.01,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10220,,blackrock-spire;d10432,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.5;o153462,0.05;o153453,;o153454,;o181798,;w40,63
-10375		d9197,0.11,blackrock-spire;d10258,0.11,blackrock-spire;d9264,0.06,blackrock-spire;d9266,0.06,blackrock-spire;d9045,0.05,blackrock-spire;d4494,0.04,;d8908,0.03,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
-10376		d9568,2.71,blackrock-spire;d10503,1.65,scholomance;d10439,0.7,stratholme;d11120,0.53,stratholme;d13996,0.3,blackwing-lair;d10317,0.24,blackrock-spire;d10366,0.24,blackrock-spire;d10318,0.2,blackrock-spire;d11032,0.1,stratholme;d10499,0.08,scholomance;d12460,,blackwing-lair;o160845,0.9;o176944,0.4;o153462,0.06;o153453,;o153454,;o181798,;w40,63
-10377		d9678,0.22,blackrock-depths;d13996,0.17,blackwing-lair;d9264,0.13,blackrock-spire;d11032,0.13,stratholme;d10318,0.05,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o176944,1.9;o160845,0.9;o153462,0.04;o153453,;o153454,;o181798,;w40,63
-10378		d12460,0.38,blackwing-lair;d10371,0.26,blackrock-spire;d10366,0.12,blackrock-spire;d11032,0.11,stratholme;d10318,0.08,blackrock-spire;d13996,0.07,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-10379		d6584,2.17,;d10503,1.84,scholomance;d11032,1.25,stratholme;d10439,1.04,stratholme;d10371,0.49,blackrock-spire;d10318,0.17,blackrock-spire;d13996,0.12,blackwing-lair;d10499,0.02,scholomance;d12460,,blackwing-lair;o176944,0.4;w40,63
-10380		d9568,2.58,blackrock-spire;d6584,2.17,;d10503,1.5,scholomance;d10439,0.68,stratholme;d10366,0.29,blackrock-spire;d13996,0.29,blackwing-lair;d10318,0.2,blackrock-spire;d11032,0.16,stratholme;d10499,0.05,scholomance;d12460,,blackwing-lair;o176944,1.5;o153462,0.06;o153453,;o153454,;o181798,;w40,63
-10381		d13996,0.13,blackwing-lair;d11032,0.11,stratholme;d10318,0.05,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o176944,2.7;o153462,0.05;o153453,;o153454,;o181798,;w40,63
-10382		d6584,4.35,;d11032,2.78,stratholme;d10363,1.14,blackrock-spire;d10371,0.3,blackrock-spire;d12460,0.15,blackwing-lair;d13996,0.11,blackwing-lair;d10318,0.08,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10383		d10503,1.73,scholomance;d10439,1.28,stratholme;d9568,0.83,blackrock-spire;d10683,0.7,blackrock-spire;d10366,0.3,blackrock-spire;d10318,0.17,blackrock-spire;d13996,0.13,blackwing-lair;d10499,0.07,scholomance;d11032,0.07,stratholme;d12460,,blackwing-lair;o176944,1.9;w40,63
-10384		d11583,2.97,blackwing-lair;d10184,2.73,onyxias-lair;d15114,2.6,zulfarrak;d12460,0.3,blackwing-lair;d10371,0.23,blackrock-spire;d10318,,blackrock-spire;w58,63
-10385		d10184,2.86,onyxias-lair;d11583,2.8,blackwing-lair;d15114,2.39,zulfarrak;d10439,0.46,stratholme;d10499,0.46,scholomance;d12460,0.18,blackwing-lair;d11032,0.1,stratholme;d13996,0.1,blackwing-lair;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10386		d11583,3.07,blackwing-lair;d15114,2.94,zulfarrak;d10184,2.68,onyxias-lair;d10258,0.67,blackrock-spire;d12460,0.19,blackwing-lair;d11032,0.13,stratholme;d13996,0.1,blackwing-lair;d10318,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-10387		d6584,18.18,;d11583,3.12,blackwing-lair;d10184,2.7,onyxias-lair;d15114,2.7,zulfarrak;d10503,2.38,scholomance;d10439,1.08,stratholme;d9568,0.79,blackrock-spire;d10318,0.14,blackrock-spire;d13996,0.13,blackwing-lair;d10499,0.05,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o176944,2.3;w40,63
-10388		d10681,5.41,blackrock-spire;d11583,2.76,blackwing-lair;d15114,2.68,zulfarrak;d10184,2.61,onyxias-lair;d12460,0.31,blackwing-lair;d10318,0.08,blackrock-spire;d13996,0.08,blackwing-lair;d10499,0.05,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-10389		d10184,2.91,onyxias-lair;d11583,2.86,blackwing-lair;d15114,2.41,zulfarrak;d12460,0.65,blackwing-lair;d10371,0.53,blackrock-spire;d10318,0.09,blackrock-spire;w58,63
-10390		d11583,2.98,blackwing-lair;d10184,2.78,onyxias-lair;d15114,2.71,zulfarrak;d12460,0.47,blackwing-lair;d10318,0.11,blackrock-spire;d13996,0.08,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
-10391		d10683,6.67,blackrock-spire;d11583,3.14,blackwing-lair;d15114,2.98,zulfarrak;d10184,2.67,onyxias-lair;d9568,1.79,blackrock-spire;d10503,1.42,scholomance;d10439,0.67,stratholme;d13996,0.31,blackwing-lair;d11032,0.23,stratholme;d10318,0.22,blackrock-spire;d11120,0.07,stratholme;d10499,0.03,scholomance;d12460,,blackwing-lair;o176944,1.2;o160845,0.5;o153462,0.08;o153453,;o153454,;o181798,;w40,63
+10362		d8908,0.85,blackrock-depths;d4493,0.49,;d10366,0.16,blackrock-spire;d10499,0.07,scholomance;d9198,0.06,blackrock-spire;d10318,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;o160845,0.2;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
+10363		d10258,0.16,blackrock-spire;d10372,0.15,blackrock-spire;d10439,0.14,stratholme;d11032,0.13,stratholme;d10499,0.08,scholomance;d10318,0.03,blackrock-spire;d10503,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.03;o153453,;o153454,;o181798,;o181804,;w40,63
+10364		d10258,5.88,blackrock-spire;d9264,0.62,blackrock-spire;d9817,0.08,blackrock-spire;d10318,0.07,blackrock-spire;d9198,0.04,blackrock-spire;d10499,0.03,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;o160845,0.3;o153462,0.04;o153453,;o153454,;o181798,;w40,63
+10365		d11120,1.28,stratholme;d9264,0.4,blackrock-spire;d10318,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;d11032,,stratholme;o160845,0.3;o153462,0.03;o153453,;o153454,;o181798,;w40,63
+10366		d10371,0.26,blackrock-spire;d10317,0.13,blackrock-spire;d11032,0.13,stratholme;d10318,0.05,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10367		d10184,2,onyxias-lair;d15114,1.82,zulfarrak;d10317,0.02,blackrock-spire;d10318,0.01,blackrock-spire;w58,63
+10368		d11032,2.5,stratholme;d10371,0.23,blackrock-spire;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10369		d1813,1.05,;d10683,0.93,blackrock-spire;d1816,0.38,;d8908,0.3,blackrock-depths;d9045,0.27,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10370		d9437,1.22,blackrock-depths;d9197,0.14,blackrock-spire;d9264,0.13,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o176224,0.1;o153462,0.04;o153453,;o153454,;o181798,;w50,62
+10371		d7026,2.13,;d1808,0.91,;d10499,0.46,scholomance;d10683,0.16,blackrock-spire;d9197,0.15,blackrock-spire;d10258,0.11,blackrock-spire;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.9;o176224,0.1;o153462,0.06;o153453,;o153454,;o181798,;w40,63
+10372		d1812,1.45,;d9239,0.66,blackrock-spire;d9198,0.65,blackrock-spire;d10258,0.65,blackrock-spire;d10683,0.28,blackrock-spire;d11032,0.1,stratholme;d10499,0.06,scholomance;d10318,0.05,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w40,63
+10373		d12496,3.57,;d10503,1.88,scholomance;d10439,1.21,stratholme;d10372,0.26,blackrock-spire;d10318,0.18,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o176944,1.5;w40,63
+10374		d9264,1.04,blackrock-spire;d8929,0.65,blackrock-depths;d1826,0.59,;d10258,0.32,blackrock-spire;d9237,0.24,blackrock-spire;d10683,0.24,blackrock-spire;d11032,0.23,stratholme;d9817,0.16,blackrock-spire;d10516,0.16,stratholme;d9568,0.14,blackrock-spire;d10437,0.11,stratholme;d10811,0.06,stratholme;d10318,0.05,blackrock-spire;d10499,0.04,scholomance;d9816,0.03,blackrock-spire;d10502,0.03,scholomance;d9196,0.02,blackrock-spire;d10505,0.02,scholomance;d10507,0.02,scholomance;d11261,0.02,scholomance;d10506,0.01,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10220,,blackrock-spire;d10432,,scholomance;d11120,,stratholme;o160845,0.5;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10375		d9197,0.11,blackrock-spire;d10258,0.11,blackrock-spire;d9264,0.06,blackrock-spire;d9266,0.06,blackrock-spire;d9045,0.05,blackrock-spire;d4494,0.04,;d8908,0.03,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.2;o153462,0.07;o153453,;o153454,;o153463,;o153464,;w50,62
+10376		d9568,2.71,blackrock-spire;d10503,1.65,scholomance;d10439,0.7,stratholme;d11120,0.53,stratholme;d10317,0.24,blackrock-spire;d10366,0.24,blackrock-spire;d10318,0.2,blackrock-spire;d11032,0.1,stratholme;d10499,0.08,scholomance;o160845,0.9;o176944,0.4;o153462,0.06;o153453,;o153454,;o181798,;w40,63
+10377		d9678,0.22,blackrock-depths;d9264,0.13,blackrock-spire;d11032,0.13,stratholme;d10318,0.05,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o176944,1.9;o160845,0.9;o153462,0.04;o153453,;o153454,;o181798,;w40,63
+10378		d10371,0.26,blackrock-spire;d10366,0.12,blackrock-spire;d11032,0.11,stratholme;d10318,0.08,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+10379		d6584,2.17,;d10503,1.84,scholomance;d11032,1.25,stratholme;d10439,1.04,stratholme;d10371,0.49,blackrock-spire;d10318,0.17,blackrock-spire;d10499,0.02,scholomance;o176944,0.4;w40,63
+10380		d9568,2.58,blackrock-spire;d6584,2.17,;d10503,1.5,scholomance;d10439,0.68,stratholme;d10366,0.29,blackrock-spire;d10318,0.2,blackrock-spire;d11032,0.16,stratholme;d10499,0.05,scholomance;o176944,1.5;o153462,0.06;o153453,;o153454,;o181798,;w40,63
+10381		d11032,0.11,stratholme;d10318,0.05,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;d11120,,stratholme;o176944,2.7;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+10382		d6584,4.35,;d11032,2.78,stratholme;d10363,1.14,blackrock-spire;d10371,0.3,blackrock-spire;d10318,0.08,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10383		d10503,1.73,scholomance;d10439,1.28,stratholme;d9568,0.83,blackrock-spire;d10683,0.7,blackrock-spire;d10366,0.3,blackrock-spire;d10318,0.17,blackrock-spire;d10499,0.07,scholomance;d11032,0.07,stratholme;o176944,1.9;w40,63
+10384		d10184,2.73,onyxias-lair;d15114,2.6,zulfarrak;d10371,0.23,blackrock-spire;d10318,,blackrock-spire;w58,63
+10385		d10184,2.86,onyxias-lair;d15114,2.39,zulfarrak;d10439,0.46,stratholme;d10499,0.46,scholomance;d11032,0.1,stratholme;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10386		d15114,2.94,zulfarrak;d10184,2.68,onyxias-lair;d10258,0.67,blackrock-spire;d11032,0.13,stratholme;d10318,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+10387		d6584,18.18,;d10184,2.7,onyxias-lair;d15114,2.7,zulfarrak;d10503,2.38,scholomance;d10439,1.08,stratholme;d9568,0.79,blackrock-spire;d10318,0.14,blackrock-spire;d10499,0.05,scholomance;d11032,,stratholme;o176944,2.3;w40,63
+10388		d10681,5.41,blackrock-spire;d15114,2.68,zulfarrak;d10184,2.61,onyxias-lair;d10318,0.08,blackrock-spire;d10499,0.05,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+10389		d10184,2.91,onyxias-lair;d15114,2.41,zulfarrak;d10371,0.53,blackrock-spire;d10318,0.09,blackrock-spire;w58,63
+10390		d10184,2.78,onyxias-lair;d15114,2.71,zulfarrak;d10318,0.11,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+10391		d10683,6.67,blackrock-spire;d15114,2.98,zulfarrak;d10184,2.67,onyxias-lair;d9568,1.79,blackrock-spire;d10503,1.42,scholomance;d10439,0.67,stratholme;d11032,0.23,stratholme;d10318,0.22,blackrock-spire;d11120,0.07,stratholme;d10499,0.03,scholomance;o176944,1.2;o160845,0.5;o153462,0.08;o153453,;o153454,;o181798,;w40,63
 10399		d639,20,deadmines
 10400		d634,1.75,deadmines;d4417,1.75,deadmines
 10401		d634,1.75,deadmines;d4417,1.75,deadmines
 10402		d4416,1.2,deadmines
 10403		d647,30,deadmines
 10404		d14275,1.62,;d4284,0.59,;d2346,0.33,;d1054,0.24,;d4280,0.24,;d1754,0.23,;d2345,0.22,;d4285,0.19,;d4281,0.16,;d1716,0.05,stormwind-stockade;d1717,0.05,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.08;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
-10405		d5932,7.83,;d10644,5.75,;d1948,4.65,;d14281,3.68,;d10643,3.23,;d5836,2.13,;d15812,2.1,;d616,1.95,;d14269,1.92,;d5828,1.68,;d3654,1.09,wailing-caverns;d12902,0.04,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w17,34
+10405		d5932,7.83,;d10644,5.75,;d1948,4.65,;d14281,3.68,;d10643,3.23,;d5836,2.13,;d15812,2.1,;d616,1.95,;d14269,1.92,;d5828,1.68,;d3654,1.09,wailing-caverns;d3864,0.05,shadowfang-keep;d12902,0.04,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w17,34
 10406		d3984,0.81,;d3983,0.75,scarlet-monastery;d2346,0.09,;d4284,0.08,;d4285,0.08,;d4280,0.07,;d2345,0.06,;d1716,0.04,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.29;o75299,;o2852,;o2855,;o2857,;o4095,;w27,60
-10407		d15813,15.15,;d14269,12.74,;d5932,7.16,;d5864,6.02,;d5831,5.87,;d10559,5.86,;d14266,5.04,;d10644,4.68,;d14270,4.26,;d2192,3.9,;d3654,1.36,wailing-caverns;d1716,0.04,stormwind-stockade;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w16,29
+10407		d15813,15.15,;d14269,12.74,;d5932,7.16,;d5864,6.02,;d5831,5.87,;d10559,5.86,;d14266,5.04,;d10644,4.68,;d14270,4.26,;d2192,3.9,;d3654,1.36,wailing-caverns;d3864,0.24,shadowfang-keep;d1716,0.04,stormwind-stockade;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w16,29
 10408		d4284,2.56,;d1716,0.85,stormwind-stockade;d6229,0.79,gnomeregan;d688,0.29,;d1053,0.09,;d2346,0.09,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.21;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 10409		d7361,2.43,gnomeregan;d2412,0.15,;d4285,0.08,;d4280,0.07,;d2346,0.05,;d1716,0.01,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.18;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 10410		d3669,18.85,wailing-caverns
@@ -3891,7 +3891,7 @@ ns.DATA.sources = {
 11288		c14807,333,70
 11289		c14809,333,155
 11291		v227,4500,;v734,4500,;v791,4500,;v1149,4500,;v1285,4500,;v1318,4500,;v1448,4500,;v1452,4500,;v1650,4500,;v2084,4500,;v2381,4500,;v2397,4500,;v2401,4500,;v2664,4500,;v2803,4500,;v2806,4500,;v2808,4500,;v2820,4500,;v2908,4500,;v3012,4500,;v3027,4500,;v3085,4500,;v3313,4500,;v3346,4500,;v3350,4500,;v3400,4500,;v3498,4500,;v3541,4500,;v3962,4500,;v4082,4500,;v4084,4500,;v4170,4500,;v4223,4500,;v4228,4500,;v4265,4500,;v4553,4500,;v4555,4500,;v4617,4500,;v4876,4500,;v4896,4500,;v5101,4500,;v5158,4500,;v5160,4500,;v5483,4500,;v5757,4500,;v5758,4500,;v7942,4500,;v8139,4500,;v8307,4500,;v8362,4500,;v11038,4500,;v12021,4500,;v12027,4500,;v12033,4500,;v12246,4500,;v12959,4500,;v12960,4500,;v14738,4500,;v15419,4500,;v43411,4500,;v248198,4500,;v251905,4500,;v252083,4500,;v255895,4500,;v255897,4500,;v256573,4500,;v256731,4500,;v256740,4500,;v257006,4500,;v257020,4500,;v259860,4500,;v259962,4500,;v260343,4500,;v267000,4500,;v270780,4500,;v272646,4500,
-11302		d6109,1.48,;d10184,1.02,onyxias-lair;d12397,0.95,;d11583,0.84,blackwing-lair;d9045,0.83,blackrock-spire;d1821,0.34,;d8897,0.02,blackrock-depths;d1785,0.01,;d4475,0.01,;d6195,0.01,;d9198,,blackrock-spire;d11502,,molten-core;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+11302		d6109,1.48,;d10184,1.02,onyxias-lair;d12397,0.95,;d9045,0.83,blackrock-spire;d1821,0.34,;d8897,0.02,blackrock-depths;d1785,0.01,;d4475,0.01,;d6195,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
 11303		v1198,3184,;v1298,3184,;v3015,3184,;v3410,3184,;v4173,3184,;v4604,3184,;v5122,3184,;v14846,3184,;v257422,3184,
 11304		v228,4861,;v1459,4861,;v1668,4861,;v1687,4861,;v3488,4861,;v3534,4861,;v9549,4861,;v9551,4861,;v9553,4861,
 11305		v2839,25814,;v3951,25814,;v4892,25814,;v9551,25814,;v9552,25814,;v9555,25814,;v14301,25814,;v14846,25814,
@@ -4054,8 +4054,8 @@ ns.DATA.sources = {
 11962		q4201,1
 11963		q4136,1
 11964		q4126,1;q4134,1
-11965		d3865,0.23,shadowfang-keep;d4788,0.19,;d2332,0.18,;d4802,0.12,;d391,0.11,;d3669,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
-11967		d2403,0.93,;d6213,0.3,;d3670,0.27,wailing-caverns;d3715,0.22,;d4627,0.12,shadowfang-keep;d436,0.12,;d4789,0.12,;d232,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+11965		d3865,0.23,shadowfang-keep;d4788,0.19,;d2332,0.18,;d4802,0.12,;d391,0.11,;d3864,0.1,shadowfang-keep;d3669,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
+11967		d2403,0.93,;d6213,0.3,;d3670,0.27,wailing-caverns;d3715,0.22,;d4627,0.12,shadowfang-keep;d436,0.12,;d4789,0.12,;d232,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 11968		d3987,2.8,;d4627,0.43,shadowfang-keep;d3237,0.17,;d4096,0.11,;d6213,0.09,;d6208,0.05,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.02;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 11969		d1054,1.49,;d4282,0.16,;d4280,0.14,;d2345,0.12,;d1053,0.11,;d2346,0.1,;d4281,0.1,;d4438,0.09,razorfen-kraul;d1716,0.05,stormwind-stockade;d1717,0.05,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 11970		d1054,0.84,;d879,0.54,;d2562,0.08,;d755,0.03,;d2555,0.03,;d2590,0.03,;d694,0.02,;d702,0.02,;o153462,0.17;o2852,;o2855,;o2857,;o3703,;o4095,;w28,60
@@ -4066,11 +4066,11 @@ ns.DATA.sources = {
 11975		d1822,0.86,;d5708,0.27,sunken-temple;d2929,0.1,;d5259,0.07,sunken-temple;d8912,0.04,blackrock-depths;d5485,0.04,;d5280,0.03,sunken-temple;d8921,0.02,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,62
 11976		d6519,0.1,;d5280,0.09,sunken-temple;d6199,0.09,;d8892,0.07,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 11977		d9678,7.69,blackrock-depths;d1831,1.33,;d1796,0.62,;d8538,0.4,;d1802,0.19,;d8908,0.1,blackrock-depths;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
-11978		d1808,1.32,;d9264,1.23,blackrock-spire;d1795,0.75,;d9197,0.12,blackrock-spire;d10499,0.05,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.3;o153462,0.04;o153453,;o153454,;o181798,;w40,63
-11979		d10439,0.89,stratholme;d10366,0.18,blackrock-spire;d7432,0.16,;d10318,0.1,blackrock-spire;d11032,0.1,stratholme;d13996,0.09,blackwing-lair;d10499,,scholomance;d10503,,scholomance;d12460,,blackwing-lair;w40,63
-11980		d10371,0.14,blackrock-spire;d12460,0.11,blackwing-lair;d10318,0.07,blackrock-spire;d10366,0.04,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
+11978		d1808,1.32,;d9264,1.23,blackrock-spire;d1795,0.75,;d9197,0.12,blackrock-spire;d10499,0.05,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.3;o153462,0.04;o153453,;o153454,;o181798,;w40,63
+11979		d10439,0.89,stratholme;d10366,0.18,blackrock-spire;d7432,0.16,;d10318,0.1,blackrock-spire;d11032,0.1,stratholme;d10499,,scholomance;d10503,,scholomance;w40,63
+11980		d10371,0.14,blackrock-spire;d10318,0.07,blackrock-spire;d10366,0.04,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
 11981		d5775,0.32,wailing-caverns;d3865,0.19,shadowfang-keep;d391,0.14,;d4788,0.13,;d3653,0.12,wailing-caverns;d3864,0.1,shadowfang-keep;d4789,0.08,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.2;o152608,0.2;o152618,0.2;o2847,;o2849,;o2850,;w14,60
-11982		d645,5.02,deadmines;d2403,3.45,;d6213,3.13,;d4789,0.14,;d436,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+11982		d645,5.02,deadmines;d2403,3.45,;d6213,3.13,;d4789,0.14,;d436,0.07,;d3864,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.07;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 11983		d436,0.6,;d3833,0.17,;d6208,0.08,;d6213,0.05,;d6231,0.05,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 11984		d1053,0.1,;d4281,0.1,;d2345,0.09,;d4273,0.08,;d4280,0.07,;d2346,0.05,;d1716,0.04,stormwind-stockade;d4438,0.04,razorfen-kraul;d533,0.02,;d4832,0.01,blackfathom-deeps;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 11985		d2243,0.34,;d2590,0.1,;d877,0.09,;d4844,0.08,;d4846,0.06,;d879,0.05,;d4845,0.05,;d2588,0.04,;o153462,0.18;o2714,;o2852,;o2855,;o2857,;o4095,;w28,60
@@ -4079,32 +4079,32 @@ ns.DATA.sources = {
 11988		d1907,0.04,;d7604,0.02,zulfarrak;d1490,0.01,;d1491,0.01,;d1653,0.01,;d2656,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
 11989		d5485,0.24,;d5280,0.2,sunken-temple;d8892,0.08,blackrock-depths;d8912,0.05,blackrock-depths;d5271,0.04,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153451,;o153453,;o153454,;o153463,;o153464,;o153468,;w8,63
 11990		d1831,1.64,;d1826,0.59,;d6519,0.2,;d1802,0.19,;d9045,0.12,blackrock-spire;d9198,0.11,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
-11991		d10258,5,blackrock-spire;d1804,2.56,;d10683,0.39,blackrock-spire;d11032,0.16,stratholme;d9817,0.14,blackrock-spire;d13996,0.12,blackwing-lair;d10318,0.04,blackrock-spire;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o160845,1.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
-11992		d12460,0.24,blackwing-lair;d10371,0.14,blackrock-spire;d10366,0.09,blackrock-spire;d10372,0.06,blackrock-spire;d13996,0.05,blackwing-lair;d10319,0.04,blackrock-spire;d10317,0.03,blackrock-spire;d10318,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+11991		d10258,5,blackrock-spire;d1804,2.56,;d10683,0.39,blackrock-spire;d11032,0.16,stratholme;d9817,0.14,blackrock-spire;d10318,0.04,blackrock-spire;d10499,0.03,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,1.2;o153462,0.05;o153453,;o153454,;o153463,;o153464,;w40,63
+11992		d10371,0.14,blackrock-spire;d10366,0.09,blackrock-spire;d10372,0.06,blackrock-spire;d10319,0.04,blackrock-spire;d10317,0.03,blackrock-spire;d10318,0.03,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 11993		d3434,0.1,;d436,0.09,;d3864,0.07,shadowfang-keep;d4789,0.07,;d3375,0.05,;d3374,0.04,;d4802,0.04,;d642,0.02,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
-11994		d3375,1.67,;d6231,0.14,;d12902,0.13,blackfathom-deeps;d6208,0.12,;d436,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+11994		d3375,1.67,;d6231,0.14,;d12902,0.13,blackfathom-deeps;d6208,0.12,;d436,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 11995		d2346,2.41,;d4281,1.85,;d429,0.19,;d3833,0.17,;d1717,0.16,stormwind-stockade;d12902,0.13,blackfathom-deeps;d533,0.1,;d1036,0.08,;d1716,0.04,stormwind-stockade;d4438,0.04,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.03;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 11996		d4284,2.22,;d937,0.27,;d1097,0.08,;d740,0.04,;d938,0.04,;d2556,0.04,;o153462,0.16;o2714,;o2852,;o2855,;o2857,;o4095,;w28,60
 11997		d2571,4.55,;d2255,0.6,;d2256,0.12,;d979,0.11,;d2569,0.09,;d2417,0.08,;d2570,0.07,;d2287,0.05,;d4398,0.04,;d2254,0.03,;o153462,0.13;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 11998		d2320,0.46,;d7023,0.23,uldaman;d1062,0.18,;d1562,0.09,;d2783,0.05,;d742,0.04,;d2287,0.04,;d2657,0.03,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;o142184,1.7;o141979,0.5;o2855,;o2857,;o4149,;o105570,;w36,59
 11999		d7604,0.02,zulfarrak;d7795,0.02,zulfarrak;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
-12000		q4126,1;q4134,1;o179703,100
-12001		d2521,0.38,;d5280,0.17,sunken-temple;d8912,0.07,blackrock-depths;d5271,0.06,sunken-temple;d5259,0.05,sunken-temple;d5708,0.02,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179703,100;o153462,0.03;o4149,;o153451,;o153453,;w8,63
-12002		d9476,100,blackrock-depths;d9198,0.43,blackrock-spire;d9045,0.08,blackrock-spire;d8905,0.07,blackrock-depths;d8911,0.04,blackrock-depths;d1793,0.03,;d8892,0.02,blackrock-depths;d8897,0.02,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o181366,100;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
-12004		d9264,1.04,blackrock-spire;d10258,0.32,blackrock-spire;d10683,0.16,blackrock-spire;d9198,0.15,blackrock-spire;d1789,0.11,;d8908,0.07,blackrock-depths;d9817,0.07,blackrock-spire;d9266,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w40,63
-12005		d10366,0.16,blackrock-spire;d10371,0.16,blackrock-spire;d12460,0.12,blackwing-lair;d11032,0.07,stratholme;d13996,0.07,blackwing-lair;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-12006		d2332,4.76,;d4788,0.13,;d4789,0.12,;d4803,0.11,;d3865,0.07,shadowfang-keep;d436,0.07,;d434,0.06,;d3375,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o179501,100;o153462,0.05;o2847,;o2849,;o2850,;o2852,;w16,34
-12007		d6208,0.12,;d4073,0.1,;d48,0.09,;d335,0.09,;d436,0.05,;d3987,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.08;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+12000		q4126,1;q4134,1
+12001		d2521,0.38,;d5280,0.17,sunken-temple;d8912,0.07,blackrock-depths;d5271,0.06,sunken-temple;d5259,0.05,sunken-temple;d5708,0.02,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.03;o4149,;o153451,;o153453,;w8,63
+12002		d9476,100,blackrock-depths;d9198,0.43,blackrock-spire;d9045,0.08,blackrock-spire;d8905,0.07,blackrock-depths;d8911,0.04,blackrock-depths;d1793,0.03,;d8892,0.02,blackrock-depths;d8897,0.02,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153451,;o153453,;o153454,;o181798,;w47,61
+12004		d9264,1.04,blackrock-spire;d10258,0.32,blackrock-spire;d10683,0.16,blackrock-spire;d9198,0.15,blackrock-spire;d1789,0.11,;d8908,0.07,blackrock-depths;d9817,0.07,blackrock-spire;d9266,0.06,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,0.2;o153462,0.05;o153453,;o153454,;o181798,;w40,63
+12005		d10366,0.16,blackrock-spire;d10371,0.16,blackrock-spire;d11032,0.07,stratholme;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+12006		d2332,4.76,;d4788,0.13,;d4789,0.12,;d4803,0.11,;d3865,0.07,shadowfang-keep;d436,0.07,;d434,0.06,;d3375,0.05,;d3864,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o179501,100;o153462,0.05;o2847,;o2849,;o2850,;o2852,;w16,34
+12007		d6208,0.12,;d4073,0.1,;d48,0.09,;d335,0.09,;d436,0.05,;d3987,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.08;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 12008		d4280,2.78,;d2346,0.77,;d1036,0.31,;d2345,0.12,;d787,0.1,;d1717,0.09,stormwind-stockade;d12876,0.07,blackfathom-deeps;d4281,0.07,;d1038,0.06,;d1716,0.05,stormwind-stockade;d4438,0.04,razorfen-kraul;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;o179564,100;o300400,100;o300401,100;o300402,100;o300403,100;o153462,0.02;w23,61
-12009		d1054,1,;d4284,0.06,;d4285,0.04,;d937,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o142140,100;o180165,100;o153462,0.23;o75299,;o2852,;o2855,;w27,60
-12010		d2256,0.8,;d741,0.37,;d2595,0.14,;d2569,0.11,;d2588,0.09,;d4856,0.09,;d5622,0.07,;d4845,0.06,;d877,0.05,;d2255,0.04,;o142142,100;o176636,100;o180164,100;o153462,0.09;o2855,;o2857,;w30,60
+12009		d1054,1,;d4284,0.06,;d4285,0.04,;d937,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o142140,100;o153462,0.23;o75299,;o2852,;o2855,;w27,60
+12010		d2256,0.8,;d741,0.37,;d2595,0.14,;d2569,0.11,;d2588,0.09,;d4856,0.09,;d5622,0.07,;d4845,0.06,;d877,0.05,;d2255,0.04,;o142142,100;o176636,100;o153462,0.09;o2855,;o2857,;w30,60
 12011		d2657,2.27,;d2247,0.81,;d2585,0.75,;d769,0.21,;d742,0.12,;d2571,0.1,;d766,0.06,;d2256,0.06,;d2255,0.05,;d7023,,uldaman;d7274,,zulfarrak;o142143,100;o142184,0.8;o141979,0.7;o2855,;o2857,;o4149,;w34,60
-12012		d1551,0.83,;d1489,0.07,;d7604,0.06,zulfarrak;d672,0.04,;d751,0.02,;d2691,0.02,;d1490,0.01,;d1564,0.01,;d1653,0.01,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o176583,100;o176638,100;o180167,100;o141979,1.9;o142184,0.4;o2855,;w38,55
-12013		d7796,0.32,zulfarrak;d5708,0.21,sunken-temple;d5259,0.07,sunken-temple;d5485,0.06,;d6190,0.04,;d5280,0.03,sunken-temple;d8912,0.02,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o176584,100;o176639,100;o180168,100;o153462,0.02;o4149,;o153451,;w8,62
-12014		d6519,0.51,;d9045,0.08,blackrock-spire;d5280,0.06,sunken-temple;d8905,0.04,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o176586,100;o176640,100;o180166,100;o153462,0.02;o153451,;o153453,;w46,62
-12015		d1806,0.79,;d1808,0.21,;d6519,0.2,;d9197,0.15,blackrock-spire;d9266,0.06,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o179564,100;o300400,100;o300401,100;o160845,0.3;o153462,0.03;o153453,;w50,62
-12016		d10439,0.91,stratholme;d10366,0.17,blackrock-spire;d10503,0.15,scholomance;d10318,0.1,blackrock-spire;d11032,0.07,stratholme;d13996,0.07,blackwing-lair;d10499,0.04,scholomance;d12460,,blackwing-lair;o179564,100;o300400,100;w40,63
-12017		d6109,7.4,;d14890,4.27,;d11583,4.24,blackwing-lair;d10184,3.88,onyxias-lair;d15114,3.78,zulfarrak;d10371,1.28,blackrock-spire;d12460,0.07,blackwing-lair;d10318,,blackrock-spire;o179564,100;w58,63
+12012		d1551,0.83,;d1489,0.07,;d7604,0.06,zulfarrak;d672,0.04,;d751,0.02,;d2691,0.02,;d1490,0.01,;d1564,0.01,;d1653,0.01,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o176583,100;o176638,100;o141979,1.9;o142184,0.4;o2855,;w38,55
+12013		d7796,0.32,zulfarrak;d5708,0.21,sunken-temple;d5259,0.07,sunken-temple;d5485,0.06,;d6190,0.04,;d5280,0.03,sunken-temple;d8912,0.02,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o176584,100;o176639,100;o153462,0.02;o4149,;o153451,;w8,62
+12014		d6519,0.51,;d9045,0.08,blackrock-spire;d5280,0.06,sunken-temple;d8905,0.04,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o176586,100;o176640,100;o153462,0.02;o153451,;o153453,;w46,62
+12015		d1806,0.79,;d1808,0.21,;d6519,0.2,;d9197,0.15,blackrock-spire;d9266,0.06,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o179564,100;o300400,100;o300401,100;o160845,0.3;o153462,0.03;o153453,;w50,62
+12016		d10439,0.91,stratholme;d10366,0.17,blackrock-spire;d10503,0.15,scholomance;d10318,0.1,blackrock-spire;d11032,0.07,stratholme;d10499,0.04,scholomance;o179564,100;o300400,100;w40,63
+12017		d6109,7.4,;d14890,4.27,;d10184,3.88,onyxias-lair;d15114,3.78,zulfarrak;d10371,1.28,blackrock-spire;d10318,,blackrock-spire;o179564,100;w58,63
 12018		q4242,1
 12019		d1754,0.11,;d1053,0.04,;d4285,0.04,;d937,0.03,;d940,0.03,;d2345,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.19;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 12020		d2415,0.91,;d2569,0.42,;d702,0.39,;d877,0.31,;d879,0.29,;d660,0.23,;d4856,0.1,;d2588,0.09,;d4845,0.08,;d2254,0.07,;o153462,0.11;o2855,;o2857,;o4149,;o105570,;o105578,;w30,60
@@ -4113,16 +4113,16 @@ ns.DATA.sources = {
 12023		d7604,0.11,zulfarrak;d2692,0.08,;d7272,0.06,zulfarrak;d7796,0.06,zulfarrak;d2929,0.06,;d1653,0.02,;d2691,0.02,;d751,0.01,;d7023,,uldaman;d7274,,zulfarrak;d7795,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o141979,0.8;o142184,0.8;o2855,;o2857,;o4149,;o105570,;w38,55
 12024		d5708,5.56,sunken-temple;d5280,0.16,sunken-temple;d1784,0.16,;d2656,0.14,;d8912,0.08,blackrock-depths;d5259,0.06,sunken-temple;d5271,0.06,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
 12025		d1793,0.45,;d1817,0.27,;d9239,0.22,blackrock-spire;d11355,0.1,;d9045,0.08,blackrock-spire;d9198,0.03,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
-12026		d10683,6.67,blackrock-spire;d9264,1.04,blackrock-spire;d1796,1.01,;d11032,0.16,stratholme;d13996,0.13,blackwing-lair;d10318,0.06,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w40,63
-12027		d10371,0.23,blackrock-spire;d12460,0.23,blackwing-lair;d10317,0.06,blackrock-spire;d10318,0.05,blackrock-spire;d13996,0.04,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+12026		d10683,6.67,blackrock-spire;d9264,1.04,blackrock-spire;d1796,1.01,;d11032,0.16,stratholme;d10318,0.06,blackrock-spire;d10499,0.05,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o153462,0.04;o153453,;o153454,;o153463,;o153464,;w40,63
+12027		d10371,0.23,blackrock-spire;d10317,0.06,blackrock-spire;d10318,0.05,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 12028		d1053,0.06,;d736,0.03,;d937,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.17;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 12029		d7074,0.74,;d2590,0.09,;d4846,0.07,;d4644,0.06,;d877,0.05,;d2588,0.04,;o153462,0.18;o75299,;o2714,;o2852,;o2855,;o2857,;w28,60
 12030		d7228,2.15,uldaman;d4398,0.77,;d2571,0.19,;d660,0.14,;d2570,0.08,;d2256,0.06,;d2287,0.06,;o153462,0.13;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 12031		d7604,0.58,zulfarrak;d1564,0.05,;d751,0.04,;d2691,0.03,;d2692,0.03,;d2717,0.03,;d1489,0.02,;d1907,0.02,;d4506,0.02,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o141979,0.9;o142184,0.4;o2855,;o2857,;o4149,;o105570,;w38,55
 12032		d7274,0.16,zulfarrak;d5259,0.03,sunken-temple;d5485,0.03,;d2656,0.01,;d2929,0.01,;d5461,0.01,;d5855,0.01,;d6509,0.01,;d8921,0,blackrock-depths;d2505,0,;d5708,,sunken-temple;d7272,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,62
 12034		d11355,1.19,;d1821,0.11,;d8921,0.04,blackrock-depths;d8892,0.03,blackrock-depths;d8897,0.03,blackrock-depths;d8905,0.03,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o179697,;o181798,;w46,62
-12035		d1796,0.67,;d1816,0.28,;d11355,0.15,;d9266,0.08,blackrock-spire;d9197,0.06,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
-12036		d10371,0.28,blackrock-spire;d12460,0.12,blackwing-lair;d13996,0.07,blackwing-lair;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+12035		d1796,0.67,;d1816,0.28,;d11355,0.15,;d9266,0.08,blackrock-spire;d9197,0.06,blackrock-spire;d9198,0.04,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
+12036		d10371,0.28,blackrock-spire;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
 12038		q7201,
 12039		d7361,1.03,gnomeregan;d2345,0.68,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.17;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 12040		d2414,6.25,;d2793,2.13,;d4856,1.79,;d879,0.54,;d4845,0.18,;d2558,0.16,;d2256,0.14,;d2570,0.11,;d2585,0.08,;o153462,0.1;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
@@ -4130,20 +4130,20 @@ ns.DATA.sources = {
 12042		d742,4.17,;d676,1.28,;d2717,0.27,;d2763,0.22,;d2571,0.06,;d2691,0.03,;d765,0.02,;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;o141979,1.4;o2855,;o2857,;o4149,;o105570,;o105578,;w36,59
 12043		d7796,2.38,zulfarrak;d10081,1.41,zulfarrak;d1489,0.21,;d5461,0.08,;d2692,0.03,;d2656,0.02,;d1491,0.01,;d2929,0.01,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
 12044		d5280,0.25,sunken-temple;d5708,0.21,sunken-temple;d5485,0.17,;d8892,0.08,blackrock-depths;d8912,0.08,blackrock-depths;d5271,0.05,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153451,;o153453,;o153454,;o179697,;o181798,;w8,63
-12045		d8538,1.23,;d7025,1.1,;d1813,1.05,;d1821,0.57,;d1884,0.41,;d9045,0.38,blackrock-spire;d9678,0.22,blackrock-depths;d9239,0.08,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w50,62
-12046		d10439,0.43,stratholme;d10366,0.26,blackrock-spire;d13996,0.23,blackwing-lair;d10372,0.22,blackrock-spire;d11032,0.16,stratholme;d10318,0.11,blackrock-spire;d10499,0.02,scholomance;d10503,,scholomance;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
+12045		d8538,1.23,;d7025,1.1,;d1813,1.05,;d1821,0.57,;d1884,0.41,;d9045,0.38,blackrock-spire;d9678,0.22,blackrock-depths;d9239,0.08,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.06;o153453,;o153454,;o153463,;o153464,;w50,62
+12046		d10439,0.43,stratholme;d10366,0.26,blackrock-spire;d10372,0.22,blackrock-spire;d11032,0.16,stratholme;d10318,0.11,blackrock-spire;d10499,0.02,scholomance;d10503,,scholomance;d11120,,stratholme;o160845,0.3;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
 12047		d1054,0.17,;d2346,0.17,;d1053,0.13,;d4284,0.13,;d2345,0.07,;d4280,0.07,;d1717,0.06,stormwind-stockade;d1716,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.04;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
-12048		d6109,5.7,;d11583,4.49,blackwing-lair;d10184,4.3,onyxias-lair;d15114,3.86,zulfarrak;d14889,2.7,;d12460,0.1,blackwing-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;w58,63
+12048		d6109,5.7,;d10184,4.3,onyxias-lair;d15114,3.86,zulfarrak;d14889,2.7,;d10317,,blackrock-spire;d10318,,blackrock-spire;w58,63
 12049		q4136,1
 12050		q4513,1
 12051		q4513,1
-12052		d3236,1.54,;d3865,1.11,shadowfang-keep;d433,0.19,;d4802,0.12,;d4788,0.11,;d4789,0.1,;d4803,0.06,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
-12053		d3654,0.48,wailing-caverns;d3865,0.16,shadowfang-keep;d4789,0.16,;d1210,0.14,;d4788,0.12,;d4803,0.1,;d4802,0.09,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
-12054		d335,0.26,;d1696,0.06,stormwind-stockade;d6213,0.06,;d4627,0.05,shadowfang-keep;d4789,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+12052		d3236,1.54,;d3865,1.11,shadowfang-keep;d433,0.19,;d4802,0.12,;d4788,0.11,;d4789,0.1,;d4803,0.06,;d3864,0.01,shadowfang-keep;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+12053		d3654,0.48,wailing-caverns;d3865,0.16,shadowfang-keep;d4789,0.16,;d1210,0.14,;d4788,0.12,;d4803,0.1,;d4802,0.09,;d3864,0.03,shadowfang-keep;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w14,60
+12054		d335,0.26,;d1696,0.06,stormwind-stockade;d6213,0.06,;d4627,0.05,shadowfang-keep;d4789,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.06;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 12055		d5461,0.31,;d1815,0.1,;d7048,0.08,;d8892,0.06,blackrock-depths;d5280,0.03,sunken-temple;d5259,0.02,sunken-temple;d5271,0.02,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153451,;o153453,;o153454,;o153463,;o153464,;o153468,;w46,62
-12056		d9678,0.22,blackrock-depths;d1785,0.15,;d9266,0.13,blackrock-spire;d1883,0.12,;d9198,0.07,blackrock-spire;d9239,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.03;o153453,;o153454,;o181798,;w50,62
-12057		d11120,2.04,stratholme;d10439,0.73,stratholme;d13996,0.24,blackwing-lair;d11032,0.13,stratholme;d10503,0.12,scholomance;d10318,0.08,blackrock-spire;d10499,0.03,scholomance;d12460,,blackwing-lair;o160845,0.2;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
-12058		d10318,0.94,blackrock-spire;d12460,0.08,blackwing-lair;d10319,0.03,blackrock-spire;d10317,0.01,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
+12056		d9678,0.22,blackrock-depths;d1785,0.15,;d9266,0.13,blackrock-spire;d1883,0.12,;d9198,0.07,blackrock-spire;d9239,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.7;o153462,0.03;o153453,;o153454,;o181798,;w50,62
+12057		d11120,2.04,stratholme;d10439,0.73,stratholme;d11032,0.13,stratholme;d10503,0.12,scholomance;d10318,0.08,blackrock-spire;d10499,0.03,scholomance;o160845,0.2;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w40,63
+12058		d10318,0.94,blackrock-spire;d10319,0.03,blackrock-spire;d10317,0.01,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
 12059		q4132,
 12061		q4322,1
 12062		q4322,1
@@ -4267,6 +4267,9 @@ ns.DATA.sources = {
 12651		d9236,7.3,blackrock-spire
 12653		d9236,,blackrock-spire
 12709		d10430,,blackrock-spire
+12752		q5063,
+12756		q5067,
+12757		q5068,
 12764		c16960,164,260
 12769		c16965,164,270
 12772		c16967,164,270
@@ -4314,41 +4317,41 @@ ns.DATA.sources = {
 12968		d10430,,blackrock-spire
 12969		d10430,,blackrock-spire
 12974		d697,0.26,;d2555,0.26,;d2345,0.18,;d940,0.11,;d604,0.08,;d685,0.05,;d2346,0.05,;d1054,0.04,;d2582,0.02,;d681,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.04;o75299,0.01;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;w24,59
-12975		d391,0.03,;d4788,0.03,;d433,0.02,;d3374,0.01,;w16,26
-12976		d434,0.43,;d4788,0.01,;d4802,0.01,;w16,26
-12977		d4789,0.45,;d48,0.08,;d4788,0.05,;d391,0.03,;d3452,0.03,;w16,26
-12978		d433,0.66,;d3670,0.29,wailing-caverns;d4789,0.05,;w16,26
-12979		d4803,0.09,;d391,0.03,;d4789,0.03,;d436,0.02,;d3375,0.02,;d4802,0.02,;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,26
-12982		d3865,0.14,shadowfang-keep;d434,0.02,;d3375,0.02,;d48,0.01,;d433,0.01,;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,26
-12983		d436,0.23,;d4789,0.02,;d4803,0.02,;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,26
-12984		d3865,1.69,shadowfang-keep;d436,0.35,;d4802,0.05,;d434,0.03,;d4803,0.02,;d48,0.01,;d433,0.01,;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,26
-12985		d4802,0.2,;d4627,0.12,shadowfang-keep;d436,0.03,;d434,0.02,;d48,0.01,;d433,0.01,;d3374,0.01,;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
-12987		d433,0.02,;d3375,0.02,;d4802,0.02,;d434,0.01,;d3374,0.01,;d48,0,;d636,,deadmines;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
-12988		d15810,1.92,;d4096,0.17,;d436,0.02,;d4788,0.02,;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,28
+12975		d391,0.03,;d4788,0.03,;d433,0.02,;d3374,0.01,;d3864,,shadowfang-keep;w16,26
+12976		d434,0.43,;d4788,0.01,;d4802,0.01,;d3864,,shadowfang-keep;w16,26
+12977		d4789,0.45,;d48,0.08,;d4788,0.05,;d391,0.03,;d3452,0.03,;d3864,0.01,shadowfang-keep;w16,26
+12978		d433,0.66,;d3670,0.29,wailing-caverns;d4789,0.05,;d3864,,shadowfang-keep;w16,26
+12979		d4803,0.09,;d391,0.03,;d4789,0.03,;d436,0.02,;d3375,0.02,;d4802,0.02,;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,26
+12982		d3865,0.14,shadowfang-keep;d434,0.02,;d3375,0.02,;d48,0.01,;d433,0.01,;d3864,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,26
+12983		d436,0.23,;d4789,0.02,;d4803,0.02,;d3864,,shadowfang-keep;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,26
+12984		d3865,1.69,shadowfang-keep;d436,0.35,;d4802,0.05,;d434,0.03,;d4803,0.02,;d48,0.01,;d433,0.01,;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,26
+12985		d4802,0.2,;d4627,0.12,shadowfang-keep;d436,0.03,;d434,0.02,;d48,0.01,;d433,0.01,;d3374,0.01,;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
+12987		d433,0.02,;d3375,0.02,;d4802,0.02,;d434,0.01,;d3374,0.01,;d48,0,;d636,,deadmines;d3864,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
+12988		d15810,1.92,;d4096,0.17,;d436,0.02,;d4788,0.02,;d3864,,shadowfang-keep;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,28
 12989		d636,,deadmines;d657,,deadmines;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1732,,deadmines;d3853,,shadowfang-keep;d3854,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w18,28
-12990		d15810,1.92,;d3374,0.79,;d48,0.01,;d433,0.01,;d436,0.01,;d4096,0.01,;d531,0,;d636,,deadmines;d639,,deadmines;d645,,deadmines;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,28
-12992		d4788,0.56,;d4802,0.46,;d3671,0.42,wailing-caverns;d531,0.06,;d433,0.02,;d3375,0.02,;d568,0.01,;d4627,0,shadowfang-keep;d636,,deadmines;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
-12994		d4096,0.49,;d4803,0.02,;d436,0.01,;d433,0,;d4802,0,;d636,,deadmines;d657,,deadmines;d1706,,stormwind-stockade;d1707,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
-12996		d4803,0.82,;d568,0.09,;d2332,0.05,;d4788,0.02,;d433,0.01,;d436,0.01,;d3374,0.01,;d48,0,;d531,0,;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
+12990		d15810,1.92,;d3374,0.79,;d48,0.01,;d433,0.01,;d436,0.01,;d4096,0.01,;d531,0,;d636,,deadmines;d639,,deadmines;d645,,deadmines;d3864,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,28
+12992		d4788,0.56,;d4802,0.46,;d3671,0.42,wailing-caverns;d531,0.06,;d433,0.02,;d3375,0.02,;d568,0.01,;d4627,0,shadowfang-keep;d636,,deadmines;d3864,,shadowfang-keep;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w17,28
+12994		d4096,0.49,;d4803,0.02,;d436,0.01,;d433,0,;d4802,0,;d636,,deadmines;d657,,deadmines;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d3864,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
+12996		d4803,0.82,;d568,0.09,;d2332,0.05,;d4788,0.02,;d433,0.01,;d436,0.01,;d3374,0.01,;d48,0,;d531,0,;d3864,,shadowfang-keep;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w17,28
 12997		d436,0.6,;d335,0.09,;d6213,0.05,;d4096,0.03,;d3375,0.02,;d4788,0.02,;d429,0.01,;d531,0.01,;d568,0.01,;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w18,28
 12998		d15810,1.92,;d4627,0.12,shadowfang-keep;d4096,0.03,;d6231,0.03,;d703,0.02,;d210,0.01,;d429,0.01,;d6208,0.01,;d6213,0.01,;d531,0,;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w16,28
 12999		d787,0.53,;d4627,0.31,shadowfang-keep;d436,0.12,;d6213,0.04,;d2451,0.02,;d4096,0.02,;d531,0.01,;d568,0.01,;d636,,deadmines;d657,,deadmines;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w18,28
-13000		d12397,5.32,;d6109,3.62,;d11583,2.61,blackwing-lair;d11502,2.52,molten-core;d10184,2.43,onyxias-lair;d14890,1.78,;d10317,0.27,blackrock-spire;d12460,0.04,blackwing-lair;d10318,0.03,blackrock-spire;d13996,0.02,blackwing-lair;d9237,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
-13001		d12397,2.6,;d11502,1.68,molten-core;d10184,1.5,onyxias-lair;d11583,1.46,blackwing-lair;d6109,0.96,;d10366,0.18,blackrock-spire;d10318,0.03,blackrock-spire;d12460,0.02,blackwing-lair;d13996,0.01,blackwing-lair;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
-13002		d12397,2.3,;d6109,1.63,;d11583,1.44,blackwing-lair;d10184,1.38,onyxias-lair;d14889,1.35,;d10220,0.94,blackrock-spire;d10372,0.88,blackrock-spire;d11502,0.84,molten-core;d7432,0.64,;d10435,0.21,stratholme;d10506,0.21,scholomance;d13996,0.03,blackwing-lair;d10318,0.01,blackrock-spire;d11261,0.01,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10437,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,9999
-13003		d12397,4.61,;d11583,2.59,blackwing-lair;d10184,2.52,onyxias-lair;d6109,2.07,;d14889,1.89,;d11502,0.84,molten-core;d10258,0.32,blackrock-spire;d1816,0.28,;d4493,0.28,;d9266,0.02,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;o153468,0.01;w51,63
-13004		d11502,6.72,molten-core;d6109,3.92,;d12397,3.31,;d11583,2.68,blackwing-lair;d10184,2.6,onyxias-lair;d1883,0.16,;d4494,0.06,;d10258,0.05,blackrock-spire;d13996,0.01,blackwing-lair;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
+13000		d12397,5.32,;d6109,3.62,;d10184,2.43,onyxias-lair;d14890,1.78,;d10317,0.27,blackrock-spire;d10318,0.03,blackrock-spire;d9237,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
+13001		d12397,2.6,;d10184,1.5,onyxias-lair;d6109,0.96,;d10366,0.18,blackrock-spire;d10318,0.03,blackrock-spire;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
+13002		d12397,2.3,;d6109,1.63,;d10184,1.38,onyxias-lair;d14889,1.35,;d10220,0.94,blackrock-spire;d10372,0.88,blackrock-spire;d7432,0.64,;d10435,0.21,stratholme;d10506,0.21,scholomance;d10318,0.01,blackrock-spire;d11261,0.01,scholomance;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10437,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,9999
+13003		d12397,4.61,;d10184,2.52,onyxias-lair;d6109,2.07,;d14889,1.89,;d10258,0.32,blackrock-spire;d1816,0.28,;d4493,0.28,;d9266,0.02,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;o153468,0.01;w51,63
+13004		d6109,3.92,;d12397,3.31,;d10184,2.6,onyxias-lair;d1883,0.16,;d4494,0.06,;d10258,0.05,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
 13005		d6213,0.3,;d2346,0.03,;d533,0.02,;d429,0.01,;d1053,0.01,;d2345,0.01,;d531,0,;d604,0,;d2582,0,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
-13006		d12397,4.43,;d6109,3.03,;d14890,2.67,;d11583,2.6,blackwing-lair;d10184,2.57,onyxias-lair;d11502,1.68,molten-core;d10499,0.64,scholomance;d10319,0.32,blackrock-spire;d10371,0.19,blackrock-spire;d10429,0.07,blackrock-spire;d12460,0.07,blackwing-lair;d13996,0.01,blackwing-lair;d10318,,blackrock-spire;d11032,,stratholme;w57,63
-13007		d12397,10.99,;d6109,8.43,;d11502,8.4,molten-core;d14890,8.19,;d10184,7.51,onyxias-lair;d11583,7.49,blackwing-lair;d14889,5.41,;d10499,0.6,scholomance;d7026,0.38,;d9197,0.36,blackrock-spire;d9237,0.15,blackrock-spire;d13996,0.01,blackwing-lair;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d11032,,stratholme;o153453,0.01;o153454,0.01;o181798,;w52,63
-13008		d12397,11.05,;d14890,8.9,;d6109,8.88,;d11502,7.56,molten-core;d11583,7.48,blackwing-lair;d10184,6.84,onyxias-lair;d8912,0.74,blackrock-depths;d4474,0.07,;d8897,0.01,blackrock-depths;d1785,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-13009		d12397,6.44,;d6109,5.55,;d14890,4.8,;d11583,4.49,blackwing-lair;d10184,3.93,onyxias-lair;d11502,2.52,molten-core;d8912,0.01,blackrock-depths;d1784,0.01,;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13006		d12397,4.43,;d6109,3.03,;d14890,2.67,;d10184,2.57,onyxias-lair;d10499,0.64,scholomance;d10319,0.32,blackrock-spire;d10371,0.19,blackrock-spire;d10429,0.07,blackrock-spire;d10318,,blackrock-spire;d11032,,stratholme;w57,63
+13007		d12397,10.99,;d6109,8.43,;d14890,8.19,;d10184,7.51,onyxias-lair;d14889,5.41,;d10499,0.6,scholomance;d7026,0.38,;d9197,0.36,blackrock-spire;d9237,0.15,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d11032,,stratholme;o153453,0.01;o153454,0.01;o181798,;w52,63
+13008		d12397,11.05,;d14890,8.9,;d6109,8.88,;d10184,6.84,onyxias-lair;d8912,0.74,blackrock-depths;d4474,0.07,;d8897,0.01,blackrock-depths;d1785,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+13009		d12397,6.44,;d6109,5.55,;d14890,4.8,;d10184,3.93,onyxias-lair;d8912,0.01,blackrock-depths;d1784,0.01,;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 13010		d533,0.04,;d531,0.03,;d703,0.02,;d3434,0.02,;d6208,0.02,;d4627,0.01,shadowfang-keep;d429,0.01,;d6213,0.01,;d604,0,;d1706,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13011		d533,0.45,;d6213,0.3,;d787,0.26,;d210,0.01,;d531,0,;d604,0,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13012		d1716,0.74,stormwind-stockade;d4627,0.31,shadowfang-keep;d531,0.21,;d1038,0.03,;d429,0.01,;d568,0.01,;d604,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
-13013		d14889,11.35,;d12397,11.34,;d6109,9.02,;d11583,7.9,blackwing-lair;d11502,7.56,molten-core;d10184,7.14,onyxias-lair;d14890,6.58,;d4493,0.03,;d8897,0.01,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
+13013		d14889,11.35,;d12397,11.34,;d6109,9.02,;d10184,7.14,onyxias-lair;d14890,6.58,;d4493,0.03,;d8897,0.01,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
 13014		d4474,0.29,;d8897,0.01,blackrock-depths;d6199,0.01,;d6520,0.01,;d1787,0,;d1791,0,;d5993,0,;d6195,0,;d8319,,sunken-temple;d8889,,blackrock-depths;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-13015		d12397,5.02,;d6109,4.44,;d11583,2.6,blackwing-lair;d10184,2.49,onyxias-lair;d14890,1.96,;d10366,0.11,blackrock-spire;d11032,0.11,stratholme;d10318,0.07,blackrock-spire;d13996,0.01,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11502,,molten-core;d12460,,blackwing-lair;w47,63
+13015		d12397,5.02,;d6109,4.44,;d10184,2.49,onyxias-lair;d14890,1.96,;d10366,0.11,blackrock-spire;d11032,0.11,stratholme;d10318,0.07,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w47,63
 13016		d787,0.65,;d1717,0.11,stormwind-stockade;d6231,0.03,;d4041,0.02,;d6213,0.02,;d210,0.01,;d568,0.01,;d604,0.01,;d4096,0.01,;d531,0,;d1716,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13017		d2717,0.27,;d667,0.05,;d2657,0.03,;d92,0.01,;d769,0.01,;d1557,0.01,;d1561,0.01,;d1562,0.01,;d2287,0.01,;d674,0,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w35,47
 13018		d8912,0.4,blackrock-depths;d2505,0.01,;d2929,0.01,;d5461,0.01,;d8921,0,blackrock-depths;d1783,0,;d2656,0,;d5855,0,;d5649,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
@@ -4356,120 +4359,120 @@ ns.DATA.sources = {
 13020		d766,2.04,;d2571,0.81,;d2243,0.71,;d667,0.07,;d2585,0.05,;d696,0.01,;d2570,0.01,;d92,0,;d691,0,;d1096,0,;o153462,0.03;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 13021		d1653,3.85,;d2656,0.01,;d8921,0,blackrock-depths;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;d7268,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o4149,0.01;o153451,0.01;o153453,0.01;w8,60
 13022		d1812,1.01,;d8889,,blackrock-depths;d8890,,blackrock-depths;d8891,,blackrock-depths;d8892,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o160836,0.1;o153451,0.01;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;w48,63
-13023		d10366,1.89,blackrock-spire;d12460,0.1,blackwing-lair;d10317,0.02,blackrock-spire;d10319,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
+13023		d10366,1.89,blackrock-spire;d10317,0.02,blackrock-spire;d10319,0.01,blackrock-spire;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
 13024		d2271,0.9,;d1053,0.04,;d2346,0.03,;d1716,0.02,stormwind-stockade;d604,0,;d681,0,;d2408,0,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13025		d1144,1.41,;d2570,0.47,;d1152,0.05,;d979,0.04,;d2569,0.02,;d4644,0.02,;d597,0.01,;d660,0.01,;d741,0.01,;d772,0.01,;o153462,0.04;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
 13026		d2656,1.1,;d2929,0.71,;d1653,0.42,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,50
 13027		d6199,0.83,;d4474,0.13,;d1784,0.09,;d8897,0.02,blackrock-depths;d1785,0.01,;d6519,0.01,;d1783,0,;d1787,0,;d1791,0,;d4475,0,;d9198,,blackrock-spire;o153462,0.02;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-13028		d11032,1.25,stratholme;d10366,0.11,blackrock-spire;d10372,0.06,blackrock-spire;d10317,0.05,blackrock-spire;d10318,0.05,blackrock-spire;d10319,0.03,blackrock-spire;d9817,0.02,blackrock-spire;d13996,0.02,blackwing-lair;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d10503,,scholomance;d12460,,blackwing-lair;w47,63
+13028		d11032,1.25,stratholme;d10366,0.11,blackrock-spire;d10372,0.06,blackrock-spire;d10317,0.05,blackrock-spire;d10318,0.05,blackrock-spire;d10319,0.03,blackrock-spire;d9817,0.02,blackrock-spire;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d10503,,scholomance;w47,63
 13029		d2692,2.5,;d1490,0.29,;d1491,0.14,;d4506,0.12,;d1489,0.01,;d2691,0.01,;d1907,0,;d2725,0,;d5648,,zulfarrak;d5649,,zulfarrak;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,63
-13030		d12397,1.95,;d6109,1.26,;d11583,1.02,blackwing-lair;d10184,0.94,onyxias-lair;d1784,0.23,;d8892,0.01,blackrock-depths;d8897,0.01,blackrock-depths;d5993,0.01,;d8921,0,blackrock-depths;d1783,0,;d11502,,molten-core;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13030		d12397,1.95,;d6109,1.26,;d10184,0.94,onyxias-lair;d1784,0.23,;d8892,0.01,blackrock-depths;d8897,0.01,blackrock-depths;d5993,0.01,;d8921,0,blackrock-depths;d1783,0,;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 13031		d533,0.45,;d1717,0.27,stormwind-stockade;d2582,0.22,;d787,0.02,;d2345,0.02,;d604,0.01,;d6208,0.01,;d681,0,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1716,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13032		d2451,0.68,;d210,0.46,;d6213,0.3,;d2345,0.29,;d533,0.02,;d531,0.01,;d568,0.01,;d604,0.01,;d787,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13033		d4846,0.54,;d702,0.48,;d587,0.07,;d685,0.01,;d697,0.01,;d938,0.01,;d2359,0.01,;d2556,0.01,;d4844,0.01,;d595,0,;o153462,0.05;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
 13034		d765,1.01,;d696,0.1,;d2595,0.06,;d766,0.05,;d2569,0.02,;d2570,0.02,;d1489,0.01,;d92,0,;d674,0,;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w35,47
 13035		d5855,0.49,;d2656,0.14,;d8912,0.01,blackrock-depths;d2505,0.01,;d2929,0.01,;d8921,0,blackrock-depths;d1783,0,;d1784,0,;d5461,0,;d6509,0,;d7272,,zulfarrak;d7274,,zulfarrak;o153462,0.02;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
-13036		d12397,4.02,;d14890,3.56,;d6109,3.18,;d11583,2.74,blackwing-lair;d10184,2.52,onyxias-lair;d11502,1.68,molten-core;d9197,0.62,blackrock-spire;d1793,0.45,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
+13036		d12397,4.02,;d14890,3.56,;d6109,3.18,;d10184,2.52,onyxias-lair;d9197,0.62,blackrock-spire;d1793,0.45,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
 13037		d2271,0.39,;d688,0.29,;d2408,0.16,;d685,0.06,;d937,0.01,;d682,0,;d697,0,;d736,0,;d940,0,;d2556,0,;d1716,,stormwind-stockade;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o3703,0.01;o4095,0.01;w27,59
 13038		d2571,1.27,;d2588,0.26,;d2725,0.26,;d2254,0.21,;d1562,0.08,;d2287,0.05,;d2783,0.05,;d4685,0.03,;d674,0.01,;d2717,0.01,;o153462,0.04;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w35,47
 13039		d1653,0.83,;d2505,0.04,;d1783,0.02,;d5485,0.01,;d6509,0.01,;d8912,0,blackrock-depths;d8921,0,blackrock-depths;d5649,,zulfarrak;d5650,,zulfarrak;d7246,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
-13040		d12397,4.02,;d14890,3.56,;d11583,2.67,blackwing-lair;d11502,2.52,molten-core;d10184,2.51,onyxias-lair;d6109,2.22,;d1884,1.23,;d14889,1.08,;d1883,0.46,;d4474,0.27,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
+13040		d12397,4.02,;d14890,3.56,;d10184,2.51,onyxias-lair;d6109,2.22,;d1884,1.23,;d14889,1.08,;d1883,0.46,;d4474,0.27,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
 13041		d3375,0.24,;d436,0.11,;d604,0.04,;d429,0.02,;d6213,0.02,;d568,0.01,;d787,0.01,;d531,0,;d1706,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13042		d2287,0.53,;d1562,0.12,;d2893,0.12,;d2691,0.03,;d1557,0.01,;d92,0,;d2725,0,;d5648,,zulfarrak;d7011,,uldaman;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w35,47
 13043		d8912,0.4,blackrock-depths;d5461,0.14,;d8921,0.01,blackrock-depths;d8892,0,blackrock-depths;d1783,0,;d1791,0,;d2505,0,;d2656,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o153462,0.02;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
 13044		d1806,0.59,;d8538,0.4,;d9197,0.36,blackrock-spire;d1789,0.22,;d7432,0.16,;d11355,0.05,;d9266,0.03,blackrock-spire;d7026,0.01,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153453,0.01;o153454,0.01;o181798,;w51,63
 13045		d4644,1.11,;d2254,1.08,;d767,0.08,;d2590,0.03,;d1097,0.02,;d660,0.01,;d1096,0.01,;d2556,0.01,;d2567,0.01,;d2588,0.01,;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
-13046		d1784,0.05,;d8912,0.01,blackrock-depths;d8921,0.01,blackrock-depths;d6199,0.01,;d1783,0,;d1791,0,;d2505,0,;d5461,0,;d8095,,zulfarrak;d8318,,sunken-temple;d10184,,onyxias-lair;d11583,,blackwing-lair;o153462,0.02;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
-13047		d12397,4.13,;d6109,2.81,;d11583,2.68,blackwing-lair;d10184,2.54,onyxias-lair;d11502,2.52,molten-core;d14890,2.49,;d9197,1.61,blackrock-spire;d14889,0.54,;d10683,0.2,blackrock-spire;d10318,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w52,63
+13046		d1784,0.05,;d8912,0.01,blackrock-depths;d8921,0.01,blackrock-depths;d6199,0.01,;d1783,0,;d1791,0,;d2505,0,;d5461,0,;d8095,,zulfarrak;d8318,,sunken-temple;d10184,,onyxias-lair;o153462,0.02;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13047		d12397,4.13,;d6109,2.81,;d10184,2.54,onyxias-lair;d14890,2.49,;d9197,1.61,blackrock-spire;d14889,0.54,;d10683,0.2,blackrock-spire;d10318,0.01,blackrock-spire;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w52,63
 13048		d533,0.27,;d736,0.14,;d2346,0.05,;d681,0.01,;d2582,0.01,;d2408,0,;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4438,,razorfen-kraul;o153462,0.02;o75299,0.01;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;w24,59
 13049		d2346,1.49,;d1054,0.08,;d4280,0.07,;d1036,0.04,;d1716,0.03,stormwind-stockade;d1053,0.03,;d2345,0.03,;d604,0,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.03;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w24,59
 13051		d1489,0.07,;d2691,0.02,;d2725,0.02,;d1490,0.01,;d1491,0.01,;d2692,0.01,;d1557,0,;d1564,0,;d1907,0,;d5648,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,50
 13052		d8892,0.02,blackrock-depths;d8897,0.01,blackrock-depths;d1784,0.01,;d1821,0.01,;d6195,0.01,;d6199,0.01,;d8921,0,blackrock-depths;d1783,0,;d1787,0,;d1791,0,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-13053		d12397,3.9,;d10184,2.68,onyxias-lair;d11583,2.67,blackwing-lair;d6109,2.29,;d11502,1.68,molten-core;d14889,1.08,;d13996,0.05,blackwing-lair;d10318,0.03,blackrock-spire;d12460,0.01,blackwing-lair;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
+13053		d12397,3.9,;d10184,2.68,onyxias-lair;d6109,2.29,;d14889,1.08,;d10318,0.03,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
 13054		d2783,1.28,;d768,0.7,;d2588,0.08,;d696,0.05,;d1550,0.02,;d667,0.01,;d674,0.01,;d766,0.01,;d1557,0.01,;d1561,0.01,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w35,47
 13055		d2656,0.01,;d2929,0.01,;d6509,0.01,;d8921,0,blackrock-depths;d2505,0,;d5461,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7246,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
 13056		d1808,0.1,;d9266,0.05,blackrock-spire;d9239,0.04,blackrock-spire;d9045,0.01,blackrock-spire;d1796,0.01,;d6199,0.01,;d1789,0,;d1804,0,;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
 13057		d1717,0.54,stormwind-stockade;d1053,0.08,;d2346,0.03,;d1716,0.02,stormwind-stockade;d533,0.02,;d604,0.01,;d2345,0.01,;d2582,0.01,;d531,0,;d1708,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13058		d751,0.01,;d1489,0.01,;d1490,0.01,;d1491,0.01,;d1653,0.01,;d1907,0.01,;d4506,0.01,;d2725,0,;d5648,,zulfarrak;d5649,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,50
 13059		d1822,0.1,;d6199,0.02,;d8897,0.01,blackrock-depths;d8912,0,blackrock-depths;d8921,0,blackrock-depths;d1783,0,;d1791,0,;d2505,0,;d5993,0,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
-13060		d14890,6.23,;d12397,5.32,;d6109,2.88,;d11583,2.75,blackwing-lair;d10184,2.58,onyxias-lair;d10499,1.49,scholomance;d11502,0.84,molten-core;d4472,0.16,;d10371,0.05,blackrock-spire;d13996,0.05,blackwing-lair;d10318,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;d12460,,blackwing-lair;o153462,0.02;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;o153468,0.01;w47,63
+13060		d14890,6.23,;d12397,5.32,;d6109,2.88,;d10184,2.58,onyxias-lair;d10499,1.49,scholomance;d4472,0.16,;d10371,0.05,blackrock-spire;d10318,0.01,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;o153468,0.01;w47,63
 13062		d533,0.23,;d1717,0.04,stormwind-stockade;d210,0.01,;d568,0.01,;d787,0.01,;d531,0,;d604,0,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1716,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w21,32
 13063		d4644,0.74,;d938,0.02,;d595,0.01,;d741,0.01,;d2242,0.01,;d2253,0.01,;d2555,0.01,;d587,0,;d597,0,;d686,0,;o153462,0.04;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w25,58
 13064		d1491,0.11,;d1562,0.08,;d2571,0.04,;d2691,0.02,;d2717,0.02,;d751,0.01,;d1550,0.01,;d2725,0.01,;d1557,0,;d1564,0,;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,47
-13065		d1822,0.82,;d8912,0.02,blackrock-depths;d1791,0.01,;d2505,0.01,;d8892,0,blackrock-depths;d8921,0,blackrock-depths;d1783,0,;d1784,0,;d8095,,zulfarrak;d8318,,sunken-temple;d10184,,onyxias-lair;d11583,,blackwing-lair;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
-13066		d12397,5.2,;d6109,3.99,;d11583,3.57,blackwing-lair;d10184,3.42,onyxias-lair;d14890,2.49,;d11502,1.68,molten-core;d1815,0.38,;d8897,0.36,blackrock-depths;d8912,0.09,blackrock-depths;d5485,0.01,;o153462,0.02;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
-13067		d12397,6.79,;d6109,3.99,;d11583,3.34,blackwing-lair;d10184,3.27,onyxias-lair;d14890,2.85,;d11502,0.84,molten-core;d1795,0.27,;d9045,0.05,blackrock-spire;d8897,0.01,blackrock-depths;d9198,,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153462,0.02;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
+13065		d1822,0.82,;d8912,0.02,blackrock-depths;d1791,0.01,;d2505,0.01,;d8892,0,blackrock-depths;d8921,0,blackrock-depths;d1783,0,;d1784,0,;d8095,,zulfarrak;d8318,,sunken-temple;d10184,,onyxias-lair;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13066		d12397,5.2,;d6109,3.99,;d10184,3.42,onyxias-lair;d14890,2.49,;d1815,0.38,;d8897,0.36,blackrock-depths;d8912,0.09,blackrock-depths;d5485,0.01,;o153462,0.02;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13067		d12397,6.79,;d6109,3.99,;d10184,3.27,onyxias-lair;d14890,2.85,;d1795,0.27,;d9045,0.05,blackrock-spire;d8897,0.01,blackrock-depths;d9198,,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153462,0.02;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
 13068		d2780,0.26,;d8211,0.26,;d2944,0.12,;d5402,0.12,;d2763,0.05,;d678,0.04,;d2945,0.04,;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w10,60
-13070		d12397,5.38,;d11583,3.47,blackwing-lair;d14890,3.38,;d6109,3.33,;d10184,3.23,onyxias-lair;d11502,0.84,molten-core;d10317,0.2,blackrock-spire;d4472,0.16,;d4493,0.16,;d10318,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
+13070		d12397,5.38,;d14890,3.38,;d6109,3.33,;d10184,3.23,onyxias-lair;d10317,0.2,blackrock-spire;d4472,0.16,;d4493,0.16,;d10318,0.01,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
 13071		d2692,0.2,;d1489,0.11,;d751,0.01,;d1491,0,;d1653,0,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,63
-13072		d11502,5.88,molten-core;d12397,5.08,;d6109,4.81,;d14890,3.56,;d11583,3.55,blackwing-lair;d10184,3.29,onyxias-lair;d13996,0.05,blackwing-lair;d10366,0.04,blackrock-spire;d10318,0.02,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
-13073		d12397,4.61,;d6109,3.99,;d14890,3.74,;d11583,3.69,blackwing-lair;d11502,3.36,molten-core;d10184,3.18,onyxias-lair;d1817,0.31,;d1831,0.06,;d8897,0.01,blackrock-depths;d1784,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+13072		d12397,5.08,;d6109,4.81,;d14890,3.56,;d10184,3.29,onyxias-lair;d10366,0.04,blackrock-spire;d10318,0.02,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w47,63
+13073		d12397,4.61,;d6109,3.99,;d14890,3.74,;d10184,3.18,onyxias-lair;d1817,0.31,;d1831,0.06,;d8897,0.01,blackrock-depths;d1784,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
 13074		d2929,0.01,;d1564,0,;d5855,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;d7268,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
-13075		d12397,5.73,;d11502,5.04,molten-core;d6109,4.22,;d11583,3.76,blackwing-lair;d10184,3.38,onyxias-lair;d14890,3.38,;d10318,0.48,blackrock-spire;d12460,0.05,blackwing-lair;d9817,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d10499,,scholomance;d11032,,stratholme;w57,63
+13075		d12397,5.73,;d6109,4.22,;d10184,3.38,onyxias-lair;d14890,3.38,;d10318,0.48,blackrock-spire;d9817,0.01,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
 13076		d2656,0.01,;d8921,0,blackrock-depths;d1791,0,;d2505,0,;d5461,0,;d5855,0,;d6509,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
-13077		d12397,4.9,;d6109,3.55,;d10184,3.34,onyxias-lair;d11583,3.23,blackwing-lair;d11502,1.68,molten-core;d1813,0.49,;d9817,0.27,blackrock-spire;d9266,0.03,blackrock-spire;d1812,0.03,;d7432,0.01,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
+13077		d12397,4.9,;d6109,3.55,;d10184,3.34,onyxias-lair;d1813,0.49,;d9817,0.27,blackrock-spire;d9266,0.03,blackrock-spire;d1812,0.03,;d7432,0.01,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
 13079		d1053,0.05,;d736,0.04,;d2346,0.03,;d681,0.02,;d2345,0.02,;d2408,0,;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4438,,razorfen-kraul;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o2857,0.01;w24,59
 13081		d2595,0.14,;d2556,0.02,;d660,0.01,;d741,0.01,;d772,0.01,;d2588,0.01,;d92,0,;d597,0,;d684,0,;d691,0,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 13082		d2929,0.16,;d6509,0.15,;d751,0.14,;d2692,0.01,;d5855,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o4149,0.01;o153451,0.01;o153453,0.01;w8,60
-13083		d10372,3.13,blackrock-spire;d12397,2.24,;d6109,1.04,;d11583,0.92,blackwing-lair;d10184,0.85,onyxias-lair;d14890,0.36,;d10371,0.12,blackrock-spire;d12460,0.02,blackwing-lair;d13996,0.02,blackwing-lair;d10318,0.01,blackrock-spire;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11502,,molten-core;w57,63
+13083		d10372,3.13,blackrock-spire;d12397,2.24,;d6109,1.04,;d10184,0.85,onyxias-lair;d14890,0.36,;d10371,0.12,blackrock-spire;d10318,0.01,blackrock-spire;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w57,63
 13084		d1097,0.54,;d597,0.18,;d2359,0.14,;d4844,0.1,;d2588,0.08,;d740,0.02,;d879,0.02,;d660,0.01,;d741,0.01,;o153462,0.05;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
-13085		d12397,1.95,;d6109,1.55,;d11583,1.52,blackwing-lair;d10184,1.32,onyxias-lair;d14890,1.07,;d5461,0.13,;d8897,0.01,blackrock-depths;d8912,0.01,blackrock-depths;d8892,0,blackrock-depths;d8921,0,blackrock-depths;d11502,,molten-core;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13085		d12397,1.95,;d6109,1.55,;d10184,1.32,onyxias-lair;d14890,1.07,;d5461,0.13,;d8897,0.01,blackrock-depths;d8912,0.01,blackrock-depths;d8892,0,blackrock-depths;d8921,0,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 13087		d1151,0.44,;d740,0.05,;d702,0.01,;d937,0.01,;d940,0.01,;d2556,0.01,;d2562,0.01,;d587,0,;d595,0,;d681,0,;d1716,,stormwind-stockade;o153462,0.04;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w27,59
 13088		d674,0.01,;d2569,0.01,;d2649,0.01,;d696,0,;d1557,0,;d1561,0,;d1564,0,;d2595,0,;d2725,0,;d5648,,zulfarrak;o141596,0.1;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w35,47
 13089		d8912,0.01,blackrock-depths;d8921,0.01,blackrock-depths;d5485,0.01,;d1783,0,;d1791,0,;d2505,0,;d5461,0,;d6509,0,;d5649,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
-13091		d12397,2.42,;d6109,1.92,;d11583,1.43,blackwing-lair;d10184,1.25,onyxias-lair;d14889,1.08,;d4493,1.03,;d1804,0.51,;d4472,0.14,;d9817,0.02,blackrock-spire;d7025,0.02,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11502,,molten-core;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
+13091		d12397,2.42,;d6109,1.92,;d10184,1.25,onyxias-lair;d14889,1.08,;d4493,1.03,;d1804,0.51,;d4472,0.14,;d9817,0.02,blackrock-spire;d7025,0.02,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
 13093		d2569,1.09,;d2254,0.53,;d2555,0.26,;d595,0.13,;d597,0.12,;d2556,0.02,;d671,0.01,;d767,0.01,;d684,0,;d689,0,;o153462,0.03;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
 13094		d1036,0.96,;d1716,0.2,stormwind-stockade;d2271,0.08,;d1053,0.03,;d2345,0.03,;d681,0.01,;d937,0.01,;d2408,0.01,;d604,0,;d940,0,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o2857,0.01;w24,59
 13095		d4506,0.2,;d746,0.16,;d1551,0.01,;d1653,0.01,;d674,0,;d1491,0,;d1557,0,;d1564,0,;d1907,0,;d2725,0,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,63
-13096		d12397,2.72,;d10372,1.85,blackrock-spire;d6109,1.78,;d11583,1.62,blackwing-lair;d14890,1.42,;d10184,1.33,onyxias-lair;d10258,0.11,blackrock-spire;d13996,0.05,blackwing-lair;d1853,0.03,scholomance;d10318,0.02,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11502,,molten-core;d12460,,blackwing-lair;o153453,0.01;o153454,0.01;o181798,;w47,63
+13096		d12397,2.72,;d10372,1.85,blackrock-spire;d6109,1.78,;d14890,1.42,;d10184,1.33,onyxias-lair;d10258,0.11,blackrock-spire;d1853,0.03,scholomance;d10318,0.02,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153453,0.01;o153454,0.01;o181798,;w47,63
 13097		d1038,0.03,;d2345,0.03,;d2346,0.03,;d1053,0.01,;d2582,0.01,;d604,0,;d681,0,;d2408,0,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13098		d10363,,blackrock-spire
 13099		d1053,0.05,;d2345,0.03,;d604,0,;d681,0,;d2408,0,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13100		d1653,0.25,;d7272,0.13,zulfarrak;d1489,0.11,;d2929,0.06,;d1491,0.02,;d672,0.01,;d751,0.01,;d1907,0.01,;d2692,0.01,;d5648,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,63
-13101		d9237,0.15,blackrock-spire;d9817,0.04,blackrock-spire;d10318,0.04,blackrock-spire;d13996,0.03,blackwing-lair;d10317,0.02,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w52,63
+13101		d9237,0.15,blackrock-spire;d9817,0.04,blackrock-spire;d10318,0.04,blackrock-spire;d10317,0.02,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;o181804,;w52,63
 13102		d1489,0.14,;d2656,0.11,;d2692,0.01,;d2929,0.01,;d5855,0.01,;d8921,0,blackrock-depths;d6509,0,;d5648,,zulfarrak;d5649,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
 13103		d2570,2.5,;d2595,0.28,;d741,0.19,;d660,0.01,;d684,0.01,;d92,0,;d597,0,;d691,0,;d767,0,;d1152,0,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 13105		d4644,0.21,;d684,0.18,;d2893,0.12,;d2558,0.11,;d2565,0.09,;d2254,0.04,;d2567,0.03,;d671,0.02,;d2243,0.01,;d2287,0.01,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
 13106		d2346,0.36,;d2555,0.16,;d682,0.05,;d1716,0.02,stormwind-stockade;d681,0.02,;d1053,0.02,;d2345,0.02,;d2271,0.01,;d2582,0.01,;d2408,0,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w24,59
-13107		d12397,12.76,;d6109,8.36,;d11583,7.16,blackwing-lair;d10184,7.02,onyxias-lair;d14890,6.23,;d11502,5.88,molten-core;d10372,0.72,blackrock-spire;d10429,0.07,blackrock-spire;d12460,0.04,blackwing-lair;d10318,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d1853,,scholomance;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w57,63
+13107		d12397,12.76,;d6109,8.36,;d10184,7.02,onyxias-lair;d14890,6.23,;d10372,0.72,blackrock-spire;d10429,0.07,blackrock-spire;d10318,0.01,blackrock-spire;d1853,,scholomance;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w57,63
 13108		d4644,0.58,;d587,0.27,;d1144,0.18,;d595,0.1,;d686,0.03,;d1096,0.03,;d740,0.02,;d1097,0.02,;d682,0.01,;d741,0.01,;o153462,0.03;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
 13109		d2505,0.05,;d8921,0.01,blackrock-depths;d5461,0.01,;d6509,0.01,;d1783,0,;d5855,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7246,,zulfarrak;d7247,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,54
 13110		d686,0.05,;d879,0.05,;d2569,0.03,;d1151,0.02,;d660,0.01,;d740,0.01,;d938,0.01,;d1096,0.01,;d2254,0.01,;d2572,0.01,;o153462,0.04;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w31,60
-13111		d11502,8.4,molten-core;d12397,5.61,;d14889,4.05,;d11583,3.93,blackwing-lair;d10184,3.8,onyxias-lair;d6109,3.33,;d14890,3.02,;d1784,0.12,;d9045,0.03,blackrock-spire;d1808,0.03,;d9198,,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
+13111		d12397,5.61,;d14889,4.05,;d10184,3.8,onyxias-lair;d6109,3.33,;d14890,3.02,;d1784,0.12,;d9045,0.03,blackrock-spire;d1808,0.03,;d9198,,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
 13112		d2656,0.11,;d8912,0.01,blackrock-depths;d8921,0,blackrock-depths;d1783,0,;d5855,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7246,,zulfarrak;d7247,,zulfarrak;d7268,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
-13113		d12397,6.91,;d6109,6.14,;d11583,4.48,blackwing-lair;d14889,4.05,;d10184,3.59,onyxias-lair;d14890,3.02,;d11502,1.68,molten-core;d10366,0.96,blackrock-spire;d12460,0.07,blackwing-lair;d10371,0.05,blackrock-spire;d10318,0.01,blackrock-spire;d13996,0,blackwing-lair;d10499,,scholomance;d11032,,stratholme;w57,63
+13113		d12397,6.91,;d6109,6.14,;d14889,4.05,;d10184,3.59,onyxias-lair;d14890,3.02,;d10366,0.96,blackrock-spire;d10371,0.05,blackrock-spire;d10318,0.01,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,63
 13114		d1036,3.7,;d533,0.09,;d940,0.06,;d2345,0.03,;d1053,0.01,;d2408,0.01,;d4041,0.01,;d604,0,;d681,0,;d2582,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o2857,0.01;w24,59
 13115		d751,0.21,;d1489,0.01,;d1491,0.01,;d2929,0.01,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w8,63
-13116		d12397,5.97,;d14890,5.16,;d6109,4.88,;d11583,4.35,blackwing-lair;d10184,3.85,onyxias-lair;d11502,1.68,molten-core;d10366,0.16,blackrock-spire;d10683,0.08,blackrock-spire;d12460,0.05,blackwing-lair;d10318,0.04,blackrock-spire;d10503,0.04,scholomance;d13996,0.02,blackwing-lair;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
+13116		d12397,5.97,;d14890,5.16,;d6109,4.88,;d10184,3.85,onyxias-lair;d10366,0.16,blackrock-spire;d10683,0.08,blackrock-spire;d10318,0.04,blackrock-spire;d10503,0.04,scholomance;d1853,,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
 13117		d1564,0.01,;d2725,0.01,;d667,0,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,63
-13118		d14890,6.94,;d12397,6.79,;d6109,4.22,;d11583,3.91,blackwing-lair;d10184,3.78,onyxias-lair;d11502,1.68,molten-core;d9197,0.6,blackrock-spire;d1787,0.13,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
+13118		d14890,6.94,;d12397,6.79,;d6109,4.22,;d10184,3.78,onyxias-lair;d9197,0.6,blackrock-spire;d1787,0.13,;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153453,0.01;o153454,0.01;o181798,;o181804,;w51,63
 13119		d2287,1.3,;d4398,0.38,;d2570,0.28,;d2585,0.05,;d765,0.04,;d769,0.04,;d2569,0.02,;d2725,0.02,;d667,0.01,;d2242,0.01,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
-13120		d12397,7.21,;d6109,5.33,;d14889,5.14,;d11583,4.35,blackwing-lair;d10184,3.91,onyxias-lair;d14890,2.85,;d1831,2.4,;d11502,1.68,molten-core;d1793,0.94,;d6519,0.51,;d9198,0.04,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
+13120		d12397,7.21,;d6109,5.33,;d14889,5.14,;d10184,3.91,onyxias-lair;d14890,2.85,;d1831,2.4,;d1793,0.94,;d6519,0.51,;d9198,0.04,blackrock-spire;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w48,63
 13121		d2569,0.32,;d2595,0.14,;d1114,0.09,;d2571,0.07,;d1082,0.01,;d2588,0.01,;d4644,0.01,;d671,0,;d684,0,;o153462,0.02;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
 13122		d1808,0.21,;d9045,0.04,blackrock-spire;d9198,0.03,blackrock-spire;d1806,0.02,;d1789,0.01,;d1795,0.01,;d1796,0.01,;d1883,0.01,;d9264,,blackrock-spire;d9476,,blackrock-depths;o153451,0.01;o153453,0.01;o153454,0.01;o153463,0.01;o153464,0.01;o153468,0.01;w48,63
-13123		d12397,6.26,;d6109,4.88,;d11583,4.68,blackwing-lair;d14890,4.27,;d10184,4.2,onyxias-lair;d11502,2.52,molten-core;d11032,0.17,stratholme;d10371,0.14,blackrock-spire;d10683,0.12,blackrock-spire;d12460,0.02,blackwing-lair;d10318,0.01,blackrock-spire;d13996,0.01,blackwing-lair;d10429,,blackrock-spire;d10499,,scholomance;w57,63
+13123		d12397,6.26,;d6109,4.88,;d14890,4.27,;d10184,4.2,onyxias-lair;d11032,0.17,stratholme;d10371,0.14,blackrock-spire;d10683,0.12,blackrock-spire;d10318,0.01,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;w57,63
 13124		d2242,0.11,;d877,0.07,;d671,0.05,;d1097,0.02,;d740,0.01,;d938,0.01,;d1096,0.01,;d2253,0.01,;d2562,0.01,;d2566,0.01,;o153462,0.04;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
-13125		d12397,6.32,;d6109,5.62,;d11583,4.66,blackwing-lair;d10184,4.37,onyxias-lair;d11502,4.2,molten-core;d14889,4.05,;d14890,2.49,;d8912,0.01,blackrock-depths;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
-13126		d12397,7.32,;d11583,4.65,blackwing-lair;d6109,4.51,;d10184,4.38,onyxias-lair;d11502,4.2,molten-core;d1806,0.59,;d9045,0.01,blackrock-spire;d1812,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+13125		d12397,6.32,;d6109,5.62,;d10184,4.37,onyxias-lair;d14889,4.05,;d14890,2.49,;d8912,0.01,blackrock-depths;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13126		d12397,7.32,;d6109,4.51,;d10184,4.38,onyxias-lair;d1806,0.59,;d9045,0.01,blackrock-spire;d1812,0.01,;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
 13127		d2582,0.22,;d1053,0.01,;d2555,0.01,;d682,0,;d694,0,;d702,0,;d736,0,;d940,0,;d1716,,stormwind-stockade;d4283,,scarlet-monastery;o153462,0.04;o75299,0.01;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;w27,59
 13128		d5855,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7011,,uldaman;d7246,,zulfarrak;d7247,,zulfarrak;d7268,,zulfarrak;d7269,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
 13129		d2246,0.58,;d2287,0.57,;d772,0.11,;d1557,0.04,;d2254,0.02,;d597,0.01,;d768,0.01,;d769,0.01,;d1082,0.01,;d2242,0.01,;o153462,0.04;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w33,60
-13130		d12397,8.15,;d14890,5.52,;d6109,5.25,;d11502,5.04,molten-core;d11583,4.66,blackwing-lair;d10184,4.57,onyxias-lair;d1806,0.48,;d4472,0.16,;d4494,0.05,;d9239,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
+13130		d12397,8.15,;d14890,5.52,;d6109,5.25,;d10184,4.57,onyxias-lair;d1806,0.48,;d4472,0.16,;d4494,0.05,;d9239,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w51,63
 13131		d1053,0.33,;d1716,0.02,stormwind-stockade;d681,0.01,;d2582,0.01,;d604,0,;d2408,0,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.02;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;w23,58
 13132		d674,0.04,;d751,0.02,;d2691,0.01,;d4506,0.01,;d1551,0,;d1907,0,;d2725,0,;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,63
-13133		d14889,7.84,;d12397,6.91,;d14890,5.16,;d11583,4.59,blackwing-lair;d6109,4.51,;d10184,4.44,onyxias-lair;d11502,2.52,molten-core;d1853,0.53,scholomance;d12460,0.03,blackwing-lair;d10318,0.02,blackrock-spire;d13996,0.02,blackwing-lair;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
+13133		d14889,7.84,;d12397,6.91,;d14890,5.16,;d6109,4.51,;d10184,4.44,onyxias-lair;d1853,0.53,scholomance;d10318,0.02,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10429,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w47,63
 13134		d8921,0.01,blackrock-depths;d1783,0,;d1791,0,;d5461,0,;d6509,0,;d5649,,zulfarrak;d5650,,zulfarrak;d7246,,zulfarrak;d7247,,zulfarrak;d7268,,zulfarrak;d7272,,zulfarrak;d7274,,zulfarrak;o4149,0.01;o153451,0.01;o153453,0.01;w8,63
-13135		d12397,7.5,;d6109,6.73,;d11583,4.55,blackwing-lair;d10184,4.36,onyxias-lair;d11502,4.2,molten-core;d9266,0.7,blackrock-spire;d10318,0.44,blackrock-spire;d13996,0.03,blackwing-lair;d10499,0.02,scholomance;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o153453,0.01;o153454,0.01;o181798,;w52,63
+13135		d12397,7.5,;d6109,6.73,;d10184,4.36,onyxias-lair;d9266,0.7,blackrock-spire;d10318,0.44,blackrock-spire;d10499,0.02,scholomance;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o153453,0.01;o153454,0.01;o181798,;w52,63
 13136		d4803,0.34,;d436,0.12,;d3864,0.1,shadowfang-keep;d48,0.02,;d3375,0.02,;d4788,0.02,;d4802,0.02,;o2849,0.01;o2850,0.01;o2852,0.01;o2855,0.01;o3714,0.01;o3715,0.01;w16,26
 13137		d671,0.26,;d1151,0.21,;d587,0.17,;d694,0.07,;d1152,0.07,;d1097,0.02,;d685,0.01,;d697,0.01,;d740,0.01,;d940,0.01,;o153462,0.02;o2852,0.01;o2855,0.01;o2857,0.01;o4095,0.01;o4096,0.01;w28,58
 13138		d2571,4.55,;d2691,0.19,;d2287,0.02,;d751,0.01,;d1491,0.01,;d1557,0,;d1564,0,;d1907,0,;d5648,,zulfarrak;d5649,,zulfarrak;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;o105579,0.01;w37,47
-13139		d8912,0.02,blackrock-depths;d8921,0.01,blackrock-depths;d1783,0.01,;d8892,0,blackrock-depths;d1784,0,;d1791,0,;d2505,0,;d5855,0,;d6195,0,;d8095,,zulfarrak;d10184,,onyxias-lair;d11583,,blackwing-lair;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
+13139		d8912,0.02,blackrock-depths;d8921,0.01,blackrock-depths;d1783,0.01,;d8892,0,blackrock-depths;d1784,0,;d1791,0,;d2505,0,;d5855,0,;d6195,0,;d8095,,zulfarrak;d10184,,onyxias-lair;o4149,0.01;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w8,63
 13141		d10363,,blackrock-spire
 13142		d10363,22.53,blackrock-spire
 13143		d9568,2,blackrock-spire
-13144		d14889,10.81,;d12397,10.16,;d14890,7.47,;d11583,7.39,blackwing-lair;d6109,7.25,;d10184,7.22,onyxias-lair;d11502,3.36,molten-core;d4475,0.12,;d1791,0.1,;d8897,0.02,blackrock-depths;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
+13144		d14889,10.81,;d12397,10.16,;d14890,7.47,;d6109,7.25,;d10184,7.22,onyxias-lair;d4475,0.12,;d1791,0.1,;d8897,0.02,blackrock-depths;d9198,,blackrock-spire;o153451,0.01;o153453,0.01;o153454,0.01;o181798,;w46,63
 13145		d2649,0.34,;d1564,0.18,;d674,0.04,;d765,0.04,;d766,0.03,;d2571,0.03,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;o153462,0.03;o2855,0.01;o2857,0.01;o4149,0.01;o105570,0.01;o105578,0.01;w8,50
-13146		d12397,5.02,;d11583,2.68,blackwing-lair;d10184,2.67,onyxias-lair;d6109,2.59,;d1816,0.19,;d10258,0.11,blackrock-spire;d9266,0.04,blackrock-spire;d10317,0.03,blackrock-spire;d13996,0.01,blackwing-lair;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11502,,molten-core;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
+13146		d12397,5.02,;d10184,2.67,onyxias-lair;d6109,2.59,;d1816,0.19,;d10258,0.11,blackrock-spire;d9266,0.04,blackrock-spire;d10317,0.03,blackrock-spire;d9198,,blackrock-spire;d9237,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;o153462,0.02;o153453,0.01;o153454,0.01;o181798,;w52,63
 13161		d9568,,blackrock-spire
 13162		d9568,,blackrock-spire
 13163		d9568,,blackrock-spire
@@ -4657,7 +4660,7 @@ ns.DATA.sources = {
 14022		q5342,
 14023		q5344,
 14024		d10506,,scholomance
-14025		d3634,0.27,;d11519,0.26,ragefire-chasm;d11517,0.22,ragefire-chasm;d3655,0.16,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
+14025		d3634,0.27,;d11519,0.26,ragefire-chasm;d11517,0.22,ragefire-chasm;d3655,0.16,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 14042		c18408,197,215
 14043		c18412,197,225
 14044		c18418,197,230
@@ -4671,7 +4674,7 @@ ns.DATA.sources = {
 14093		d3105,1.09,;d2968,1,;d6789,0.59,;d3108,0.52,;d1993,0.36,;d3141,0.36,;d2166,0.35,;d3226,0.35,;d2973,0.34,;d3068,0.34,;w7,17
 14094		d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;d36,,;o2039,0.02;w5,44
 14095		d5785,1.48,;d276194,1.41,;d6909,0.96,;d13157,0.58,;d6789,0.47,;d3228,0.44,;d2973,0.34,;d3203,0.34,;d3227,0.33,;d1993,0.32,;o2039,0.26;w7,17
-14096		d11517,0.32,ragefire-chasm;d11519,0.18,ragefire-chasm;d3634,0.15,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
+14096		d11517,0.32,ragefire-chasm;d11519,0.18,ragefire-chasm;d3634,0.15,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 14097		d3051,0.07,;d3634,0.06,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.06;w7,60
 14098		d6128,0.76,;d2973,0.68,;d3228,0.66,;d5785,0.58,;d1993,0.54,;d2070,0.47,;d2166,0.42,;d6789,0.36,;d3110,0.35,;w7,17
 14099		d13157,1.02,;d15811,0.74,;d1993,0.36,;d3226,0.35,;d6909,0.32,;d2001,0.31,;d7319,0.29,;d2967,0.26,;d3108,0.26,;o2039,0.14;w7,17
@@ -4683,30 +4686,30 @@ ns.DATA.sources = {
 14106		c18451,197,260
 14107		c18419,197,230
 14108		c18437,197,240
-14109		d5865,5.26,;d3634,0.17,;d11517,0.11,ragefire-chasm;d11518,0.08,ragefire-chasm;d11519,0.07,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
+14109		d5865,5.26,;d3634,0.17,;d11517,0.11,ragefire-chasm;d11518,0.08,ragefire-chasm;d11519,0.07,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 14110		d12320,2.76,;d3243,0.71,;d6494,0.45,;d5823,0.44,;d11320,0.4,ragefire-chasm;d11321,0.39,ragefire-chasm;d13157,0.28,;d11323,0.27,ragefire-chasm;d11324,0.27,ragefire-chasm;o2039,0.06;w8,17
 14111		c18442,197,245
 14112		c18453,197,265
 14113		d11517,0.45,ragefire-chasm;d11519,0.3,ragefire-chasm;d3634,0.2,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.06;w7,60
-14114		d11517,0.45,ragefire-chasm;d11519,0.32,ragefire-chasm;d3634,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
+14114		d11517,0.45,ragefire-chasm;d11519,0.32,ragefire-chasm;d3634,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 14115		d12321,1.72,;d2174,0.93,;d15811,0.74,;d3241,0.61,;d3231,0.6,;d3056,0.49,;d5837,0.48,;d11320,0.41,ragefire-chasm;d11321,0.41,ragefire-chasm;d2191,0.38,;w9,17
 14116		d12319,1.3,;d12321,1.14,;d11321,0.47,ragefire-chasm;d11320,0.42,ragefire-chasm;d11319,0.3,ragefire-chasm;d2322,0.29,;d11323,0.28,ragefire-chasm;d3384,0.28,;o2039,0.06;w9,17
-14117		d3535,10,;d11519,0.41,ragefire-chasm;d3634,0.33,;d11517,0.26,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14119		d11517,0.28,ragefire-chasm;d3634,0.2,;d3655,0.12,;d11519,0.09,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14120		d3295,0.97,;d4802,0.17,;d4788,0.15,;d3452,0.1,;d4789,0.06,;d4803,0.05,;d3715,0.03,;d3634,0.02,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14121		d3634,1.92,;d3295,0.64,;d3674,0.32,wailing-caverns;d4788,0.17,;d3653,0.11,wailing-caverns;d4802,0.11,;d4789,0.08,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14122		d3295,1.61,;d3715,0.96,;d3655,0.21,;d11519,0.12,ragefire-chasm;d11517,0.06,ragefire-chasm;d3634,0.05,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-14123		d3634,0.29,;d11517,0.22,ragefire-chasm;d11519,0.19,ragefire-chasm;d3655,0.12,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14124		d3236,14.29,;d3452,1.31,;d3295,0.81,;d4788,0.39,;d4802,0.37,;d3671,0.3,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14125		d3295,0.81,;d3452,0.47,;d4788,0.3,;d4789,0.27,;d4802,0.25,;d4803,0.19,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14117		d3535,10,;d11519,0.41,ragefire-chasm;d3634,0.33,;d11517,0.26,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14119		d11517,0.28,ragefire-chasm;d3634,0.2,;d3655,0.12,;d11519,0.09,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14120		d3295,0.97,;d4802,0.17,;d4788,0.15,;d3452,0.1,;d4789,0.06,;d4803,0.05,;d3715,0.03,;d3634,0.02,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14121		d3634,1.92,;d3295,0.64,;d3674,0.32,wailing-caverns;d4788,0.17,;d3653,0.11,wailing-caverns;d4802,0.11,;d4789,0.08,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14122		d3295,1.61,;d3715,0.96,;d3655,0.21,;d11519,0.12,ragefire-chasm;d11517,0.06,ragefire-chasm;d3634,0.05,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14123		d3634,0.29,;d11517,0.22,ragefire-chasm;d11519,0.19,ragefire-chasm;d3655,0.12,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14124		d3236,14.29,;d3452,1.31,;d3295,0.81,;d4788,0.39,;d4802,0.37,;d3671,0.3,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14125		d3295,0.81,;d3452,0.47,;d4788,0.3,;d4789,0.27,;d4802,0.25,;d4803,0.19,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
 14126		d7016,0.85,;d10643,0.36,;d3893,0.35,;d4128,0.25,;d5799,0.23,;d4824,0.2,blackfathom-deeps;d4822,0.17,blackfathom-deeps;w18,26
-14127		d4096,0.07,;d3987,0.05,;d4803,0.05,;d4789,0.03,;d4788,0.02,;d3374,0.01,;d3375,0.01,;d4802,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14127		d4096,0.07,;d3987,0.05,;d4803,0.05,;d4789,0.03,;d4788,0.02,;d3374,0.01,;d3375,0.01,;d4802,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 14128		c18446,197,255
-14129		d3295,0.97,;d4802,0.4,;d4788,0.34,;d3673,0.31,wailing-caverns;d4803,0.14,;d3670,0.02,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14129		d3295,0.97,;d4802,0.4,;d4788,0.34,;d3673,0.31,wailing-caverns;d4803,0.14,;d3670,0.02,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
 14130		c18450,197,260
-14131		d3295,2.25,;d3671,0.18,wailing-caverns;d4788,0.13,;d11517,0.11,ragefire-chasm;d3655,0.09,;d4802,0.08,;d11519,0.07,ragefire-chasm;d3634,0.06,;d1725,,deadmines;w12,60
+14131		d3295,2.25,;d3671,0.18,wailing-caverns;d4788,0.13,;d11517,0.11,ragefire-chasm;d3655,0.09,;d4802,0.08,;d11519,0.07,ragefire-chasm;d3634,0.06,;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 14132		c18421,197,230
-14133		d4803,0.12,;d4073,0.1,;d4096,0.05,;d4789,0.05,;d3375,0.02,;d4802,0.02,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14133		d4803,0.12,;d4073,0.1,;d4096,0.05,;d4789,0.05,;d3375,0.02,;d4802,0.02,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 14134		c18422,197,235
 14136		c18436,197,245
 14137		c18440,197,245
@@ -4729,27 +4732,27 @@ ns.DATA.sources = {
 14154		c18456,197,295
 14157		d10641,1.38,;d5864,0.94,;d12860,0.42,;d4032,0.36,;d3986,0.33,;d4824,0.28,blackfathom-deeps;d4015,0.23,;d5799,0.23,;w19,27
 14158		d12902,0.27,blackfathom-deeps;d3833,0.17,;d4096,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
-14159		d5932,4.35,;d4803,0.28,;d4789,0.24,;d4788,0.16,;d4802,0.12,;d3374,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14160		d3295,1.29,;d3671,0.42,wailing-caverns;d3653,0.34,wailing-caverns;d4788,0.16,;d11519,0.14,ragefire-chasm;d11517,0.13,ragefire-chasm;d3715,0.13,;d3655,0.12,;d11518,0.03,ragefire-chasm;d1725,,deadmines;w12,60
-14161		d3295,0.97,;d3655,0.31,;d11519,0.23,ragefire-chasm;d3634,0.15,;d11517,0.11,ragefire-chasm;d3715,0.06,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-14162		d5932,4.35,;d4789,0.13,;d4788,0.1,;d4803,0.1,;d3375,0.08,;d4802,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+14159		d5932,4.35,;d4803,0.28,;d4789,0.24,;d4788,0.16,;d4802,0.12,;d3374,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14160		d3295,1.29,;d3671,0.42,wailing-caverns;d3653,0.34,wailing-caverns;d4788,0.16,;d11519,0.14,ragefire-chasm;d11517,0.13,ragefire-chasm;d3715,0.13,;d3655,0.12,;d11518,0.03,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14161		d3295,0.97,;d3655,0.31,;d11519,0.23,ragefire-chasm;d3634,0.15,;d11517,0.11,ragefire-chasm;d3715,0.06,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14162		d5932,4.35,;d4789,0.13,;d4788,0.1,;d4803,0.1,;d3375,0.08,;d4802,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 14163		d12902,0.13,blackfathom-deeps;d4830,0.1,blackfathom-deeps;d4832,0.05,blackfathom-deeps;d4831,0.04,blackfathom-deeps;d4096,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,9999
-14164		d3295,1.13,;d4802,0.39,;d4789,0.35,;d5932,0.34,;d4788,0.28,;d4803,0.22,;d3374,0.11,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14165		d3237,0.26,;d12902,0.2,blackfathom-deeps;d3375,0.1,;d3987,0.05,;d4096,0.05,;d4789,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+14164		d3295,1.13,;d4802,0.39,;d4789,0.35,;d5932,0.34,;d4788,0.28,;d4803,0.22,;d3374,0.11,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14165		d3237,0.26,;d12902,0.2,blackfathom-deeps;d3375,0.1,;d3987,0.05,;d4096,0.05,;d4789,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 14166		d1179,0.45,;d3864,0.3,shadowfang-keep;d644,0.28,deadmines;d643,0.27,deadmines;d1725,0.22,deadmines;d520,0.18,;d645,0.14,deadmines;d642,0.11,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.6;o152608,1.6;o152618,1.6;o2847,;o2849,;o2850,;w12,60
 14167		d1179,0.34,;d3864,0.31,shadowfang-keep;d1725,0.17,deadmines;d1763,0.14,deadmines;d3865,0.14,shadowfang-keep;d642,0.08,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w12,60
 14168		d3865,0.33,shadowfang-keep;d3864,0.22,shadowfang-keep;d391,0.22,;d645,0.19,deadmines;d644,0.07,deadmines;d1725,0.05,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w14,60
 14169		d3295,1.54,;d5864,1.1,;d3722,0.66,;d4264,0.37,;d3619,0.34,;d2159,0.29,;d5830,0.28,;w15,23
-14170		d3866,0.4,shadowfang-keep;d2476,0.4,;d2283,0.26,;d436,0.2,;d3857,0.18,shadowfang-keep;d3877,0.18,shadowfang-keep;d2332,0.18,;d2477,0.16,;d4064,0.16,;d12902,0.04,blackfathom-deeps;d639,0.02,deadmines;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w17,27
+14170		d3866,0.4,shadowfang-keep;d2476,0.4,;d2283,0.26,;d436,0.2,;d3857,0.18,shadowfang-keep;d3877,0.18,shadowfang-keep;d2332,0.18,;d2477,0.16,;d4064,0.16,;d3864,0.06,shadowfang-keep;d12902,0.04,blackfathom-deeps;d639,0.02,deadmines;o153462,0.16;o2847,;o2849,;o2850,;o2852,;o2855,;w17,27
 14171		d436,0.14,;d434,0.12,;d391,0.1,;d3864,0.07,shadowfang-keep;d232,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 14172		d2428,0.88,;d391,0.33,;d1210,0.14,;d2403,0.1,;d335,0.09,;d436,0.09,;d3864,0.08,shadowfang-keep;d232,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.08;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 14173		d3864,0.39,shadowfang-keep;d3865,0.35,shadowfang-keep;d1763,0.2,deadmines;d644,0.17,deadmines;d391,0.14,;d1179,0.14,;d642,0.11,deadmines;d1725,0.02,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w14,60
 14174		d619,0.79,;d1179,0.4,;d3586,0.19,deadmines;d3864,0.18,shadowfang-keep;d1726,0.15,;d645,0.11,deadmines;d1725,0.08,deadmines;d647,0.06,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w12,60
-14175		d434,0.2,;d335,0.18,;d436,0.08,;d2403,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+14175		d434,0.2,;d335,0.18,;d436,0.08,;d2403,0.07,;d3864,0.02,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.1;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 14176		d12902,0.47,blackfathom-deeps;d3375,0.24,;d4073,0.14,;d3987,0.03,;d4096,0.03,;d4041,0.01,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 14177		d4073,1.47,;d12902,0.67,blackfathom-deeps;d6243,0.1,blackfathom-deeps;d4096,0.02,;d4041,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 14178		d4438,0.09,razorfen-kraul;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o3703,;w24,60
-14179		d4788,0.58,;d4096,0.1,;d4803,0.08,;d4789,0.06,;d4802,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14179		d4788,0.58,;d4096,0.1,;d4803,0.08,;d4789,0.06,;d4802,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 14180		d4438,0.11,razorfen-kraul;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o3702,;o3703,;w24,60
 14181		d4438,2,razorfen-kraul;d12876,0.14,blackfathom-deeps;d3472,0.11,;d6168,0.08,razorfen-kraul;d4041,0.02,;d4096,0,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w23,61
 14182		d6168,0.16,razorfen-kraul;d12876,0.07,blackfathom-deeps;d4041,0.02,;d4096,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
@@ -4853,11 +4856,11 @@ ns.DATA.sources = {
 14281		d7138,0.65,;d6199,0.05,;d6519,0.03,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14282		d5485,0.07,;d6195,0.01,;d5461,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14283		d8578,9.09,;d6519,0.02,;d7138,0.02,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14284		d6199,0.72,;d7138,0.04,;d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14284		d6199,0.72,;d7138,0.04,;d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14285		d5485,0.03,;d5461,0.01,;d6195,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14286		d5485,0.03,;d5461,0.01,;d6509,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-14287		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14288		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14287		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14288		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14289		d6195,0.03,;d6199,0.02,;d5485,0.01,;d5461,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14290		d6195,0.02,;d6199,0.02,;d5461,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14291		d5485,0.03,;d5461,0,;d6195,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
@@ -4866,62 +4869,62 @@ ns.DATA.sources = {
 14294		d5461,0.13,;d6509,0.07,;d6195,0.02,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14295		d8578,0.11,;d6199,0.01,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14296		d7138,0.06,;d6195,0.03,;d6199,0.03,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14297		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14298		d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14297		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14298		d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14299		d6195,0.02,;d6199,0.02,;d6519,0.02,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14300		d6199,0.06,;d7138,0.06,;d5485,0.03,;d6195,0.02,;d6509,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14301		d6199,0.03,;d6519,0.02,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14302		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14303		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14302		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14303		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 14304		d6199,0.03,;d6519,0.01,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14305		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14306		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14307		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14308		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14309		d6199,0.01,;d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14310		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14305		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14306		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14307		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14308		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14309		d6199,0.01,;d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14310		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14311		d6199,0.01,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14312		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14312		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 14313		d6519,0.03,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14314		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14315		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14316		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14317		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14318		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14319		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14320		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14314		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14315		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14316		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14317		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14318		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14319		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14320		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14321		d6199,0.2,;d6519,0.01,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14322		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14323		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14324		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14325		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14326		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14327		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14328		d6109,6.07,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14329		d6109,5.33,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14330		d6109,5.77,;d6584,2.17,;d7432,0.16,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14331		d6109,5.03,;d14890,3.38,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14332		d6109,5.92,;d14889,3.24,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14333		d6109,6.21,;d14890,3.91,;d14889,3.24,;d7432,0.37,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14334		d6109,5.92,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14335		d6109,8.73,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14336		d6109,6.8,;d14890,6.41,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14337		d6109,5.1,;d14889,3.24,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
+14322		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14323		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14324		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14325		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14326		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14327		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14328		d6109,6.07,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
+14329		d6109,5.33,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14330		d6109,5.77,;d6584,2.17,;d7432,0.16,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14331		d6109,5.03,;d14890,3.38,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14332		d6109,5.92,;d14889,3.24,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d15114,,zulfarrak;w58,63
+14333		d6109,6.21,;d14890,3.91,;d14889,3.24,;d7432,0.37,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14334		d6109,5.92,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14335		d6109,8.73,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14336		d6109,6.8,;d14890,6.41,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d15114,,zulfarrak;w58,63
+14337		d6109,5.1,;d14889,3.24,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
 14340		d10508,,scholomance
 14341		v1347,5000,;v1454,5000,;v1474,5000,;v1672,5000,;v2225,5000,;v2394,5000,;v2668,5000,;v2669,5000,;v2670,5000,;v2672,5000,;v2697,5000,;v2698,5000,;v2699,5000,;v2816,5000,;v2819,5000,;v2846,5000,;v3005,5000,;v3091,5000,;v3096,5000,;v3364,5000,;v3366,5000,;v3485,5000,;v3779,5000,;v3958,5000,;v4168,5000,;v4189,5000,;v4225,5000,;v4577,5000,;v4589,5000,;v5128,5000,;v5135,5000,;v5154,5000,;v5565,5000,;v5783,5000,;v5944,5000,;v6567,5000,;v6568,5000,;v6574,5000,;v6576,5000,;v6731,5000,;v7852,5000,;v7854,5000,;v7940,5000,;v8160,5000,;v8681,5000,;v11557,5000,;v11874,5000,;v12942,5000,;v12943,5000,;v12956,5000,;v12957,5000,;v12958,5000,;v15165,5000,;v251973,5000,;v251991,5000,;v251993,5000,;v252380,5000,;v256575,5000,;v260570,5000,
-14364		d3295,1.13,;d3655,0.24,;d11519,0.11,ragefire-chasm;d3634,0.11,;d11517,0.06,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
+14364		d3295,1.13,;d3655,0.24,;d11519,0.11,ragefire-chasm;d3634,0.11,;d11517,0.06,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 14365		d11517,0.32,ragefire-chasm;d3634,0.24,;d11519,0.16,ragefire-chasm;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.06;w7,60
-14366		d3634,0.22,;d11517,0.19,ragefire-chasm;d11519,0.19,ragefire-chasm;d3655,0.1,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14367		d3295,2.09,;d3653,0.25,wailing-caverns;d3655,0.18,;d4788,0.17,;d11517,0.15,ragefire-chasm;d3634,0.15,;d4802,0.09,;d3452,0.07,;d11519,0.05,ragefire-chasm;d1725,,deadmines;w12,60
+14366		d3634,0.22,;d11517,0.19,ragefire-chasm;d11519,0.19,ragefire-chasm;d3655,0.1,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14367		d3295,2.09,;d3653,0.25,wailing-caverns;d3655,0.18,;d4788,0.17,;d11517,0.15,ragefire-chasm;d3634,0.15,;d4802,0.09,;d3452,0.07,;d11519,0.05,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 14368		d4264,0.34,;d3295,0.26,;d4821,0.24,blackfathom-deeps;d4818,0.22,blackfathom-deeps;d4789,0.22,;d4807,0.2,blackfathom-deeps;d4002,0.2,;d5932,0.19,;d4803,0.18,;d4815,0.16,blackfathom-deeps;w17,25
-14369		d3434,2.17,;d4803,0.11,;d3375,0.09,;d4789,0.07,;d3374,0.03,;d4788,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14370		d3295,2.9,;d11519,1.02,ragefire-chasm;d4788,0.16,;d3655,0.12,;d4802,0.12,;d11517,0.09,ragefire-chasm;d1725,,deadmines;w12,60
-14371		d3653,0.68,wailing-caverns;d4803,0.1,;d4789,0.09,;d4788,0.07,;d4802,0.06,;d3375,0.04,;d4096,0.02,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+14369		d3434,2.17,;d4803,0.11,;d3375,0.09,;d4789,0.07,;d3374,0.03,;d4788,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14370		d3295,2.9,;d11519,1.02,ragefire-chasm;d4788,0.16,;d3655,0.12,;d4802,0.12,;d11517,0.09,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14371		d3653,0.68,wailing-caverns;d4803,0.1,;d4789,0.09,;d4788,0.07,;d4802,0.06,;d3375,0.04,;d4096,0.02,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 14372		d12876,0.1,blackfathom-deeps;d4041,0.05,;d4096,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d2529,,shadowfang-keep;d3863,,shadowfang-keep;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
-14373		d12902,0.6,blackfathom-deeps;d3987,0.08,;d4096,0.08,;d4789,0.08,;d4803,0.02,;d3654,0.01,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
-14374		d5932,16.67,;d5775,0.32,wailing-caverns;d4803,0.09,;d4096,0.08,;d4789,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-14375		d3472,7.69,;d12902,0.6,blackfathom-deeps;d4096,0.1,;d4789,0.03,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
-14376		d3295,0.48,;d4789,0.27,;d4803,0.23,;d3715,0.22,;d4788,0.19,;d4802,0.14,;d3375,0.13,;d3374,0.12,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+14373		d12902,0.6,blackfathom-deeps;d3987,0.08,;d4096,0.08,;d4789,0.08,;d4803,0.02,;d3654,0.01,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+14374		d5932,16.67,;d5775,0.32,wailing-caverns;d4803,0.09,;d4096,0.08,;d4789,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14375		d3472,7.69,;d12902,0.6,blackfathom-deeps;d4096,0.1,;d4789,0.03,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+14376		d3295,0.48,;d4789,0.27,;d4803,0.23,;d3715,0.22,;d4788,0.19,;d4802,0.14,;d3375,0.13,;d3374,0.12,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 14377		d12902,0.27,blackfathom-deeps;d4041,0.2,;d4832,0.11,blackfathom-deeps;d4073,0.05,;d3434,0.04,;d4096,0.02,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 14378		d12876,4.55,blackfathom-deeps;d12902,0.07,blackfathom-deeps;d3472,0.06,;d4041,0.02,;d4096,0.02,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;w19,38
 14379		d4424,1.06,razorfen-kraul;d4438,0.13,razorfen-kraul;d12902,0.13,blackfathom-deeps;d12876,0.03,blackfathom-deeps;d4041,0.01,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;w23,61
@@ -4978,23 +4981,23 @@ ns.DATA.sources = {
 14446		d7796,3.57,zulfarrak;d12258,1,maraudon;d5461,0.02,;d7604,0.01,zulfarrak;d5485,0.01,;d6509,0.01,;d4853,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 14447		d7138,1.43,;d6199,0.04,;d6519,0.04,;d6195,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14448		d12225,2.17,maraudon;d5485,0.03,;d6199,0.03,;d6195,0.02,;d6509,0.01,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14449		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14449		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14450		d6195,0.01,;d6199,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14451		d5485,0.24,;d6195,0.02,;d6199,0.02,;d6519,0.02,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14452		d6519,0.03,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14453		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14453		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14454		d6199,0.04,;d6519,0.03,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14455		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14456		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14457		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14458		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14459		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14460		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14461		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14462		d7432,0.01,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14463		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14464		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14465		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14455		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14456		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d15114,,zulfarrak;w58,63
+14457		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14458		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14459		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14460		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14461		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14462		d7432,0.01,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14463		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14464		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d15114,,zulfarrak;w58,63
+14465		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 14487		d10508,,scholomance
 14502		d10508,,scholomance
 14503		d10508,,scholomance
@@ -5012,25 +5015,25 @@ ns.DATA.sources = {
 14549		d1551,0.01,;d2929,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5648,,zulfarrak;d5649,,zulfarrak;d5650,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;w33,50
 14551		d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d7274,,zulfarrak;d7795,,zulfarrak;w8,54
 14552		d5271,,sunken-temple;d8889,,blackrock-depths;d8890,,blackrock-depths;d8891,,blackrock-depths;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9017,,blackrock-depths;d9198,,blackrock-spire;d9443,,blackrock-depths;d9476,,blackrock-depths;w48,59
-14553		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;d12460,,blackwing-lair;d13996,,blackwing-lair;w55,63
-14554		d9096,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d12460,,blackwing-lair;d13996,,blackwing-lair;w57,63
-14555		d9096,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10429,,blackrock-spire;d12460,,blackwing-lair;d13996,,blackwing-lair;w57,63
-14557		d11949,0.2,;d12463,0.1,blackwing-lair;d11662,0.08,molten-core;d15207,0.04,;d9817,0.02,blackrock-spire;d10317,0.02,blackrock-spire;d10319,0.02,blackrock-spire;d10400,0.02,stratholme;d10407,0.02,stratholme;d10486,0.02,scholomance;w58,63
-14558		d15818,9.56,;d13320,0.1,;d11356,0.04,zulgurub;d10317,0.02,blackrock-spire;d10319,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d10372,0.02,blackrock-spire;d10400,0.02,stratholme;d10488,0.02,scholomance;d10500,0.02,scholomance;w58,63
-14559		d3295,1.13,;d3655,0.32,;d11519,0.18,ragefire-chasm;d11517,0.13,ragefire-chasm;d3634,0.12,;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-14560		d3295,1.29,;d4788,0.21,;d3655,0.16,;d4802,0.15,;d11517,0.13,ragefire-chasm;d3236,0.1,;d3671,0.07,wailing-caverns;d11519,0.07,ragefire-chasm;d1725,,deadmines;w12,60
-14561		d3634,0.17,;d11517,0.15,ragefire-chasm;d3655,0.13,;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14562		d3375,0.27,;d4803,0.1,;d3434,0.08,;d4096,0.08,;d4789,0.06,;d4788,0.05,;d4802,0.05,;d3374,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14563		d3634,0.25,;d3655,0.19,;d11517,0.09,ragefire-chasm;d11519,0.07,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14564		d3295,1.93,;d3452,0.47,;d3655,0.15,;d4802,0.15,;d3653,0.11,wailing-caverns;d4788,0.09,;d11519,0.07,ragefire-chasm;d11517,0.06,ragefire-chasm;d3671,0.04,wailing-caverns;d1725,,deadmines;w12,60
-14565		d3654,4.55,wailing-caverns;d3295,1.45,;d4789,0.3,;d4803,0.22,;d4802,0.21,;d4788,0.17,;d3674,0.14,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14566		d12902,5.56,blackfathom-deeps;d4887,0.14,blackfathom-deeps;d3987,0.11,;d4096,0.07,;d3434,0.04,;d4803,0.03,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
-14567		d4788,0.12,;d3434,0.1,;d4073,0.1,;d4789,0.1,;d3375,0.09,;d4803,0.09,;d4802,0.06,;d3452,0.05,;d4096,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14568		d3236,1.89,;d3671,0.42,wailing-caverns;d4788,0.13,;d3375,0.09,;d4789,0.08,;d4803,0.08,;d4802,0.07,;d3374,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14569		d3295,0.48,;d4803,0.26,;d4789,0.19,;d4802,0.12,;d4788,0.09,;d3374,0.07,;d3653,0.05,wailing-caverns;d3375,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+14553		d9096,,blackrock-spire;d9197,,blackrock-spire;d9216,,blackrock-spire;d9259,,blackrock-spire;d9260,,blackrock-spire;d9261,,blackrock-spire;d9262,,blackrock-spire;d9263,,blackrock-spire;d9265,,blackrock-spire;d9266,,blackrock-spire;d10318,,blackrock-spire;w55,63
+14554		d9096,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;w57,63
+14555		d9096,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10429,,blackrock-spire;w57,63
+14557		d11949,0.2,;d15207,0.04,;d9817,0.02,blackrock-spire;d10317,0.02,blackrock-spire;d10319,0.02,blackrock-spire;d10400,0.02,stratholme;d10407,0.02,stratholme;d10486,0.02,scholomance;w58,63
+14558		d15818,9.56,;d13320,0.1,;d10317,0.02,blackrock-spire;d10319,0.02,blackrock-spire;d10366,0.02,blackrock-spire;d10372,0.02,blackrock-spire;d10400,0.02,stratholme;d10488,0.02,scholomance;d10500,0.02,scholomance;w58,63
+14559		d3295,1.13,;d3655,0.32,;d11519,0.18,ragefire-chasm;d11517,0.13,ragefire-chasm;d3634,0.12,;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14560		d3295,1.29,;d4788,0.21,;d3655,0.16,;d4802,0.15,;d11517,0.13,ragefire-chasm;d3236,0.1,;d3671,0.07,wailing-caverns;d11519,0.07,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14561		d3634,0.17,;d11517,0.15,ragefire-chasm;d3655,0.13,;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14562		d3375,0.27,;d4803,0.1,;d3434,0.08,;d4096,0.08,;d4789,0.06,;d4788,0.05,;d4802,0.05,;d3374,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14563		d3634,0.25,;d3655,0.19,;d11517,0.09,ragefire-chasm;d11519,0.07,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14564		d3295,1.93,;d3452,0.47,;d3655,0.15,;d4802,0.15,;d3653,0.11,wailing-caverns;d4788,0.09,;d11519,0.07,ragefire-chasm;d11517,0.06,ragefire-chasm;d3671,0.04,wailing-caverns;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14565		d3654,4.55,wailing-caverns;d3295,1.45,;d4789,0.3,;d4803,0.22,;d4802,0.21,;d4788,0.17,;d3674,0.14,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14566		d12902,5.56,blackfathom-deeps;d4887,0.14,blackfathom-deeps;d3987,0.11,;d4096,0.07,;d3434,0.04,;d4803,0.03,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+14567		d4788,0.12,;d3434,0.1,;d4073,0.1,;d4789,0.1,;d3375,0.09,;d4803,0.09,;d4802,0.06,;d3452,0.05,;d4096,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14568		d3236,1.89,;d3671,0.42,wailing-caverns;d4788,0.13,;d3375,0.09,;d4789,0.08,;d4803,0.08,;d4802,0.07,;d3374,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14569		d3295,0.48,;d4803,0.26,;d4789,0.19,;d4802,0.12,;d4788,0.09,;d3374,0.07,;d3653,0.05,wailing-caverns;d3375,0.05,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 14570		d12876,0.24,blackfathom-deeps;d6168,0.16,razorfen-kraul;d12902,0.13,blackfathom-deeps;d4829,0.1,blackfathom-deeps;d4438,0.09,razorfen-kraul;d4041,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;w23,61
-14571		d3295,0.64,;d4789,0.35,;d4802,0.25,;d4803,0.25,;d4788,0.18,;d3236,0.1,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14572		d3472,2.08,;d4788,0.58,;d3987,0.14,;d4096,0.08,;d4789,0.08,;d3434,0.04,;d3375,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14571		d3295,0.64,;d4789,0.35,;d4802,0.25,;d4803,0.25,;d4788,0.18,;d3236,0.1,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14572		d3472,2.08,;d4788,0.58,;d3987,0.14,;d4096,0.08,;d4789,0.08,;d3434,0.04,;d3375,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 14573		d4832,0.1,blackfathom-deeps;d3472,0.03,;d4041,0.03,;d4096,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
 14574		d3472,5.56,;d3434,0.63,;d12902,0.34,blackfathom-deeps;d4041,0.29,;d4830,0.07,blackfathom-deeps;d4096,0.02,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 14576		d10433,,scholomance
@@ -5102,40 +5105,40 @@ ns.DATA.sources = {
 14667		d6199,0.02,;d6519,0.02,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14668		d6195,0.02,;d6199,0.02,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14669		d7138,1.23,;d5485,0.02,;d6195,0.02,;d5461,0.01,;d6199,0.01,;d6509,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-14670		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14671		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14670		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14671		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14672		d7138,0.65,;d6199,0.02,;d6519,0.02,;d5485,0.01,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14673		d6195,0.03,;d6199,0.02,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14674		d6195,0.01,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14675		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14676		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14677		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14678		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14680		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14681		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14682		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14683		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14684		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14685		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14686		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14687		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14688		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14722		d11519,0.12,ragefire-chasm;d3634,0.1,;d11517,0.09,ragefire-chasm;d3655,0.04,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14723		d3634,0.18,;d11519,0.14,ragefire-chasm;d11517,0.04,ragefire-chasm;d3655,0.04,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d657,,deadmines;d1725,,deadmines;w11,60
-14724		d11519,0.33,ragefire-chasm;d11517,0.22,ragefire-chasm;d3634,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
-14725		d11519,0.16,ragefire-chasm;d3655,0.1,;d11517,0.09,ragefire-chasm;d3634,0.09,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-14726		d11517,0.86,ragefire-chasm;d3715,0.68,;d3295,0.64,;d3655,0.16,;d3634,0.08,;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-14727		d3236,4.35,;d3295,1.45,;d4802,0.1,;d4788,0.09,;d3452,0.08,;d3655,0.07,;d11519,0.05,ragefire-chasm;d1725,,deadmines;d11517,,ragefire-chasm;w12,60
+14675		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14676		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14677		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14678		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14680		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d15114,,zulfarrak;w58,63
+14681		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14682		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14683		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14684		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14685		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14686		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14687		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14688		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14722		d11519,0.12,ragefire-chasm;d3634,0.1,;d11517,0.09,ragefire-chasm;d3655,0.04,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14723		d3634,0.18,;d11519,0.14,ragefire-chasm;d11517,0.04,ragefire-chasm;d3655,0.04,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d657,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14724		d11519,0.33,ragefire-chasm;d11517,0.22,ragefire-chasm;d3634,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14725		d11519,0.16,ragefire-chasm;d3655,0.1,;d11517,0.09,ragefire-chasm;d3634,0.09,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+14726		d11517,0.86,ragefire-chasm;d3715,0.68,;d3295,0.64,;d3655,0.16,;d3634,0.08,;d11519,0.04,ragefire-chasm;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+14727		d3236,4.35,;d3295,1.45,;d4802,0.1,;d4788,0.09,;d3452,0.08,;d3655,0.07,;d11519,0.05,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;w12,60
 14728		d3998,0.53,;d3295,0.5,;d3943,0.2,;d4789,0.15,;d4128,0.14,;d4807,0.12,blackfathom-deeps;d5762,0.1,wailing-caverns;d2159,0.1,;w17,25
-14729		d3295,1.45,;d4788,0.16,;d4802,0.14,;d4803,0.13,;d3715,0.08,;d4789,0.08,;d3634,0.05,;d3654,0.02,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14730		d3434,0.12,;d4073,0.1,;d4789,0.1,;d4788,0.07,;d4803,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14742		d3434,2.17,;d4096,0.1,;d4789,0.09,;d3375,0.04,;d3374,0.03,;d4803,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-14743		d3674,0.32,wailing-caverns;d4789,0.19,;d4788,0.14,;d4803,0.1,;d4802,0.07,;d3374,0.05,;d3434,0.04,;d3715,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+14729		d3295,1.45,;d4788,0.16,;d4802,0.14,;d4803,0.13,;d3715,0.08,;d4789,0.08,;d3634,0.05,;d3654,0.02,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14730		d3434,0.12,;d4073,0.1,;d4789,0.1,;d4788,0.07,;d4803,0.06,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14742		d3434,2.17,;d4096,0.1,;d4789,0.09,;d3375,0.04,;d3374,0.03,;d4803,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+14743		d3674,0.32,wailing-caverns;d4789,0.19,;d4788,0.14,;d4803,0.1,;d4802,0.07,;d3374,0.05,;d3434,0.04,;d3715,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 14744		d3472,0.56,;d4438,0.49,razorfen-kraul;d6168,0.16,razorfen-kraul;d12876,0.1,blackfathom-deeps;d4041,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w23,61
-14745		d3452,1.85,;d3295,0.64,;d4788,0.29,;d4802,0.25,;d4789,0.21,;d3655,0.1,;d3715,0.08,;d3673,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-14746		d3452,1.47,;d3295,0.32,;d4789,0.24,;d3654,0.22,wailing-caverns;d3715,0.17,;d4788,0.16,;d4803,0.15,;d3375,0.13,;d4802,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14747		d4789,0.17,;d4803,0.12,;d4073,0.1,;d3375,0.09,;d4788,0.05,;d3434,0.04,;d4802,0.03,;d3452,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-14748		d12902,0.2,blackfathom-deeps;d4096,0.05,;d3987,0.03,;d4803,0.03,;d3375,0.02,;d4789,0.02,;d3374,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+14745		d3452,1.85,;d3295,0.64,;d4788,0.29,;d4802,0.25,;d4789,0.21,;d3655,0.1,;d3715,0.08,;d3673,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+14746		d3452,1.47,;d3295,0.32,;d4789,0.24,;d3654,0.22,wailing-caverns;d3715,0.17,;d4788,0.16,;d4803,0.15,;d3375,0.13,;d4802,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14747		d4789,0.17,;d4803,0.12,;d4073,0.1,;d3375,0.09,;d4788,0.05,;d3434,0.04,;d4802,0.03,;d3452,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+14748		d12902,0.2,blackfathom-deeps;d4096,0.05,;d3987,0.03,;d4803,0.03,;d3375,0.02,;d4789,0.02,;d3374,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 14749		d12902,8.33,blackfathom-deeps;d3987,0.05,;d3375,0.03,;d4041,0.02,;d4096,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 14750		d6168,0.23,razorfen-kraul;d3833,0.17,;d4438,0.09,razorfen-kraul;d3987,0.03,;d4041,0.02,;d4096,0.01,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w23,61
 14751		d4438,0.11,razorfen-kraul;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4291,,scarlet-monastery;w27,60
@@ -5185,26 +5188,26 @@ ns.DATA.sources = {
 14795		d6199,0.09,;d6519,0.02,;d6195,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14796		d6199,0.02,;d6195,0.01,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14797		d5485,0.4,;d6195,0.02,;d6199,0.02,;d5461,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-14798		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14799		d7432,0.18,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14800		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14798		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14799		d7432,0.18,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14800		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14801		d6199,0.06,;d6195,0.02,;d6519,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14802		d6519,0.54,;d6195,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14803		d6199,0.02,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14804		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14805		d6519,0.02,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14806		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14804		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14805		d6519,0.02,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14806		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14807		d6199,0.03,;d6519,0.02,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14808		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14809		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14810		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14811		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14812		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14813		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14814		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14815		d7432,0.18,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14816		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14817		d7432,0.64,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14808		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14809		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14810		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14811		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
+14812		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d15114,,zulfarrak;w58,63
+14813		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14814		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14815		d7432,0.18,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14816		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14817		d7432,0.64,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14821		d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 14825		d7796,1.72,zulfarrak;d7604,0.02,zulfarrak;d4294,,scarlet-monastery;d4295,,scarlet-monastery;d4298,,scarlet-monastery;d4300,,scarlet-monastery;d4301,,scarlet-monastery;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d10082,,zulfarrak;w36,59
 14826		d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
@@ -5232,21 +5235,21 @@ ns.DATA.sources = {
 14851		d5485,0.01,;d6195,0.01,;d6509,0.01,;d5461,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14852		d6199,0.02,;d6195,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14853		d7604,0.02,zulfarrak;d5461,0.02,;d5485,0.01,;d6509,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
-14854		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14854		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14855		d6199,0.62,;d6195,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14856		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14857		d6519,0.02,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14858		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14859		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14860		d6199,0.3,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14858		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14859		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14860		d6199,0.3,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14861		d5485,0.02,;d6199,0.02,;d6195,0.01,;d6519,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14862		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14863		d7432,0.12,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14864		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14865		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14866		d7432,0.33,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14868		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14869		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14862		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14863		d7432,0.12,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14864		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14865		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14866		d7432,0.33,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14868		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14869		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 14895		d13718,0.03,;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 14896		d7356,0.07,razorfen-downs;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 14897		d4398,0.12,;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
@@ -5276,21 +5279,21 @@ ns.DATA.sources = {
 14921		d5485,0.08,;d5461,0.01,;d6509,0,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 14922		d12201,1.19,maraudon;d6519,0.02,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14923		d5461,0.01,;d5485,0.01,;d6509,0.01,;d6195,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-14924		d6519,0.04,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14925		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14924		d6519,0.04,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14925		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14926		d6199,0.03,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14927		d5485,0.4,;d6199,0.05,;d6195,0.01,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14928		d6199,0.3,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14929		d6199,0.03,;d6519,0.02,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14930		d6199,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14931		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14932		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14933		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14934		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14935		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14936		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14937		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14938		d6199,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14930		d6199,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14931		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14932		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14933		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14934		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14935		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14936		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14937		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14938		d6199,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14939		d7796,0.7,zulfarrak;d7272,0.02,zulfarrak;d7604,0.02,zulfarrak;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,61
 14940		d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 14941		d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
@@ -5310,32 +5313,32 @@ ns.DATA.sources = {
 14955		d7272,0.72,zulfarrak;d5461,0.01,;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,61
 14956		d6190,2.08,;d7795,0.21,zulfarrak;d7604,0.06,zulfarrak;d7274,0.02,zulfarrak;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d7023,,uldaman;d7272,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 14957		d6509,0.19,;d5461,0.01,;d5485,0.01,;d6195,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-14958		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14958		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14959		d7138,0.04,;d6199,0.03,;d6195,0.01,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 14960		d12203,0.73,maraudon;d6195,0.02,;d5485,0.01,;d6199,0.01,;d5461,0,;d6509,0,;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 14961		d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14962		d7138,1.23,;d6195,0.5,;d6519,0.02,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 14963		d6199,0.04,;d6195,0.01,;d6519,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-14964		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14964		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14965		d7274,1.45,zulfarrak;d5485,0.01,;d6509,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
-14966		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14967		d6519,0.1,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+14966		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+14967		d6519,0.1,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 14968		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14969		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14970		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-14971		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14972		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-14973		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+14969		d7432,0.02,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14970		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+14971		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14972		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+14973		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 14974		d6199,0.13,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-14975		d6109,5.99,;d14889,4.32,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14976		d6109,4.96,;d14890,2.67,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14977		d14889,4.59,;d6109,3.77,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14978		d6109,4.88,;d14890,4.45,;d14889,2.43,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14979		d6109,4.51,;d14890,2.14,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-14980		d6109,5.25,;d14889,3.24,;d7432,0.02,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14981		d6109,5.4,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-14982		d14890,3.91,;d6109,3.18,;d11583,2.61,blackwing-lair;d10184,2.29,onyxias-lair;d15114,2.22,zulfarrak;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d12460,,blackwing-lair;w58,63
-14983		d6109,5.25,;d14890,3.38,;d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
+14975		d6109,5.99,;d14889,4.32,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d15114,,zulfarrak;w58,63
+14976		d6109,4.96,;d14890,2.67,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14977		d14889,4.59,;d6109,3.77,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14978		d6109,4.88,;d14890,4.45,;d14889,2.43,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14979		d6109,4.51,;d14890,2.14,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d15114,,zulfarrak;w58,63
+14980		d6109,5.25,;d14889,3.24,;d7432,0.02,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14981		d6109,5.4,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+14982		d14890,3.91,;d6109,3.18,;d10184,2.29,onyxias-lair;d15114,2.22,zulfarrak;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;w58,63
+14983		d6109,5.25,;d14890,3.38,;d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
 15003		d3068,5.28,;d3108,0.59,;d2166,0.35,;d2020,0.25,;d2012,0.2,;d2967,0.2,;d3566,0.18,;d6789,0.18,;d2960,0.17,;w7,11
 15004		d6128,1.52,;d2166,1.23,;d2968,0.95,;d3068,0.55,;d2018,0.46,;d3108,0.46,;d2070,0.42,;d3127,0.37,;d1993,0.36,;w7,17
 15005		d3108,0.84,;d3105,0.8,;d2166,0.53,;d3130,0.36,;d3123,0.33,;d2968,0.32,;d5807,0.32,;d2011,0.26,;d3226,0.26,;w7,17
@@ -5345,13 +5348,13 @@ ns.DATA.sources = {
 15009		d5822,6.06,;d276198,1.07,;d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;o2039,0.14;w5,44
 15010		d256492,4.08,;d5822,0.36,;d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;o2039,0.14;w5,44
 15011		d11517,0.35,ragefire-chasm;d11519,0.21,ragefire-chasm;d3634,0.17,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.02;w7,60
-15012		d11517,0.39,ragefire-chasm;d11519,0.39,ragefire-chasm;d3634,0.27,;d11520,0.14,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
+15012		d11517,0.39,ragefire-chasm;d11519,0.39,ragefire-chasm;d3634,0.27,;d11520,0.14,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 15013		d12321,0.58,;d7017,0.54,;d3470,0.47,;d2191,0.38,;d11324,0.31,ragefire-chasm;d2204,0.3,;d8236,0.3,;d11320,0.29,ragefire-chasm;d11322,0.27,ragefire-chasm;d11323,0.26,ragefire-chasm;o2039,0.06;w9,17
-15014		d3295,0.32,;d3634,0.18,;d11517,0.15,ragefire-chasm;d11519,0.12,ragefire-chasm;d3655,0.09,;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w11,60
+15014		d3295,0.32,;d3634,0.18,;d11517,0.15,ragefire-chasm;d11519,0.12,ragefire-chasm;d3655,0.09,;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 15015		d3243,0.71,;d12320,0.7,;d3535,0.62,;d7318,0.4,;d2974,0.38,;d11320,0.33,ragefire-chasm;d11321,0.32,ragefire-chasm;d5807,0.32,;d4316,0.29,;d3415,0.25,;o2039,0.18;w8,17
-15016		d11519,0.58,ragefire-chasm;d11517,0.3,ragefire-chasm;d3634,0.17,;d11520,0.13,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
-15017		d3295,2.25,;d3452,0.47,;d11519,0.14,ragefire-chasm;d4802,0.14,;d3671,0.12,wailing-caverns;d3655,0.12,;d4788,0.11,;d3236,0.1,;d3634,0.07,;d3669,0.05,wailing-caverns;d11517,0.04,ragefire-chasm;d1725,,deadmines;w12,60
-15018		d3295,0.64,;d3653,0.38,wailing-caverns;d4788,0.32,;d4802,0.22,;d4789,0.13,;d4803,0.09,;d3452,0.05,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15016		d11519,0.58,ragefire-chasm;d11517,0.3,ragefire-chasm;d3634,0.17,;d11520,0.13,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+15017		d3295,2.25,;d3452,0.47,;d11519,0.14,ragefire-chasm;d4802,0.14,;d3671,0.12,wailing-caverns;d3655,0.12,;d4788,0.11,;d3236,0.1,;d3634,0.07,;d3669,0.05,wailing-caverns;d11517,0.04,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15018		d3295,0.64,;d3653,0.38,wailing-caverns;d4788,0.32,;d4802,0.22,;d4789,0.13,;d4803,0.09,;d3452,0.05,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
 15019		d3295,1,;d5831,0.29,;d5763,0.25,wailing-caverns;d3943,0.2,;d4788,0.2,;d5756,0.19,wailing-caverns;d3436,0.19,;d10644,0.15,;d3452,0.14,;w15,23
 15045		c19050,165,235
 15046		c19060,165,245
@@ -5410,21 +5413,21 @@ ns.DATA.sources = {
 15107		q4975,1
 15108		q4964,1
 15109		q1740,1
-15110		d3295,0.81,;d4788,0.39,;d3673,0.31,wailing-caverns;d4802,0.29,;d4803,0.12,;d3653,0.11,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15111		d3295,0.81,;d4788,0.62,;d4789,0.35,;d4803,0.21,;d4802,0.2,;d3669,0.08,wailing-caverns;d3674,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15112		d3295,0.64,;d4788,0.34,;d3671,0.22,wailing-caverns;d4802,0.22,;d3452,0.16,;d3673,0.12,wailing-caverns;d3655,0.1,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15113		d3295,33.33,;d4803,0.15,;d4789,0.09,;d4788,0.04,;d3375,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3669,,wailing-caverns;d12902,,blackfathom-deeps;w16,34
-15114		d3295,3.38,;d3452,1.85,;d11517,0.86,ragefire-chasm;d4788,0.13,;d11519,0.11,ragefire-chasm;d3669,0.1,wailing-caverns;d3715,0.09,;d4802,0.06,;d3634,0.04,;d1725,,deadmines;w12,60
-15115		d3295,0.48,;d3673,0.31,wailing-caverns;d4789,0.16,;d4803,0.16,;d4788,0.13,;d4802,0.11,;d3374,0.06,;d3653,0.04,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15110		d3295,0.81,;d4788,0.39,;d3673,0.31,wailing-caverns;d4802,0.29,;d4803,0.12,;d3653,0.11,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15111		d3295,0.81,;d4788,0.62,;d4789,0.35,;d4803,0.21,;d4802,0.2,;d3669,0.08,wailing-caverns;d3674,0.06,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15112		d3295,0.64,;d4788,0.34,;d3671,0.22,wailing-caverns;d4802,0.22,;d3452,0.16,;d3673,0.12,wailing-caverns;d3655,0.1,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15113		d3295,33.33,;d4803,0.15,;d4789,0.09,;d4788,0.04,;d3375,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3669,,wailing-caverns;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+15114		d3295,3.38,;d3452,1.85,;d11517,0.86,ragefire-chasm;d4788,0.13,;d11519,0.11,ragefire-chasm;d3669,0.1,wailing-caverns;d3715,0.09,;d4802,0.06,;d3634,0.04,;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15115		d3295,0.48,;d3673,0.31,wailing-caverns;d4789,0.16,;d4803,0.16,;d4788,0.13,;d4802,0.11,;d3374,0.06,;d3653,0.04,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15116		d12902,0.2,blackfathom-deeps;d3833,0.09,;d3987,0.05,;d4096,0.02,;d4041,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
-15117		d3434,6.25,;d4803,0.1,;d3987,0.08,;d4789,0.08,;d4096,0.06,;d3375,0.05,;d4788,0.05,;d3472,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15117		d3434,6.25,;d4803,0.1,;d3987,0.08,;d4789,0.08,;d4096,0.06,;d3375,0.05,;d4788,0.05,;d3472,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 15118		d12902,0.2,blackfathom-deeps;d4041,0.2,;d4096,0.03,;d3375,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
-15119		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15119		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15120		d3833,8.57,;d3375,0.4,;d12902,0.2,blackfathom-deeps;d4096,0.02,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 15121		d12876,0.14,blackfathom-deeps;d4041,0.11,;d6243,0.08,blackfathom-deeps;d4438,0.02,razorfen-kraul;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
-15122		d12902,0.2,blackfathom-deeps;d4096,0.07,;d3472,0.06,;d4789,0.05,;d4803,0.04,;d3374,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15122		d12902,0.2,blackfathom-deeps;d4096,0.07,;d3472,0.06,;d4789,0.05,;d4803,0.04,;d3374,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 15123		d4041,0.43,;d6168,0.08,razorfen-kraul;d12876,0.07,blackfathom-deeps;d4096,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
-15124		d12902,0.13,blackfathom-deeps;d4096,0.11,;d3375,0.02,;d4803,0.02,;d3374,0.01,;d636,,deadmines;d657,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15124		d12902,0.13,blackfathom-deeps;d4096,0.11,;d3375,0.02,;d4803,0.02,;d3374,0.01,;d636,,deadmines;d657,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 15125		d12902,2.78,blackfathom-deeps;d4041,1.54,;d4438,0.07,razorfen-kraul;d4273,0.04,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w23,61
 15126		d4438,0.07,razorfen-kraul;d12876,0.07,blackfathom-deeps;d4041,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
 15127		d4424,0.1,razorfen-kraul;d4438,0.09,razorfen-kraul;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w24,60
@@ -5479,50 +5482,50 @@ ns.DATA.sources = {
 15176		d6195,0.01,;d5461,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15177		d7274,0.05,zulfarrak;d5461,0.02,;d5485,0.01,;d6509,0,;d4853,,uldaman;d4855,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 15178		d7604,0.02,zulfarrak;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,61
-15179		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15179		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15180		d6199,0.04,;d6519,0.03,;d7138,0.02,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 15181		d6199,0.01,;d6195,0,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 15182		d6195,0.02,;d6199,0.02,;d5485,0.01,;d6509,0.01,;d5461,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15183		d6509,0.02,;d5461,0,;d6195,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15184		d6519,0.03,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15185		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15185		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15186		d6199,0.01,;d6519,0.01,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 15187		d6195,0,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15188		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15189		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15188		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15189		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 15190		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15191		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15192		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15193		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15194		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15195		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15191		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15192		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15193		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15194		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15195		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15202		q4763,1
 15203		q4763,1
 15204		q4763,1
 15205		q5321,1
 15206		q5321,1
 15207		q5321,1
-15210		d12432,2.17,;d11519,0.72,ragefire-chasm;d1726,0.68,;d3634,0.55,;d619,0.52,;d11517,0.48,ragefire-chasm;d594,0.39,;d1725,0.37,deadmines;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w11,60
-15211		d2332,3.92,;d3295,0.48,;d4789,0.29,;d4803,0.25,;d436,0.22,;d4802,0.18,;d4788,0.17,;d5932,0.17,;d5775,0.11,wailing-caverns;d3674,0.09,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
+15210		d12432,2.17,;d11519,0.72,ragefire-chasm;d1726,0.68,;d3634,0.55,;d619,0.52,;d11517,0.48,ragefire-chasm;d594,0.39,;d1725,0.37,deadmines;d3864,,shadowfang-keep;o3642,1.9;o152608,1.9;o152618,1.9;o2847,;o2849,;o2850,;w11,60
+15211		d2332,3.92,;d3295,0.48,;d4789,0.29,;d4803,0.25,;d436,0.22,;d4802,0.18,;d4788,0.17,;d5932,0.17,;d5775,0.11,wailing-caverns;d3864,0.1,shadowfang-keep;d3674,0.09,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 15212		d1038,3.57,;d12902,0.2,blackfathom-deeps;d533,0.17,;d787,0.17,;d6231,0.16,;d1666,0.15,stormwind-stockade;d1717,0.14,stormwind-stockade;d210,0.11,;d12876,0.1,blackfathom-deeps;d4438,,razorfen-kraul;d6168,,razorfen-kraul;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 15213		d1114,0.56,;d2254,0.29,;d2588,0.27,;d4845,0.25,;d4856,0.23,;d2590,0.21,;d2415,0.19,;d879,0.17,;d4846,0.17,;d2558,0.16,;o153462,0.37;o2714,;o2855,;o2857,;o4149,;o105570,;w30,60
 15214		d875,20,;d2306,12.5,;d2320,1.08,;d742,0.63,;d1144,0.27,;d2717,0.27,;d2585,0.25,;d2571,0.23,;d2287,0.2,;d13718,0.19,;d4542,0.08,scarlet-monastery;d7023,,uldaman;d7274,,zulfarrak;o153462,0.25;o2855,;o2857,;o4149,;o105570,;o105578,;w34,60
 15215		d1081,3.16,;d672,2.5,;d5855,0.34,;d746,0.24,;d7272,0.21,zulfarrak;d7604,0.16,zulfarrak;d10081,0.13,zulfarrak;d10082,0.12,zulfarrak;d7796,0.1,zulfarrak;d7274,0.07,zulfarrak;d7795,0.07,zulfarrak;d7023,,uldaman;d10080,,zulfarrak;d13739,,maraudon;o141979,3.4;o142184,1.3;o2855,;o2857,;o4149,;o105570,;w38,55
 15216		d1822,0.86,;d5280,0.3,sunken-temple;d8892,0.19,blackrock-depths;d8912,0.18,blackrock-depths;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.5;o153462,0.01;o153451,;o153453,;o153454,;o181798,;w8,63
 15217		d9045,0.27,blackrock-spire;d8911,0.11,blackrock-depths;d9476,0.11,blackrock-depths;d11355,0.1,;d9198,0.08,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
-15218		d10258,16.67,blackrock-spire;d1832,2.44,;d11355,0.81,;d9442,0.68,blackrock-depths;d9198,0.14,blackrock-spire;d9476,0.11,blackrock-depths;d9264,0.06,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.5;o153462,0.13;o153453,;o153454,;o153463,;o153464,;w50,62
-15219		d10258,0.76,blackrock-spire;d10683,0.47,blackrock-spire;d9817,0.38,blackrock-spire;d13996,0.35,blackwing-lair;d11032,0.29,stratholme;d10366,0.24,blackrock-spire;d10499,0.17,scholomance;d9198,0.15,blackrock-spire;d10318,0.09,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d12460,,blackwing-lair;o160845,0.7;o153462,0.1;o176224,0.1;o153453,;o153454,;o153463,;w40,63
-15220		d12496,3.57,;d10371,0.77,blackrock-spire;d12460,0.62,blackwing-lair;d10372,0.29,blackrock-spire;d13996,0.19,blackwing-lair;d10318,0.15,blackrock-spire;d11032,0.13,stratholme;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
-15221		d6109,5.77,;d11583,3.11,blackwing-lair;d10184,2.92,onyxias-lair;d15114,2.78,zulfarrak;d14889,1.89,;d12460,0.17,blackwing-lair;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
+15218		d10258,16.67,blackrock-spire;d1832,2.44,;d11355,0.81,;d9442,0.68,blackrock-depths;d9198,0.14,blackrock-spire;d9476,0.11,blackrock-depths;d9264,0.06,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,0.5;o153462,0.13;o153453,;o153454,;o153463,;o153464,;w50,62
+15219		d10258,0.76,blackrock-spire;d10683,0.47,blackrock-spire;d9817,0.38,blackrock-spire;d11032,0.29,stratholme;d10366,0.24,blackrock-spire;d10499,0.17,scholomance;d9198,0.15,blackrock-spire;d10318,0.09,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;o160845,0.7;o153462,0.1;o176224,0.1;o153453,;o153454,;o153463,;w40,63
+15220		d12496,3.57,;d10371,0.77,blackrock-spire;d10372,0.29,blackrock-spire;d10318,0.15,blackrock-spire;d11032,0.13,stratholme;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+15221		d6109,5.77,;d10184,2.92,onyxias-lair;d15114,2.78,zulfarrak;d14889,1.89,;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
 15222		d3295,2.9,;d3864,0.51,shadowfang-keep;d1726,0.48,;d3452,0.47,;d1179,0.44,;d391,0.24,;d1725,0.21,deadmines;d1763,0.13,deadmines;d646,0.12,deadmines;d11517,0.06,ragefire-chasm;d11519,0.05,ragefire-chasm;o3642,0.7;o152608,0.7;o152618,0.7;o2847,;o2849,;o2850,;w12,60
-15223		d3472,0.76,;d6213,0.31,;d335,0.26,;d1947,0.25,;d4789,0.2,;d2403,0.17,;d4887,0.04,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
-15224		d4831,0.35,blackfathom-deeps;d6208,0.28,;d2451,0.21,;d6213,0.21,;d4274,0.15,shadowfang-keep;d4096,0.13,;d429,0.11,;d12902,0.07,blackfathom-deeps;d1663,0.04,stormwind-stockade;d4278,0.04,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+15223		d3472,0.76,;d6213,0.31,;d335,0.26,;d1947,0.25,;d4789,0.2,;d2403,0.17,;d4887,0.04,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.17;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+15224		d4831,0.35,blackfathom-deeps;d6208,0.28,;d2451,0.21,;d6213,0.21,;d4274,0.15,shadowfang-keep;d4096,0.13,;d429,0.11,;d12902,0.07,blackfathom-deeps;d1663,0.04,stormwind-stockade;d4278,0.04,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.13;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 15225		d4428,0.88,razorfen-kraul;d4421,0.41,razorfen-kraul;d4422,0.14,razorfen-kraul;d4280,0.14,;d4284,0.11,;d3983,0.08,scarlet-monastery;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.53;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 15226		d2258,14.29,;d694,0.73,;d2558,0.71,;d2569,0.45,;d875,0.43,;d2255,0.37,;d2254,0.3,;d4856,0.27,;d4845,0.24,;o153462,0.34;o2855,;o2857,;o4149,;o105570,;o105578,;w30,60
 15227		d5708,7.69,sunken-temple;d1822,0.75,;d5259,0.17,sunken-temple;d5280,0.14,sunken-temple;d5485,0.07,;d8912,0.06,blackrock-depths;d5271,0.04,sunken-temple;d8921,0.04,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.04;o4149,;o153451,;o153453,;w8,62
 15228		d5708,2.17,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
-15229		d14889,5.68,;d6109,4.44,;d11583,3.16,blackwing-lair;d15114,3.04,zulfarrak;d10184,2.99,onyxias-lair;d11355,1.19,;d9438,0.64,blackrock-depths;d9198,0.43,blackrock-spire;d9476,0.11,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153451,;o153453,;o153454,;o153463,;o153464,;w47,63
-15230		d1947,12.5,;d5932,5.13,;d6213,0.31,;d6208,0.27,;d4887,0.17,blackfathom-deeps;d12902,0.13,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+15229		d14889,5.68,;d6109,4.44,;d15114,3.04,zulfarrak;d10184,2.99,onyxias-lair;d11355,1.19,;d9438,0.64,blackrock-depths;d9198,0.43,blackrock-spire;d9476,0.11,blackrock-depths;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153451,;o153453,;o153454,;o153463,;o153464,;w47,63
+15230		d1947,12.5,;d5932,5.13,;d6213,0.31,;d6208,0.27,;d4887,0.17,blackfathom-deeps;d12902,0.13,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.15;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 15231		d1054,0.23,;d1754,0.23,;d4285,0.21,;d4282,0.19,;d2345,0.17,;d4280,0.17,;d1053,0.13,;d1716,0.09,stormwind-stockade;d1717,0.08,stormwind-stockade;d12876,0.07,blackfathom-deeps;d4438,0.04,razorfen-kraul;d6168,,razorfen-kraul;o153462,0.46;o2852,;o2855,;o2857,;o3703,;o4095,;w24,60
 15232		d755,12.5,;d688,1.22,;d3984,0.2,;d4438,0.16,razorfen-kraul;d1054,0.15,;d4284,0.13,;d7079,0.04,gnomeregan;d1716,,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.55;o75299,;o2852,;o2855,;o2857,;o3703,;w27,60
 15233		d2558,2.34,;d875,2.06,;d2571,0.36,;d4685,0.34,;d2585,0.33,;d2287,0.3,;d2570,0.27,;o153462,0.31;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
@@ -5530,61 +5533,61 @@ ns.DATA.sources = {
 15235		d7795,2.33,zulfarrak;d1653,0.42,;d7272,0.09,zulfarrak;d5259,0.06,sunken-temple;d7274,0.05,zulfarrak;d7604,0.04,zulfarrak;d5708,,sunken-temple;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,62
 15236		d5708,2.17,sunken-temple;d1815,0.46,;d5280,0.17,sunken-temple;d8892,0.16,blackrock-depths;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.8;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
 15237		d9476,8.33,blackrock-depths;d7138,2.86,;d1796,0.56,;d9198,0.32,blackrock-spire;d9045,0.28,blackrock-spire;d9239,0.25,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w47,61
-15238		d1813,1.54,;d1883,0.61,;d9197,0.39,blackrock-spire;d10683,0.39,blackrock-spire;d9264,0.2,blackrock-spire;d10499,0.08,scholomance;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,1;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w40,63
-15239		d12496,3.57,;d10439,2.39,stratholme;d10366,0.45,blackrock-spire;d10319,0.35,blackrock-spire;d10372,0.35,blackrock-spire;d10318,0.33,blackrock-spire;d10371,0.33,blackrock-spire;d13996,0.22,blackwing-lair;d10503,0.08,scholomance;d11032,0.07,stratholme;d10499,0.04,scholomance;d12460,,blackwing-lair;w40,63
-15240		d6109,6.66,;d10372,5,blackrock-spire;d10184,2.88,onyxias-lair;d11583,2.87,blackwing-lair;d15114,2.83,zulfarrak;d12460,0.24,blackwing-lair;d10371,0.21,blackrock-spire;d10318,0.03,blackrock-spire;w58,63
+15238		d1813,1.54,;d1883,0.61,;d9197,0.39,blackrock-spire;d10683,0.39,blackrock-spire;d9264,0.2,blackrock-spire;d10499,0.08,scholomance;d9198,0.06,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,1;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w40,63
+15239		d12496,3.57,;d10439,2.39,stratholme;d10366,0.45,blackrock-spire;d10319,0.35,blackrock-spire;d10372,0.35,blackrock-spire;d10318,0.33,blackrock-spire;d10371,0.33,blackrock-spire;d10503,0.08,scholomance;d11032,0.07,stratholme;d10499,0.04,scholomance;w40,63
+15240		d6109,6.66,;d10372,5,blackrock-spire;d10184,2.88,onyxias-lair;d15114,2.83,zulfarrak;d10371,0.21,blackrock-spire;d10318,0.03,blackrock-spire;w58,63
 15241		d3833,3.33,;d3434,0.63,;d12902,0.47,blackfathom-deeps;d6208,0.31,;d6231,0.22,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.1;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 15242		d1038,3.57,;d2345,2.08,;d688,0.29,;d1053,0.28,;d1054,0.28,;d4285,0.27,;d2346,0.26,;d4438,0.13,razorfen-kraul;d1716,0.12,stormwind-stockade;d1717,0.1,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.11;o2849,;o2850,;o2852,;o2855,;o2857,;w24,60
 15243		d2254,0.29,;d4845,0.28,;d2569,0.25,;d2588,0.24,;d4856,0.24,;d4846,0.19,;d2590,0.17,;d4844,0.17,;d2558,0.16,;d6487,0.04,scarlet-monastery;o153462,0.36;o2714,;o2855,;o2857,;o4149,;o105570,;w30,60
 15244		d742,1.54,;d2320,1.3,;d765,1.14,;d2763,0.22,;d1081,0.19,;d4506,0.17,;d2571,0.15,;d1561,0.14,;d4685,0.13,;d7023,0.12,uldaman;d3975,0.05,scarlet-monastery;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;o141979,2.3;o2855,;o2857,;o4149,;o105570,;o105578,;w36,59
 15245		d5708,0.59,sunken-temple;d5280,0.49,sunken-temple;d8912,0.24,blackrock-depths;d5271,0.14,sunken-temple;d5259,0.13,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d11120,,stratholme;d13738,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;o153454,;w8,63
-15246		d12496,7.14,;d10371,0.4,blackrock-spire;d12460,0.34,blackwing-lair;d13996,0.15,blackwing-lair;d10318,0.14,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-15247		d6109,5.4,;d11583,3.12,blackwing-lair;d15114,2.88,zulfarrak;d10184,2.87,onyxias-lair;d14890,2.31,;d12460,0.23,blackwing-lair;d10318,0.04,blackrock-spire;w58,63
-15248		d3295,0.81,;d3653,0.47,wailing-caverns;d3865,0.45,shadowfang-keep;d4788,0.4,;d4802,0.4,;d391,0.28,;d646,0.19,deadmines;d5775,0.1,wailing-caverns;d3673,0.09,wailing-caverns;d1725,0.07,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w14,60
+15246		d12496,7.14,;d10371,0.4,blackrock-spire;d10318,0.14,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+15247		d6109,5.4,;d15114,2.88,zulfarrak;d10184,2.87,onyxias-lair;d14890,2.31,;d10318,0.04,blackrock-spire;w58,63
+15248		d3295,0.81,;d3653,0.47,wailing-caverns;d3865,0.45,shadowfang-keep;d4788,0.4,;d4802,0.4,;d391,0.28,;d3864,0.24,shadowfang-keep;d646,0.19,deadmines;d5775,0.1,wailing-caverns;d3673,0.09,wailing-caverns;d1725,0.07,deadmines;d1716,,stormwind-stockade;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w14,60
 15249		d3833,6.25,;d3987,1.02,;d1041,0.47,;d12902,0.34,blackfathom-deeps;d6208,0.22,;d6213,0.15,;d6231,0.14,;d429,0.12,;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.1;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 15250		d4282,11.11,;d4285,1.89,;d4284,1.37,;d1054,0.21,;d4438,0.04,razorfen-kraul;d1716,0.02,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.44;o75299,;o2852,;o2855,;o2857,;o3703,;w27,60
 15251		d2691,0.28,;d7023,0.12,uldaman;d742,0.12,;d1561,0.12,;d2717,0.07,;d4506,0.07,;d751,0.05,;d1551,0.05,;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10082,,zulfarrak;o141979,3.2;o142184,0.4;o2855,;o2857,;o4149,;o105570,;w36,59
 15252		d5708,7.69,sunken-temple;d7272,1.72,zulfarrak;d7795,0.43,zulfarrak;d5259,0.12,sunken-temple;d1822,0.1,;d5485,0.1,;d8912,0.07,blackrock-depths;d8921,0.06,blackrock-depths;d7274,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,62
 15253		d1822,1.2,;d5280,0.25,sunken-temple;d8892,0.15,blackrock-depths;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.5;o153451,;o153453,;o153454,;o181798,;w46,62
 15254		d1826,1.82,;d9045,0.21,blackrock-spire;d8905,0.17,blackrock-depths;d9476,0.16,blackrock-depths;d9198,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-15255		d1813,1.96,;d1826,0.58,;d9678,0.44,blackrock-depths;d9197,0.36,blackrock-spire;d9264,0.25,blackrock-spire;d9198,0.11,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.12;o176224,0.1;o153453,;o153454,;o153463,;w50,62
-15256		d9198,0.65,blackrock-spire;d10683,0.51,blackrock-spire;d10258,0.49,blackrock-spire;d11032,0.49,stratholme;d13996,0.33,blackwing-lair;d10499,0.17,scholomance;d10318,0.14,blackrock-spire;d11120,0.11,stratholme;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o160845,1;o176224,0.3;o153462,0.13;o153453,;o153454,;o153463,;w40,63
-15257		d10371,0.81,blackrock-spire;d10372,0.32,blackrock-spire;d12460,0.3,blackwing-lair;d13996,0.17,blackwing-lair;d10318,0.16,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
-15258		d6109,5.47,;d15114,3.07,zulfarrak;d11583,3.03,blackwing-lair;d10184,2.97,onyxias-lair;d12460,0.16,blackwing-lair;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
-15259		d335,0.35,;d12902,0.34,blackfathom-deeps;d6208,0.27,;d6213,0.24,;d433,0.17,;d2451,0.17,;d4831,0.13,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+15255		d1813,1.96,;d1826,0.58,;d9678,0.44,blackrock-depths;d9197,0.36,blackrock-spire;d9264,0.25,blackrock-spire;d9198,0.11,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,0.7;o153462,0.12;o176224,0.1;o153453,;o153454,;o153463,;w50,62
+15256		d9198,0.65,blackrock-spire;d10683,0.51,blackrock-spire;d10258,0.49,blackrock-spire;d11032,0.49,stratholme;d10499,0.17,scholomance;d10318,0.14,blackrock-spire;d11120,0.11,stratholme;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o160845,1;o176224,0.3;o153462,0.13;o153453,;o153454,;o153463,;w40,63
+15257		d10371,0.81,blackrock-spire;d10372,0.32,blackrock-spire;d10318,0.16,blackrock-spire;d10499,0.04,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;o181804,;w40,63
+15258		d6109,5.47,;d15114,3.07,zulfarrak;d10184,2.97,onyxias-lair;d10371,0.12,blackrock-spire;d10318,,blackrock-spire;w58,63
+15259		d335,0.35,;d12902,0.34,blackfathom-deeps;d6208,0.27,;d6213,0.24,;d433,0.17,;d2451,0.17,;d4831,0.13,blackfathom-deeps;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 15260		d768,0.67,;d2558,0.33,;d2569,0.29,;d2256,0.27,;d2570,0.25,;d2255,0.18,;d2417,0.17,;d4856,0.15,;d875,0.13,;d2254,0.13,;o153462,0.35;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 15261		d2585,0.48,;d2571,0.26,;d2287,0.22,;d2570,0.2,;d13718,0.19,;d4845,0.18,;d2783,0.16,;d7356,0.14,razorfen-downs;d6487,0.03,scarlet-monastery;d7023,,uldaman;d7274,,zulfarrak;o153462,0.29;o2855,;o2857,;o4149,;o105570,;o105578,;w33,60
 15262		d7809,1.85,;d7796,0.32,zulfarrak;d7274,0.15,zulfarrak;d1564,0.13,;d7604,0.1,zulfarrak;d7272,0.08,zulfarrak;d6190,0.08,;d7795,0.05,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.01;o4149,;o153451,;o153453,;w8,61
 15263		d1815,0.46,;d5280,0.43,sunken-temple;d8912,0.19,blackrock-depths;d5259,0.16,sunken-temple;d2521,0.15,;d5271,0.14,sunken-temple;d5708,0.07,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
-15264		d1785,0.34,;d9198,0.28,blackrock-spire;d9266,0.19,blackrock-spire;d9239,0.16,blackrock-spire;d8908,0.12,blackrock-depths;d9045,0.11,blackrock-spire;d1826,0.11,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;o160845,0.5;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w50,62
-15265		d1826,2.94,;d9678,2.5,blackrock-depths;d10258,0.54,blackrock-spire;d1813,0.49,;d9197,0.24,blackrock-spire;d9264,0.19,blackrock-spire;d10499,0.11,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,0.3;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w40,63
-15266		d10439,2.36,stratholme;d10372,0.57,blackrock-spire;d10371,0.53,blackrock-spire;d10366,0.49,blackrock-spire;d10317,0.39,blackrock-spire;d10318,0.29,blackrock-spire;d13996,0.22,blackwing-lair;d11032,0.13,stratholme;d10499,0.04,scholomance;d10503,,scholomance;d12460,,blackwing-lair;w40,63
-15267		d6109,5.25,;d11583,3.23,blackwing-lair;d15114,3.15,zulfarrak;d10184,3.07,onyxias-lair;d14889,2.43,;d11032,1.64,stratholme;d12460,0.53,blackwing-lair;d13996,0.12,blackwing-lair;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
-15268		d250484,6.25,ruins-of-lordaeron;d11519,0.74,ragefire-chasm;d5865,0.56,;d1725,0.53,deadmines;d11517,0.52,ragefire-chasm;d1726,0.48,;d3634,0.44,;d594,0.39,;d619,0.38,;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
-15269		d3237,2.38,;d2403,0.87,;d335,0.44,;d1947,0.25,;d6213,0.18,;d4096,0.15,;d639,0.04,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
+15264		d1785,0.34,;d9198,0.28,blackrock-spire;d9266,0.19,blackrock-spire;d9239,0.16,blackrock-spire;d8908,0.12,blackrock-depths;d9045,0.11,blackrock-spire;d1826,0.11,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;o160845,0.5;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w50,62
+15265		d1826,2.94,;d9678,2.5,blackrock-depths;d10258,0.54,blackrock-spire;d1813,0.49,;d9197,0.24,blackrock-spire;d9264,0.19,blackrock-spire;d10499,0.11,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;o160845,0.3;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w40,63
+15266		d10439,2.36,stratholme;d10372,0.57,blackrock-spire;d10371,0.53,blackrock-spire;d10366,0.49,blackrock-spire;d10317,0.39,blackrock-spire;d10318,0.29,blackrock-spire;d11032,0.13,stratholme;d10499,0.04,scholomance;d10503,,scholomance;w40,63
+15267		d6109,5.25,;d15114,3.15,zulfarrak;d10184,3.07,onyxias-lair;d14889,2.43,;d11032,1.64,stratholme;d10318,0.06,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d10499,,scholomance;w40,63
+15268		d250484,6.25,ruins-of-lordaeron;d11519,0.74,ragefire-chasm;d5865,0.56,;d1725,0.53,deadmines;d11517,0.52,ragefire-chasm;d1726,0.48,;d3634,0.44,;d594,0.39,;d619,0.38,;d3864,,shadowfang-keep;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+15269		d3237,2.38,;d2403,0.87,;d335,0.44,;d1947,0.25,;d6213,0.18,;d4096,0.15,;d639,0.04,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.19;o2847,;o2849,;o2850,;o2852,;o2855,;w18,34
 15270		d7809,0.95,;d7796,0.19,zulfarrak;d7272,0.11,zulfarrak;d7274,0.1,zulfarrak;d7604,0.08,zulfarrak;d2929,0.04,;d1653,0.03,;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;w8,61
-15271		d1832,3.03,;d9678,0.44,blackrock-depths;d9198,0.21,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.9;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w50,62
-15272		d9239,0.69,blackrock-spire;d9264,0.62,blackrock-spire;d10258,0.54,blackrock-spire;d10683,0.35,blackrock-spire;d9817,0.33,blackrock-spire;d13996,0.32,blackwing-lair;d10366,0.29,blackrock-spire;d10372,0.23,blackrock-spire;d10499,0.14,scholomance;d11120,0.11,stratholme;d10318,0.1,blackrock-spire;d11032,0.07,stratholme;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d12460,,blackwing-lair;o160845,1.6;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w40,63
-15273		d12496,7.14,;d6109,5.7,;d15114,3.22,zulfarrak;d11583,2.93,blackwing-lair;d10184,2.89,onyxias-lair;d14890,2.14,;d12460,0.57,blackwing-lair;d11032,0.13,stratholme;d10318,0.11,blackrock-spire;d13996,0.11,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
+15271		d1832,3.03,;d9678,0.44,blackrock-depths;d9198,0.21,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.9;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w50,62
+15272		d9239,0.69,blackrock-spire;d9264,0.62,blackrock-spire;d10258,0.54,blackrock-spire;d10683,0.35,blackrock-spire;d9817,0.33,blackrock-spire;d10366,0.29,blackrock-spire;d10372,0.23,blackrock-spire;d10499,0.14,scholomance;d11120,0.11,stratholme;d10318,0.1,blackrock-spire;d11032,0.07,stratholme;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;o160845,1.6;o153462,0.11;o153453,;o153454,;o153463,;o153464,;w40,63
+15273		d12496,7.14,;d6109,5.7,;d15114,3.22,zulfarrak;d10184,2.89,onyxias-lair;d14890,2.14,;d11032,0.13,stratholme;d10318,0.11,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;w40,63
 15274		d5708,1.85,sunken-temple;d8892,0.18,blackrock-depths;d5280,0.17,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w46,62
 15275		d9442,4.65,blackrock-depths;d8538,1.32,;d1812,1.01,;d1883,0.66,;d9198,0.14,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;o179697,0.8;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w47,61
-15276		d8578,2.9,;d10258,0.43,blackrock-spire;d10683,0.43,blackrock-spire;d9197,0.29,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.08,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;o160845,1;o153462,0.12;o176224,0.1;o153453,;o153454,;o153463,;w40,63
-15278		d6109,5.62,;d10184,3.07,onyxias-lair;d11583,2.9,blackwing-lair;d15114,2.54,zulfarrak;d11120,2.48,stratholme;d10439,1.35,stratholme;d10366,0.61,blackrock-spire;d13996,0.58,blackwing-lair;d10318,0.33,blackrock-spire;d12460,0.26,blackwing-lair;d10503,0.15,scholomance;d11032,0.13,stratholme;d10499,0.11,scholomance;o160845,1.4;o153462,0.09;o153453,;o153454,;o153463,;o153464,;w40,63
+15276		d8578,2.9,;d10258,0.43,blackrock-spire;d10683,0.43,blackrock-spire;d9197,0.29,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.08,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11032,,stratholme;d11120,,stratholme;o160845,1;o153462,0.12;o176224,0.1;o153453,;o153454,;o153463,;w40,63
+15278		d6109,5.62,;d10184,3.07,onyxias-lair;d15114,2.54,zulfarrak;d11120,2.48,stratholme;d10439,1.35,stratholme;d10366,0.61,blackrock-spire;d10318,0.33,blackrock-spire;d10503,0.15,scholomance;d11032,0.13,stratholme;d10499,0.11,scholomance;o160845,1.4;o153462,0.09;o153453,;o153454,;o153463,;o153464,;w40,63
 15279		d1831,2,;d5280,0.52,sunken-temple;d5708,0.43,sunken-temple;d8912,0.17,blackrock-depths;d8892,0.16,blackrock-depths;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,1;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w8,63
 15280		d7048,5.56,;d7138,2.86,;d1822,0.6,;d5280,0.19,sunken-temple;d5708,0.16,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o179697,0.8;o153462,0.02;o153451,;o153453,;o153454,;o181798,;w46,62
-15281		d9197,0.27,blackrock-spire;d9266,0.26,blackrock-spire;d9438,0.21,blackrock-depths;d9029,0.16,blackrock-depths;d10258,0.16,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.08,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;d13996,,blackwing-lair;o160845,1.2;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w50,62
-15282		d10439,1.34,stratholme;d10372,0.77,blackrock-spire;d10258,0.67,blackrock-spire;d13996,0.56,blackwing-lair;d10366,0.54,blackrock-spire;d11032,0.43,stratholme;d10318,0.36,blackrock-spire;d10499,0.12,scholomance;d11120,0.11,stratholme;d10503,,scholomance;d12460,,blackwing-lair;o160845,1.2;o153462,0.14;o153453,;o153454,;o153463,;o153464,;w40,63
-15283		d6109,3.99,;d10184,3.02,onyxias-lair;d11583,2.99,blackwing-lair;d15114,2.91,zulfarrak;d12460,0.29,blackwing-lair;d10318,0.07,blackrock-spire;w58,63
+15281		d9197,0.27,blackrock-spire;d9266,0.26,blackrock-spire;d9438,0.21,blackrock-depths;d9029,0.16,blackrock-depths;d10258,0.16,blackrock-spire;d9264,0.13,blackrock-spire;d10499,0.08,scholomance;d9198,0.03,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d11120,,stratholme;o160845,1.2;o153462,0.1;o153453,;o153454,;o153463,;o153464,;w50,62
+15282		d10439,1.34,stratholme;d10372,0.77,blackrock-spire;d10258,0.67,blackrock-spire;d10366,0.54,blackrock-spire;d11032,0.43,stratholme;d10318,0.36,blackrock-spire;d10499,0.12,scholomance;d11120,0.11,stratholme;d10503,,scholomance;o160845,1.2;o153462,0.14;o153453,;o153454,;o153463,;o153464,;w40,63
+15283		d6109,3.99,;d10184,3.02,onyxias-lair;d15114,2.91,zulfarrak;d10318,0.07,blackrock-spire;w58,63
 15284		d1038,1.11,;d4282,0.51,;d2346,0.4,;d1053,0.37,;d2345,0.33,;d4280,0.31,;d4281,0.31,;d4285,0.25,;d1716,0.2,stormwind-stockade;d1717,0.19,stormwind-stockade;d4438,0.18,razorfen-kraul;d6168,0.16,razorfen-kraul;d4829,0.02,blackfathom-deeps;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.07;o2849,;o2850,;o2852,;o2855,;o3714,;w23,61
 15285		d4438,2.44,razorfen-kraul;d1054,0.17,;d2346,0.14,;d1053,0.13,;d4284,0.13,;d1716,0.04,stormwind-stockade;d1717,,stormwind-stockade;o153462,0.45;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 15286		d2415,4.35,;d4844,0.25,;d4846,0.25,;d2590,0.2,;d2558,0.16,;d4856,0.15,;d877,0.13,;d2254,0.13,;d938,0.11,;d740,0.09,;o153462,0.47;o2852,;o2855,;o2857,;o4095,;o4096,;w28,60
 15287		d10080,8.33,zulfarrak;d6190,2.08,;d746,0.24,;d7272,0.15,zulfarrak;d7274,0.13,zulfarrak;d1081,0.13,;d7023,0.12,uldaman;d7604,0.12,zulfarrak;d7796,0.12,zulfarrak;d10082,0.06,zulfarrak;d7795,0.04,zulfarrak;d10081,,zulfarrak;d13739,,maraudon;o141979,2.4;o142184,0.4;o2855,;o2857,;o4149,;o105570,;w38,55
-15288		d10439,2.53,stratholme;d10371,0.58,blackrock-spire;d10318,0.32,blackrock-spire;d13996,0.23,blackwing-lair;d11032,0.07,stratholme;d10503,0.04,scholomance;d10499,0.03,scholomance;d12460,,blackwing-lair;w40,63
-15289		d6109,4.81,;d14889,3.24,;d11583,2.97,blackwing-lair;d10184,2.9,onyxias-lair;d15114,2.89,zulfarrak;d14890,2.14,;d12460,0.15,blackwing-lair;d10318,,blackrock-spire;w58,63
+15288		d10439,2.53,stratholme;d10371,0.58,blackrock-spire;d10318,0.32,blackrock-spire;d11032,0.07,stratholme;d10503,0.04,scholomance;d10499,0.03,scholomance;w40,63
+15289		d6109,4.81,;d14889,3.24,;d10184,2.9,onyxias-lair;d15114,2.89,zulfarrak;d14890,2.14,;d10318,,blackrock-spire;w58,63
 15291		d5280,0.58,sunken-temple;d8892,0.17,blackrock-depths;d8912,0.16,blackrock-depths;d5259,0.14,sunken-temple;d5271,0.13,sunken-temple;d5708,0.09,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o179697,0.3;o153462,0.02;o153451,;o153453,;o153454,;o153463,;w8,63
 15294		d1831,1.33,;d1806,0.59,;d5280,0.17,sunken-temple;d8905,0.17,blackrock-depths;d5708,0.07,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;o153462,0.02;o153451,;o153453,;o153454,;o153463,;o153464,;w46,62
 15295		d1831,0.8,;d1826,0.58,;d1806,0.48,;d9476,0.21,blackrock-depths;d9198,0.19,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10499,,scholomance;o179697,0.5;o153451,;o153453,;o153454,;o153463,;o153464,;w47,61
-15296		d12460,0.51,blackwing-lair;d10372,0.22,blackrock-spire;d10318,0.14,blackrock-spire;d13996,0.11,blackwing-lair;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+15296		d10372,0.22,blackrock-spire;d10318,0.14,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
 15297		d3226,0.7,;d5785,0.6,;d2014,0.48,;d3056,0.38,;d3225,0.38,;d6789,0.36,;d2973,0.34,;d3227,0.33,;o2039,0.2;w7,17
 15298		d11519,0.09,ragefire-chasm;d3535,0.09,;d3634,0.05,;d3051,0.04,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11517,,ragefire-chasm;o2039,0.06;w7,18
 15299		d5823,0.74,;d3228,0.44,;d2020,0.36,;d2973,0.34,;d2014,0.33,;d2070,0.33,;d3196,0.32,;d5807,0.32,;d3131,0.31,;d3227,0.3,;w7,17
@@ -5592,27 +5595,27 @@ ns.DATA.sources = {
 15301		d12319,1.3,;d11320,0.38,ragefire-chasm;d12138,0.35,;d2191,0.34,;d11321,0.27,ragefire-chasm;d10157,0.26,;d3243,0.24,;d6909,0.24,;d7318,0.24,;d11319,0.23,ragefire-chasm;o2039,0.08;w8,17
 15302		d2166,0.88,;d5823,0.74,;d2070,0.52,;d3415,0.4,;d3227,0.33,;d2968,0.32,;d6133,0.32,;d2001,0.31,;d5785,0.3,;o2039,0.18;w7,17
 15303		d3634,0.08,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.06;w7,60
-15304		d11519,0.37,ragefire-chasm;d3634,0.27,;d11517,0.26,ragefire-chasm;d5865,0.19,;d11520,0.17,ragefire-chasm;d11518,0.11,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-15305		d3295,1.29,;d3655,0.25,;d11517,0.24,ragefire-chasm;d3634,0.15,;d11519,0.07,ragefire-chasm;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-15306		d11517,0.56,ragefire-chasm;d11519,0.33,ragefire-chasm;d3634,0.27,;d11520,0.18,ragefire-chasm;d3535,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-15307		d3236,1.89,;d3295,0.64,;d3673,0.31,wailing-caverns;d4788,0.17,;d4802,0.13,;d11517,0.11,ragefire-chasm;d1725,,deadmines;d11519,,ragefire-chasm;w12,60
-15308		d11519,0.19,ragefire-chasm;d3634,0.19,;d11517,0.11,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
+15304		d11519,0.37,ragefire-chasm;d3634,0.27,;d11517,0.26,ragefire-chasm;d5865,0.19,;d11520,0.17,ragefire-chasm;d11518,0.11,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+15305		d3295,1.29,;d3655,0.25,;d11517,0.24,ragefire-chasm;d3634,0.15,;d11519,0.07,ragefire-chasm;d3715,0.01,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15306		d11517,0.56,ragefire-chasm;d11519,0.33,ragefire-chasm;d3634,0.27,;d11520,0.18,ragefire-chasm;d3535,0.18,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+15307		d3236,1.89,;d3295,0.64,;d3673,0.31,wailing-caverns;d4788,0.17,;d4802,0.13,;d11517,0.11,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;d11519,,ragefire-chasm;w12,60
+15308		d11519,0.19,ragefire-chasm;d3634,0.19,;d11517,0.11,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 15309		d3634,0.22,;d11517,0.13,ragefire-chasm;d11519,0.12,ragefire-chasm;d3051,0.07,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;w7,60
-15310		d3295,2.74,;d3655,0.47,;d11517,0.11,ragefire-chasm;d3634,0.1,;d11519,0.07,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-15311		d4789,0.22,;d4803,0.21,;d4788,0.17,;d4073,0.1,;d3374,0.09,;d3375,0.09,;d4802,0.09,;d3669,0.04,wailing-caverns;d5775,0.03,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-15312		d3295,1.29,;d4788,0.31,;d4802,0.21,;d5775,0.11,wailing-caverns;d4803,0.09,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15310		d3295,2.74,;d3655,0.47,;d11517,0.11,ragefire-chasm;d3634,0.1,;d11519,0.07,ragefire-chasm;d3715,0.03,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15311		d4789,0.22,;d4803,0.21,;d4788,0.17,;d4073,0.1,;d3374,0.09,;d3375,0.09,;d4802,0.09,;d3669,0.04,wailing-caverns;d5775,0.03,wailing-caverns;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+15312		d3295,1.29,;d4788,0.31,;d4802,0.21,;d5775,0.11,wailing-caverns;d4803,0.09,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
 15313		d5800,0.86,;d3900,0.66,;d5799,0.64,;d5832,0.53,;d3736,0.38,;d3898,0.34,;d3899,0.32,;d5797,0.3,;d4409,0.24,;d4812,0.21,blackfathom-deeps;w19,27
 15322		d769,0.63,;d2571,0.42,;d2256,0.39,;d2570,0.39,;d1151,0.38,;d2585,0.23,;d2287,0.19,;d2569,0.19,;o153462,0.33;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 15323		d5708,10,sunken-temple;d5280,0.27,sunken-temple;d8912,0.19,blackrock-depths;d5271,0.16,sunken-temple;d5259,0.13,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o4149,;o153451,;o153453,;o153454,;w8,63
-15324		d1832,2.44,;d1831,1.33,;d9239,0.2,blackrock-spire;d9264,0.2,blackrock-spire;d9198,0.19,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.14;o176224,0.1;o153453,;o153454,;o153463,;w50,62
-15325		d6584,100,;d6109,4.22,;d15114,3.28,zulfarrak;d11583,2.92,blackwing-lair;d10184,2.69,onyxias-lair;d10439,1.43,stratholme;d13996,0.54,blackwing-lair;d10503,0.41,scholomance;d11032,0.39,stratholme;d10318,0.32,blackrock-spire;d11120,0.15,stratholme;d10499,0.08,scholomance;d12460,,blackwing-lair;o160845,0.3;o153462,0.12;o153453,;o153454,;o153463,;o153464,;w40,63
+15324		d1832,2.44,;d1831,1.33,;d9239,0.2,blackrock-spire;d9264,0.2,blackrock-spire;d9198,0.19,blackrock-spire;d9260,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.7;o153462,0.14;o176224,0.1;o153453,;o153454,;o153463,;w50,62
+15325		d6584,100,;d6109,4.22,;d15114,3.28,zulfarrak;d10184,2.69,onyxias-lair;d10439,1.43,stratholme;d10503,0.41,scholomance;d11032,0.39,stratholme;d10318,0.32,blackrock-spire;d11120,0.15,stratholme;d10499,0.08,scholomance;o160845,0.3;o153462,0.12;o153453,;o153454,;o153463,;o153464,;w40,63
 15326		v734,24811,;v1149,24811,;v1285,24811,;v2084,24811,;v2401,24811,;v2803,24811,;v2806,24811,;v2808,24811,;v2820,24811,;v2908,24811,;v3313,24811,;v3350,24811,;v3409,24811,;v3541,24811,;v3625,24811,;v4203,24811,;v4235,24811,;v4555,24811,;v4592,24811,;v4896,24811,;v5101,24811,;v5120,24811,;v5134,24811,;v7942,24811,;v8139,24811,;v8362,24811,;v11038,24811,;v11555,24811,;v12021,24811,;v12027,24811,;v12246,24811,;v12959,24811,;v12960,24811,;v14624,24811,;v15174,24811,;v43411,24811,;v255895,24811,;v255897,24811,;v259860,24811,;v260343,24811,
 15327		v734,24811,;v1149,24811,;v1285,24811,;v2084,24811,;v2401,24811,;v2803,24811,;v2806,24811,;v2808,24811,;v2820,24811,;v2908,24811,;v3313,24811,;v3350,24811,;v3409,24811,;v3541,24811,;v3625,24811,;v4203,24811,;v4235,24811,;v4555,24811,;v4592,24811,;v4896,24811,;v5101,24811,;v5120,24811,;v5134,24811,;v7942,24811,;v8139,24811,;v8362,24811,;v11038,24811,;v11555,24811,;v12021,24811,;v12027,24811,;v12246,24811,;v12959,24811,;v12960,24811,;v14624,24811,;v15174,24811,;v43411,24811,;v255895,24811,;v255897,24811,;v259860,24811,;v260343,24811,
-15329		d3472,0.65,;d5775,0.32,wailing-caverns;d4789,0.14,;d4096,0.09,;d4803,0.05,;d3434,0.04,;d4788,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-15330		d3434,5.88,;d4803,0.34,;d12902,0.27,blackfathom-deeps;d3833,0.17,;d4073,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
-15331		d3434,0.63,;d4073,0.14,;d4789,0.13,;d3715,0.12,;d4802,0.1,;d4803,0.09,;d4788,0.08,;d3375,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15329		d3472,0.65,;d5775,0.32,wailing-caverns;d4789,0.14,;d4096,0.09,;d4803,0.05,;d3434,0.04,;d4788,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15330		d3434,5.88,;d4803,0.34,;d12902,0.27,blackfathom-deeps;d3833,0.17,;d4073,0.1,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15331		d3434,0.63,;d4073,0.14,;d4789,0.13,;d3715,0.12,;d4802,0.1,;d4803,0.09,;d4788,0.08,;d3375,0.04,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15332		d3375,2.7,;d4096,0.04,;d4803,0.02,;d4041,0.01,;d3374,0,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
-15333		d3452,0.65,;d3295,0.64,;d5932,0.51,;d4803,0.37,;d3654,0.24,wailing-caverns;d4789,0.19,;d4788,0.15,;d4802,0.11,;d3375,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15333		d3452,0.65,;d3295,0.64,;d5932,0.51,;d4803,0.37,;d3654,0.24,wailing-caverns;d4789,0.19,;d4788,0.15,;d4802,0.11,;d3375,0.09,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15334		d12902,0.2,blackfathom-deeps;d4041,0.02,;d4096,0,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 15335		q4813,1
 15336		d4041,0.02,;d4096,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
@@ -5669,8 +5672,8 @@ ns.DATA.sources = {
 15387		d5485,0.02,;d6195,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15388		d6519,0.1,;d7138,0.04,;d6195,0.03,;d6199,0.03,;d5461,0,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 15389		d7138,0.04,;d6199,0.03,;d6195,0.01,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-15390		d7138,1.23,;d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15391		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15390		d7138,1.23,;d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15391		d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15392		d5461,0.01,;d5485,0.01,;d6509,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 15393		d5461,0.13,;d6519,0.1,;d6195,0.04,;d7138,0.04,;d6199,0.03,;d5485,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 15394		d6519,0.02,;d6199,0.01,;d6195,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
@@ -5692,23 +5695,23 @@ ns.DATA.sources = {
 15421		q5944,1
 15424		q5730,1
 15425		d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15426		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15426		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15427		d6199,0.02,;d6519,0.02,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15428		d7138,0.04,;d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15429		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15430		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15431		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15432		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15433		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15434		d6109,4.29,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15435		d6109,4.73,;d7432,0.16,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15436		d6109,4.88,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15437		d6109,5.84,;d14889,3.78,;d14890,1.42,;d7432,0.16,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15438		d6109,5.84,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15439		d6109,5.33,;d14889,3.78,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-15440		d6109,5.18,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15441		d6109,6.66,;d14889,2.43,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15442		d6109,5.77,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
+15428		d7138,0.04,;d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15429		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15430		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15431		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15432		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15433		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15434		d6109,4.29,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15435		d6109,4.73,;d7432,0.16,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15436		d6109,4.88,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15437		d6109,5.84,;d14889,3.78,;d14890,1.42,;d7432,0.16,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15438		d6109,5.84,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15439		d6109,5.33,;d14889,3.78,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d15114,,zulfarrak;w58,63
+15440		d6109,5.18,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15441		d6109,6.66,;d14889,2.43,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15442		d6109,5.77,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
 15443		q5730,1
 15444		q5730,1
 15445		q5730,1
@@ -5748,46 +5751,46 @@ ns.DATA.sources = {
 15484		d3415,0.32,;d13157,0.28,;d2967,0.26,;d2166,0.18,;d3058,0.18,;d4316,0.18,;d2039,0.17,;d2968,0.16,;d2163,0.15,;d2232,0.14,;o2039,0.14;w7,17
 15485		d5822,4.08,;d3051,0.04,;d3634,0.04,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.06;w7,60
 15486		d5822,0.36,;d3051,0.07,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.02;w7,18
-15487		d11517,0.39,ragefire-chasm;d11519,0.25,ragefire-chasm;d3634,0.24,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
-15488		d4788,0.35,;d4789,0.27,;d4802,0.21,;d4803,0.19,;d3236,0.1,;d3374,0.07,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15489		d11519,0.41,ragefire-chasm;d11517,0.22,ragefire-chasm;d3634,0.13,;d11520,0.12,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;w11,60
+15487		d11517,0.39,ragefire-chasm;d11519,0.25,ragefire-chasm;d3634,0.24,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+15488		d4788,0.35,;d4789,0.27,;d4802,0.21,;d4803,0.19,;d3236,0.1,;d3374,0.07,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15489		d11519,0.41,ragefire-chasm;d11517,0.22,ragefire-chasm;d3634,0.13,;d11520,0.12,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d641,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
 15490		d5785,0.58,;d2191,0.5,;d3056,0.38,;d3470,0.34,;d8236,0.34,;d11321,0.3,ragefire-chasm;d3241,0.3,;d3270,0.28,;d3243,0.24,;o2039,0.12;w9,17
 15491		d11517,0.28,ragefire-chasm;d11519,0.19,ragefire-chasm;d3634,0.14,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;w7,60
 15492		d11519,0.26,ragefire-chasm;d11517,0.22,ragefire-chasm;d3634,0.14,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.02;w7,60
-15493		d3295,1.13,;d3715,0.96,;d11517,0.13,ragefire-chasm;d3634,0.1,;d3655,0.1,;d11519,0.09,ragefire-chasm;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-15494		d3715,0.66,;d11517,0.3,ragefire-chasm;d11519,0.21,ragefire-chasm;d3295,0.16,;d3655,0.16,;d3634,0.14,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
+15493		d3295,1.13,;d3715,0.96,;d11517,0.13,ragefire-chasm;d3634,0.1,;d3655,0.1,;d11519,0.09,ragefire-chasm;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15494		d3715,0.66,;d11517,0.3,ragefire-chasm;d11519,0.21,ragefire-chasm;d3295,0.16,;d3655,0.16,;d3634,0.14,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
 15495		d11517,0.22,ragefire-chasm;d11519,0.18,ragefire-chasm;d3634,0.15,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;o2039,0.06;w7,60
 15496		d3295,0.78,;d5842,0.36,;d7016,0.34,;d4011,0.28,;d5932,0.28,;d5762,0.26,wailing-caverns;d3998,0.22,;d4802,0.19,;d4803,0.16,;d3673,0.11,wailing-caverns;w15,23
-15497		d3295,1.61,;d4788,0.17,;d3452,0.08,;d3655,0.07,;d4802,0.06,;d11517,0.04,ragefire-chasm;d3634,0.03,;d11519,0.02,ragefire-chasm;d1725,,deadmines;w12,60
-15498		d3295,0.32,;d3653,0.3,wailing-caverns;d4788,0.24,;d4802,0.19,;d3634,0.17,;d3452,0.11,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15499		d3295,1.45,;d11517,0.11,ragefire-chasm;d11519,0.07,ragefire-chasm;d3634,0.05,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w12,60
-15500		d4803,0.2,;d4789,0.07,;d4096,0.06,;d3987,0.05,;d4831,0.04,blackfathom-deeps;d3434,0.04,;d3375,0.03,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-15501		d11519,0.16,ragefire-chasm;d3655,0.13,;d3634,0.11,;d11517,0.06,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;w11,60
-15502		d3295,3.06,;d4788,0.28,;d4802,0.18,;d3669,0.09,wailing-caverns;d4803,0.08,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15503		d3236,1.89,;d3654,0.48,wailing-caverns;d3452,0.47,;d3295,0.32,;d4789,0.22,;d4803,0.18,;d4788,0.07,;d4802,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
-15504		d3236,0.05,;d3375,0.05,;d4789,0.05,;d4803,0.05,;d3434,0.04,;d4788,0.03,;d3374,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15497		d3295,1.61,;d4788,0.17,;d3452,0.08,;d3655,0.07,;d4802,0.06,;d11517,0.04,ragefire-chasm;d3634,0.03,;d11519,0.02,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15498		d3295,0.32,;d3653,0.3,wailing-caverns;d4788,0.24,;d4802,0.19,;d3634,0.17,;d3452,0.11,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15499		d3295,1.45,;d11517,0.11,ragefire-chasm;d11519,0.07,ragefire-chasm;d3634,0.05,;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15500		d4803,0.2,;d4789,0.07,;d4096,0.06,;d3987,0.05,;d4831,0.04,blackfathom-deeps;d3434,0.04,;d3375,0.03,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15501		d11519,0.16,ragefire-chasm;d3655,0.13,;d3634,0.11,;d11517,0.06,ragefire-chasm;d598,,deadmines;d622,,deadmines;d634,,deadmines;d636,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w11,60
+15502		d3295,3.06,;d4788,0.28,;d4802,0.18,;d3669,0.09,wailing-caverns;d4803,0.08,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15503		d3236,1.89,;d3654,0.48,wailing-caverns;d3452,0.47,;d3295,0.32,;d4789,0.22,;d4803,0.18,;d4788,0.07,;d4802,0.07,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
+15504		d3236,0.05,;d3375,0.05,;d4789,0.05,;d4803,0.05,;d3434,0.04,;d4788,0.03,;d3374,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15505		d3674,0.88,wailing-caverns;d10644,0.46,;d5847,0.44,;d5799,0.42,;d3899,0.32,;d5932,0.28,;d4815,0.2,blackfathom-deeps;d4798,0.18,blackfathom-deeps;d5800,0.18,;d4807,0.16,blackfathom-deeps;w17,25
-15506		d3670,1,wailing-caverns;d3655,0.55,;d3295,0.48,;d4789,0.32,;d4788,0.18,;d4803,0.15,;d4802,0.12,;d3654,0.03,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15507		d3295,4.83,;d11517,3.45,ragefire-chasm;d4788,0.15,;d3452,0.05,;d3715,0.05,;d3634,0.04,;d11519,0.02,ragefire-chasm;d1725,,deadmines;w12,60
-15508		d3295,0.48,;d4788,0.12,;d4802,0.07,;d11517,0.06,ragefire-chasm;d11519,0.04,ragefire-chasm;d1725,,deadmines;w12,60
-15509		d4789,0.29,;d4802,0.29,;d3671,0.25,wailing-caverns;d4788,0.21,;d4803,0.19,;d3374,0.07,;d3670,0.04,wailing-caverns;d3673,0.04,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15510		d3295,0.81,;d4788,0.36,;d4802,0.25,;d4803,0.09,;d3715,0.06,;d4789,0.06,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15511		d4789,0.08,;d4073,0.05,;d4788,0.05,;d4803,0.05,;d4096,0.04,;d3374,0.02,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-15512		d4789,0.06,;d4803,0.05,;d3375,0.04,;d3434,0.04,;d4788,0.04,;d3374,0.03,;d4096,0.02,;d4802,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
-15513		d3375,0.89,;d12902,0.34,blackfathom-deeps;d4096,0.05,;d4803,0.05,;d6243,0.03,blackfathom-deeps;d3374,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15506		d3670,1,wailing-caverns;d3655,0.55,;d3295,0.48,;d4789,0.32,;d4788,0.18,;d4803,0.15,;d4802,0.12,;d3654,0.03,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15507		d3295,4.83,;d11517,3.45,ragefire-chasm;d4788,0.15,;d3452,0.05,;d3715,0.05,;d3634,0.04,;d11519,0.02,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15508		d3295,0.48,;d4788,0.12,;d4802,0.07,;d11517,0.06,ragefire-chasm;d11519,0.04,ragefire-chasm;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15509		d4789,0.29,;d4802,0.29,;d3671,0.25,wailing-caverns;d4788,0.21,;d4803,0.19,;d3374,0.07,;d3670,0.04,wailing-caverns;d3673,0.04,wailing-caverns;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15510		d3295,0.81,;d4788,0.36,;d4802,0.25,;d4803,0.09,;d3715,0.06,;d4789,0.06,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15511		d4789,0.08,;d4073,0.05,;d4788,0.05,;d4803,0.05,;d4096,0.04,;d3374,0.02,;d3375,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15512		d4789,0.06,;d4803,0.05,;d3375,0.04,;d3434,0.04,;d4788,0.04,;d3374,0.03,;d4096,0.02,;d4802,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15513		d3375,0.89,;d12902,0.34,blackfathom-deeps;d4096,0.05,;d4803,0.05,;d6243,0.03,blackfathom-deeps;d3374,0,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 15514		d3987,0.73,;d12902,0.2,blackfathom-deeps;d4041,0.01,;d4096,0.01,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
-15515		d3833,7.14,;d4073,3.7,;d3987,0.11,;d12902,0.07,blackfathom-deeps;d4096,0.05,;d4789,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15515		d3833,7.14,;d4073,3.7,;d3987,0.11,;d12902,0.07,blackfathom-deeps;d4096,0.05,;d4789,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 15516		d4041,0.29,;d4096,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
-15517		d3472,0.76,;d4073,0.05,;d4096,0.05,;d3987,0.03,;d3375,0.02,;d3434,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15517		d3472,0.76,;d4073,0.05,;d4096,0.05,;d3987,0.03,;d3375,0.02,;d3434,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 15518		d6168,0.23,razorfen-kraul;d4438,0.09,razorfen-kraul;d4041,0.01,;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12876,,blackfathom-deeps;o3702,;o3703,;w24,60
-15519		d4073,0.29,;d4789,0.14,;d4788,0.08,;d4803,0.05,;d4802,0.04,;d3374,0.03,;d3375,0.02,;d3434,0.02,;d4096,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15519		d4073,0.29,;d4789,0.14,;d4788,0.08,;d4803,0.05,;d4802,0.04,;d3374,0.03,;d3375,0.02,;d3434,0.02,;d4096,0.02,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15520		d12902,0.07,blackfathom-deeps;d4096,0.04,;d3375,0.02,;d4041,0.01,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 15521		d4041,0.04,;d4829,0.03,blackfathom-deeps;d4096,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
 15522		d12876,0.17,blackfathom-deeps;d4438,0.04,razorfen-kraul;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
 15523		d12876,0.14,blackfathom-deeps;d4041,0.04,;d4096,0.03,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w19,38
 15524		d4438,0.09,razorfen-kraul;d4273,0.04,;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o3703,;w24,60
 15525		d12902,0.13,blackfathom-deeps;d12876,0.07,blackfathom-deeps;d4438,0.04,razorfen-kraul;d4041,0.02,;d4096,0.02,;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;w23,61
-15526		d3472,2.08,;d4887,0.16,blackfathom-deeps;d4789,0.13,;d4096,0.06,;d4803,0.04,;d3375,0.02,;d3374,0.01,;d636,,deadmines;d657,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15526		d3472,2.08,;d4887,0.16,blackfathom-deeps;d4789,0.13,;d4096,0.06,;d4803,0.04,;d3375,0.02,;d3374,0.01,;d636,,deadmines;d657,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 15527		d3833,0.17,;d4096,0.04,;d3472,0.03,;d3987,0.03,;d4041,0.01,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
 15528		d12902,0.07,blackfathom-deeps;d4096,0.02,;d4041,0.01,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 15529		d4438,0.24,razorfen-kraul;d4041,0.22,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d2529,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w23,61
@@ -5899,7 +5902,7 @@ ns.DATA.sources = {
 15637		d13596,0.83,maraudon;d6195,0.02,;d5485,0.01,;d6199,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15638		d5485,0.17,;d5461,0.01,;d6509,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 15639		d5485,0.03,;d6195,0.01,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-15640		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15640		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15641		d7138,1.82,;d5485,0.03,;d6195,0.02,;d6199,0.01,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15642		d12203,0.73,maraudon;d6519,0.04,;d6199,0.03,;d5485,0.01,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 15643		d7274,0.79,zulfarrak;d5461,0.01,;d5485,0.01,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
@@ -5907,51 +5910,51 @@ ns.DATA.sources = {
 15645		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 15646		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 15647		d6519,0.1,;d6199,0.02,;d5485,0.01,;d6195,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-15648		d6519,0.04,;d6199,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15648		d6519,0.04,;d6199,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15649		d6199,0.13,;d6195,0.02,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
-15650		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15651		d6519,0.2,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15650		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15651		d6519,0.2,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15652		d7138,0.65,;d6199,0.62,;d5485,0.02,;d6195,0.01,;d6509,0.01,;d5461,0,;d4857,,uldaman;d5226,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15653		d6519,0.02,;d6195,0.01,;d6199,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
 15654		d7138,0.04,;d6519,0.02,;d6195,0.01,;d6199,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,9999
-15655		d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
+15655		d6199,0.01,;d6519,0.01,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
 15656		d7138,0.04,;d6195,0.01,;d6199,0.01,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15657		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15658		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15657		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15658		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15659		d8578,0.11,;d6195,0.01,;d6519,0,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15660		d7432,0.12,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15660		d7432,0.12,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 15661		d6199,0.02,;d6519,0.02,;d6195,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15662		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15663		d8578,0.06,;d6519,0.03,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15664		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15665		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15666		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15667		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15668		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15669		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15670		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15671		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15672		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15673		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15674		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15675		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15676		d7432,0.17,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15677		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15678		d6109,4.66,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15679		d6109,5.99,;d14890,3.38,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15680		d6109,3.7,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-15681		d14890,4.8,;d6109,4.66,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15682		d14889,4.86,;d6109,3.7,;d14890,3.02,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15683		d6109,6.07,;d14889,3.78,;d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15684		d6109,5.25,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
-15685		d6109,5.7,;d14890,4.09,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15686		d6109,3.55,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d13996,,blackwing-lair;d15114,,zulfarrak;w40,63
-15687		d6109,3.11,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
+15662		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15663		d8578,0.06,;d6519,0.03,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15664		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15665		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10317,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15666		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15667		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15668		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d8907,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15669		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15670		d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15671		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15672		d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15673		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15674		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15675		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15676		d7432,0.17,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15677		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15678		d6109,4.66,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15679		d6109,5.99,;d14890,3.38,;d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15680		d6109,3.7,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
+15681		d14890,4.8,;d6109,4.66,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15682		d14889,4.86,;d6109,3.7,;d14890,3.02,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15683		d6109,6.07,;d14889,3.78,;d7432,0.02,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15684		d6109,5.25,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
+15685		d6109,5.7,;d14890,4.09,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15686		d6109,3.55,;d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d10184,,onyxias-lair;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d15114,,zulfarrak;w40,63
+15687		d6109,3.11,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
 15689		q5821,
 15690		q5501,
 15691		q5943,1
 15692		q5943,1
-15693		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15693		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15694		d6195,0.5,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5291,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
 15695		q5943,1
 15697		q5561,1
@@ -6013,12 +6016,12 @@ ns.DATA.sources = {
 15866		q6124,;q6129,
 15867		q4867,
 15873		q4866,
-15887		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15890		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15887		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15890		d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d8906,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15891		d3833,10,;d3987,0.05,;d4803,0.04,;d4096,0.02,;d4041,0.01,;d3374,0,;d1706,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w19,38
 15892		d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4291,,scarlet-monastery;d4292,,scarlet-monastery;d4293,,scarlet-monastery;d4438,,razorfen-kraul;o3703,;w27,60
-15893		d3295,1.29,;d3674,0.32,wailing-caverns;d4788,0.19,;d4802,0.13,;d4789,0.12,;d1716,,stormwind-stockade;d1725,,deadmines;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
-15894		d4096,0.08,;d12902,0.07,blackfathom-deeps;d636,,deadmines;d657,,deadmines;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
+15893		d3295,1.29,;d3674,0.32,wailing-caverns;d4788,0.19,;d4802,0.13,;d4789,0.12,;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;d12902,,blackfathom-deeps;w14,60
+15894		d4096,0.08,;d12902,0.07,blackfathom-deeps;d636,,deadmines;d657,,deadmines;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w18,34
 15895		d1655,0.35,;d881,0.26,;d1689,0.22,;d43,0.14,;d1117,0.13,;d1133,0.12,;d1545,0.12,;d6927,0.11,;d1555,0.1,;d6846,0.1,;o2844,;o2847,;o106319,;w6,12
 15903		v3361,8117,;v4203,8117,;v7231,8117,;v7976,8117,;v275625,8117,
 15904		v3361,21708,;v4203,21708,;v7231,21708,;v7976,21708,
@@ -6029,39 +6032,39 @@ ns.DATA.sources = {
 15912		d2403,8.33,;d335,0.18,;d436,0.12,;d127,0.09,;d1947,0.08,;d3864,0.07,shadowfang-keep;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;o153462,0.09;o2847,;o2849,;o2850,;o2852,;o2855,;w16,34
 15918		d2242,0.48,;d2258,0.16,;d2256,0.1,;d2570,0.09,;d979,0.04,;d1152,0.04,;d2254,0.04,;d2255,0.04,;d2287,0.04,;d2417,0.04,;o153462,0.09;o2855,;o2857,;o4149,;o105570,;o105578,;w32,60
 15925		d8503,0.36,;d1961,0.12,;d117,0.07,;d36,0.05,;d590,0.01,;d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;o2844,;o2847,;o2849,;o2850,;o3714,;o3715,;w5,44
-15926		d513,1.16,;d1725,0.19,deadmines;d594,0.15,;d1726,0.15,;d619,0.14,;d1179,0.07,;d1727,0.06,;d171,0.04,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
+15926		d513,1.16,;d1725,0.19,deadmines;d594,0.15,;d1726,0.15,;d619,0.14,;d1179,0.07,;d1727,0.06,;d171,0.04,;d3864,0.03,shadowfang-keep;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o3642,1.2;o152608,1.2;o152618,1.2;o2847,;o2849,;o2850,;w11,60
 15927		d335,7.69,;d2451,3.85,;d48,0.25,;d436,0.16,;d1717,0.06,stormwind-stockade;d6208,0.05,;d703,0.04,;d6213,0.04,;d4274,0.01,shadowfang-keep;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;o153462,0.05;o2849,;o2850,;o2852,;o2855,;o3714,;w19,38
 15928		d4280,2.78,;d4285,1.23,;d7361,0.12,gnomeregan;d2556,0.09,;d3983,0.06,scarlet-monastery;d1054,0.06,;d2346,0.03,;d2562,0.03,;d4281,0.03,;d3974,0.02,scarlet-monastery;d6229,0.02,gnomeregan;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;o153462,0.13;o2852,;o2855,;o2857,;o4095,;o4096,;w24,60
 15929		d2558,1.52,;d768,0.35,;d2255,0.16,;d2585,0.1,;d2246,0.08,;d2569,0.08,;d875,0.07,;d2570,0.07,;o153462,0.1;o2855,;o2857,;o4149,;o105570,;o105578,;w30,60
-15930		d9476,5.56,blackrock-depths;d9198,3.03,blackrock-spire;d9678,0.22,blackrock-depths;d9239,0.11,blackrock-spire;d1787,0.06,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;d13996,,blackwing-lair;o160845,0.7;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
-15931		d10439,0.48,stratholme;d10371,0.26,blackrock-spire;d10366,0.12,blackrock-spire;d10318,0.08,blackrock-spire;d12460,0.08,blackwing-lair;d13996,0.08,blackwing-lair;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15930		d9476,5.56,blackrock-depths;d9198,3.03,blackrock-spire;d9678,0.22,blackrock-depths;d9239,0.11,blackrock-spire;d1787,0.06,;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11120,,stratholme;o160845,0.7;o153462,0.03;o153453,;o153454,;o153463,;o153464,;w50,62
+15931		d10439,0.48,stratholme;d10371,0.26,blackrock-spire;d10366,0.12,blackrock-spire;d10318,0.08,blackrock-spire;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
 15932		d1961,0.21,;d117,0.08,;d36,0.07,;d590,0.02,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;w7,18
 15933		d594,0.31,;d619,0.16,;d589,0.13,;d1961,0.1,;d590,0.09,;d114,0.07,;d824,0.07,;d117,0.05,;d1725,0.04,deadmines;d171,0.04,;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2847,;o2849,;o2850,;o3714,;o3715,;o106319,;w7,60
 15934		d3984,1.92,;d938,0.36,;d1054,0.11,;d4284,0.06,;d1053,0.05,;d4285,0.04,;d937,0.03,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;o153462,0.15;o2852,;o2855,;o2857,;o4095,;o4096,;w27,60
 15935		d684,0.1,;d4856,0.09,;d4845,0.07,;d755,0.06,;d2588,0.05,;d4846,0.05,;o153462,0.12;o2714,;o2852,;o2855,;o2857,;o4095,;w28,60
 15936		d8897,0.2,blackrock-depths;d8908,0.09,blackrock-depths;d9198,0.06,blackrock-spire;d9045,0.04,blackrock-spire;d9239,0.04,blackrock-spire;d9266,0.04,blackrock-spire;d5708,,sunken-temple;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;d11120,,stratholme;o153462,0.02;o153451,;o153453,;o153454,;o179697,;o181798,;w47,61
 15937		d4475,0.09,;d5280,0.06,sunken-temple;d5259,0.03,sunken-temple;d8892,0.03,blackrock-depths;d8912,0.03,blackrock-depths;d1822,0.02,;d8921,0.01,blackrock-depths;d1783,0.01,;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;o153462,0.02;o153451,;o153453,;o153454,;o179697,;w8,63
-15938		d1883,0.33,;d9045,0.29,blackrock-spire;d9264,0.2,blackrock-spire;d10258,0.16,blackrock-spire;d11120,0.11,stratholme;d13996,0.09,blackwing-lair;d10499,0.05,scholomance;d10318,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d12460,,blackwing-lair;o153462,0.04;o153453,;o153454,;o181798,;w40,63
-15939		d7025,5,;d9264,1.33,blackrock-spire;d10499,0.64,scholomance;d9197,0.62,blackrock-spire;d13996,0.09,blackwing-lair;d10318,0.06,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;d12460,,blackwing-lair;o153462,0.03;o153453,;o153454,;o181798,;w40,63
-15940		d10366,0.21,blackrock-spire;d10371,0.21,blackrock-spire;d12460,0.21,blackwing-lair;d10372,0.1,blackrock-spire;d13996,0.08,blackwing-lair;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
-15941		d10371,0.05,blackrock-spire;d12460,0.04,blackwing-lair;d10318,0.01,blackrock-spire;d10184,,onyxias-lair;d11583,,blackwing-lair;d15114,,zulfarrak;w58,63
-15942		d11583,2.31,blackwing-lair;d10184,2.22,onyxias-lair;d15114,1.98,zulfarrak;d10371,0.14,blackrock-spire;d12460,0.04,blackwing-lair;d10366,0.03,blackrock-spire;d10318,,blackrock-spire;w58,63
-15943		d10439,0.33,stratholme;d10371,0.14,blackrock-spire;d10430,0.14,blackrock-spire;d10366,0.13,blackrock-spire;d10317,0.1,blackrock-spire;d10372,0.1,blackrock-spire;d10319,0.08,blackrock-spire;d12460,0.08,blackwing-lair;d13996,0.08,blackwing-lair;d11032,0.07,stratholme;d10318,0.05,blackrock-spire;d10499,,scholomance;d10503,,scholomance;w40,63
+15938		d1883,0.33,;d9045,0.29,blackrock-spire;d9264,0.2,blackrock-spire;d10258,0.16,blackrock-spire;d11120,0.11,stratholme;d10499,0.05,scholomance;d10318,0.03,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;o153462,0.04;o153453,;o153454,;o181798,;w40,63
+15939		d7025,5,;d9264,1.33,blackrock-spire;d10499,0.64,scholomance;d9197,0.62,blackrock-spire;d10318,0.06,blackrock-spire;d9198,,blackrock-spire;d9260,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d11032,,stratholme;d11120,,stratholme;o153462,0.03;o153453,;o153454,;o181798,;w40,63
+15940		d10366,0.21,blackrock-spire;d10371,0.21,blackrock-spire;d10372,0.1,blackrock-spire;d10318,0.05,blackrock-spire;d10499,0.02,scholomance;d9260,,blackrock-spire;d9264,,blackrock-spire;d11032,,stratholme;w40,63
+15941		d10371,0.05,blackrock-spire;d10318,0.01,blackrock-spire;d10184,,onyxias-lair;d15114,,zulfarrak;w58,63
+15942		d10184,2.22,onyxias-lair;d15114,1.98,zulfarrak;d10371,0.14,blackrock-spire;d10366,0.03,blackrock-spire;d10318,,blackrock-spire;w58,63
+15943		d10439,0.33,stratholme;d10371,0.14,blackrock-spire;d10430,0.14,blackrock-spire;d10366,0.13,blackrock-spire;d10317,0.1,blackrock-spire;d10372,0.1,blackrock-spire;d10319,0.08,blackrock-spire;d11032,0.07,stratholme;d10318,0.05,blackrock-spire;d10499,,scholomance;d10503,,scholomance;w40,63
 15944		d5822,0.14,;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;d11517,,ragefire-chasm;d11519,,ragefire-chasm;o2039,0.02;w7,18
-15945		d3295,7.69,;d3715,0.49,;d11519,0.32,ragefire-chasm;d3634,0.13,;d11517,0.09,ragefire-chasm;d3655,0.07,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;w12,60
-15946		d4788,0.06,;d4789,0.06,;d4802,0.06,;d4803,0.05,;d3375,0.04,;d4096,0.03,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d12902,,blackfathom-deeps;w16,34
+15945		d3295,7.69,;d3715,0.49,;d11519,0.32,ragefire-chasm;d3634,0.13,;d11517,0.09,ragefire-chasm;d3655,0.07,;d598,,deadmines;d622,,deadmines;d1725,,deadmines;d3864,,shadowfang-keep;w12,60
+15946		d4788,0.06,;d4789,0.06,;d4802,0.06,;d4803,0.05,;d3375,0.04,;d4096,0.03,;d3374,0.01,;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w16,34
 15947		d12876,0.1,blackfathom-deeps;d4438,0.04,razorfen-kraul;d4041,0.01,;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12902,,blackfathom-deeps;w23,61
 15962		d4438,0.16,razorfen-kraul;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4291,,scarlet-monastery;d4292,,scarlet-monastery;w27,60
 15963		d4685,0.04,;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4289,,scarlet-monastery;d4290,,scarlet-monastery;d4291,,scarlet-monastery;d4292,,scarlet-monastery;d4294,,scarlet-monastery;d4295,,scarlet-monastery;w32,60
 15964		d13718,1.96,;d7272,1.59,zulfarrak;d7604,0.07,zulfarrak;d4302,,scarlet-monastery;d4303,,scarlet-monastery;d4847,,uldaman;d4848,,uldaman;d4849,,uldaman;d7023,,uldaman;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13739,,maraudon;w38,55
 15965		d5485,0.24,;d6509,0.07,;d6195,0.01,;d6199,0.01,;d5461,0,;d4853,,uldaman;d4855,,uldaman;d4857,,uldaman;d4860,,uldaman;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,62
 15966		d6199,0.01,;d6519,0.01,;d5259,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5283,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10499,,scholomance;w47,61
-15967		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15968		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
+15967		d7432,0.01,;d8896,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d8900,,blackrock-depths;d8902,,blackrock-depths;d8903,,blackrock-depths;d8904,,blackrock-depths;d8905,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15968		d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d10417,,stratholme;d15114,,zulfarrak;w58,63
 15969		d276194,0.7,;d5822,0.28,;d4848,,uldaman;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11322,,ragefire-chasm;d11323,,ragefire-chasm;d11324,,ragefire-chasm;o2039,0.12;w5,44
 15970		d3535,0.18,;d3634,0.1,;d11519,0.09,ragefire-chasm;d1725,,deadmines;d11318,,ragefire-chasm;d11319,,ragefire-chasm;d11320,,ragefire-chasm;d11321,,ragefire-chasm;d11517,,ragefire-chasm;o2039,0.06;w7,60
-15971		d3452,3.13,;d3295,0.97,;d4788,0.19,;d4802,0.13,;d3655,0.06,;d4803,0.06,;d11517,0.04,ragefire-chasm;d11519,0.04,ragefire-chasm;d1716,,stormwind-stockade;d1725,,deadmines;d12902,,blackfathom-deeps;w14,60
-15972		d4803,0.09,;d4789,0.08,;d4802,0.06,;d4788,0.05,;d3374,0.02,;d3375,0.02,;d4096,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
+15971		d3452,3.13,;d3295,0.97,;d4788,0.19,;d4802,0.13,;d3655,0.06,;d4803,0.06,;d11517,0.04,ragefire-chasm;d11519,0.04,ragefire-chasm;d1716,,stormwind-stockade;d1725,,deadmines;d3864,,shadowfang-keep;d12902,,blackfathom-deeps;w14,60
+15972		d4803,0.09,;d4789,0.08,;d4802,0.06,;d4788,0.05,;d3374,0.02,;d3375,0.02,;d4096,0.01,;d636,,deadmines;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d3864,,shadowfang-keep;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;d12902,,blackfathom-deeps;w18,34
 15973		d4438,0.07,razorfen-kraul;d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w24,60
 15974		d12902,0.13,blackfathom-deeps;d3472,0.06,;d6243,0.03,blackfathom-deeps;d4096,0.02,;d1706,,stormwind-stockade;d1707,,stormwind-stockade;d1708,,stormwind-stockade;d1711,,stormwind-stockade;d1717,,stormwind-stockade;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w19,38
 15975		d1715,,stormwind-stockade;d1716,,stormwind-stockade;d1717,,stormwind-stockade;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4290,,scarlet-monastery;d4291,,scarlet-monastery;d4293,,scarlet-monastery;d4438,,razorfen-kraul;d6168,,razorfen-kraul;d12876,,blackfathom-deeps;w24,60
@@ -6073,14 +6076,14 @@ ns.DATA.sources = {
 15981		d5485,0.24,;d7796,0.22,zulfarrak;d5461,0,;d6509,0,;d4848,,uldaman;d4849,,uldaman;d4853,,uldaman;d4855,,uldaman;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d10080,,zulfarrak;d10081,,zulfarrak;d10082,,zulfarrak;d13738,,maraudon;d13739,,maraudon;w8,61
 15982		d5461,0.39,;d5485,0.01,;d6195,0,;d6509,0,;d4857,,uldaman;d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5708,,sunken-temple;d7272,,zulfarrak;d7274,,zulfarrak;d7795,,zulfarrak;d7796,,zulfarrak;d9438,,blackrock-depths;d9439,,blackrock-depths;d9476,,blackrock-depths;d13738,,maraudon;w8,63
 15983		d6195,0.02,;d6519,0.01,;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d9198,,blackrock-spire;d9476,,blackrock-depths;w46,62
-15984		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15985		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;d13996,,blackwing-lair;w50,62
-15986		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15987		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15988		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
-15989		d6109,2.88,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d11583,,blackwing-lair;d12460,,blackwing-lair;d15114,,zulfarrak;w58,63
+15984		d6519,0,;d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15985		d8892,,blackrock-depths;d8893,,blackrock-depths;d8894,,blackrock-depths;d8895,,blackrock-depths;d8896,,blackrock-depths;d8897,,blackrock-depths;d8898,,blackrock-depths;d8899,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d9264,,blackrock-spire;d9437,,blackrock-depths;d9438,,blackrock-depths;d9439,,blackrock-depths;d9441,,blackrock-depths;d9442,,blackrock-depths;d9443,,blackrock-depths;d9476,,blackrock-depths;d10318,,blackrock-spire;d10499,,scholomance;w50,62
+15986		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15987		d7432,0.01,;d9096,,blackrock-spire;d9583,,blackrock-spire;d9693,,blackrock-spire;d9817,,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10083,,blackrock-spire;d10258,,blackrock-spire;d10316,,blackrock-spire;d10318,,blackrock-spire;d10439,,stratholme;d10499,,scholomance;d10503,,scholomance;d11032,,stratholme;w40,63
+15988		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d9716,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
+15989		d6109,2.88,;d10184,,onyxias-lair;d10317,,blackrock-spire;d10318,,blackrock-spire;d10319,,blackrock-spire;d10366,,blackrock-spire;d10371,,blackrock-spire;d10372,,blackrock-spire;d10400,,stratholme;d10413,,stratholme;d15114,,zulfarrak;w58,63
 15990		d4644,0.58,;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d4288,,scarlet-monastery;d4289,,scarlet-monastery;d4290,,scarlet-monastery;d4291,,scarlet-monastery;d4292,,scarlet-monastery;d4294,,scarlet-monastery;w32,60
-15991		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;d12460,,blackwing-lair;d13996,,blackwing-lair;w40,63
+15991		d9096,,blackrock-spire;d9216,,blackrock-spire;d9260,,blackrock-spire;d9263,,blackrock-spire;d9264,,blackrock-spire;d9268,,blackrock-spire;d9583,,blackrock-spire;d9692,,blackrock-spire;d9693,,blackrock-spire;d10318,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w40,63
 15995		c19792,202,260
 15999		c19794,202,270
 16004		c19796,202,275
@@ -6195,17 +6198,10 @@ ns.DATA.sources = {
 16975		q6571,1
 16977		q6571,1
 16978		q6571,1
-16979		c20849,197,300
-16980		c20848,197,300
 16981		q6481,1
-16982		c20853,165,295
-16983		c20854,165,300
-16984		c20855,165,300
 16985		q6381,1
 16986		q6381,1
 16987		q6283,1
-16988		c20873,164,300
-16989		c20872,164,270
 16990		q6283,1
 16992		q6041,1
 16993		q6041,1
@@ -6222,10 +6218,6 @@ ns.DATA.sources = {
 17005		q6621,1
 17006		q6621,1
 17007		d5226,,sunken-temple;d5228,,sunken-temple;d5256,,sunken-temple;d5259,,sunken-temple;d5267,,sunken-temple;d5270,,sunken-temple;d5271,,sunken-temple;d5273,,sunken-temple;d5277,,sunken-temple;d5280,,sunken-temple;d5708,,sunken-temple;d8580,,sunken-temple;w44,55
-17013		c20876,164,300
-17014		c20874,164,270
-17015		c20890,164,300
-17016		c20897,164,300
 17039		q6521,1
 17042		q6521,1
 17043		q6521,1
@@ -6236,8 +6228,11 @@ ns.DATA.sources = {
 17050		d8217,10,
 17055		d8201,20,
 17061		d10382,0.02,stratholme;d10394,0.02,stratholme;d10398,0.02,stratholme;d10399,0.02,stratholme;d10400,0.02,stratholme;d10405,0.02,stratholme;d10407,0.02,stratholme;d10409,0.02,stratholme;d10412,0.02,stratholme;d10413,0.02,stratholme;w55,61
-17073		d11982,20,molten-core
-17111		d12397,17.9,
+17064		d10184,8,onyxias-lair
+17067		d10184,,onyxias-lair
+17068		d10184,8,onyxias-lair
+17075		d10184,8,onyxias-lair
+17078		d10184,,onyxias-lair
 17183		v2116,34,;v3075,34,;v3161,34,;v4559,34,
 17184		v1104,34,;v1213,34,;v3592,34,;v4240,34,;v251965,34,;d11040,,
 17185		v2135,243,;v3080,243,;v3167,243,;v3319,243,;v4559,243,;v276067,243,
@@ -6247,14 +6242,11 @@ ns.DATA.sources = {
 17189		v1319,12043,;v1322,12043,;v1323,12043,;v1349,12043,;v1381,12043,;v2845,12043,;v3095,12043,;v4177,12043,;v4240,12043,;v5125,12043,;v5126,12043,;v5812,12043,;v5819,12043,;v6028,12043,;v8129,12043,;v28990,12043,;v256657,12043,;v259861,12043,;v270570,12043,;v272435,12043,
 17190		v980,34609,;v1319,34609,;v1323,34609,;v1349,34609,;v3095,34609,;v4177,34609,;v4240,34609,;v5126,34609,;v5508,34609,;v5812,34609,;v5819,34609,;v8129,34609,;v11182,34609,;v28990,34609,;v270570,34609,
 17192		v226,4399,;v1319,4399,;v1323,4399,;v1349,4399,;v1450,4399,;v3095,4399,;v4240,4399,;v4886,4399,;v5126,4399,;v5812,4399,;v5819,4399,;v6028,4399,;v28990,4399,;v270570,4399,
-17193		c21161,164,300
 17508		q1049,1
 17523		q6041,
 17686		q208,1
 17687		q208,1
 17688		q338,
-17690		q7161,
-17691		q7162,
 17692		q6641,
 17694		q6565,1
 17695		q6565,1
@@ -6308,17 +6300,6 @@ ns.DATA.sources = {
 17778		q7029,1;q7041,1
 17779		q7028,1
 17780		d12201,1,maraudon
-17782		d12056,1,molten-core
-17900		q7168,
-17901		q7169,
-17902		q7170,
-17903		q7171,
-17904		q7172,
-17905		q7163,
-17906		q7164,
-17907		q7165,
-17908		q7166,
-17909		q7167,
 17922		d5807,100,
 17943		d12203,25.66,maraudon
 18022		q6163,1
@@ -6331,10 +6312,10 @@ ns.DATA.sources = {
 18102		d10429,,blackrock-spire
 18103		d10429,,blackrock-spire
 18104		d10429,,blackrock-spire
-18168		c22797,202,300
+18202		d6109,,
+18204		d12397,,
+18205		d10184,,onyxias-lair
 18238		c22711,165,175
-18263		c22759,197,300
-18282		c22795,202,300
 18289		d13021,0.99,dire-maul;d11461,0.77,dire-maul;d11462,0.67,dire-maul;d11465,0.44,dire-maul;d11464,0.24,dire-maul
 18295		d13196,0.58,dire-maul
 18296		d11451,0.75,dire-maul;d11452,0.75,dire-maul;d11454,0.75,dire-maul;d11455,0.75,dire-maul;d11456,0.75,dire-maul;d11457,0.75,dire-maul
@@ -6411,8 +6392,6 @@ ns.DATA.sources = {
 18395		d11486,,dire-maul
 18396		d11486,,dire-maul
 18397		d11487,,dire-maul
-18398		q7486,1
-18399		q7486,1
 18400		q6845,1
 18402		q6845,1
 18403		q7491,1;q7496,1
@@ -6497,7 +6476,6 @@ ns.DATA.sources = {
 18536		q5526,1
 18537		o179564,
 18538		o179564,1
-18543		d12397,17.54,
 18567		v790,150000,;v1690,150000,;v2844,150000,;v2847,150000,;v2999,150000,;v3343,150000,;v3356,150000,;v3477,150000,;v4257,150000,;v4259,150000,;v4597,150000,;v5411,150000,;v5512,150000,;v6300,150000,;v8161,150000,;v8176,150000,;v9179,150000,;v14624,150000,;v14737,150000,;v15176,150000,;v16376,150000,;v243855,150000,;v251913,150000,;v256571,150000,;v256739,150000,;v259766,150000,
 18585		q7541,1
 18586		q7541,1
@@ -6510,8 +6488,6 @@ ns.DATA.sources = {
 18637		c23079,202,275
 18638		c23081,202,290
 18639		c23082,202,300
-18646		d11663,,molten-core;d11664,,molten-core;o179703,50
-18665		d12397,100,;d8718,3,;d12396,2,;d7461,0.6,;d7463,0.6,;d8716,0.6,;d8717,0.6,
 18671		d14461,21.46,
 18672		d14461,50,
 18673		d14464,30.28,
@@ -6540,7 +6516,6 @@ ns.DATA.sources = {
 18700		d10497,0.5,;d10487,0.04,scholomance;d11257,0.04,scholomance;d10469,0.02,scholomance;d10470,0.02,scholomance;d10476,0.02,scholomance;d10478,0.02,scholomance;d10486,0.02,scholomance;d10488,0.02,scholomance;d10489,0.02,scholomance;d10499,0.02,scholomance;o176944,0.4;w57,61
 18701		d11257,0.06,scholomance;d11284,0.06,;d10477,0.04,scholomance;d10478,0.04,scholomance;d11551,0.04,scholomance;d11582,0.03,scholomance;d10469,0.02,scholomance;d10470,0.02,scholomance;d10471,0.02,scholomance;d10476,0.02,scholomance;d10499,0.02,scholomance;d1853,,scholomance;w57,61
 18702		d10469,0.02,scholomance;d10470,0.02,scholomance;d10471,0.02,scholomance;d10477,0.02,scholomance;d10478,0.02,scholomance;d10486,0.02,scholomance;d10487,0.02,scholomance;d10488,0.02,scholomance;d10489,0.02,scholomance;d10491,0.02,scholomance;d10499,0.02,scholomance;d1853,,scholomance;w57,61
-18706		o179697,100
 18709		o179697,5.3
 18710		o179697,5.8
 18711		o179697,6.6
@@ -6579,16 +6554,10 @@ ns.DATA.sources = {
 18760		d14516,24.73,scholomance
 18761		d14516,,scholomance
 18762		q7603,
-18814		d11502,17.65,molten-core
-18815		d11502,24.37,molten-core
-18820		d11982,6.55,molten-core;d12057,6.51,molten-core;d12056,3.69,molten-core;d11988,2.75,molten-core
-18821		d11982,6.71,molten-core;d12057,6.48,molten-core;d12056,3.64,molten-core;d11988,2.69,molten-core
-18879		d12259,5.04,molten-core;d12098,3.52,molten-core;d12118,3.16,molten-core;d12264,2.59,molten-core
+18813		d10184,,onyxias-lair
 18948		c23399,165,130
 18951		q7704,
 18957		q2561,1
-19019		q7787,
-19024		q7838,
 19037		q7732,1
 19038		q7732,1
 19039		q7721,
@@ -6607,31 +6576,6 @@ ns.DATA.sources = {
 19057		c23633,164,300
 19058		c23706,165,295
 19059		c23665,197,290
-19083		v13218,75224,;v13219,75224,;d13218,,
-19084		v13216,75500,;v13217,75500,
-19085		v13218,75776,;v13219,75776,;d13218,,
-19086		v13216,76045,;v13217,76045,
-19087		v13218,50881,;v13219,50881,;d13218,,
-19088		v13218,76597,;v13219,76597,;d13218,,
-19089		v13218,59304,;v13219,59304,;d13218,,
-19090		v13218,51428,;v13219,51428,;d13218,,
-19091		v13216,47443,;v13217,47443,
-19092		v13216,71165,;v13217,71165,
-19093		v13216,59304,;v13217,59304,
-19094		v13216,47443,;v13217,47443,
-19095		v13218,71648,;v13219,71648,;d13218,,
-19096		v13218,71648,;v13219,71648,;d13218,,
-19097		v13216,71648,;v13217,71648,
-19098		v13216,71648,;v13217,71648,
-19099		v13218,315329,;v13219,315329,;d13218,,
-19100		v13216,316503,;v13217,316503,
-19101		v13218,397057,;v13219,397057,;d13218,,
-19102		v13216,398525,;v13217,398525,
-19103		v13218,319995,;v13219,319995,;d13218,,
-19104		v13216,321137,;v13217,321137,
-19106		q7181,1;q7202,1;q8271,1;q8272,1
-19107		q7181,1;q7202,1;q8271,1;q8272,1
-19108		q7181,1;q7202,1;q8271,1;q8272,1
 19109		d13256,13.03,;d13419,13.03,
 19114		q7847,1
 19115		q7847,1
@@ -6647,24 +6591,8 @@ ns.DATA.sources = {
 19126		q7723,
 19127		q7701,1
 19128		q7701,1
-19138		d11502,15.13,molten-core
-19140		d11663,,molten-core;d11664,,molten-core;o179703,
 19141		q7727,
-19147		d12259,5.22,molten-core;d12098,3.52,molten-core;d12118,3.08,molten-core;d12264,2.55,molten-core
-19148		c23636,164,300
-19149		c23707,165,300
-19156		c23666,197,300
-19157		c23708,165,300
 19159		q7861,1
-19162		c23709,165,300
-19163		c23710,165,300
-19164		c23637,164,300
-19165		c23667,197,300
-19166		c23638,164,300
-19167		c23639,164,300
-19168		c23652,164,300
-19169		c23653,164,300
-19170		c23650,164,300
 19287		q7928,
 19288		q7907,
 19289		q7929,
@@ -6674,203 +6602,13 @@ ns.DATA.sources = {
 19295		q7930,;v14828,3000,
 19302		v14846,50000,
 19303		v14846,50000,
-19308		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19309		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19310		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19311		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19312		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19315		v13216,500000,;v13217,500000,;v13218,500000,;v13219,500000,;d13218,,
-19321		v13216,795297,;v13217,795297,;v13218,795297,;v13219,795297,;d13218,,
-19323		v13216,1564900,;v13217,1564900,;v13218,1564900,;v13219,1564900,;d13218,,
-19324		v13216,1256618,;v13217,1256618,;v13218,1256618,;v13219,1256618,;d13218,,
-19325		v13216,755555,;v13217,755555,;v13218,755555,;v13219,755555,;d13218,,
-19336		d12435,19.7,blackwing-lair
-19337		d12435,20.08,blackwing-lair
-19339		d13020,19.11,blackwing-lair
-19340		d13020,18.6,blackwing-lair
-19341		d12017,18.17,blackwing-lair
-19342		d12017,18.63,blackwing-lair
-19343		d11983,8.85,blackwing-lair
-19344		d11983,6.87,blackwing-lair
-19345		d14601,19.43,blackwing-lair
-19366		q7782,1;q7784,1
-19371		d13020,19.96,blackwing-lair
-19376		d11583,18.55,blackwing-lair
-19377		d11583,18.75,blackwing-lair
-19379		d11583,18.79,blackwing-lair
-19382		d11583,18.36,blackwing-lair
-19383		q7782,1;q7784,1
-19384		q7782,1;q7784,1
-19392		d14020,10.64,blackwing-lair
-19395		d11981,6.8,blackwing-lair;d11983,6.8,blackwing-lair;d14601,6.8,blackwing-lair
-19397		d11981,6.8,blackwing-lair;d11983,6.8,blackwing-lair;d14601,6.8,blackwing-lair
-19403		d14601,17.14,blackwing-lair
-19406		d14601,18.13,blackwing-lair
 19426		q7940,;v14828,100000,
-19431		d11981,19.35,blackwing-lair
-19432		d11981,19.76,blackwing-lair
-19434		d12457,2,blackwing-lair;d12459,2,blackwing-lair;d12461,2,blackwing-lair
 19491		q7981,;v14828,100000,
 19507		d4542,33.84,scarlet-monastery
 19508		d4542,32.42,scarlet-monastery
 19509		d4542,31.74,scarlet-monastery
-19510		v14754,75000,
-19511		v14754,60000,
-19512		v14754,45000,
-19513		v14754,20000,
-19514		v14753,75000,
-19515		v14753,45000,
-19516		v14753,60000,
-19517		v14753,20000,
-19518		v14754,75000,
-19519		v14754,60000,
-19520		v14754,45000,
-19521		v14754,20000,
-19522		v14753,75000,
-19523		v14753,60000,
-19524		v14753,45000,
-19525		v14753,20000,
-19526		v14754,90580,
-19527		v14754,48159,
-19528		v14754,23904,
-19529		v14754,10613,
-19530		v14753,85492,
-19531		v14753,50242,
-19532		v14753,24934,
-19533		v14753,10772,
-19534		v14754,75000,
-19535		v14754,60000,
-19536		v14754,45000,
-19537		v14754,20000,
-19538		v14753,75000,
-19539		v14753,60000,
-19540		v14753,45000,
-19541		v14753,20000,
-19542		v14754,297673,
-19543		v14754,174910,
-19544		v14754,86791,
-19545		v14754,34845,
-19546		v14753,280715,
-19547		v14753,164981,
-19548		v14753,81882,
-19549		v14753,35372,
-19550		v14754,274611,
-19551		v14754,160783,
-19552		v14754,79498,
-19553		v14754,34217,
-19554		v14753,274611,
-19555		v14753,160783,
-19556		v14753,79498,
-19557		v14753,36427,
-19558		v14754,220059,
-19559		v14754,120587,
-19560		v14754,59624,
-19561		v14754,25663,
-19562		v14753,205958,
-19563		v14753,120587,
-19564		v14753,59624,
-19565		v14753,25663,
-19566		v14754,350857,
-19567		v14754,200979,
-19568		v14754,99373,
-19569		v14754,42771,
-19570		v14753,356148,
-19571		v14753,209282,
-19572		v14753,103864,
-19573		v14753,44870,
-19574		q8041,
-19575		q8042,
-19576		q8043,
-19577		q8044,
-19578		v14753,88497,;v14754,88497,
-19579		q8045,
-19580		v14753,48175,;v14754,48175,
-19581		v14753,24727,;v14754,24727,
-19582		v14753,121103,;v14754,121103,
-19583		v14753,72262,;v14754,72262,
-19584		v14753,37090,;v14754,37090,
-19585		q8046,
-19586		q8047,
-19587		v14753,100919,;v14754,100919,
-19588		q8048,
-19589		v14753,60218,;v14754,60218,
-19590		v14753,30909,;v14754,30909,
-19591		q8049,
-19592		q8050,
-19593		q8051,
-19594		q8052,
-19595		v14753,87549,;v14754,87549,
-19596		v14753,52427,;v14754,52427,
-19597		v14753,27006,;v14754,27006,
-19598		q8101,
-19599		q8102,
-19600		q8103,
-19601		q8104,
-19602		q8106,
-19603		q8107,
-19604		q8108,
-19605		q8109,
-19606		q8116,
-19607		q8117,
-19608		q8118,
-19609		q8119,
-19610		q8110,
-19611		q8111,
-19612		q8112,
-19613		q8113,
-19614		q8141,
-19615		q8142,
-19616		q8143,
-19617		q8144,
-19618		q8145,
-19619		q8146,
-19620		q8147,
-19621		q8148,
-19682		c24091,197,300
-19683		c24092,197,300
-19684		c24093,197,300
-19685		c24121,165,300
-19686		c24122,165,300
-19687		c24123,165,300
-19688		c24124,165,300
-19689		c24125,165,300
-19690		c24136,164,300
-19691		c24137,164,300
-19692		c24138,164,300
-19693		c24139,164,300
-19694		c24140,164,300
-19695		c24141,164,300
 19808		o180248,0.2
 19812		q5213,1
-19822		q8079,
-19823		q8078,
-19824		q8058,
-19825		q8055,
-19826		q8054,
-19827		q8053,
-19828		q8075,
-19829		q8074,
-19830		q8056,
-19831		q8067,
-19832		q8066,
-19833		q8062,
-19834		q8073,
-19835		q8072,
-19836		q8063,
-19838		q8065,
-19839		q8064,
-19840		q8057,
-19841		q8071,
-19842		q8070,
-19843		q8061,
-19845		q8068,
-19846		q8060,
-19848		q8059,
-19849		q8076,
-19884		d11380,14.5,zulgurub
-19948		q8183,1
-19949		q8183,1
-19950		q8183,1
 19969		q8225,
 19972		q8221,
 19979		q8193,1;v15078,100000,
@@ -6879,175 +6617,22 @@ ns.DATA.sources = {
 19990		q8257,1
 19991		q8232,1
 19992		q8232,1
-19998		c24357,202,300
-19999		c24356,202,300
 20006		q8257,1
-20033		q8077,
-20034		q8069,
 20035		q8253,1
 20036		q8253,1
 20037		q8253,1
-20039		c24399,164,300
-20041		v15127,56764,
-20042		v15127,56972,
-20043		v15127,88066,
-20044		v15127,88386,
-20045		v15127,73921,
-20046		v15127,74180,
-20047		v15127,59557,
-20048		v15127,89656,
-20049		v15127,89975,
-20050		v15127,136031,
-20051		v15127,136513,
-20052		v15127,102849,
-20053		v15127,103238,
-20054		v15127,82910,
-20055		v15127,184337,
-20056		v15127,185045,
-20057		v15127,123274,
-20058		v15127,123744,
-20059		v15127,159473,
-20060		v15127,160061,
-20061		v15127,128505,
-20068		v15126,131769,
-20069		v15127,550995,
-20070		v15127,442362,
-20071		v15127,41230,
-20072		v15126,41230,
-20073		v15127,121395,
 20082		q8257,1
 20083		q8232,1
 20086		q8249,
-20088		v15127,52478,
-20089		v15127,26040,
-20090		v15127,9373,
-20091		v15127,74297,
-20092		v15127,36875,
-20093		v15127,13217,
-20094		v15127,49873,
-20095		v15127,24749,
-20096		v15127,10692,
-20097		v15127,33619,
-20098		v15127,16684,
-20099		v15127,7207,
-20100		v15127,63732,
-20101		v15127,31628,
-20102		v15127,13661,
-20103		v15127,42952,
-20104		v15127,21314,
-20105		v15127,9207,
-20106		v15127,34732,
-20107		v15127,16008,
-20108		v15127,10375,
-20109		v15127,48938,
-20110		v15127,24287,
-20111		v15127,15810,
-20112		v15127,61868,
-20113		v15127,30705,
-20114		v15127,13264,
-20115		v15127,41708,
-20116		v15127,20699,
-20117		v15127,8941,
-20118		v15127,50606,
-20119		v15127,25114,
-20120		v15127,9041,
-20121		v15127,77086,
-20122		v15127,38254,
-20123		v15127,13710,
-20124		v15127,35376,
-20125		v15127,15883,
-20126		v15127,10294,
-20127		v15127,48558,
-20128		v15127,24102,
-20129		v15127,15688,
 20130		q8425,1
 20134		q8258,
-20150		v15126,83877,
-20151		v15126,49292,
-20152		v15126,8774,
-20153		v15126,24557,
-20154		v15126,128288,
-20155		v15126,75386,
-20156		v15126,38412,
-20157		v15126,13766,
-20158		v15126,196466,
-20159		v15126,89016,
-20160		v15126,52306,
-20161		v15126,25955,
-20162		v15126,11211,
-20163		v15126,60191,
-20164		v15126,7526,
-20165		v15126,32116,
-20166		v15126,15939,
-20167		v15126,103637,
-20168		v15126,30118,
-20169		v15126,13013,
-20170		v15126,61374,
-20171		v15126,70149,
-20172		v15126,9011,
-20173		v15126,21014,
-20174		v15126,42652,
-20175		v15126,161219,
-20176		v15126,129445,
-20186		v15126,103227,
-20187		v15126,29999,
-20188		v15126,13318,
-20189		v15126,62809,
-20190		v15126,71783,
-20191		v15126,8977,
-20192		v15126,20935,
-20193		v15126,42492,
-20194		v15126,160616,
-20195		v15126,87729,
-20196		v15126,51547,
-20197		v15126,9174,
-20198		v15126,25672,
-20199		v15126,134092,
-20200		v15126,38954,
-20201		v15126,13960,
-20202		v15126,79348,
-20203		v15126,199928,
-20204		v15126,56148,
-20205		v15126,32999,
-20206		v15126,16378,
-20207		v15126,10613,
-20208		v15126,85492,
-20209		v15126,24842,
-20210		v15126,16170,
-20211		v15126,50612,
-20212		v15126,127540,
-20213		q8201,1
-20214		v15126,428268,
-20215		q8201,1
-20216		q8201,1
-20217		q8201,1
-20218		q8181,1
-20219		q8181,1
-20220		v15126,504598,
 20255		q8236,1
 20295		c24654,165,290
 20296		c24655,165,255
 20369		q8413,1
-20380		c24703,165,300
 20406		d11880,8,;d11881,8,;d11882,8,;d11883,8,;d14479,8,;d15201,8,;d15213,8,;d15541,8,;d15542,8,
 20407		d11880,8,;d11881,8,;d11882,8,;d11883,8,;d14479,8,;d15201,8,;d15213,8,;d15541,8,;d15542,8,
 20408		d11880,8,;d11881,8,;d11882,8,;d11883,8,;d14479,8,;d15201,8,;d15213,8,;d15541,8,;d15542,8,
-20425		v14754,15211,
-20426		v14754,20000,
-20427		v14754,3650,
-20428		v14753,3650,
-20429		v14754,20000,
-20430		v14754,12169,
-20431		v14753,20000,
-20434		v14753,15211,
-20437		v14754,9126,
-20438		v14753,9126,
-20439		v14753,20000,
-20440		v14753,12910,
-20441		v14754,12169,
-20442		v14754,20000,
-20443		v14753,13050,
-20444		v14753,20000,
 20476		c24849,165,300
 20477		c24850,165,300
 20478		c24851,165,300
@@ -7071,24 +6656,14 @@ ns.DATA.sources = {
 20551		c24913,164,300
 20556		q8413,1
 20575		c24940,165,75
-20580		d14889,13.24,;d14890,9.96,;d14887,,;d14888,,
-20600		q8447,
-20622		d14889,15.95,
-20624		d14889,16.22,
-20632		d14890,16.01,
-20636		d14887,,
-20639		d14887,,
 20640		q8366,1
 20641		q8366,1
 20642		q8273,1
 20643		q8273,1
 20646		q8283,1
 20647		q8283,1
-20648		q8271,1;q8272,1
 20649		q8321,1
 20650		q8321,1
-20682		d15203,33.33,
-20685		d15305,33.33,
 20699		q8316,
 20700		q8376,
 20701		q8380,
@@ -7107,50 +6682,7 @@ ns.DATA.sources = {
 20717		q8379,
 20723		q8308,
 20724		q8306,
-21040		d11357,0.02,zulgurub;d7446,0.02,
-21115		v15126,28230,
-21116		v15126,15230,
-21117		v15127,28230,
-21118		v15127,15230,
-21119		v15127,7230,
-21120		v15126,7230,
-21126		d15727,8,ahnqiraj-temple
-21134		d15727,8,ahnqiraj-temple
-21178		q8548,1
-21179		q8548,1
-21180		q8573,1
-21181		q8572,1
-21182		q8572,1
-21183		q8572,1
-21184		q8574,1
-21185		q8574,1
-21186		q8574,1
-21187		q8548,1
-21188		q8573,1
-21189		q8574,1
-21190		q8573,1
-21196		q8747,
-21197		q8748,
-21198		q8749,
-21199		q8750,
-21200		q8751,;q8765,1;q8766,1
-21201		q8752,
-21202		q8753,
-21203		q8754,
-21204		q8755,
-21205		q8756,;q8764,1;q8765,1
-21206		q8757,
-21207		q8758,
-21208		q8759,
-21209		q8760,
-21210		q8761,;q8764,1;q8766,1
-21242		q8789,1
-21244		q8789,1
-21268		q8790,1
-21269		q8789,1
-21272		q8789,1
-21273		q8790,1
-21275		q8790,1
+21040		d7446,0.02,
 21278		c26279,165,290
 21311		q8460,1
 21312		q8460,1
@@ -7161,246 +6693,10 @@ ns.DATA.sources = {
 21320		q8464,1
 21322		q8464,1
 21326		q8481,
-21329		q8561,
-21330		q8544,
-21331		q8562,
-21332		q8560,
-21333		q8559,
-21334		q8661,
-21335		q8664,
-21336		q8663,
-21337		q8662,
-21338		q8660,
-21343		q8633,
-21344		q8634,
-21345		q8625,
-21346		q8631,
-21347		q8632,
-21348		q8592,
-21349		q8596,
-21350		q8594,
-21351		q8603,
-21352		q8593,
-21353		q8667,
-21354		q8669,
-21355		q8665,
-21356		q8668,
-21357		q8666,
-21359		q8637,
-21360		q8639,
-21361		q8641,
-21362		q8640,
-21364		q8638,
-21365		q8626,
-21366		q8657,
-21367		q8659,
-21368		q8658,
-21370		q8656,
-21372		q8623,
-21373		q8621,
-21374		q8622,
-21375		q8624,
-21376		q8602,
-21387		q8628,
-21388		q8655,
-21389		q8627,
-21390		q8629,
-21391		q8630,
-21392		q8558,
-21393		q8556,
-21394		q8557,
-21395		q8711,
-21396		q8703,
-21397		q8695,
-21398		q8706,
-21399		q8698,
-21400		q8690,
-21401		q8712,
-21402		q8704,
-21403		q8696,
-21404		q8709,
-21405		q8701,
-21406		q8693,
-21407		q8708,
-21408		q8700,
-21409		q8692,
-21410		q8705,
-21411		q8697,
-21412		q8689,
-21413		q8707,
-21414		q8699,
-21415		q8691,
-21416		q8710,
-21417		q8702,
-21418		q8694,
-21473		d15340,19.69,ruins-of-ahnqiraj
-21477		d15340,18.51,ruins-of-ahnqiraj
-21483		d15369,19.64,ruins-of-ahnqiraj
-21488		d15370,19.45,ruins-of-ahnqiraj
-21504		q8791,1
-21505		q8791,1
-21506		q8791,1
-21507		q8791,1
-21517		q8620,
-21520		q8745,1
-21521		q8745,1
-21522		q8745,1
-21523		q8745,1
 21524		d9019,100,blackrock-depths;d9237,100,blackrock-spire;d10997,100,stratholme
 21525		d1853,100,scholomance;d10899,100,blackrock-spire;d11486,100,dire-maul;w11,61
-21526		q8729,1
-21527		q8729,1
-21529		q8730,1
-21530		q8730,1
-21531		q8736,1
-21532		q8736,1
-21563		v13216,755555,;v13217,755555,;v13218,755555,;v13219,755555,
-21565		v14753,40000,;v14754,40000,
-21566		v14753,20000,;v14754,20000,
-21567		v14753,40000,;v14754,40000,
-21568		v14753,20000,;v14754,20000,
-21579		d15727,15,ahnqiraj-temple
-21581		d15727,21.22,ahnqiraj-temple
-21582		d15727,16.11,ahnqiraj-temple
-21583		d15727,20.43,ahnqiraj-temple
-21585		d15727,16.11,ahnqiraj-temple
-21586		d15727,17.49,ahnqiraj-temple
-21596		d15727,16.7,ahnqiraj-temple
-21597		d15276,8.06,ahnqiraj-temple
-21598		d15276,14.92,ahnqiraj-temple
-21600		d15276,14.68,ahnqiraj-temple
-21601		d15276,14.38,ahnqiraj-temple
-21602		d15276,14.72,ahnqiraj-temple
-21604		d15275,14.66,ahnqiraj-temple
-21605		d15275,15.09,ahnqiraj-temple
-21606		d15275,8.37,ahnqiraj-temple
-21607		d15275,6.32,ahnqiraj-temple
-21608		d15275,14.56,ahnqiraj-temple
-21609		d15275,15.54,ahnqiraj-temple
-21610		d15517,13.43,ahnqiraj-temple
-21611		d15517,13.19,ahnqiraj-temple
-21615		d15517,13.05,ahnqiraj-temple
-21616		d15509,8.77,ahnqiraj-temple
-21618		d15509,15.7,ahnqiraj-temple
-21619		d15509,16.22,ahnqiraj-temple
-21620		d15509,15.75,ahnqiraj-temple
-21622		d15299,13.18,ahnqiraj-temple
-21623		d15299,7.96,ahnqiraj-temple
-21624		d15299,7.08,ahnqiraj-temple
-21625		d15299,14.93,ahnqiraj-temple
-21639		d15510,15.77,ahnqiraj-temple
-21645		d15510,15.56,ahnqiraj-temple
-21647		d15510,16.33,ahnqiraj-temple
-21648		d15516,16.09,ahnqiraj-temple
-21650		d15510,10,ahnqiraj-temple
-21663		d15510,15.97,ahnqiraj-temple
-21664		d15510,16.09,ahnqiraj-temple
-21665		d15510,16.77,ahnqiraj-temple
-21667		d15516,8.62,ahnqiraj-temple
-21669		d15516,15.53,ahnqiraj-temple
-21670		d15516,15.41,ahnqiraj-temple
-21672		d15516,15.94,ahnqiraj-temple
-21674		d15516,15.78,ahnqiraj-temple
-21677		d15299,15.54,ahnqiraj-temple
-21678		d15516,15.62,ahnqiraj-temple
-21681		d15511,21.22,ahnqiraj-temple
-21685		d15511,19.3,ahnqiraj-temple
-21687		d15543,21.27,ahnqiraj-temple
-21690		d15544,22.51,ahnqiraj-temple
-21693		d15544,16.02,ahnqiraj-temple;d15543,14.2,ahnqiraj-temple;d15511,12.66,ahnqiraj-temple
-21694		d15544,15.23,ahnqiraj-temple;d15543,13.83,ahnqiraj-temple;d15511,12.76,ahnqiraj-temple
-21695		d15544,15.39,ahnqiraj-temple;d15543,13.25,ahnqiraj-temple;d15511,13.12,ahnqiraj-temple
-21700		d15263,15.9,ahnqiraj-temple
-21702		d15263,15.68,ahnqiraj-temple
-21707		d15263,16.66,ahnqiraj-temple
-21709		q8802,1
-21710		q8802,1
-21712		q8802,1
-21809		d15385,13.24,ruins-of-ahnqiraj;d15392,4.63,ruins-of-ahnqiraj;d15390,3.95,ruins-of-ahnqiraj;d15389,3.7,ruins-of-ahnqiraj;d15386,3.42,ruins-of-ahnqiraj;d15391,3.25,ruins-of-ahnqiraj;d15388,1.94,ruins-of-ahnqiraj
-21836		d15235,0.34,ahnqiraj-temple;d15249,0.31,ahnqiraj-temple;d15230,0.29,ahnqiraj-temple;d15247,0.24,ahnqiraj-temple;d15236,0.2,ahnqiraj-temple;d15229,0.19,ahnqiraj-temple;d15233,0.17,ahnqiraj-temple;d15264,0.16,ahnqiraj-temple;d15250,0.09,ahnqiraj-temple;d15262,0.08,ahnqiraj-temple
-21839		d15727,8,ahnqiraj-temple
-21888		d15235,0.31,ahnqiraj-temple;d15233,0.2,ahnqiraj-temple;d15230,0.19,ahnqiraj-temple;d15247,0.17,ahnqiraj-temple;d15264,0.13,ahnqiraj-temple;d15229,0.1,ahnqiraj-temple;d15250,0.09,ahnqiraj-temple;d15236,0.07,ahnqiraj-temple;d15249,0.07,ahnqiraj-temple;d15262,0.05,ahnqiraj-temple
-21891		d15312,0.82,ahnqiraj-temple;d15246,0.7,ahnqiraj-temple;d15240,0.51,ahnqiraj-temple;d15252,0.36,ahnqiraj-temple;d15311,0.25,ahnqiraj-temple;d15277,0.11,ahnqiraj-temple
-21994		q8937,;q8944,
-21995		q8959,;q9022,
-21996		q8912,;q8920,
-21997		q9006,;q9013,
-21998		q8937,;q8944,
-21999		q9006,;q9013,
-22000		q8959,;q9022,
-22001		q8959,;q9022,
-22002		q8935,;q8941,
-22003		q8956,;q9020,
-22004		q8910,;q8917,
-22005		q9004,;q9010,
-22006		q8935,;q8941,
-22007		q8956,;q9020,
-22008		q8956,;q9020,
-22009		q9004,;q9010,
-22010		q8931,;q8938,
-22011		q8906,;q8914,
-22013		q9000,;q9008,
-22015		q8931,;q8938,
-22016		q8952,;q9017,
-22017		q8952,;q9017,
-22060		q9000,;q9008,
-22061		q8952,;q9017,
-22062		q8932,;q8939,
-22063		q8907,;q8915,
-22064		q8953,;q9018,
-22065		q9001,;q9014,
-22066		q8932,;q8939,
-22067		q8953,;q9018,
-22068		q8953,;q9018,
-22069		q9001,;q9014,
-22070		q8936,;q8943,
-22071		q8911,;q8919,
-22072		q8958,;q9021,
-22073		q8958,;q9021,
-22074		q9005,;q9012,
-22075		q9005,;q9012,
-22076		q8958,;q9021,
-22077		q8936,;q8943,
-22078		q8934,;q8940,
-22079		q8909,;q8916,
-22080		q9003,;q9009,
-22081		q8934,;q8940,
-22082		q8955,;q9019,
-22083		q9003,;q9009,
-22084		q8955,;q9019,
-22085		q8955,;q9019,
-22086		q8933,
-22087		q8954,
-22088		q8908,
-22089		q9002,
-22090		q8933,
-22091		q9002,
-22092		q8954,
-22093		q8954,
-22095		q8918,
-22096		q8957,
-22097		q9011,
-22098		q8942,
-22099		q8942,
-22100		q8957,
-22101		q8957,
-22102		q9011,
-22106		q8926,;q8927,
-22107		q8951,;q9016,
-22108		q8905,;q8913,
-22109		q8999,;q9007,
-22110		q8926,;q8927,
-22111		q8951,;q9016,
-22112		q8951,;q9016,
-22113		q8999,;q9007,
 22149		q8949,1
 22150		q8949,1
-22191		c27590,164,300
-22194		c27589,164,300
-22195		c27588,164,300
-22196		c27587,164,300
-22197		c27585,164,300
-22198		c27586,164,300
 22204		d9019,,blackrock-depths
 22205		d9476,1.83,blackrock-depths;d8905,0.1,blackrock-depths;d8897,0.02,blackrock-depths;o161495,
 22206		d8929,100,blackrock-depths;d10811,100,stratholme;d10901,100,scholomance;d11488,100,dire-maul
@@ -7470,24 +6766,15 @@ ns.DATA.sources = {
 22342		d16042,,blackrock-spire
 22343		d16042,,blackrock-spire
 22345		d16097,,dire-maul
-22347		q9023,1
-22348		q9023,1
-22377		q9023,1
-22378		q9023,1
-22379		q9023,1
-22380		q9023,1
 22383		c27832,164,300
 22384		c27830,164,300
 22385		c27829,164,300
 22394		d10503,,scholomance
 22395		d9938,,blackrock-depths
-22396		d15510,7.13,ahnqiraj-temple
 22397		d9025,,blackrock-depths
 22398		d16080,,blackrock-spire
-22399		d15299,14.52,ahnqiraj-temple
 22400		d9938,,blackrock-depths
 22401		d16097,,dire-maul
-22402		d15510,9.02,ahnqiraj-temple
 22403		d10997,,stratholme
 22404		d10997,,stratholme
 22405		d10997,,stratholme
@@ -7498,199 +6785,17 @@ ns.DATA.sources = {
 22410		d10440,,stratholme
 22411		d10440,,stratholme
 22412		d10440,,stratholme
-22416		q9034,
-22417		q9036,
-22418		q9037,
-22419		q9038,
-22420		q9039,
-22421		q9040,
-22422		q9041,
-22423		q9042,
-22424		q9050,
-22425		q9043,
-22426		q9048,
-22427		q9044,
-22428		q9045,
-22429		q9046,
-22430		q9047,
-22431		q9049,
 22433		d1853,,scholomance
-22436		q9054,
-22437		q9055,
-22438		q9056,
-22439		q9057,
-22440		q9058,
-22441		q9059,
-22442		q9060,
-22443		q9061,
 22458		q9053,1
-22464		q9068,
-22465		q9069,
-22466		q9070,
-22467		q9071,
-22468		q9072,
-22469		q9073,
-22470		q9074,
-22471		q9075,
 22472		d16097,,dire-maul
-22476		q9077,
-22477		q9078,
-22478		q9079,
-22479		q9080,
-22480		q9081,
-22481		q9082,
-22482		q9083,
-22483		q9084,
-22488		q9086,
-22489		q9087,
-22490		q9088,
-22491		q9089,
-22492		q9090,
-22493		q9091,
-22494		q9092,
-22495		q9093,
-22496		q9095,
-22497		q9096,
-22498		q9097,
-22499		q9098,
-22500		q9099,
-22501		q9100,
-22502		q9101,
-22503		q9102,
-22504		q9103,
-22505		q9104,
-22506		q9105,
-22507		q9106,
-22508		q9107,
-22509		q9108,
-22510		q9109,
-22511		q9110,
-22512		q9111,
-22513		q9112,
-22514		q9113,
-22515		q9114,
-22516		q9115,
-22517		q9116,
-22518		q9117,
-22519		q9118,
-22589		q9270,
-22630		q9271,
-22631		q9257,
-22632		q9269,
-22651		v14754,165737,
-22652		q9240,;c28207,197,300
-22654		q9239,;c28205,197,300
-22655		q9238,;c28209,197,300
-22656		q9222,1;q9224,1;q9225,1;q9228,1
-22657		q9222,1;q9224,1;q9225,1;q9228,1
-22658		q9237,;c28208,197,300
-22659		q9222,1;q9224,1;q9225,1;q9228,1
-22660		c28210,197,300
-22661		q9243,;c28219,165,300
-22662		q9242,;c28220,165,300
-22663		q9241,;c28221,165,300
-22664		q9246,;c28222,165,300
-22665		q9244,;c28224,165,300
-22666		q9245,;c28223,165,300
-22667		q9222,1;q9224,1;q9225,1;q9228,1
-22668		q9222,1;q9224,1;q9225,1;q9228,1
-22669		q9236,;c28242,164,300
-22670		q9234,;c28243,164,300
-22671		q9235,;c28244,164,300
-22672		v14753,166347,
-22673		v14754,250460,
-22676		v14754,253253,
-22678		q9222,1;q9224,1;q9225,1;q9228,1
-22680		q9221,1;q9223,1;q9226,1;q9227,1
-22681		q9221,1;q9223,1;q9226,1;q9227,1
-22688		q9221,1;q9223,1;q9226,1;q9227,1
-22689		q9221,1;q9223,1;q9226,1;q9227,1
-22690		q9221,1;q9223,1;q9226,1;q9227,1
-22699		q9232,1
-22700		q9232,1
-22701		q9232,1
-22702		q9232,1
-22707		q9230,
-22725		q9248,
-22732		d15727,18.86,ahnqiraj-temple
-22740		v14754,219678,
-22741		v14754,220461,
-22747		v14754,167633,
-22748		v14753,242207,
-22749		v14753,211086,
-22750		v14753,211869,
-22752		v14753,170748,
-22753		v14753,171358,
-22756		c28480,197,300
-22757		c28481,197,300
-22758		c28482,197,300
-22759		c28472,165,300
-22760		c28473,165,300
-22761		c28474,165,300
-22935		d15956,19.27,naxxramas
-22939		d15956,19.12,naxxramas
-22940		d15953,20,naxxramas
-22941		d15953,18.96,naxxramas
-22943		d15953,20.04,naxxramas
-22947		d15952,17.89,naxxramas
-22954		d15952,18.65,naxxramas
-22961		d16028,18.74,naxxramas
-22967		d15931,19.56,naxxramas
-22968		d15931,20.42,naxxramas
-22981		d15932,19.05,naxxramas
-23001		d15928,19.65,naxxramas
-23004		d16061,16.01,naxxramas
-23005		d15954,6.36,naxxramas
-23006		d15954,9.96,naxxramas
-23018		d16061,15.73,naxxramas
-23019		d15936,19.97,naxxramas
-23020		d16060,20.24,naxxramas
-23023		d16060,20.19,naxxramas
-23025		o181366,
-23027		o181366,
-23028		d15954,15.57,naxxramas
-23031		d15954,15.76,naxxramas
-23032		d16060,18.38,naxxramas
-23033		d15936,18.74,naxxramas
-23036		d15936,18.42,naxxramas
-23037		d16011,20.33,naxxramas
-23038		d16011,18.74,naxxramas
-23040		d15989,21.47,naxxramas
-23041		d15989,21.47,naxxramas
-23042		d16011,18.05,naxxramas
-23046		d15989,15.82,naxxramas
-23047		d15989,22.03,naxxramas
-23053		d15990,13.61,naxxramas
-23057		d15990,12.12,naxxramas
-23059		d15990,20.5,naxxramas
-23060		d15990,23.05,naxxramas
-23061		d15990,20.26,naxxramas
-23062		d15990,20.32,naxxramas
-23063		d15990,20.62,naxxramas
-23064		d15990,20.74,naxxramas
-23065		d15990,6.65,naxxramas
-23066		d15990,15.09,naxxramas
-23067		d15990,20.08,naxxramas
-23078		q9094,1;q9333,1
-23081		q9094,1;q9333,1
-23082		q9094,1;q9333,1
-23084		q9094,1;q9333,1
-23125		d14684,27.84,stratholme
-23169		d14693,38.46,scarlet-monastery
-23197		d10372,0.88,blackrock-spire;d10317,0.44,blackrock-spire;d13996,0.02,blackwing-lair;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d9817,0,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w56,62
+23197		d10372,0.88,blackrock-spire;d10317,0.44,blackrock-spire;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d9817,0,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w56,62
 23198		d10435,,stratholme
-23199		d10366,0.79,blackrock-spire;d10318,0.07,blackrock-spire;d13996,0.02,blackwing-lair;d9817,0.01,blackrock-spire;d10317,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,62
+23199		d10366,0.79,blackrock-spire;d10318,0.07,blackrock-spire;d9817,0.01,blackrock-spire;d10317,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d9818,,blackrock-spire;d9819,,blackrock-spire;d10499,,scholomance;d11032,,stratholme;w57,62
 23200		d10502,,scholomance;d10504,,scholomance;d10505,,scholomance;d10507,,scholomance;d10901,,scholomance;d11261,,scholomance
 23201		d10502,,scholomance;d10504,,scholomance;d10505,,scholomance;d10507,,scholomance;d10901,,scholomance;d11261,,scholomance
-23203		d11032,0.11,stratholme;d9817,0.04,blackrock-spire;d13996,0.02,blackwing-lair;d10317,0.01,blackrock-spire;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d10499,,scholomance;w57,62
-23206		q9120,1
-23207		q9120,1
-23237		d16243,2.73,naxxramas;d16216,2.7,naxxramas;d16067,1.67,naxxramas;d16194,1.54,naxxramas;d16449,1.29,naxxramas;d15979,0.99,naxxramas;d16448,0.93,naxxramas;d15981,0.85,naxxramas;d16145,0.8,naxxramas;d16452,0.72,naxxramas;w60,63
+23203		d11032,0.11,stratholme;d9817,0.04,blackrock-spire;d10317,0.01,blackrock-spire;d10318,0.01,blackrock-spire;d10319,0.01,blackrock-spire;d10499,,scholomance;w57,62
 23323		q9339,;q9365,
 23324		q9323,
-23557		d15517,13.91,ahnqiraj-temple
-23558		d15517,13.25,ahnqiraj-temple
-23570		d15517,13.43,ahnqiraj-temple
 24222		d9264,0.62,blackrock-spire;d1883,0.01,;d9817,0,blackrock-spire;d4472,0,;d4494,0,;d8896,,blackrock-depths;d8897,,blackrock-depths;d8900,,blackrock-depths;d9198,,blackrock-spire;d9260,,blackrock-spire;d10499,,scholomance;w51,63
 213105		q79678,
 215373		d4281,4,;d4285,2.56,;d4283,,scarlet-monastery;d4286,,scarlet-monastery;d4287,,scarlet-monastery;d4289,,scarlet-monastery;d4290,,scarlet-monastery;d4291,,scarlet-monastery;w29,40
@@ -7719,6 +6824,9 @@ ns.DATA.sources = {
 227001		q84160,1
 227009		q84160,1
 227017		q84160,1
+228162		fp1_raid
+228165		fp1_raid
+228166		fp1_raid
 228175		c1249152,333,300
 228176		c1249154,333,300
 246164		q91285,1
@@ -8506,7 +7614,7 @@ ns.DATA.sources = {
 271904		v263569,69607,
 271905		v263569,34540,
 271906		v263569,14920,
-271907		v263569,,
+271907		v263569,90114,
 271908		v263569,120578,
 271909		v263569,64098,
 271910		v263569,31813,
@@ -8516,39 +7624,39 @@ ns.DATA.sources = {
 271917		v263569,112862,
 271918		v263569,66323,
 271919		v263569,33800,
-271921		v263569,,
-271922		v263569,,
-271924		v263569,,
-271925		v263569,,
-271926		v263569,,
-271928		v263569,,
-271929		v263569,,
-271930		v263569,,
-271932		v263569,,
-271933		v263569,,
-271934		v263569,,
-271936		v263569,,
-271937		v263569,,
-271938		v263569,,
+271921		v263569,51644,
+271922		v263569,25625,
+271924		v263569,371479,
+271925		v263569,218257,
+271926		v263569,108301,
+271928		v263569,301416,
+271929		v263569,160210,
+271930		v263569,79523,
+271932		v263569,110731,
+271933		v263569,65076,
+271934		v263569,32300,
+271936		v263569,288690,
+271937		v263569,169633,
+271938		v263569,84182,
 271940		v263569,151569,
 271941		v263569,90762,
 271945		v263569,65750,
 271946		v263569,39374,
-271948		v263569,,
-271949		v263569,,
-271950		v263569,,
-271951		v263569,,
-271953		v263569,,
-271954		v263569,,
+271948		v263569,83726,
+271949		v263569,45358,
+271950		v263569,90846,
+271951		v263569,55924,
+271953		v263569,94417,
+271954		v263569,118777,
 271955		v263569,119219,
-271956		v263569,,
-271957		v263569,,
-271959		v263569,,
+271956		v263569,143833,
+271957		v263569,167360,
+271959		v263569,168574,
 272059		v263570,118459,
 272060		v263570,69607,
 272061		v263570,34540,
 272062		v263570,14920,
-272063		v263570,,
+272063		v263570,90114,
 272064		v263570,120578,
 272065		v263570,64098,
 272066		v263570,31813,
@@ -8558,34 +7666,34 @@ ns.DATA.sources = {
 272072		v263570,112862,
 272073		v263570,66323,
 272074		v263570,33800,
-272076		v263570,,
-272077		v263570,,
-272079		v263570,,
-272080		v263570,,
-272081		v263570,,
-272083		v263570,,
-272084		v263570,,
-272085		v263570,,
-272087		v263570,,
-272088		v263570,,
-272089		v263570,,
-272091		v263570,,
-272092		v263570,,
-272093		v263570,,
+272076		v263570,51644,
+272077		v263570,25625,
+272079		v263570,371479,
+272080		v263570,218257,
+272081		v263570,108301,
+272083		v263570,301416,
+272084		v263570,160210,
+272085		v263570,79523,
+272087		v263570,110731,
+272088		v263570,65076,
+272089		v263570,32300,
+272091		v263570,288690,
+272092		v263570,169633,
+272093		v263570,84182,
 272095		v263570,151569,
 272096		v263570,90762,
 272097		v263570,65750,
 272098		v263570,39374,
-272099		v263570,,
-272100		v263570,,
-272101		v263570,,
-272102		v263570,,
-272103		v263570,,
-272104		v263570,,
+272099		v263570,83726,
+272100		v263570,45358,
+272101		v263570,90846,
+272102		v263570,55924,
+272103		v263570,94417,
+272104		v263570,118777,
 272105		v263570,119219,
-272106		v263570,,
-272107		v263570,,
-272108		v263570,,
+272106		v263570,143833,
+272107		v263570,167360,
+272108		v263570,168574,
 272179		q96060,1
 272180		q96060,1
 272181		q96060,1
@@ -8593,7 +7701,7 @@ ns.DATA.sources = {
 272185		q93609,1
 272186		q93404,1
 272187		q93404,1
-272393		v227853,,
+272393		v227853,250000,
 272394		v227853,250000,
 272395		v227853,250000,
 272396		v227853,250000,
@@ -8610,10 +7718,10 @@ ns.DATA.sources = {
 272408		v227853,95846,
 272409		v227853,95846,
 272410		v227853,250000,
-272411		v227853,,
+272411		v227853,82301,
 272413		v227853,82046,
-272414		v227853,,
-272415		v227853,,
+272414		v227853,82494,
+272415		v227853,82383,
 272427		v227853,65339,
 272428		v227853,65339,
 272429		v227853,65339,
@@ -8628,50 +7736,8 @@ ns.DATA.sources = {
 272438		v227853,65000,
 272439		v227853,65000,
 272440		v227853,65000,
-272452		v14581,,
-272591		v14581,,
-272592		v14581,,
-272593		v14581,,
-272594		v14581,,
-272595		v14581,,
-272596		v14581,,
-272597		v14581,,
-272598		v14581,,
-272599		v14581,,
-272600		v14581,,
-272601		v14581,,
-272602		v14581,,
-272603		v14581,,
-272604		v14581,,
-272681		v14581,,
-272682		v14581,,
-272683		v14581,,
-272684		v14581,,
-272685		v14581,,
-272686		v14581,,
-272693		v12782,,
-272698		v12781,,
-272699		v12781,,
-272838		v12782,,
-272839		v12782,,
-272840		v12782,,
-272841		v12782,,
-272842		v12782,,
-272843		v12782,,
-272844		v12782,,
-272845		v12782,,
-272846		v12782,,
-272847		v12782,,
-272848		v12782,,
-272849		v12782,,
-272850		v12782,,
-272851		v12782,,
-272856		v12782,,
-272857		v12782,,
-272858		v12782,,
-272859		v12782,,
-272957		v263569,,
-272958		v263570,,
+272957		v263569,143833,
+272958		v263570,143833,
 272996		d11517,2.47,ragefire-chasm
 272998		d11517,2.1,ragefire-chasm
 272999		d11517,2.44,ragefire-chasm
@@ -8861,7 +7927,6 @@ ns.DATA.sources = {
 274430		d7023,,uldaman
 274431		d7206,,uldaman
 274432		d2748,,uldaman
-274445		v12781,15000,
 274484		d7228,,uldaman
 274485		d7023,,uldaman
 274598		d258905,,the-drowned-city
@@ -8947,7 +8012,6 @@ ns.DATA.sources = {
 274961		q95064,1
 274962		q95991,;q95992,
 274963		q95120,
-274969		v12781,,
 274995		d258966,,kroldok-stronghold
 274996		d258966,,kroldok-stronghold
 274997		d258966,,kroldok-stronghold
@@ -9243,11 +8307,235 @@ ns.DATA.sources = {
 278017		q97332,1
 278018		q97332,1
 278019		q97332,1
-278157		v12782,,
-278158		v12782,,
-278468		v12782,,
-278469		v14581,,
+278202		fp1_raid
+278203		fp1_raid
+278204		fp1_raid
+278205		fp1_raid
+278206		fp1_raid
+278207		fp1_raid
+278208		fp1_raid
+278209		fp1_raid
+278210		fp1_raid
+278211		fp1_raid
+278212		fp1_raid
+278213		fp1_raid
+278214		fp1_raid
+278215		fp1_raid
+278216		fp1_raid
+278217		fp1_raid
+278218		fp1_raid
+278219		fp1_raid
+278220		fp1_raid
+278221		fp1_raid
+278222		fp1_raid
+278223		fp1_raid
+278224		fp1_raid
+278226		fp1_raid
+278227		fp1_raid
+278228		fp1_raid
+278229		fp1_raid
+278236		fp1_raid
+278237		fp1_raid
+278238		fp1_raid
+278239		fp1_raid
+278240		fp1_raid
+278247		fp1_raid
+278248		fp1_raid
+278250		fp1_raid
+278251		fp1_raid
+278253		fp1_raid
+278254		fp1_raid
+278255		fp1_raid
+278256		fp1_raid
+278257		fp1_raid
+278258		fp1_raid
+278259		fp1_raid
+278260		fp1_raid
+278263		fp1_raid
+278264		fp1_raid
+278266		fp1_raid
+278267		fp1_raid
+278268		fp1_raid
+278269		fp1_raid
+278270		fp1_raid
+278271		fp1_raid
+278272		fp1_raid
+278273		fp1_raid
+278274		fp1_raid
+278275		fp1_raid
+278277		fp1_raid
+278278		fp1_raid
+278280		fp1_raid
+278294		fp1_raid
+278295		fp1_raid
+278296		fp1_raid
+278297		fp1_raid
+278298		fp1_raid
+278299		fp1_raid
+278300		fp1_raid
+278301		fp1_raid
+278302		fp1_raid
+278303		fp1_raid
+278304		fp1_raid
+278305		fp1_raid
+278306		fp1_raid
+278307		fp1_raid
+278308		fp1_raid
+278309		fp1_raid
+278310		fp1_raid
+278311		fp1_raid
+278312		fp1_raid
+278313		fp1_raid
+278314		fp1_raid
+278315		fp1_raid
+278316		fp1_raid
+278317		fp1_raid
+278318		fp1_raid
+278319		fp1_raid
+278320		fp1_raid
+278321		fp1_raid
+278322		fp1_raid
+278323		fp1_raid
+278389		fp1_raid
+278390		fp1_raid
+278392		fp1_raid
+278393		fp1_raid
+278394		fp1_raid
+278395		fp1_raid
+278405		fp1_raid
+278407		fp1_raid
+278408		fp1_raid
+278409		fp1_raid
+278410		fp1_raid
+278412		fp1_raid
+278413		fp1_raid
+278414		fp1_raid
+278416		fp1_raid
+278417		fp1_raid
+278418		fp1_raid
+278419		fp1_raid
+278420		fp1_raid
+278421		fp1_raid
+278422		fp1_raid
+278424		fp1_raid
+278425		fp1_raid
+278426		fp1_raid
+278428		fp1_raid
+278429		fp1_raid
+278430		fp1_raid
+278431		fp1_raid
+278432		fp1_raid
+278433		fp1_raid
+278434		fp1_raid
+278435		fp1_raid
+278436		fp1_raid
+278438		fp1_raid
+278439		fp1_raid
+278440		fp1_raid
+278441		fp1_raid
+278442		fp1_raid
+278443		fp1_raid
+278444		fp1_raid
+278445		fp1_raid
+278446		fp1_raid
+278447		fp1_raid
+278448		fp1_raid
+278449		fp1_raid
+278450		fp1_raid
+278451		fp1_raid
+278452		fp1_raid
+278453		fp1_raid
+278455		fp1_raid
+278456		fp1_raid
+278457		fp1_raid
+278458		fp1_raid
+278460		fp1_raid
+278461		fp1_raid
+278463		fp1_raid
+278464		fp1_raid
+278473		fp1_raid
+278474		fp1_raid
+278475		fp1_raid
+278476		fp1_raid
+278477		fp1_raid
+278480		fp1_raid
+278481		fp1_raid
+278486		fp1_raid
+278487		fp1_raid
+278508		fp1_raid
+278509		fp1_raid
+278510		fp1_raid
+278511		fp1_raid
+278513		fp1_raid
+278514		fp1_raid
+278519		fp1_raid
+278520		fp1_raid
+278522		fp1_raid
+278524		fp1_raid
+278526		fp1_raid
+278537		fp1_raid
+278538		fp1_raid
+278539		fp1_raid
+278540		fp1_raid
+278541		fp1_raid
+278542		fp1_raid
+278544		fp1_raid
+278545		fp1_raid
+278546		fp1_raid
+278547		fp1_raid
+278548		fp1_raid
+278549		fp1_raid
+278550		fp1_raid
+278551		fp1_raid
+278552		fp1_raid
+278553		fp1_raid
+278555		fp1_raid
 278567		q92867,1
+278607		fp1_raid
+278611		fp1_raid
+278614		fp1_raid
+278615		fp1_raid
+278616		fp1_raid
+278656		fp1_raid
+278657		fp1_raid
+278658		fp1_raid
+278659		fp1_raid
+278660		fp1_raid
+278661		fp1_raid
+278662		fp1_raid
+278663		fp1_raid
+278664		fp1_raid
+278666		fp1_raid
+278667		fp1_raid
+278668		fp1_raid
+278669		fp1_raid
+278914		fp1_raid
+278918		fp1_raid
+278919		fp1_raid
+278920		fp1_raid
+278921		fp1_raid
+278927		fp1_raid
+278928		fp1_raid
+278929		fp1_raid
+278930		fp1_raid
+278931		fp1_raid
+278932		fp1_raid
+278933		fp1_raid
+278934		fp1_raid
+278935		fp1_raid
+278936		fp1_raid
+278938		fp1_raid
+278939		fp1_raid
+278942		fp1_raid
+278947		fp1_raid
+278958		fp1_raid
+278959		fp1_raid
+278960		fp1_raid
+278961		fp1_raid
+278962		fp1_raid
+278963		fp1_raid
+278991		fp1_raid
+278992		fp1_raid
 279246		c1306520,333,300
 279247		c1306521,333,300
 279248		c1306522,333,300
@@ -9279,8 +8567,25 @@ ns.DATA.sources = {
 279473		q96334,1
 279474		q95264,1;q95483,1
 279480		q94968,1;q94982,1
+279484		fp1_raid
+279485		fp1_raid
+279486		fp1_raid
+279487		fp1_raid
+279488		fp1_raid
+279489		fp1_raid
+279490		fp1_raid
+279491		fp1_raid
+279492		fp1_raid
 279505		d11682,89.19,
 279507		d11680,88.46,
+279511		fp1_raid
+279512		fp1_raid
+279513		fp1_raid
+279514		fp1_raid
+279515		fp1_raid
+279516		fp1_raid
+279517		fp1_raid
+279518		fp1_raid
 279824		q96332,1
 279825		q96381,1
 279826		q96332,1;q96381,1
@@ -9366,6 +8671,9 @@ ns.DATA.sources = {
 280086		d250034,,blackmaw-hold
 280095		q96394,1
 280096		q96403,1
+280206		fp1_raid
+280210		fp1_raid
+280213		fp1_raid
 280306		c1308178,202,175
 280307		c1308179,202,175
 280308		c1308180,202,175
@@ -9373,6 +8681,12 @@ ns.DATA.sources = {
 280311		c1308184,202,200
 280312		c1308185,202,200
 280313		c1308186,202,200
+280450		fp1_raid
+280451		fp1_raid
+280452		fp1_raid
+280453		fp1_raid
+280454		fp1_raid
+280455		fp1_raid
 280505		q92867,1
 280604		q79442,1;q96016,1
 280605		q79442,1;q96016,1
@@ -9380,6 +8694,108 @@ ns.DATA.sources = {
 280696		q79442,;q96016,
 280766		q95697,1;q95809,
 280805		q95697,1
+280872		fp1_raid
+280875		fp1_raid
+280876		fp1_raid
+280877		fp1_raid
+280878		fp1_raid
+280879		fp1_raid
+280882		fp1_raid
+280883		fp1_raid
+280886		fp1_raid
+280887		fp1_raid
+280888		fp1_raid
+280889		fp1_raid
+280893		fp1_raid
+280894		fp1_raid
+280895		fp1_raid
+280896		fp1_raid
+280897		fp1_raid
+280898		fp1_raid
+280899		fp1_raid
+280900		fp1_raid
+280901		fp1_raid
+280902		fp1_raid
+280903		fp1_raid
+280904		fp1_raid
+280905		fp1_raid
+280906		fp1_raid
+280907		fp1_raid
+280908		fp1_raid
+280909		fp1_raid
+280910		fp1_raid
+280912		fp1_raid
+280913		fp1_raid
+280914		fp1_raid
+280915		fp1_raid
+280917		fp1_raid
+280918		fp1_raid
+280919		fp1_raid
+280920		fp1_raid
+280921		fp1_raid
+280922		fp1_raid
+280923		fp1_raid
+280924		fp1_raid
+280925		fp1_raid
+280926		fp1_raid
+280927		fp1_raid
+280928		fp1_raid
+280929		fp1_raid
+280930		fp1_raid
+280931		fp1_raid
+280932		fp1_raid
+280933		fp1_raid
+280934		fp1_raid
+280935		fp1_raid
+280936		fp1_raid
+280937		fp1_raid
+280938		fp1_raid
+280939		fp1_raid
+280940		fp1_raid
+280941		fp1_raid
+280942		fp1_raid
+280944		fp1_raid
+280945		fp1_raid
+280947		fp1_raid
+280949		fp1_raid
+280950		fp1_raid
+280951		fp1_raid
+280952		fp1_raid
+280953		fp1_raid
+280954		fp1_raid
+280955		fp1_raid
+280956		fp1_raid
+280957		fp1_raid
+280958		fp1_raid
+280959		fp1_raid
+280960		fp1_raid
+280961		fp1_raid
+280962		fp1_raid
+280963		fp1_raid
+280965		fp1_raid
+280967		fp1_raid
+280971		fp1_raid
+280974		fp1_raid
+280976		fp1_raid
+280977		fp1_raid
+280986		fp1_raid
+280987		fp1_raid
+280988		fp1_raid
+280989		fp1_raid
+280990		fp1_raid
+280991		fp1_raid
+280992		fp1_raid
+280993		fp1_raid
+280994		fp1_raid
+280995		fp1_raid
+280996		fp1_raid
+280997		fp1_raid
+280998		fp1_raid
+280999		fp1_raid
+281000		fp1_raid
+281001		fp1_raid
+281002		fp1_raid
+281003		fp1_raid
 281250		q940,
 281251		q86574,
 281252		q86576,
@@ -9477,6 +8893,7 @@ ns.DATA.sources = {
 283460		d271080,20,
 283471		d10358,,
 283545		d8210,,
+284042		fp1_raid
 284165		d14430,1.35,
 284167		d3535,0.44,
 284173		d2191,,
@@ -9489,9 +8906,11 @@ ns.DATA.sources = {
 284386		d5932,0.17,
 284399		d5930,,
 284401		d5928,,
+284587		fp1_raid
 284702		d10643,,
 284704		d10559,,
 284715		d646,0.84,deadmines
+284716		fp1_raid
 284717		d14225,,
 284859		d5350,,
 284866		d5349,,
@@ -9526,7 +8945,7 @@ ns.DATA.sources = {
 285347		d5797,,
 285348		d5799,,
 285350		d5800,,
-285362		v32337,,
+285362		v32337,50000,
 286408		q99187,1
 286426		q93739,
 286427		q93963,
@@ -9618,7 +9037,7 @@ ns.DATA.sources = {
 287060		q97282,1
 287061		q224,
 287062		q98025,1
-287063		v1198,,;v1298,,;v3015,,;v3410,,;v4604,,;v5122,,;v257422,,
+287063		v1198,3612,;v1298,3612,;v3015,3612,;v3410,3612,;v4604,3612,;v5122,3612,;v257422,3612,
 287064		q98093,1
 287066		q5151,1
 287067		q474,1
@@ -9632,6 +9051,7 @@ ns.DATA.sources = {
 287076		q8282,
 287077		q91794,1
 290333		q89013,;q91608,
+291869		fp1_raid
 ]===],
 	quests = [===[
 
@@ -10286,7 +9706,7 @@ ns.DATA.sources = {
 932	Twisted Hatred	8	4	A	4294967373		1438	3567			
 933	Crown of the Earth	9	1	A	4294967373		1438	3515		929	
 934	Crown of the Earth	11	1	A	4294967373		1438	3515	933	933	H
-935	Crown of the Earth	11	1	A	4294967373		1438	3515		934,7383	
+935	Crown of the Earth	11	1	A	4294967373		1438	3515	934	7383	
 937	The Enchanted Glade	11	6	A	4294967373		1438	3519			
 938	Mist	12	7	A	4294967373		1438	3568			
 939	Flute of Xavaric	54	49	A	4294967373		1448				
@@ -10423,9 +9843,7 @@ ns.DATA.sources = {
 1142	Mortality Wanes	30	25	A	4294967373		1438	4510			
 1143	The Tower of Althalaxx	31	13	A	4294967373		1439	3661		1167	
 1144	Willix the Importer	30	22				1413	4508			
-1145	The Swarm Grows	33	29	H	8589934770		1413	3428			
-1146	The Swarm Grows	33	29	H	8589934770		1454	4485		1145	
-1148	Parts of the Swarm	35	28	H	8589934770		1413			1146	
+1148	Parts of the Swarm	35	28	H	8589934770		1413				
 1149	Test of Faith	26	25	H	8589934770		1441	2986			
 1150	Test of Endurance	30	25	H	8589934770		1441	2986		1149	
 1151	Test of Strength	30	25	H	8589934770		1441	2986		1150	
@@ -10568,7 +9986,7 @@ ns.DATA.sources = {
 1502	Thun'grim Firegaze	10	10	H	8589934770	1	1413	5810		1498,1819	
 1503	Forged Steel	10	10	H	8589934770	1	1413	5878		1502	
 1524	Call of Fire	11	10	H	162	64	1413	5907			
-1525	Call of Fire	12	10	H	8589934754	64	1411	5900		1524,97243	
+1525	Call of Fire	12	10	H	8589934754	64	1411	5900		1524	
 1526	Call of Fire	13	10	H	8589934754	64	1411	5900		1525	
 1527	Call of Fire	13	10	H	8589934754	64	1411			1526	
 1531	Call of Air	30	30	H	8589934754	64	1454	5892			
@@ -10818,7 +10236,7 @@ ns.DATA.sources = {
 3463	Set Them Ablaze!	52	40				1427	8509		3462	AH
 3481	Trinkets...	50	40				1427			3463	
 3504	Betrayed	53	44	H	8589934770		1454	4485			
-3505	Betrayed	53	44	H	8589934770		1447	8576		3504	
+3505	Betrayed	53	44	H	8589934770		1447	8576	3504		
 3506	Betrayed	56	44	H	8589934770		1447			3505	
 3507	Betrayed	56	44	H	8589934770		1447	8576		3506	
 3508	Breaking the Ward	58	45				1447	7783		3141	
@@ -10880,7 +10298,7 @@ ns.DATA.sources = {
 3962	It's Dangerous to Go Alone	56	47				1449	8737		3961	AH
 3981	Commander Gor'shak	52	48	H	8589934770		1418	9081		3906	
 3982	What Is Going On?	54	48	H	8589934770		242	9020		3981	
-4001	What Is Going On?	54	48	H	8589934770		1454	9020		3981,3982	
+4001	What Is Going On?	54	48	H	8589934770		1454	9020		3982	
 4002	The Eastern Kingdom	54	48	H	8589934770		1454	4949		4001	
 4003	The Royal Rescue	59	48	H	8589934770		1454	4949		4002	
 4004	The Princess Saved?	60	48	H	8589934770		1454	8929		4003	
@@ -10984,7 +10402,6 @@ ns.DATA.sources = {
 4784	Components for the Enchanted Gold Bloodrobe	37	31		211	256	1413	6266		4783	
 4786	The Completed Robe	38	31		211	256	1413	6266		4784	
 4787	The Ancient Egg	50	40				1446	8579		3527	AH
-4788	The Final Tablets	58	40				1446	10460		5065	
 4808	Felnok Steelspring	54	50				1428	10267		4726	
 4809	Chillwind Horns	54	50				1452	10468		4808	
 4810	Return to Tinkee	54	50				1452	10468		4809	
@@ -11027,6 +10444,7 @@ ns.DATA.sources = {
 5021	Better Late Than Never	52	50				1422	10778			
 5022	Better Late Than Never	52	50	A	4294967373		1422			5021	
 5023	Better Late Than Never	52	50	H	8589934770		1422			5021	
+5047	Finkle Einhorn, At Your Service!	60	55				1452	10776			
 5048	Good Natured Emma	52	50	A	4294967373		1453	10782		5022	
 5049	The Jeremiah Blues	52	50	H	8589934770		1458	10781		5023	
 5050	Good Luck Charm	52	50				1453	3520		5048,5049	
@@ -11039,8 +10457,10 @@ ns.DATA.sources = {
 5060	Locked Away	55	52				1422				
 5061	Aquatic Form	16	16	A	4294967304	1024	1450	11802		272	
 5062	Sacred Fire	27	24	H	8589934770		1441	10428		4865	
+5063	Cap of the Scarlet Savant	60	57				1452			5047	
 5064	Grimtotem Spying	28	24	H	8589934770		1441	10537		4841	
-5065	The Lost Tablets of Mosh'aru	58	40				1446	10460		3528	
+5067	Leggings of Arcana	60	57				1452			5047	
+5068	Breastplate of Bloodthirst	60	57				1452			5047	
 5081	Maxwell's Mission	60	55	A	4294967373		1428	9560		5002	
 5083	Winterfall Firewater	56	52				1452				
 5084	Falling to Corruption	56	52				1452	9298		5083	
@@ -11180,7 +10600,6 @@ ns.DATA.sources = {
 5942	Hidden Treasures	60	50				1423	10926		5721	
 5943	Gizelton Caravan	38	32				1443	11626			
 5944	In Dreams	60	52				1422	1842		5862	
-5961	The Champion of the Banshee Queen	56	54	H	8589934770		1421	10181			
 6022	To Kill With Purpose	58	54	H	8589934770		1423	11878			
 6024	Hameya's Plea	60	54				1423				
 6026	That's Asking A Lot	58	54				1423	11033			
@@ -11199,7 +10618,7 @@ ns.DATA.sources = {
 6133	The Ranger Lord's Behest	60	54	H	8589934770		1423	11878			
 6134	Ghost-o-plasm Round Up	39	34				1443	6019			
 6135	Duskwing, Oh How I Hate Thee...	60	56	H	8589934770		1423	11878	6022,6042,6133		
-6136	The Corpulent One	60	56	H	8589934770		1423	11878	5961,6022,6042,6133		
+6136	The Corpulent One	60	56	H	8589934770		1423	11878	6022,6042,6133		
 6142	Clam Bait	35	31	H	8589934770		1443	12031			
 6144	The Call to Command	60	56	H	8589934770		1423	11878	6135,6136		
 6145	The Crimson Courier	60	56	H	8589934770		1421	2425		6144	
@@ -11225,15 +10644,14 @@ ns.DATA.sources = {
 6403	The Great Masquerade	60	50	A	4294967373		1453	12580		6402	
 6421	Boulderslide Ravine	18	14	H	8589934770		1442	11861			
 6481	Earthen Arise	20	14	H	8589934770		1442	11861		6421	
-6501	The Dragon's Eye	60	50	A	4294967373		1453	1748		6403	
+6501	The Dragon's Eye	60	50	A	4294967373		1453	1748		6403,99435	
 6502	Drakefire Amulet	60	50	A	4294967373		1452	10929		6501	
 6504	The Lost Pages	30	23	H	8589934770		1440	12718			
 6521	An Unholy Alliance	36	28	H	8589934770		1421	2425		6522	
 6522	An Unholy Alliance	36	28	H	8589934770		1421				
 6544	Torek's Assault	24	20	H	8589934770		1440	12858			
 6561	Blackfathom Villainy	27	18	H	8589934770		1412	4787			
-6562	Trouble in the Deeps	22	17	H	8589934770		1442	11862			
-6564	Allegiance to the Old Gods	22	17	H	8589934770		1440			6562	
+6564	Allegiance to the Old Gods	22	17	H	8589934770		1440				
 6565	Allegiance to the Old Gods	26	17	H	8589934770		1440	12736		6564	
 6566	What the Wind Carries	60	55	H	8589934770		1454	4949		4974	
 6567	The Champion of the Horde	60	55	H	8589934770		1454	4949		6566	
@@ -11253,12 +10671,6 @@ ns.DATA.sources = {
 6641	Vorsha the Lasher	23	20	H	8589934770		1440	12717			
 6761	The New Frontier	55	54	A	4294967373		1438	3516		1015,1019,1047	
 6762	Rabine Saturna	55	54	A	4294967373		1438	4217		6761	
-6804	Poisoned Water	56	55				16	13278			
-6805	Stormers and Rumblers	57	55				16	13278			
-6821	Eye of the Emberseer	60	56				16	13278	6804,6805		
-6822	The Molten Core	60	57				16	13278		6821	
-6823	Agent of Hydraxis	60	60				16	13278		6822	
-6824	Hands of the Enemy	60	60				16	13278		6823	
 6844	Umber, Archivist	57	54				1449	13220		1126	
 6845	Uncovering Past Secrets	57	54				1450	11939		6844	
 6922	Baron Aquanis	30	21	H	8589934770		1440				
@@ -11272,30 +10684,11 @@ ns.DATA.sources = {
 7067	The Pariah's Instructions	48	39				1443	13717			
 7068	Shadowshard Fragments	42	39	H	8589934770		1411	7311			
 7070	Shadowshard Fragments	42	39	A	4294967373		1445	4967			
-7141	The Battle of Alterac	60	51	A	4294967373		1416	13816	7221	7221	
-7142	The Battle for Alterac	60	51	H	8589934770		1416	13817	7222	7222	
-7161	Proving Grounds	60	51	H	8589934770		1416	13840			
-7162	Proving Grounds	60	51	A	4294967373		1416	13841			
-7163	Rise and Be Recognized	60	51	H	8589934770		1416	13840		7161	
-7164	Honored Amongst the Clan	60	51	H	8589934770		1416	13840	7161	7163	
-7165	Earned Reverence	60	51	H	8589934770		1416	13840		7164	
-7166	Legendary Heroes	60	51	H	8589934770		1416	13840		7165	
-7167	The Eye of Command	60	51	H	8589934770		1416	13840		7166	
-7168	Rise and Be Recognized	60	51	A	4294967373		1416	13841		7162	
-7169	Honored Amongst the Guard	60	51	A	4294967373		1416	13841		7168	
-7170	Earned Reverence	60	51	A	4294967373		1416	13841		7169	
-7171	Legendary Heroes	60	51	A	4294967373		1416	13841		7170	
-7172	The Eye of Command	60	51	A	4294967373		1416	13841		7171	
-7181	The Legend of Korrak	60	51	H	8589934770		1416	13840			
 7201	The Last Element	54	48	H	8589934770		1418	9078		3906	
-7202	Korrak the Bloodrager	60	51	A	4294967373		1416	13841			
-7221	Speak with Prospector Stonehewer	60	51	A	4294967373		1416				
-7222	Speak with Voggah Deathgrip	60	51	H	8589934770		1416				
 7383	Crown of the Earth	11	1	A	4294967373		1438	3515		933	
 7441	Pusillin and the Elder Azj'Tordin	58	54				1444	14355			
 7461	The Madness Within	60	56				234	14358			
 7462	The Treasure of the Shen'dralar	60	56	A	4294967373		234	14358		7461	
-7486	A Hero's Reward	60	60				16	13278		6824	
 7488	Lethtendris's Web	57	54	A	4294967373		1444	7877			
 7489	Lethtendris's Web	57	54	H	8589934770		1444	7776			
 7490	Victory for the Horde	60	60	H	8589934770		1454			6602	
@@ -11335,16 +10728,7 @@ ns.DATA.sources = {
 7732	Zukk'ash Report	48	39	H	8589934770		1444	7875	7730,7731		
 7733	Improved Quality	48	40	A	4294967373		1444	7852		2821	
 7734	Improved Quality	48	40	H	8589934770		1444	7854		2822	
-7781	The Lord of Blackrock	60	60	A	4294967373		1453				
-7782	The Lord of Blackrock	60	60	A	4294967373		1453	1748		7781	
-7783	The Lord of Blackrock	60	60	H	8589934770		1454				
-7784	The Lord of Blackrock	60	60	H	8589934770		1454	4949		7783	
-7785	Examine the Vessel	60	60				1444				
-7786	Thunderaan the Windseeker	60	60				1444	14347		7785	
-7787	Rise, Thunderfury!	60	60				1444			7786	
 7790	River Ends	57	53				1422	270191			
-7810	Arena Master	55	1				1434				
-7838	Arena Grandmaster	55	1				1434	14508		7810	
 7840	Lard Lost His Lunch	49	44	H	8589934770		1425	14731			
 7841	Message to the Wildhammer	48	44	H	8589934770		1425	14738			
 7842	Another Message to the Wildhammer	48	44	H	8589934770		1425	14738		7841	
@@ -11366,76 +10750,10 @@ ns.DATA.sources = {
 7936	50 Tickets - Last Year's Mutton	60	45				1412	14828			
 7940	1200 Tickets - Orb of the Darkmoon	60	55				1412	14828			
 7981	1200 Tickets - Amulet of the Darkmoon	60	55				1412	14828			
-8041	Strength of Mount Mugamba	60	60			1	1434	14902			
-8042	Strength of Mount Mugamba	60	60			1	1434	14902		8041	
-8043	Strength of Mount Mugamba	60	60			1	1434	14902		8042	
-8044	The Rage of Mugamba	60	60			1	1434	14902		8043	
-8045	The Heathen's Brand	60	60	A	5	2	1434	14902			
-8046	The Heathen's Brand	60	60	A	5	2	1434	14902		8045	
-8047	The Heathen's Brand	60	60	A	5	2	1434	14902		8046	
-8048	The Hero's Brand	60	60	A	5	2	1434	14902		8047	
-8049	The Eye of Zuldazar	60	60		221	16	1434	14903			
-8050	The Eye of Zuldazar	60	60		221	16	1434	14903		8049	
-8051	The Eye of Zuldazar	60	60		221	16	1434	14903		8050	
-8052	The All-Seeing Eye of Zuldazar	60	60		221	16	1434	14903		8051	
-8053	Paragons of Power: The Freethinker's Armguards	61	60		21	2	1434	14902			
-8054	Paragons of Power: The Freethinker's Belt	61	60		21	2	1434	14902			
-8055	Paragons of Power: The Freethinker's Breastplate	61	60		21	2	1434	14902			
-8056	Paragons of Power: The Augur's Bracers	60	60		8589934758	64	1434	14904			
-8057	Paragons of Power: The Haruspex's Bracers	60	60		12884901928	1024	1434	14904			
-8058	Paragons of Power: The Vindicator's Armguards	60	60			1	1434	14902			
-8059	Paragons of Power: The Demoniac's Wraps	60	60		211	256	1434	14903			
-8060	Paragons of Power: The Illusionist's Wraps	60	60		4294967507	128	1434	14903			
-8061	Paragons of Power: The Confessor's Wraps	60	60		221	16	1434	14903			
-8062	Paragons of Power: The Predator's Bracers	60	60		12884902063	4	1434	14905			
-8063	Paragons of Power: The Madcap's Bracers	60	60		12884902111	8	1434	14905			
-8064	Paragons of Power: The Haruspex's Belt	60	60		12884901928	1024	1434	14904			
-8065	Paragons of Power: The Haruspex's Tunic	60	60		12884901928	1024	1434	14904			
-8066	Paragons of Power: The Predator's Belt	60	60		12884902063	4	1434	14905			
-8067	Paragons of Power: The Predator's Mantle	60	60		12884902063	4	1434	14905			
-8068	Paragons of Power: The Illusionist's Mantle	60	60		4294967507	128	1434	14903			
-8069	Paragons of Power: The Illusionist's Robes	60	60		4294967507	128	1434	14903			
-8070	Paragons of Power: The Confessor's Bindings	60	60		221	16	1434	14903			
-8071	Paragons of Power: The Confessor's Mantle	60	60		221	16	1434	14903			
-8072	Paragons of Power: The Madcap's Mantle	60	60		12884902111	8	1434	14905			
-8073	Paragons of Power: The Madcap's Tunic	60	60		12884902111	8	1434	14905			
-8074	Paragons of Power: The Augur's Belt	60	60		8589934758	64	1434	14904			
-8075	Paragons of Power: The Augur's Hauberk	60	60		8589934758	64	1434	14904			
-8076	Paragons of Power: The Demoniac's Mantle	60	60		211	256	1434	14903			
-8077	Paragons of Power: The Demoniac's Robes	60	60		211	256	1434	14903			
-8078	Paragons of Power: The Vindicator's Belt	60	60			1	1434	14902			
-8079	Paragons of Power: The Vindicator's Breastplate	60	60			1	1434	14902			
-8101	The Pebble of Kajaro	60	60		4294967507	128	1434	14903			
-8102	The Pebble of Kajaro	60	60		4294967507	128	1434	14903		8101	
-8103	The Pebble of Kajaro	60	60		4294967507	128	1434	14903		8102	
-8104	The Jewel of Kajaro	60	60		4294967507	128	1434	14903		8103	
-8106	Kezan's Taint	60	60		211	256	1434	14903			
-8107	Kezan's Taint	60	60		211	256	1434	14903		8106	
-8108	Kezan's Taint	60	60		211	256	1434	14903		8107	
-8109	Kezan's Unstoppable Taint	60	60		211	256	1434	14903		8108	
-8110	Enchanted South Seas Kelp	60	60		12884901928	1024	1434	14904			
-8111	Enchanted South Seas Kelp	60	60		12884901928	1024	1434	14904		8110	
-8112	Enchanted South Seas Kelp	60	60		12884901928	1024	1434	14904		8111	
-8113	Pristine Enchanted South Seas Kelp	60	60		12884901928	1024	1434	14904		8112	
-8116	Vision of Voodress	60	60	H	8589934754	64	1434	14904			
-8117	Vision of Voodress	60	60	H	8589934754	64	1434	14904		8116	
-8118	Vision of Voodress	60	60	H	8589934754	64	1434	14904		8117	
-8119	The Unmarred Vision of Voodress	60	60	H	8589934754	64	1434	14904		8118	
-8141	Zandalarian Shadow Talisman	60	60		12884902111	8	1434	14905			
-8142	Zandalarian Shadow Talisman	60	60		12884902111	8	1434	14905		8141	
-8143	Zandalarian Shadow Talisman	60	60		12884902111	8	1434	14905		8142	
-8144	Zandalarian Shadow Mastery Talisman	60	60		12884902111	8	1434	14905		8143	
-8145	The Maelstrom's Tendril	60	60		12884902063	4	1434	14905			
-8146	The Maelstrom's Tendril	60	60		12884902063	4	1434	14905		8145	
-8147	The Maelstrom's Tendril	60	60		12884902063	4	1434	14905		8146	
-8148	Maelstrom's Wrath	60	60		12884902063	4	1434	14905		8147	
 8151	The Hunter's Charm	52	50		12884902063	4	1454	3039			
 8152	Rapid Escape						1422			7790	
 8153	Courser Antlers	52	50		12884902063	4	1447	8405		8151	
-8181	Confront Yeh'kinya	58	40				1446	10460		4788	
-8183	The Heart of Hakkar	60	58				1434				
 8193	Master Angler	60	1				1434	15077			
-8201	A Collection of Heads	60	58				1434	14910			
 8221	Rare Fish - Keefer's Angelfish	60	1				1434	15079			
 8225	Rare Fish - Brownell's Blue Striped Racer	60	1				1434	15079			
 8231	Wavethrashing	52	50		12884902063	4	1447	8405		8153	
@@ -11453,19 +10771,12 @@ ns.DATA.sources = {
 8256	The Ichor of Undeath	52	50		221	16	1447	8405		8255	
 8257	Blood of Morphaz	52	50		221	16	1447	8405		8256	
 8258	The Darkreaver Menace	60	60	H	8589934754	64	1454	13417		7667	
-8271	Hero of the Stormpike	60	51	A	4294967373		1416	13816		7141	
-8272	Hero of the Frostwolf	60	51	H	8589934770		1416	13817		7142	
 8273	Oran's Gratitude	47	42	H	8589934770		1458	7825		2782	
 8277	Deadly Desert Venom	55	54				1451	15189			
 8278	Noggle's Last Hope	57	54				1451	15189		8277	
 8282	Noggle's Lost Satchel	58	54				1451	15190		8278	AH
 8283	WANTED: Deathclasp, Terror of the Sands	59	54				1451				
-8286	What Tomorrow Brings	60	60				1451	15180			
-8288	Only One May Rise	60	60				1451	15180		8286	
-8301	The Path of the Righteous	60	60				1451	15180		8288	
-8303	Anachronos	60	60				1451	15180		8301	
 8304	Dearest Natalia	60	58				1451	15181			
-8305	Long Forgotten Memories	60	60				1446	15192		8303	
 8306	Into The Maw of Madness	60	58				1451	15181		8304	
 8308	Brann Bronzebeard's Lost Letter	60	58				1451				
 8309	Glyph Chasing	60	58				1451	15170		8304	AH
@@ -11487,7 +10798,7 @@ ns.DATA.sources = {
 8411	Mastering the Elements	50	50	H	8589934754	64	1416	6176			
 8412	Spirit Totem	52	50	H	8589934754	64	1416	6176		8410,8411	
 8413	Da Voodoo	52	50	H	8589934754	64	1416	6176		8412	
-8414	Dispelling Evil	52	50	A	5	2	1422	10838		8415	
+8414	Dispelling Evil	52	50	A	5	2	1422	10838	8415		
 8415	Chillwind Point	52	50	A	5	2	1453	928			
 8416	Inert Scourgestones	52	50	A	5	2	1422	1854		8414	
 8418	Forging the Mightstone	52	50	A	5	2	1422	10838		8416	
@@ -11498,211 +10809,43 @@ ns.DATA.sources = {
 8423	Warrior Kinship	52	50			1	1435	7572			
 8424	War on the Shadowsworn	52	50			1	1435	7572		8423	
 8425	Voodoo Feathers	52	50			1	1435	7572		8424	
-8446	Shrouded in Nightmare	60	60				1450				
-8447	Waking Legends	60	60				1450	11832		8446	
 8460	Timbermaw Ally	48	45				1448	11554			
 8461	Deadwood of the North	55	45				1448	15395			
 8464	Winterfall Activity	58	45				1448	11556			
 8481	The Root of All Evil	60	45				1448	11555			
-8519	A Pawn on the Eternal Board	60	60				1451			8305	
-8544	Conqueror's Spaulders	60	60			1	320	15502		8579	
-8548	Volunteer's Battlegear	60	60				1451	15176		8800	
 8551	The Captain's Chest	47	35				1434	2500			
 8552	The Monogrammed Sash	50	40				1434				
 8553	The Captain's Cutlass	50	40				1434	2500		8552	
 8554	Facing Negolash	50	40				1434	2594		615,8553	
-8555	The Charge of the Dragonflights	60	60				1446	15192		8519	
-8556	Signet of Unyielding Strength	60	60			1	1451	15498			
-8557	Drape of Unyielding Strength	60	60			1	1451	15500			
-8558	Sickle of Unyielding Strength	60	60			1	1451	15499			
-8559	Conqueror's Greaves	60	60			1	320	15503		8579	
-8560	Conqueror's Legguards	60	60			1	320	15503		8579	
-8561	Conqueror's Crown	60	60			1	320	15502		8579	
-8562	Conqueror's Breastplate	60	60			1	320	15504		8579	
-8572	Veteran's Battlegear	60	60				1451	15176		8800	
-8573	Champion's Battlegear	60	60				1451	15176		8800	
-8574	Stalwart's Battlegear	60	60				1451	15176		8800	
-8575	Azuregos's Magical Ledger	60	60				1446	15481		8555	
-8576	Translating the Ledger	60	60				1446	11811		8575	
-8577	Stewvul, Ex-B.F.F.	60	60				1446	11811		8576	
-8578	Scrying Goggles? No Problem!	60	60				1421			8577	
-8579	Mortal Champions	60	60				320	15503			
-8584	Never Ask Me About My Business	60	60				1446	11811		8576	
-8585	The Isle of Dread!	60	60				1446	8125		8584	
-8586	Dirge's Kickin' Chimaerok Chops	60	60				1446	8125		8585	
-8587	Return to Narain	60	60				1446	8125		8586	
-8592	Tiara of the Oracle	60	60		221	16	320	15502		8579	
-8593	Trousers of the Oracle	60	60		221	16	320	15503		8579	
-8594	Mantle of the Oracle	60	60		221	16	320	15502		8579	
-8596	Footwraps of the Oracle	60	60		221	16	320	15503		8579	
-8597	Draconic for Dummies	60	60				1446	11811		8576	
-8598	rAnS0m	60	60				1446			8597	
-8602	Stormcaller's Pauldrons	60	60	H	8589934754	64	320	15502		8579	
-8603	Vestments of the Oracle	60	60		221	16	320	15504		8579	
-8606	Decoy!	60	60				1446	11811		8598	
-8620	The Only Prescription	60	60				1446	11811		8606	
-8621	Stormcaller's Footguards	60	60	H	8589934754	64	320	15503		8579	
-8622	Stormcaller's Hauberk	60	60	H	8589934754	64	320	15504		8579	
-8623	Stormcaller's Diadem	60	60	H	8589934754	64	320	15502		8579	
-8624	Stormcaller's Leggings	60	60	H	8589934754	64	320	15503		8579	
-8625	Enigma Shoulderpads	60	60		4294967507	128	320	15502		8579	
-8626	Striker's Footguards	60	60		12884902063	4	320	15503		8579	
-8627	Avenger's Breastplate	60	60	A	5	2	320	15504		8579	
-8628	Avenger's Crown	60	60	A	5	2	320	15502		8579	
-8629	Avenger's Legguards	60	60	A	5	2	320	15503		8579	
-8630	Avenger's Pauldrons	60	60	A	5	2	320	15502		8579	
-8631	Enigma Leggings	60	60		4294967507	128	320	15503		8579	
-8632	Enigma Circlet	60	60		4294967507	128	320	15502		8579	
-8633	Enigma Robes	60	60		4294967507	128	320	15504		8579	
-8634	Enigma Boots	60	60		4294967507	128	320	15503		8579	
-8637	Deathdealer's Boots	60	60		12884902111	8	320	15503		8579	
-8638	Deathdealer's Vest	60	60		12884902111	8	320	15504		8579	
-8639	Deathdealer's Helm	60	60		12884902111	8	320	15502		8579	
-8640	Deathdealer's Leggings	60	60		12884902111	8	320	15503		8579	
-8641	Deathdealer's Spaulders	60	60		12884902111	8	320	15502		8579	
-8655	Avenger's Greaves	60	60	A	5	2	320	15503		8579	
-8656	Striker's Hauberk	60	60		12884902063	4	320	15504		8579	
-8657	Striker's Diadem	60	60		12884902063	4	320	15502		8579	
-8658	Striker's Leggings	60	60		12884902063	4	320	15503		8579	
-8659	Striker's Pauldrons	60	60		12884902063	4	320	15502		8579	
-8660	Doomcaller's Footwraps	60	60		211	256	320	15503		8579	
-8661	Doomcaller's Robes	60	60		211	256	320	15504		8579	
-8662	Doomcaller's Circlet	60	60		211	256	320	15502		8579	
-8663	Doomcaller's Trousers	60	60		211	256	320	15503		8579	
-8664	Doomcaller's Mantle	60	60		211	256	320	15502		8579	
-8665	Genesis Boots	60	60		12884901928	1024	320	15503		8579	
-8666	Genesis Vest	60	60		12884901928	1024	320	15504		8579	
-8667	Genesis Helm	60	60		12884901928	1024	320	15502		8579	
-8668	Genesis Trousers	60	60		12884901928	1024	320	15503		8579	
-8669	Genesis Shoulderpads	60	60		12884901928	1024	320	15502		8579	
-8689	Shroud of Infinite Wisdom	60	60		221	16	1451	15500			
-8690	Cloak of the Gathering Storm	60	60	H	8589934754	64	1451	15500			
-8691	Drape of Vaulted Secrets	60	60		4294967507	128	1451	15500			
-8692	Cloak of Unending Life	60	60		12884901928	1024	1451	15500			
-8693	Cloak of Veiled Shadows	60	60		12884902111	8	1451	15500			
-8694	Shroud of Unspoken Names	60	60		211	256	1451	15500			
-8695	Cape of Eternal Justice	60	60	A	5	2	1451	15500			
-8696	Cloak of the Unseen Path	60	60		12884902063	4	1451	15500			
-8697	Ring of Infinite Wisdom	60	60		221	16	1451	15498			
-8698	Ring of the Gathering Storm	60	60	H	8589934754	64	1451	15498			
-8699	Band of Vaulted Secrets	60	60		4294967507	128	1451	15498			
-8700	Band of Unending Life	60	60		12884901928	1024	1451	15498			
-8701	Band of Veiled Shadows	60	60		12884902111	8	1451	15498			
-8702	Ring of Unspoken Names	60	60		211	256	1451	15498			
-8703	Ring of Eternal Justice	60	60	A	5	2	1451	15498			
-8704	Signet of the Unseen Path	60	60		12884902063	4	1451	15498			
-8705	Gavel of Infinite Wisdom	60	60		221	16	1451	15499			
-8706	Hammer of the Gathering Storm	60	60	H	8589934754	64	1451	15499			
-8707	Blade of Vaulted Secrets	60	60		4294967507	128	1451	15499			
-8708	Mace of Unending Life	60	60		12884901928	1024	1451	15499			
-8709	Dagger of Veiled Shadows	60	60		12884902111	8	1451	15499			
-8710	Kris of Unspoken Names	60	60		211	256	1451	15499			
-8711	Blade of Eternal Justice	60	60	A	5	2	1451	15499			
-8712	Scythe of the Unseen Path	60	60		12884902063	4	1451	15499			
-8728	The Good News and The Bad News	60	60				1446	11811	8578,8587,8620		
-8729	The Wrath of Neptulon	60	60				1446	11811		8728	
-8730	Nefarius's Corruption	60	60				1446	13020		8555	
-8733	Eranikus, Tyrant of the Dream	60	60				1438	15362		8555	
-8734	Tyrande and Remulos	60	60				1438	15624		8733	
-8735	The Nightmare's Corruption	60	60				1450	11832		8734	
-8736	The Nightmare Manifests	60	60				1450	11832		8735	
-8741	The Champion Returns	60	60				1450	11832		8736	
-8742	The Might of Kalimdor	60	60				1446	15192	8729,8730,8741		
-8745	Treasure of the Timeless One	60	60				1451	15693		8742	
-8747	The Path of the Protector	60	60				1446	15192			
-8748	The Path of the Protector	60	60				1446	15192		8747	
-8749	The Path of the Protector	60	60				1446	15192		8748	
-8750	The Path of the Protector	60	60				1446	15192		8749	
-8751	The Protector of Kalimdor	60	60				1446	15192		8750	
-8752	The Path of the Conqueror	60	60				1446	15192			
-8753	The Path of the Conqueror	60	60				1446	15192		8752	
-8754	The Path of the Conqueror	60	60				1446	15192		8753	
-8755	The Path of the Conqueror	60	60				1446	15192		8754	
-8756	The Qiraji Conqueror	60	60				1446	15192		8755	
-8757	The Path of the Invoker	60	60				1446	15192			
-8758	The Path of the Invoker	60	60				1446	15192		8757	
-8759	The Path of the Invoker	60	60				1446	15192		8758	
-8760	The Path of the Invoker	60	60				1446	15192		8759	
-8761	The Grand Invoker	60	60				1446	15192		8760	
-8764	The Changing of Paths - Protector No More	60	60				1446	15192		8751	
-8765	The Changing of Paths - Invoker No More	60	60				1446	15192		8761	
-8766	The Changing of Paths - Conqueror No More	60	60				1446	15192		8756	
-8789	Imperial Qiraji Armaments	60	60				320	15380			
-8790	Imperial Qiraji Regalia	60	60				320	15378			
-8791	The Fall of Ossirian	60	60				1451				
-8800	Cenarion Battlegear	60	60				1451	15540			
-8801	C'Thun's Legacy	60	60				320				
-8802	The Savior of Kalimdor	60	60				1446	15379		8801	
 8900	Dearest Elenia,	60	1	H	8589934770		1454	16007			
 8901	Dearest Elenia,	60	1	H	8589934770		1412	16008			
 8902	Dearest Elenia,	60	1	H	8589934770		1420	16003			
 8903	Dangerous Love	60	1	A	4294967373		1453	16105			
 8904	Dangerous Love	60	1	H	8589934770		1458	16108			
-8905	An Earnest Proposition	60	58	A	4294967304	1024	1537	16013			
-8906	An Earnest Proposition	60	58	A	4294967309	4	1537	16013			
-8907	An Earnest Proposition	60	58	A	4294967361	128	1537	16013			
-8908	An Earnest Proposition	60	58	A	5	2	1537	16013			
-8909	An Earnest Proposition	60	58	A	77	16	1537	16013			
-8910	An Earnest Proposition	60	58	A	4294967373	8	1537	16013			
-8911	An Earnest Proposition	60	58	A	65	256	1537	16013			
-8912	An Earnest Proposition	60	58	A	4294967373	1	1537	16013			
-8913	An Earnest Proposition	60	58	H	8589934624	1024	1637	16012			
-8914	An Earnest Proposition	60	58	H	8589934754	4	1637	16012			
-8915	An Earnest Proposition	60	58	H	146	128	1637	16012			
-8916	An Earnest Proposition	60	58	H	144	16	1637	16012			
-8917	An Earnest Proposition	60	58	H	8589934738	8	1637	16012			
-8918	An Earnest Proposition	60	58	H	8589934754	64	1637	16012			
-8919	An Earnest Proposition	60	58	H	146	256	1637	16012			
-8920	An Earnest Proposition	60	58	H	8589934770	1	1637	16012			
 8921	The Ectoplasmic Distiller	60	58				1446	16014		8922,8923	
-8922	A Supernatural Device	60	58	A	4294967373		1455	16013		8905,8906,8907,8908,8909,8910,8911,8912,84147,84148,84149,84150,84151,84152,84153,84154,97447	
-8923	A Supernatural Device	60	58	H	8589934770		1454	16012		8913,8914,8915,8916,8917,8918,8919,8920,84155,84156,84157,84158,84159,84160,84161,84162,97411	
+8922	A Supernatural Device	60	58	A	4294967373		1455	16013		84147,84148,84149,84150,84151,84152,84153,84154,97447	
+8923	A Supernatural Device	60	58	H	8589934770		1454	16012		84155,84156,84157,84158,84159,84160,84161,84162,97411	
 8924	Hunting for Ectoplasm	60	58				1446	16014		8921	
 8925	A Portable Power Source	60	58				1446	16014		8924	
-8926	Just Compensation	60	58	A	4294967304	1024	1537	16013		8977	
-8927	Just Compensation	60	58	H	8589934624	1024	1637	16012		8978	
 8928	A Shifty Merchant	60	58				1446	16014		8925	
-8929	In Search of Anthion	60	58	A	4294967373		1455	16013		8926,8931,8932,8933,8934,8935,8936,8937,84163,84164,84165,84166,84167,84168,84169,84170	
-8930	In Search of Anthion	60	58	H	8589934770		1454	16012		8927,8938,8939,8940,8941,8942,8943,8944,84171,84172,84173,84174,84175,84176,84177,84178,97412	
-8931	Just Compensation	60	58	A	4294967309	4	1537	16013		8977	
-8932	Just Compensation	60	58	A	4294967361	128	1537	16013		8977	
-8933	Just Compensation	60	58	A	5	2	1537	16013		8977	
-8934	Just Compensation	60	58	A	77	16	1537	16013		8977	
-8935	Just Compensation	60	58	A	4294967373	8	1537	16013		8977	
-8936	Just Compensation	60	58	A	65	256	1537	16013		8977	
-8937	Just Compensation	60	58	A	4294967373	1	1537	16013		8977	
-8938	Just Compensation	60	58	H	8589934754	4	1637	16012		8978	
-8939	Just Compensation	60	58	H	146	128	1637	16012		8978	
-8940	Just Compensation	60	58	H	144	16	1637	16012		8978	
-8941	Just Compensation	60	58	H	8589934738	8	1637	16012		8978	
-8942	Just Compensation	60	58	H	8589934754	64	1637	16012		8978	
-8943	Just Compensation	60	58	H	146	256	1637	16012		8978	
-8944	Just Compensation	60	58	H	8589934770	1	1637	16012		8978	
+8929	In Search of Anthion	60	58	A	4294967373		1455	16013		84163,84164,84165,84166,84167,84168,84169,84170,97448	
+8930	In Search of Anthion	60	58	H	8589934770		1454	16012		84171,84172,84173,84174,84175,84176,84177,84178,97412	
 8945	Dead Man's Plea	60	58				1423	16016		8929,8930	
 8946	Proof of Life	60	58				1423	16031		8945	
 8947	Anthion's Strange Request	60	58				1423	16016		8946	
 8948	Anthion's Old Friend	60	58				1423	16016		8947	
 8949	Falrin's Vendetta	60	58				234	16032		8948	
 8950	The Instigator's Enchantment	60	58				234	16032		8949	
-8951	Anthion's Parting Words	60	58	A	4294967304	1024	1537	16016		9015	
-8952	Anthion's Parting Words	60	58	A	4294967309	4	1537	16016		9015	
-8953	Anthion's Parting Words	60	58	A	4294967361	128	1537	16016		9015	
-8954	Anthion's Parting Words	60	58	A	5	2	1537	16016		9015	
-8955	Anthion's Parting Words	60	58	A	77	16	1537	16016		9015	
-8956	Anthion's Parting Words	60	58	A	4294967373	8	1537	16016		9015	
-8957	Anthion's Parting Words	60	58	H	8589934754	64	1637	16016		9015	
-8958	Anthion's Parting Words	60	58	A	65	256	1537	16016		9015	
-8959	Anthion's Parting Words	60	58	A	4294967373	1	1537	16016		9015	
-8960	Bodley's Unfortunate Fate	60	58	A	4294967373		1455	16013		8951,8952,8953,8954,8955,8956,8958,8959,84179,84180,84181,84182,84183,84184,84185,84186,97449	
-8961	Three Kings of Flame	60	58				1427	16033		8960,9032	
+8960	Bodley's Unfortunate Fate	60	58	A	4294967373		1455	16013		84179,84180,84181,84182,84183,84184,84185,84186,84187,84188,84189,84190,84191,84192,84193,84194,97413,97449	
+8961	Three Kings of Flame	60	58				1427	16033	9032	8960,9032	
 8962	Components of Importance	60	58			129	1427	16033		8961	
-8963	Components of Importance	60	58			1280	1427	16033		8961	
+8963	Components of Importance	60	58		12884902139	1280	1427	16033		8961	
 8964	Components of Importance	60	58			12	1427	16033		8961	
-8965	Components of Importance	60	58			82	1427	16033		8961	
+8965	Components of Importance	60	58		8589934847	82	1427	16033		8961	
 8966	The Left Piece of Lord Valthalak's Amulet	60	58			129	1427	16033		8962,8963,8964,8965	
-8967	The Left Piece of Lord Valthalak's Amulet	60	58			1280	1427	16033		8962,8963,8964,8965	
+8967	The Left Piece of Lord Valthalak's Amulet	60	58		12884902139	1280	1427	16033		8962,8963,8964,8965	
 8968	The Left Piece of Lord Valthalak's Amulet	60	58			12	1427	16033		8962,8963,8964,8965	
-8969	The Left Piece of Lord Valthalak's Amulet	60	58			82	1427	16033		8962,8963,8964,8965	
+8969	The Left Piece of Lord Valthalak's Amulet	60	58		8589934847	82	1427	16033		8962,8963,8964,8965	
 8970	I See Alcaz Island In Your Future...	60	58				1427	16033		8966,8967,8968,8969	
 8977	Return to Deliana	60	58	A	4294967373		1446	16014		8928	
 8978	Return to Mokvar	60	58	H	8589934770		1446	16014		8928	
@@ -11712,164 +10855,29 @@ ns.DATA.sources = {
 8983	Tracing the Source	60	1	H	8589934770		1458	6741		8982	
 8984	The Source Revealed	60	1	H	8589934770		1458	16109		8983	
 8985	More Components of Importance	60	58			9	1427	16033		8970	
-8986	More Components of Importance	60	58			1090	1427	16033		8970	
-8987	More Components of Importance	60	58			144	1427	16033		8970	
+8986	More Components of Importance	60	58		12884902079	1090	1427	16033		8970	
+8987	More Components of Importance	60	58		4294967519	144	1427	16033		8970	
 8988	More Components of Importance	60	58			260	1427	16033		8970	
-8989	The Right Piece of Lord Valthalak's Amulet	60	58			1090	1427	16033		8985,8986,8987,8988	
+8989	The Right Piece of Lord Valthalak's Amulet	60	58		12884902079	1090	1427	16033		8985,8986,8987,8988	
 8990	The Right Piece of Lord Valthalak's Amulet	60	58			9	1427	16033		8985,8986,8987,8988	
-8991	The Right Piece of Lord Valthalak's Amulet	60	58			144	1427	16033		8985,8986,8987,8988	
+8991	The Right Piece of Lord Valthalak's Amulet	60	58		4294967519	144	1427	16033		8985,8986,8987,8988	
 8992	The Right Piece of Lord Valthalak's Amulet	60	58			260	1427	16033		8985,8986,8987,8988	
 8994	Final Preparations	60	58				1427	16033		8989,8990,8991,8992	
 8995	Mea Culpa, Lord Valthalak	60	58				1427	16033		8994	
 8996	Return to Bodley	60	58				1427	16073		8995	
 8997	Back to the Beginning	60	58	A	4294967373		1427	16033		8996	
 8998	Back to the Beginning	60	58	H	8589934770		1427	16033		8996	
-8999	Saving the Best for Last	60	58	A	4294967304	1024	1537	16013		8997	
-9000	Saving the Best for Last	60	58	A	4294967309	4	1537	16013		8997	
-9001	Saving the Best for Last	60	58	A	4294967361	128	1537	16013		8997	
-9002	Saving the Best for Last	60	58	A	5	2	1537	16013		8997	
-9003	Saving the Best for Last	60	58	A	77	16	1537	16013		8997	
-9004	Saving the Best for Last	60	58	A	4294967373	8	1537	16013		8997	
-9005	Saving the Best for Last	60	58	A	65	256	1537	16013		8997	
-9006	Saving the Best for Last	60	58	A	4294967373	1	1537	16013		8997	
-9007	Saving the Best for Last	60	58	H	8589934624	1024	1637	16012		8998	
-9008	Saving the Best for Last	60	58	H	8589934754	4	1637	16012		8998	
-9009	Saving the Best for Last	60	58	H	144	16	1637	16012		8998	
-9010	Saving the Best for Last	60	58	H	8589934738	8	1637	16012		8998	
-9011	Saving the Best for Last	60	58	H	8589934754	64	1637	16012		8998	
-9012	Saving the Best for Last	60	58	H	146	256	1637	16012		8998	
-9013	Saving the Best for Last	60	58	H	8589934770	1	1637	16012		8998	
-9014	Saving the Best for Last	60	58	H	146	128	1637	16012		8998	
 9015	The Challenge	60	58				1423	16032		8950	
-9016	Anthion's Parting Words	60	58	H	8589934624	1024	1637	16016		9015	
-9017	Anthion's Parting Words	60	58	H	8589934754	4	1637	16016		9015	
-9018	Anthion's Parting Words	60	58	H	146	128	1637	16016		9015	
-9019	Anthion's Parting Words	60	58	H	144	16	1637	16016		9015	
-9020	Anthion's Parting Words	60	58	H	8589934738	8	1637	16016		9015	
-9021	Anthion's Parting Words	60	58	H	146	256	1637	16016		9015	
-9022	Anthion's Parting Words	60	58	H	8589934770	1	1637	16016		9015	
-9023	The Perfect Poison	60	60				1451	16091			
 9024	Aristan's Hunch	60	1	A	4294967373		1453	16105		8903	
 9025	Morgan's Discovery	60	1	A	4294967373		1453	279		9024	
 9026	Tracing the Source	60	1	A	4294967373		1453	16105		9025	
 9027	Tracing the Source	60	1	A	4294967373		1453	6740		9026	
 9028	The Source Revealed	60	1	A	4294967373		1453	16106		9027	
 9029	A Bubbling Cauldron	60	1				1416			8984,9028	
-9032	Bodley's Unfortunate Fate	60	58	H	8589934770		1454	16012		8957,9016,9017,9018,9019,9020,9021,9022,84187,84188,84189,84190,84191,84192,84193,84194,97413	
-9033	Echoes of War	60	60				1423	16115		9121,9122,9123	
-9034	Dreadnaught Breastplate	60	60			1	1423	16112		9033	
-9036	Dreadnaught Legplates	60	60			1	1423	16112		9033	
-9037	Dreadnaught Helmet	60	60			1	1423	16112		9033	
-9038	Dreadnaught Pauldrons	60	60			1	1423	16112		9033	
-9039	Dreadnaught Sabatons	60	60			1	1423	16112		9033	
-9040	Dreadnaught Gauntlets	60	60			1	1423	16112		9033	
-9041	Dreadnaught Waistguard	60	60			1	1423	16112		9033	
-9042	Dreadnaught Bracers	60	60			1	1423	16112		9033	
-9043	Redemption Tunic	60	60		21	2	1423	16115		9033	
-9044	Redemption Legguards	60	60		21	2	1423	16115		9033	
-9045	Redemption Headpiece	60	60		21	2	1423	16115		9033	
-9046	Redemption Spaulders	60	60		21	2	1423	16115		9033	
-9047	Redemption Boots	60	60		21	2	1423	16115		9033	
-9048	Redemption Handguards	60	60		21	2	1423	16115		9033	
-9049	Redemption Girdle	60	60		21	2	1423	16115		9033	
-9050	Redemption Wristguards	60	60		21	2	1423	16115		9033	
+9032	Bodley's Unfortunate Fate	60	58	H	8589934770		1454	16012		84187,84188,84189,84190,84191,84192,84193,84194,97413	
 9051	Toxic Test	52	50		12884901928	1024	1446	9619		9052	
 9052	Bloodpetal Poison	52	50		12884901928	1024	1446	9619			
 9053	A Better Ingredient	52	50		12884901928	1024	1446	9619		9051	
-9054	Cryptstalker Tunic	60	60		12884902063	4	1423	16132		9033	
-9055	Cryptstalker Legguards	60	60		12884902063	4	1423	16132		9033	
-9056	Cryptstalker Headpiece	60	60		12884902063	4	1423	16132		9033	
-9057	Cryptstalker Spaulders	60	60		12884902063	4	1423	16132		9033	
-9058	Cryptstalker Boots	60	60		12884902063	4	1423	16132		9033	
-9059	Cryptstalker Handguards	60	60		12884902063	4	1423	16132		9033	
-9060	Cryptstalker Girdle	60	60		12884902063	4	1423	16132		9033	
-9061	Cryptstalker Wristguards	60	60		12884902063	4	1423	16132		9033	
-9068	Earthshatter Tunic	60	60		8589934758	64	1423	16134		9033	
-9069	Earthshatter Legguards	60	60		8589934758	64	1423	16134		9033	
-9070	Earthshatter Headpiece	60	60		8589934758	64	1423	16134		9033	
-9071	Earthshatter Spaulders	60	60		8589934758	64	1423	16134		9033	
-9072	Earthshatter Boots	60	60		8589934758	64	1423	16134		9033	
-9073	Earthshatter Handguards	60	60		8589934758	64	1423	16134		9033	
-9074	Earthshatter Girdle	60	60		8589934758	64	1423	16134		9033	
-9075	Earthshatter Wristguards	60	60		8589934758	64	1423	16134		9033	
-9077	Bonescythe Breastplate	60	60		12884902111	8	1423	16131		9033	
-9078	Bonescythe Legplates	60	60		12884902111	8	1423	16131		9033	
-9079	Bonescythe Helmet	60	60		12884902111	8	1423	16131		9033	
-9080	Bonescythe Pauldrons	60	60		12884902111	8	1423	16131		9033	
-9081	Bonescythe Sabatons	60	60		12884902111	8	1423	16131		9033	
-9082	Bonescythe Gauntlets	60	60		12884902111	8	1423	16131		9033	
-9083	Bonescythe Waistguard	60	60		12884902111	8	1423	16131		9033	
-9084	Bonescythe Bracers	60	60		12884902111	8	1423	16131		9033	
-9086	Dreamwalker Tunic	60	60		12884901928	1024	1423	16135		9033	
-9087	Dreamwalker Legguards	60	60		12884901928	1024	1423	16135		9033	
-9088	Dreamwalker Headpiece	60	60		12884901928	1024	1423	16135		9033	
-9089	Dreamwalker Spaulders	60	60		12884901928	1024	1423	16135		9033	
-9090	Dreamwalker Boots	60	60		12884901928	1024	1423	16135		9033	
-9091	Dreamwalker Handguards	60	60		12884901928	1024	1423	16135		9033	
-9092	Dreamwalker Girdle	60	60		12884901928	1024	1423	16135		9033	
-9093	Dreamwalker Wristguards	60	60		12884901928	1024	1423	16135		9033	
-9094	Argent Dawn Gloves	60	50	A	4294967373		1455	16786		9153	
-9095	Frostfire Robe	60	60		4294967507	128	1423	16116		9033	
-9096	Frostfire Leggings	60	60		4294967507	128	1423	16116		9033	
-9097	Frostfire Circlet	60	60		4294967507	128	1423	16116		9033	
-9098	Frostfire Shoulderpads	60	60		4294967507	128	1423	16116		9033	
-9099	Frostfire Sandals	60	60		4294967507	128	1423	16116		9033	
-9100	Frostfire Gloves	60	60		4294967507	128	1423	16116		9033	
-9101	Frostfire Belt	60	60		4294967507	128	1423	16116		9033	
-9102	Frostfire Bindings	60	60		4294967507	128	1423	16116		9033	
-9103	Plagueheart Robe	60	60		211	256	1423	16133		9033	
-9104	Plagueheart Leggings	60	60		211	256	1423	16133		9033	
-9105	Plagueheart Circlet	60	60		211	256	1423	16133		9033	
-9106	Plagueheart Shoulderpads	60	60		211	256	1423	16133		9033	
-9107	Plagueheart Sandals	60	60		211	256	1423	16133		9033	
-9108	Plagueheart Gloves	60	60		211	256	1423	16133		9033	
-9109	Plagueheart Belt	60	60		211	256	1423	16133		9033	
-9110	Plagueheart Bindings	60	60		211	256	1423	16133		9033	
-9111	Robe of Faith	60	60		221	16	1423	16113		9033	
-9112	Leggings of Faith	60	60		221	16	1423	16113		9033	
-9113	Circlet of Faith	60	60		221	16	1423	16113		9033	
-9114	Shoulderpads of Faith	60	60		221	16	1423	16113		9033	
-9115	Sandals of Faith	60	60		221	16	1423	16113		9033	
-9116	Gloves of Faith	60	60		221	16	1423	16113		9033	
-9117	Belt of Faith	60	60		221	16	1423	16113		9033	
-9118	Bindings of Faith	60	60		221	16	1423	16113		9033	
-9120	The Fall of Kel'Thuzad	60	60				1423			9121,9122,9123	
-9121	The Dread Citadel - Naxxramas	60	60				1423	16116			
-9122	The Dread Citadel - Naxxramas	60	60				1423	16116			
-9123	The Dread Citadel - Naxxramas	60	60				1423	16116			
-9153	Under the Shadow	60	50				1423	16361			
-9221	Superior Armaments of Battle - Friend of the Dawn	60	55				1423	11536			
-9222	Epic Armaments of Battle - Friend of the Dawn	60	55				1423	11536			
-9223	Superior Armaments of Battle - Honored Amongst the Dawn	60	55				1423	11536			
-9224	Epic Armaments of Battle - Honored Amongst the Dawn	60	55				1423	11536			
-9225	Epic Armaments of Battle - Revered Amongst the Dawn	60	55				1423	11536			
-9226	Superior Armaments of Battle - Revered Amongst the Dawn	60	55				1423	11536			
-9227	Superior Armaments of Battle - Exalted Amongst the Dawn	60	55				1423	11536			
-9228	Epic Armaments of Battle - Exalted Amongst the Dawn	60	55				1423	11536			
-9229	The Fate of Ramaladni	60	60				1423	16112		9033	
-9230	Ramaladni's Icy Grasp	60	60				1423	16112		9229	
-9232	The Only Song I Know...	60	60				1423	16376		9033	
-9233	Omarion's Handbook	60	60				1423			9121,9122,9123	
-9234	Icebane Gauntlets	60	60			3	1423	16376		9233	
-9235	Icebane Bracers	60	60			3	1423	16376		9233	
-9236	Icebane Breastplate	60	60			3	1423	16376		9233	
-9237	Glacial Cloak	60	60				1423	16376		9233	
-9238	Glacial Wrists	60	60		4294967519	400	1423	16376		9233	
-9239	Glacial Gloves	60	60		4294967519	400	1423	16376		9233	
-9240	Glacial Vest	60	60		4294967519	400	1423	16376		9233	
-9241	Polar Bracers	60	60			1032	1423	16376		9233	
-9242	Polar Gloves	60	60			1032	1423	16376		9233	
-9243	Polar Tunic	60	60			1032	1423	16376		9233	
-9244	Icy Scale Bracers	60	60		12884902063	68	1423	16376		9233	
-9245	Icy Scale Gauntlets	60	60		12884902063	68	1423	16376		9233	
-9246	Icy Scale Breastplate	60	60		12884902063	68	1423	16376		9233	
-9248	A Humble Offering	60	58				1451	15282			
-9250	Frame of Atiesh	60	60			1424	1446				
-9251	Atiesh, the Befouled Greatstaff	60	60			1424	1446	15192		9250	
-9257	Atiesh, Greatstaff of the Guardian	60	60		221	16	1446	15192		9251	
-9269	Atiesh, Greatstaff of the Guardian	60	60		12884901928	1024	1446	15192		9251	
-9270	Atiesh, Greatstaff of the Guardian	60	60		4294967507	128	1446	15192		9251	
-9271	Atiesh, Greatstaff of the Guardian	60	60		211	256	1446	15192		9251	
 9323	Wild Fires in the Eastern Kingdoms	60	1				1412	16788			AH
 9324	Stealing Orgrimmar's Flame	60	50	A	4294967373		1438				
 9325	Stealing Thunder Bluff's Flame	60	50	A	4294967373		1438				
@@ -11877,9 +10885,8 @@ ns.DATA.sources = {
 9330	Stealing Stormwind's Flame	60	50	H	8589934770		1412				
 9331	Stealing Ironforge's Flame	60	50	H	8589934770		1412				
 9332	Stealing Darnassus's Flame	60	50	H	8589934770		1412				
-9333	Argent Dawn Gloves	60	50	H	8589934770		1412	16787		9153	
-9339	A Thief's Reward	60	50	H	8589934770		1438	16817	9324,9325,9326,9330,9331,9332		
-9365	A Thief's Reward	60	50	A	4294967373		1412	16817	9324,9325,9326,9330,9331,9332		
+9339	A Thief's Reward	60	50	A	4294967373		1438	16817	9324,9325,9326,9330,9331,9332		
+9365	A Thief's Reward	60	50	H	8589934770		1412	16818	9324,9325,9326,9330,9331,9332		
 76156	Stalk With The Earthmother	10	4	H	32	1503	1456	205729			
 76160	Stalk With The Earthmother	11	4	H	32		1456	205729		76156	
 76240	Stalk With The Earthmother	11	4	H	32	1503	1456	205729		76160	
@@ -11904,73 +10911,76 @@ ns.DATA.sources = {
 79624	Anyone Can Cook	40	32				1417				
 79677	A Quick Grocery Run	40	26				1417	217300		79624	
 79678	Taste Testing	40	26				1417	217300		79677	
-81919	Brought to Heel	54	45			1028	1419	7506			
-81924	Wisdom of the Guardians	50	40		12884901928	1024	1444	221985			
+81900	The Burning Beast	54	45				1427				
+81917	Chains That Bind	54	45				1419	7506		81900	
+81919	Brought to Heel	54	45		12884902063	1028	1419	7506		81917	
+81924	Wisdom of the Guardians	50	40		40	1024	1444	221985			
 82084	A Lesson in Literacy	45	42		4294967507	128	1458	211022			
-84147	An Earnest Proposition	60	58	A	4294967373	1024	1455	230319			
-84148	An Earnest Proposition	60	58	A	4294967373	4	1426	230319			
-84149	An Earnest Proposition	60	58	A	4294967373	128	1426	230319			
-84150	An Earnest Proposition	60	58	A	4294967373	2	1455	230319			
-84151	An Earnest Proposition	60	58	A	4294967373	16	1426	230319			
+84147	An Earnest Proposition	60	58	A	4294967304	1024	1455	230319			
+84148	An Earnest Proposition	60	58	A	4294967309	4	1426	230319			
+84149	An Earnest Proposition	60	58	A	4294967361	128	1426	230319			
+84150	An Earnest Proposition	60	58	A	5	2	1455	230319			
+84151	An Earnest Proposition	60	58	A	77	16	1426	230319			
 84152	An Earnest Proposition	60	58	A	4294967373	8	1455	230319			
-84153	An Earnest Proposition	60	58	A	4294967373	256	1426	230319			
+84153	An Earnest Proposition	60	58	A	65	256	1426	230319			
 84154	An Earnest Proposition	60	58	A	4294967373	1	1426	230319			
-84155	An Earnest Proposition	60	58	H	8589934770	1024	1454	230317			
-84156	An Earnest Proposition	60	58	H	8589934770	4	1454	230317			
-84157	An Earnest Proposition	60	58	H	8589934770	128	1454	230317			
-84158	An Earnest Proposition	60	58	H	8589934770	16	1454	230317			
-84159	An Earnest Proposition	60	58	H	8589934770	8	1454	230317			
-84160	An Earnest Proposition	60	58	H	8589934770	64	1454	230317			
-84161	An Earnest Proposition	60	58	H	8589934770	256	1454	230317			
+84155	An Earnest Proposition	60	58	H	8589934624	1024	1454	230317			
+84156	An Earnest Proposition	60	58	H	8589934754	4	1454	230317			
+84157	An Earnest Proposition	60	58	H	146	128	1454	230317			
+84158	An Earnest Proposition	60	58	H	144	16	1454	230317			
+84159	An Earnest Proposition	60	58	H	8589934738	8	1454	230317			
+84160	An Earnest Proposition	60	58	H	8589934754	64	1454	230317			
+84161	An Earnest Proposition	60	58	H	146	256	1454	230317			
 84162	An Earnest Proposition	60	58	H	8589934770	1	1454	230317			
-84163	Just Compensation	60	58	A	4294967373	1024	1426	230319		8977	
-84164	Just Compensation	60	58	A	4294967373	4	1426	230319		8977	
-84165	Just Compensation	60	58	A	4294967373	128	1426	230319		8977	
-84166	Just Compensation	60	58	A	4294967373	2	1426	230319		8977	
-84167	Just Compensation	60	58	A	4294967373	16	1426	230319		8977	
+84163	Just Compensation	60	58	A	4294967304	1024	1426	230319		8977	
+84164	Just Compensation	60	58	A	4294967309	4	1426	230319		8977	
+84165	Just Compensation	60	58	A	4294967361	128	1426	230319		8977	
+84166	Just Compensation	60	58	A	5	2	1426	230319		8977	
+84167	Just Compensation	60	58	A	77	16	1426	230319		8977	
 84168	Just Compensation	60	58	A	4294967373	8	1426	230319		8977	
-84169	Just Compensation	60	58	A	4294967373	256	1426	230319		8977	
+84169	Just Compensation	60	58	A	65	256	1426	230319		8977	
 84170	Just Compensation	60	58	A	4294967373	1	1426	230319		8977	
-84171	Just Compensation	60	58	H	8589934770	1024	1454	230317		8978	
-84172	Just Compensation	60	58	H	8589934770	4	1454	230317		8978	
-84173	Just Compensation	60	58	H	8589934770	128	1454	230317		8978	
-84174	Just Compensation	60	58	H	8589934770	16	1454	230317		8978	
-84175	Just Compensation	60	58	H	8589934770	8	1454	230317		8978	
-84176	Just Compensation	60	58	H	8589934770	64	1454	230317		8978	
-84177	Just Compensation	60	58	H	8589934770	256	1454	230317		8978	
+84171	Just Compensation	60	58	H	8589934624	1024	1454	230317		8978	
+84172	Just Compensation	60	58	H	8589934754	4	1454	230317		8978	
+84173	Just Compensation	60	58	H	146	128	1454	230317		8978	
+84174	Just Compensation	60	58	H	144	16	1454	230317		8978	
+84175	Just Compensation	60	58	H	8589934738	8	1454	230317		8978	
+84176	Just Compensation	60	58	H	8589934754	64	1454	230317		8978	
+84177	Just Compensation	60	58	H	146	256	1454	230317		8978	
 84178	Just Compensation	60	58	H	8589934770	1	1454	230317		8978	
-84179	Anthion's Parting Words	60	58	A	4294967373	1024	1423	16016		9015	
-84180	Anthion's Parting Words	60	58	A	4294967373	4	1423	16016		9015	
-84181	Anthion's Parting Words	60	58	A	4294967373	128	1423	16016		9015	
-84182	Anthion's Parting Words	60	58	A	4294967373	2	1423	16016		9015	
-84183	Anthion's Parting Words	60	58	A	4294967373	16	1423	16016		9015	
+84179	Anthion's Parting Words	60	58	A	4294967304	1024	1423	16016		9015	
+84180	Anthion's Parting Words	60	58	A	4294967309	4	1423	16016		9015	
+84181	Anthion's Parting Words	60	58	A	4294967361	128	1423	16016		9015	
+84182	Anthion's Parting Words	60	58	A	5	2	1423	16016		9015	
+84183	Anthion's Parting Words	60	58	A	77	16	1423	16016		9015	
 84184	Anthion's Parting Words	60	58	A	4294967373	8	1423	16016		9015	
-84185	Anthion's Parting Words	60	58	A	4294967373	256	1423	16016		9015	
+84185	Anthion's Parting Words	60	58	A	65	256	1423	16016		9015	
 84186	Anthion's Parting Words	60	58	A	4294967373	1	1423	16016		9015	
-84187	Anthion's Parting Words	60	58	H	8589934770	1024	1423	16016		9015	
-84188	Anthion's Parting Words	60	58	H	8589934770	4	1423	16016		9015	
-84189	Anthion's Parting Words	60	58	H	8589934770	128	1423	16016		9015	
-84190	Anthion's Parting Words	60	58	H	8589934770	16	1423	16016		9015	
-84191	Anthion's Parting Words	60	58	H	8589934770	8	1423	16016		9015	
-84192	Anthion's Parting Words	60	58	H	8589934770	64	1423	16016		9015	
-84193	Anthion's Parting Words	60	58	H	8589934770	256	1423	16016		9015	
+84187	Anthion's Parting Words	60	58	H	8589934624	1024	1423	16016		9015	
+84188	Anthion's Parting Words	60	58	H	8589934754	4	1423	16016		9015	
+84189	Anthion's Parting Words	60	58	H	146	128	1423	16016		9015	
+84190	Anthion's Parting Words	60	58	H	144	16	1423	16016		9015	
+84191	Anthion's Parting Words	60	58	H	8589934738	8	1423	16016		9015	
+84192	Anthion's Parting Words	60	58	H	8589934754	64	1423	16016		9015	
+84193	Anthion's Parting Words	60	58	H	146	256	1423	16016		9015	
 84194	Anthion's Parting Words	60	58	H	8589934770	1	1423	16016		9015	
-84197	Saving the Best for Last	60	58	A	4294967373	128	1426	230319		8997	
-84201	Saving the Best for Last	60	58	A	4294967373	256	1426	230319		8997	
-84204	Saving the Best for Last	60	58	H	8589934770	4	1454	230317		8998	
-84205	Saving the Best for Last	60	58	H	8589934770	128	1454	230317		8998	
-84207	Saving the Best for Last	60	58	H	8589934770	8	1454	230317		8998	
-84209	Saving the Best for Last	60	58	H	8589934770	256	1454	230317		8998	
+84197	Saving the Best for Last	60	58	A	4294967361	128	1426	230319		8997	
+84201	Saving the Best for Last	60	58	A	65	256	1426	230319		8997	
+84204	Saving the Best for Last	60	58	H	8589934754	4	1454	230317		8998	
+84205	Saving the Best for Last	60	58	H	146	128	1454	230317		8998	
+84207	Saving the Best for Last	60	58	H	8589934738	8	1454	230317		8998	
+84209	Saving the Best for Last	60	58	H	146	256	1454	230317		8998	
 86574	Stonetalon Supply Run	24	20	A	4294967373		1442	268925			
 86576	Bloodfury Trinkets	26	18	H	8589934770		1442	11860			
 86585	Banner of the Fallen	17	10	A	4294967373		1432	269153			
 86614	Silver of the Waves	20	13	A	4294967373		1432				
 86746	The Legashi Threat	53					1447	235903			
-86752	Report to Rageroar	53	47				1447	235903	86746		
+86752	Report to Rageroar	53	47				1447	235903	86746	86746	
 86758	Twisting the Knife	16	12	A	4294967373		1432	1154			
-86777	Master Feardred	53	47				1447	236770	86791		
+86777	Master Feardred	53	47				1447	236770	86791	86791	
 86791	Missing Blackmaw Scouts	53	47				1447	236573		86752	
-86797	Return to Rageroar	53	47				1447	236770		86777	
+86792	Thinning Their Forces	54	47				1447	236770	86791	86791	
+86797	Return to Rageroar	53	47				1447	236770	86777,86792	86777	
 86798	Timbermaw Reinforcements	55					1447	236573		86797	
 86799	Encroaching Corruption	53	47				1447	235909			
 86804	An Unlikely Source	53					1447	235906		86799	
@@ -12011,7 +11021,7 @@ ns.DATA.sources = {
 91569	Blue Gold	53	45	H	8589934770		1447	247473			
 91608	Gettin' Buzzed	48	45	H	8589934770		1447	3621		89001,91488	
 91610	Winter Frontier Fishery	48	45	H	8589934770		1447	3621		89001,91488	
-91611	Deadliest Catch	56	50	H	8589934770		1447	3621	91610		
+91611	Deadliest Catch	56	50	H	8589934770		1447	3621	91610	91610	
 91685	Ley of the Land	54	45	H	8589934770		1447	247473		91569	
 91696	Open Season	58					2482	244425		91698	
 91698	Barkskin Breakout	58	54				2482	244425			
@@ -12039,10 +11049,12 @@ ns.DATA.sources = {
 92009	Crate Expectations	56	54				1452	228216		92008	
 92011	Rubble Rummage	58					2482	249235		92009	AH
 92064	Tree Free	56	54	A	4294967373		2482	249549		92702	
-92065	Blackmaw Reclamation	60	47				1447	236573			
+92065	Blackmaw Reclamation	60	47				1447	236573		86814	
 92066	The Twin Bears	55	47				1447	249853			
 92069	Claws That Rend, Tusks that Gore	58					1447	8405			
-92102	Praise	58	54				1441	255191			
+92100	Anywhere But Here	58	54				2482	255009			
+92101	Lifted by Legacy	58	54				2482	255038		96550	
+92102	Praise	58	54				1441	255191		92101	
 92124	Book Inventory	2	1	A	4294967373		1429	951		91741	
 92169	Paying Back the Pact	59	54				2482	40833		90647	
 92171	Taking to New Heights	58	54				1448	256222		93773	
@@ -12140,7 +11152,7 @@ ns.DATA.sources = {
 93066	Bristleback Retreat	43	35				1443	253136	92893,92894		
 93072	Long-Term Solutions	43	35				2652	253851		93066	
 93122	Checking Things Out	43	35				2652	253177	93058,93062		
-93127	Summit Sentries	60					2482	40833	93407	93407	
+93127	Summit Sentries	60					2482	40833		93407	
 93128	Khan Jehn	42	35				2652	253177	93122	93122	
 93129	Threat of Starvation	43	35				2652	253851		93066	AH
 93159	The Strange Hermit	13	8				2521	251684			
@@ -12158,7 +11170,7 @@ ns.DATA.sources = {
 93404	Rot and Regret	49	35				2652	254674		93594	
 93406	Unfrozen Deliveries	56	56				1452	11118		93197	
 93407	A Thorn in the Paw	60					2482	40833			AH
-93444	Bait the Beast	60	56				2482	41861	93407,92329,92533		
+93444	Bait the Beast	60	56				2482	41861	92329,92533,93407		
 93450	Phantasmal Problems	42	35				2652	254717		93394	
 93461	Welcome to Shen'dar Village	6	4	A	4294967373		2521	251523			
 93546	Spectral Iron Ore	42	35				2652	254717		93450	AH
@@ -12169,7 +11181,7 @@ ns.DATA.sources = {
 93601	Passing the Blame	45					2652	254674		93404	
 93604	Agamaggan's Blood	45	35				2652	253527		93601	
 93606	Not on Squealing Terms	45	35				2652	253527		93604	
-93609	Forlorn Necklace	45	35				2652				
+93609	Forlorn Necklace	45	35				2652			93606	
 93615	Kits and Cats	57	54				2482	255683			
 93617	Prey and Predator	57					2482	255693		96978	
 93680	Key to the City	33	30	H	8589934770		1424	2410			
@@ -12242,7 +11254,7 @@ ns.DATA.sources = {
 94968	Eye of Mugg	45	40	H	8589934770		2548	256418		95278	
 94972	Tome of Twilight	44	39	H	8589934770		2548	256710	94672,94680,94727,94744,94745,94748,94768,95278,95417,95418,95420,95424,95425,95427,95428,95431,95432,95601,95602		
 94975	A Token of Vengeance	42	38	H	8589934770		2548	258570		94768	
-94982	Eye of Mugg	45	40	A	4294967373		2548	257558	94890		
+94982	Eye of Mugg	45	40	A	4294967373		2548	257558	94890	94890	
 94983	Twilight Mementos	42	38	A	4294967373		2548	258023		94890	
 94984	Tome of Twilight	44	39	A	4294967373		2548	257591		94907	
 94997	Lingering Essence	42	38	A	4294967373		2548	258023		94983	
@@ -12284,6 +11296,7 @@ ns.DATA.sources = {
 95320	A Curious Question	57					2482	257753			
 95350	Welcome to Azeroth	13	7	H	8589934592		1412	259119			
 95378	The Hydra's Head	58					2482	263757		95319	
+95379	A Revenge So Sweet	58	54				2482	263757		95319	
 95380	A Prolific Source	57	54				2482	257753		95317	
 95384	Partial Mystical Notes	40	32				1434				
 95385	Torn Mystical Scroll	43					1434				
@@ -12298,7 +11311,7 @@ ns.DATA.sources = {
 95431	Rumblings of Discontent	41	38	H	8589934770		2548	258570		94744	
 95432	Rise Up!	43	36	H	8589934770		2548	260993		95431	
 95433	Death to the Executioner	46	36	H	8589934770		2548	260993		95432	
-95454	The Honor of the Kor'kron	53	48	H	8589934770					95309	
+95454	The Honor of the Kor'kron	53	48	H	8589934770		16620			95309	
 95483	Thrall Needs to Know	53	48	H	8589934770		1454			96369	
 95534	Strahnbrad Mystery	36	25				1424				
 95561	Apple of My Eye	38	36	A	4294967373		2548	263089		94877	
@@ -12373,10 +11386,10 @@ ns.DATA.sources = {
 96262	Prickly Pinecones	57	54				2482	257753		95317	
 96264	Elemental Aid	33	30	A	4	64	1417	259023		94789	
 96321	The Dying God	58					2482	278305			
-96322	A Revenge Now Bitter	58	54				2482	263757		96255	
+96322	A Revenge Now Bitter	58	54				2482	263757	95379,96255	96255	
 96332	A Little Payback	53	48	H	8589934770		1445	260383		95285	
 96334	Blood Red Bandanas	53	48	H	8589934770		1445	260383		95285	
-96369	Bad News for Folkar	53	48	H	8589934770					95454	
+96369	Bad News for Folkar	53	48	H	8589934770		16620			95454	
 96381	A Bit of Wet Work	53	48	A	4294967373		1445	260271		95198	
 96391	Underground Map	15	9	A	4294967373		1426				
 96393	Old Ironforge Incursion	16	9	A	4294967373		1426	264936		96391	
@@ -12384,7 +11397,8 @@ ns.DATA.sources = {
 96395	An Ancient Grudge	15	10				16919	265002			
 96403	Important Heirlooms	15	10	A	4294967373		1455	265003			
 96435	A Fitting End	58	54				2482	263757		95378	
-96558	Soldier's Solace	60					2482	265375	93567	93567	
+96550	Battle Recall	58	54				2482			92100	
+96558	Soldier's Solace	60					2482	265375		93567	
 96559	Supply Drop	57	54	A	4294967373		2482	249549		92064	
 96609	A Taste of Home	52	44	A	4294967373		1416	29049			
 96674	Ewe Wandered Off	56	54	A	4294967373		2482	248419			
@@ -12412,11 +11426,12 @@ ns.DATA.sources = {
 96988	Source of Power	33	24	H	8589934770		1458	11044			
 96998	Tribal Colors	58	54	H	8589934770		2482				
 96999	Wrap Return	58	54	H	8589934770		2482	244511		96998	
-97001	Sawyer's Legacy	57	54	H	8589934770		2482				
+97000	Grain of Memory	57	54	H	8589934770		1458	4604			
+97001	Sawyer's Legacy	57	54	H	8589934770		2482			97000	
 97003	Chol'aruk the Ravener	21	15	H	8589934770		1413	267310			
 97005	Chol'aruk the Ravener	21	15	A	4294967373		1413	267309			
-97006	Notarized Claim	60	54	H	8589934770		1458	4604	97001		
-97007	Wood Remains	57	54	H	8589934770		1458	10781	97006		
+97006	Notarized Claim	60	54	H	8589934770		1458	4604	97001	97001	
+97007	Wood Remains	57	54	H	8589934770		1458	10781	97006	97006	
 97009	Maerion's Misery	59					2482	267097			
 97010	Blind Vengeance	59	56				2482	267097		97009	
 97047	The Cook in the Cage	38	30				1434	218230			
@@ -12443,11 +11458,12 @@ ns.DATA.sources = {
 97332	Twice Misplaced Trust	41	36	H	8589934770		1434	4631	97328,97331		
 97386	The Offense of Grom'gol	44	38	H	8589934770		1434	2464		569	
 97405	Noise Complaints	44	38	A	4294967373		1434	8679			
-97411	An Earnest Proposition	60	58	H	8589934770	2	1454	230317			
-97412	Just Compensation	60	58	H	8589934770	2	1454	230317		8978	
-97413	Anthion's Parting Words	60	58	H	8589934770	2	1423	16016		9015	
-97447	An Earnest Proposition	60	58	A	4294967373	64	1426	230319			
-97449	Anthion's Parting Words	60	58	A	4294967373	64	1423	16016		9015	
+97411	An Earnest Proposition	60	58	H	16	2	1454	230317			
+97412	Just Compensation	60	58	H	16	2	1454	230317		8978	
+97413	Anthion's Parting Words	60	58	H	16	2	1423	16016		9015	
+97447	An Earnest Proposition	60	58	A	4	64	1426	230319			
+97448	Just Compensation	60	58	A	4	64	1455	230319		8977	
+97449	Anthion's Parting Words	60	58	A	4	64	1423	16016		9015	
 97490	Halt the Hail	60	56				1452	11757			
 97558	Hides for the Forsaken	11	6	H	8589934770		1420	3549			
 97821	Mirage Mirror	42	37				1418				
@@ -12471,7 +11487,7 @@ ns.DATA.sources = {
 98208	Bloom of the Heavens	29	22	A	4294967373		1437	270844			
 98216	Understanding Our Present	31	23	A	4294967373		1437	1077	299	299	
 98221	From the Ashes	28	23	A	4294967373		1437	2104			
-98223	Old Habits	31	23	A	4294967373		1437				
+98223	Old Habits	31	23	A	4294967373		1437			98221	
 98233	Sword in the Slime	42	36	A	4294967373		1445	271167			
 98245	Razormaw Needling	29	21	A	4294967373		1437	270637			
 98246	Trying Times	29	21	A	4294967373		1437	270637			
@@ -12511,64 +11527,65 @@ ns.DATA.sources = {
 99161	Rime's Wrath	8	5	A	4294967373		1426	1253		99160	
 99187	The Reliquary of Tyr	58	50	H	16	2	1420	276110			
 99260	Fillion's Mission	10	5	A	4294967373		2521	253285		92850	
-99670	Return to Jereman	60	54				2482	40833	92833		
+99435	The Great Masquerade	60		A	4294967373		1453	17804		6402	
+99670	Return to Jereman	60	54				2482	40833	92833	92833	
 ]===],
 	npcs = [===[
 
-3	Flesh Eater	24				1431	23.5	38.5
+3	Flesh Eater	24				1431	23.8	39.2
 6	Kobold Vermin	1				1429	49.3	36.2
-36	Harvest Golem	11				1436	34.9	46.8
+36	Harvest Golem	11				1436	46.5	69.1
 38	Defias Thug	3				1429	53.2	48.3
-40	Kobold Miner	6				1429	62.6	56.5
+40	Kobold Miner	6				1431	27.8	5.9
 43	Mine Spider	7				1429	61.1	47.5
-46	Murloc Forager	9				1429	66.8	84.1
+46	Murloc Forager	9				1431	55.4	7.7
 48	Skeletal Warrior	21				1431	78.6	71.5
-54	Corina Steele	10			A	1429	41.4	65.9
+54	Corina Steele	10			A	1429	41.5	65.9
 60	Ruklar the Trapper	8				1429	64.6	56.7
 61	Thuros Lightfingers	11				1429	29.5	58.3
-69	Timber Wolf	2				1429	47	35.4
-74	Kurran Steele	10			A	1429	41.3	65.7
-78	Janos Hammerknuckle	5			A	1429	47.3	42
+69	Timber Wolf	2				1429	49.5	49.2
+74	Kurran Steele	10			A	1429	41.4	65.6
+78	Janos Hammerknuckle	5			A	1429	47.2	41.9
 79	Narg the Taskmaster	10				1429	40.9	77.5
 80	Kobold Laborer	3				1429	48.7	29
-92	Rock Elemental	39				1418	14.1	34.2
-94	Defias Cutpurse	4				1429	40.7	54.4
+92	Rock Elemental	39				1428	98.2	12.9
+94	Defias Cutpurse	4				1429	30	68.2
 97	Riverpaw Runt	8				1429	67.5	39.6
-98	Riverpaw Taskmaster	17				1436	60.8	72.4
+98	Riverpaw Taskmaster	17				1436	61.8	77.8
 99	Morgaine the Sly	10				1429	30.8	64.7
-100	Gruff Swiftbite	12				1429	27.3	87
+100	Gruff Swiftbite	12				1431	7.5	19.5
 103	Garrick Padfoot	5				1429	57.5	48.3
 114	Harvest Watcher	14				1436	38	50.6
 115	Harvest Reaper	17				1436	63.9	61.1
-116	Defias Bandit	7				1429	69.6	77.6
+116	Defias Bandit	7				1431	33.9	11.2
 117	Riverpaw Gnoll	11				1436	45	14.7
 121	Defias Pathstalker	15				1436	36.9	75.8
 122	Defias Highwayman	17				1436	37.6	81.2
 123	Riverpaw Mongrel	13				1436	29.3	65.1
-124	Riverpaw Brute	15				1436	31.7	69
-125	Riverpaw Overseer	19				1436	62.2	77.7
+124	Riverpaw Brute	15				1431	3.3	77.2
+125	Riverpaw Overseer	19				1436	60.9	77.8
 127	Murloc Tidehunter	18				1436	26.7	73.5
-151	Brog Hamfist	10			A	1429	43.8	65.9
-152	Brother Danil	5			A	1429	47.4	41.6
-167	Morhan Coppertongue	13			A	1432	33.9	46.6
+151	Brog Hamfist	10			A	1429	44	65.9
+152	Brother Danil	5			A	1429	47.5	41.6
+167	Morhan Coppertongue	13			A	1432	34	46.5
 171	Murloc Warrior	15				1436	28.7	33.5
-190	Dermot Johns	5			A	1429	47.5	41.5
+190	Dermot Johns	5			A	1429	47.6	41.4
 196	Eagan Peltskinner	3			A	1429	48.8	40.1
 197	Marshal McBride	20			A	1429	49.1	41.6
 202	Skeletal Horror	23				1431	80.7	59.3
-205	Nightbane Dark Runner	28				1431	61.8	40.6
+205	Nightbane Dark Runner	28				1430	6	74.7
 206	Nightbane Vile Fang	29				1431	72.5	71.9
-210	Bone Chewer	26				1431	24	34.4
-215	Defias Night Runner	24				1431	21.4	67.3
-217	Venom Web Spider	19				1431	10	39
-219	Groundskeeper Lomar	45			A	1417	27	57.1
-222	Nillen Andemar	19			A	1432	42.7	10
-225	Gavin Gnarltree	30			A	1431	73.5	50
-226	Morg Gnarltree	28			A	1431	73.6	48.7
-227	Mabel Solaj	26			A	1431	73.7	45.2
-228	Avette Fellwood	24			A	1431	72.9	44.3
+210	Bone Chewer	26				1431	24.3	37.5
+215	Defias Night Runner	24				1431	52.1	76.9
+217	Venom Web Spider	19				1431	15.7	72.6
+219	Groundskeeper Lomar	45			A	1424	90.8	89.3
+222	Nillen Andemar	19			A	1437	67.4	91.5
+225	Gavin Gnarltree	30			A	1430	12.8	45.1
+226	Morg Gnarltree	28			A	1430	13.2	43.8
+227	Mabel Solaj	26			A	1430	13.5	39.4
+228	Avette Fellwood	24			A	1430	12.2	39
 232	Farmer Ray	23			A	1416	27.8	98.7
-233	Farmer Saldean	20			A	1436	55.9	31.3
+233	Farmer Saldean	20			A	1429	13.8	94.6
 234	Gryan Stoutmantle	35			A	1436	56.2	47.5
 235	Salma Saldean	20			A	1436	56.3	30.6
 238	Verna Furlbrow	20			A	1436	59.8	19.5
@@ -12593,15 +11610,15 @@ ns.DATA.sources = {
 288	Jitters	25			A	1431	18.2	56.4
 289	Abercrombie	35			A	1431	27.9	31.4
 294	Marshal Haggard	20			A	1429	84.5	69.3
-295	Innkeeper Farley	30			A	1429	43.7	65.8
+295	Innkeeper Farley	30			A	1429	43.8	65.8
 297	Caretaker Folsom	30			A	1453	42.7	72.2
-299	Young Wolf	1				1429	47.1	38.9
+299	Young Wolf	1				1429	42.7	62.8
 302	Blind Mary	40			A	1431	81.9	59.3
 311	Sven Yorgen	20			A	1431	7.7	34.1
 313	Theocritus	24			A	1429	65.2	69.8
 327	Goldtooth	8				1429	41.7	78
 330	Princess	9				1429	69.7	79.3
-331	Maginor Dumas	60			A	1453	49	87.7
+331	Maginor Dumas	60			A	1453	49.3	87.8
 332	Master Mathias Shaw	62			A	1453	78.3	70.9
 335	Singe	24				1433	64.7	56.1
 338	Mazen Mac'Nadir	44			A	1453	51.7	74
@@ -12628,18 +11645,18 @@ ns.DATA.sources = {
 432	Shadowhide Brute	23				1433	74.3	36.7
 433	Shadowhide Gnoll	22				1433	70.7	47
 434	Rabid Shadowhide Gnoll	21				1433	70.2	48.5
-435	Blackrock Champion	24				1433	23.6	10
+435	Blackrock Champion	24				1428	66.5	86.2
 436	Blackrock Shadowcaster	22				1433	62.7	55.1
 437	Blackrock Renegade	21				1433	72.5	68.1
 440	Blackrock Grunt	19				1433	56.2	43.5
 442	Tarantula	15				1433	6.4	79.5
 445	Redridge Alpha	21				1433	22	22.1
-446	Redridge Basher	19				1433	12.9	21.6
+446	Redridge Basher	19				1428	60.8	90.4
 448	Hogger	11				1429	25	92.9
-449	Defias Knuckleduster	15				1436	37	74.4
-453	Riverpaw Mystic	18				1436	61.8	74.6
-461	Demisette Cloyce	60			A	1453	39.2	84.8
-462	Vultros	26				1436	45.5	44.8
+449	Defias Knuckleduster	15				1436	46.6	81.4
+453	Riverpaw Mystic	18				1431	0.5	83.1
+461	Demisette Cloyce	60			A	1453	39.2	85
+462	Vultros	26				1436	62	75.5
 467	The Defias Traitor	15			A	1436	55.6	47.4
 469	Lieutenant Doren	60			A	1434	38	3
 471	Mother Fang	7				1429	62.1	48.1
@@ -12647,55 +11664,55 @@ ns.DATA.sources = {
 473	Morgan the Collector	10				1429	71.1	80.7
 474	Defias Rogue Wizard	9				1429	73.4	51.1
 475	Kobold Tunneler	5				1429	38.5	82.9
-476	Kobold Geomancer	7				1429	63.2	56.8
+476	Kobold Geomancer	7				1429	63.5	58.3
 478	Riverpaw Outrunner	9				1429	67.4	42
 480	Rusty Harvest Golem	9				1436	57.5	19.8
 481	Defias Footpad	10				1436	56.5	19.3
 482	Elling Trias	30			A	1453	66	74.2
 485	Blackrock Outrunner	20				1433	72.5	68.4
-491	Quartermaster Lewis	20			A	1436	56.9	47.2
+491	Quartermaster Lewis	20			A	1436	57	47.2
 502	Benny Blaanco	15				1436	49.5	19
 503	Lord Malathrom	31				1431	21.6	28.3
 506	Sergeant Brashclaw	18				1436	36.9	31.9
 507	Fenros	32				1431	60.2	30.4
 513	Murloc Netter	14				1436	33.9	17
-514	Smith Argus	24			A	1429	41.6	65.6
-517	Murloc Oracle	16				1436	26.8	73.7
+514	Smith Argus	24			A	1429	41.7	65.5
+517	Murloc Oracle	16				1436	34.5	86
 519	Slark	15				1436	47	10.9
 520	Brack	19				1436	26.4	62.7
 521	Lupos	23				1431	21.7	26.6
 531	Skeletal Fiend	24				1431	22.9	42.7
-533	Nightbane Shadow Weaver	27				1431	65.1	67.4
-534	Nefaru	34				1431	62.7	82.5
-539	Pygmy Venom Web Spider	18				1431	10.8	50.4
+533	Nightbane Shadow Weaver	27				1430	5.9	72.6
+534	Nefaru	34				1430	1.9	81.4
+539	Pygmy Venom Web Spider	18				1429	73.3	89.2
 544	Murloc Nightcrawler	21				1433	76.1	59.4
 545	Murloc Tidecaller	19				1433	51	54.1
 568	Shadowhide Warrior	24				1433	71.3	37.7
 569	Green Recluse	21				1431	56.1	21.2
 570	Brain Eater	28				1431	21.3	28.7
 572	Leprithus	19				1436	41.9	29.2
-573	Foe Reaper 4000	20				1436	39.2	53.1
+573	Foe Reaper 4000	20				1436	47.7	68.9
 574	Naraxis	27				1431	86.4	47.6
-576	Watcher Ladimore	28			A	1431	74.4	46.8
+576	Watcher Ladimore	28			A	1430	13.3	42.7
 578	Murloc Scout	18				1433	51	54.1
 579	Shadowhide Assassin	23				1433	73.9	54.3
 580	Redridge Drudger	20				1433	11.2	18.8
 583	Defias Ambusher	8				1429	34.1	55.6
 584	Kazon	27				1433	30.3	8.1
-587	Bloodscalp Warrior	33				1434	29.8	20.4
+587	Bloodscalp Warrior	33				1434	29.8	21.6
 588	Bloodscalp Scout	34				1434	24.6	12.1
 589	Defias Pillager	14				1436	43.5	69.4
 590	Defias Looter	13				1436	43.9	69
-594	Defias Henchman	15				1415	41	79.6
+594	Defias Henchman	15				1436	41.8	78.5
 595	Bloodscalp Hunter	34				1434	24.4	12.1
 596	Brainwashed Noble	18				1436	44	78.3
 597	Bloodscalp Berserker	36				1434	23.7	9.7
 598	Defias Miner	18		deadmines				
-599	Marisa du'Paige	18				1436	43.4	78.6
+599	Marisa du'Paige	18				1436	42.2	79.9
 604	Plague Spreader	27				1431	24.6	35
 615	Blackrock Tracker	23				1433	30.8	9.6
-616	Chatter	23				1433	46	35.9
-619	Defias Conjurer	15				1436	41.1	77.2
+616	Chatter	23				1433	48.3	49.1
+619	Defias Conjurer	15				1436	40.5	78.3
 622	Goblin Engineer	18		deadmines				
 623	Skeletal Miner	17				1436	41.2	81.7
 624	Undead Excavator	16				1436	41.3	82.1
@@ -12721,29 +11738,29 @@ ns.DATA.sources = {
 671	Bloodscalp Headhunter	36				1434	22.9	10.1
 672	Skullsplitter Spiritchaser	44				1434	47.8	43
 674	Venture Co. Strip Miner	40				1434	41.5	43.1
-676	Venture Co. Surveyor	41				1434	41.7	44.8
-677	Venture Co. Tinkerer	40				1434	41.7	43.4
-678	Mosh'Ogg Mauler	43				1434	51.3	27.7
-680	Mosh'Ogg Lord	45				1434	52.5	27.2
-681	Young Stranglethorn Tiger	29				1434	36.7	13.5
-682	Stranglethorn Tiger	32				1434	29.6	9.7
-684	Shadowmaw Panther	37				1434	36.8	37.3
+676	Venture Co. Surveyor	41				1434	42.1	46.2
+677	Venture Co. Tinkerer	40				1434	42	44.6
+678	Mosh'Ogg Mauler	43				1434	51.5	28.5
+680	Mosh'Ogg Lord	45				1434	50.6	31.3
+681	Young Stranglethorn Tiger	29				1434	34.7	17.5
+682	Stranglethorn Tiger	32				1434	47.2	18.5
+684	Shadowmaw Panther	37				1434	37.3	45.3
 685	Stranglethorn Raptor	33				1434	25.8	16.1
 686	Lashtail Raptor	35				1434	32.1	23.8
-688	Stone Maw Basilisk	31				1434	35.2	7
-689	Crystal Spine Basilisk	34				1434	24.8	17.7
-690	Cold Eye Basilisk	39				1434	28.4	40.4
+688	Stone Maw Basilisk	31				1431	21.5	86.4
+689	Crystal Spine Basilisk	34				1434	27.1	18.6
+690	Cold Eye Basilisk	39				1434	36.2	43.6
 691	Lesser Water Elemental	36				1434	20.9	23.3
 694	Bloodscalp Axe Thrower	33				1434	33.9	16
 696	Skullsplitter Axe Thrower	39				1434	43.4	35
-697	Bloodscalp Shaman	33				1434	30.1	19.4
+697	Bloodscalp Shaman	33				1434	30.3	20.7
 699	Bloodscalp Beastmaster	34				1434	24	9.8
-701	Bloodscalp Mystic	34				1434	25.1	11.8
-702	Bloodscalp Scavenger	33				1434	31.8	12.9
+701	Bloodscalp Mystic	34				1434	26.1	13.4
+702	Bloodscalp Scavenger	33				1434	31.5	14.4
 703	Lieutenant Fangore	26				1433	75.1	37.1
 706	Frostmane Troll Whelp	3				1426	28.5	80.3
 707	Rockjaw Trogg	1				1426	30.9	76
-709	Mosh'Ogg Warmonger	41				1434	49.2	29.9
+709	Mosh'Ogg Warmonger	41				1434	48.8	31.5
 712	Redridge Thrasher	13				1433	10.3	66.9
 713	Balir Frosthammer	5			A	1426	29.6	71.3
 714	Talin Keeneye	5			A	1426	22.6	71.4
@@ -12753,121 +11770,121 @@ ns.DATA.sources = {
 718	Sir S. J. Erlgadin	40			AH	1434	35.5	10.6
 723	Mosh'Ogg Butcher	44				1434	49.8	30.9
 724	Burly Rockjaw Trogg	2				1426	21.9	76
-729	Sin'Dall	37				1434	31.8	16.4
-732	Murloc Lurker	9				1429	77.5	84.1
+729	Sin'Dall	37				1434	32.2	17.4
+732	Murloc Lurker	9				1431	87.8	9.5
 733	Sergeant Yohwa	40			A	1434	37.9	3.3
-734	Corporal Bluth	40			A	1434	37.9	3.1
+734	Corporal Bluth	40			A	1431	38.3	87.7
 735	Murloc Streamrunner	6				1429	52.2	64.1
 736	Panther	32				1434	29.5	10.2
 737	Kebok	35				1434	27	77.2
 738	Private Thorsen	30			A	1434	38	3.4
 739	Brother Nimetz	40			A	1434	37.8	3.5
-740	Adolescent Whelp	34				1435	14.1	60.3
+740	Adolescent Whelp	34				1435	12.9	66.8
 741	Dreaming Whelp	35				1435	12.2	58.5
 742	Green Wyrmkin	41				1435	60	52.4
-746	Elder Dragonkin	45				1435	81.6	45.7
-751	Marsh Flesheater	42				1419	71.8	15.3
-755	Lost One Mudlurker	34				1435	50.3	33.2
+746	Elder Dragonkin	45				1435	78.5	55
+751	Marsh Flesheater	42				1435	62	83.3
+755	Lost One Mudlurker	34				1435	43.5	34.5
 757	Lost One Fisherman	35				1435	55	30.5
 759	Lost One Hunter	36				1435	57.1	25.1
 760	Lost One Muckdweller	36				1435	55.9	33.4
-762	Lost One Riftseeker	37				1435	63	21.8
+762	Lost One Riftseeker	37				1433	89.3	97.4
 763	Lost One Chieftain	39				1435	61.6	21.6
-764	Swampwalker	38				1435	13.1	38.1
-765	Swampwalker Elder	39				1435	11.5	32.4
-766	Tangled Horror	40				1435	9.3	35.5
+764	Swampwalker	38				1435	15.8	40.8
+765	Swampwalker Elder	39				1435	12.9	32.5
+766	Tangled Horror	40				1435	77.2	81.1
 767	Swamp Jaguar	36				1435	12	59.4
 768	Shadow Panther	39				1435	61.2	64
-769	Deathstrike Tarantula	40				1435	60.3	64.9
+769	Deathstrike Tarantula	40				1435	81.1	89.1
 770	Corporal Kaleb	40			A	1434	37.8	3.4
-771	Commander Felstrom	32				1431	14.9	34.8
-772	Stranglethorn Tigress	37				1434	36.8	37.3
+771	Commander Felstrom	32				1431	18	37.9
+772	Stranglethorn Tigress	37				1434	37.3	45.3
 773	Krazek	35				1434	26.9	77.2
 775	Kurzen's Agent	32			AH	1434	40.4	8.4
 780	Skullsplitter Mystic	39				1434	43.4	35
 781	Skullsplitter Headhunter	43				1434	47.8	43
-783	Skullsplitter Berserker	43				1434	46.6	44.3
+783	Skullsplitter Berserker	43				1434	46.9	45.1
 785	Skeletal Warder	28				1431	17.1	36.8
 786	Grelin Whitebeard	5			A	1426	25	75.7
-787	Skeletal Healer	26				1431	14.8	35.5
-791	Lindsay Ashlock	20			A	1433	23.5	47.4
-793	Kara Adams	25			A	1433	25.4	46.7
+787	Skeletal Healer	26				1431	15.9	41
+791	Lindsay Ashlock	20			A	1433	23.7	47.3
+793	Kara Adams	25			A	1433	25.5	46.4
 808	Grik'nir the Cold	5				1426	30.5	80.2
 814	Sergeant Malthus	38				1434	47.3	5.7
 820	Scout Riell	30			A	1436	56.6	47.3
 821	Captain Danuvin	33			A	1436	56.5	47.4
 823	Deputy Willem	1			A	1429	48	42.9
 824	Defias Digger	15				1436	42.5	76.4
-829	Adlin Pridedrift	5			A	1426	30	71.5
-830	Sand Crawler	13				1436	48.5	10.4
+829	Adlin Pridedrift	5			A	1426	30.1	71.5
+830	Sand Crawler	13				1436	39.6	12.9
 831	Sea Crawler	15				1436	32	22.9
 832	Dust Devil	18				1436	33.3	49.3
-836	Durnan Furcutter	5			A	1426	28.7	66.5
-840	Watcher Backus	42			A	1431	74.5	42
+836	Durnan Furcutter	5			A	1426	28.8	66.4
+840	Watcher Backus	42			A	1430	14.1	38.8
 844	Antonio Perelli	35			A	1429	78.1	73
 846	Ghoul	14				1436	40.1	67.5
 859	Guard Berton	33			A	1433	21.2	46.7
 861	Stonard Scout	36			H	1435	14.8	52.2
 862	Stonard Explorer	37			H	1435	51	30.4
-871	Saltscale Warrior	35				1434	25.3	25
+871	Saltscale Warrior	35				1434	25.2	29.6
 873	Saltscale Oracle	36				1434	24.7	24.1
 875	Saltscale Tide Lord	37				1434	25	24.4
 877	Saltscale Forager	35				1434	25.2	26
 878	Scout Galiaan	30			A	1436	53.9	52.9
-879	Saltscale Hunter	35				1434	25.3	25.4
+879	Saltscale Hunter	35				1434	24.4	28
 880	Erlan Drudgemoor	8				1429	71	80.6
 881	Surena Caledon	9				1429	71	80.8
 888	Watcher Dodds	29			A	1431	45	66.9
-889	Splinter Fist Ogre	25				1431	39	72.1
+889	Splinter Fist Ogre	25				1431	39.3	76
 891	Splinter Fist Fire Weaver	26				1431	35.4	71.2
-892	Splinter Fist Taskmaster	27				1431	33.8	69.4
+892	Splinter Fist Taskmaster	27				1431	39.5	75
 896	Veldan Lightfoot	10			A	1429	25.2	73.9
 909	Defias Night Blade	25				1431	22.2	72.4
 910	Defias Enchanter	26				1431	21.9	72.6
-917	Keryn Sylvius	11			A	1429	43.8	65.9
+917	Keryn Sylvius	11			A	1429	43.9	65.9
 920	Nightbane Tainted One	30				1431	62.4	82
 921	Venture Co. Lumberjack	34				1434	43.3	19.1
-928	Lord Grayson Shadowbreaker	60			A	1453	48.3	50.4
-937	Kurzen Jungle Fighter	32				1434	45.1	10.5
+928	Lord Grayson Shadowbreaker	60			A	1453	48.4	50.2
+937	Kurzen Jungle Fighter	32				1434	46.2	12.6
 938	Kurzen Commando	33				1434	46.1	7.8
-939	Kurzen Elite	36				1434	48.3	7.4
+939	Kurzen Elite	36				1434	48.4	8.6
 940	Kurzen Medicine Man	32				1434	44.6	10.2
-941	Kurzen Headshrinker	34				1434	47.4	7.5
-942	Kurzen Witch Doctor	36				1434	48.3	7
+941	Kurzen Headshrinker	34				1430	0.6	99.5
+942	Kurzen Witch Doctor	36				1434	48.7	8.7
 943	Kurzen Wrangler	34				1434	45.8	10
-945	Rybrad Coldbank	5			A	1426	28.6	67.8
-946	Frostmane Novice	3				1426	29.7	81.4
+945	Rybrad Coldbank	5			A	1426	28.7	67.7
+946	Frostmane Novice	3				1426	28.7	83.1
 947	Rohh the Silent	26				1433	77.5	55.8
 951	Brother Paxton	27			A	1429	49.5	40.4
-954	Kat Sampson	17			A	1432	82.6	64
-956	Dorin Songblade	22			A	1433	25.6	46.6
-959	Morley Eberlein	8			A	1429	64.7	69.6
+954	Kat Sampson	17			A	1432	82.6	64.1
+956	Dorin Songblade	22			A	1433	25.8	46.4
+959	Morley Eberlein	8			A	1429	64.7	69.5
 963	Deputy Rainer	10			A	1429	24.2	74.6
-978	Kurzen Subchief	35				1434	49.2	5.3
-979	Kurzen Shadow Hunter	36				1434	49.2	4.8
-980	Grimnal	45			H	1435	45	50.2
-981	Hartash	45			H	1435	45.7	51
-984	Thralosh	45			H	1435	44.9	51.6
-1009	Mosshide Mistweaver	22				1437	45.4	33.2
+978	Kurzen Subchief	35				1430	3.8	95.4
+979	Kurzen Shadow Hunter	36				1430	4.6	92.8
+980	Grimnal	45			H	1435	45.1	50.4
+981	Hartash	45			H	1435	45.7	50.9
+984	Thralosh	45			H	1435	45.1	51.4
+1009	Mosshide Mistweaver	22				1437	62.7	69.3
 1025	Bluegill Puddlejumper	21				1437	12.4	36.9
-1027	Bluegill Warrior	24				1437	13.3	22.9
-1028	Bluegill Muckdweller	23				1437	21.9	36.3
-1035	Dragonmaw Swamprunner	27				1437	45.7	45.2
+1027	Bluegill Warrior	24				1437	21.5	36.5
+1028	Bluegill Muckdweller	23				1437	23.3	39.8
+1035	Dragonmaw Swamprunner	27				1437	53.5	54.2
 1036	Dragonmaw Centurion	28				1437	53.2	54.1
 1037	Dragonmaw Battlemaster	30				1437	49.1	48.1
-1038	Dragonmaw Shadowwarder	28				1437	53.1	54.2
-1041	Fen Lord	25				1437	30.9	27.5
+1038	Dragonmaw Shadowwarder	28				1437	53	55.3
+1041	Fen Lord	25				1437	29.6	28.2
 1042	Red Whelp	23				1437	63.5	50.8
-1043	Lost Whelp	24				1437	65.2	48.5
+1043	Lost Whelp	24				1437	67.5	52.5
 1044	Flamesnorting Whelp	26				1437	64	38
 1051	Dark Iron Dwarf	27				1437	48.2	16.9
-1052	Dark Iron Saboteur	28				1437	47.5	16.7
-1053	Dark Iron Tunneler	29				1437	46.9	16.9
+1052	Dark Iron Saboteur	28				1417	45.2	93.3
+1053	Dark Iron Tunneler	29				1437	61.6	27.3
 1054	Dark Iron Demolitionist	30				1437	61.7	26.8
 1062	Nezzliok the Dire	40				1434	23.5	9.5
 1065	Riverpaw Shaman	12				1436	41.7	20.8
 1068	Gorn	40			H	1418	2.8	45.7
-1069	Crimson Whelp	25				1437	64.2	42.5
+1069	Crimson Whelp	25				1437	68.8	51
 1071	Longbraid the Grim	35			A	1437	49.7	18.3
 1073	Ashlan Stonesmirk	27			A	1437	50	18.3
 1074	Motley Garmason	30			A	1437	49.6	18.1
@@ -12881,22 +11898,22 @@ ns.DATA.sources = {
 1091	Mountaineer Gravelgaw	30			A	1432	23.4	76.3
 1092	Captain Rugelfuss	40			A	1432	23.1	73.8
 1093	Chief Engineer Hinderweir VII	40			A	1432	45.9	13.7
-1094	Venture Co. Miner	34				1434	28.2	7.6
-1096	Venture Co. Geologist	34				1434	44.4	22.2
+1094	Venture Co. Miner	34				1436	75.2	88.3
+1096	Venture Co. Geologist	34				1436	75.3	88.4
 1097	Venture Co. Mechanic	34				1434	42.4	18.7
-1104	Grundel Harkin	5			A	1426	28.7	67.8
+1104	Grundel Harkin	5			A	1426	28.8	67.8
 1105	Jern Hornhelm	15			A	1432	37	47.1
-1110	Skeletal Raider	27				1431	15.7	36.7
+1110	Skeletal Raider	27				1431	16.1	39.5
 1112	Leech Widow	24				1437	47.3	59.2
 1114	Jungle Thunderer	37				1434	42.4	27.1
-1115	Rockjaw Skullthumper	8				1426	71.8	52.6
-1116	Rockjaw Ambusher	9				1426	72.1	54
-1117	Rockjaw Bonesnapper	9				1426	71.7	52.8
-1118	Rockjaw Backbreaker	11				1426	79.7	55.2
+1115	Rockjaw Skullthumper	8				1426	67.9	60.5
+1116	Rockjaw Ambusher	9				1432	0.3	73.5
+1117	Rockjaw Bonesnapper	9				1426	75.7	61.8
+1118	Rockjaw Backbreaker	11				1432	4.1	69.9
 1119	Hammerspine	12				1426	71.5	51.3
 1120	Frostmane Troll	7				1426	26.1	51.4
-1121	Frostmane Snowstrider	8				1426	24.3	51.1
-1122	Frostmane Hideskinner	9				1426	22.5	52.9
+1121	Frostmane Snowstrider	8				1426	22.9	54.5
+1122	Frostmane Hideskinner	9				1426	21.9	55
 1123	Frostmane Headhunter	8				1426	23.6	51.3
 1124	Frostmane Shadowcaster	9				1426	22.2	52.5
 1130	Bjarn	12				1426	54.2	58.5
@@ -12907,41 +11924,41 @@ ns.DATA.sources = {
 1140	Razormaw Matriarch	31				1437	69.9	29.2
 1142	Mosh'Ogg Brute	35				1434	37	31
 1144	Mosh'Ogg Witch Doctor	35				1434	37.2	31
-1146	Vharr	40			H	1434	32.3	27.9
-1147	Hragran	40			H	1434	31.5	29.1
-1149	Uthok	40			H	1434	31.5	28
-1151	Saltwater Crocolisk	35				1434	22	17.6
-1152	Snapjaw Crocolisk	35				1434	39.1	30.3
-1154	Marek Ironheart	15			A	1432	81.8	61.6
+1146	Vharr	40			H	1434	32.4	28
+1147	Hragran	40			H	1434	31.6	29.2
+1149	Uthok	40			H	1434	31.6	28
+1151	Saltwater Crocolisk	35				1434	34	31.8
+1152	Snapjaw Crocolisk	35				1434	37.9	32.6
+1154	Marek Ironheart	15			A	1432	81.8	61.7
 1161	Stonesplinter Trogg	11				1432	31.9	77.5
 1162	Stonesplinter Scout	11				1432	31.3	73.8
 1163	Stonesplinter Skullthumper	13				1432	34.7	87.1
-1164	Stonesplinter Bonesnapper	15				1432	35	92
-1165	Stonesplinter Geomancer	17				1432	70.3	64.5
-1166	Stonesplinter Seer	13				1432	34.7	88.9
+1164	Stonesplinter Bonesnapper	15				1418	38.8	12.6
+1165	Stonesplinter Geomancer	17				1432	72.3	68.2
+1166	Stonesplinter Seer	13				1418	35.4	16.3
 1167	Stonesplinter Digger	18				1432	70.4	66.7
-1172	Tunnel Rat Vermin	10				1432	23.7	28.4
+1172	Tunnel Rat Vermin	10				1437	65.8	91.6
 1173	Tunnel Rat Scout	10				1432	24.8	29.9
 1176	Tunnel Rat Forager	11				1432	26.2	43.7
 1177	Tunnel Rat Surveyor	14				1432	34.8	26.8
 1178	Mo'grosh Ogre	18				1432	69.7	26.6
-1179	Mo'grosh Enforcer	18				1432	69.4	23.3
+1179	Mo'grosh Enforcer	18				1432	73.7	33.4
 1180	Mo'grosh Brute	19				1432	75.5	17.3
 1182	Brother Anton	45			A	1442	41	83
 1184	Cliff Lurker	13				1432	48.7	72.9
 1187	Daryl the Youngling	15			A	1432	83.4	65.2
 1193	Loch Frenzy	12				1432	49.1	17.3
 1196	Ice Claw Bear	7				1426	25.3	55.8
-1197	Stonesplinter Shaman	15				1432	35.3	93.3
-1198	Rallic Finn	18			A	1429	83.2	66
+1197	Stonesplinter Shaman	15				1418	38.8	12.6
+1198	Rallic Finn	18			A	1429	83.3	66.1
 1202	Tunnel Rat Kobold	11				1432	25.7	43.5
 1205	Grawmug	17				1432	34.8	90.5
 1206	Gnasher	16				1432	34.7	90.8
 1207	Brawler	16				1432	34.6	90.6
 1210	Chok'sul	22				1432	79.6	14.7
 1212	Bishop Farthing	40			A	1453	49.9	46
-1213	Godric Rothgar	5			A	1429	47.6	41.5
-1214	Aldren Cordon	18			A	1432	64.8	65.8
+1213	Godric Rothgar	5			A	1429	47.7	41.4
+1214	Aldren Cordon	18			A	1432	64.8	66
 1217	Glorin Steelbrow	25			A	1437	10.5	60.6
 1222	Dark Iron Sapper	17				1432	56.3	13
 1224	Young Threshadon	19				1432	45	40.4
@@ -12950,92 +11967,92 @@ ns.DATA.sources = {
 1234	Hogral Bakkan	12			A	1426	47.6	52.6
 1238	Gamili Frosthide	9			A	1426	45.2	51.9
 1239	First Mate Fitzsimmons	30			A	1437	10.8	59.7
-1240	Boran Ironclink	8			A	1426	45.2	51.8
+1240	Boran Ironclink	8			A	1426	45.2	51.7
 1242	Karl Boran	30			A	1437	8.3	58.5
-1243	Hegnar Rumbleshot	8			A	1426	40.6	65.1
+1243	Hegnar Rumbleshot	8			A	1426	40.7	65.1
 1244	Rethiel the Greenwarden	30			A	1437	56.2	40.5
 1249	Quartermaster Hudson	8			A	1429	25.2	74.1
-1250	Drake Lindgren	10			A	1429	83.2	66.6
-1251	Splinter Fist Firemonger	28				1431	33.9	72.9
+1250	Drake Lindgren	10			A	1429	83.3	66.7
+1251	Splinter Fist Firemonger	28				1431	37.2	84.2
 1252	Senir Whitebeard	8			A	1426	46.7	53.8
 1253	Father Gavin	15				1426	57.6	44.8
-1260	Great Father Arctikus	11				1426	23	52.7
+1260	Great Father Arctikus	11				1426	23.5	54.6
 1265	Rudra Amberstill	10			A	1426	63	50
 1266	Tundra MacGrann	20			A	1426	34.6	51.6
 1267	Ragnar Thunderbrew	30			A	1426	46.7	52.4
 1269	Razzle Sprysprocket	20			A	1426	45.8	49.3
 1270	Fetid Corpse	29				1431	77.1	35.2
 1271	Old Icebeard	11				1426	38.5	54.2
-1273	Grawn Thromwyn	10			A	1426	45.3	52.1
+1273	Grawn Thromwyn	10			A	1426	45.3	52.2
 1284	Archbishop Benedictus	63	1		A	1453	50.2	45.6
-1285	Thurman Mullby	30			A	1453	64.6	72
-1287	Marda Weller	30			A	1453	63.8	68.5
-1289	Gunther Weller	30			A	1453	63.9	68.6
-1291	Carla Granger	30			A	1453	62.1	67.7
+1285	Thurman Mullby	30			A	1453	64.8	72.1
+1287	Marda Weller	30			A	1453	64.1	68.3
+1289	Gunther Weller	30			A	1453	64.2	68.6
+1291	Carla Granger	30			A	1453	62	67.8
 1294	Aldric Moore	30			A	1453	61.9	67.2
-1295	Lara Moore	30			A	1453	62.1	67.3
-1296	Felder Stover	52			A	1428	85.1	68.3
-1297	Lina Stover	30			A	1453	58.6	68.9
+1295	Lara Moore	30			A	1453	62	67.5
+1296	Felder Stover	52			A	1428	85.2	68.4
+1297	Lina Stover	30			A	1453	58.7	68.7
 1298	Frederick Stover	30			A	1453	58.4	69
-1299	Lisbeth Schneider	30			A	1453	58	67.1
-1302	Bernard Gump	30			A	1453	69.4	71.6
-1303	Felicia Gump	30			A	1453	69.4	71.5
+1299	Lisbeth Schneider	30			A	1453	58.3	67.1
+1302	Bernard Gump	30			A	1453	69.2	71.8
+1303	Felicia Gump	30			A	1453	69.3	71.3
 1307	Charys Yserian	50			A	1453	44.6	86.3
-1309	Wynne Larson	30			A	1453	51.8	83.7
-1310	Evan Larson	30			A	1453	52.4	83.7
-1312	Ardwyn Cailen	30			A	1453	52.8	75.1
-1314	Duncan Cullen	30			A	1453	53.2	81.7
-1315	Allan Hafgan	30			A	1453	52.9	75.1
+1309	Wynne Larson	30			A	1453	51.9	83.5
+1310	Evan Larson	30			A	1453	52.7	83.7
+1312	Ardwyn Cailen	30			A	1453	52.9	74.8
+1314	Duncan Cullen	30			A	1453	53.2	82
+1315	Allan Hafgan	30			A	1453	53	74.9
 1319	Bryan Cross	30			A	1453	69.2	57.6
-1320	Seoman Griffith	30			A	1453	71.8	62.3
+1320	Seoman Griffith	30			A	1453	71.9	62
 1322	Maxton Strang	40			A	1442	42.3	83.3
-1323	Osric Strang	30			A	1453	77	61.2
-1324	Heinrich Stone	30			A	1453	77	57.6
-1333	Gerik Koen	30			A	1453	73.2	57.3
+1323	Osric Strang	30			A	1453	77.2	61
+1324	Heinrich Stone	30			A	1453	77.2	57.4
+1333	Gerik Koen	30			A	1453	73	57.5
 1339	Mayda Thane	30			A	1453	71.7	58.2
 1340	Mountaineer Kadrell	30			A	1426	95.4	46.5
-1341	Wilhelm Strang	30			A	1453	77.4	61.5
+1341	Wilhelm Strang	30			A	1453	77.5	61.3
 1343	Mountaineer Stormpike	30			A	1432	24.7	18.3
 1344	Prospector Ironband	15			A	1432	65.9	65.6
 1345	Magmar Fellhew	15			A	1432	64.9	66.7
-1348	Gregory Ardus	30			A	1453	48.1	55
-1349	Agustus Moulaine	30			A	1453	53.5	57.9
-1350	Theresa Moulaine	30			A	1453	53.3	58.1
+1348	Gregory Ardus	30			A	1453	48.1	55.1
+1349	Agustus Moulaine	30			A	1453	53.5	57.6
+1350	Theresa Moulaine	30			A	1453	53.2	57.9
 1356	Prospector Stormpike	30			A	1455	74.6	11.9
-1362	Gothor Brumn	18			A	1432	24	18.1
+1362	Gothor Brumn	18			A	1432	24.1	18.2
 1374	Rejold Barleybrew	10			A	1426	30.1	45.8
 1377	Pilot Stonegear	20			A	1426	49.6	48.5
 1378	Pilot Bellowfiz	18			A	1426	49.3	48.4
 1379	Miran	15			A	1432	52.2	69.4
-1381	Krakk	38			H	1434	32.5	28
+1381	Krakk	38			H	1434	32.6	28
 1388	Vagash	11				1426	62.6	46.1
-1397	Frostmane Seer	8				1426	42.1	35.3
+1397	Frostmane Seer	8				1426	41.1	45.5
 1398	Boss Galgosh	22				1432	66.8	63.1
 1399	Magosh	21				1432	67.5	68.6
-1407	Sranda	40			H	1418	2.8	47.4
+1407	Sranda	40			H	1427	82	38.5
 1416	Grimand Elmore	50			A	1453	59.6	34
 1418	Bluegill Raider	28				1437	9.6	69.8
 1422	Corporal Sethman	40			A	1434	37.7	3.4
-1424	Master Digger	15				1436	45.5	20.2
+1424	Master Digger	15				1429	4.1	82.3
 1425	Grizlak	15				1432	34.6	27.1
 1435	Zardeth of the Black Claw	60			A	1453	40	85.2
-1440	Milton Sheaf	15			A	1453	76.8	30.1
-1441	Brak Durnad	25			A	1437	11.4	59.6
+1440	Milton Sheaf	15			A	1453	77.1	30.2
+1441	Brak Durnad	25			A	1437	11.4	59.7
 1443	Fel'zerul	60			H	1435	47.9	55
 1444	Brother Kristoff	40			A	1453	54.9	54.2
 1448	Neal Allen	20			A	1437	10.7	56.7
-1450	Brahnmar	25			A	1437	11.4	59.6
-1452	Gruham Rumdnul	25			A	1437	11.9	57.9
-1454	Jennabink Powerseam	25			A	1437	8.1	56
-1459	Naela Trance	25			A	1437	11.2	58.6
-1461	Murndan Derth	25			A	1437	11.3	59.5
-1469	Vrok Blunderblast	15			A	1432	35.9	43.6
-1471	Jannos Ironwill	46			A	1417	45.9	47.6
+1450	Brahnmar	25			A	1437	11.5	59.9
+1452	Gruham Rumdnul	25			A	1437	12.1	58
+1454	Jennabink Powerseam	25			A	1437	8.1	55.8
+1459	Naela Trance	25			A	1437	11.3	58.4
+1461	Murndan Derth	25			A	1437	11.3	59.6
+1469	Vrok Blunderblast	15			A	1432	35.8	43.5
+1471	Jannos Ironwill	46			A	1417	46	47.7
 1480	Caitlin Grassman	20			A	1437	11.8	58.7
 1487	Splinter Fist Enslaver	30				1431	35	81.3
 1489	Zanzil Hunter	43				1434	34.4	52.2
 1490	Zanzil Witch Doctor	44				1434	39.4	57.9
-1491	Zanzil Naga	44				1434	40.1	58.3
+1491	Zanzil Naga	44				1434	38.7	59.8
 1493	Mok'rash	50				1434	23.3	72.1
 1494	Negolash	52				1434	32.5	81.6
 1495	Deathguard Linnea	22			H	1420	65.4	60.2
@@ -13047,38 +12064,38 @@ ns.DATA.sources = {
 1505	Night Web Spider	3				1420	24.7	59.7
 1506	Scarlet Convert	3				1420	37.5	68.2
 1507	Scarlet Initiate	3				1420	37.5	68.2
-1508	Young Scavenger	1				1420	30.6	61.5
-1513	Mangy Duskbat	3				1420	35.9	60.5
+1508	Young Scavenger	1				1420	33.5	68.6
+1513	Mangy Duskbat	3				1420	34.9	66.8
 1515	Executor Zygand	14			H	1420	60.5	51.9
 1518	Apothecary Johaan	20			H	1420	59.4	52.3
 1521	Gretchen Dedmar	8			H	1420	61.8	52.7
 1523	Cracked Skull Soldier	8				1420	49.1	33.6
 1527	Hungering Dead	7				1420	68.2	42.4
-1528	Shambling Horror	8				1420	67.5	44.4
+1528	Shambling Horror	8				1422	9.2	31
 1529	Bleeding Horror	9				1420	76.4	61
-1530	Rotting Ancestor	10				1420	51.3	30.4
+1530	Rotting Ancestor	10				1420	51.6	33.4
 1531	Lost Soul	6				1420	46	40.5
-1532	Wandering Spirit	10				1420	76.2	60.1
+1532	Wandering Spirit	10				1422	20	48.6
 1533	Tormented Spirit	8				1420	45.1	34.8
 1534	Wailing Ancestor	9				1420	52.8	29.2
 1538	Scarlet Friar	9				1420	79.1	56.1
-1544	Vile Fin Minor Oracle	8				1420	59.6	27.8
-1545	Vile Fin Muckdweller	9				1420	35.7	42.7
+1544	Vile Fin Minor Oracle	8				1420	26.1	47.3
+1545	Vile Fin Muckdweller	9				1420	25.5	48.5
 1548	Cursed Darkhound	7				1420	40.3	42.5
-1549	Ravenous Darkhound	9				1420	83.2	46.4
-1550	Thrashtail Basilisk	41				1434	39.8	50.5
+1549	Ravenous Darkhound	9				1422	26.4	36.5
+1550	Thrashtail Basilisk	41				1434	40.4	52.1
 1551	Ironjaw Basilisk	43				1434	43.2	47.8
-1552	Scale Belly	45				1434	42.9	47
+1552	Scale Belly	45				1434	41.8	48.4
 1553	Greater Duskbat	6				1420	36.5	47.3
-1555	Vicious Night Web Spider	9				1420	84.7	53.8
+1555	Vicious Night Web Spider	9				1422	29.4	43.8
 1557	Elder Mistvale Gorilla	40				1434	33	66.3
-1561	Bloodsail Raider	39				1434	32.8	73
-1562	Bloodsail Mage	39				1434	26.8	68
-1564	Bloodsail Warlock	41				1434	28.8	81.7
-1565	Bloodsail Sea Dog	43				1434	30	89.3
+1561	Bloodsail Raider	39				1434	33.1	74
+1562	Bloodsail Mage	39				1434	32.1	72.5
+1564	Bloodsail Warlock	41				1434	30	88
+1565	Bloodsail Sea Dog	43				1434	30.7	90.3
 1569	Shadow Priest Sarvis	5			H	1420	30.8	66.2
 1570	Executor Arren	5			H	1420	32.1	66
-1645	Quartermaster Hicks	10			A	1429	25.3	73.9
+1645	Quartermaster Hicks	10			A	1429	25.4	74
 1646	Baros Alexston	30			A	1453	57.6	47.8
 1652	Deathguard Burgess	24			H	1420	60.8	52
 1653	Bloodsail Elder Magus	44				1434	32	54.9
@@ -13094,18 +12111,18 @@ ns.DATA.sources = {
 1664	Captain Vachon	11				1420	78.8	56.1
 1665	Captain Melrache	12				1420	79.5	25.2
 1666	Kam Deepfury	27	1	stormwind-stockade				
-1668	William MacGregor	15			A	1436	57.6	54
-1669	Defias Profiteer	20			AH	1436	43.4	66.8
-1682	Yanni Stoutheart	15			A	1432	34.7	48.6
-1685	Xandar Goodbeard	15			A	1432	82.4	63.3
-1686	Irene Sureshot	15			A	1432	83.1	63.5
-1687	Cliff Hadin	15			A	1432	82.9	62.9
+1668	William MacGregor	15			A	1436	57.7	53.9
+1669	Defias Profiteer	20			AH	1436	43.5	66.8
+1682	Yanni Stoutheart	15			A	1432	34.8	48.6
+1685	Xandar Goodbeard	15			A	1432	82.5	63.4
+1686	Irene Sureshot	15			A	1432	83.2	63.4
+1687	Cliff Hadin	15			A	1432	83	62.9
 1688	Night Web Matriarch	5				1420	24	58.2
-1689	Scarred Crag Boar	9				1426	72.9	54.1
-1691	Kreg Bilmn	10			A	1426	47.2	52.5
+1689	Scarred Crag Boar	9				1432	17.1	56.5
+1691	Kreg Bilmn	10			A	1426	47.2	52.4
 1695	Rendow	45			A	1441	7.6	17.9
 1696	Targorr the Dread	24	1	stormwind-stockade				
-1698	Frast Dokner	8			A	1426	68.8	55.9
+1698	Frast Dokner	8			A	1426	69	55.9
 1706	Defias Prisoner	23		stormwind-stockade				
 1707	Defias Captive	23		stormwind-stockade				
 1708	Defias Inmate	24		stormwind-stockade				
@@ -13124,46 +12141,46 @@ ns.DATA.sources = {
 1732	Defias Squallshaper	19		deadmines				
 1738	Deathguard Terrence	21			H	1420	61.4	53.4
 1740	Deathguard Saltain	7			H	1420	31.6	65.5
-1748	Highlord Bolvar Fordragon	63	1		A	1453	79.9	38.6
+1748	Highlord Bolvar Fordragon	63			A	1453	79.9	38.6
 1753	Maggot Eye	10				1420	58.7	30.8
 1754	Lord Gregor Lescovar	31			A	1453	72.4	35.1
 1763	Gilnid	20	1	deadmines				
-1769	Moonrage Whitescalp	10				1421	53.6	25.6
+1769	Moonrage Whitescalp	10				1421	50.7	47.8
 1783	Skeletal Flayer	50				1422	37.3	56.7
-1784	Skeletal Sorcerer	51				1422	37.5	55.6
+1784	Skeletal Sorcerer	51				1416	95.9	24.3
 1785	Skeletal Terror	52				1422	46.8	50.7
-1787	Skeletal Executioner	53				1422	43.8	63.1
-1789	Skeletal Acolyte	55				1422	44.4	64.3
-1791	Slavering Ghoul	50				1422	37.5	55.7
+1787	Skeletal Executioner	53				1416	83.2	15.2
+1789	Skeletal Acolyte	55				1416	81.1	15.1
+1791	Slavering Ghoul	50				1416	89.3	27.1
 1793	Rotting Ghoul	54				1422	53.3	65.9
-1795	Searing Ghoul	55				1422	42.5	71.6
-1796	Freezing Ghoul	55				1422	53.3	66
-1802	Hungering Wraith	56				1422	63.4	58.6
-1804	Wailing Death	56				1422	63.4	58.3
+1795	Searing Ghoul	55				1416	84.3	14.9
+1796	Freezing Ghoul	55				1416	95	4.4
+1802	Hungering Wraith	56				1422	62.2	60.2
+1804	Wailing Death	56				1422	62.4	60.9
 1806	Vile Slime	54				1422	64.5	38.2
 1808	Devouring Ooze	55				1422	62.6	35.7
 1812	Rotting Behemoth	55				1422	62.3	35.8
-1813	Decaying Horror	56				1422	61.8	35
-1815	Diseased Black Bear	51				1422	32.1	55.7
-1816	Diseased Grizzly	55				1422	61.7	48.9
+1813	Decaying Horror	56				1422	61.6	36.2
+1815	Diseased Black Bear	51				1416	68.9	4.4
+1816	Diseased Grizzly	55				1422	55.2	64.5
 1817	Diseased Wolf	53				1422	43.3	55.3
 1821	Carrion Lurker	52				1422	43.3	55.3
-1822	Venom Mist Lurker	50				1422	31.2	61.3
-1826	Scarlet Mage	55				1422	53.1	37.3
+1822	Venom Mist Lurker	50				1420	86.5	73.5
+1826	Scarlet Mage	55				1422	51.3	40.5
 1831	Scarlet Hunter	52				1422	51.9	44.3
-1832	Scarlet Magus	56				1422	46	14.4
+1832	Scarlet Magus	56				1422	45	15.7
 1842	Highlord Taelan Fordring	63				1422	42	14.8
 1853	Darkmaster Gandling	61	1	scholomance				
 1854	High Priest Thel'danis	62			A	1422	52.1	83.2
 1855	Tirion Fordring	61			AH	1423	5	35.5
 1866	Ravenclaw Slave	11				1421	52.7	14.6
-1867	Dalaran Apprentice	13			A	1421	51.1	67.4
+1867	Dalaran Apprentice	13			A	1421	51.4	71
 1883	Scarlet Worker	55				1422	45.2	12.1
-1884	Scarlet Lumberjack	54				1422	45.7	33.8
-1888	Dalaran Watcher	18			A	1421	62.2	75.7
-1889	Dalaran Wizard	19			A	1421	64.1	58.1
-1890	Rattlecage Skeleton	2				1420	32.8	61.1
-1891	Pyrewood Watcher	13			A	1421	45.4	73.5
+1884	Scarlet Lumberjack	54				1422	48.5	35.8
+1888	Dalaran Watcher	18			A	1424	7.9	41.3
+1889	Dalaran Wizard	19			A	1424	9.3	17.2
+1890	Rattlecage Skeleton	2				1420	34.4	65.1
+1891	Pyrewood Watcher	13			A	1421	46	75.2
 1892	Moonrage Watcher	13				1421	46.7	72.8
 1893	Moonrage Sentry	14				1421	45.4	73.1
 1894	Pyrewood Sentry	14			A	1421	45.3	73.3
@@ -13171,19 +12188,19 @@ ns.DATA.sources = {
 1896	Moonrage Elder	14				1421	45.9	73.1
 1907	Naga Explorer	43				1434	26.1	62.1
 1910	Muad	10				1420	36.5	42.4
-1911	Deeb	12				1420	62.8	28.8
+1911	Deeb	12				1422	5.7	12.5
 1912	Dalaran Protector	14			A	1421	58.2	66.5
-1913	Dalaran Warder	16			A	1424	8.4	23.7
+1913	Dalaran Warder	16			A	1424	8.7	26.6
 1914	Dalaran Mage	15			A	1421	59.2	65.6
 1915	Dalaran Conjuror	16			A	1421	63.2	64
 1916	Stephen Bhartec	2				1420	36.4	61.9
 1917	Daniel Ulfman	2				1420	36.7	62.1
 1918	Karrel Grayves	2				1420	36.8	61.9
 1919	Samuel Fipps	5				1420	36.7	61.6
-1920	Dalaran Spellscribe	21			A	1421	63.7	64.8
-1934	Tirisfal Farmer	6				1420	37	50.9
+1920	Dalaran Spellscribe	21			A	1424	8.9	23.8
+1934	Tirisfal Farmer	6				1420	38	51.9
 1935	Tirisfal Farmhand	5				1420	37.2	50.2
-1936	Farmer Solliden	8				1420	37.7	50.4
+1936	Farmer Solliden	8				1420	38	52.2
 1937	Apothecary Renferrel	14			H	1421	42.8	40.9
 1938	Dalar Dawnweaver	21			H	1421	44.1	39.8
 1944	Rot Hide Bruiser	22				1421	65.8	29
@@ -13201,33 +12218,33 @@ ns.DATA.sources = {
 1981	Dark Iron Ambusher	10				1432	52.1	69.3
 1983	Nightlash	14				1421	44.7	20.7
 1988	Grell	2				1438	55.9	45.9
-1989	Grellkin	3				1438	54.6	39
+1989	Grellkin	3				1438	54.9	38.8
 1992	Tarindrella	7			A	1438	57.6	45
 1993	Greenpaw	10				1438	44.6	62.5
-1996	Strigid Screecher	7				1438	38.9	52.6
+1996	Strigid Screecher	7				1457	36.8	6.7
 1997	Strigid Hunter	8				1438	39.3	46.3
-1999	Webwood Venomfang	7				1438	60.6	74.9
+1999	Webwood Venomfang	7				1438	45.8	78.9
 2000	Webwood Silkspinner	8				1438	43.3	45.4
 2001	Giant Webwood Spider	10				1438	38	27.9
 2005	Vicious Grell	7				1438	51.9	50.4
-2008	Gnarlpine Warrior	6				1438	66.8	58.6
+2008	Gnarlpine Warrior	6				1438	49.7	68.1
 2011	Gnarlpine Augur	8				1438	41.3	72.9
 2012	Gnarlpine Pathfinder	9				1438	40.2	79.9
 2013	Gnarlpine Avenger	9				1438	40.6	79.1
-2014	Gnarlpine Totemic	10				1438	38.7	80.2
-2015	Bloodfeather Harpy	8				1438	37.3	40.1
-2018	Bloodfeather Sorceress	9				1438	35.5	38.1
-2019	Bloodfeather Fury	9				1438	33.8	28.6
-2020	Bloodfeather Wind Witch	9				1438	35.3	28
-2027	Timberling Trampler	8				1438	42.9	39.4
-2029	Timberling Mire Beast	9				1438	42.8	34.3
+2014	Gnarlpine Totemic	10				1438	37.9	81.2
+2015	Bloodfeather Harpy	8				1438	37.9	43.7
+2018	Bloodfeather Sorceress	9				1438	37.9	43
+2019	Bloodfeather Fury	9				1438	32.7	29.6
+2020	Bloodfeather Wind Witch	9				1438	32.6	32.6
+2027	Timberling Trampler	8				1438	53.7	75.3
+2029	Timberling Mire Beast	9				1438	42.5	36.8
 2030	Elder Timberling	10				1438	43.8	27.2
-2031	Young Nightsaber	1				1438	60	45.2
+2031	Young Nightsaber	1				1438	58.4	46.7
 2033	Elder Nightsaber	8				1438	35.3	30
-2034	Feral Nightsaber	10				1438	39.5	28.5
-2038	Lord Melenas	8				1438	51.8	50.4
+2034	Feral Nightsaber	10				1438	38	29.3
+2038	Lord Melenas	8				1438	51.2	50.8
 2039	Ursal the Mauler	12				1438	38.8	79.8
-2046	Andrew Krighton	8			A	1429	41.6	65.8
+2046	Andrew Krighton	8			A	1429	41.7	65.9
 2050	Raleigh Andrean	14			H	1458	62.1	43.2
 2055	Master Apothecary Faranell	50			H	1458	48.7	69.3
 2057	Huldar	15			A	1432	51.8	69.7
@@ -13241,81 +12258,81 @@ ns.DATA.sources = {
 2066	Councilman Higarth	13				1421	46.5	74
 2067	Councilman Brunswick	13				1421	46.5	74
 2068	Lord Mayor Morrison	15				1421	46.5	74.1
-2070	Moonstalker Runt	10				1439	43.3	55.1
+2070	Moonstalker Runt	10				1448	20.1	74.6
 2077	Melithar Staghelm	5			A	1438	59.9	42.6
 2078	Athridas Bearmantle	11			A	1438	55.9	57.3
 2079	Conservator Ilthalaine	4			A	1438	58.7	44.8
 2080	Denalan	11			A	1438	60.8	68.4
 2082	Gilshalan Windwalker	9			A	1438	57.7	41.7
-2084	Natheril Raincaller	57			A	1452	51.5	30.8
+2084	Natheril Raincaller	57			A	1448	97.6	1.5
 2090	Ma'ruk Wyrmscale	23				1437	48.1	74.7
 2094	James Halloran	25			A	1437	8.4	55.8
 2104	Captain Stoutfist	35			A	1437	9.8	57.5
 2107	Gaerolas Talvethren	7			A	1438	66.2	58.6
 2108	Garneg Charskull	29				1437	44.5	44.2
-2113	Archibald Kava	5			H	1420	32.3	65.6
-2115	Joshua Kien	5			H	1420	32.2	65.5
-2116	Blacksmith Rand	5			H	1420	32.3	66.3
-2117	Harold Raims	5			H	1420	32.3	66.4
+2113	Archibald Kava	5			H	1420	32.4	65.7
+2115	Joshua Kien	5			H	1420	32.3	65.4
+2116	Blacksmith Rand	5			H	1420	32.4	66.2
+2117	Harold Raims	5			H	1420	32.4	66.4
 2120	Archmage Ataeric	22			A	1421	63.4	64.3
 2121	Shadow Priest Allister	20			H	1421	43.9	41
-2129	Dark Cleric Beryl	17			H	1420	61.6	52.1
-2134	Mrs. Winters	10			H	1420	61	52.6
-2135	Abe Winters	12			H	1420	60.2	53.2
-2136	Oliver Dwor	13			H	1420	60.1	53.4
-2137	Eliza Callen	12			H	1420	60.3	52.8
-2140	Edwin Harly	18			H	1421	43.9	40
+2129	Dark Cleric Beryl	17			H	1422	3.9	38.4
+2134	Mrs. Winters	10			H	1422	3.4	38.8
+2135	Abe Winters	12			H	1422	2.4	39.4
+2136	Oliver Dwor	13			H	1422	2.3	39.7
+2137	Eliza Callen	12			H	1422	2.5	39.1
+2140	Edwin Harly	18			H	1421	44	39.9
 2149	Dark Iron Raider	14				1432	63.1	65.9
 2152	Gnarlpine Ambusher	6				1438	46.5	53.3
 2159	Gravelflint Bonesnapper	19				1439	36.3	86.4
 2162	Agal	8				1438	46.3	51
-2163	Thistle Bear	11				1439	44.9	25.7
+2163	Thistle Bear	11				1448	30.1	31.1
 2166	Oakenscowl	9				1438	53.8	75.1
 2173	Reef Frenzy	14				1421	34.9	49.3
 2174	Coastal Frenzy	14				1439	33.2	75
 2175	Shadowclaw	13				1439	40.3	40.5
 2186	Carnivous the Breaker	16				1439	39.4	53.5
-2187	Elder Darkshore Thresher	16				1439	49	11.2
-2189	Vile Sprite	10				1439	45.2	37.5
+2187	Elder Darkshore Thresher	16				1448	11.5	69.8
+2189	Vile Sprite	10				1448	28.5	13.9
 2191	Licillin	14				1439	45.7	36.4
 2192	Firecaller Radison	19				1439	38.7	87.6
 2198	Crier Goodman	3			A	1453	64.7	69.3
 2201	Greymist Raider	11				1439	36.1	50.6
-2203	Greymist Seer	13				1439	39.3	28.2
-2204	Greymist Netter	14				1439	36	70.9
-2212	Deth'ryll Satyr	12				1439	47	38.1
+2203	Greymist Seer	13				1448	18.1	50.3
+2204	Greymist Netter	14				1448	18.2	49.9
+2212	Deth'ryll Satyr	12				1448	29.1	14
 2215	High Executor Darthalia	50			H	1424	62.3	20.3
 2216	Apothecary Lydon	35			H	1416	60.1	80.7
 2228	Lieutenant Farren Orinelle	25			A	1424	51.4	58.5
 2229	Krusk	25			H	1424	63.2	20.7
 2231	Pygmy Tide Crawler	9				1439	35.7	48.1
-2232	Tide Crawler	12				1439	42	23.9
+2232	Tide Crawler	12				1448	19.1	48.2
 2240	Syndicate Footpad	31				1424	59.9	7.9
 2241	Syndicate Thief	33				1424	60	8.2
-2242	Syndicate Spy	35				1416	59.8	42.6
+2242	Syndicate Spy	35				1422	32.7	93.4
 2243	Syndicate Sentry	36				1416	47.5	17.7
-2245	Syndicate Saboteur	37				1416	56.3	27
+2245	Syndicate Saboteur	37				1416	57.8	30.2
 2246	Syndicate Assassin	38				1416	39	15.3
 2247	Syndicate Enforcer	39				1416	40.9	18.2
-2248	Cave Yeti	30				1416	40.6	91.2
+2248	Cave Yeti	30				1416	42.9	97.8
 2249	Ferocious Yeti	31				1416	39.9	94.1
 2250	Mountain Yeti	32				1416	30.6	63.8
-2251	Giant Yeti	33				1416	30.9	49.2
-2252	Crushridge Ogre	34				1416	46.2	60.3
-2253	Crushridge Brute	35				1416	46.3	34.9
-2254	Crushridge Mauler	35				1416	42.2	45.5
-2255	Crushridge Mage	37				1416	43.9	46.8
+2251	Giant Yeti	33				1424	42.1	6.7
+2252	Crushridge Ogre	34				1416	47.5	63.6
+2253	Crushridge Brute	35				1416	46.5	60.9
+2254	Crushridge Mauler	35				1416	43.8	51.2
+2255	Crushridge Mage	37				1416	38.9	49.6
 2256	Crushridge Enforcer	38				1416	37.7	49.9
 2257	Mug'thol	43				1416	35.7	54.3
 2258	Stone Fury	37				1416	76.8	46.4
 2263	Marshal Redpath	41			A	1424	49.3	58.8
 2264	Hillsbrad Tailor	24			A	1424	36.8	44.5
-2265	Hillsbrad Apprentice Blacksmith	24			A	1424	31.2	46.7
-2266	Hillsbrad Farmer	23			A	1424	32.3	35.2
-2271	Dalaran Shield Guard	31			A	1416	17.5	89.3
+2265	Hillsbrad Apprentice Blacksmith	24			A	1424	31.9	46.7
+2266	Hillsbrad Farmer	23			A	1416	26.2	98.8
+2271	Dalaran Shield Guard	31			A	1424	25.3	21.6
 2272	Dalaran Theurgist	32			A	1424	27.3	30.7
 2276	Magistrate Henry Maleb	30			A	1424	48.1	59.1
-2277	Loremaster Dibbs	30			A	1424	50.4	57.1
+2277	Loremaster Dibbs	30			A	1424	50.6	57.1
 2278	Melisara	25			H	1416	61.5	82.5
 2283	Ravenclaw Regent	22				1421	56.8	70.2
 2287	Crushridge Warmonger	39				1416	36.4	54
@@ -13324,25 +12341,25 @@ ns.DATA.sources = {
 2308	Andrew Brownell	40			H	1458	74	33
 2316	Gol'dir	25			H	1416	60	43.9
 2317	Elysa	25			AH	1416	39.3	14.4
-2318	Argus Shadow Mage	35				1416	60.8	44.9
+2318	Argus Shadow Mage	35				1416	57.4	46.2
 2319	Syndicate Wizard	34				1416	61.6	44.2
 2320	Nagaz	40				1416	39.2	14.3
-2322	Foreststrider	14				1439	49.1	27.7
+2322	Foreststrider	14				1448	20.2	58.5
 2332	Valdred Moray	21			A	1421	45.1	84.9
 2344	Dun Garok Mountaineer	28			A	1424	71.3	79.6
 2345	Dun Garok Rifleman	29			A	1424	70.9	78.7
-2346	Dun Garok Priest	29			A	1417	10.1	48.4
-2358	Dalaran Summoner	32			A	1416	21.7	52.7
-2359	Elemental Slave	32			A	1416	21.8	53.5
+2346	Dun Garok Priest	29			A	1424	71.9	80
+2358	Dalaran Summoner	32			A	1416	24.8	61.6
+2359	Elemental Slave	32			A	1416	25.2	62.7
 2368	Daggerspine Shorestalker	28				1424	65.8	81.6
-2370	Daggerspine Screamer	29				1424	64.8	85.4
+2370	Daggerspine Screamer	29				1424	65.5	86.3
 2372	Mudsnout Gnoll	26				1424	63.4	62.5
-2377	Torn Fin Tidehunter	30				1424	41.3	68.9
+2377	Torn Fin Tidehunter	30				1424	39.9	72.8
 2382	Darren Malvew	30			A	1424	52.3	56
 2401	Kayren Soothallow	30			H	1416	61.4	81.7
-2403	Farmer Getz	24			A	1424	35.5	39.1
+2403	Farmer Getz	24			A	1424	35.2	40.4
 2404	Blacksmith Verringtan	26			A	1424	32.1	44.4
-2408	Snapjaw	29				1416	25.5	43.2
+2408	Snapjaw	29				1421	73.3	41.4
 2410	Magus Wordeen Voidglare	42			H	1416	60.3	82.8
 2411	Ricter	33				1416	19.5	90
 2412	Alina	33				1416	19.6	90.9
@@ -13370,12 +12387,12 @@ ns.DATA.sources = {
 2477	Gradok	19			H	1432	55.5	66.9
 2478	Haren Swifthoof	19			H	1432	55.5	67.1
 2482	Zarena Cromwind	43				1434	28.3	75.5
-2483	Jaquilina Dramet	39			AH	1434	35.7	10.7
+2483	Jaquilina Dramet	39			AH	1436	87.9	95.2
 2486	Fin Fizracket	42				1434	27.6	76.7
 2487	Fleet Master Seahorn	60				1434	27.1	76.9
 2490	First Mate Crazz	44				1434	28	76.2
 2493	Dizzy One-Eye	41				1434	28.5	75.9
-2494	Privateer Bloads	40				1434	27	76.7
+2494	Privateer Bloads	40				1434	26.8	76.4
 2495	Drizzlik	45				1434	28.2	77.6
 2496	Baron Revilgaz	60				1434	27.2	76.9
 2497	Nimboya	41			H	1434	32.1	27.8
@@ -13383,66 +12400,66 @@ ns.DATA.sources = {
 2500	Captain Hecklebury Smotts	37				1434	26.6	73.6
 2501	"Sea Wolf" MacKinley	44				1434	27.7	77.1
 2502	"Shaky" Phillipe	44				1434	26.8	73.6
-2505	Saltwater Snapjaw	49				1425	76.8	85.2
-2519	Kin'weelay	39			H	1434	32.2	27.7
-2521	Skymane Gorilla	50				1434	40.8	79.7
+2505	Saltwater Snapjaw	49				1425	77.4	86.5
+2519	Kin'weelay	39			H	1434	32.3	27.7
+2521	Skymane Gorilla	50				1434	39.1	86.6
 2529	Son of Arugal	24		shadowfang-keep				
-2541	Lord Sakrasis	45				1434	28.6	62.3
+2541	Lord Sakrasis	45				1434	28.3	62.6
 2542	Catelyn the Blade	50				1434	27.2	77.6
 2543	Archmage Ansirem Runeweaver	40			A	1416	14.2	59.7
 2552	Witherbark Troll	30				1417	32	46.3
 2553	Witherbark Shadowcaster	31				1417	31	42.4
 2554	Witherbark Axe Thrower	32				1417	61.9	72.9
-2555	Witherbark Witch Doctor	33				1417	65.7	72.6
-2556	Witherbark Headhunter	34				1417	68.2	81.2
-2557	Witherbark Shadow Hunter	35				1417	68.1	80.5
+2555	Witherbark Witch Doctor	33				1417	69.3	81.5
+2556	Witherbark Headhunter	34				1417	69.2	82.4
+2557	Witherbark Shadow Hunter	35				1417	67	82.3
 2558	Witherbark Berserker	36				1417	23.7	65.5
-2562	Boulderfist Ogre	32				1417	35.9	43.3
+2562	Boulderfist Ogre	32				1424	97.4	81.6
 2564	Boulderfist Enforcer	33				1417	32.7	44.8
-2565	Giant Plains Creeper	35				1417	41.7	32.8
+2565	Giant Plains Creeper	35				1417	47.8	77.2
 2566	Boulderfist Brute	35				1417	53.2	74.5
 2567	Boulderfist Magus	36				1417	52.3	75.3
-2569	Boulderfist Mauler	37				1417	20.8	67.6
+2569	Boulderfist Mauler	37				1417	20.8	69.1
 2570	Boulderfist Shaman	38				1417	20	67.7
 2571	Boulderfist Lord	39				1417	19	67.8
-2572	Drywhisker Kobold	35				1417	78.6	35.3
-2573	Drywhisker Surveyor	37				1417	84.9	32
+2572	Drywhisker Kobold	35				1417	76	44.4
+2573	Drywhisker Surveyor	37				1425	60.4	90.3
 2574	Drywhisker Digger	36				1417	85.4	31.4
 2575	Dark Iron Supplier	31				1417	48.4	87.5
 2577	Dark Iron Shadowcaster	31				1417	48.3	87.7
-2581	Dabyrie Militia	31			A	1417	54.5	38
+2581	Dabyrie Militia	31			A	1417	55.8	42.1
 2582	Dabyrie Laborer	30			A	1417	55.4	39.5
-2583	Stromgarde Troll Hunter	37			A	1417	22.7	61.6
+2583	Stromgarde Troll Hunter	37			A	1424	84.2	96.2
 2584	Stromgarde Defender	38			A	1417	25	58.3
 2585	Stromgarde Vindicator	39			A	1417	27.5	58.2
 2586	Syndicate Highwayman	30				1417	33.3	31.5
-2587	Syndicate Pathstalker	32				1417	31.8	27.6
-2588	Syndicate Prowler	36				1417	27	63.6
-2589	Syndicate Mercenary	31				1417	32.1	27.3
-2590	Syndicate Conjuror	35				1417	27.3	64
+2587	Syndicate Pathstalker	32				1424	97.1	60.1
+2588	Syndicate Prowler	36				1424	92.1	99.4
+2589	Syndicate Mercenary	31				1424	96.7	60.1
+2590	Syndicate Conjuror	35				1424	93	99.2
 2591	Syndicate Magus	37				1417	26.3	65
 2594	Sprogger	37				1434	26.7	73.7
-2595	Daggerspine Raider	38				1417	21.2	85.2
+2595	Daggerspine Raider	38				1417	25.5	91.2
 2596	Daggerspine Sorceress	39				1417	22.2	84.5
 2597	Lord Falconcrest	40				1417	26	65.7
 2599	Otto	38				1417	26.2	65.6
 2600	Singer	34				1417	32.3	31
-2601	Foulbelly	42				1417	19.6	67.5
+2601	Foulbelly	42				1417	19.4	68.6
 2602	Ruul Onestone	39				1417	18	68.6
-2603	Kovork	36				1417	31.7	44.7
-2606	Nimar the Slayer	37				1417	71.9	65.6
+2603	Kovork	36				1424	96.1	77
+2606	Nimar the Slayer	37				1417	64.4	74.7
 2610	Shakes O'Breen	40				1417	32.2	81.5
 2612	Lieutenant Valorcall	38			A	1417	33.5	52.1
 2614	Argent Medic	1			AH	1423	40.5	35.3
 2618	Hammerfall Peon	33			H	1417	61.7	57.7
-2619	Hammerfall Grunt	34			H	1417	62.7	59.7
+2619	Hammerfall Grunt	34			H	1417	64.4	60.8
 2628	Dalaran Worker	33			A	1416	21.6	57.9
 2634	Princess Poobah	42			AH	1434	38.5	80.6
-2649	Witherbark Scalper	40				1425	23.5	57.2
+2649	Witherbark Scalper	40				1425	25.1	60.3
 2656	Jade Ooze	47				1425	57.2	40.9
-2657	Trained Razorbeak	40			A	1425	19.4	53.6
-2670	Xizk Goodstitch	43				1434	28.7	76.8
-2679	Wenna Silkbeard	28			A	1437	25.6	25.9
+2657	Trained Razorbeak	40			A	1425	23.4	57.8
+2670	Xizk Goodstitch	43				1434	28.7	76.9
+2679	Wenna Silkbeard	28			A	1437	25.6	25.8
 2691	Highvale Outrunner	43			A	1425	30.9	51.4
 2692	Highvale Scout	44			A	1425	31.6	49.4
 2695	Sara Balloo	15			A	1455	63.6	67.6
@@ -13456,19 +12473,19 @@ ns.DATA.sources = {
 2713	Kinelory	38			A	1417	60.1	53.9
 2715	Dustbelcher Brute	39				1418	29.7	57.4
 2716	Dustbelcher Wyrmhunter	40				1418	12	74.5
-2717	Dustbelcher Mauler	41				1418	9.3	82.1
-2718	Dustbelcher Shaman	42				1418	8.8	85.1
+2717	Dustbelcher Mauler	41				1427	89.4	79.4
+2718	Dustbelcher Shaman	42				1427	89.2	82.1
 2721	Forsaken Bodyguard	35			H	1417	52.6	61.5
-2725	Scalding Whelp	41				1418	82.4	31.5
+2725	Scalding Whelp	41				1418	74.2	67.6
 2733	Apothecary Jorell	36			H	1417	60	59.2
 2738	Stromgarde Cavalryman	36			A	1417	33.3	52.1
 2739	Shadowforge Tunneler	35				1418	53.4	32.5
 2740	Shadowforge Darkweaver	36				1418	52.8	33.8
 2742	Shadowforge Chanter	37				1418	41.2	27.9
-2743	Shadowforge Warrior	38				1418	42.1	28.7
+2743	Shadowforge Warrior	38				1418	41.3	34.5
 2744	Shadowforge Commander	40				1418	41.5	29.8
 2748	Archaedas	47	1	uldaman				
-2749	Siege Golem	40				1418	32	48.7
+2749	Siege Golem	40				1427	96.3	58.7
 2752	Rumbler	45				1418	2	80.5
 2754	Anathemus	45				1418	52.6	69.9
 2763	Thenan	42				1417	36.2	57.9
@@ -13480,7 +12497,7 @@ ns.DATA.sources = {
 2769	Captain Steelgut	39				1417	33.9	80.7
 2771	Drum Fel	30			H	1417	74.1	33.8
 2772	Korin Fel	35			H	1417	74	33.1
-2773	Or'Kalar	40				1417	19.5	67.2
+2773	Or'Kalar	40				1417	19.4	68.7
 2774	Doctor Draxlegauge	38				1417	33.7	80.5
 2779	Prince Nazjak	41				1417	22	84
 2780	Caretaker Nevlin	41			A	1417	29.2	59.5
@@ -13495,24 +12512,24 @@ ns.DATA.sources = {
 2789	Skuerto	36			A	1417	46.5	47
 2790	Grand Mason Marblesten	44			A	1455	38.7	87.4
 2793	Kor'gresh Coldrage	39				1417	54.8	81.9
-2803	Malygen	55			A	1448	62.3	25.7
+2803	Malygen	55			A	2482	29.3	6.6
 2806	Bale	55			H	1439	50.4	74.2
-2808	Vikki Lonsav	36			A	1417	46.3	47.6
+2808	Vikki Lonsav	36			A	1417	46.5	47.6
 2817	Rigglefuzz	37				1418	42.4	52.9
-2820	Graud	31			H	1417	74	32.5
-2839	Haren Kanmae	41				1434	28.2	74.6
+2820	Graud	31			H	1417	74.1	32.4
+2839	Haren Kanmae	41				1434	28.3	74.6
 2840	Kizz Bluntstrike	40				1434	28.3	75.2
-2843	Jutak	43				1434	27.4	77.5
+2843	Jutak	43				1434	27.5	77.6
 2845	Fargon Mortalak	40				1434	29	75
-2849	Qixdi Goodstitch	44				1434	28.2	77.5
+2849	Qixdi Goodstitch	44				1434	28.2	77.6
 2860	Sigrun Ironhew	40			A	1418	53.7	43.4
 2888	Garek	50			AH	1418	61.9	54.3
-2892	Stonevault Seer	39				1418	64.9	42.5
+2892	Stonevault Seer	39				1418	65.9	44
 2893	Stonevault Bonesnapper	39				1418	51.1	66.2
 2894	Stonevault Shaman	40				1418	49.7	68
 2906	Dustbelcher Warrior	35				1418	65.7	22.8
 2907	Dustbelcher Mystic	36				1418	66.5	22.7
-2908	Grawl	44			H	1418	3	46.1
+2908	Grawl	44			H	1427	82.2	37.1
 2909	Hammertoe Grez	40			A	1418	37.8	10.6
 2910	Prospector Ryedol	35			A	1418	53.4	43.4
 2911	Archaeologist Flagongut	44			A	1437	10.7	60.5
@@ -13527,7 +12544,7 @@ ns.DATA.sources = {
 2930	Sentinel Glynda Nal'Shea	45			A	1439	37.6	43.4
 2931	Zaricotl	55				1418	28.2	51.2
 2932	Magregan Deepshadow	38				1418	39	19.7
-2934	Keeper Bel'dugur	42			H	1458	53.5	53.8
+2934	Keeper Bel'dugur	42			H	1458	53.8	54.4
 2944	Boss Tho'grun	41				1418	12.6	75.5
 2945	Murdaloc	42				1418	49.6	66.3
 2948	Mull Thunderhorn	25			H	1412	47.4	63.6
@@ -13535,16 +12552,16 @@ ns.DATA.sources = {
 2952	Bristleback Quilboar	3				1412	57.2	79.9
 2953	Bristleback Shaman	3				1412	61	79.4
 2960	Prairie Wolf Alpha	9				1412	34	29.9
-2962	Windfury Harpy	7				1412	61.4	71.9
+2962	Windfury Harpy	7				1443	85.7	72
 2965	Windfury Matriarch	10				1412	32.9	35.2
-2967	Galak Centaur	8				1412	63.4	61.2
-2968	Galak Outrunner	9				1412	63.4	61.2
-2971	Taloned Swoop	8				1412	46.6	22.3
+2967	Galak Centaur	8				1445	9.6	10.9
+2968	Galak Outrunner	9				1445	9.6	10.9
+2971	Taloned Swoop	8				1456	47.5	17.8
 2973	Kodo Bull	10				1412	56.7	30.8
 2974	Kodo Matriarch	11				1412	56.7	30.8
-2976	Venture Co. Laborer	6				1412	51.9	53.4
+2976	Venture Co. Laborer	6				1412	52	68.7
 2977	Venture Co. Taskmaster	7				1412	44.2	51.1
-2978	Venture Co. Worker	8				1412	59.5	47.7
+2978	Venture Co. Worker	8				1413	37.4	50.4
 2979	Venture Co. Supervisor	9				1412	58	44.5
 2980	Grull Hawkwind	4			H	1412	44.4	77.5
 2981	Chief Hawkwind	36			H	1412	43.9	76.7
@@ -13554,67 +12571,67 @@ ns.DATA.sources = {
 2987	Eyahn Eagletalon	12			H	1456	37.7	59.5
 2988	Morin Cloudstalker	10			H	1412	50.3	62.9
 2989	Bael'dun Digger	7			A	1412	34	53.9
-2990	Bael'dun Appraiser	8			A	1412	33.6	53.8
+2990	Bael'dun Appraiser	8			A	2652	77.5	5.9
 2991	Greatmother Hawkwind	9			H	1412	48.7	80.9
 2993	Baine Bloodhoof	10			H	1412	46.6	63.4
 2994	Ancestral Spirit	9			H	1412	58.2	30.6
-2997	Jyn Stonehoof	30			H	1456	40.8	62.4
-3000	Gibbert	45			AH	1449	44	7.2
-3014	Nida Winterhoof	30			H	1456	49.2	39.4
-3015	Kuna Thunderhorn	30			H	1456	46.5	46
-3018	Hogor Thunderhoof	30			H	1456	55.3	56.8
+2997	Jyn Stonehoof	30			H	1456	41.4	62.4
+3000	Gibbert	45			AH	1449	44.1	7.2
+3014	Nida Winterhoof	30			H	1456	49.5	39.6
+3015	Kuna Thunderhorn	30			H	1456	47	45.7
+3018	Hogor Thunderhoof	30			H	1456	55.5	57.1
 3019	Delgo Ragetotem	30			H	1456	54.1	57.2
 3020	Etu Ragetotem	30			H	1456	53.2	58.3
 3021	Kard Ragetotem	30			H	1456	53	56.6
-3022	Sunn Ragetotem	30			H	1456	49.2	49.4
-3023	Sura Wildmane	30			H	1456	51.6	54.4
-3032	Beram Skychaser	60			H	1456	22.1	18.7
-3033	Turak Runetotem	50			H	1456	75	28.3
-3039	Holt Thunderhorn	60			H	1456	57.2	89.5
-3041	Torm Ragetotem	50			H	1456	57.6	87.1
-3048	Ursyn Ghull	40			H	1456	25.5	14.5
+3022	Sunn Ragetotem	30			H	1456	49.6	48.7
+3023	Sura Wildmane	30			H	1456	51.6	55
+3032	Beram Skychaser	60			H	1456	22	18.8
+3033	Turak Runetotem	50			H	1456	76.5	27.2
+3039	Holt Thunderhorn	60			H	1456	57.3	89.8
+3041	Torm Ragetotem	50			H	1456	57.3	87.4
+3048	Ursyn Ghull	40			H	1456	25.7	14.2
 3050	Veren Tallstrider	21			H	1456	44	44.8
 3051	Supervisor Fizsprocket	12				1412	61.2	49.3
-3053	Synge	30			AH	1441	80.3	76.9
+3053	Synge	30			AH	1441	80.4	77
 3054	Zarlman Two-Moons	7			H	1412	46.8	61.3
 3055	Maur Raincaller	10			H	1412	46.2	60.8
 3056	Ghost Howl	12				1412	33.3	33.7
 3057	Cairne Bloodhoof	63	1		H	1456	60.1	51.7
 3058	Arra'chea	11				1412	51.3	24.8
-3065	Yaw Sharpmane	11			H	1412	46.8	59.6
+3065	Yaw Sharpmane	11			H	1412	46.9	59.6
 3068	Mazzranache	9				1412	35.2	48.8
-3072	Kawnie Softbreeze	8			H	1412	44.7	77
+3072	Kawnie Softbreeze	8			H	1412	44.8	77
 3073	Marjak Keenblade	9			H	1412	43.8	77.8
-3074	Varia Hardhide	7			H	1412	43.9	77.7
-3075	Bronk Steelrage	10			H	1412	43.9	77.8
-3076	Moorat Longstride	12			H	1412	45.2	61.4
-3077	Mahnott Roughwound	11			H	1412	45.1	62
-3078	Kennah Hawkseye	10			H	1412	45	61.9
-3079	Varg Windwhisper	14			H	1412	45.2	62.1
-3080	Harant Ironbrace	11			H	1412	45.3	62.1
-3088	Henry Chapal	25			A	1433	18.6	41.4
-3091	Franklin Hamar	26			A	1433	22.1	45.3
-3092	Tagain	30			H	1456	43.2	43.8
-3093	Grod	30			H	1456	42.3	43.5
-3095	Fela	30			H	1456	42.7	44.3
-3096	Captured Servant of Azora	22			AH	1433	69.2	79.4
-3097	Bernard Brubaker	20			A	1433	83.2	71.2
+3074	Varia Hardhide	7			H	1412	43.9	77.6
+3075	Bronk Steelrage	10			H	1412	43.9	77.9
+3076	Moorat Longstride	12			H	1412	45.3	61.3
+3077	Mahnott Roughwound	11			H	1412	45.1	62.1
+3078	Kennah Hawkseye	10			H	1412	45	62
+3079	Varg Windwhisper	14			H	1412	45.3	62.2
+3080	Harant Ironbrace	11			H	1412	45.3	62.2
+3088	Henry Chapal	25			A	1433	18.8	41.3
+3091	Franklin Hamar	26			A	1433	22.1	45.5
+3092	Tagain	30			H	1456	43.4	44.3
+3093	Grod	30			H	1456	42.7	43.5
+3095	Fela	30			H	1456	42.7	44.8
+3096	Captured Servant of Azora	22			AH	1433	69.4	79.5
+3097	Bernard Brubaker	20			A	1433	83.2	71
 3101	Vile Familiar	3				1411	44.1	54.4
-3105	Makrura Snapclaw	8				1411	59.9	17
-3107	Surf Crawler	7				1411	60.2	86.8
-3108	Encrusted Surf Crawler	9				1411	57.4	11.3
+3105	Makrura Snapclaw	8				1411	60.2	30
+3107	Surf Crawler	7				1411	64.7	98.3
+3108	Encrusted Surf Crawler	9				1411	59.1	16.6
 3110	Dreadmaw Crocolisk	9				1411	34.8	54.1
 3111	Razormane Quilboar	6				1411	49	48.7
-3115	Dustwind Harpy	7				1411	47	31
-3117	Dustwind Savage	9				1411	53	23.1
+3115	Dustwind Harpy	7				1411	45.9	33.8
+3117	Dustwind Savage	9				1411	53.9	27.8
 3118	Dustwind Storm Witch	10				1411	51.7	20.3
-3120	Kolkar Outrunner	7				1411	47.3	78.5
-3123	Bloodtalon Scythemaw	8				1411	37.1	36.2
-3126	Armored Scorpid	7				1411	42.2	47.3
-3127	Venomtail Scorpid	9				1411	36	51.7
-3130	Thunder Lizard	9				1411	39.7	29.5
+3120	Kolkar Outrunner	7				1413	69.4	38.5
+3123	Bloodtalon Scythemaw	8				1413	64.2	15.7
+3126	Armored Scorpid	7				1411	41.1	51.7
+3127	Venomtail Scorpid	9				1411	35.9	56.6
+3130	Thunder Lizard	9				1411	39.1	31.3
 3131	Lightning Hide	10				1411	41.3	24.3
-3134	Kzixx	25				1431	81.6	19.8
+3134	Kzixx	25				1430	21.7	12.4
 3139	Gar'Thok	10			H	1411	51.9	43.6
 3140	Lar Prowltusk	7			H	1411	54.4	74.7
 3141	Makrura Elder	8				1411	59	13
@@ -13622,86 +12639,86 @@ ns.DATA.sources = {
 3143	Gornek	5			H	1411	42	68.4
 3144	Eitrigg	20			H	1454	34.3	39.1
 3145	Zureetha Fargaze	12			H	1411	42.8	69.1
-3158	Duokna	10			H	1411	42.6	67.4
-3159	Kzan Thornslash	34			H	1411	40.4	68
+3158	Duokna	10			H	1411	42.6	67.3
+3159	Kzan Thornslash	34			H	1413	66.4	32.6
 3160	Huklah	11			H	1411	40.6	67.9
-3161	Rarc	10			H	1411	40.5	67.9
+3161	Rarc	10			H	1413	66.4	32.5
 3162	Burdrak Harglhelm	12			A	1426	30.1	45.3
-3163	Uhgar	15			H	1411	52	40.5
-3164	Jark	14			H	1411	54.3	42.2
-3165	Ghrawt	13			H	1411	52.9	40.9
-3166	Cutac	14			H	1411	53	40.9
-3167	Wuark	14			H	1411	51.8	41.1
-3177	Turuk Amberstill	10			A	1426	62.9	49.8
-3180	Dark Iron Entrepreneur	30			AH	1437	46.5	18.2
-3186	K'waii	11			H	1411	56.3	73.5
+3163	Uhgar	15			H	1411	52	40.4
+3164	Jark	14			H	1411	54.4	42.2
+3165	Ghrawt	13			H	1411	53	41
+3166	Cutac	14			H	1411	53.1	40.9
+3167	Wuark	14			H	1411	51.9	41.1
+3177	Turuk Amberstill	10			A	1426	62.9	49.9
+3180	Dark Iron Entrepreneur	30			AH	1437	46.5	18.4
+3186	K'waii	11			H	1411	56.3	73.4
 3188	Master Gadrin	12			H	1411	55.9	74.8
 3190	Rhinag	8			H	1411	41.5	18.6
 3192	Lieutenant Benedict	8			A	1411	59.7	58.3
 3193	Misha Tor'kren	5			H	1411	43.1	30.2
-3195	Burning Blade Thug	8				1411	52.9	28.4
-3196	Burning Blade Neophyte	9				1411	52.4	26.8
+3195	Burning Blade Thug	8				1411	52.9	29.3
+3196	Burning Blade Neophyte	9				1411	52.8	28.5
 3203	Fizzle Darkstorm	12				1411	42.1	26.7
 3204	Gazz'uz	14				1411	52.6	8.8
 3205	Zalazane	10				1411	67.6	87.8
 3208	Margoz	18			H	1411	56.3	20.1
 3209	Brave Windfeather	13			H	1412	44.3	77.3
 3216	Neeru Fireblade	37			H	1454	49.5	50.4
-3222	Brave Wildrunner	14			H	1412	46.8	62.5
+3222	Brave Wildrunner	14			H	1412	46.7	63.8
 3225	Corrupted Mottled Boar	10				1411	36.9	40.1
 3226	Corrupted Scorpid	10				1411	36.4	48.4
-3227	Corrupted Bloodtalon Scythemaw	10				1411	39.3	19.2
+3227	Corrupted Bloodtalon Scythemaw	10				1413	64.9	26.4
 3228	Corrupted Surf Crawler	10				1411	56.9	10.7
 3229	"Squealer" Thornmantle	5				1412	59.8	82.1
 3231	Corrupted Dreadmaw Crocolisk	11				1411	34.3	52.7
 3232	Bristleback Interloper	9				1412	58.1	30.7
 3236	Barrens Kodo	19				1413	46.6	67.3
 3237	Wooly Kodo	25				1413	47.1	66.7
-3241	Savannah Patriarch	15				1413	44.3	15.6
-3242	Zhevra Runner	13				1413	49.6	37.1
-3243	Savannah Highmane	12				1413	49.9	15.9
-3266	Razormane Defender	12				1413	58.5	25.7
-3267	Razormane Water Seeker	10				1413	54.6	25.9
-3268	Razormane Thornweaver	10				1413	54.9	26
+3241	Savannah Patriarch	15				1411	31.4	68.3
+3242	Zhevra Runner	13				1411	37.8	71.3
+3243	Savannah Highmane	12				1411	18.6	64
+3266	Razormane Defender	12				1411	26.8	58.4
+3267	Razormane Water Seeker	10				1411	20	57.8
+3268	Razormane Thornweaver	10				1411	18.1	57.5
 3270	Elder Mystic Razorsnout	15				1413	59.3	24.4
 3287	Hana'zua	2			H	1411	40.6	62.7
 3293	Rezlak	5				1411	46.3	22.9
 3295	Sludge Beast	19				1413	56.7	8.2
 3304	Master Vornal	11			H	1411	55.9	74.4
-3313	Trak'gen	30			H	1454	48	80.4
-3314	Urtharo	30			H	1454	47.4	68.6
-3315	Tor'phan	30			H	1454	62.4	50.4
-3316	Handor	30			H	1454	62.7	45
-3317	Ollanus	30			H	1454	56.2	73.7
-3319	Sana	30			H	1454	55.7	72.7
-3321	Morgum	30			H	1454	55.9	73.5
-3322	Kaja	30			H	1454	52	62.5
-3326	Zevrost	50			H	1454	48.2	45.4
-3330	Muragus	30			H	1454	44.3	48.4
-3331	Kareth	30			H	1454	45.3	55.7
+3313	Trak'gen	30			H	1454	48.1	80.5
+3314	Urtharo	30			H	1454	47.5	68.4
+3315	Tor'phan	30			H	1454	62.8	50.4
+3316	Handor	30			H	1454	62.9	44.7
+3317	Ollanus	30			H	1454	56.5	73.8
+3319	Sana	30			H	1454	56	72.7
+3321	Morgum	30			H	1454	56.2	73.2
+3322	Kaja	30			H	1454	52.1	62.2
+3326	Zevrost	50			H	1454	48.5	45.4
+3330	Muragus	30			H	1454	44.3	48.1
+3331	Kareth	30			H	1454	45.7	56
 3338	Sergra Darkthorn	60			H	1413	52.2	31
 3339	Captain Thalo'thas Brightsun	25				1413	62.2	39
-3341	Gann Stonespire	18			H	1413	46	78.2
-3349	Ukra'nor	30			H	1454	29.9	74.1
-3350	Asoran	30			H	1454	45.9	40.7
-3359	Kiro	30			H	1454	73	42.1
-3360	Koru	30			H	1454	81.3	18.7
-3361	Shoma	30			H	1454	81.3	19.1
-3368	Borstan	30			H	1454	57.1	53.4
+3341	Gann Stonespire	18			H	1445	20	44.5
+3349	Ukra'nor	30			H	1454	29.7	74.2
+3350	Asoran	30			H	1454	46.1	40.9
+3359	Kiro	30			H	1454	73.2	42.3
+3360	Koru	30			H	1454	81.5	18.7
+3361	Shoma	30			H	1454	81.6	18.9
+3368	Borstan	30			H	1454	57.2	53.3
 3374	Bael'dun Excavator	21			A	1413	47.5	85.2
-3375	Bael'dun Foreman	22			A	1413	47.7	85.2
-3383	Southsea Cutthroat	12				1413	62	47.2
-3384	Southsea Privateer	12				1413	62	47.4
+3375	Bael'dun Foreman	22			A	1441	41.3	7.7
+3383	Southsea Cutthroat	12				1412	98.6	48.4
+3384	Southsea Privateer	12				1411	31	99.4
 3387	Jorn Skyseer	32			H	1413	44.8	59.1
 3388	Mahren Skyseer	32			AH	1413	65.8	43.8
 3389	Regthar Deathgate	28			H	1413	45.3	28.4
 3390	Apothecary Helbrim	22			H	1413	51.4	30.2
 3391	Gazlowe	60				1413	62.6	36.3
 3398	Gesharahan	20				1413	46.5	39.5
-3409	Zendo'jian	30			H	1454	81.1	18.9
-3410	Jin'sora	30			H	1454	77.8	38.5
+3409	Zendo'jian	30			H	1454	81.2	18.7
+3410	Jin'sora	30			H	1454	78.1	38.5
 3412	Nogg	35			H	1454	75.7	25.2
-3415	Savannah Huntress	11				1413	54.7	29.6
+3415	Savannah Huntress	11				1411	9.1	66.5
 3419	Apothecary Zamah	22			H	1456	22.9	20.9
 3428	Korran	12			H	1413	51	29.6
 3429	Thork	42			H	1413	51.5	30.8
@@ -13713,31 +12730,31 @@ ns.DATA.sources = {
 3439	Wizzlecrank's Shredder	18				1413	56.5	7.4
 3441	Melor Stonehoof	62			H	1456	61.2	80.6
 3442	Sputtervalve	15				1413	62.9	37.2
-3443	Grub	13			H	1413	55.3	31.8
+3443	Grub	13			H	1411	19.3	66.5
 3446	Mebok Mizzyrix	17				1413	62.3	37.7
 3448	Tonga Runetotem	22			H	1413	52.2	31.9
 3449	Darsok Swiftdagger	14			H	1413	51.6	30.9
 3452	Serena Bloodfeather	20				1413	39.2	12.2
 3453	Wharfmaster Dizzywig	15				1413	63.3	38.4
 3456	Razormane Pathfinder	20				1413	44.1	80.5
-3457	Razormane Stalker	22				1413	43.4	82.4
+3457	Razormane Stalker	22				1441	33.7	2.8
 3458	Razormane Seer	23				1413	42	81.1
-3459	Razormane Warfrenzy	24				1413	41.6	80.4
+3459	Razormane Warfrenzy	24				1445	12.6	54.5
 3464	Gazrog	25			H	1413	51.9	30.3
 3465	Gilthares Firebough	17			AH	1413	61.9	54.9
 3470	Rathorian	15				1413	48	19.2
 3472	Washte Pawne	25				1413	44	79.9
 3476	Isha Awak	27				1413	63.6	53.9
-3479	Nargal Deatheye	35			H	1413	51.2	29.2
-3481	Barg	14			H	1413	51.6	30
-3483	Jahan Hawkwing	21			H	1413	51.2	29.1
-3484	Kil'hala	25			H	1413	52.2	31.8
-3486	Halija Whitestrider	19			H	1413	52.2	31.9
-3488	Uthrok	16			H	1413	51.1	29.1
-3491	Ironzar	23				1413	62.2	37.5
-3492	Vexspindle	24				1413	62.2	38.4
-3493	Grazlix	23				1413	62.2	38.4
-3498	Jazzik	22				1413	61.9	38.8
+3479	Nargal Deatheye	35			H	1411	11.5	61.4
+3481	Barg	14			H	1411	12.3	63
+3483	Jahan Hawkwing	21			H	1411	11.4	61.2
+3484	Kil'hala	25			H	1411	13.3	66.3
+3486	Halija Whitestrider	19			H	1411	13.4	66.6
+3488	Uthrok	16			H	1411	11.2	61.3
+3491	Ironzar	23				1411	32.6	77.4
+3492	Vexspindle	24				1411	32.4	79.3
+3493	Grazlix	23				1411	32.5	79.2
+3498	Jazzik	22				1411	31.9	79.9
 3514	Tenaron Stormgrip	10			A	1438	59.1	39.4
 3515	Corithras Moonrage	10			A	1438	56.1	61.6
 3516	Arch Druid Fandral Staghelm	63	1		A	1457	34.8	8.9
@@ -13745,53 +12762,53 @@ ns.DATA.sources = {
 3519	Sentinel Arynia Cloudsbreak	10			A	1438	38.2	34.4
 3520	Ol' Emma	2			A	1453	58.2	62.9
 3521	Ak'Zeloth	22			H	1413	62.3	20.1
-3522	Constance Brisboise	10			H	1420	52.5	55.7
+3522	Constance Brisboise	10			H	1420	52.6	55.8
 3528	Pyrewood Armorer	14			A	1421	46.4	71.9
 3529	Moonrage Armorer	14				1421	46.5	72.2
-3530	Pyrewood Tailor	14			A	1421	46.6	72.4
+3530	Pyrewood Tailor	14			A	1421	46.5	72.4
 3531	Moonrage Tailor	14				1421	46.7	72.4
 3532	Pyrewood Leatherworker	14			A	1421	44	74.1
 3533	Moonrage Leatherworker	14				1421	44.2	73.8
-3534	Wallace the Blind	19			AH	1421	43.8	84.5
+3534	Wallace the Blind	19			AH	1421	43.9	84.6
 3535	Blackmoss the Fetid	13				1438	43.3	28.3
-3536	Kris Legace	30			AH	1424	80	38.8
-3537	Zixil	32				1424	50.4	50.7
-3539	Ott	32			H	1424	60.3	26.1
-3541	Sarah Raycroft	40			A	1424	49	55.1
-3543	Robert Aebischer	38			A	1424	51.2	56.8
-3549	Shelene Rhobart	25			H	1420	65.3	60.1
-3552	Alexandre Lefevre	18			H	1421	44.6	39.2
-3553	Sebastian Meloche	16			H	1421	43.2	41.3
-3554	Andrea Boynton	18			H	1421	44.7	39.3
+3536	Kris Legace	30			AH	1424	80.1	38.9
+3537	Zixil	32				1416	53.6	98.7
+3539	Ott	32			H	1416	58.9	88.8
+3541	Sarah Raycroft	40			A	1424	49.1	55.1
+3543	Robert Aebischer	38			A	1424	51.2	57
+3549	Shelene Rhobart	25			H	1422	7.9	46.8
+3552	Alexandre Lefevre	18			H	1421	44.6	39.1
+3553	Sebastian Meloche	16			H	1421	43.3	41.3
+3554	Andrea Boynton	18			H	1421	44.8	39.2
 3566	Flatland Prowler	9				1412	34	29
 3567	Tallonkai Swiftroot	11			A	1438	55.5	56.9
 3568	Mist	10			A	1438	31.5	31.7
-3577	Dalaran Brewmaster	15			A	1421	62.6	64.9
-3578	Dalaran Miner	15			A	1421	62.5	62.7
+3577	Dalaran Brewmaster	15			A	1424	7.7	26
+3578	Dalaran Miner	15			A	1424	7.6	22.9
 3583	Barithras Moonshade	14			A	1439	37.3	43.7
 3586	Miner Johnson	19	1	deadmines				
 3587	Lyrai	9			A	1438	59.5	40.9
 3588	Khardan Proudblade	8			A	1438	58.7	39.7
-3589	Keina	10			A	1438	59.3	41
-3590	Janna Brightmoon	9			A	1438	59.5	41
-3591	Freja Nightwing	9			A	1438	58.9	39.7
+3589	Keina	10			A	1438	59.3	41.1
+3590	Janna Brightmoon	9			A	1438	59.5	41.1
+3591	Freja Nightwing	9			A	1438	59	39.6
 3592	Andiss	10			A	1438	58.7	39.8
-3599	Jannok Breezesong	20			A	1438	56.3	60.1
-3600	Laurna Morninglight	21			A	1438	55.5	56.7
-3608	Aldia	17			A	1438	55.4	57.2
-3609	Shalomon	18			A	1438	56.2	59.5
-3610	Jeena Featherbow	19			A	1438	55.9	59.1
-3611	Brannol Eaglemoon	16			A	1438	56.1	60.2
-3612	Sinda	20			A	1438	56.2	59.5
-3613	Meri Ironweave	19			A	1438	56.2	59.4
+3599	Jannok Breezesong	20			A	1438	56.4	60.1
+3600	Laurna Morninglight	21			A	1438	55.6	56.7
+3608	Aldia	17			A	1438	55.5	57.2
+3609	Shalomon	18			A	1438	56.3	59.5
+3610	Jeena Featherbow	19			A	1438	55.9	59.2
+3611	Brannol Eaglemoon	16			A	1438	56.1	60.3
+3612	Sinda	20			A	1438	56.3	59.6
+3613	Meri Ironweave	19			A	1438	56.3	59.4
 3616	Onu	55			A	1439	43.5	76.3
 3619	Ghost Saber	19				1439	57.6	18.1
 3621	Kurll	50			H	1447	21.8	52.1
 3625	Rarck	55			H	1459	49.9	82.1
-3630	Deviate Coiler	15				1413	46.2	35.7
+3630	Deviate Coiler	15				1411	3	75.7
 3632	Deviate Creeper	15				1413	46.1	34.2
 3634	Deviate Stalker	15				1414	52.2	54.8
-3641	Deviate Lurker	16				1414	52.2	54.7
+3641	Deviate Lurker	16				1411	5.8	69.7
 3644	Cerellean Whiteclaw	15			A	1439	35.7	43.6
 3649	Thundris Windweaver	15			A	1439	37.4	40.1
 3650	Asterion	15			A	1439	44.1	36.3
@@ -13800,7 +12817,7 @@ ns.DATA.sources = {
 3654	Mutanus the Devourer	22	1	wailing-caverns				
 3655	Mad Magglish	18				1413	46.3	34.6
 3657	Sentinel Elissa Starbreeze	20			A	1439	39	43.5
-3658	Lizzarik	19				1413	52.4	30.7
+3658	Lizzarik	19				1411	31.6	78.9
 3661	Balthule Shadowstrike	15			A	1439	54.9	24.9
 3663	Delgren the Purifier	19			A	1440	26.1	38.7
 3669	Lord Cobrahn	20	1	wailing-caverns				
@@ -13809,21 +12826,21 @@ ns.DATA.sources = {
 3672	Boahn	20				1413	49.1	33.9
 3673	Lord Serpentis	21	1	wailing-caverns				
 3674	Skum	21	1	wailing-caverns				
-3682	Vrang Wildgore	35			H	1413	43.7	12.2
-3683	Kiknikle	32				1413	41.8	38.7
-3684	Pizznukle	33				1413	41.8	38.6
+3682	Vrang Wildgore	35			H	1413	43.8	12.2
+3683	Kiknikle	32				1412	66.5	30.9
+3684	Pizznukle	33				1412	66.4	30.8
 3691	Raene Wolfrunner	60			A	1440	36.5	49.6
 3692	Volcor	19			A	1439	44.9	85.4
 3693	Terenthis	15			A	1439	39.3	43.5
 3701	Tharnariun Treetender	18			A	1439	38.8	43.4
-3702	Alanndarian Nightsong	18			A	1439	37.6	40.6
-3706	Tai'jin	18			H	1411	54.2	43
-3715	Wrathtail Sea Witch	19				1440	10.2	26.4
+3702	Alanndarian Nightsong	18			A	1448	20.3	15
+3706	Tai'jin	18			H	1411	54.3	42.9
+3715	Wrathtail Sea Witch	19				1448	10.9	96.1
 3722	Mystlash Flayer	20				1440	6.6	19.8
 3735	Apothecary Falthis	22			H	1440	33	21.7
 3736	Darkslayer Mordenthal	23			H	1440	77	74.2
 3792	Terrowulf Packlord	31				1440	49.8	39.6
-3808	Forsaken Dark Stalker	28			H	1440	76.1	73.4
+3808	Forsaken Dark Stalker	28			H	1411	14.9	1.9
 3809	Ashenvale Bear	20				1440	32.5	42.5
 3833	Cenarion Vindicator	26			A	1440	62	51.1
 3840	Druid of the Fang	19		wailing-caverns				
@@ -13839,7 +12856,7 @@ ns.DATA.sources = {
 3857	Shadowfang Glutton	21		shadowfang-keep				
 3859	Shadowfang Ragetooth	24		shadowfang-keep				
 3863	Lupine Horror	24		shadowfang-keep				
-3864	Fel Steed	19		shadowfang-keep				
+3864	Fel Steed	19	1	shadowfang-keep				
 3865	Shadow Charger	20		shadowfang-keep				
 3866	Vile Bat	22		shadowfang-keep				
 3868	Blood Seeker	23		shadowfang-keep				
@@ -13867,9 +12884,9 @@ ns.DATA.sources = {
 3945	Caravaneer Ruzzgot	30				1434	27.3	74.1
 3947	Goblin Shipbuilder	19		deadmines				
 3951	Bhaldaran Ravenshade	34			A	1440	50.2	67.2
-3952	Aeolynn	22			A	1440	34.4	49.6
-3953	Tandaan Lightmane	23			A	1440	34.5	49.8
-3962	Haljan Oakheart	26			A	1440	34.9	50.9
+3952	Aeolynn	22			A	1442	72.4	4.5
+3953	Tandaan Lightmane	23			A	1442	72.5	5
+3962	Haljan Oakheart	26			A	1442	72.8	6.1
 3974	Houndmaster Loksey	34	1	scarlet-monastery				
 3975	Herod	40	1	scarlet-monastery				
 3976	Scarlet Commander Mograine	42	1	scarlet-monastery				
@@ -13886,15 +12903,15 @@ ns.DATA.sources = {
 3995	Witch Doctor Jin'Zil	25			H	1442	74.5	97.8
 3998	Windshear Vermin	20				1442	71.8	60.3
 4002	Windshear Stonecutter	22				1442	71.8	60.5
-4008	Cliff Stormer	15				1442	77.1	95.1
+4008	Cliff Stormer	15				1413	32.1	25.7
 4011	Young Pridewing	19				1442	60.5	48.7
 4015	Pridewing Patriarch	25				1442	44.7	39.5
-4024	Bloodfury Slayer	25				1442	28.4	70
+4024	Bloodfury Slayer	25				1442	29.2	71.1
 4032	Young Chimaera	23				1442	29	65.5
-4041	Scorched Basilisk	27				1442	31.7	71.3
-4043	Galthuk	8			H	1454	82	18.9
+4041	Scorched Basilisk	27				1442	34.1	73.8
+4043	Galthuk	8			H	1454	82.3	18.9
 4046	Magatha Grimtotem	62			H	1456	70.1	30.9
-4047	Zor Lonetree	62			H	1454	38.7	38.3
+4047	Zor Lonetree	62			H	1454	38.9	38.4
 4048	Falfindel Waywarder	28			A	1444	89.5	46.1
 4062	Dark Iron Bombardier	30				1437	51.1	8.4
 4064	Blackrock Scout	20				1433	58.8	49.2
@@ -13906,43 +12923,43 @@ ns.DATA.sources = {
 4080	Kaela Shadowspear	23			A	1442	59.8	66.9
 4081	Lomac Gearstrip	29			A	1455	71.9	51.7
 4082	Grawnal	32			H	1442	45.9	58.7
-4084	Chylina	24			A	1442	35.5	6
-4085	Nizzik	24			AH	1442	62.7	40.3
+4084	Chylina	24			A	1442	35.5	6.2
+4085	Nizzik	24			AH	1442	62.7	40.2
 4086	Veenix	24			AH	1442	58.2	51.7
 4088	Elanaria	62			A	1457	57.4	35
 4095	Galak Mauler	27				1441	43.3	32.9
 4096	Galak Windchaser	24				1441	42.2	38
 4099	Galak Marauder	26				1441	43.2	33.1
-4128	Hecklefang Stalker	22				1413	45.1	76.6
+4128	Hecklefang Stalker	22				1445	28.1	48.6
 4132	Silithid Ravager	36				1441	68.6	86.2
-4163	Syurna	40			A	1457	36.6	21.7
-4164	Cylania	30			A	1457	58.8	46.4
-4170	Ellandrieth	30			A	1457	64.3	53.2
-4171	Merelyssa	30			A	1457	65.1	60.4
+4163	Syurna	40			A	1457	37	21.9
+4164	Cylania	30			A	1457	59.2	46.4
+4170	Ellandrieth	30			A	1457	64.7	53
+4171	Merelyssa	30			A	1457	65.4	59.8
 4172	Anadyia	30			A	1457	55.7	90
-4173	Landria	30			A	1457	63.3	66.3
-4175	Vinasia	30			A	1457	60.7	72.5
-4177	Melea	30			A	1457	57.1	77
+4173	Landria	30			A	1457	63.2	66.3
+4175	Vinasia	30			A	1457	60.6	72.5
+4177	Melea	30			A	1457	57.2	77
 4180	Ealyshia Dewwhisper	50			A	1457	60.6	72.1
-4182	Dalmond	17			A	1439	37.4	40.5
-4183	Naram Longclaw	20			A	1439	37.5	40.4
-4184	Geenia Sunshadow	51				1450	51.9	33.1
-4185	Shaldyn	15			A	1439	38.1	40.5
-4186	Mavralyn	18			A	1439	37	41.2
-4187	Harlon Thornguard	23			A	1439	37	41.3
-4188	Illyanie	25			A	1442	35.4	6.9
+4182	Dalmond	17			A	1448	20.1	14.8
+4183	Naram Longclaw	20			A	1448	20.2	14.7
+4184	Geenia Sunshadow	51				1450	52	32.9
+4185	Shaldyn	15			A	1448	20.9	14.7
+4186	Mavralyn	18			A	1448	19.5	15.6
+4187	Harlon Thornguard	23			A	1448	19.6	15.8
+4188	Illyanie	25			A	1442	35.6	7.3
 4198	Braelyn Firehand	30			H	1442	45.9	60.3
 4201	Ziz Fizziks	20			AH	1442	58.9	62.6
-4203	Ariyell Skyshadow	30			A	1457	58.4	44.6
+4203	Ariyell Skyshadow	30			A	1457	58.8	44.5
 4217	Mathrengyl Bearwalker	60			A	1457	35.4	8.4
-4231	Kieran	30			A	1457	64.7	60.1
-4232	Glorandiir	30			A	1457	63.9	59
-4233	Mythidan	30			A	1457	65.1	60.5
+4231	Kieran	30			A	1457	65	60.2
+4232	Glorandiir	30			A	1457	64.2	59.1
+4233	Mythidan	30			A	1457	65.2	60.7
 4234	Andrus	30			A	1457	56.1	88.9
 4235	Turian	30			A	1457	62.7	65.6
 4236	Cyridan	30			A	1457	52.9	80.5
 4240	Caynrus	30			A	1457	56.9	76.3
-4241	Mydrannul	30			A	1457	70.4	45
+4241	Mydrannul	30			A	1457	70.7	45.4
 4260	Venture Co. Shredder	37				1434	43.9	23.2
 4264	Deepmoss Matriarch	22				1442	53.3	73.6
 4273	Keeper Ordanus	29			A	1440	62.1	51.4
@@ -13951,7 +12968,7 @@ ns.DATA.sources = {
 4276	Piznik	20			AH	1442	71.8	60
 4278	Commander Springvale	24	1	shadowfang-keep				
 4279	Odo the Blindwatcher	24	1	shadowfang-keep				
-4280	Scarlet Preserver	29				1420	83.2	30.1
+4280	Scarlet Preserver	29				1422	25.6	20.5
 4281	Scarlet Scout	29				1420	83.5	35
 4282	Scarlet Magician	29				1420	82.5	29.9
 4283	Scarlet Sentry	30		scarlet-monastery				
@@ -13978,17 +12995,17 @@ ns.DATA.sources = {
 4304	Scarlet Tracking Hound	33		scarlet-monastery				
 4306	Scarlet Torturer	30		scarlet-monastery				
 4308	Unfettered Spirit	31		scarlet-monastery				
-4316	Kolkar Packhound	13				1413	53.2	43.6
+4316	Kolkar Packhound	13				1411	19.3	94.6
 4358	Mirefin Puddlejumper	35				1445	57.2	21.4
-4359	Mirefin Murloc	35				1445	56.8	15.7
+4359	Mirefin Murloc	35				1445	56.4	23
 4360	Mirefin Warrior	37				1445	58.4	10
-4361	Mirefin Muckdweller	36				1445	58.8	9.6
-4362	Mirefin Coastrunner	36				1445	56.5	15.6
-4363	Mirefin Oracle	37				1445	58.8	9.8
+4361	Mirefin Muckdweller	36				1413	66.9	58.5
+4362	Mirefin Coastrunner	36				1413	63.8	58.5
+4363	Mirefin Oracle	37				1413	66.6	58.6
 4382	Withervine Creeper	35				1445	41.6	21.5
 4386	Withervine Bark Ripper	36				1445	34.7	48.7
-4388	Young Murk Thresher	39				1445	69.2	57.2
-4389	Murk Thresher	41				1445	51.7	41.3
+4388	Young Murk Thresher	39				1445	58.2	51.6
+4389	Murk Thresher	41				1441	83.2	15
 4390	Elder Murk Thresher	43				1445	54.8	43.8
 4398	Mudrock Burrower	39				1445	46.9	33.4
 4409	Gatekeeper Kordurus	25			A	1442	29.4	16
@@ -14013,13 +13030,13 @@ ns.DATA.sources = {
 4454	Fizzle Brassbolts	30			AH	1441	78	77.2
 4456	Fiora Longears	26			A	1445	66.4	45.2
 4457	Murkgill Forager	35				1434	35	23.3
-4458	Murkgill Hunter	35				1434	34.8	22.7
+4458	Murkgill Hunter	35				1434	34.3	24.2
 4461	Murkgill Warrior	35				1434	34.4	22.4
 4462	Blackrock Hunter	23				1433	63.9	55.9
 4464	Blackrock Gladiator	24				1433	63.5	55.9
 4472	Haunting Vision	57				1422	63.6	59.1
 4474	Rotting Cadaver	53				1422	46.2	52.6
-4475	Blighted Zombie	52				1422	46.8	51.2
+4475	Blighted Zombie	52				1422	46.1	56.3
 4479	Fardel Dabyrie	33			A	1417	55.7	38.5
 4480	Kenata Dabyrie	35			A	1417	56.4	36.1
 4484	Feero Ironhand	20			A	1440	26.2	38.8
@@ -14027,7 +13044,7 @@ ns.DATA.sources = {
 4486	Genavie Callow	32			H	1458	63.9	49.4
 4488	Parqual Fintallas	35			H	1458	57.6	65.3
 4489	Braug Dimspirit	35			H	1442	78.7	45.7
-4493	Scarlet Avenger	56				1422	51.9	39.5
+4493	Scarlet Avenger	56				1422	51.1	40.6
 4494	Scarlet Spellbinder	57				1422	55.1	23.2
 4498	Maurin Bonesplitter	35			H	1443	52.1	53.4
 4500	Overlord Mok'Morokk	45			H	1413	54.3	70.2
@@ -14035,8 +13052,8 @@ ns.DATA.sources = {
 4502	Tharg	44			H	1413	54.9	70.2
 4503	Mudcrush Durtfeet	42			AH	1413	53.7	73.8
 4504	Frostmaw	37				1416	37.5	67.2
-4505	Bloodsail Deckhand	43				1434	29.9	89.6
-4506	Bloodsail Swabby	42				1434	30	89.5
+4505	Bloodsail Deckhand	43				1434	30.6	90.4
+4506	Bloodsail Swabby	42				1434	30.5	89.5
 4508	Willix the Importer	27		razorfen-kraul				
 4510	Heralath Fallowbrook	25		razorfen-kraul	A			
 4511	Agam'ar	24		razorfen-kraul				
@@ -14058,80 +13075,80 @@ ns.DATA.sources = {
 4542	High Inquisitor Fairbanks	40	1	scarlet-monastery				
 4543	Bloodmage Thalnos	34	1	scarlet-monastery				
 4544	Krueg Skullsplitter	37			H	1444	75.9	42.8
-4555	Eleanor Rusk	30			H	1458	68.6	48.7
-4556	Gordon Wendham	30			H	1458	61.4	41.5
-4557	Louis Warren	30			H	1458	61	41
-4558	Lauren Newcomb	30			H	1458	63.8	38.1
-4559	Timothy Weldon	30			H	1458	62.7	40.3
-4560	Walter Ellingson	30			H	1458	62.3	39
-4568	Anastasia Hartwell	40			H	1458	84.7	10.4
-4569	Charles Seaton	30			H	1458	76.9	50.1
-4570	Sydney Upton	30			H	1458	69.7	27.3
-4576	Josef Gregorian	45			H	1458	70.3	30.5
-4580	Lucille Castleton	30			H	1458	70.8	29.5
-4592	Nathaniel Steenwick	30			H	1458	77	50
-4600	Geoffrey Hartwell	30			H	1458	58.1	32.8
-4601	Francis Eliot	30			H	1458	58.5	32.4
-4602	Benijah Fenner	30			H	1458	58.3	32.7
-4603	Nicholas Atwood	30			H	1458	62.2	26.9
-4604	Abigail Sawyer	30			H	1458	54.5	38
+4555	Eleanor Rusk	30			H	1458	69.2	49
+4556	Gordon Wendham	30			H	1458	61.5	41.8
+4557	Louis Warren	30			H	1458	61.2	40.8
+4558	Lauren Newcomb	30			H	1458	63.8	38
+4559	Timothy Weldon	30			H	1458	62.6	39.7
+4560	Walter Ellingson	30			H	1458	62.4	38.7
+4568	Anastasia Hartwell	40			H	1458	85.1	10.1
+4569	Charles Seaton	30			H	1458	77.1	49.4
+4570	Sydney Upton	30			H	1458	69.4	27.4
+4576	Josef Gregorian	45			H	1458	70.7	30.7
+4580	Lucille Castleton	30			H	1458	71.2	29.6
+4592	Nathaniel Steenwick	30			H	1458	77.5	49.6
+4600	Geoffrey Hartwell	30			H	1458	58.7	33
+4601	Francis Eliot	30			H	1458	59	32.6
+4602	Benijah Fenner	30			H	1458	58.8	32.8
+4603	Nicholas Atwood	30			H	1458	62.7	26.8
+4604	Abigail Sawyer	30			H	1458	54.7	38.7
 4618	Martek the Exiled	42			AH	1418	42.2	52.8
 4624	Booty Bay Bruiser	57				1434	27.9	74.7
 4627	Arugal's Voidwalker	24		shadowfang-keep				
 4630	Pozzik	30			AH	1441	80.1	75.9
 4631	Wharfmaster Lozgil	35				1434	26.3	73.5
 4632	Kolkar Centaur	30				1443	69.4	42.4
-4633	Kolkar Scout	30				1443	68.8	40.1
-4634	Kolkar Mauler	31				1443	72.1	44.1
-4635	Kolkar Windchaser	31				1443	71.3	40.8
-4636	Kolkar Battle Lord	32				1443	73.4	48.9
+4633	Kolkar Scout	30				1443	68.7	50
+4634	Kolkar Mauler	31				1443	70.9	50.6
+4635	Kolkar Windchaser	31				1443	74.6	51.1
+4636	Kolkar Battle Lord	32				1443	71.7	50.6
 4637	Kolkar Destroyer	32				1443	73.3	50.3
-4638	Magram Scout	32				1443	66.7	75
+4638	Magram Scout	32				1443	66.2	75.6
 4639	Magram Outrunner	32				1443	67.2	69.8
-4640	Magram Wrangler	33				1443	67.8	72.5
-4641	Magram Windchaser	33				1443	65.4	77.6
-4642	Magram Stormer	34				1443	69.8	75.9
+4640	Magram Wrangler	33				2652	39.6	10.9
+4641	Magram Windchaser	33				2652	41.2	8.5
+4642	Magram Stormer	34				2652	42.6	10.3
 4643	Magram Pack Runner	34				1443	65.4	77.3
-4644	Magram Marauder	35				1443	72.4	74.4
-4645	Magram Mauler	35				1443	70.4	78.2
-4646	Gelkis Outrunner	32				1443	35.7	85
+4644	Magram Marauder	35				2652	38.3	4.7
+4645	Magram Mauler	35				2652	37.9	3.5
+4646	Gelkis Outrunner	32				1443	40.5	89.8
 4647	Gelkis Scout	32				1443	34.6	81.8
-4648	Gelkis Stamper	33				1443	36.1	81.8
-4649	Gelkis Windchaser	33				1443	36.4	83.9
-4651	Gelkis Earthcaller	34				1443	38.7	95.6
-4654	Maraudine Scout	37				1443	31	54.6
-4655	Maraudine Wrangler	36				1443	34.4	55
-4656	Maraudine Mauler	38				1443	31.9	53.2
-4657	Maraudine Windchaser	38				1443	31.1	59.6
-4658	Maraudine Stormer	39				1443	29.8	50.7
-4659	Maraudine Marauder	39				1443	28.8	59.4
-4663	Burning Blade Augur	30				1443	56.2	23.1
-4664	Burning Blade Reaver	30				1443	55	29.3
-4665	Burning Blade Adept	31				1443	53.8	27.7
-4666	Burning Blade Felsworn	31				1443	54.6	28.4
+4648	Gelkis Stamper	33				1443	38.5	97.1
+4649	Gelkis Windchaser	33				1443	38.5	97.1
+4651	Gelkis Earthcaller	34				1444	42.4	1.4
+4654	Maraudine Scout	37				1414	38.3	58
+4655	Maraudine Wrangler	36				1414	38.3	58.2
+4656	Maraudine Mauler	38				1443	32.6	59.8
+4657	Maraudine Windchaser	38				1443	31.3	61
+4658	Maraudine Stormer	39				1443	29.3	55.5
+4659	Maraudine Marauder	39				1443	28.8	60.8
+4663	Burning Blade Augur	30				1443	52.9	32.3
+4664	Burning Blade Reaver	30				1443	52.7	32.5
+4665	Burning Blade Adept	31				1443	56.1	31.5
+4666	Burning Blade Felsworn	31				1443	54.4	33.2
 4667	Burning Blade Shadowmage	32				1443	52.8	28.9
-4668	Burning Blade Summoner	38				1443	52.7	80.2
+4668	Burning Blade Summoner	38				1412	29.1	49.2
 4670	Hatefury Rogue	31				1443	72.3	16.8
-4671	Hatefury Trickster	31				1443	77.9	19.1
+4671	Hatefury Trickster	31				1442	47.6	86.9
 4672	Hatefury Felsworn	31				1443	73.4	20.2
-4673	Hatefury Betrayer	32				1443	72.5	15.2
+4673	Hatefury Betrayer	32				1443	75.2	25.9
 4674	Hatefury Shadowstalker	32				1443	77.9	16.5
-4675	Hatefury Hellcaller	32				1443	73.5	17.2
-4677	Doomwarder	37				1443	54.5	76.5
-4679	Nether Maiden	37				1443	49.6	77.8
+4675	Hatefury Hellcaller	32				1443	76.8	25.6
+4677	Doomwarder	37				1443	54.9	77.7
+4679	Nether Maiden	37				1443	48.6	79.3
 4680	Doomwarder Captain	38				1443	51.7	83.4
 4682	Nether Sister	38				1443	54.4	77.9
-4684	Nether Sorceress	39				1443	51.7	83.4
-4685	Ley Hunter	39				1443	80.4	76.7
+4684	Nether Sorceress	39				2652	6	13.6
+4685	Ley Hunter	39				1412	28.9	45.4
 4706	Razzeric	30			AH	1441	80.2	76.1
 4708	Shreev	39				1446	51	27.3
 4711	Slitherblade Naga	32				1443	37	22.3
-4712	Slitherblade Sorceress	32				1443	32.2	22.7
-4713	Slitherblade Warrior	33				1443	33.6	21.7
-4714	Slitherblade Myrmidon	34				1443	31	18.1
-4715	Slitherblade Razortail	35				1443	29.7	9
-4716	Slitherblade Tidehunter	36				1443	29	9.3
-4718	Slitherblade Oracle	34				1443	28.1	7.3
+4712	Slitherblade Sorceress	32				1443	35.9	28.8
+4713	Slitherblade Warrior	33				1443	36.9	26.3
+4714	Slitherblade Myrmidon	34				1443	32.2	23.4
+4715	Slitherblade Razortail	35				1443	30.6	15.8
+4716	Slitherblade Tidehunter	36				1443	29.9	15.9
+4718	Slitherblade Oracle	34				1443	33	22.1
 4719	Slitherblade Sea Witch	35				1443	29.3	10.9
 4721	Zangen Stonehoof	25			H	1456	54.8	51.4
 4722	Rau Cliffrunner	30			H	1441	46.1	51.6
@@ -14145,7 +13162,7 @@ ns.DATA.sources = {
 4794	Morgan Stern	36			A	1445	66.2	45.4
 4798	Fallenroot Shadowstalker	23		blackfathom-deeps				
 4799	Fallenroot Hellcaller	24		blackfathom-deeps				
-4802	Blackfathom Tide Priestess	20				1414	44	34.9
+4802	Blackfathom Tide Priestess	20				1439	30.7	94.5
 4803	Blackfathom Oracle	21				1440	14.5	9.8
 4805	Blackfathom Sea Witch	23		blackfathom-deeps				
 4807	Blackfathom Myrmidon	22		blackfathom-deeps				
@@ -14169,11 +13186,11 @@ ns.DATA.sources = {
 4830	Old Serra'kis	26	1	blackfathom-deeps				
 4831	Lady Sarevess	25	1	blackfathom-deeps				
 4832	Twilight Lord Kelris	27	1	blackfathom-deeps				
-4834	Theramore Infiltrator	35			A	1445	40.1	25.8
+4834	Theramore Infiltrator	35			A	1413	55.1	67.1
 4842	Earthcaller Halmgar	32	1	razorfen-kraul				
 4844	Shadowforge Surveyor	35				1418	45.7	10.4
 4845	Shadowforge Ruffian	36				1418	46.6	12
-4846	Shadowforge Digger	35				1418	46	10.5
+4846	Shadowforge Digger	35				1432	44.2	85.6
 4847	Shadowforge Relic Hunter	39		uldaman				
 4848	Shadowforge Darkcaster	43		uldaman				
 4849	Shadowforge Archaeologist	43		uldaman				
@@ -14183,28 +13200,28 @@ ns.DATA.sources = {
 4853	Stonevault Geomancer	43		uldaman				
 4854	Grimlok	45	1	uldaman				
 4855	Stonevault Brawler	43		uldaman				
-4856	Stonevault Cave Hunter	36				1432	33	90.4
+4856	Stonevault Cave Hunter	36				1418	36	23.1
 4857	Stone Keeper	46		uldaman				
 4860	Stone Steward	43		uldaman				
 4861	Shrike Bat	38		uldaman				
 4863	Jadespine Basilisk	39		uldaman				
-4872	Obsidian Golem	38				1418	39.1	19.5
+4872	Obsidian Golem	38				1432	38.4	93.8
 4876	Jawn Highmesa	35			H	1441	45.9	51.5
 4883	Krak	41			H	1413	54.4	69.9
 4884	Zulrg	43			H	1413	54.2	70.4
 4886	Hans Weston	35			A	1445	64.6	50.4
 4887	Ghamoo-ra	25	1	blackfathom-deeps				
 4888	Marie Holdston	37			A	1445	64.6	50.1
-4889	Torq Ironblast	40			A	1445	67.4	47.9
+4889	Torq Ironblast	40			A	1445	67.5	48
 4890	Piter Verance	41			A	1445	67.4	47.9
-4892	Jensen Farran	37			A	1445	67.9	49.9
-4896	Charity Mipsy	35			A	1445	67.5	51.7
+4892	Jensen Farran	37			A	1445	68	49.9
+4896	Charity Mipsy	35			A	1445	67.4	51.7
 4949	Thrall	63	1		H	1454	31.8	37.8
 4959	Jorgen	15			A	1453	76.2	85.1
 4960	Bishop DeLavey	32			A	1453	80.1	43.9
 4961	Dashel Stonefist	26			A	1453	74.1	59.2
 4962	Tapoke "Slim" Jahn	34			A	1437	10.6	60.1
-4963	Mikhail	30			A	1437	10.6	60.7
+4963	Mikhail	30			A	1437	10.6	60.8
 4964	Commander Samaul	40			A	1445	67.9	48.5
 4966	Private Hendel	35			A	1445	45.2	24.6
 4967	Archmage Tervosh	38			A	1445	66.4	49.3
@@ -14213,29 +13230,29 @@ ns.DATA.sources = {
 4982	Thomas	1			A	1453	50.7	46.7
 4983	Ogron	35			H	1445	41.4	37.1
 5057	Theramore Deserter	37			A	1445	35.6	54.1
-5101	Bryllia Ironbrand	30			A	1455	38.6	74.1
-5102	Dolman Steelfury	30			A	1455	35.9	65.9
-5103	Grenil Steelfury	30			A	1455	35.9	65.8
-5106	Bromiir Ormsen	30			A	1455	31.7	58.3
-5107	Mangorn Flinthammer	30			A	1455	31.9	58.2
-5108	Raena Flinthammer	30			A	1455	32.3	58
-5119	Hegnar Swiftaxe	30			A	1455	61.8	88.9
-5120	Brenwyn Wintersteel	30			A	1455	61.8	88.9
-5121	Kelomir Ironhand	30			A	1455	61.9	88.8
-5122	Skolmin Goldfury	30			A	1455	71.7	66.2
-5123	Bretta Goldfury	30			A	1455	72.2	66.1
+5101	Bryllia Ironbrand	30			A	1455	39.3	74.4
+5102	Dolman Steelfury	30			A	1455	35.8	65.7
+5103	Grenil Steelfury	30			A	1455	36	65.3
+5106	Bromiir Ormsen	30			A	1455	31.7	58.2
+5107	Mangorn Flinthammer	30			A	1455	31.9	58
+5108	Raena Flinthammer	30			A	1455	32.6	57.4
+5119	Hegnar Swiftaxe	30			A	1455	62.2	88.2
+5120	Brenwyn Wintersteel	30			A	1455	62.3	88.7
+5121	Kelomir Ironhand	30			A	1455	62.5	88.8
+5122	Skolmin Goldfury	30			A	1455	71.8	66.7
+5123	Bretta Goldfury	30			A	1455	72.2	65.2
 5125	Dolkin Craghelm	30			A	1455	53.9	87.9
 5126	Olthran Craghelm	30			A	1455	54.9	87.4
 5129	Lissyphus Finespindle	30			A	1455	54.7	88
-5133	Harick Boulderdrum	30			A	1455	23.1	15.9
+5133	Harick Boulderdrum	30			A	1455	23.1	16
 5134	Jonivera Farmountain	55			A	1459	43.1	17.5
-5144	Bink	40			A	1455	26.6	8.6
-5152	Bingus	30			A	1455	22.6	16.5
-5155	Ingrys Stonebrow	30			A	1455	38.3	5.2
+5144	Bink	40			A	1455	27.2	8.3
+5152	Bingus	30			A	1455	22.8	15.9
+5155	Ingrys Stonebrow	30			A	1455	38.2	5.2
 5156	Maeva Snowbraid	30			A	1455	38.7	6
-5165	Hulfdan Blackbeard	60			A	1455	51.4	14.7
-5170	Hjoldir Stoneblade	30			A	1455	44.9	6.4
-5184	Theramore Sentry	35			A	1445	46.2	24.2
+5165	Hulfdan Blackbeard	60			A	1455	52	14.8
+5170	Hjoldir Stoneblade	30			A	1455	45	6.8
+5184	Theramore Sentry	35			A	1445	42.6	30.5
 5204	Apothecary Zinge	29			H	1458	49.9	68.2
 5224	Murk Slitherer	45				1435	75.5	44.2
 5225	Murk Spitter	46				1435	77.8	39.1
@@ -14244,7 +13261,7 @@ ns.DATA.sources = {
 5229	Gordunni Ogre	40				1444	74.7	26.4
 5232	Gordunni Brute	42				1444	60.6	56.6
 5235	Fungal Ooze	45				1435	75	42.8
-5237	Gordunni Ogre Mage	41				1444	75.8	33.8
+5237	Gordunni Ogre Mage	41				1444	80.5	35.6
 5243	Cursed Atal'ai	45				1435	74.3	47.8
 5256	Atal'ai Warrior	48		sunken-temple				
 5259	Atal'ai Witch Doctor	48		sunken-temple				
@@ -14254,7 +13271,7 @@ ns.DATA.sources = {
 5269	Atal'ai Priest	46				1435	74	48.2
 5270	Atal'ai Corpse Eater	49		sunken-temple				
 5271	Atal'ai Deathwalker	50		sunken-temple				
-5272	Grizzled Ironfur Bear	44				1444	52	47.5
+5272	Grizzled Ironfur Bear	44				1444	70.7	63.8
 5273	Atal'ai High Priest	50		sunken-temple				
 5274	Ironfur Patriarch	48				1444	45.7	24.4
 5277	Nightmare Scalebane	49		sunken-temple				
@@ -14272,24 +13289,24 @@ ns.DATA.sources = {
 5395	Felgur Twocuts	44			H	1443	56.2	59.5
 5396	Captain Pentigast	42			A	1442	41.2	85.8
 5397	Uthek the Wise	44			AH	1443	36.2	79.1
-5398	Warug	44			AH	1443	74.9	68.1
+5398	Warug	44			AH	1443	75	68.2
 5402	Khan Hratha	42				1443	29.6	52
 5412	Gurda Wildmane	35			H	1443	56.2	59.6
 5413	Furen Longbeard	40			A	1453	64.5	37.4
 5414	Apothecary Faustin	40			H	1431	87.4	35.3
 5418	Deathstalker Zraedus	40			H	1431	87.7	35.7
 5435	Sand Shark	12				1411	64.5	37.3
-5461	Sea Elemental	47				1444	36.5	34.7
+5461	Sea Elemental	47				1444	45.4	67.9
 5477	Noboru the Cudgel	39				1435	54.9	34.1
-5485	Thistleshrub Rootshaper	49				1446	29.4	65.9
-5489	Brother Joshua	50			A	1453	49.4	45
-5492	Katherine the Pure	50			A	1453	48.5	49.2
-5495	Ursula Deline	40			A	1453	39.7	84.5
-5497	Jennea Cannon	40			A	1453	49.4	85.9
-5502	Shylamiir	35			A	1453	31.2	62.8
-5508	Strumner Flintheel	40			A	1419	66	17.3
-5509	Kathrum Axehand	30			A	1453	59.4	34
-5510	Thulman Flintcrag	30			A	1453	61.8	36.3
+5485	Thistleshrub Rootshaper	49				1446	29.5	67.6
+5489	Brother Joshua	50			A	1453	49.5	45.2
+5492	Katherine the Pure	50			A	1453	48.5	49.1
+5495	Ursula Deline	40			A	1453	39.9	84.2
+5497	Jennea Cannon	40			A	1453	49.5	85.8
+5502	Shylamiir	35			A	1453	31.5	62.6
+5508	Strumner Flintheel	40			A	1435	53.7	86.9
+5509	Kathrum Axehand	30			A	1453	59.3	33.8
+5510	Thulman Flintcrag	30			A	1453	62	36.6
 5591	Dar	40			H	1435	44.7	57
 5592	Tok'Kar	43			H	1435	81.2	80.9
 5593	Katar	45			H	1435	83.6	80.3
@@ -14329,7 +13346,7 @@ ns.DATA.sources = {
 5721	Dreamscythe	53	1	sunken-temple				
 5722	Hazzas	53	1	sunken-temple				
 5752	Corporal Melkins	39			A	1442	41.2	85.7
-5754	Zane Bradford	10			H	1458	69.7	27.4
+5754	Zane Bradford	10			H	1458	69.5	26.9
 5756	Deviate Venomwing	20		wailing-caverns				
 5760	Lord Azrethoc	40				1443	57	75.7
 5762	Deviate Moccasin	20		wailing-caverns				
@@ -14341,7 +13358,7 @@ ns.DATA.sources = {
 5770	Nara Wildmane	55			H	1456	75.7	31.2
 5771	Jugkar Grim'rod	40				1443	55.9	77.8
 5775	Verdan the Everliving	21	1	wailing-caverns				
-5783	Kalldan Felmoon	27			AH	1413	45.9	35.7
+5783	Kalldan Felmoon	27			AH	1411	1.2	74
 5785	Sister Hatelash	11				1412	37.2	22.6
 5787	Enforcer Emilgund	11				1412	40.8	26.3
 5797	Aean Swiftriver	25			A	1413	47.1	63
@@ -14349,14 +13366,14 @@ ns.DATA.sources = {
 5799	Hannah Bladeleaf	24			A	1413	47	62.2
 5800	Marcus Bel	24			A	1413	47	62.5
 5807	The Rake	10				1412	51.6	27.4
-5809	Watch Commander Zalaphil	9			A	1411	59.6	58.8
+5809	Watch Commander Zalaphil	9			A	1411	59.9	59
 5810	Uzzek	20			H	1413	61.4	21.1
-5812	Tumi	30			H	1454	82.3	23.5
+5812	Tumi	30			H	1454	82.6	23.6
 5816	Katis	30			H	1454	44.2	48.4
-5819	Mirelle Tremayne	30			H	1458	61.1	28.6
-5820	Gillian Moore	30			H	1458	70.2	58.2
-5821	Sheldon Von Croy	30			H	1458	70.3	29.2
-5822	Felweaver Scornn	11				1411	52.5	8.6
+5819	Mirelle Tremayne	30			H	1458	61.6	29
+5820	Gillian Moore	30			H	1458	70.3	58.2
+5821	Sheldon Von Croy	30			H	1458	70.4	28.9
+5822	Felweaver Scornn	11				1454	72.3	85.9
 5823	Death Flayer	11				1411	36.5	49.7
 5824	Captain Flat Tusk	11				1411	38.7	54
 5826	Geolord Mottle	9				1411	43.2	39.3
@@ -14369,21 +13386,21 @@ ns.DATA.sources = {
 5834	Azzere the Skyblade	25				1413	44.8	64.1
 5836	Engineer Whirleygig	19				1413	56.2	8.8
 5837	Stonearm	15				1413	42.1	26.1
-5838	Brokespear	17				1413	53.3	45.3
+5838	Brokespear	17				1411	22.7	84.5
 5841	Rocklance	17				1413	55.8	46
 5842	Takk the Leaper	19				1413	59.6	8.3
 5847	Heggin Stonewhisker	24			A	1413	47.1	84
-5848	Malgin Barleybrew	25			A	1413	49.6	84.3
+5848	Malgin Barleybrew	25			A	1445	27.2	58.6
 5849	Digger Flameforge	24			A	1413	47.5	85.5
 5851	Captain Gerogg Hammertoe	27			A	1413	49.6	83.9
 5855	Magma Elemental	46				1427	53.7	46.6
-5859	Hagg Taurenbane	26				1413	43.7	83
+5859	Hagg Taurenbane	26				1441	30	1.4
 5863	Geopriest Gukk'rok	19				1413	41.3	45.3
 5864	Swinegart Spearhide	22				1413	40.8	45.2
 5865	Dishu	13				1413	49.6	15.8
 5878	Thun'grim Firegaze	29			H	1413	57.2	30.3
-5880	Un'Thuwa	14			H	1411	56.2	75.1
-5885	Deino	40			H	1454	38.2	86.3
+5880	Un'Thuwa	14			H	1411	56.3	75.1
+5885	Deino	40			H	1454	38.5	86.2
 5892	Searn Firewarder	15			H	1454	38	37.6
 5900	Telf Joolam	35			H	1411	38.5	58.9
 5901	Islen Waterseer	37			AH	1413	65.8	43.8
@@ -14392,17 +13409,17 @@ ns.DATA.sources = {
 5907	Kranal Fiss	15			H	1413	55.9	20
 5911	Grunt Logmar	20			H	1413	44.6	59.2
 5912	Deviate Faerie Dragon	20	1	wailing-caverns				
-5928	Sorrow Wing	27				1442	50.4	35.6
+5928	Sorrow Wing	27				1442	49.3	36.2
 5930	Sister Riven	28				1442	29.6	69.4
 5931	Foreman Rigger	24				1442	65.7	45.5
 5932	Taskmaster Whipfang	22				1442	63	50.9
 5933	Achellios the Banished	31				1441	25.4	41.6
 5934	Heartrazor	32				1441	16.8	41.5
 5935	Ironeye the Invincible	37				1441	83.3	75.3
-5955	Tooga	45			AH	1446	67	25.4
+5955	Tooga	45			AH	1446	31.8	74.2
 5993	Helboar	52				1419	46.7	48.9
 6019	Hornizz Brimbuzzle	30				1443	47.7	61.8
-6028	Burkrum	30			H	1440	73.5	60.4
+6028	Burkrum	30			H	1440	73.5	60.3
 6031	Tormus Deepforge	30			A	1455	48.6	43
 6035	Razorfen Stalker	28		razorfen-kraul				
 6068	Warug's Bodyguard	35			AH	1443	75.3	68.1
@@ -14425,15 +13442,15 @@ ns.DATA.sources = {
 6180	Defias Raider	17				1415	41	80.2
 6181	Jordan Stilwell	30			A	1426	52.5	36.8
 6182	Daphne Stilwell	20			A	1436	41.5	88.8
-6190	Spitelash Warrior	46				1447	29.8	53.5
-6195	Spitelash Siren	50				1447	39.2	61.2
-6199	Blood Elf Reclaimer	52				1447	57.1	28.4
+6190	Spitelash Warrior	46				1447	35.7	62.7
+6195	Spitelash Siren	50				1447	48.8	66.7
+6199	Blood Elf Reclaimer	52				1447	57.9	30.4
 6206	Caverndeep Burrower	25		gnomeregan				
 6207	Caverndeep Ambusher	25		gnomeregan				
 6208	Caverndeep Invader	25				1415	43.2	53.3
 6211	Caverndeep Reaver	27		gnomeregan				
 6212	Dark Iron Agent	32		gnomeregan				
-6213	Irradiated Invader	24				1415	43.2	53.3
+6213	Irradiated Invader	24				1426	19.3	38.8
 6215	Chomper	30		gnomeregan				
 6220	Irradiated Horror	28		gnomeregan				
 6223	Leprous Defender	28		gnomeregan				
@@ -14455,7 +13472,7 @@ ns.DATA.sources = {
 6252	Acolyte Magaz	20			AH	1413	62.6	35.2
 6254	Acolyte Wytula	20			AH	1413	62.6	35.3
 6266	Menara Voidrender	50			AH	1413	62.5	35.5
-6301	Gorbold Steelhand	30			A	1439	38.1	41.2
+6301	Gorbold Steelhand	30			A	1448	20.8	15.6
 6329	Irradiated Pillager	25		gnomeregan				
 6391	Holdout Warrior	29		gnomeregan	A			
 6392	Holdout Medic	29		gnomeregan	A			
@@ -14480,17 +13497,17 @@ ns.DATA.sources = {
 6522	Andron Gant	15			H	1458	54.8	76
 6523	Dark Iron Rifleman	27				1437	48.8	16.4
 6546	Tabetha	62			AH	1445	45.9	57.1
-6548	Magus Tirth	51			AH	1441	78.2	75.7
+6548	Magus Tirth	51			AH	1441	78.3	75.7
 6575	Scarlet Trainee	30		scarlet-monastery				
 6577	Bingles Blastenheimer	16			A	1432	63.4	48
 6579	Shoni the Shilent	17			A	1453	62.5	34.1
-6583	Gruff	57				1449	39.1	74.7
+6583	Gruff	57				1451	98	80.5
 6584	King Mosh	60				1449	33.5	30.3
 6585	Uhk'loc	53				1449	68.5	12.7
-6707	Fahrad	60			AH	1416	84.5	80.3
-6733	Stonevault Basher	39				1418	65.3	45.2
-6740	Innkeeper Allison	30			A	1453	60.2	75.4
-6741	Innkeeper Norman	30			H	1458	67.2	38.1
+6707	Fahrad	60			AH	1424	82.7	18.7
+6733	Stonevault Basher	39				1418	64.4	45.5
+6740	Innkeeper Allison	30			A	1453	60.4	75.3
+6741	Innkeeper Norman	30			H	1458	67.7	37.9
 6768	Lord Jorach Ravenholdt	60				1416	86.1	79
 6789	Thistle Cub	9				1439	51.5	38.1
 6826	Talvash del Kissel	50			A	1455	36.1	3.8
@@ -14511,11 +13528,11 @@ ns.DATA.sources = {
 7011	Earthen Rocksmasher	42		uldaman				
 7012	Earthen Sculptor	42		uldaman				
 7016	Lady Vespira	22				1439	59.1	22.1
-7017	Lord Sinslayer	16				1439	55.9	35.7
+7017	Lord Sinslayer	16				1448	40.6	10
 7022	Venomlash Scorpid	39		uldaman				
 7023	Obsidian Sentinel	42	1	uldaman				
 7025	Blackrock Soldier	55				1428	42.4	55.4
-7026	Blackrock Sorcerer	55				1428	54.1	53.1
+7026	Blackrock Sorcerer	55				1428	50.5	61.3
 7030	Shadowforge Geologist	40		uldaman				
 7048	Scalding Broodling	53				1428	59.3	31.7
 7057	Digmaster Shovelphlange	38				1418	34.6	23.1
@@ -14530,7 +13547,7 @@ ns.DATA.sources = {
 7175	Stonevault Ambusher	35		uldaman				
 7206	Ancient Stone Keeper	44	1	uldaman				
 7228	Ironaya	40	1	uldaman				
-7231	Kelgruk Bloodaxe	60			H	1454	81.8	18.2
+7231	Kelgruk Bloodaxe	60			H	1454	81.9	18
 7234	Ferocitas the Dream Eater	8				1438	69.4	53.4
 7235	Gnarlpine Mystic	6				1438	68.8	52.5
 7246	Sandfury Shadowhunter	45		zulfarrak				
@@ -14547,11 +13564,11 @@ ns.DATA.sources = {
 7286	Zul'Farrak Zombie	43		zulfarrak				
 7290	Shadowforge Sharpshooter	43		uldaman				
 7291	Galgann Firehammer	45	1	uldaman				
-7311	Uthel'nay	40			H	1454	38.8	86.2
+7311	Uthel'nay	40			H	1454	39.2	86.3
 7313	Priestess A'moora	20			A	1457	36.3	85.9
 7317	Oben Rageclaw	40			A	1438	44.9	61.5
 7318	Rageclaw	10				1438	45.5	58.6
-7319	Lady Sathrah	12				1438	47.7	25.3
+7319	Lady Sathrah	12				1438	47.8	26.6
 7320	Stonevault Mauler	44		uldaman				
 7321	Stonevault Flameweaver	44		uldaman				
 7327	Withered Warrior	34		razorfen-downs				
@@ -14580,11 +13597,9 @@ ns.DATA.sources = {
 7361	Grubbis	32	1	gnomeregan				
 7407	Chief Engineer Bilgewhizzle	50				1446	52.3	28.4
 7432	Frostsaber Stalker	59				1452	50.1	15.3
-7443	Shardtooth Mauler	54				1452	56.8	39.3
-7444	Shardtooth Bear	53				1452	45.7	43.8
-7446	Rabid Shardtooth	59				1452	58	71
-7461	Hederine Initiate	57				1452	60.3	83.6
-7463	Hederine Slayer	57				1452	52.7	85.4
+7443	Shardtooth Mauler	54				1452	66.7	54.4
+7444	Shardtooth Bear	53				2482	44.3	0.1
+7446	Rabid Shardtooth	59				1447	30.4	9.7
 7506	Bloodmage Lynnore	53			AH	1419	50.6	14.2
 7572	Fallen Hero of the Horde	60			AH	1435	34.3	66
 7603	Leprous Assistant	28		gnomeregan				
@@ -14594,7 +13609,7 @@ ns.DATA.sources = {
 7608	Murta Grimgut	44		zulfarrak	AH			
 7623	Dispatch Commander Ruag	60			H	1435	47.8	55
 7643	Bengor	45			H	1435	45	57.2
-7683	Alessandro Luca	35			H	1458	58.1	55
+7683	Alessandro Luca	35			H	1458	58.6	54.7
 7724	Senior Surveyor Fizzledowser	44				1446	50.2	27.5
 7729	Spirit of Kirith	55			AH	1419	68.8	31.1
 7740	Gracina Spiritmight	55			A	1457	42	85.6
@@ -14629,9 +13644,9 @@ ns.DATA.sources = {
 7850	Kernobee	28		gnomeregan	AH			
 7852	Pratt McGrubben	55			A	1444	30.6	42.7
 7854	Jangdor Swiftstrider	49			H	1444	74.4	42.9
-7872	Death's Head Cultist	33				1413	47.3	89.4
+7872	Death's Head Cultist	33				1441	40.3	30
 7873	Razorfen Battleguard	33				1413	47.2	89.8
-7874	Razorfen Thornweaver	33				1413	47.3	91
+7874	Razorfen Thornweaver	33				1441	40.1	29.7
 7875	Hadoken Swiftstrider	45			H	1444	74.9	42.5
 7877	Latronicus Moonspear	57			A	1444	30.3	46.1
 7879	Quintis Jonespyre	55			A	1444	32.4	43.8
@@ -14643,10 +13658,10 @@ ns.DATA.sources = {
 7937	High Tinker Mekkatorque	63	1		A	1455	69	49.1
 7942	Faralorn	53			A	1444	30.6	43.4
 7950	Master Mechanic Castpipe	57			A	1455	69.9	48.2
-7953	Xar'Ti	50			H	1411	55.2	75.5
+7953	Xar'Ti	50			H	1411	55.3	75.5
 7956	Kindal Moonweaver	42			A	1444	65.9	45.7
 7957	Jer'kai Moonweaver	36			A	1444	65.9	45.6
-7976	Thalgus Thunderfist	30			A	1455	61.1	89.2
+7976	Thalgus Thunderfist	30			A	1455	61.5	89.4
 8021	Orwin Gizzmick	50			H	1444	75.6	44.3
 8022	Thadius Grimshade	50			A	1419	66.9	19.5
 8026	Thyn'tel Bladeweaver	60			A	1457	61.8	39.1
@@ -14657,11 +13672,10 @@ ns.DATA.sources = {
 8118	Lillian Singh	28			AH	1453	55.2	59
 8121	Jaxxil Sparks	24				1413	61.7	38.3
 8122	Kizzak Sparks	24			H	1454	74.8	27.7
-8125	Dirge Quikcleave	43				1446	52.6	28.1
 8127	Antu'sul	48	1	zulfarrak				
 8129	Wrinkle Goodsteel	40				1446	50.8	27.7
-8131	Blizrik Buckshot	43				1446	50.8	27.6
-8139	Jabbey	40				1446	67	22.1
+8131	Blizrik Buckshot	43				1446	50.7	27.5
+8139	Jabbey	40				1446	67	22
 8159	Worb Strongstitch	50			H	1444	74.7	42.6
 8179	Greater Healing Ward	43		zulfarrak				
 8201	Omgorn the Lost	50				1446	38.7	55.6
@@ -14674,15 +13688,15 @@ ns.DATA.sources = {
 8236	Muck Frenzy	14				1413	68.2	48.7
 8256	Curator Thorius	45			A	1455	70.6	13.2
 8284	Dorius Stonetender	45			A	1427	63.8	60.9
-8298	Akubar the Seer	54				1419	59.7	44.6
+8298	Akubar the Seer	54				1419	51.3	53.1
 8311	Slime Maggot	45		sunken-temple				
 8318	Atal'ai Slave	46		sunken-temple				
 8319	Nightmare Whelp	49		sunken-temple				
 8336	Hakkari Sapper	49		sunken-temple				
-8358	Hewa	30			H	1456	45.1	56.1
-8359	Ahanu	30			H	1456	45.2	55.5
-8360	Elki	30			H	1456	44.7	56.8
-8362	Kuruk	30			H	1456	38.6	64.2
+8358	Hewa	30			H	1456	45.6	56.6
+8359	Ahanu	30			H	1456	45.8	55.8
+8360	Elki	30			H	1456	45	56.6
+8362	Kuruk	30			H	1456	38.9	64.7
 8379	Archmage Xylem	60			AH	1447	29.5	40.3
 8384	Deep Lurker	47		sunken-temple				
 8392	Pilot Xiggs Fuselighter	45			A	1447	77.8	91.5
@@ -14699,10 +13713,10 @@ ns.DATA.sources = {
 8497	Nightmare Suppressor	49		sunken-temple				
 8503	Gibblewilt	11				1426	26.1	42.8
 8507	Tymor	35			A	1455	31.2	4.6
-8508	Gretta Ganter	10			A	1426	31.5	44.7
+8508	Gretta Ganter	10			A	1426	31.5	44.6
 8509	Squire Maltrake	52			AH	1427	39.1	39
 8516	Belnistrasz	36		razorfen-downs	AH			
-8538	Unseen Servant	55				1423	53.5	54.8
+8538	Unseen Servant	55				1423	52.9	55.8
 8567	Glutton	40	1	razorfen-downs				
 8576	Ag'tor Bloodfist	45			H	1447	22.3	51.6
 8578	Magus Rimtori	55				1447	59.5	31.4
@@ -14713,10 +13727,7 @@ ns.DATA.sources = {
 8584	Iverron	5			A	1438	54.6	33
 8587	Jediga	49			H	1447	22.4	51.5
 8659	Jes'rimon	50			H	1454	55.5	34
-8679	Knaz Blunderflame	42			AH	1434	50.8	35.8
-8716	Dreadlord	62				1419	36.7	71.4
-8717	Felguard Elite	61				1419	37.4	52.6
-8718	Manahound	60				1419	58.2	55.8
+8679	Knaz Blunderflame	42			AH	1434	51.1	35.2
 8737	Linken	40			AH	1449	44.7	8.1
 8878	Muuran	40			H	1443	55.6	56.5
 8879	Royal Historian Archesonus	50			A	1455	38.7	55.4
@@ -14754,9 +13765,9 @@ ns.DATA.sources = {
 8929	Princess Moira Bronzebeard	58	1	blackrock-depths				
 8932	Borer Beetle	50		blackrock-depths				
 8933	Cave Creeper	50		blackrock-depths				
-8956	Angerclaw Bear	46				1448	46.4	74
-8957	Angerclaw Grizzly	51				1448	54.9	26.2
-8958	Angerclaw Mauler	49				1448	43.5	64
+8956	Angerclaw Bear	46				1440	57.4	25.5
+8957	Angerclaw Grizzly	51				1452	24.7	45.5
+8958	Angerclaw Mauler	49				1448	43.8	67.6
 8977	Krom'Grul	54				1428	79.7	47.4
 8983	Golem Lord Argelmach	57	1	blackrock-depths				
 8997	Gershala Nightwhisper	20			A	1439	38.3	43.1
@@ -14789,7 +13800,7 @@ ns.DATA.sources = {
 9081	Galamav the Marksman	58			H	1418	5.9	47.7
 9082	Thal'trak Proudtusk	55			H	1418	3.4	48.1
 9084	Thunderheart	52			H	1418	3.3	48.2
-9087	Bashana Runetotem	35			H	1456	70.6	33.8
+9087	Bashana Runetotem	35			H	1456	71.1	34.2
 9096	Rage Talon Dragonspawn	58		blackrock-spire				
 9097	Scarshield Legionnaire	54		blackrock-spire				
 9098	Scarshield Spellbinder	54		blackrock-spire				
@@ -14850,12 +13861,12 @@ ns.DATA.sources = {
 9544	Yuka Screwspigot	51				1418	4.9	94.7
 9545	Grim Patron	48		blackrock-depths				
 9548	Cawind Trueaim	52			H	1444	74.9	45.7
-9549	Borand	30			H	1442	45.3	59.1
-9551	Starn	37			H	1441	44.9	50.5
+9549	Borand	30			H	1442	45.4	59.1
+9551	Starn	37			H	1441	44.9	50.7
 9552	Zanara	43			H	1413	53.9	69.6
-9553	Nadia Vernon	20			H	1421	44.9	39.4
+9553	Nadia Vernon	20			H	1421	45	39.3
 9554	Hammered Patron	48		blackrock-depths				
-9555	Mu'uta	35			H	1417	72.5	33.5
+9555	Mu'uta	35			H	1417	72.5	33.3
 9560	Marshal Maxwell	55			A	1428	84.6	69
 9561	Jalinda Sprig	57			A	1428	85.3	69.9
 9562	Helendis Riverhorn	55			A	1428	85.7	69
@@ -14865,7 +13876,7 @@ ns.DATA.sources = {
 9583	Bloodaxe Veteran	58		blackrock-spire				
 9596	Bannok Grimaxe	59	1	blackrock-spire				
 9598	Arei	56			A	1448	49.6	29.6
-9604	Gorgon'och	54				1428	78.8	42.1
+9604	Gorgon'och	54				1428	79.5	45.4
 9616	Laris Geardawdle	50			A	1455	75.5	23.3
 9619	Torwa Pathfinder	51			AH	1446	27.5	42.7
 9676	Tink Sprocketwhistle	24		gnomeregan	A			
@@ -14894,11 +13905,10 @@ ns.DATA.sources = {
 10083	Rage Talon Flamescale	58		blackrock-spire				
 10136	Chemist Fuely	30			H	1458	47.5	73
 10157	Moonkin Oracle	13				1439	45.8	51.7
-10181	Lady Sylvanas Windrunner	63	1		H	1458	58.1	91.8
 10182	Rexxar	62			H	1443	40.9	78.2
 10184	Onyxia	63	1	onyxias-lair				
 10202	Azurous	59				1452	66.7	53.8
-10216	Gubber Blump	15			A	1439	36	45
+10216	Gubber Blump	15			A	1448	18.5	19.9
 10219	Gwennyth Bly'Leggonde	21			A	1439	36.6	45.6
 10220	Halycon	59	1	blackrock-spire				
 10257	Bijou	58		blackrock-spire	AH			
@@ -14907,7 +13917,7 @@ ns.DATA.sources = {
 10264	Solakar Flamewreath	60	1	blackrock-spire				
 10267	Tinkee Steamboil	53				1428	65.2	24
 10268	Gizrul the Slavener	60	1	blackrock-spire				
-10293	Dulciea Frostmoon	51			A	1444	30.7	43.2
+10293	Dulciea Frostmoon	51			A	1444	30.8	43.2
 10299	Scarshield Infiltrator	54		blackrock-spire				
 10300	Ranshalla	58			A	1452	63	59.4
 10301	Jaron Stoneshaper	55			A	1452	52.1	30.4
@@ -14926,13 +13936,13 @@ ns.DATA.sources = {
 10361	Gruul Darkblade	50			H	1447	22.2	51.1
 10363	General Drakkisath	62	1	blackrock-spire				
 10366	Rage Talon Dragon Guard	60		blackrock-spire				
-10369	Trayexir	12			H	1411	56.4	73
+10369	Trayexir	12			H	1411	56.5	73.1
 10371	Rage Talon Captain	62		blackrock-spire				
 10372	Rage Talon Fire Tongue	60		blackrock-spire				
 10374	Spire Spider	57		blackrock-spire				
 10376	Crystal Fang	60	1	blackrock-spire				
 10379	Altsoba Ragetotem	40			H	1439	50.4	74.1
-10380	Sanuye Runetotem	15			H	1413	45.1	59
+10380	Sanuye Runetotem	15			H	1445	18.6	9.7
 10381	Ravaged Cadaver	56		stratholme				
 10382	Mangled Cadaver	55		stratholme				
 10385	Ghostly Citizen	56		stratholme				
@@ -14972,7 +13982,6 @@ ns.DATA.sources = {
 10438	Maleki the Pallid	61	1	stratholme				
 10439	Ramstein the Gorger	61	1	stratholme				
 10440	Baron Rivendare	62	1	stratholme				
-10460	Prospector Ironboot	48				1446	66.8	24
 10463	Shrieking Banshee	57		stratholme				
 10464	Wailing Banshee	58		stratholme				
 10468	Felnok Steelspring	54				1452	61.6	38.6
@@ -15013,7 +14022,7 @@ ns.DATA.sources = {
 10643	Mugglefin	23				1440	19.4	42.7
 10644	Mist Howler	22				1440	20.9	36.9
 10646	Lakota Windsong	30			H	1413	46.6	94.1
-10667	Chromie	63			AH	1422	39.4	66.8
+10667	Chromie	63			AH	1416	73.7	2.5
 10680	Summoned Blackhand Dreadweaver	59		blackrock-spire				
 10681	Summoned Blackhand Veteran	59		blackrock-spire				
 10683	Rookery Hatcher	58		blackrock-spire				
@@ -15021,6 +14030,7 @@ ns.DATA.sources = {
 10739	Mulgris Deepriver	55			AH	1422	53.6	64.7
 10740	Awbee	57		blackrock-spire	AH			
 10762	Blackhand Thug	60						
+10776	Pip Quickwit	60			AH			
 10778	Janice Felstone	5			AH	1422	38.3	54.1
 10781	Royal Overseer Bauhaus	40			H	1458	69.6	43.6
 10782	Royal Factor Bathrilor	40			A	1453	57.2	48.3
@@ -15040,7 +14050,7 @@ ns.DATA.sources = {
 10878	Herald Moonstalker	3			A	1457	34.4	41.4
 10879	Harbinger Balthazad	3			H	1458	63.1	53.4
 10880	Warcaller Gorlach	3			H	1454	48.2	66.1
-10881	Bluff Runner Windstrider	3			H	1456	40.8	54
+10881	Bluff Runner Windstrider	3			H	1456	44.3	58.8
 10899	Goraluk Anvilcrack	61	1	blackrock-spire				
 10901	Lorekeeper Polkelt	60	1	scholomance				
 10917	Aurius	60		stratholme	AH			
@@ -15061,27 +14071,27 @@ ns.DATA.sources = {
 11034	Lord Maxwell Tyrosus	62				1423	71.9	48.4
 11035	Betina Bigglezink	57				1423	71.6	50
 11036	Leonid Barthalomew the Revered	60				1423	71.8	48.5
-11038	Caretaker Alen	52				1423	69.7	53.8
+11038	Caretaker Alen	52				1423	69.9	53.7
 11039	Duke Nicholas Zverenhoff	60				1423	71.5	50
 11040	Watcher Brownell	30			A	1431	74.6	45.4
 11043	Crimson Monk	58		stratholme				
-11044	Doctor Martin Felben	25			H	1458	46.2	73.8
+11044	Doctor Martin Felben	25			H	1458	46.6	74.1
 11053	High Priestess MacDonnell	60			A	1422	42.9	84.4
 11055	Shadow Priestess Vandis	60			H	1420	83	71.8
 11058	Ezra Grimm	61	1	stratholme				
 11063	Carlin Redpath	58				1423	71.6	50
 11079	Wynd Nightchaser	62			A	1452	52	30.3
-11118	Innkeeper Vizzie	30				1452	61.3	38.9
+11118	Innkeeper Vizzie	30				1452	61.4	38.8
 11120	Crimson Hammersmith	60	1	stratholme				
 11121	Black Guard Swordsmith	61	1	stratholme				
-11137	Xai'ander	35			A	1440	35.7	52
+11137	Xai'ander	35			A	1442	73.9	7.5
 11140	Egan	59			AH	1423	11.4	26.5
 11143	Postmaster Malown	60	1	stratholme				
-11182	Nixxrak	54				1452	61.6	38
-11183	Blixxrak	55				1452	61.6	37.9
+11182	Nixxrak	54				1452	61.6	37.9
+11183	Blixxrak	55				1452	61.7	37.8
 11184	Wixxrak	51				1452	61.7	38
 11216	Eva Sarkhoff	54			AH	1422	70.2	73.7
-11218	Kerlonian Evershade	20			A	1439	43.8	76.1
+11218	Kerlonian Evershade	20			A	1448	28	55.8
 11257	Scholomance Handler	59		scholomance				
 11261	Doctor Theolen Krastinov	60	1	scholomance				
 11284	Dark Shade	58				1422	69	72.8
@@ -15095,10 +14105,9 @@ ns.DATA.sources = {
 11324	Searing Blade Warlock	13		ragefire-chasm				
 11339	Hakkari Shadow Hunter	61		zulgurub				
 11352	Gurubashi Berserker	62		zulgurub				
-11355	Gurubashi Warrior	54				1434	51.2	17.5
+11355	Gurubashi Warrior	54				1434	51.7	18.6
 11356	Gurubashi Champion	61		zulgurub				
 11357	Son of Hakkar	60		zulgurub				
-11380	Jin'do the Hexxer	63	1	zulgurub				
 11438	Bibbly F'utzbuckle	45				1443	62.3	39
 11451	Wildspawn Satyr	55		dire-maul				
 11452	Wildspawn Rogue	56		dire-maul				
@@ -15134,16 +14143,15 @@ ns.DATA.sources = {
 11518	Jergosh the Invoker	16	1	ragefire-chasm				
 11519	Bazzalan	16	1	ragefire-chasm				
 11520	Taragaman the Hungerer	16	1	ragefire-chasm				
-11536	Quartermaster Miranda Breechlock	58				1423	71.7	50.2
 11551	Necrofiend	58		scholomance				
 11554	Grazle	55			AH	1448	50.9	85
-11555	Gorn One Eye	55				1448	65.2	2.7
+11555	Gorn One Eye	55				1450	31.4	94.9
 11556	Salfa	55			AH	1448	68.3	6.1
-11557	Meilosh	55				1448	65.7	2.8
-11559	Outcast Necromancer	39				2652	32.4	28.2
-11561	Undead Ravager	37				1443	61	90.1
+11557	Meilosh	55				1452	25.6	31.9
+11559	Outcast Necromancer	39				2652	32.3	26.3
+11561	Undead Ravager	37				2652	30.4	30
 11562	Drysnap Crawler	33				1443	18.5	77.4
-11563	Drysnap Pincer	34				1443	21.6	78.1
+11563	Drysnap Pincer	34				1443	22.1	84.5
 11582	Scholomance Dark Summoner	58		scholomance				
 11583	Nefarian	63	1	blackwing-lair				
 11596	Smeed Scrabblescrew	45				1443	60.8	61.8
@@ -15152,13 +14160,11 @@ ns.DATA.sources = {
 11625	Cork Gizelton	38			AH	1443	60.3	38.2
 11626	Rigger Gizelton	36			AH	1443	40.5	79.4
 11662	Flamewaker Priest	62		molten-core				
-11663	Flamewaker Healer	60		molten-core				
-11664	Flamewaker Elite	62		molten-core				
-11680	Horde Scout	26			H	1440	70.6	82.9
+11680	Horde Scout	26			H	1411	6.7	10.8
 11682	Horde Grunt	29			H	1440	89.4	57.5
 11685	Maraudine Priest	40				1443	28.2	62.7
 11686	Ghostly Raider	40				1443	28.5	63.1
-11703	Graw Cornerstone	58			A	1427	41.3	74.8
+11703	Graw Cornerstone	58			A	1427	41.5	75
 11706	Adon	60			AH	1423	50.9	11.5
 11714	Marosh the Devious	16				1439	45.8	90.4
 11715	Talendria	45			A	1443	68.4	9
@@ -15168,48 +14174,36 @@ ns.DATA.sources = {
 11799	Tajarri	60				1450	36.5	40.2
 11801	Rabine Saturna	60				1450	51.6	45
 11802	Dendrite Starblaze	60				1450	56.1	30.5
-11811	Narain Soothfancy	45			AH	1446	65.3	18.6
 11820	Locke Okarr	28			H	1440	71.4	67.7
 11823	Vark Battlescar	10			H	1443	23.1	70.2
 11826	Kristy Grant	45			A	1441	7.6	18.4
-11832	Keeper Remulos	62				1450	36.1	41.8
 11833	Rahauro	20			H	1456	70.6	30.4
 11834	Maur Grimtotem	14		ragefire-chasm	AH			
 11835	Theodore Griffs	50			AH	1458	46.5	71.6
 11860	Maggran Earthbinder	30			H	1442	47.3	61.1
 11861	Mor'rogal	25			H	1442	47.1	64.1
-11862	Tsunaman	25			H	1442	47.3	64.2
 11863	Azore Aldamort	60				1443	38.8	27.1
 11864	Tammra Windfield	25			H	1442	47.4	58.4
 11872	Myranda the Hag	58			AH	1422	50.8	77.9
-11874	Masat T'andr	44			AH	1435	26.3	31.5
+11874	Masat T'andr	44			AH	1435	26.5	31.5
 11878	Nathanos Blightcaller	62			H	1423	22.2	63.5
-11880	Twilight Avenger	57				1451	24.9	35.2
-11881	Twilight Geolord	58				1451	26	34.6
+11880	Twilight Avenger	57				1451	19.6	88.7
+11881	Twilight Geolord	58				1451	20.7	88.4
 11882	Twilight Stonecaller	59				1451	26.4	32.9
-11883	Twilight Master	59				1451	19.2	83.6
+11883	Twilight Master	59				1451	20.3	85.1
 11898	Crusader Lord Valdelmar	60				1423	75.2	71.2
 11936	Artist Renfray	12			AH	1422	65.7	75.4
 11939	Umber	55				1450	44.9	35.6
 11949	Captain Balinda Stonehearth	61			A	1459	48.8	40.5
-11981	Flamegor	63	1	blackwing-lair				
-11982	Magmadar	63	1	molten-core				
-11983	Firemaw	63	1	blackwing-lair				
-11988	Golemagg the Incinerator	63	1	molten-core				
-12017	Broodlord Lashlayer	63	1	blackwing-lair				
-12021	Daeolyn Summerleaf	51				1450	45.1	34.5
-12023	Kharedon	51				1450	56.4	30
-12024	Meliri	49				1450	51.2	42.5
-12027	Tukk	30			H	1443	24.9	71.7
+12021	Daeolyn Summerleaf	51				1450	45.2	34.7
+12023	Kharedon	51				1450	56.6	30
+12024	Meliri	49				1450	51.2	42.3
+12027	Tukk	30			H	1443	24.9	71.8
 12029	Narianna	51				1450	53.3	42.7
-12031	Mai'Lahii	30			H	1443	22.6	71.9
-12045	Hae'Wilani	30			H	1443	25.7	70.9
-12056	Baron Geddon	63	1	molten-core				
-12057	Garr	63	1	molten-core				
+12031	Mai'Lahii	30			H	1443	22.6	72
+12045	Hae'Wilani	30			H	1443	25.8	71
 12096	Stormpike Quartermaster	55			A	1459	43.1	17.6
 12097	Frostwolf Quartermaster	55			H	1459	46.6	84.2
-12098	Sulfuron Harbinger	63	1	molten-core				
-12118	Lucifron	63	1	molten-core				
 12128	Crimson Elite	60				1422	51.9	23.8
 12138	Lunaclaw	12				1413	42	60.8
 12201	Princess Theradras	51	1	maraudon				
@@ -15219,22 +14213,15 @@ ns.DATA.sources = {
 12237	Meshlok the Harvester	48	1	maraudon				
 12246	Super-Seller 680	36			AH	1443	40.5	79.3
 12258	Razorlash	48	1	maraudon				
-12259	Gehennas	63	1	molten-core				
-12264	Shazzrah	63	1	molten-core				
 12319	Burning Blade Toxicologist	14				1413	48.3	18.9
 12320	Burning Blade Crusher	13				1413	48.3	18.9
 12321	Stormscale Toxicologist	15				1439	54.9	33
-12396	Doomguard Commander	61				1419	44.2	74
 12397	Lord Kazzak	63	1			1419	35.5	75
 12425	Flint Shadowmore	60			A	1422	43.6	84.5
 12431	Gorefang	13				1421	51.4	18.4
 12432	Old Vicejaw	14				1421	51.4	63.4
 12433	Krethis Shadowspinner	15				1421	35.6	9.5
-12435	Razorgore the Untamed	63	1	blackwing-lair				
-12457	Blackwing Spellbinder	62		blackwing-lair				
-12459	Blackwing Warlock	61		blackwing-lair				
 12460	Death Talon Wyrmguard	63	1	blackwing-lair				
-12461	Death Talon Overseer	62		blackwing-lair				
 12463	Death Talon Flamescale	62		blackwing-lair				
 12496	Dreamtracker	62				1425	62.9	25.8
 12580	Reginald Windsor	63			A	1453	73.6	91.1
@@ -15244,33 +14231,25 @@ ns.DATA.sources = {
 12736	Je'neu Sancrea	25			H	1440	11.5	34.3
 12737	Mastok Wrilehiss	30			H	1440	73.6	60
 12757	Karang Amakkar	35			H	1440	11.8	34.5
-12781	Master Sergeant Biggins	55			AH	1453	75.1	67.4
-12782	Captain O'Neal	55			AH	1453	74.3	67.7
 12858	Torek	24			H	1440	68.3	75.3
 12860	Duriel Moonfire	24			A	1440	64.6	75.3
-12865	Ambassador Malcin	36				1413	47.3	91.1
+12865	Ambassador Malcin	36				1441	42.3	30
 12876	Baron Aquanis	28	1	blackfathom-deeps				
 12902	Lorgus Jett	26	1	blackfathom-deeps				
-12959	Nergal	52			AH	1449	43.2	7.8
+12959	Nergal	52			AH	1449	43.3	7.7
 12960	Christi Galvanis	40			A	1442	41.1	82.1
 12976	Kolkar Waylayer	33				1443	67.7	52
-13020	Vaelastrasz the Corrupt	63	1	blackwing-lair	AH			
 13021	Warpwood Crusher	56		dire-maul				
 13036	Gordok Mastiff	57		dire-maul				
 13155	Deathstalker Agent	40			H	1437	51.4	59.2
 13157	Makasgar	12				1411	61.5	66.3
 13196	Phase Lasher	54		dire-maul				
-13216	Gaelden Hammersmith	55			A	1459	44.3	18.3
-13217	Thanthaldis Snowgleam	58			A	1416	39.4	81.6
-13218	Grunnda Wolfheart	54			H	1459	49.3	82.5
-13219	Jekyll Flandring	58			H	1416	62.7	59.3
 13220	Layo Starstrike	55				1449	22.9	17.5
 13256	Lokholar the Ice Lord	63	1		H			
-13278	Duke Hydraxis	60			AH	1447	79.3	73.7
 13280	Hydrospawn	57	1	dire-maul				
 13282	Noxxion	48	1	maraudon				
 13320	Commander Karl Philips	61			A	1459	50.6	31.5
-13417	Sagorne Creststrider	50			H	1454	38.3	36
+13417	Sagorne Creststrider	50			H	1454	38.7	35.9
 13419	Ivus the Forest Lord	63	1		A			
 13456	Noxxion's Spawn	46		maraudon				
 13596	Rotgrip	50	1	maraudon				
@@ -15278,16 +14257,11 @@ ns.DATA.sources = {
 13656	Willow	45			AH	1443	62.1	39.5
 13698	Keeper Marandis	43				1442	38.5	85.5
 13699	Selendra	40				1443	26.9	77.7
-13717	Centaur Pariah	42			AH	1443	46.1	86.4
-13718	The Nameless Prophet	41				1443	28.1	63
+13717	Centaur Pariah	42			AH	2652	2.9	18
+13718	The Nameless Prophet	41				1443	28.2	64.2
 13738	Veng	47	1	maraudon				
 13739	Maraudos	46	1	maraudon				
-13816	Prospector Stonehewer	61			A	1416	40.7	79.6
-13817	Voggah Deathgrip	61			H	1416	63.8	60.5
-13840	Warmaster Laggrond	59			H	1416	62.2	59.1
-13841	Lieutenant Haggerdin	61			A	1416	39.5	81.3
 13996	Blackwing Technician	60	1	blackwing-lair				
-14020	Chromaggus	63	1	blackwing-lair				
 14221	Gravis Slipknot	36				1416	58.2	41.9
 14222	Araga	35				1416	32.3	85.3
 14225	Prince Kellen	33				1443	73.5	14.4
@@ -15295,18 +14269,18 @@ ns.DATA.sources = {
 14242	Sulhasa	20			H	1413	47.8	77.6
 14266	Shanda the Spinner	19				1432	78.1	52.4
 14267	Emogg the Crusher	19				1432	69.3	23.4
-14268	Lord Condar	16				1432	77.7	73.6
+14268	Lord Condar	16				1418	65.9	2.6
 14269	Seeker Aqualon	21				1433	48.6	54.1
-14270	Squiddic	19				1433	32.2	56.4
+14270	Squiddic	19				1433	44.2	72.1
 14271	Ribchaser	17				1433	9.7	61.9
 14272	Snarlflare	18				1433	37.3	32.6
-14275	Tamra Stormpike	28			A	1417	11	50.5
+14275	Tamra Stormpike	28			A	1424	72.3	82.4
 14277	Lady Zephris	33				1424	58.6	70.8
 14278	Ro'Bark	28				1424	62.6	63.7
 14279	Creepthess	24				1424	39.1	52.8
 14280	Big Samras	27				1424	70.5	26.1
 14281	Jimmy the Bleeder	23				1416	48.6	79
-14301	Brinna Valanaar	43			A	1447	11.9	78.3
+14301	Brinna Valanaar	43			A	1447	12	78.4
 14303	Petrified Guardian	57		dire-maul				
 14321	Guard Fengus	59	1	dire-maul				
 14322	Stomper Kreeg	59	1	dire-maul				
@@ -15316,21 +14290,20 @@ ns.DATA.sources = {
 14326	Guard Mol'dar	59	1	dire-maul				
 14327	Lethtendris	57	1	dire-maul				
 14340	Alshirr Banebreath	54				1448	40.3	85.2
-14347	Highlord Demitrian	62			AH	1444	52.7	81.8
 14349	Pimgib	56	1	dire-maul				
 14355	Azj'Tordin	60				1444	76.9	37.4
 14357	Lake Thresher	25				1433	37.3	64.4
 14358	Shen'dralar Ancient	60		dire-maul				
 14368	Lorekeeper Lydros	60		dire-maul				
 14399	Arcane Torrent	59		dire-maul				
-14425	Gnawbone	24				1437	31	31.1
+14425	Gnawbone	24				1437	38.9	34.1
 14428	Uruson	7				1438	67.9	59.4
 14429	Grimmaw	11				1438	40.1	80
-14430	Duskstalker	9				1438	59.2	75.9
+14430	Duskstalker	9				1438	58.1	76.6
 14431	Fury Shelda	8				1438	34.4	34.7
 14432	Threggil	6				1438	52	50.5
 14446	Fingat	43				1419	71.4	15
-14448	Molt Thorn	42				1435	27.1	45.5
+14448	Molt Thorn	42				1435	28.4	52.5
 14450	Orphan Matron Nightingale	10			A	1453	56.2	54.2
 14454	The Windreaver	60				1451	28.7	26.9
 14457	Princess Tempestria	60				1452	55	41.6
@@ -15342,154 +14315,64 @@ ns.DATA.sources = {
 14479	Twilight Lord Everun	60				1451	18.3	85.8
 14487	Gluggle	37				1434	34.8	22.7
 14506	Lord Hel'nurath	62	1	dire-maul				
-14508	Short John Mithril	47			AH	1434	29.6	47.4
 14516	Death Knight Darkreaver	62	1	scholomance				
 14519	Aspect of Corruption	59		scholomance				
 14520	Aspect of Malice	60		scholomance				
-14581	Sergeant Thunderhorn	55			AH	1454	36.7	66.9
-14601	Ebonroc	63	1	blackwing-lair				
-14624	Master Smith Burninate	52				1427	38.5	28.6
+14624	Master Smith Burninate	52				1427	38.8	28.5
 14627	Hansel Heavyhands	53				1427	38.5	27.8
-14637	Zorbin Fandazzle	40			AH	1444	44.7	43.4
+14637	Zorbin Fandazzle	40			AH	1444	44.8	43.4
 14682	Sever	25	1	shadowfang-keep				
 14684	Balzaphon	60	1	stratholme				
 14686	Lady Falther'ess	40		razorfen-downs	AH			
 14690	Revanchion	60		dire-maul				
 14693	Scorn	34	1	scarlet-monastery				
-14731	Lard	48			H	1425	78	81.4
+14731	Lard	48			H	1425	78.1	81.4
 14736	Primal Torntusk	60			H	1425	78.1	81.2
-14738	Otho Moji'ko	40			H	1425	79.2	79.1
-14741	Huntsman Markhor	45			H	1425	79	79.2
-14753	Illiyana Moonblaze	55			A	1440	61.5	83.9
-14754	Kelm Hargunth	55			H	1413	46.7	8.4
+14738	Otho Moji'ko	40			H	1425	79.4	79.1
+14741	Huntsman Markhor	45			H	1425	79.2	79.5
 14757	Elder Torntusk	48			H	1417	83.5	16.6
-14828	Gelvas Grimegate	25				1429	41.5	69
-14846	Lhara	35				1412	37.4	44.9
-14887	Ysondre	63	1			1425	63.2	24.4
-14888	Lethon	63	1			1425	63.2	24.4
+14828	Gelvas Grimegate	25				1429	41.5	68.9
+14846	Lhara	35				1429	41.2	69.9
 14889	Emeriss	63	1			1425	63.2	24.4
 14890	Taerar	63	1			1425	63.2	24.4
-14902	Jin'rokh the Breaker	60				1434	15.3	14.4
-14903	Al'tabim the All-Seeing	60				1434	15.3	16.1
-14904	Maywiki of Zuldazar	60				1434	15.3	16
-14905	Falthir the Sightless	60				1434	14.1	13.7
-14910	Exzhal	60				1434	15.3	15.6
 15077	Riggle Bassbait	50			AH	1434	27.4	76.9
-15078	Jang	50			AH	1434	27.4	76.9
+15078	Jang	50			AH	1434	26.7	76.4
 15079	Fishbot 5000	50			AH	1434	27.3	76.9
 15114	Gahz'ranka	63	1	zulfarrak				
-15126	Rutherford Twing	55			H	1417	73.3	29.7
-15127	Samuel Hawke	55			A	1417	46	45.4
 15170	Rutgar Glyphshaper	60			AH	1451	41.3	88.5
 15171	Frankal Stonebridge	60			AH	1451	40.8	88.9
 15174	Calandrath	54				1451	51.9	39.2
-15176	Vargus	57				1451	51.2	38.9
-15180	Baristolth of the Shifting Sands	60				1451	49.5	36.5
 15181	Commander Mar'alith	62				1451	49.2	34.2
 15183	Geologist Larksbane	60				1451	49.6	37.3
 15189	Beetix Ficklespragg	56			AH	1451	51.7	38.7
 15190	Noggle Ficklespragg	55			AH	1451	51.6	38.5
-15192	Anachronos	61	1			1446	65.3	50
 15201	Twilight Flamereaver	60				1451	71.9	13.6
-15203	Prince Skaldrenox	63	1			1451	18.6	83.5
 15207	The Duke of Fathoms	62				1451	17.2	84.8
-15213	Twilight Overlord	59				1451	66.2	21.3
-15229	Vekniss Soldier	61		ahnqiraj-temple				
-15230	Vekniss Warrior	61		ahnqiraj-temple				
-15233	Vekniss Guardian	61		ahnqiraj-temple				
-15235	Vekniss Stinger	62		ahnqiraj-temple				
-15236	Vekniss Wasp	60		ahnqiraj-temple				
-15240	Vekniss Hive Crawler	62		ahnqiraj-temple				
-15246	Qiraji Mindslayer	61		ahnqiraj-temple				
-15247	Qiraji Brainwasher	61		ahnqiraj-temple				
-15249	Qiraji Lasher	61		ahnqiraj-temple				
-15250	Qiraji Slayer	61		ahnqiraj-temple				
-15252	Qiraji Champion	63		ahnqiraj-temple				
-15262	Obsidian Eradicator	60		ahnqiraj-temple				
-15263	The Prophet Skeram	63	1	ahnqiraj-temple				
-15264	Anubisath Sentinel	61		ahnqiraj-temple				
+15213	Twilight Overlord	59				1451	66.2	22.3
 15270	Huum Wildmane	60				1451	48.6	37.9
-15275	Emperor Vek'nilash	63	1	ahnqiraj-temple				
-15276	Emperor Vek'lor	63	1	ahnqiraj-temple				
-15277	Anubisath Defender	62		ahnqiraj-temple				
-15282	Aurel Goldleaf	60				1451	52	38.2
-15299	Viscidus	63	1	ahnqiraj-temple				
-15305	Lord Skwol	63	1			1451	18.6	83.5
-15311	Anubisath Warder	63		ahnqiraj-temple				
-15312	Obsidian Nullifier	61		ahnqiraj-temple				
-15315	Mylini Frostmoon	55			A	1448	62.4	25.7
-15340	Moam	63	1	ruins-of-ahnqiraj				
-15362	Malfurion Stormrage	1	1					
-15369	Ayamiss the Hunter	63	1	ruins-of-ahnqiraj				
-15370	Buru the Gorger	63	1	ruins-of-ahnqiraj				
-15378	Merithra of the Dream	63	1	ahnqiraj-temple	AH			
-15379	Caelestrasz	63	1	ahnqiraj-temple	AH			
-15380	Arygos	63	1	ahnqiraj-temple	AH			
-15385	Colonel Zerran	63		ruins-of-ahnqiraj				
-15386	Major Yeggeth	63		ruins-of-ahnqiraj				
-15388	Major Pakkon	63		ruins-of-ahnqiraj				
-15389	Captain Drenn	63		ruins-of-ahnqiraj				
-15390	Captain Xurrem	63		ruins-of-ahnqiraj				
-15391	Captain Qeez	63		ruins-of-ahnqiraj				
-15392	Captain Tuubid	63		ruins-of-ahnqiraj				
+15315	Mylini Frostmoon	55			A	2482	29.5	6.9
 15395	Nafien	55			AH	1448	64.7	8.1
-15481	Spirit of Azuregos	63	1			1447	53	81.7
-15498	Windcaller Yessendra	55				1451	52.1	38.2
-15499	Warden Haro	56				1451	51.1	38.9
-15500	Keyl Swiftclaw	60				1451	51.8	39.5
-15502	Andorgos	60		ahnqiraj-temple	AH			
-15503	Kandrostrasz	60		ahnqiraj-temple	AH			
-15504	Vethsera	60		ahnqiraj-temple	AH			
-15509	Princess Huhuran	63	1	ahnqiraj-temple				
-15510	Fankriss the Unyielding	63	1	ahnqiraj-temple				
-15511	Lord Kri	63	1	ahnqiraj-temple				
-15516	Battleguard Sartura	63	1	ahnqiraj-temple				
-15517	Ouro	63	1	ahnqiraj-temple				
-15540	Windcaller Kaldon	60				1451	50	36.4
 15541	Twilight Marauder Morna	60				1451	57.6	17.9
 15542	Twilight Marauder	58				1451	57.1	17.5
-15543	Princess Yauj	63	1	ahnqiraj-temple				
-15544	Vem	63	1	ahnqiraj-temple				
-15624	Forest Wisp	8			AH	1438	37.6	47.9
-15693	Jonathan the Revelator	61			AH	1451	25.9	91
-15727	C'Thun	63	1	ahnqiraj-temple				
-15807	Minor Anubisath Warbringer	25				1413	44.7	74.4
+15807	Minor Anubisath Warbringer	25				1445	17.7	39.4
 15810	Eroded Anubisath Warbringer	16				1413	45.4	63.3
 15811	Faltering Silithid Flayer	11				1413	45.4	63.3
 15812	Qiraji Officer	18				1413	45.4	63.3
 15813	Qiraji Officer Zod	20				1413	45.4	63.3
 15818	Lieutenant General Nokhor	63	1			1446	33.5	55.8
-15928	Thaddius	63	1	naxxramas				
-15931	Grobbulus	63	1	naxxramas				
-15932	Gluth	63	1	naxxramas				
-15936	Heigan the Unclean	63	1	naxxramas				
-15952	Maexxna	63	1	naxxramas				
-15953	Grand Widow Faerlina	63	1	naxxramas				
-15954	Noth the Plaguebringer	63	1	naxxramas				
-15956	Anub'Rekhan	63	1	naxxramas				
-15979	Tomb Horror	61		naxxramas				
-15981	Naxxramas Acolyte	61		naxxramas				
-15989	Sapphiron	63	1	naxxramas				
-15990	Kel'Thuzad	63	1	naxxramas				
 16003	Deathguard Tor	5			H	1420	60.7	59.5
 16007	Orok Deathbane	5			H	1454	51.3	70.2
 16008	Temma of the Wells	5			H	1456	44.8	60.1
-16011	Loatheb	63	1	naxxramas				
 16012	Mokvar	60			H	1454	35	38.3
 16013	Deliana	60			A	1455	43.5	52.6
 16014	Mux Manascrambler	60				1446	52.4	27.3
 16016	Anthion Harmon	60			AH	1423	26.1	11.3
-16028	Patchwerk	63	1	naxxramas				
 16031	Ysida Harmon	60		stratholme				
 16032	Falrin Treeshaper	60		dire-maul				
 16033	Bodley	60			AH	1427	39.8	96.5
 16042	Lord Valthalak	63	1	blackrock-spire				
-16060	Gothik the Harvester	63	1	naxxramas				
-16061	Instructor Razuvious	63	1	naxxramas				
-16067	Skeletal Steed	61		naxxramas				
 16073	Spirit of Lord Valthalak	63			AH			
 16080	Mor Grayhoof	60	1	blackrock-spire				
-16091	Dirk Thunderwood	60				1451	52.1	39.1
 16095	Gnashjaw	60						
 16097	Isalien	60	1	dire-maul				
 16101	Jarien	59		stratholme				
@@ -15497,39 +14380,21 @@ ns.DATA.sources = {
 16106	Evert Sorisam	5			A	1453	50.5	60.8
 16108	Fenstad Argyle	5			H	1458	66.7	44.7
 16109	Mara Rennick	5			H	1458	70.7	29.2
-16112	Korfax, Champion of the Light	60				1423	72	48.5
-16113	Father Inigo Montoy	60				1423	71.7	48.6
-16115	Commander Eligor Dawnbringer	60				1423	71.7	48.6
-16116	Archmage Angela Dosantos	60				1423	71.7	48.7
 16118	Kormok	58	1	scholomance				
-16131	Rohan the Assassin	60				1423	71.6	48.9
-16132	Huntsman Leopold	60				1423	71.7	48.9
-16133	Mataus the Wrathcaster	60				1423	71.6	48.7
-16134	Rimblat Earthshatter	60				1423	71.3	49.4
-16135	Rayne	60				1423	71.4	49.4
-16145	Deathknight Captain	61		naxxramas				
-16194	Unholy Axe	61		naxxramas				
-16216	Unholy Swords	61		naxxramas				
-16243	Plague Slime	61		naxxramas				
 16284	Argent Medic	57				1423	70.8	48.2
-16361	Commander Thomas Helleran	55				1423	71.2	50.6
-16376	Craftsman Wilhelm	57				1423	71.2	49.9
-16448	Plagued Deathhound	61		naxxramas				
-16449	Spirit of Naxxramas	61		naxxramas				
-16452	Necro Knight Guardian	62		naxxramas				
-16786	Argent Quartermaster	1				1455	29.5	60.7
-16787	Argent Outfitter	1				1454	52.6	73.7
 16788	Festival Flamekeeper	60			H	1438	56.6	91.9
 16817	Festival Loremaster	60			A	1438	56.5	92.2
-28989	Aemara	35			A	1416	17	71.5
-28990	Anthony Durain	26			A	1416	20.1	63.7
-29049	Arille Azuregaze	26			AH	1416	18.3	65.6
+16818	Festival Talespinner	60			H	1454	42.8	35
+17804	Squire Rowe	52			A	1453	74.1	90.5
+28989	Aemara	35			A	1416	17.2	71.5
+28990	Anthony Durain	26			A	1416	20.2	63.7
+29049	Arille Azuregaze	26			AH	1416	18.5	65.7
 32337	Christi Stockton	35				1416	20.1	67.3
 34365	Orphan Matron Aria	45			A	1416	21.6	73
 40833	Tiala Whitemane	60			AH	2482	68.8	50.6
-41861	Fayran Elthas	60			AH	2482	68.7	44.1
+41861	Fayran Elthas	60			AH	2482	68.7	46.8
 43411	Lenedil Moonwing	60			AH	2482	70.9	50.8
-205729	Boarton Shadetotem	30			H	1456	39.4	65.6
+205729	Boarton Shadetotem	30			H	1456	39.4	65.8
 211022	Owen Thadd	40			H	1458	73.4	33.2
 211965	Carrodin	25				1437	46.9	63.2
 215643	Tokal	35			AH	1434	27	77.3
@@ -15539,10 +14404,10 @@ ns.DATA.sources = {
 218230	Wendel Mathers	25			AH	1434	44.2	8
 220076	Witch Doctor Zum'rah	46		zulfarrak				
 221985	Tyrisius	40			AH	1444	57.2	68.9
-227853	Pix Xizzix	60			AH	1434	28.5	75.8
+227853	Pix Xizzix	60			AH	1434	28.5	75.9
 228216	Nami	60			AH	1452	61.3	36.9
-230317	Mokvar	60			H	1454	34.7	38.1
-230319	Deliana	60			A	1455	43.6	52.7
+230317	Mokvar	60			H	1454	35	38.3
+230319	Deliana	60			A	1455	43.6	52.6
 235903	Ekkal	50			AH	1447	41.9	38.9
 235906	Elder Bramblesnap	55				1447	41.7	19.5
 235909	Furze	50				1447	45.3	22.3
@@ -15550,12 +14415,12 @@ ns.DATA.sources = {
 236770	Korsa	50				1447	63	21.4
 239822	Commander Truesong	45			A	1447	11.8	78.3
 239831	Saria Fairmoon	55				1447	50.5	42.6
-240482	Berdun Cliffbrew	45			A	1447	12.5	77.3
-243815	Sebelia	60			AH	2482	70.9	51.4
-243855	Toron Rockhoof	60			AH	2482	68.8	47.4
+240482	Berdun Cliffbrew	45			A	1447	12.6	77.4
+243815	Sebelia	60			AH	2482	70.9	51.5
+243855	Toron Rockhoof	60			AH	2482	68.9	48.4
 244425	Barkskin Matriarch	57			AH	2482	31.4	58.7
 244511	Zet'gan	60			H	2482	13.9	54.7
-244512	Ortak Lomgok	60			H	2482	12.9	52.7
+244512	Ortak Lomgok	60			H	2482	12.9	52.8
 244517	Sefira Everbright	60			A	2482	15.6	54.7
 245999	Arcane Anomaly		1	city-of-dalaran				
 246003	Fel Ancient		1	city-of-dalaran				
@@ -15579,7 +14444,7 @@ ns.DATA.sources = {
 247206	Impaan the Imprisoner		1	blackmaw-hold				
 247207	Blackmaw Behemoth		1	blackmaw-hold				
 247209	Elder Shaman Bloodmane		1	blackmaw-hold				
-247226	Kelsey Fargo	60			A	1429	47.1	32.3
+247226	Kelsey Fargo	60			A	1429	47.2	32.2
 247231	Unbound Spirit		1	blackmaw-hold				
 247234	Varrox Bleakhoof		1	blackmaw-hold				
 247235	Legashi Subjugator			blackmaw-hold				
@@ -15588,11 +14453,11 @@ ns.DATA.sources = {
 247473	Izvi Gildfizz	50			H	1447	22.4	51.9
 248366	Fraxinus	60			AH	2482	53.5	84.5
 248367	Hyacinth	60			AH	2482	54	84.3
-248415	Tordrin Sternblade	5			A	1429	51.1	40.7
+248415	Tordrin Sternblade	5			A	1429	51.2	40.8
 248419	Mirt	1			AH	2482	15.8	52.7
 248755	Lumina Windsinger	20			H	1421	65.6	23.5
 248840	Trevan Rol	20			H	1421	43.3	41
-249235	Kaylaena Springwhisper	60			AH	2482	60	61.4
+249235	Kaylaena Springwhisper	60			AH	2482	60.1	61.2
 249363	Yala Windwatcher	5			AH	2521	47.2	21.9
 249549	Fenwick Togglespring	57			A	2482	25.2	76.2
 249551	Blackthorne Cultist	60				2482	72.4	40.4
@@ -15615,70 +14480,72 @@ ns.DATA.sources = {
 250630	Plague Ghoul			ruins-of-lordaeron				
 250631	The Abandoned		1	ruins-of-lordaeron				
 250657	Rath'mael		1	ruins-of-lordaeron				
-250660	The Baron			ruins-of-lordaeron				
+250660	The Baron		1	ruins-of-lordaeron				
 250686	Tabitha Heartweaver	25			H	1421	44.5	42.9
 250936	Den'dralass	12				2521	52.9	42.1
 251001	Deathguard Kristof	55			H	1420	65.1	60.2
-251145	Al'Aketh Brute	4				2521	37.3	33.1
-251160	Al'Aketh Convert	2				2521	47.4	19.8
-251291	Hippogryph Youth	6				2521	40.2	54.3
+251145	Al'Aketh Brute	4				2665	37.5	35.3
+251160	Al'Aketh Convert	2				2665	47.2	21.8
+251291	Hippogryph Youth	6				2665	36.3	59.3
 251361	Rorian the Dayseeker	20			AH	2521	42	23.4
 251362	Ailee Farheart	1			AH	2521	42.8	23.5
-251364	Destin Thriceforged	5			AH	2521	43.4	23.5
-251365	Jolee Brightmeadows	5			AH	2521	43.4	23.6
+251364	Destin Thriceforged	5			AH	2665	43.4	23.5
+251365	Jolee Brightmeadows	5			AH	2665	43.5	23.6
 251366	Aetheen of the Gales	10			AH	2521	42.7	23.6
 251368	Elatrell Featherlight	20			AH	2521	43.4	24.8
 251402	Cirrusfly Soldier	2				2521	47.8	28.2
 251523	Constable Aonda	20			AH	2521	45.6	45.5
-251537	Uualia Suncrest	5			AH	2521	42.7	24.4
-251684	Strange Hermit	10			AH	2521	54	38.9
+251537	Uualia Suncrest	5			AH	2665	42.7	24.5
+251684	Strange Hermit	10			AH	2665	54	38.9
 251903	Rathiril Sunlance	20			A	2521	45	46.3
 251904	Sania Silverstream	7			AH	2521	44.8	45.4
 251955	Lucian Trias	28			A	1416	20.4	67.6
-251965	Fevrath Skyhammer	5			AH	2521	43.3	23.5
+251965	Fevrath Skyhammer	5			AH	2665	43.4	23.4
 251968	Ayessa Dawnsinger	9999			H	2521	59.1	79.8
 251975	Harold Winston	26			A	1416	18.1	62
-251976	Tiffany Cartier	26			A	1416	18.1	62.1
-251980	Rueben Lauren	26			A	1416	15.8	65.2
+251976	Tiffany Cartier	26			A	1416	18	62.1
+251980	Rueben Lauren	26			A	1416	15.9	65.2
 251981	Sheddle Glossgleam	26			A	1416	16.5	65.5
-251997	Norvin Alderman	26			A	1416	15.9	65.6
+251997	Norvin Alderman	26			A	1416	16	65.5
 251999	Debbi Moore	26			A	1416	15.4	68.3
 252000	Brammold Deepmine	26				1416	15.9	68.7
-252019	Abra Cadabra	26			A	1416	12.1	70.6
+252019	Abra Cadabra	26			A	1416	12	70.4
 252155	Peacekeeper Vaaniel	5			AH	2521	42.3	62.1
-252359	Lotheluum Starbreeze	10			AH	2521	63.9	75.1
-252373	Anathamaas Aetherwind	10			AH	2521	65.9	80.6
-252377	Seena Skybreaker	10			AH	2521	59.8	72.9
+252359	Lotheluum Starbreeze	10			AH	2665	64	75.1
+252373	Anathamaas Aetherwind	10			AH	2665	65.9	80.6
+252377	Seena Skybreaker	10			AH	2665	59.9	72.9
 252378	Yorana Windyreed	10			AH	2521	69.6	67.1
-252382	Sessaria Skystride	10			H	2521	58.2	78.6
+252382	Sessaria Skystride	10			H	2665	58.3	78.5
 252383	Valennia Stormfist	20			AH	2521	66.1	76.7
-252390	Antelariaa Cloudgaze	10			AH	2521	63	77.8
+252390	Antelariaa Cloudgaze	10			AH	2665	63	77.8
 252448	Alvarion Windfield	10			AH	2521	62.1	73.3
 252475	Elaadrin Evengale	9999			A	2521	66.5	79.9
 252476	Talaanis Shadowsong	13			AH	2521	66.2	76.5
-252800	Aamelia Windfield	10			AH	2521	47.1	80.4
+252800	Aamelia Windfield	10			AH	2665	46.7	81.9
 253066	Umarak	45			AH	1443	43.4	79
 253136	Orgrul	45				1443	65.4	84.2
 253177	Nerlokh	45				2652	20.9	22.7
-253195	Al'Aketh Preacher	8				2521	61.6	63
+253195	Al'Aketh Preacher	8				2665	60.5	70.1
 253204	Dondallion Whisperwind	10			A	2521	66.2	79.8
 253284	Fillion Flamebreeze	10			A	2521	52	69.5
 253285	Fillion Flamebreeze	10			A	2521	66.2	79.9
 253372	Dead Cultist	10			AH	2521	56	58.8
 253471	Mordent Evenshade	60			AH	2652	35	46.5
-253511	Al'Aketh Pillager	8				2521	62.7	62.8
+253511	Al'Aketh Pillager	8				2665	61.1	70.1
 253527	Kog'thug the Brave	43				2652	72.7	31.3
 253576	Hyusaa Quickbreeze	13			AH	2521	63.7	50.5
 253590	Valennia Stormfist	13			AH	2521	65.2	50.3
 253844	Valennia Stormfist	13			AH	2521	61.1	71
 253851	Hagiak	45				2652	59.3	53.9
 254131	Skylord Omnuron	60				2482	54.2	63.8
-254151	Vayn Moongaze	10			AH	2521	63.7	36.2
-254358	Veena Vericloud	10			AH	2521	44.7	45.4
+254151	Vayn Moongaze	10			AH	2665	63.8	36
+254358	Veena Vericloud	10			AH	2665	44.7	45.5
 254578	Mithera	60				2652	53.2	76
 254644	Personal Survival Pack	57			AH	2482	25.4	74.5
 254674	Woodwyrd	60			AH	2652	69.5	71.9
 254717	Vindael	60			AH	2652	42	79
+255009	Veteran of the Third War	61			AH	2482	21	58.8
+255038	Veteran of the Third War	61			AH	2482	8.8	46.5
 255066	Fallen Mage			city-of-dalaran				
 255068	Mindless Horror			city-of-dalaran				
 255191	Veteran of the Third War	61			AH	1441	31.9	24.5
@@ -15696,7 +14563,7 @@ ns.DATA.sources = {
 255829	Clugfist	50			H	2548	64.4	14.7
 255887	Slydris	6				2521	50.9	51.4
 255895	Grizzek	42			AH	2548	76.6	53.2
-255897	Friz Frazzlespark	41			AH	2548	77	52.8
+255897	Friz Frazzlespark	41			AH	2548	77.1	52.9
 255964	Fallen Necromancer			ruins-of-lordaeron				
 255995	Strashaz Soldier			alcaz-prison				
 255997	Tidemistress Ca'zass		1	alcaz-prison				
@@ -15706,12 +14573,12 @@ ns.DATA.sources = {
 256097	Bjork		1	ruins-of-lordaeron				
 256222	Ketharas	60			AH	2482	73.3	81.9
 256236	The Questioner		1	alcaz-prison				
-256410	Reginald Holmsby	38			A	2548	45.5	82.6
+256410	Reginald Holmsby	38			A	2548	46.6	82.8
 256418	Krom'rosh	42			H	2548	59.3	45.6
 256492	Fernfeather	10				2521	53.2	79.3
-256507	Belann Windwood	30			AH	2521	62.9	77.4
-256629	Dala Fairmaw	61				2482	21	78.6
-256657	Kreza Darkthorn	40			H	2548	59.8	46
+256507	Belann Windwood	30			AH	2665	62.9	77.4
+256629	Dala Fairmaw	61				2482	21.1	78.5
+256657	Kreza Darkthorn	40			H	2548	59.9	46
 256710	Tran'gul	39			H	2548	59.5	44.1
 256892	Kargra the Blind	46				2548	27	47.8
 257016	Katerina the Cleaner		1	alcaz-prison				
@@ -15719,8 +14586,8 @@ ns.DATA.sources = {
 257058	Gobam	42			H	2548	66.9	17.3
 257062	Jezap Jinglesprocket	41			AH	2548	65.6	21.2
 257065	Missionary Jasaan	7			AH	2521	46.8	56.2
-257421	Tephri Thriceforged	7			AH	2521	44.7	44.2
-257422	Railee Thriceforged	10			AH	2521	58.9	75.4
+257421	Tephri Thriceforged	7			AH	2665	44.8	44.2
+257422	Railee Thriceforged	10			AH	2665	59	75.5
 257551	Valreaa Valewind	10			AH	2521	42.3	25.2
 257558	Demar Brant	55			A	2548	66.6	81
 257591	Ashe Amberhall	55			A	2548	66.7	81.1
@@ -15738,11 +14605,11 @@ ns.DATA.sources = {
 258040	Shadowhide Curseweaver			kroldok-stronghold				
 258042	Twilight Grunt			kroldok-stronghold				
 258048	Jom-jom	41			H	2548	68.4	29.9
-258098	Eldrun Stormbreaker	5			A	1455	46.6	13.7
+258098	Eldrun Stormbreaker	5			A	1455	47.1	13.8
 258100	Twilight Warlock			kroldok-stronghold				
 258102	Twilight Outrider			kroldok-stronghold				
 258104	Twilight Lieutenant			kroldok-stronghold				
-258380	Caitir Flinthew	56			A	2482	15.6	50.5
+258380	Caitir Flinthew	56			A	2482	15.7	50.4
 258508	Blackmaw Shaman			blackmaw-hold				
 258570	Da'grosh	44			H	2548	33.4	38
 258687	Krol'dok Brute			kroldok-stronghold				
@@ -15767,7 +14634,7 @@ ns.DATA.sources = {
 259281	War Handler Ashka			kroldok-stronghold				
 259352	Watcher Cornelius	38			A	2548	59.4	63.9
 259353	Cedric Dalton	40			A	2548	39.5	74.6
-259385	Tel'daeor the Stormspeaker	13				2521	65.7	52.7
+259385	Tel'daeor the Stormspeaker	13				2665	65	55.8
 259388	Mystmane	13				2521	58.2	37.2
 259394	Snapbeak the Quick	9				2521	35.9	57.7
 259398	Galemender Delanea	11				2521	63.6	61.9
@@ -15776,7 +14643,7 @@ ns.DATA.sources = {
 259695	Renalard	55			AH	2482	59.9	49.3
 259758	Gul'gash	49				2548	86.3	42.2
 259801	Mosh'gra	41			H	2548	62.7	36.2
-259860	Martha Wellsworth	35			A	2548	64.2	84.1
+259860	Martha Wellsworth	35			A	2548	64.3	84.1
 259861	Paige Armstrong	40			A	2548	64.3	82
 259979	Saltseer Murderer			the-drowned-city				
 259987	Saltseer Manhunter			the-drowned-city				
@@ -15790,10 +14657,10 @@ ns.DATA.sources = {
 260322	Saltspine		1	excavation-site-wetlands				
 260325	Shadetooth		1	excavation-site-wetlands				
 260326	Relic Guardian		1	excavation-site-wetlands				
-260343	Maka	38			H	2548	58.1	45.9
+260343	Maka	38			H	2548	58.2	45.9
 260383	Sergeant Ulka	55			H	1445	70.3	18.9
 260468	"Pyromancer" Braxton		1	the-drowned-city				
-260566	Fizzix Boomshot	41			AH	2548	78.5	53.6
+260566	Fizzix Boomshot	41			AH	2548	78.6	53.6
 260797	Elder Crocolisk	27		excavation-site-wetlands				
 260798	Young Crocolisk			excavation-site-wetlands				
 260799	Young Riptooth			excavation-site-wetlands				
@@ -15817,10 +14684,10 @@ ns.DATA.sources = {
 263089	Tessa Dawnbright	35				2548	63.8	82.3
 263141	Scaldaron	43				2548	30.4	72.6
 263406	Elaena Moonwhisper	57				2482	43.6	32.3
-263440	Hamur	42			H	2548	67.1	21.7
+263440	Hamur	42			H	2548	67.2	21.8
 263445	Mayena Earthseeker	60			H	1412	34.9	22
-263569	Bryanna Embreeze	55			A	1413	63.4	58.8
-263570	Creeg Bothunk	55			H	1413	65	34.6
+263569	Bryanna Embreeze	55			A	1445	53.9	9.2
+263570	Creeg Bothunk	55			H	1411	37.9	71.9
 263757	Felflick	56			AH	2482	48.6	73.5
 263886	Primeval Elemental		1	the-drowned-city				
 264072	Yorn Grimtotem	30			H	1412	32.4	20
@@ -15835,9 +14702,9 @@ ns.DATA.sources = {
 265002	Ghostly Attendant			the-hall-of-thanes	AH			
 265003	Thom Filch	13			AH	1455	32.3	44.8
 265375	Veteran of the Third War	61			AH	2482	27.5	51.1
-265574	Winklespark	22			AH	1413	62.5	37.6
+265574	Winklespark	22			AH	1411	33.2	77.6
 265575	Gezzy Gunkgear	36			AH	1434	28.3	74.8
-265576	Rettrick	44			AH	1446	51.6	28.7
+265576	Rettrick	44			AH	1446	51.7	28.7
 265577	Zippie Fizzbolt	58			AH	1452	61.4	38.6
 265586	Thylaen	60			AH	2482	55.3	84.3
 265701	Captain Truman			ruins-of-lordaeron				
@@ -15854,7 +14721,7 @@ ns.DATA.sources = {
 267158	Jereman	60			AH	2482	41.6	45.8
 267309	Bainham	40			A	1413	61.9	39.4
 267310	Gur'ak	40			H	1413	52.6	29.1
-268238	Nordun Steadysight	12			A	1429	42	66.5
+268238	Nordun Steadysight	12			A	1429	42	66.4
 268592	Olariaan Swiftburn	12			H	2521	51.2	86.1
 268684	Thra	1			H	1454	37.4	28.7
 268701	Thatog	25			H	1454	55.6	72.1
@@ -15870,31 +14737,31 @@ ns.DATA.sources = {
 270570	Justine Kai	55				2548	64.1	80.7
 270637	Howin Kindfeather	32			A	1437	49.2	42.1
 270723	Drazzit Dripvalve	40			AH	1445	40.9	75.7
-270780	Qujo	48			H	1425	77.8	77.9
+270780	Qujo	48			H	1425	77.9	77.8
 270844	Sylessa Duskwhisper	25				1437	7.9	55.8
 271080	Blightsculler	10				1420	19.7	50.7
 271167	Guard Jameson	40				1445	65.5	45.6
 271351	Dragonmaw Reclaimer	29				1437	48.7	41.2
-271465	Falfaan Halfwind	5			AH	2521	59.3	75.8
-271478	Elaria Anvilwind	5			AH	2521	59.5	76
-271480	Taliaa Brightsky	5			AH	2521	59.3	76.2
-271483	Ergaan Eastwind	5			AH	2521	59.6	76
+271465	Falfaan Halfwind	5			AH	2665	59.4	75.7
+271478	Elaria Anvilwind	5			AH	2665	59.5	76.1
+271480	Taliaa Brightsky	5			AH	2665	59.3	76.2
+271483	Ergaan Eastwind	5			AH	2665	59.7	75.9
 271613	Unfinished Abomination	35			H	1458	45.9	61.8
-272435	Goren Grayfellow	40			A	2548	37.7	76.2
+272435	Goren Grayfellow	40			A	1433	94.1	24.2
 275045	Dragonmaw Saboteur			excavation-site-wetlands				
 275173	Blackthorne Outrunner	60				2482	70.8	34.6
 275174	Blackthorne Priest	60				2482	74.8	29.9
 275598	Valerie Langrom	26			A	1416	12.6	71.1
-275622	Kerta the Bold	26				1416	14.7	70.9
-275623	Valaden Silverblade	26				1416	14.7	71.3
-275625	Bartram Haller	26				1416	14.7	71.3
-275626	Walther Whiteford	26				1416	14.8	71.1
+275622	Kerta the Bold	26				1416	14.7	70.8
+275623	Valaden Silverblade	26				1416	14.7	71.2
+275625	Bartram Haller	26				1416	14.7	71.2
+275626	Walther Whiteford	26				1416	14.7	71.1
 275657	Heglan Shadeeye	9			H	1411	58.6	45.6
 275744	Sentinel Lynessa Duskblossom	10			A	1438	44.6	58.9
 275789	Malah Longwind	8			H	1412	57.5	63.2
 275811	Pal'juh	7			H	1411	46.3	78.6
 276061	Decrepit Harvester	8				1420	53.5	57.5
-276067	Angus Hammerhand	12			H	1420	21.1	45.7
+276067	Angus Hammerhand	12			H	1420	21.2	45.7
 276105	Stormherald Ukta	12				1412	59.8	58.8
 276108	Thornstarter Igleg	12				1412	58.9	31.4
 276109	Snarlsnout	10				1412	33.4	64.3
@@ -15922,8 +14789,8 @@ ns.DATA.sources = {
 3642	Kolkars' Booty	
 3689	Weapon Crate	blackfathom-deeps
 3702	Armor Crate	blackfathom-deeps
-3703	Armor Crate	scarlet-monastery
-3704	Weapon Crate	scarlet-monastery
+3703	Armor Crate	scarlet-monastery;warmory
+3704	Weapon Crate	scarlet-monastery;warmory
 3714	Alliance Strongbox	
 3715	Alliance Chest	
 4095	Alliance Strongbox	
@@ -15970,7 +14837,7 @@ ns.DATA.sources = {
 176224	Supply Crate	stratholme
 176582	Shellfish Trap	
 176583	Golden Sansam	
-176584	Dreamfoil	dire-maul
+176584	Dreamfoil	dire-maul;weast
 176586	Mountain Silversage	
 176636	Sungrass	
 176638	Golden Sansam	
@@ -15978,8 +14845,8 @@ ns.DATA.sources = {
 176640	Mountain Silversage	
 176944	Old Treasure Chest	scholomance
 177681	Gordunni Dirt Mound	
-179501	Knot Thimblejack's Cache	dire-maul
-179564	Gordok Tribute	dire-maul
+179501	Knot Thimblejack's Cache	dire-maul;wnorth
+179564	Gordok Tribute	dire-maul;wnorth
 179697	Arena Treasure Chest	
 179703	Cache of the Firelord	molten-core
 180164	Sungrass	zulgurub
@@ -16009,7 +14876,7 @@ ns.DATA.sources = {
 	["alcaz-prison"] = { n = "Alcaz Prison", k = "dungeon", l = { 48, 48 }, e = { 1445, 75.4, 13.9 } },
 	["blackfathom-deeps"] = { n = "Blackfathom Deeps", k = "dungeon", l = { 15, 22, 60 }, e = { 1440, 15.1, 13.2 } },
 	["blackmaw-hold"] = { n = "Blackmaw Hold", k = "dungeon", l = { 55, 55 }, e = { 1447, 35, 23.5 } },
-	["blackrock-depths"] = { n = "Blackrock Depths", k = "dungeon", l = { 42, 48, 60 }, e = { 1427, 34.8, 85.3 } },
+	["blackrock-depths"] = { n = "Blackrock Depths", k = "dungeon", l = { 42, 48, 60 }, e = { 1427, 26.8, 72.6 } },
 	["blackrock-spire"] = { n = "Blackrock Spire", k = "dungeon", l = { 48, 53, 60 }, e = { 1427, 34.8, 85.3 } },
 	["blackwing-lair"] = { n = "Blackwing Lair", k = "raid", l = { 60, 60 }, e = { 1428, 29.4, 38.3 } },
 	["city-of-dalaran"] = { n = "City of Dalaran", k = "dungeon", l = { 28, 60 }, e = { 1416, 8.8, 59.6 }, ea = { 1416, 14.7, 63 } },
@@ -16019,7 +14886,7 @@ ns.DATA.sources = {
 	["gnomeregan"] = { n = "Gnomeregan", k = "dungeon", l = { 19, 25, 34 }, e = { 1426, 22, 38.7 } },
 	["kroldok-stronghold"] = { n = "Krol'dok Stronghold", k = "dungeon", l = { 40, 40 }, e = { 2548, 37.5, 38.2 } },
 	["maraudon"] = { n = "Maraudon", k = "dungeon", l = { 25, 42, 51 }, e = { 1443, 31, 60.8 } },
-	["molten-core"] = { n = "Molten Core", k = "raid", l = { 50, 60, 60 }, e = { 1427, 34.8, 85.3 } },
+	["molten-core"] = { n = "Molten Core", k = "raid", l = { 50, 60, 60 }, e = { 1427, 32.1, 94.7 } },
 	["naxxramas"] = { n = "Naxxramas", k = "raid", l = { 60, 60 }, e = { 1423, 34.3, 19.5 } },
 	["onyxias-lair"] = { n = "Onyxia's Lair", k = "raid", l = { 60, 60 }, e = { 1445, 52.6, 76.8 } },
 	["ragefire-chasm"] = { n = "Ragefire Chasm", k = "dungeon", l = { 10, 13, 16 }, e = { 1454, 52, 49.5 } },
@@ -16031,7 +14898,7 @@ ns.DATA.sources = {
 	["scholomance"] = { n = "Scholomance", k = "dungeon", l = { 33, 57, 60 }, e = { 1422, 69.9, 74 } },
 	["shadowfang-keep"] = { n = "Shadowfang Keep", k = "dungeon", l = { 11, 18, 26 }, e = { 1421, 45, 67.9 } },
 	["stormwind-stockade"] = { n = "Stormwind Stockade", k = "dungeon", l = { 15, 23, 29 }, e = { 1453, 50.8, 67 } },
-	["stratholme"] = { n = "Stratholme", k = "dungeon", l = { 37, 55, 60 }, e = { 1423, 26.3, 18.3 } },
+	["stratholme"] = { n = "Stratholme", k = "dungeon", l = { 37, 55, 60 }, e = { 1423, 26.6, 10.6 } },
 	["sunken-temple"] = { n = "Sunken Temple", k = "dungeon", l = { 45, 45, 55 }, e = { 1435, 69.9, 53.5 } },
 	["the-drowned-city"] = { n = "The Drowned City", k = "dungeon", l = { 35, 35 }, e = { 1434, 21.6, 27.7 } },
 	["the-hall-of-thanes"] = { n = "The Hall of Thanes", k = "dungeon", l = { 13, 13 }, e = { 1455, 28.3, 47.6 } },
@@ -16042,12 +14909,10 @@ ns.DATA.sources = {
 	["zulgurub"] = { n = "Zul'Gurub", k = "raid", l = { 60, 60 }, e = { 1434, 53.9, 17.6 } },
 	},
 	zones = {
-	[16] = "Azshara",
 	[242] = "Brightwood Grove",
 	[253] = "The Pillar of Ash",
 	[300] = "Misty Reed Strand",
 	[317] = "Witherbark Village",
-	[320] = "Refuge Pointe",
 	[1411] = "Durotar",
 	[1412] = "Mulgore",
 	[1413] = "The Barrens",
@@ -16067,6 +14932,7 @@ ns.DATA.sources = {
 	[1427] = "Searing Gorge",
 	[1428] = "Burning Steppes",
 	[1429] = "Elwynn Forest",
+	[1430] = "Deadwind Pass",
 	[1431] = "Duskwood",
 	[1432] = "Loch Modan",
 	[1433] = "Redridge Mountains",
@@ -16096,12 +14962,12 @@ ns.DATA.sources = {
 	[1457] = "Darnassus",
 	[1458] = "Undercity",
 	[1459] = "Alterac Valley",
-	[1537] = "Ironforge",
-	[1637] = "Orgrimmar",
 	[2482] = "Mount Hyjal",
 	[2521] = "Zephras Isle",
 	[2548] = "Riverglades",
 	[2652] = "Shen'dralas",
+	[2665] = "Zephras Isle",
+	[16620] = "Alcaz Prison",
 	[16919] = "The Hall of Thanes",
 	},
 	factions = {

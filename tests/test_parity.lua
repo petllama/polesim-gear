@@ -121,7 +121,7 @@ return {
 			local worn = {}
 			for slot, id, bonus in g.gear:gmatch("(%a+):(%d+)%.?(%d*)") do
 				local c = cand(tonumber(id), tonumber(bonus) or 0, slot == "offhand" and "oh" or "mh")
-				worn[SLOT[slot]] = { inst = c.inst, score = c.score }
+				if c.inst then worn[SLOT[slot]] = { inst = c.inst, score = c.score } end
 			end
 			local c = cand(g.id, g.bonus, g.slot == "offhand" and "oh" or "mh")
 			local pair = { mainhand = {}, offhand = {} }
@@ -160,7 +160,7 @@ return {
 			local worn = {}
 			for slot, id, bonus in s.gear:gmatch("(%a+):(%d+)%.?(%d*)") do
 				local c = cand(tonumber(id), tonumber(bonus) or 0, slot == "offhand" and "oh" or "mh")
-				worn[slot == "offhand" and 17 or 16] = { inst = c.inst, score = c.score }
+				if c.inst then worn[slot == "offhand" and 17 or 16] = { inst = c.inst, score = c.score } end
 			end
 			local mhC, ohC = {}, {}
 			for i, x in ipairs(s.cands) do
@@ -183,6 +183,22 @@ return {
 			T.near(total, s.setGain, 0.006, where .. " set gain")
 		end
 		T.ok(kinds["2h"] and kinds.pair and kinds.current, "two-hander, pair and current sets")
+		-- A better worn Phase 1 one-hander (Hypnotic Blade 7714) is kept while only the off hand upgrades
+		local w, cls = weights(ns, "priest/shadow", 21)
+		local function cand(id, bonus, role)
+			local inst = ns.Score.Instance(ns.Items.Get(id), bonus ~= 0 and bonus or nil)
+			return { id = id, inst = inst, score = ns.Score.Score(inst, w, cls, role), kinds = { quest = true }, sources = {} }
+		end
+		local mhWorn, ohWorn = cand(7714, 0, "mh"), cand(15945, 0, "oh")
+		local worn = { [16] = { inst = mhWorn.inst, score = mhWorn.score }, [17] = { inst = ohWorn.inst, score = ohWorn.score } }
+		local mhC = { cand(2271, 0, "mh"), cand(2567, 0, "mh") }
+		local ohC = { cand(7558, 12761, "oh") }
+		local now, low = ns.Browser.Gains({ mainhand = mhC, offhand = ohC }, { worn = worn })
+		local mh, oh = ns.View.Weapons({ level = 21, now = now, coming = {}, under2h = low }, worn, { spec = "x" }, 0)
+		T.eq(mh.plan, nil, "better worn one-hander kept")
+		T.eq(oh.plan and oh.plan.c.id or 0, 7558, "off hand still upgrades")
+		T.near(oh.plan.gain, ohC[1].score - ohWorn.score, 0.006, "off-hand gain")
+		T.eq(oh.twoHander or false, false, "does not switch to two-hander")
 	end,
 	best_suffix_equals_the_website = function()
 		local ns = T.addon(FILES)

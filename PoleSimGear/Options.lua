@@ -5,7 +5,7 @@ local ADDON, ns = ...
 local Options = {}
 ns.Options = Options
 
-Options.DEFAULTS = { tooltip = true, arrows = true, rewardMark = true, ahead = 0, preferQuest = true, ahPanel = true,
+Options.DEFAULTS = { tooltip = true, arrows = true, rewardMark = true, ahead = 0, preferQuest = false, ahPanel = true,
 	askEquip = true, askMinPct = 0, record = false, recAsked = false, recPrompt = true, shareVersion = true,
 	recEvery = 2, ownedBase = true, defaultMode = "questing", onboarded = false }
 -- keys with a fixed set of values (anything else is refused)
@@ -16,11 +16,12 @@ Options.CHOICES = {
 		raid_dps = true, raid_heal = true, raid_tank = true,
 	},
 }
-Options.KINDS = { "quest", "dungeon", "crafted", "vendor", "world" } -- Browser.KINDS (Browser loads later)
-Options.FILTER_DEFAULTS = { quest = true, dungeon = true, crafted = true, vendor = true, world = false }
+Options.KINDS = { "quest", "dungeon", "crafted", "vendor", "world", "raid" } -- Browser.KINDS (Browser loads later)
+Options.FILTER_DEFAULTS = { quest = true, dungeon = true, crafted = true, vendor = true, world = false, raid = false }
 Options.SHOWS = { all = true, upgrades = true, wishlist = true }
-Options.TABS = { plan = true, slot = true, sources = true, weights = true, settings = true }
+Options.TABS = { plan = true, slot = true, sources = true, consumables = true, weights = true, settings = true }
 Options.AHEAD_MAX = 5
+Options.AHEAD_ENDGAME = "endgame"
 
 -- Before ADDON_LOADED (or in a test without it) the settings live in spare tables for the session; a
 -- switch Set then is queued and saved at load (the player's latest word wins over the saved value).
@@ -69,6 +70,22 @@ function Options.View()
 	end
 	if not Options.SHOWS[v.show] then v.show = "upgrades" end
 	if not Options.TABS[v.tab] then v.tab = "plan" end
-	v.ahead = clampAhead(v.ahead) or clampAhead(Options.Get("ahead")) or 0
+	if v.ahead == Options.AHEAD_ENDGAME then
+		local lvl = ns.Context and ns.Context.Level and ns.Context.Level() or nil
+		if type(lvl) == "number" and lvl >= (ns.Bands and ns.Bands.ENDGAME_LEVEL or 60) then
+			v.ahead = 0
+		end
+	else
+		v.ahead = clampAhead(v.ahead) or clampAhead(Options.Get("ahead")) or 0
+	end
 	return v
+end
+
+function Options.IsEndgamePreview()
+	return Options.View().ahead == Options.AHEAD_ENDGAME
+end
+
+function Options.NumericAhead()
+	local a = Options.View().ahead
+	return type(a) == "number" and a or 0
 end

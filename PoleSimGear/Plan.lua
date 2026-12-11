@@ -55,10 +55,24 @@ Plan.NEAR_TIE = 0.05 -- near quests whose gains differ less than this: the fewes
 -- (Resolve's nearAlt: the row tooltip names it).
 Plan.NEAR_SHARE = 0.5
 
+local function endgameLevel()
+	return ns.Bands and ns.Bands.ENDGAME_LEVEL or 60
+end
+
+-- Whether "Prefer upcoming route quests" may apply: active ONLY while leveling in "questing" mode
+-- below level 60 (never at level 60+, in Level 60 endgame preview, or in Dungeon/Raid weight modes).
+function Plan.PreferQuestAllowed(level, mode, preview)
+	if preview then return false end
+	if type(level) ~= "number" or level >= endgameLevel() then return false end
+	return (mode or "questing") == "questing"
+end
+
 -- A row's quest source that makes it a "near quest" at this level: available (ok: not done, class,
 -- faction), on the player's Polestar route (s.route: an upcoming turn-in), quest level (else the
--- item's required level) <= level + 2; the row itself worn by level + 2. -> the source | nil
+-- item's required level) <= level + 2; the row itself worn by level + 2. Disabled at level 60+.
+-- -> the source | nil
 function Plan.NearSource(r, level)
+	if type(level) ~= "number" or level >= endgameLevel() then return nil end
 	if r.at and r.at > level + Plan.NEAR_LEVELS then return nil end
 	local best
 	for _, s in ipairs(r.c.sources or {}) do
@@ -71,6 +85,7 @@ end
 
 -- rows (best first), level -> the best-gain near-quest row (ties within NEAR_TIE: fewest steps ahead) | nil
 function Plan.NearQuest(rows, level)
+	if type(level) ~= "number" or level >= endgameLevel() then return nil end
 	local top, topGain
 	for _, r in ipairs(rows) do
 		local s = Plan.NearSource(r, level)
@@ -96,14 +111,14 @@ function Plan.NearEnough(near, best)
 end
 
 -- rows: the slot's upgrade rows as shown (Browser.SlotRows: filters + look ahead), best first;
--- pick: Plan.Get's "id:bonus" | nil; level (optional): the player's level, to prefer an upgrade from an
--- upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion when it is at least half as
--- good as the best (Plan.NearEnough); nil = the best overall.
+-- pick: Plan.Get's "id:bonus" | nil; level (optional): the player's level (< 60), to prefer an upgrade
+-- from an upcoming guide quest within 2 levels (Plan.NearQuest) as the suggestion when it is at least
+-- half as good as the best (Plan.NearEnough); nil or >= 60 = the best overall.
 -- -> { suggestion = row|nil, best = rows[1], near (the suggestion is a near quest), plan = row|nil,
 -- isPick, betterBy = best gain - pick gain (when > 0), missing = { id, bonus } (a pick not in rows),
 -- nearAlt = the near-quest row that was under half of the best (a hint only) }
 function Plan.Resolve(rows, pick, level)
-	local near = level and Plan.NearQuest(rows, level)
+	local near = (type(level) == "number" and level < endgameLevel()) and Plan.NearQuest(rows, level) or nil
 	local alt
 	if near and not Plan.NearEnough(near, rows[1]) then near, alt = nil, near end
 	local e = { suggestion = near or rows[1], best = rows[1], near = near and true or nil, isPick = pick ~= nil, nearAlt = alt }
@@ -123,7 +138,7 @@ function Plan.Resolve(rows, pick, level)
 	return e
 end
 
-Plan.KIND_LABEL = { quest = "Quests", dungeon = "Dungeons", crafted = "Crafting", vendor = "Vendors", world = "BoE / World" }
+Plan.KIND_LABEL = { quest = "Quests", dungeon = "Dungeons", crafted = "Crafting", vendor = "Vendors", world = "BoE / World", raid = "Raids" }
 
 -- Why a pick (not among the slot's shown rows) is unavailable: looked up in the whole model.
 function Plan.Why(model, key, pick, ahead, filters)

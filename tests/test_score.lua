@@ -132,7 +132,7 @@ return {
 		T.eq(T.addon(FILES).Score.Score(nil, W, "priest", "gear"), 0)
 		T.eq(T.addon(FILES).Score.BestSuffix(nil, W, "priest", "gear"), nil)
 	end,
-	-- Sim-derived trinket effects (Heart of Wyrmthalak, Talisman of Ephemeral Power) score per spec/mode
+	-- Sim-derived trinket effects (Heart of Wyrmthalak, Mindtap Talisman) score per spec/mode
 	-- via w._effectKey, appear in Score.Parts, and unmodeled combat-effect items flag UnscoredEffect.
 	trinket_effects_and_unscored = function()
 		local ns = T.addon({ "Core.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua", "Bands.lua", "Score.lua" })
@@ -148,11 +148,13 @@ return {
 			T.near(parts[1][5], sc, 1e-3)
 			T.eq(S.UnscoredEffect(heart, band.w), false)
 		end
-		-- Dungeon Healing mode does NOT give Heart of Wyrmthalak DPS proc credit, but DOES score ToEP
+		-- Dungeon Healing mode does NOT give Heart of Wyrmthalak DPS proc credit, but DOES score Mindtap Talisman
 		local healBand = B.For("priest", "shadow", 60, "dungeon_heal")
 		T.eq(S.Score(heart, healBand.w, "priest", "gear"), 0, "DPS proc trinket gets 0 in dungeon_heal")
-		local toep = S.Instance(I.Get(18820)) -- Talisman of Ephemeral Power
-		T.ok(S.Score(toep, healBand.w, "priest", "gear") >= 25, "ToEP scored in dungeon_heal")
+		local mindtap = S.Instance(I.Get(18371)) -- Mindtap Talisman (Phase 1 Dire Maul West)
+		T.ok(S.EffectBonus(mindtap, healBand.w) >= 25, "Mindtap Talisman effect scored in dungeon_heal")
+		T.ok(S.Score(mindtap, healBand.w, "priest", "gear") >= 25, "Mindtap Talisman total score in dungeon_heal")
+		T.eq(S.UnscoredEffect(mindtap, healBand.w), false, "Mindtap Talisman not flagged unscored")
 		-- Devilsaur Eye (19991) has an unmodeled on-use effect in Forever: flagged by UnscoredEffect
 		local eye = S.Instance(I.Get(19991))
 		local bmBand = B.For("hunter", "beastmastery", 60)

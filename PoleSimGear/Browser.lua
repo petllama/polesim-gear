@@ -150,6 +150,16 @@ local function same(a, b) return a and b and a.id == b.id and (a.bonus or 0) == 
 function Browser.Gains(cands, band, pair)
 	pair = pair or cands
 	local worn = band.worn
+	local w = band.w
+	local wornCounts = band.wornSetCounts
+		or (w and ns.Score and ns.Score.WornSetCounts and ns.Score.WornSetCounts(worn))
+		or nil
+	local function setDelta(added, removed)
+		if w and wornCounts and ns.Score and ns.Score.SetBonusDelta then
+			return ns.Score.SetBonusDelta(added, removed, wornCounts, w)
+		end
+		return 0, nil
+	end
 	local function at(slot)
 		local e = worn[slot]
 		return e and e.score or 0, e and e.inst
@@ -166,53 +176,79 @@ function Browser.Gains(cands, band, pair)
 	for _, def in ipairs(Browser.SLOTS) do
 		local rows = {}
 		for _, c in ipairs(cands[def.key] or {}) do
-			local gain, note, base, vs2h
+			local gain, note, base, vs2h, sd, sparts
 			if def.key == "finger" or def.key == "trinket" then
 				local sa, ia = at(def.slot)
 				local sb, ib = at(def.slot + 1)
 				if not (same(ia, c.inst) or same(ib, c.inst)) then
 					-- unique-equipped and worn with another suffix: it can only replace that one
 					if c.inst.unique and ia and ia.id == c.id then
-						gain, note, base = c.score - sa, "unique: replaces the one you wear", sa
+						sd, sparts = setDelta(c.inst, { ia })
+						gain, note, base = (c.score - sa) + sd, "unique: replaces the one you wear", sa
 					elseif c.inst.unique and ib and ib.id == c.id then
-						gain, note, base = c.score - sb, "unique: replaces the one you wear", sb
+						sd, sparts = setDelta(c.inst, { ib })
+						gain, note, base = (c.score - sb) + sd, "unique: replaces the one you wear", sb
 					else
-						base = math.min(sa, sb)
-						gain = c.score - base
+						local sda, spa = setDelta(c.inst, ia and { ia } or {})
+						local sdb, spb = setDelta(c.inst, ib and { ib } or {})
+						local ga = (c.score - sa) + sda
+						local gb = (c.score - sb) + sdb
+						if gb > ga + 1e-6 or (math.abs(gb - ga) <= 1e-6 and sb < sa) then
+							base, gain, sd, sparts = sb, gb, sdb, spb
+						else
+							base, gain, sd, sparts = sa, ga, sda, spa
+						end
 					end
 				end
 			elseif def.key == "mainhand" then
 				if not same(mh, c.inst) then
 					if c.inst.inv == 17 then
 						base = mhS + (mh2h and 0 or ohS)
-						gain = c.score - base
+						local rep = {}
+						if mh then rep[#rep + 1] = mh end
+						if not mh2h and oh then rep[#rep + 1] = oh end
+						sd, sparts = setDelta(c.inst, rep)
+						gain = (c.score - base) + sd
 						note = (oh and not mh2h) and "replaces your main and off hand" or nil
 					elseif mh2h then
 						base, vs2h = mhS, true
-						gain = c.score + (bestOh and bestOh.score or 0) - mhS
+						local added = bestOh and { c.inst, bestOh.inst } or { c.inst }
+						sd, sparts = setDelta(added, mh and { mh } or {})
+						gain = c.score + (bestOh and bestOh.score or 0) - mhS + sd
 						note = bestOh and ("with " .. bestOh.inst.name .. " in the off hand") or "leaves the off hand empty"
 					else
 						base = mhS
-						gain = c.score - mhS
+						sd, sparts = setDelta(c.inst, mh and { mh } or {})
+						gain = (c.score - mhS) + sd
 					end
 				end
 			elseif def.key == "offhand" then
 				if not same(oh, c.inst) then
 					if mh2h then
 						base, vs2h = mhS, true
-						gain = c.score + (best1h and best1h.score or 0) - mhS
+						local added = best1h and { c.inst, best1h.inst } or { c.inst }
+						sd, sparts = setDelta(added, mh and { mh } or {})
+						gain = c.score + (best1h and best1h.score or 0) - mhS + sd
 						note = best1h and ("with " .. best1h.inst.name .. " in the main hand") or "needs a one-hander"
 					else
 						base = ohS
-						gain = c.score - ohS
+						sd, sparts = setDelta(c.inst, oh and { oh } or {})
+						gain = (c.score - ohS) + sd
 					end
 				end
 			else
 				local s, i = at(def.slot)
-				if not same(i, c.inst) then gain, base = c.score - s, s end
+				if not same(i, c.inst) then
+					sd, sparts = setDelta(c.inst, i and { i } or {})
+					gain, base = (c.score - s) + sd, s
+				end
 			end
 			if gain then
-				local r = { c = c, gain = gain, base = base, note = note, slot = def, vs2h = vs2h }
+				local r = {
+					c = c, gain = gain, base = base, note = note, slot = def, vs2h = vs2h,
+					setDelta = (sd and sd ~= 0) and sd or nil,
+					setParts = (sparts and #sparts > 0) and sparts or nil,
+				}
 				if gain > 1e-6 then
 					rows[#rows + 1] = r
 				elseif vs2h then -- under a worn two-hander: a pair from other sources may still win (SlotRows)
@@ -231,7 +267,7 @@ end
 Browser.AHEAD = 5 -- "coming up": the next levels (the website's look-ahead default)
 Browser.KEEP = 25 -- rows kept per slot and source kind (and for "coming up")
 
-Browser.KINDS = { "quest", "dungeon", "crafted", "vendor", "world" }
+Browser.KINDS = { "quest", "dungeon", "crafted", "vendor", "world", "raid" }
 local KINDS = Browser.KINDS
 
 -- An item as worn/kept: id and random suffix (armory._same's key).
@@ -263,7 +299,7 @@ local function maskOf(kinds)
 	return m
 end
 
--- rows -> { all = n, quest = n, dungeon = n, crafted = n, vendor = n, world = n, masks = { [mask] = n } }
+-- rows -> { all = n, quest = n, dungeon = n, crafted = n, vendor = n, world = n, raid = n, masks = { [mask] = n } }
 local function counts(rows)
 	local out = { all = #rows, masks = {} }
 	for _, k in ipairs(KINDS) do out[k] = 0 end
@@ -282,7 +318,30 @@ end
 -- items kept through both trims (picks, wishlist).
 function Browser.Build(env, yield)
 	local keep = env.keep
-	local now, low = Browser.Gains(Browser.Collect(env, env.level, 0, env.level, env.level, yield))
+	local cands0, band0 = Browser.Collect(env, env.level, 0, env.level, env.level, yield)
+	local now, low = Browser.Gains(cands0, band0)
+	local setPool, setSeen = {}, {}
+	for _, def in ipairs(Browser.SLOTS) do setPool[def.key], setSeen[def.key] = {}, {} end
+	local function addSetCands(cands, atLvl)
+		if not (ns.Score and ns.Score.SetOf) then return end
+		for _, def in ipairs(Browser.SLOTS) do
+			local sp, ss = setPool[def.key], setSeen[def.key]
+			for _, c in ipairs(cands[def.key] or {}) do
+				if ns.Score.SetOf(c.inst) then
+					local k = Browser.KeyOf(c.inst)
+					local prev = ss[k]
+					if not prev then
+						local row = { c = c, gain = 0, base = 0, at = atLvl, slot = def }
+						sp[#sp + 1] = row
+						ss[k] = row
+					elseif c.score > prev.c.score + 1e-9 then
+						prev.c, prev.at = c, atLvl
+					end
+				end
+			end
+		end
+	end
+	addSetCands(cands0, nil)
 	local n = {}
 	for key, rows in pairs(now) do
 		n[key] = counts(rows)
@@ -319,6 +378,7 @@ function Browser.Build(env, yield)
 	end
 	for L = env.level + 1, last do
 		local cands, band = Browser.Collect(env, L, L, L, lim, yield)
+		addSetCands(cands, L)
 		local mh, pair = band.worn[16], nil
 		if mh and mh.inst and mh.inst.inv == 17 then pair = pairAt(L, band) end
 		local gains, lowL = Browser.Gains(cands, band, pair)
@@ -344,7 +404,14 @@ function Browser.Build(env, yield)
 		table.sort(list, byGain)
 		under2h[key] = Browser.Trim(list, Browser.KEEP, keep)
 	end
-	return { now = now, counts = n, coming = coming, under2h = under2h, level = env.level }
+	local worn0 = band0 and band0.worn or nil
+	local wsc0 = band0 and band0.wornSetCounts
+		or (worn0 and ns.Score and ns.Score.WornSetCounts and ns.Score.WornSetCounts(worn0))
+		or nil
+	return {
+		now = now, counts = n, coming = coming, under2h = under2h, level = env.level,
+		w = band0 and band0.w or nil, worn = worn0, wornSetCounts = wsc0, setPool = setPool,
+	}
 end
 
 -- { [slotKey] = rows } -> one list, biggest gain first (the old flat "coming up").
@@ -410,6 +477,11 @@ function Browser.SlotRows(model, key, ahead, filters, opts)
 		end
 		partner = partnerOf(pool, opts.partner)
 	end
+	local w = opts.w or model.w
+	local worn = opts.worn or model.worn
+	local wornCounts = opts.wornSetCounts or model.wornSetCounts
+		or (w and worn and ns.Score and ns.Score.WornSetCounts and ns.Score.WornSetCounts(worn))
+		or nil
 	for _, r in ipairs(rows) do
 		if weapon and r.vs2h then
 			local p = partner
@@ -419,8 +491,18 @@ function Browser.SlotRows(model, key, ahead, filters, opts)
 			else
 				note = p and ("with " .. (p.c.inst.name or "?") .. " in the main hand") or "needs a one-hander"
 			end
-			r = { c = r.c, gain = r.c.score + (p and p.c.score or 0) - (r.base or 0), base = r.base, at = r.at,
-				slot = r.slot, vs2h = true, note = note, pairWith = p }
+			local sd, sparts = 0, nil
+			if w and wornCounts and ns.Score and ns.Score.SetBonusDelta then
+				local added = p and { r.c.inst, p.c.inst } or { r.c.inst }
+				local mh = worn and worn[16] and worn[16].inst
+				local rep = mh and { mh } or {}
+				sd, sparts = ns.Score.SetBonusDelta(added, rep, wornCounts, w)
+			end
+			r = {
+				c = r.c, gain = r.c.score + (p and p.c.score or 0) - (r.base or 0) + sd, base = r.base, at = r.at,
+				slot = r.slot, vs2h = true, note = note, pairWith = p,
+				setDelta = sd ~= 0 and sd or nil, setParts = (sparts and #sparts > 0) and sparts or nil,
+			}
 		end
 		if opts.all or r.gain > 1e-6 then out[#out + 1] = r end
 	end
@@ -439,10 +521,13 @@ function Browser.WornFor(def, worn)
 	return worn[def.slot]
 end
 
--- Gear score: the sum of the worn items' scores (points of the spec's reference stat).
-function Browser.GearScore(worn)
+-- Gear score: the sum of the worn items' scores (plus active set bonuses when `w` is given).
+function Browser.GearScore(worn, w)
 	local s = 0
 	for _, e in pairs(worn) do s = s + (e.score or 0) end
+	if w and ns.Score and ns.Score.WornSetCounts and ns.Score.ActiveSetBonuses then
+		s = s + (ns.Score.ActiveSetBonuses(ns.Score.WornSetCounts(worn), w))
+	end
 	return s
 end
 

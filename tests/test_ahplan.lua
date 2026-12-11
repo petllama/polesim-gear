@@ -25,7 +25,8 @@ local function setup(results, opts)
 end
 
 -- the Gear Plan's first row with a plan item the AH scan scores (a fresh fixture, window open; the
--- hand-made Codex's craft/drop sources keep level-less items of any item level in the plan)
+-- hand-made Codex's craft/drop sources keep level-less items of any item level at the top of the plan,
+-- so when every slot's auto-suggestion is gated by LevelLessGate, pin the first non-gated row as the plan).
 local function firstPlan()
 	local fx = F.load()
 	fx.open()
@@ -34,7 +35,16 @@ local function firstPlan()
 		if r and not fx.ns.LevelLessGate(fx.ns.Items.Get(r.c.inst.id), 20) then
 			local inst = r.c.inst
 			fx.done()
-			return e.def, inst, r.gain
+			return e.def, inst, nil
+		end
+	end
+	for _, e in ipairs(fx.ns.TabPlan.Entries()) do
+		for _, r in ipairs(e.rows or {}) do
+			if not fx.ns.LevelLessGate(fx.ns.Items.Get(r.c.inst.id), 20) then
+				local inst, key = r.c.inst, fx.ns.Browser.KeyOf(r.c.inst)
+				fx.done()
+				return e.def, inst, { char = { plan = { shadow = { [e.def.key] = key } } } }
+			end
 		end
 	end
 	fx.done()
@@ -42,9 +52,9 @@ end
 
 return {
 	plan_row_says_ah_price = function()
-		local def, inst = firstPlan()
+		local def, inst, opts = firstPlan()
 		T.ok(def, "a planned slot")
-		local fx = setup({ A.result(inst.id, 12345, inst.bonus or 0) })
+		local fx = setup({ A.result(inst.id, 12345, inst.bonus or 0) }, opts)
 		local ns, U = fx.ns, fx.U
 		fx.open()
 		local p = fx.tab("plan")

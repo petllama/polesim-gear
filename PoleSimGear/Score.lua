@@ -94,6 +94,209 @@ function Score.UnscoredEffect(inst, w)
 	return ns.DATA and ns.DATA.unscoredEffects and ns.DATA.unscoredEffects[inst.id] == true or false
 end
 
+-- Set bonuses (Option A: worn-aware marginal set delta; armory.py parity) ------------------------------
+local function setThresholdScore(bentry, w)
+	if not (bentry and bentry.s and w) then return 0 end
+	local smap = bentry.s
+	local sk, ek = w._setKey, w._effectKey
+	if sk then
+		local v = smap[sk]
+		if v and v > 0 then return v end
+		-- Fallback for callers/mocks keyed only by _effectKey (no explicit :dungeon_dps / :raid_dps keys)
+		if ek and ek ~= sk and smap[ek] then
+			local hasDpsKey = false
+			for k in pairs(smap) do
+				if k:sub(-12) == ":dungeon_dps" or k:sub(-9) == ":raid_dps" then
+					hasDpsKey = true
+					break
+				end
+			end
+			if not hasDpsKey and smap[ek] > 0 then return smap[ek] end
+		end
+		return 0
+	end
+	if ek then
+		local v = smap[ek]
+		if v and v > 0 then return v end
+	end
+	return 0
+end
+Score.SetThresholdScore = setThresholdScore
+
+-- instOrId (numeric itemId, item inst, or { inst = inst }) -> setId, setDef | nil
+function Score.SetOf(instOrId)
+	if not (instOrId and ns.DATA and ns.DATA.itemSet and ns.DATA.sets) then return nil end
+	local id
+	if type(instOrId) == "number" then
+		id = instOrId
+	elseif type(instOrId) == "table" then
+		id = instOrId.id or (type(instOrId.inst) == "table" and instOrId.inst.id)
+	end
+	if not id then return nil end
+	local setId = ns.DATA.itemSet[id]
+	if not setId then return nil end
+	local setDef = ns.DATA.sets[setId]
+	if not setDef then return nil end
+	return setId, setDef
+end
+
+-- Count equipped set pieces from either `{ [slotId] = { inst = inst, score = ... } }` or `{ [slotId] = inst }`
+-- (also supports string slot keys like "mainhand"/"offhand"). -> `{ [setId] = count }`
+function Score.WornSetCounts(worn)
+	local counts = {}
+	if not (worn and ns.DATA and ns.DATA.itemSet) then return counts end
+	local w16 = worn[16] or worn.mainhand
+	local mhInst = type(w16) == "table" and (w16.inst or w16) or nil
+	local mh2h = mhInst and mhInst.inv == Score.TWO_HAND or false
+	for slot, e in pairs(worn) do
+		if e and not ((slot == 17 or slot == "offhand") and mh2h) then
+			local setId = Score.SetOf(e)
+			if setId then
+				counts[setId] = (counts[setId] or 0) + 1
+			end
+		end
+	end
+	return counts
+end
+
+-- Active unlocked set bonuses for `{ [setId] = count }` under weights `w`.
+-- -> totalBonus, activeList (sorted by -bonus, name; each entry = { id, name, count, bonus, thresholds })
+function Score.ActiveSetBonuses(wornCounts, w)
+	if not (wornCounts and w and ns.DATA and ns.DATA.sets) then return 0, {} end
+	local totalBonus = 0
+	local active = {}
+	for setId, cnt in pairs(wornCounts) do
+		if type(cnt) == "number" and cnt > 0 then
+			local setDef = ns.DATA.sets[setId]
+			if setDef and setDef.b then
+				local threshKeys = {}
+				for t in pairs(setDef.b) do
+					if type(t) == "number" then threshKeys[#threshKeys + 1] = t end
+				end
+				table.sort(threshKeys)
+				local setTotal = 0
+				local threshRows = {}
+				for _, t in ipairs(threshKeys) do
+					if t <= cnt then
+						local val = setThresholdScore(setDef.b[t], w)
+						if val > 0 then
+							setTotal = setTotal + val
+							threshRows[#threshRows + 1] = {
+								n = t,
+								bonus = round(val, 2),
+								desc = setDef.b[t].desc or "",
+							}
+						end
+					end
+				end
+				if #threshRows > 0 then
+					totalBonus = totalBonus + setTotal
+					active[#active + 1] = {
+						id = setId,
+						name = setDef.name or tostring(setId),
+						count = cnt,
+						bonus = round(setTotal, 2),
+						thresholds = threshRows,
+					}
+				end
+			end
+		end
+	end
+	table.sort(active, function(a, b)
+		if a.bonus ~= b.bonus then return a.bonus > b.bonus end
+		return a.name < b.name
+	end)
+	return totalBonus, active
+end
+
+local function normalizeInstList(x)
+	if not x then return {} end
+	if type(x) == "number" then return { { id = x } } end
+	if type(x) ~= "table" then return {} end
+	if x.id ~= nil or (type(x.inst) == "table" and x.inst.id ~= nil) then
+		return { x.inst or x }
+	end
+	local out = {}
+	for _, v in ipairs(x) do
+		if v then out[#out + 1] = type(v) == "table" and (v.inst or v) or v end
+	end
+	return out
+end
+
+-- Marginal set-bonus delta and breakdown parts for equipping `inst` (single inst or list of insts)
+-- while removing `replacedInsts` (0, 1, or 2 worn insts) given `wornCounts` and weights `w`.
+-- -> delta, parts (each part: { "set", +/-T, "+Tpc <SetName>" | "-breaks Tpc <SetName>", round(+/-b, 4), round(+/-b, 3) })
+function Score.SetBonusDelta(inst, replacedInsts, wornCounts, w)
+	if not (w and ns.DATA and ns.DATA.itemSet and ns.DATA.sets) then return 0, {} end
+	local added = normalizeInstList(inst)
+	local removed = normalizeInstList(replacedInsts)
+	local dcounts = {}
+	for _, a in ipairs(added) do
+		local sid = Score.SetOf(a)
+		if sid then dcounts[sid] = (dcounts[sid] or 0) + 1 end
+	end
+	for _, r in ipairs(removed) do
+		local sid = Score.SetOf(r)
+		if sid then dcounts[sid] = (dcounts[sid] or 0) - 1 end
+	end
+	local setIds = {}
+	for sid, dc in pairs(dcounts) do
+		if dc ~= 0 then setIds[#setIds + 1] = sid end
+	end
+	if #setIds == 0 then return 0, {} end
+	table.sort(setIds, function(a, b)
+		local na = (ns.DATA.sets[a] and ns.DATA.sets[a].name) or tostring(a)
+		local nb = (ns.DATA.sets[b] and ns.DATA.sets[b].name) or tostring(b)
+		if na ~= nb then return na < nb end
+		return a < b
+	end)
+	local totalDelta = 0
+	local parts = {}
+	for _, sid in ipairs(setIds) do
+		local dc = dcounts[sid]
+		local setDef = ns.DATA.sets[sid]
+		if setDef and setDef.b then
+			local oldC = (wornCounts and wornCounts[sid]) or 0
+			local newC = math.max(0, oldC + dc)
+			local threshKeys = {}
+			for t in pairs(setDef.b) do
+				if type(t) == "number" then threshKeys[#threshKeys + 1] = t end
+			end
+			table.sort(threshKeys)
+			local name = setDef.name or tostring(sid)
+			if newC > oldC then
+				for _, t in ipairs(threshKeys) do
+					if oldC < t and t <= newC then
+						local val = setThresholdScore(setDef.b[t], w)
+						if val > 0 then
+							totalDelta = totalDelta + val
+							parts[#parts + 1] = {
+								"set", t, string.format("+%dpc %s", t, name), round(val, 4), round(val, 3),
+								setId = sid, setName = name, desc = setDef.b[t].desc,
+							}
+						end
+					end
+				end
+			elseif newC < oldC then
+				for _, t in ipairs(threshKeys) do
+					if newC < t and t <= oldC then
+						local val = setThresholdScore(setDef.b[t], w)
+						if val > 0 then
+							totalDelta = totalDelta - val
+							parts[#parts + 1] = {
+								"set", -t, string.format("-breaks %dpc %s", t, name), round(-val, 4), round(-val, 3),
+								setId = sid, setName = name, desc = setDef.b[t].desc,
+							}
+						end
+					end
+				end
+			end
+		end
+	end
+	if math.abs(totalDelta) < 1e-6 then totalDelta = 0 end
+	return totalDelta, parts
+end
+
 -- Live Hit-cap awareness -------------------------------------------------------------------------------
 -- Forever's unified `hit` applies to both physical and spell; `mhit` is physical only; `spellHit` is spell only.
 function Score.ItemHit(inst)

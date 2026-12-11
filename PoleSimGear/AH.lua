@@ -72,6 +72,22 @@ function AH.Queries(cls, level, ahead)
 	return out
 end
 
+-- Browse queries for consumables (classID 0 Consumable + classID 7/2 Explosives).
+function AH.ConsumableQueries(level, ahead)
+	local top = math.min(60, (level or 60) + (ahead or 0))
+	local filters = { enum("AuctionHouseFilter", "UsableOnly", 2) }
+	for _, q in ipairs(QUALITIES) do filters[#filters + 1] = enum("AuctionHouseFilter", q[1], q[2]) end
+	local function query(label, classFilters)
+		return { label = label, query = { searchString = "", minLevel = 0, maxLevel = top, filters = filters,
+			sorts = { { sortOrder = enum("AuctionHouseSortOrder", "Price", 0), reverseSort = false } },
+			itemClassFilters = classFilters } }
+	end
+	return {
+		query("Consumables", { { classID = 0 } }),
+		query("Explosives", { { classID = 7, subClassID = 2 } }),
+	}
+end
+
 -- Scoring --------------------------------------------------------------------------------------------
 -- An inventory type -> its Browser.SLOTS entry (the weapons by hand).
 local MAIN_INV = { [13] = true, [17] = true, [21] = true }
@@ -388,7 +404,7 @@ function AH.Build(found, ctx, ahead, yield, opts)
 			end
 		end
 	end
-	local function makeRow(c, cObj, gain, base, note, def, partner, isEmpty)
+	local function makeRow(c, cObj, gain, base, note, def, partner, isEmpty, cmpSrc, sdOverride, spartsOverride)
 		local anySfx
 		if c.anySuffix then
 			local wScore = c.anySuffix.worstScore
@@ -398,9 +414,13 @@ function AH.Build(found, ctx, ahead, yield, opts)
 			anySfx = { best = c.anySuffix.best, worstName = c.anySuffix.worstName,
 				worst = gain - (cObj.score - wScore) }
 		end
+		local sd = sdOverride ~= nil and sdOverride or (cmpSrc and cmpSrc.setDelta)
+		local sparts = spartsOverride ~= nil and spartsOverride or (cmpSrc and cmpSrc.setParts)
 		local r = { key = c.key, c = cObj, gain = gain, base = base, empty = isEmpty or nil, slot = def, note = note, at = c.at,
 			price = c.price, quantity = c.quantity, result = c.result, itemKey = c.itemKey, anySuffix = anySfx,
-			suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix }
+			suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix,
+			setDelta = (sd and sd ~= 0) and sd or nil, setParts = (sparts and #sparts > 0) and sparts or nil,
+			hitCapAdj = cmpSrc and cmpSrc.hitCapAdj or nil, hitCapNote = cmpSrc and cmpSrc.hitCapNote or nil }
 		r.setPrice = partner and (c.price + partner.price) or nil
 		r.value = perGold(gain, r.setPrice or c.price)
 		r.partnerCand = partner
@@ -411,12 +431,18 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		end
 		return r
 	end
+	local function pairSetDelta(added, replaced, band)
+		if not (band and band.w and ns.Score and ns.Score.SetBonusDelta) then return 0, nil end
+		local wc = band.wornSetCounts or (ns.Score.WornSetCounts and ns.Score.WornSetCounts(band.worn))
+		return ns.Score.SetBonusDelta(added, replaced, wc, band.w)
+	end
 	local rowOf = {}
 	for _, c in ipairs(cands) do
 		local worn16 = c.band.worn[16]
 		local under2h = worn16 and worn16.inst and worn16.inst.inv == 17
 		local inv = c.c.inst.inv
 		local gain, base, note, def, partner = c.cmp.gain, c.cmp.base, c.cmp.note, c.def, nil
+		local sdOv, spartsOv
 		-- under a two-hander an off hand only counts as the best one-hander's partner: every other one
 		-- would ride on that one-hander's score (and flood the list with frills)
 		local skip = under2h and OFF_INV[inv] and c ~= best.oh
@@ -426,13 +452,17 @@ function AH.Build(found, ctx, ahead, yield, opts)
 			if OFF_INV[inv] then
 				partner = best.mh
 				base = worn16.score
-				gain = c.c.score + (partner and partner.c.score or 0) - base
+				local added = partner and { c.c.inst, partner.c.inst } or { c.c.inst }
+				sdOv, spartsOv = pairSetDelta(added, { worn16.inst }, c.band)
+				gain = c.c.score + (partner and partner.c.score or 0) - base + sdOv
 				note = partner and ("with " .. (partner.c.inst.name or "?") .. " (AH) over your two-hander")
 					or "needs a one-hander"
 			elseif not c.cmp.blocked then
 				partner = (best.oh ~= c and not (c.c.inst.unique and best.oh and best.oh.c.id == c.c.id)) and best.oh or best.oh2
 				base = worn16.score
-				gain = c.c.score + (partner and ohScoreOf(partner) or 0) - base
+				local added = partner and { c.c.inst, partner.c.inst } or { c.c.inst }
+				sdOv, spartsOv = pairSetDelta(added, { worn16.inst }, c.band)
+				gain = c.c.score + (partner and ohScoreOf(partner) or 0) - base + sdOv
 				note = partner and ("with " .. (partner.c.inst.name or "?") .. " (AH) over your two-hander")
 					or "leaves the off hand empty"
 			else
@@ -442,11 +472,11 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		if gain > 1e-6 then
 			local isEmpty = (not under2h or (inv ~= 13 and inv ~= 21 and not OFF_INV[inv]))
 				and (c.cmp.slot ~= nil and ctx.worn[c.cmp.slot] == nil)
-			local r = makeRow(c, c.c, gain, base, note, def, partner, isEmpty)
+			local r = makeRow(c, c.c, gain, base, note, def, partner, isEmpty, c.cmp, sdOv, spartsOv)
 			if not under2h and c.altCmp and c.altCmp.gain > 1e-6 then
 				local altC = { id = c.c.id, inst = c.c.inst, score = c.altCmp.score, sources = {}, kinds = {} }
 				local altEmpty = c.altCmp.slot ~= nil and ctx.worn[c.altCmp.slot] == nil
-				local alt = makeRow(c, altC, c.altCmp.gain, c.altCmp.base, c.altCmp.note, slotDefFor(inv, c.altCmp.slot), nil, altEmpty)
+				local alt = makeRow(c, altC, c.altCmp.gain, c.altCmp.base, c.altCmp.note, slotDefFor(inv, c.altCmp.slot), nil, altEmpty, c.altCmp)
 				r.alt = alt
 				alt.alt = r
 			end
@@ -461,11 +491,12 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		local worn16 = best.oh.band.worn[16]
 		if worn16 and worn16.inst and worn16.inst.inv == 17 then
 			local base = worn16.score
-			local gain = best.oh.ohScore + best.mh.c.score - base
+			local sdOv, spartsOv = pairSetDelta({ best.oh.c.inst, best.mh.c.inst }, { worn16.inst }, best.oh.band)
+			local gain = best.oh.ohScore + best.mh.c.score - base + sdOv
 			if gain > 1e-6 then
 				local ohC = { id = best.oh.c.id, inst = best.oh.c.inst, score = best.oh.ohScore, sources = {}, kinds = {} }
 				local note = "with " .. (best.mh.c.inst.name or "?") .. " (AH) over your two-hander"
-				local r = makeRow(best.oh, ohC, gain, base, note, slotDefFor(best.oh.c.inst.inv, 17), best.mh, false)
+				local r = makeRow(best.oh, ohC, gain, base, note, slotDefFor(best.oh.c.inst.inv, 17), best.mh, false, nil, sdOv, spartsOv)
 				rowOf[best.oh] = r
 				out[#out + 1] = r
 			end
@@ -476,6 +507,66 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		r.partnerCand = nil
 	end
 	return AH.Sort(out, "gain"), counts, prices
+end
+
+-- Score AH browse results against simulated consumable weights (ns.Consumables).
+function AH.BuildConsumables(foundMap, ctx, opts)
+	opts = opts or {}
+	local out = {}
+	local histPrices = {}
+	local c = { results = 0, notScored = 0 }
+	if not (ctx and ns.Consumables and ns.Consumables.Lookup) then
+		return out, c, { hist = histPrices }
+	end
+	local seen = {}
+	for _, f in pairs(foundMap or {}) do
+		c.results = c.results + 1
+		local id = f.itemKey and f.itemKey.itemID
+		local price = f.minPrice or 0
+		if id and price > 0 then
+			local prev = seen[id]
+			if not prev or price < prev.minPrice then
+				seen[id] = f
+			end
+		end
+	end
+	for id, f in pairs(seen) do
+		local r = ns.Consumables.Lookup(id, ctx)
+		if r and r.eq > 0 then
+			local m = r.meta
+			local price = f.minPrice
+			local hkey = "c:" .. tostring(id)
+			histPrices[hkey] = price
+			local hist = opts.hist and AH.History and AH.History(opts.hist, hkey, price, opts.day) or nil
+			local val = price > 0 and (r.eq / (price / 10000)) or 0
+			local icon = (_G.C_Item and _G.C_Item.GetItemIconByID and _G.C_Item.GetItemIconByID(id))
+				or (_G.GetItemIcon and _G.GetItemIcon(id))
+				or m.icon
+				or "INV_Potion_97"
+			out[#out + 1] = {
+				key = hkey,
+				c = {
+					inst = { id = id, name = m.name, icon = icon, quality = 1, q = 1, rl = m.lvl },
+					score = r.eq,
+				},
+				gain = r.eq,
+				base = 0,
+				pct = r.pct,
+				price = price,
+				quantity = f.totalQuantity or 1,
+				value = val,
+				slot = { key = m.cat, label = m.catLabel, short = m.catLabel },
+				consumable = r,
+				itemKey = f.itemKey,
+				result = f.result,
+				history = hist,
+				deal = hist and hist.deal and hist or nil,
+			}
+		else
+			c.notScored = c.notScored + 1
+		end
+	end
+	return AH.Sort(out, "gain"), c, { exact = {}, any = {}, hist = histPrices }
 end
 
 -- rows -> a new list in the order: "gain" (default: biggest first), "value" (gain per gold), "price"
@@ -561,11 +652,22 @@ AH.MAX_PAGES = 40
 -- scoredSpec: the spec key that `rows` was scored for (nil until a scoring pass finishes)
 local scan, found, rows, counts, prices = nil, {}, {}, nil, nil
 local specOverride, scoredSpec = nil, nil
+local scanKind = "gear" -- "gear" | "consumables"
 local ahOpen, restorePending = false, false
 local sending = false -- our own SendBrowseQuery (the hook below tells it from another search)
 local hookedApi = nil
 
 local function changed() ns.Fire("AH_CHANGED") end
+
+function AH.ScanKind() return scanKind end
+function AH.SetScanKind(kind)
+	kind = (kind == "consumables") and "consumables" or "gear"
+	if scanKind == kind then return end
+	if AH.Scanning() then AH.Cancel() end
+	scanKind = kind
+	scan, found, rows, counts, prices = nil, {}, {}, nil, nil
+	changed()
+end
 
 -- The context the AH panel scores with: the chosen AH spec (Context.ForSpec: non-active specs compare
 -- against the best items owned, bags included), else the active spec (Context.Get).
@@ -652,7 +754,8 @@ function AH.Status()
 		return string.format("Scoring %d results...", k)
 	end
 	local c = counts or {}
-	local s = string.format("Done: %d upgrade%s in %d results", #rows, #rows == 1 and "" or "s", c.results or 0)
+	local noun = scan.kind == "consumables" and "consumable" or "upgrade"
+	local s = string.format("Done: %d %s%s in %d results", #rows, noun, #rows == 1 and "" or "s", c.results or 0)
 	if (c.notScored or 0) > 0 then s = s .. string.format(", %d not scored", c.notScored) end
 	if scan.failed > 0 then s = s .. string.format(", %d failed", scan.failed) end
 	return s
@@ -746,10 +849,13 @@ local function score(s)
 		if not s.restored and not s.recorded and st then
 			s.recorded = true
 			AH.Record(st.hist, prices.hist, s.day)
-			if not (s.cancelled or s.stopped) and next(found) then saveScan(s, ctx) end
+			if s.kind ~= "consumables" and not (s.cancelled or s.stopped) and next(found) then saveScan(s, ctx) end
 		end
 		changed()
-	end, function(_, y) return { AH.Build(f, ctx, s.ahead, y, opts) } end, function()
+	end, function(_, y)
+		if s.kind == "consumables" then return { AH.BuildConsumables(f, ctx, opts) } end
+		return { AH.Build(f, ctx, s.ahead, y, opts) }
+	end, function()
 		if current() then s.scoring = nil changed() end
 	end)
 	if current() and s.scoring == true then s.scoring = h end
@@ -833,16 +939,17 @@ function AH.Scan()
 	if AH.Scanning() then return false, "already scanning" end
 	local ctx = AH.Context()
 	if not ctx then return false, "no weights for this character" end
-	local ahead = ns.Options and ns.Options.View().ahead or 0
+	local ahead = ns.Options and (ns.Options.NumericAhead and ns.Options.NumericAhead() or (type(ns.Options.View().ahead) == "number" and ns.Options.View().ahead)) or 0
 	-- the searches reach PRICE_AHEAD levels at least (the price history); rows stay within `ahead`
 	local histAhead = math.max(ahead, AH.PRICE_AHEAD)
-	local queries = AH.Queries(ctx.cls, ctx.level, histAhead)
+	local isCons = scanKind == "consumables"
+	local queries = isCons and AH.ConsumableQueries(ctx.level, ahead) or AH.Queries(ctx.cls, ctx.level, histAhead)
 	if #queries == 0 then return false, "nothing to search for" end
 	hook(api)
 	if scan and scan.scoring and scan.scoring ~= true then scan.scoring:Cancel() end
 	found, rows, counts, prices, scoredSpec = {}, {}, nil, nil, nil
 	local now = AH.Now()
-	scan = { queries = queries, i = 0, pages = 0, failed = 0, searched = 0, level = ctx.level, ahead = ahead,
+	scan = { kind = scanKind, queries = queries, i = 0, pages = 0, failed = 0, searched = 0, level = ctx.level, ahead = ahead,
 		histAhead = histAhead, at = now, day = AH.Day(now) }
 	advance()
 	return true
@@ -877,6 +984,7 @@ function AH.Clear()
 	if scan and scan.scoring and scan.scoring ~= true then scan.scoring:Cancel() end
 	scan, found, rows, counts, prices = nil, {}, {}, nil, nil
 	specOverride, scoredSpec = nil, nil
+	scanKind = "gear"
 	ahOpen, restorePending = false, false
 	if ns.Context and ns.Context.ClearForSpec then ns.Context.ClearForSpec() end
 	changed()
@@ -893,7 +1001,7 @@ function AH.Restore()
 	local f = st and loadScan(st.scan)
 	if not f then return false end
 	if not AH.Context() then restorePending = true return false end
-	local ahead = ns.Options and ns.Options.View().ahead or 0
+	local ahead = ns.Options and (ns.Options.NumericAhead and ns.Options.NumericAhead() or (type(ns.Options.View().ahead) == "number" and ns.Options.View().ahead)) or 0
 	found, rows, counts, prices, scoredSpec = f, {}, nil, nil, nil
 	scan = { restored = true, done = true, queries = {}, i = 0, pages = 0, failed = 0, searched = 0, ahead = ahead,
 		histAhead = ahead, at = st.scan.at or 0, day = st.scan.day or AH.Day(st.scan.at) }
@@ -939,7 +1047,7 @@ local function rescore()
 	end
 	if restorePending and ahOpen and not scan then AH.Restore() return end
 	if not (scan and scan.done and next(found)) then return end
-	if scan.restored then scan.ahead = ns.Options and ns.Options.View().ahead or 0 scan.histAhead = scan.ahead end
+	if scan.restored then scan.ahead = ns.Options and (ns.Options.NumericAhead and ns.Options.NumericAhead() or (type(ns.Options.View().ahead) == "number" and ns.Options.View().ahead)) or 0 scan.histAhead = scan.ahead end
 	score(scan)
 	changed()
 end

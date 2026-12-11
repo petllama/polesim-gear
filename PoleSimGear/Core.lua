@@ -18,12 +18,13 @@ function ns.Fire(msg, ...)
 	end
 end
 
--- The website's rule for an item with no required level (quest rewards, the Virtuous set Mokvar sells,
--- an AH listing of either): its item level stands in (leveling items sit about 5 above their level).
+-- The website's rule for an item with no meaningful required level (rl <= 1, covering both rl == 0
+-- and rl == 1: quest rewards, the Virtuous set Mokvar sells, sentinel rl == 1 items, or an AH listing
+-- of any of them): its item level stands in (leveling items sit about 5 above their level).
 -- it: the shipped item (rl, il); lim: the highest level looked at (level + look ahead). -> "item level N"
--- when it is above lim + 5 (not yet), else nil (also with no item record or a required level).
+-- when it is above lim + 5 (not yet), else nil (also with no item record or rl > 1).
 function ns.LevelLessGate(it, lim)
-	if it and (it.rl or 0) == 0 and (it.il or 0) > lim + 5 then return "item level " .. it.il end
+	if it and (it.rl or 0) <= 1 and (it.il or 0) > lim + 5 then return "item level " .. it.il end
 	return nil
 end
 

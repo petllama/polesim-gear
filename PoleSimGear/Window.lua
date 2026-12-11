@@ -12,6 +12,7 @@ Win.TABS = {
 	{ key = "plan", label = "Gear Plan", icon = S.LOGO },
 	{ key = "slot", label = "Slot Upgrades", icon = "Interface\\Icons\\INV_Sword_04" },
 	{ key = "sources", label = "Sources", icon = "Interface\\Icons\\INV_Misc_Map_01" },
+	{ key = "consumables", label = "Consumables", icon = "Interface\\Icons\\INV_Potion_97" },
 	{ key = "weights", label = "Weights", icon = "Interface\\Icons\\INV_Misc_PocketWatch_01" },
 	{ key = "settings", label = "Settings", icon = "Interface\\Icons\\Trade_Engineering" },
 }
@@ -92,7 +93,7 @@ function Win.Env()
 	local profs = ns.Sources.Professions()
 	state.profKey = Win.ProfKey(profs)
 	return {
-		cls = ctx.cls, level = ctx.level, ahead = ns.Browser.AHEAD, codex = C, rules = ctx.rules,
+		cls = ctx.cls, level = ctx.level, ahead = ctx.preview and 0 or ns.Browser.AHEAD, codex = C, rules = ctx.rules,
 		-- decoded on demand, nothing kept (Items.Peek; the index is released when the window closes)
 		items = { Get = Items.Peek, ByInv = Items.ByInv, Rl = Items.Rl },
 		player = { faction = ctx.faction, classBit = ctx.classBit, raceBit = ctx.raceBit, completed = completed, profs = profs },
@@ -100,17 +101,40 @@ function Win.Env()
 		at = function(L)
 			local a = ns.Context.ViewAt(L)
 			if not a then return { w = {}, worn = {}, style = "any" } end
-			return { w = a.w, worn = a.worn, style = a.band.style, canDw = a.canDw }
+			return { w = a.w, worn = a.worn, style = a.band.style, canDw = a.canDw, wornSetCounts = a.wornSetCounts }
 		end,
 	}
 end
 
--- The view state for View/Plan: { spec, filters, ahead, show }
+function Win.AheadNum()
+	return (ns.Options and ns.Options.NumericAhead and ns.Options.NumericAhead()) or 0
+end
+
+-- The view state for View/Plan: { spec, mode, preview, filters, ahead, show, preferQuest }
+-- preferQuest is active only while leveling in "questing" mode below level 60 (never at level 60+,
+-- in Level 60 endgame preview, or in Dungeon/Raid weight modes).
 function Win.St()
 	local ctx = ns.Context.View()
 	local v = ns.Options.View()
-	return { spec = Win.PlanKey(ctx), filters = v.filters, ahead = v.ahead, show = v.show,
-		preferQuest = ns.Options.Get("preferQuest") }
+	local endgamePreview = (ctx and ctx.preview == true)
+		or (ns.Context and ns.Context.IsEndgamePreview and ns.Context.IsEndgamePreview())
+		or (ns.Options and ns.Options.IsEndgamePreview and ns.Options.IsEndgamePreview())
+		or false
+	local preferQuest = ns.Options.Get("preferQuest") == true
+		and ctx ~= nil
+		and (ns.Plan and ns.Plan.PreferQuestAllowed
+			and ns.Plan.PreferQuestAllowed(ctx.level or 1, ctx.mode, endgamePreview)
+			or (not endgamePreview and (ctx.level or 1) < (ns.Bands and ns.Bands.ENDGAME_LEVEL or 60)
+				and (ctx.mode or "questing") == "questing"))
+	return {
+		spec = Win.PlanKey(ctx),
+		mode = ctx and ctx.mode or nil,
+		preview = endgamePreview,
+		filters = v.filters,
+		ahead = Win.AheadNum(),
+		show = v.show,
+		preferQuest = preferQuest,
+	}
 end
 
 function Win.Panel(key) return panels[key] end
@@ -276,8 +300,8 @@ local function create()
 
 	frame.tabs = {}
 	for i, t in ipairs(Win.TABS) do
-		local b = S.NavButton(rail, t.icon, t.label, 140, 28, function() Win.SetTab(t.key) end)
-		b:SetPoint("TOPLEFT", 8, -10 - (i - 1) * 30)
+		local b = S.NavButton(rail, t.icon, t.label, 140, 25, function() Win.SetTab(t.key) end)
+		b:SetPoint("TOPLEFT", 8, -8 - (i - 1) * 26)
 		frame.tabs[t.key] = b
 	end
 	local A = S.CONTENT
@@ -417,19 +441,47 @@ end
 
 
 function Win.SetAhead(a)
-	ns.Options.View().ahead = a
+	local v = ns.Options.View()
+	local wasEndgame = v.ahead == ns.Options.AHEAD_ENDGAME
+	local isEndgame = a == ns.Options.AHEAD_ENDGAME
+	local endLvl = ns.Bands and ns.Bands.ENDGAME_LEVEL or 60
+	if isEndgame and ns.Context and ns.Context.Level and ns.Context.Level() >= endLvl then
+		a, isEndgame = 0, false
+	end
+	v.ahead = a
 	state.groups = nil -- the Sources tab regroups for the new look ahead
+	if wasEndgame ~= isEndgame then
+		if not isEndgame and ns.Context and ns.Context.SetPreviewMode then
+			ns.Context.SetPreviewMode(nil, true)
+		end
+		if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+		if ns.TabConsumables and ns.TabConsumables.view then ns.TabConsumables.view.bandIdx = nil end
+		state.stale = true
+		if visible() then Win.Build() else Win.Refresh() end
+		return
+	end
 	Win.Refresh()
 end
 
 function Win.AheadText(a, level)
+	if ns.Options and a == ns.Options.AHEAD_ENDGAME then return "Level 60 (Endgame)" end
 	if a == 0 then return "Now" end
 	return format("+%d level%s (%d)", a, a == 1 and "" or "s", math.min(60, level + a))
 end
+-- Standard numeric look-ahead offsets (used by TabSettings new-character default & setup wizard).
 function Win.AheadList()
-	local ctx = ns.Context.View()
+	local lvl = (ns.Context and ns.Context.Level and ns.Context.Level()) or 1
 	local out = {}
-	for a = 0, ns.Options.AHEAD_MAX do out[#out + 1] = { value = a, text = Win.AheadText(a, ctx and ctx.level or 1) } end
+	for a = 0, ns.Options.AHEAD_MAX do out[#out + 1] = { value = a, text = Win.AheadText(a, lvl) } end
+	return out
+end
+-- Top-bar Look Ahead choices: includes "Level 60 (Endgame)" preview when the character is below 60.
+function Win.WindowAheadList()
+	local out = Win.AheadList()
+	local lvl = (ns.Context and ns.Context.Level and ns.Context.Level()) or 1
+	if lvl < (ns.Bands and ns.Bands.ENDGAME_LEVEL or 60) then
+		out[#out + 1] = { value = ns.Options.AHEAD_ENDGAME, text = Win.AheadText(ns.Options.AHEAD_ENDGAME, lvl) }
+	end
 	return out
 end
 
@@ -447,7 +499,7 @@ function Win.Layout(W, H)
 		h.specCard:SetSize(specW, 34)
 		h.who:SetWidth(specW - 56)
 		h.spec:SetWidth(specW - 56)
-		local aheadX = W - 174
+		local aheadX = W - 190
 		S.Place(h.c4, "TOPLEFT", aheadX, -11)
 		local c3x = 166 + specW + 8
 		local w3 = math.max(120, aheadX - c3x - 8)
@@ -481,6 +533,11 @@ function Win.Layout(W, H)
 		for i, b in ipairs(f.slots) do
 			S.Place(b, "TOPLEFT", 8 + (i - 1) * step, -24)
 			b:SetSize(size, size)
+		end
+		if f.eqSets then
+			local sw = math.max(40, eqW - 220)
+			f.eqSets:SetWidth(sw)
+			if f.eqSetsFull then S.SetFitText(f.eqSets, f.eqSetsFull, sw) end
 		end
 	end
 end
@@ -517,10 +574,9 @@ function Win.CreateHeader(f)
 		local line = Win.SpecViewTip()
 		local ctx = ns.Context and ns.Context.View and ns.Context.View()
 		local endgame = ctx and ns.Bands and ns.Bands.IsEndgame and ns.Bands.IsEndgame(ctx.level)
-			and not (ns.Bands.IsTankSpec and ns.Bands.IsTankSpec(ctx.cls, ctx.spec))
 		GameTooltip:AddLine("Spec & weight type", 1, 1, 1)
 		if endgame then
-			GameTooltip:AddLine("Level 60 uses endgame weights only (Dungeon DPS / Healing). Click to switch spec or view.", 0.8, 0.8, 0.8, true)
+			GameTooltip:AddLine("Level 60 uses endgame weights (Dungeon / Raid). Click to switch weight type, spec or view.", 0.8, 0.8, 0.8, true)
 		else
 			GameTooltip:AddLine("Click: switch weight type (Open World Questing, Dungeon Healing, Dungeon DPS) or spec.", 0.8, 0.8, 0.8, true)
 		end
@@ -556,6 +612,11 @@ function Win.CreateHeader(f)
 		GameTooltip:AddLine(format(ctx.other and "The sum of your best items for %s, worn or in the bags, in points of %s (weights of levels %d-%d)."
 			or "%sThe sum of what you wear, in points of %s (weights of levels %d-%d).", ctx.other and ns.Spec.Title(ctx.cls, ctx.spec) or "",
 			ns.DATA.statLabels[ctx.ref] or ctx.ref, ctx.lo, ctx.band.upTo), 0.8, 0.8, 0.8, true)
+		if ns.Score and ns.Score.WornSetCounts and ns.Score.ActiveSetBonuses and ns.View and ns.View.ActiveSetsText then
+			local _, activeWorn = ns.Score.ActiveSetBonuses(ns.Score.WornSetCounts(ctx.equipped or ctx.worn), ctx.w)
+			local setLine = ns.View.ActiveSetsText(activeWorn)
+			if setLine then GameTooltip:AddLine(setLine, 0.3, 1, 0.3, true) end
+		end
 		GameTooltip:Show()
 	end)
 	c2:SetScript("OnLeave", GameTooltip_Hide)
@@ -586,18 +647,19 @@ function Win.CreateHeader(f)
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
 		GameTooltip:AddLine("Gear plan progress", 1, 1, 1)
 		GameTooltip:AddLine("A slot is done when you wear its plan item or nothing from the ticked sources is better now.", 0.8, 0.8, 0.8, true)
+		if f.eqSetsFull then GameTooltip:AddLine(f.eqSetsFull, 0.3, 1, 0.3, true) end
 		GameTooltip:Show()
 	end)
 	c3:SetScript("OnLeave", GameTooltip_Hide)
 
 	-- Look Ahead dropdown pill right next to the close button inside the top bar
 	local c4 = CreateFrame("Frame", nil, f.bar)
-	c4:SetPoint("TOPLEFT", S.W - 174, -11)
-	c4:SetSize(132, 26)
+	c4:SetPoint("TOPLEFT", S.W - 190, -11)
+	c4:SetSize(148, 26)
 	h.c4 = c4
-	h.ahead = S.Dropdown(c4, 132, 26, Win.AheadList, function(a) return ns.Options.View().ahead == a end, Win.SetAhead)
+	h.ahead = S.Dropdown(c4, 148, 26, Win.WindowAheadList, function(a) return ns.Options.View().ahead == a end, Win.SetAhead)
 	h.ahead:SetPoint("TOPLEFT", 0, 0)
-	h.ahead.tip = "Look ahead: also show gear up to this many levels above yours"
+	h.ahead.tip = "Look ahead: also show gear up to this many levels above yours, or preview Level 60 (Endgame)"
 end
 
 -- Dual spec: the header's spec line. One spec: "<Spec>" (+ " (auto)" unless chosen). Two: "<Active> / <Other>",
@@ -610,8 +672,10 @@ function Win.SpecText(ctx)
 	local o = ns.Context.Other and ns.Context.Other()
 	if not o then return dispSpec(ctx.cls, ctx.spec, ctx.mode) .. (ctx.specSource == "chosen" and "" or " (auto)") end
 	local active = ns.Context.Get()
-	local a = dispSpec(o.cls, active and active.spec or ctx.spec, active and active.mode or ctx.mode)
-	local b = dispSpec(o.cls, o.spec, o.mode)
+	local aMode = (not ctx.other and ctx.preview) and ctx.mode or (active and active.mode or ctx.mode)
+	local bMode = (ctx.other and ctx.preview) and ctx.mode or o.mode
+	local a = dispSpec(o.cls, active and active.spec or ctx.spec, aMode)
+	local b = dispSpec(o.cls, o.spec, bMode)
 	if ctx.other then return DIM .. a .. "|r / " .. WHITE .. b .. "|r" end
 	return WHITE .. a .. "|r / " .. DIM .. b .. "|r"
 end
@@ -652,6 +716,13 @@ function Win.OpenSpecMenu(card)
 				text = ns.Bands.ModeLabel(m),
 				checked = (m == curMode),
 				onClick = function()
+					if ctx and ctx.preview then
+						if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
+						if ns.TabConsumables and ns.TabConsumables.view then ns.TabConsumables.view.bandIdx = nil end
+						ns.Context.SetPreviewMode(m)
+						Win.Refresh()
+						return
+					end
 					if not ns.char then return end
 					ns.Spec.SetMode(group, m)
 					if ns.TabWeights and ns.TabWeights.view then ns.TabWeights.view.band = nil end
@@ -717,12 +788,13 @@ function Win.UpdateHeader(f, ctx)
 	local className, file = UnitClass("player")
 	local tc = CLASS_ICON_TCOORDS and CLASS_ICON_TCOORDS[file or ""]
 	if tc then h.classIcon:SetTexCoord(tc[1], tc[2], tc[3], tc[4]) end
-	h.who:SetText(format("Level %d %s", ctx.level, className or ""))
+	h.who:SetText(ctx.preview and format("L%d->60 %s", ctx.realLevel or 1, className or "")
+		or format("Level %d %s", ctx.level, className or ""))
 	h.spec:SetText(Win.SpecText(ctx))
 	if h.scoreLabel then h.scoreLabel:SetText(ctx.other and "Owned set" or "Gear score") end
 	-- gear score = the items really worn (ctx.equipped), not the owned weapons the upgrades are compared
 	-- with (weapon swap): it describes the character as it stands
-	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.equipped or ctx.worn)))
+	h.score:SetText(S.Thousands(ns.Browser.GearScore(ctx.equipped or ctx.worn, ctx.w)))
 	if state.model then
 		local done, total = ns.View.Progress(state.model, ctx.worn, Win.St())
 		h.fill:SetShown(done > 0)
@@ -736,13 +808,13 @@ function Win.UpdateHeader(f, ctx)
 	h.ahead:Update()
 end
 
-Win.KIND_ROWS = { { "quest", "Quests" }, { "dungeon", "Dungeons" }, { "crafted", "Crafting" }, { "vendor", "Vendor" }, { "world", "BoE / World" } }
+Win.KIND_ROWS = { { "quest", "Quests" }, { "dungeon", "Dungeons" }, { "crafted", "Crafting" }, { "vendor", "Vendor" }, { "world", "BoE / World" }, { "raid", "Raids" } }
 Win.SHOW_ROWS = { { "all", "All gear" }, { "upgrades", "Upgrades only" }, { "wishlist", "Wishlist" } }
 function Win.CreateLeft(f)
 	-- Context-aware Sources + Show filters tucked cleanly inside the left rail (hidden on Weights & Settings)
 	local fg = CreateFrame("Frame", nil, f.rail)
-	fg:SetPoint("TOPLEFT", 0, -162)
-	fg:SetSize(154, 210)
+	fg:SetPoint("TOPLEFT", 0, -168)
+	fg:SetSize(154, 212)
 	f.filterGroup = fg
 
 	local sep1 = fg:CreateTexture(nil, "BORDER")
@@ -752,7 +824,7 @@ function Win.CreateLeft(f)
 	sep1:SetColorTexture(C.railLine[1], C.railLine[2], C.railLine[3], 1)
 
 	local t = S.Text(fg, 11, C.gold)
-	t:SetPoint("TOPLEFT", 12, -8)
+	t:SetPoint("TOPLEFT", 12, -7)
 	t:SetText("Sources")
 	f.checks = {}
 	for i, k in ipairs(Win.KIND_ROWS) do
@@ -760,20 +832,20 @@ function Win.CreateLeft(f)
 			ns.Options.View().filters[k[1]] = on
 			Win.Refresh()
 		end)
-		b:SetSize(134, 18)
-		b:SetPoint("TOPLEFT", 12, -24 - (i - 1) * 19)
+		b:SetSize(134, 17)
+		b:SetPoint("TOPLEFT", 12, -22 - (i - 1) * 18)
 		b.kind = k[1]
 		f.checks[i] = b
 	end
 
 	local sep2 = fg:CreateTexture(nil, "BORDER")
-	sep2:SetPoint("TOPLEFT", 10, -124)
-	sep2:SetPoint("TOPRIGHT", -10, -124)
+	sep2:SetPoint("TOPLEFT", 10, -134)
+	sep2:SetPoint("TOPRIGHT", -10, -134)
 	sep2:SetHeight(1)
 	sep2:SetColorTexture(C.railLine[1], C.railLine[2], C.railLine[3], 1)
 
 	local t2 = S.Text(fg, 11, C.gold)
-	t2:SetPoint("TOPLEFT", 12, -132)
+	t2:SetPoint("TOPLEFT", 12, -141)
 	t2:SetText("Show")
 	f.radios = {}
 	for i, k in ipairs(Win.SHOW_ROWS) do
@@ -781,8 +853,8 @@ function Win.CreateLeft(f)
 			ns.Options.View().show = k[1]
 			Win.Refresh()
 		end)
-		b:SetSize(136, 18)
-		b:SetPoint("TOPLEFT", 8, -148 - (i - 1) * 19)
+		b:SetSize(136, 17)
+		b:SetPoint("TOPLEFT", 8, -156 - (i - 1) * 18)
 		b.show = k[1]
 		f.radios[i] = b
 	end
@@ -818,7 +890,10 @@ function Win.SlotPlanLine(slot)
 	if not info then return "No upgrade from the ticked sources", 0.6, 0.6, 0.6 end
 	local entry = info.entry
 	local r = entry.plan
-	local what = r and (r.c.inst.name or "?") .. " " .. S.Signed(r.gain) .. (r.setGain and format(" (weapon set %s)", S.Signed(r.setGain)) or "")
+	local setTag = (r and r.setTag) or info.setTag or entry.setTag
+	local what = r and (r.c.inst.name or "?") .. " " .. S.Signed(r.gain)
+		.. (r.setGain and format(" (weapon set %s)", S.Signed(r.setGain)) or "")
+		.. (setTag and (" [" .. setTag .. "]") or "")
 		or ((entry.missing and ns.View.Inst(entry.missing.id, entry.missing.bonus).name or "?") .. " (not available now)")
 	if entry.isPick then return "Your pick: " .. what, C.pick[1], C.pick[2], C.pick[3] end
 	return "Suggested upgrade: " .. what, C.green[1], C.green[2], C.green[3]
@@ -840,7 +915,7 @@ function Win.AHLine(slot)
 	local AH = ns.AH
 	local key = Win.SlotKeyOf(slot)
 	local ctx = ns.Context.View()
-	if not (AH and key and ctx and (not AH.ScoredSpec or AH.ScoredSpec() == ctx.spec)) then return nil end
+	if not (AH and key and ctx and not ctx.preview and (not AH.ScoredSpec or AH.ScoredSpec() == ctx.spec)) then return nil end
 	local r = AH.BestFor(key)
 	if not r then return nil end
 	local info = Win.badges and Win.badges[slot]
@@ -870,6 +945,32 @@ function Win.CreateBottom(f)
 	eqHint:SetPoint("TOPRIGHT", -10, -6)
 	eqHint:SetJustifyH("RIGHT")
 	eqHint:SetText("Click any slot for upgrades")
+	local eqSets = S.Text(eq, 10, C.green)
+	eqSets:SetPoint("TOPRIGHT", -10, -60)
+	eqSets:SetWidth(280)
+	eqSets:SetJustifyH("RIGHT")
+	f.eqSets = eqSets
+	local eqSetsHit = CreateFrame("Frame", nil, eq)
+	eqSetsHit:SetPoint("TOPRIGHT", -10, -58)
+	eqSetsHit:SetSize(280, 16)
+	eqSetsHit:EnableMouse(true)
+	eqSetsHit:SetScript("OnEnter", function(self)
+		if not (f.activeSets and #f.activeSets > 0) then return end
+		GameTooltip:SetOwner(self, "ANCHOR_TOP")
+		GameTooltip:AddLine("Active plan set bonuses", 1, 1, 1)
+		for _, s in ipairs(f.activeSets) do
+			GameTooltip:AddDoubleLine(format("%dpc %s", s.count, s.name), format("%+.1f", s.bonus or 0), 0.3, 1, 0.3, 0.3, 1, 0.3)
+			for _, th in ipairs(s.thresholds or {}) do
+				if th.desc and th.desc ~= "" then
+					GameTooltip:AddDoubleLine(format("  (%d) %s", th.n, th.desc), format("%+.1f", th.bonus or 0), 0.75, 0.78, 0.82, 0.75, 0.78, 0.82)
+				end
+			end
+		end
+		GameTooltip:Show()
+	end)
+	eqSetsHit:SetScript("OnLeave", GameTooltip_Hide)
+	eqSetsHit:Hide()
+	f.eqSetsHit = eqSetsHit
 	f.slots = {}
 	for i, slot in ipairs(Win.EQUIP_SLOTS) do
 		local b = CreateFrame("Button", nil, eq)
@@ -936,12 +1037,28 @@ function Win.UpdateBottom(f, ctx)
 	local n = 0
 	local badges = {}
 	Win.badges = nil
+	local planEntries
 	if ctx and state.model then
 		-- the Gear Plan's own pass (All gear adds only slots without a plan); Wishlist lists stars
 		local show = ns.Options.View().show
+		planEntries = Win.PlanEntries(show == "all" and "all" or "upgrades")
 		local entries
-		badges, entries = ns.View.BadgeSlots(Win.PlanEntries(show == "all" and "all" or "upgrades"), ctx.worn)
+		badges, entries = ns.View.BadgeSlots(planEntries, ctx.worn)
 		Win.badges = entries
+	end
+	if f.eqSets then
+		f.activeSets = planEntries and planEntries.activeSets or nil
+		local setLine = f.activeSets and ns.View and ns.View.ActiveSetsText and ns.View.ActiveSetsText(f.activeSets) or nil
+		f.eqSetsFull = setLine
+		if setLine then
+			local sw = math.max(40, (f.eq and f.eq.GetWidth and f.eq:GetWidth() or 510) - 220)
+			f.eqSets:SetWidth(sw)
+			S.SetFitText(f.eqSets, setLine, sw)
+			if f.eqSetsHit then f.eqSetsHit:SetWidth(sw); f.eqSetsHit:Show() end
+		else
+			f.eqSets:SetText("")
+			if f.eqSetsHit then f.eqSetsHit:Hide() end
+		end
 	end
 	for _, b in ipairs(f.slots) do
 		local link = GetInventoryItemLink("player", b.slot)
@@ -1117,6 +1234,10 @@ function Win.RowLines(r, ctx, band, hint, extra, cardDetails)
 				GameTooltip:AddDoubleLine(format("  %s %g x %g", name, p[2], p[4]), format("%.2f", p[5]), C.sub[1], C.sub[2], C.sub[3], C.sub[1], C.sub[2], C.sub[3])
 			end
 		end
+		for _, sp in ipairs(r.setParts or {}) do
+			local sc = (sp[5] or 0) >= 0 and C.green or C.orange
+			GameTooltip:AddDoubleLine("  " .. sp[3], format("%+.2f", sp[5] or 0), sc[1], sc[2], sc[3], sc[1], sc[2], sc[3])
+		end
 		local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
 		local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(band and band.worn or ctx.worn)
 		local gainLabel = ctx.other and "Gain over your best owned" or (vsOwned and "Gain over your best weapons" or "Gain over what you wear")
@@ -1137,7 +1258,7 @@ function Win.RowLines(r, ctx, band, hint, extra, cardDetails)
 			local ok, z = pcall(state.codex.Zone, s.zoneId)
 			where = ok and type(z) == "table" and z.name or nil
 		end
-		GameTooltip:AddLine(s.text .. (where and (", " .. where) or ""), 1, 1, 1, true)
+		GameTooltip:AddLine(s.text .. (where and where ~= s.text and (", " .. where) or ""), 1, 1, 1, true)
 		if s.cost then GameTooltip:AddLine("  " .. ns.Style.Money(s.cost), 0.8, 0.8, 0.8) end
 		if s.needs then GameTooltip:AddLine("  needs: " .. s.needs .. " first", 1, 0.5, 0.3, true) end
 		if s.route then GameTooltip:AddLine("  " .. ns.Route.Line(s.route), 0.3, 0.8, 1, true) end
@@ -1187,7 +1308,9 @@ function Win.SuggestedKey(key)
 		local r = ent and (ent.isPick and ent.suggestion or ent.plan)
 		return r and ns.Browser.KeyOf(r.c.inst) or nil, ent and ent.near
 	end
-	e = ns.Plan.Resolve(ns.Browser.SlotRows(m, key, st.ahead, st.filters), nil, st.preferQuest and m.level or nil)
+	local level = ns.View and ns.View.PreferQuestLevel and ns.View.PreferQuestLevel(m, st)
+		or (st.preferQuest and m.level or nil)
+	e = ns.Plan.Resolve(ns.Browser.SlotRows(m, key, st.ahead, st.filters), nil, level)
 	return e.suggestion and ns.Browser.KeyOf(e.suggestion.c.inst) or nil, e.near
 end
 

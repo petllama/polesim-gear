@@ -13,6 +13,7 @@ function Tab.Rows()
 	local m = st.model
 	if not m then return nil end
 	local key, v = st.slot, ns.Options.View()
+	local ahead = ns.Window and ns.Window.AheadNum and ns.Window.AheadNum() or (type(v.ahead) == "number" and v.ahead or 0)
 	-- weapons pair with the other hand's pick when there is one; All gear also lists the pairs that do
 	-- not beat a worn two-hander (negative)
 	local ctx = ns.Context.View()
@@ -21,9 +22,9 @@ function Tab.Rows()
 		local raw
 		if st.all and st.all.key == key then
 			local now = { [baseKey] = st.all.rows }
-			raw = ns.Browser.SlotRows({ level = m.level, now = now, coming = m.coming, under2h = m.under2h }, baseKey, v.ahead, v.filters)
+			raw = ns.Browser.SlotRows({ level = m.level, now = now, coming = m.coming, under2h = m.under2h }, baseKey, ahead, v.filters)
 		end
-		local e1, e2 = ns.View.PairedSlots(m, ctx and ctx.worn or {}, ns.Window.St(), baseKey, v.ahead, raw)
+		local e1, e2 = ns.View.PairedSlots(m, ctx and ctx.worn or {}, ns.Window.St(), baseKey, ahead, raw)
 		local picked = (key == baseKey) and e1 or e2
 		return picked and picked.rows or {}
 	end
@@ -32,9 +33,9 @@ function Tab.Rows()
 	if st.all and st.all.key == key then
 		local now = { [key] = st.all.rows }
 		if other then now[other] = m.now[other] end
-		return ns.Browser.SlotRows({ level = m.level, now = now, coming = m.coming, under2h = m.under2h }, key, v.ahead, v.filters, opts)
+		return ns.Browser.SlotRows({ level = m.level, now = now, coming = m.coming, under2h = m.under2h }, key, ahead, v.filters, opts)
 	end
-	return ns.Browser.SlotRows(m, key, v.ahead, v.filters, opts)
+	return ns.Browser.SlotRows(m, key, ahead, v.filters, opts)
 end
 
 function Tab.CountText(rows)
@@ -186,7 +187,8 @@ function Tab.List(rows)
 	local key, v = st.slot, ns.Options.View()
 	local out, now = {}, 0
 	for i, r in ipairs(rows) do
-		out[i] = { c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot, index = i }
+		out[i] = { c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot,
+			setDelta = r.setDelta, setParts = r.setParts, index = i }
 		if not r.at then now = now + 1 end
 	end
 	if #out == 0 then out[1] = { empty = "No upgrade for this slot from the ticked sources.", index = 1 } end

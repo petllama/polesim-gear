@@ -19,7 +19,7 @@ end
 -- python3 -c 'A.score(A.instance(d, id), A.bands_for(spec, level)[0]["weights"], cls, role)'
 local WEBSITE = {
 	{ "warlock/affliction", 20, 11288, "ranged", 56.65 },     -- Greater Magic Wand
-	{ "warlock/destruction", 20, 6540, "gear", 0.084 },       -- Willow Pants (armor only)
+	{ "warlock/destruction", 20, 6540, "gear", 0 },           -- Willow Pants (armor only; armor=0 in 20-29 band after Dec 9 re-sim)
 	{ "shaman/elemental", 40, 4007, "gear", 0.896 },          -- Overlinked Chain Armor (mail at 40)
 	{ "paladin/holy", 40, 7922, "gear", 15.72 },              -- Steel Plate Helm (plate at 40)
 	{ "paladin/holy", 40, 4068, "oh", 11.556 },               -- Chief Brigadier Shield

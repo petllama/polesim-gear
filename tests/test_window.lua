@@ -180,23 +180,34 @@ return {
 		end
 		T.ok(text:match("%d+ / 16 %(%d+%%%)"), "progress text: main + off hand are one weapon set")
 		local items = U.menu(f.header.ahead)
-		T.eq(#items, 6); T.eq(items[1].text, "Now"); T.ok(items[1].isSelected())
+		T.eq(#items, 7); T.eq(items[1].text, "Now"); T.ok(items[1].isSelected())
+		T.eq(items[7].text, "Level 60 (Endgame)")
 		items[4].select()
 		T.eq(ns.Options.View().ahead, 3); T.ok(items[4].isSelected())
 		fx.done()
+		-- At level 60, the Endgame preview entry is omitted (6 numeric entries only).
+		local fx60 = F.load({ level = 60 })
+		local f60 = fx60.open()
+		local items60 = fx60.U.menu(f60.header.ahead)
+		T.eq(#items60, 6); T.eq(items60[1].text, "Now"); T.eq(items60[6].text, "+5 levels (60)")
+		fx60.done(); require("wow").level = 20
 	end,
 	left_panel = function()
 		local fx = F.load()
 		local ns, U, W = fx.ns, fx.U, fx.W
 		local f = fx.open()
 		local text = U.texts(f)
-		for _, l in ipairs({ "Sources", "Quests", "Dungeons", "Crafting", "Vendor", "BoE / World", "Show", "All gear", "Upgrades only", "Wishlist" }) do
+		for _, l in ipairs({ "Sources", "Quests", "Dungeons", "Crafting", "Vendor", "BoE / World", "Raids", "Show", "All gear", "Upgrades only", "Wishlist" }) do
 			T.ok(text:find(l, 1, true), l)
 		end
 		local world = U.button(f, "BoE / World")
 		T.eq(world.on, false, "off by default")
 		world:Click()
 		T.eq(ns.Options.View().filters.world, true); T.eq(world.on, true, "redrawn")
+		local raids = U.button(f, "Raids")
+		T.eq(raids.on, false, "Raids off by default")
+		raids:Click()
+		T.eq(ns.Options.View().filters.raid, true); T.eq(raids.on, true, "Raids toggled on")
 		T.eq(#W.timers, 0, "no rebuild")
 		U.button(f, "All gear"):Click()
 		T.eq(ns.Options.View().show, "all"); T.eq(U.button(f, "All gear").on, true); T.eq(U.button(f, "Upgrades only").on, false)

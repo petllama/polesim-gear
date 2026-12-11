@@ -1,13 +1,16 @@
 local T = require("t")
 return {
-	-- The item-level rule for an item with no required level (quest rewards, vendor sets, AH listings):
-	-- its item level stands in (leveling items sit about 5 above their level): above lim + 5 = not yet,
-	-- said as "item level N". Sources (vendor/container) and the AH scan share it.
+	-- The item-level rule for an item with no meaningful required level (rl <= 1: quest rewards, vendor
+	-- sets, sentinel rl == 1 items, AH listings): its item level stands in (leveling items sit about 5
+	-- above their level): above lim + 5 = not yet, said as "item level N". Sources and the AH scan share it.
 	level_less_gate = function()
 		local ns = T.addon({ "Core.lua" })
 		T.eq(ns.LevelLessGate({ rl = 0, il = 62 }, 21), "item level 62")
 		T.eq(ns.LevelLessGate({ rl = 0, il = 26 }, 21), nil, "il 26 at 21: lim + 5")
 		T.eq(ns.LevelLessGate({ rl = 0, il = 27 }, 21), "item level 27")
+		T.eq(ns.LevelLessGate({ rl = 1, il = 40 }, 19), "item level 40", "rl = 1 gated by il > lim + 5")
+		T.eq(ns.LevelLessGate({ rl = 1, il = 40 }, 35), nil, "rl = 1 allowed at il <= lim + 5")
+		T.eq(ns.LevelLessGate({ rl = 1, il = 30 }, 20), "item level 30", "rl = 1 il 30 blocked at 20")
 		T.eq(ns.LevelLessGate({ rl = 10, il = 62 }, 21), nil, "a required level: the level gate decides")
 		T.eq(ns.LevelLessGate({ il = 62 }, 21), "item level 62", "no rl = 0")
 		T.eq(ns.LevelLessGate(nil, 21), nil, "no item record: no rule")

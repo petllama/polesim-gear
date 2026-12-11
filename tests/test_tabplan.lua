@@ -142,7 +142,7 @@ return {
 		local fx = F.load()
 		local ns, U = fx.ns, fx.U
 		local f = fx.open()
-		T.eq(ns.Options.Get("preferQuest"), true)
+		T.eq(ns.Options.Get("preferQuest"), false)
 		local key, list, q
 		for _, def in ipairs(ns.Browser.SLOTS) do
 			local rows = ns.Browser.SlotRows(ns.Window.state.model, def.key, 0, ns.Options.View().filters)
@@ -157,7 +157,14 @@ return {
 		local function row()
 			for _, x in ipairs(rowsOf(fx)) do if x.e.def.key == key then return x end end
 		end
-		-- not on the route: BiS stays
+		-- default off: BiS stays even when the quest is on the active route
+		q.c.sources[1].route = { guide = "Westfall", step = 40, ahead = 6, active = true }
+		ns.Window.Refresh()
+		T.eq(row().e.entry.plan, list[1], "BiS shown by default even with a route quest")
+		T.ok(not row().plan.sub.text:find("near quest", 1, true))
+		-- opt in: a quest not on the route never replaces BiS
+		q.c.sources[1].route = nil
+		ns.Options.Set("preferQuest", true)
 		ns.Window.Refresh()
 		T.eq(row().e.entry.plan, list[1], "a quest not on the guide never replaces BiS")
 		q.c.sources[1].route = { guide = "Westfall", step = 40, ahead = 6, active = true }

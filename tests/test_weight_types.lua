@@ -204,22 +204,23 @@ return {
 
 	non_trinket_combat_effects = function()
 		local ns = T.addon(CORE)
-		-- Ironfoe (11684), Thunderfury (19019), Felstriker (12590), Thrash Blade (17705), Wolfshead Helm (8345)
+		-- Ironfoe (11684), Felstriker (12590), Thrash Blade (17705), Wolfshead Helm (8345)
 		local bf = ns.Bands.For("warrior", "fury", 60, "raid_dps")
 		local ironfoe = ns.Score.Instance(ns.Items.Get(11684))
-		local tf = ns.Score.Instance(ns.Items.Get(19019))
+		local fs = ns.Score.Instance(ns.Items.Get(12590))
 		local effIf, edIf = ns.Score.EffectBonus(ironfoe, bf.w)
-		local effTf, edTf = ns.Score.EffectBonus(tf, bf.w)
+		local effFs, edFs = ns.Score.EffectBonus(fs, bf.w)
 		T.ok(effIf > 10, "Ironfoe effect bonus scored for Fury: " .. tostring(effIf))
 		T.ok(edIf and edIf.note and edIf.note:find("Orcs", 1, true), "Ironfoe carries Orc caveat note")
-		T.ok(effTf > 100, "Thunderfury effect bonus scored for Fury: " .. tostring(effTf))
+		T.ok(effFs > 15, "Felstriker effect bonus scored for Fury: " .. tostring(effFs))
+		T.ok(edFs and edFs.note and edFs.note:find("Guaranteed crits", 1, true), "Felstriker carries proc caveat note")
 		T.eq(ns.Score.UnscoredEffect(ironfoe, bf.w), false, "Ironfoe no longer flagged unscored")
-		T.eq(ns.Score.UnscoredEffect(tf, bf.w), false, "Thunderfury no longer flagged unscored")
+		T.eq(ns.Score.UnscoredEffect(fs, bf.w), false, "Felstriker no longer flagged unscored")
 
 		-- Prot Warrior Dungeon Tank uses Stamina-scaled effect scores (:dungeon_tank)
 		local bt = ns.Bands.For("warrior", "protection", 60, "dungeon_tank")
-		local effTfTank = ns.Score.EffectBonus(tf, bt.w)
-		T.ok(effTfTank > 40 and effTfTank < effTf, "Thunderfury tank bonus scaled to Stamina points: " .. tostring(effTfTank))
+		local effFsTank = ns.Score.EffectBonus(fs, bt.w)
+		T.ok(effFsTank > 5 and effFsTank < effFs, "Felstriker tank bonus scaled to Stamina points: " .. tostring(effFsTank))
 
 		-- Wolfshead Helm (8345) scored for Feral Cat
 		local bc = ns.Bands.For("druid", "feral", 60, "raid_dps")
@@ -297,8 +298,8 @@ return {
 	shift_breakdown_expands_under_main_and_offspec = function()
 		local fx = F.load({ cls = "priest", spec = "shadow", level = 28, mode = "dungeon_heal" })
 		local U, ns = fx.U, fx.ns
-		-- Main spec: Shadow (Dungeon Healing) where Wrath of Cenarius (21190) has 0 healing effect
-		-- Off-spec: Shadow (Dungeon DPS) where Wrath of Cenarius has +20.7 Spell Blasting proc
+		-- Main spec: Shadow (Dungeon Healing) where Draconic Infused Emblem (22268) has 0 healing effect
+		-- Off-spec: Shadow (Dungeon DPS) where Draconic Infused Emblem has +8.4 proc
 		ns.char.offSpec = "shadow"
 		ns.char.offMode = "dungeon_dps"
 		local bh, lo, sdh = ns.Bands.For("priest", "shadow", 28, "dungeon_heal")
@@ -310,8 +311,8 @@ return {
 
 		local tip = U.new("GameTooltip", _G.UIParent, "TestShiftTip")
 		tip.GetObjectType = function() return "GameTooltip" end
-		local inst = ns.Score.Instance(ns.Items.Get(21190)) -- Wrath of Cenarius
-		local row = { c = { inst = inst, score = 0 }, gain = 0, base = 0, slot = { key = "finger1", slot = 11 } }
+		local inst = ns.Score.Instance(ns.Items.Get(22268)) -- Draconic Infused Emblem (Phase 1 UBRS)
+		local row = { c = { inst = inst, score = 0 }, gain = 0, base = 0, slot = { key = "trinket1", slot = 13 } }
 
 		local function yOf(w) local p = w.points[1]; return p and p[#p] end
 		-- Without Shift: neither breakdown shown; off-spec sits 4px below main (-(73+4) = -77)
@@ -323,7 +324,7 @@ return {
 		T.eq(yOf(card.off), -77, "off-spec sits 4px below main when collapsed")
 
 		-- With Shift: main breakdown expands below main, off-spec shifts down below main breakdown,
-		-- and off-spec's own breakdown expands below off-spec showing the Spell Blasting proc!
+		-- and off-spec's own breakdown expands below off-spec showing the Draconic Infused Emblem proc!
 		ns.Tooltip.ShowRowCard(tip, row, ctx, nil, true)
 		T.eq(card.partDiv:IsShown(), true, "main breakdown shown with Shift")
 		T.eq(card.offPartDiv:IsShown(), true, "off-spec breakdown shown with Shift")
@@ -334,12 +335,12 @@ return {
 		T.ok(offPartY > offBoxY + 24, "off-spec breakdown sits below off-spec box")
 		local sawOffProc = false
 		for _, pr in ipairs(card.offParts) do
-			if pr.l:IsShown() and pr.l.text and pr.l.text:find("Spell Blasting", 1, true) then
+			if pr.l:IsShown() and pr.l.text and pr.l.text:find("Draconic Infused Emblem", 1, true) then
 				sawOffProc = true
-				T.eq(pr.r.text, "20.70", "off-spec breakdown displays proc score")
+				T.eq(pr.r.text, "8.40", "off-spec breakdown displays proc score")
 			end
 		end
-		T.ok(sawOffProc, "off-spec Shift breakdown shows Spell Blasting proc (sim)")
+		T.ok(sawOffProc, "off-spec Shift breakdown shows Draconic Infused Emblem proc (sim)")
 		ns.Context.Other = origOther
 		fx.done()
 	end,

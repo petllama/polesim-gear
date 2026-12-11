@@ -22,8 +22,10 @@ return {
 		local S = load().Style
 		T.near(S.C.green[1], 0x34 / 255); T.near(S.C.tabOn[3], 0x12 / 255); T.near(S.C.gold[1], 0xe5 / 255)
 		T.eq(S.W, 980); T.eq(S.H, 600); T.eq(S.MIN_W, 780); T.eq(S.MIN_H, 500); T.eq(S.ROW_H, 30)
-		T.eq(S.KIND_LABEL.world, "BoE / World")
-		for _, k in ipairs({ "quest", "dungeon", "crafted", "vendor", "world" }) do T.ok(S.KIND_ICON[k], k) end
+		T.eq(S.KIND_LABEL.world, "BoE / World"); T.eq(S.KIND_LABEL.raid, "Raid")
+		for _, k in ipairs({ "quest", "dungeon", "crafted", "vendor", "world", "raid" }) do T.ok(S.KIND_ICON[k], k) end
+		T.eq(S.SourceLabel({ kind = "raid", where = "Onyxia's Lair" }), "Onyxia's Lair")
+		T.eq(S.SourceLabel({ kind = "raid" }), "Raid")
 	end,
 	widgets = function()
 		local ns, U = load()

@@ -63,6 +63,29 @@ local function mark(button, gain, upgrade, rl, other)
 	end
 	m:Show()
 end
+local function markConsumable(button, eq)
+	local m = marks[button]
+	if not m then
+		local icon = button.Icon or button
+		m = CreateFrame("Frame", nil, button)
+		m:SetAllPoints(icon)
+		m:SetFrameLevel(button:GetFrameLevel() + 5)
+		m.arrow = m:CreateTexture(nil, "OVERLAY")
+		m.arrow:SetAtlas("bags-greenarrow", true)
+		m.arrow:SetPoint("RIGHT", m, "LEFT", 6, 0)
+		m.text = m:CreateFontString(nil, "OVERLAY", "NumberFontNormalSmall")
+		m.text:SetPoint("BOTTOM", m, "BOTTOM", 0, 1)
+		m.note = m:CreateFontString(nil, "OVERLAY", "NumberFontNormalSmall")
+		m.note:SetPoint("TOP", m, "TOP", 0, -1)
+		marks[button] = m
+	end
+	m.arrow:SetShown(false)
+	m.text:SetText("")
+	local txt = eq >= 10 and string.format("+%d", math.floor(eq + 0.5)) or string.format("+%.1f", eq)
+	m.note:SetText(GREEN .. txt .. "|r")
+	m.note:SetShown(true)
+	m:Show()
+end
 function Rewards.MarkOf(button) return marks[button] end
 
 local function hideMarks()
@@ -103,6 +126,20 @@ function Rewards.Choices(ctx)
 	return choices
 end
 
+local function markConsumableRewards(frame, ctx, markedBtns)
+	if not (ns.Consumables and ns.Consumables.Lookup and GetQuestItemLink) then return end
+	for _, b in pairs(frame.RewardButtons) do
+		if not markedBtns[b] and (b.type == "choice" or b.type == "reward") and b.objectType == "item" and b:IsShown() then
+			local link = GetQuestItemLink(b.type, b:GetID())
+			local id = link and tonumber(tostring(link):match("item:(%d+)"))
+			local r = id and ns.Consumables.Lookup(id, ctx)
+			if r and r.eq and r.eq > 0.05 then
+				markConsumable(b, r.eq)
+			end
+		end
+	end
+end
+
 local RETRIES, RETRY_DELAY = 3, 0.3
 local tries = 0
 function Rewards.Mark()
@@ -111,8 +148,12 @@ function Rewards.Mark()
 	local frame = rewardPanel()
 	local ctx = frame and ns.Context.Get()
 	if not ctx then return end
+	local markedBtns = {}
 	local choices = Rewards.Choices(ctx)
-	if #choices < 2 then return end
+	if #choices < 2 then
+		markConsumableRewards(frame, ctx, markedBtns)
+		return
+	end
 	local pending = false
 	for _, c in ipairs(choices) do pending = pending or c.pending and true end
 	if pending and tries < RETRIES then -- item data on its way (GET_ITEM_INFO_RECEIVED redraws too)
@@ -128,26 +169,29 @@ function Rewards.Mark()
 		for _, b in pairs(frame.RewardButtons) do
 			if b.type == "choice" and b.objectType == "item" and b:IsShown() and b:GetID() == index then
 				mark(b, c.gain, up, c.rl, other)
+				markedBtns[b] = true
 			end
 		end
 	end
 	if best then markAt(best, choices[best], upgrade) end
 	-- dual spec: the other spec's best choice, when it is another one and an upgrade for that spec
 	local o = ns.Context.Other and ns.Context.Other()
-	if not o then return end
-	local oc = Rewards.Choices(o)
-	for _, c in ipairs(oc) do c.pending = nil end
-	local obest, oup = Rewards.Pick(oc)
-	if obest and oup and obest ~= best then
-		local olabel = ns.Spec.Title(o.cls, o.spec)
-		if o.spec == ctx.spec then
-			olabel = ({
-				dungeon_heal = "Heal", dungeon_dps = "DPS", dungeon_tank = "Tank",
-				raid_dps = "Raid DPS", raid_heal = "Raid Heal", raid_tank = "Raid Tank",
-			})[o.mode] or olabel
+	if o then
+		local oc = Rewards.Choices(o)
+		for _, c in ipairs(oc) do c.pending = nil end
+		local obest, oup = Rewards.Pick(oc)
+		if obest and oup and obest ~= best then
+			local olabel = ns.Spec.Title(o.cls, o.spec)
+			if o.spec == ctx.spec then
+				olabel = ({
+					dungeon_heal = "Heal", dungeon_dps = "DPS", dungeon_tank = "Tank",
+					raid_dps = "Raid DPS", raid_heal = "Raid Heal", raid_tank = "Raid Tank",
+				})[o.mode] or olabel
+			end
+			markAt(obest, oc[obest], true, olabel)
 		end
-		markAt(obest, oc[obest], true, olabel)
 	end
+	markConsumableRewards(frame, ctx, markedBtns)
 end
 
 -- One redraw on the next frame after the panel's layout or new data.

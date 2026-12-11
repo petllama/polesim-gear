@@ -1,7 +1,7 @@
 -- Where an upgrade comes from: read live from Polestar's Codex when installed, else from our bundled
--- open-source LocalCodex (Data/Sources.lua, GPL-3.0). Five kinds: quest rewards, dungeon drops, crafted
--- items (with the website's gates), vendors (faction-gated) and BoE / World (world drops by level,
--- open-world mob drops).
+-- open-source LocalCodex (Data/Sources.lua, GPL-3.0). Six kinds: quest rewards, dungeon drops,
+-- crafted items (with the website's gates), vendors (faction-gated), BoE / World (world drops by
+-- level, open-world mob drops) and raids (Phase 1 raid drops and raid-drop quest turn-ins).
 local ADDON, ns = ...
 local Sources = {}
 ns.Sources = Sources
@@ -86,8 +86,14 @@ local function call(codex, name, arg)
 	return fn(arg)
 end
 
--- One Codex source -> { kind = "quest"|"dungeon"|"crafted"|"vendor"|"world", ok, why, text, where,
--- + the kind's grouping fields (quest: questId, title, level, zoneId, elite, needs; dungeon: instanceKey,
+Sources.P1_RAID_LABEL = "Phase 1 Raid (source TBD)"
+Sources.P1_RAID_KEY = "phase1-raid-tbd"
+-- Raid-drop quest turn-ins (Onyxia's Head chain: Victory for the Horde / For All To See,
+-- Victory for the Alliance / Celebrating Good Times): gated behind the `raid` filter.
+Sources.RAID_QUESTS = { [7490] = true, [7491] = true, [7495] = true, [7496] = true }
+
+-- One Codex source -> { kind = "quest"|"dungeon"|"crafted"|"vendor"|"world"|"raid", ok, why, text, where,
+-- + the kind's grouping fields (quest: questId, title, level, zoneId, elite, needs; dungeon/raid: instanceKey,
 -- npcName, boss, container, chance, levels; crafted: profession, skill, skillLine, spell; vendor: npcId,
 -- npcName, cost, zoneId, spot) } | nil   (dungeon: a drop or a container in a dungeon)
 -- generic: the item is a generic world drop (Sources.GenericWorld): its in-instance drops and containers
@@ -97,9 +103,12 @@ function Sources.View(src, codex, player, lim, generic)
 		local q = codex.Quest(src.quest)
 		if not q then return nil end
 		local ok, why = Sources.QuestOk(q, player, lim)
-		local zone = call(codex, "Zone", q.zone)
+		local isRaid = Sources.RAID_QUESTS[q.id or src.quest] == true
+		local zone = not isRaid and call(codex, "Zone", q.zone) or nil
 		return {
-			kind = "quest", ok = ok, why = why, questId = q.id, where = zone and zone.name or nil,
+			kind = isRaid and "raid" or "quest", ok = ok, why = why, questId = q.id,
+			where = isRaid and "Onyxia's Lair" or (zone and zone.name or nil),
+			instanceKey = isRaid and "onyxias-lair" or nil,
 			title = q.title, level = q.level, zoneId = q.zone, elite = Sources.Elite(q, player.faction),
 			text = "Quest: " .. (q.title or "?") .. ns.LevelText(q.level, " (", ")") .. (src.choice and ", a choice" or ""),
 			needs = ok and Sources.Needs(q, codex, player.completed) or nil,
@@ -193,6 +202,12 @@ function Sources.View(src, codex, player, lim, generic)
 			spot = sp and { map = sp.map, x = sp.x, y = sp.y } or nil,
 			text = "Vendor: " .. (npc and npc.name or "?"),
 		}
+	elseif src.type == "raid_tbd" then
+		return {
+			kind = "raid", ok = true, where = Sources.P1_RAID_LABEL,
+			instanceKey = Sources.P1_RAID_KEY,
+			text = Sources.P1_RAID_LABEL,
+		}
 	end
 	return nil
 end
@@ -230,9 +245,10 @@ function Sources.RepNote(it, codex)
 	return " (needs " .. name .. ": " .. (Sources.STANDINGS[r[2] + 1] or ("standing " .. r[2])) .. ")"
 end
 
--- Sources with no level of their own (a vendor, a container in a dungeon, a world-drop range): an item
--- with no required level from one follows the item-level rule (ns.LevelLessGate, shared with the AH scan).
-local LEVEL_LESS = { vendor = true, object = true, world = true }
+-- Sources with no level of their own (a vendor, a container in a dungeon, a world drop, a TBD raid
+-- fallback; plus a drop whose NPC has no known level): an item with no meaningful required level
+-- (rl <= 1) from one follows the item-level rule (ns.LevelLessGate, shared with the AH scan).
+local LEVEL_LESS = { vendor = true, object = true, world = true, raid_tbd = true }
 
 -- Whether an item is a generic world drop: green or lower (the shipped quality, else the Codex's) with a
 -- world (level-range) source. Every mob of those levels can drop it, so a drop inside a dungeon is luck,
@@ -342,11 +358,24 @@ function Sources.For(id, codex, player, lim, it)
 		Sources.lastError = rec
 		return {}
 	end
-	if type(rec) ~= "table" then return {} end
-	if rec.status == "retired" then return nil end
+	if type(rec) == "table" and rec.status == "retired" then return nil end
+	local srcs = type(rec) == "table" and type(rec.sources) == "table" and rec.sources or {}
+	-- When live Polestar.Codex has no source for a Phase 1 Forever epic, keep our bundled
+	-- LocalCodex raid_tbd fallback so it still surfaces at level 60.
+	if #srcs == 0 and ns.LocalCodex and codex ~= ns.LocalCodex
+		and codex == Sources.PolestarCodex() and ns.LocalCodex.IsLoaded() then
+		local lrec = ns.LocalCodex.Item(id)
+		if type(lrec) == "table" and type(lrec.sources) == "table" then
+			local fb = {}
+			for _, s in ipairs(lrec.sources) do
+				if type(s) == "table" and s.type == "raid_tbd" then fb[#fb + 1] = s end
+			end
+			srcs = fb
+		end
+	end
+	if #srcs == 0 then return {} end
 	local out = {}
-	local srcs = type(rec.sources) == "table" and rec.sources or {}
-	local generic = Sources.GenericWorld(rec, it)
+	local generic = type(rec) == "table" and Sources.GenericWorld(rec, it) or false
 	if generic then -- the world source first (the tooltip's first line)
 		local first, rest = {}, {}
 		for _, src in ipairs(srcs) do
@@ -363,7 +392,7 @@ function Sources.For(id, codex, player, lim, it)
 		elseif v and Sources.CraftBlocked(v, it, id, player.profs) then
 			-- a BoP craft of a profession the character can't take up any more: not a source
 		elseif v then
-			local noSrcLevel = LEVEL_LESS[src.type] or (src.type == "drop" and not v.npcLevel)
+			local noSrcLevel = LEVEL_LESS[src.type] or (src.type == "drop" and (not v.npcLevel or v.npcLevel <= 0))
 			local gate = v.ok and noSrcLevel and ns.LevelLessGate(it, lim)
 			if gate then v.ok, v.why = false, gate end
 			if it and it.rep and v.kind == "vendor" then v.text = v.text .. Sources.RepNote(it, codex) end

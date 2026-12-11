@@ -11,10 +11,11 @@ return {
 		local ns = load({}, {})
 		local O = ns.Options
 		T.eq(O.Get("tooltip"), true); T.eq(O.Get("arrows"), true); T.eq(O.Get("rewardMark"), true); T.eq(O.Get("ahead"), 0)
-		T.eq(O.Get("preferQuest"), true, "prefer upcoming guide quests: on by default")
+		T.eq(O.Get("preferQuest"), false, "prefer upcoming guide quests: off by default")
 		local v = O.View()
 		T.eq(v.show, "upgrades"); T.eq(v.ahead, 0); T.eq(v.tab, "plan")
 		T.eq(v.filters.quest, true); T.eq(v.filters.vendor, true); T.eq(v.filters.world, false, "BoE / World off by default")
+		T.eq(v.filters.raid, false, "Raids off by default")
 	end,
 	set_fires_and_saves = function()
 		local db = {}
