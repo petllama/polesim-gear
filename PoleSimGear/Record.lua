@@ -59,6 +59,7 @@ Record.LOGIN_DELAY = 5            -- the sheet at login waits this long (talents
 Record.LEVEL_DELAY = 3            -- and after a level up
 Record.KEEP_SESSION = 600         -- a /reload within this long continues the session
 local XP_WINDOW = 2               -- an XP line within this long of a death is that kill's
+local PLAYER_DEAD_WINDOW = 1      -- a secret UNIT_DIED within this long of PLAYER_DEAD is the player's own death
 local SLOTS = { 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 }
 
 -- A readable value (not a secret), else nil.
@@ -99,7 +100,6 @@ local deadAt        -- GetTime of the death
 local casts = {}    -- recent casts out of combat: { id, at }, newest last (for the opener)
 local plates = {}   -- nameplate tokens shown, in order
 local candidate     -- a death no pull claimed yet: { npc, lvl, at } (an XP line may confirm it)
-local xpKill        -- { k = the kill record, at } a kill made from an XP line no death named yet
 local xpDue         -- GetTime the level-up XP mark is due
 local xpLast        -- the last readable { l, x, mx, r }
 local charDue       -- GetTime a sheet snapshot is due, nil when none
@@ -447,12 +447,17 @@ local function startPull()
 	local rec = { s = rel(t), l = lvl, n = 0, m = {}, k = {}, c = {}, g = lastPullEnd and round(rel(t) - lastPullEnd, 1) or nil,
 		f = ateSince and "a" or "" }
 	ateSince = false
+	local acted = false
 	for _, c in ipairs(casts) do
-		if t - c.at <= Record.OPENER_SECONDS then rec.c[c.id] = (rec.c[c.id] or 0) + 1 end
+		if t - c.at <= Record.OPENER_SECONDS then
+			rec.c[c.id] = (rec.c[c.id] or 0) + 1
+			acted = true
+		end
 	end
 	casts = {}
 	if death and death.nx == nil then death.nx = round(t - deadAt, 1) end
-	pull = { rec = rec, guids = {}, dead = {}, live = 0, at = t }
+	pull = { rec = rec, guids = {}, dead = {}, live = 0, at = t, acted = acted,
+		secretDied = 0, secretPartyKill = 0, secretKills = 0, xpKills = {} }
 	scan()
 end
 
@@ -463,7 +468,7 @@ local function endPull()
 	pull = nil
 	local t = now()
 	p.rec.e = rel(t)
-	if p.secret then p.rec.f = p.rec.f .. "s" end
+	if p.secret and not p.rec.f:find("s", 1, true) then p.rec.f = p.rec.f .. "s" end
 	lastPullEnd = p.rec.e
 	add("p", p.rec)
 	closing = p
@@ -476,13 +481,48 @@ local function holder()
 	return nil
 end
 
-local function onDied(guid, byPlayer)
+local function takeXpKill(p, t, zeroNpcOnly)
+	local list = p.xpKills
+	if not list or #list == 0 then return nil end
+	for i = 1, #list do
+		local x = list[i]
+		if t - x.at <= XP_WINDOW and (not zeroNpcOnly or x.k[1] == 0) then
+			table.remove(list, i)
+			return x.k
+		end
+	end
+	return nil
+end
+
+local function onDied(guid, byPlayer, isPartyKill)
 	local p = holder()
 	if not p then return end
 	local kills = p.rec.k
 	local g = str(guid)
 	if not g then
-		if byPlayer then kills[#kills + 1] = { 0, 0 } end
+		if p.rec.f:find("d", 1, true) then return end
+		if not isPartyKill and call(UnitIsDeadOrGhost, "player") == true then return end
+		if p == pull and not p.secret and (p.rec.n or 0) == 0 then scan() end
+		if not (byPlayer or p.secret or (p.rec.n or 0) > 0) then return end
+		p.secret = true
+		if p == closing and not p.rec.f:find("s", 1, true) then p.rec.f = p.rec.f .. "s" end
+		if isPartyKill then
+			p.secretPartyKill = (p.secretPartyKill or 0) + 1
+		else
+			p.secretDied = (p.secretDied or 0) + 1
+		end
+		local want = math.max(p.secretDied or 0, p.secretPartyKill or 0)
+		if want <= (p.secretKills or 0) then return end
+		p.secretKills = want
+		local t = now()
+		if p.lootKillAt and t - p.lootKillAt <= XP_WINDOW then
+			p.lootKillAt = nil
+			return
+		end
+		if takeXpKill(p, t) then return end
+		local k = { 0, 0 }
+		kills[#kills + 1] = k
+		if not isPartyKill then p.lastSecretDied = { k = k, at = t } end
 		return
 	end
 	local info = p.guids[g]
@@ -490,22 +530,28 @@ local function onDied(guid, byPlayer)
 		if p.dead[g] then return end
 		p.dead[g] = true
 		local npc, lvl = type(info) == "table" and info[1] or Record.NpcId(g) or 0, type(info) == "table" and info[2] or 0
-		local x = xpKill
-		if x and now() - x.at <= XP_WINDOW and x.p == p then
+		if p.lootKillAt and #kills == 1 and kills[1][1] == 0 and now() - p.lootKillAt <= XP_WINDOW then
+			p.lootKillAt = nil
+			kills[1][1], kills[1][2] = npc, lvl
+			return
+		end
+		local xk = #p.xpKills > 0 and takeXpKill(p, now()) or nil
+		if xk then
 			-- its XP line came first: name that kill
-			xpKill = nil
-			x.k[1], x.k[2] = npc, lvl
+			xk[1], xk[2] = npc, lvl
 			return
 		end
 		kills[#kills + 1] = { npc, lvl }
 	else
 		local npc = Record.NpcId(g)
-		local x = xpKill
-		if npc and x and now() - x.at <= XP_WINDOW and x.p == p and x.k[1] == 0 then
-			xpKill = nil
-			x.k[1] = npc
-		elseif npc then
-			candidate = { npc, 0, at = now() }
+		if npc then
+			local t = now()
+			local xk = #p.xpKills > 0 and takeXpKill(p, t, true) or nil
+			if xk then
+				xk[1] = npc
+			else
+				candidate = { npc, 0, at = t }
+			end
 		end
 	end
 end
@@ -591,13 +637,26 @@ local function onXP(text)
 	-- no death to give it to (not yet, or its GUID was secret): a kill of this pull all the same
 	local k = { 0, 0, xp }
 	kills[#kills + 1] = k
-	xpKill = { k = k, at = t, p = p }
+	p.xpKills[#p.xpKills + 1] = { k = k, at = t }
+end
+
+local function onLoot()
+	activity()
+	if not Record.On() then return end
+	local p = holder()
+	if not p or #p.rec.k > 0 then return end
+	if not p.secret or (p.rec.n or 0) <= 0 then return end
+	if p.rec.f:find("d", 1, true) then return end
+	if not (p.acted or next(p.rec.c) ~= nil) then return end
+	p.rec.k[1] = { 0, 0 }
+	p.lootKillAt = now()
 end
 
 local function onCast(unit, _, spell)
 	if unit ~= "player" then return end
 	activity()
 	if not Record.On() then return end
+	if pull then pull.acted = true end
 	spell = num(spell)
 	if not spell then return end
 	groupCast(spell)
@@ -652,6 +711,24 @@ local function onAura(unit)
 end
 
 -- Deaths ---------------------------------------------------------------------------------------------
+local function rollbackPlayerSecretDeath(p, t)
+	local last = p.lastSecretDied
+	if not last then return end
+	p.lastSecretDied = nil
+	if t - last.at > PLAYER_DEAD_WINDOW then return end
+	if last.k[3] ~= nil then return end
+	if (p.secretDied or 0) <= (p.secretPartyKill or 0) then return end
+	local kills = p.rec.k
+	for i = #kills, 1, -1 do
+		if kills[i] == last.k then
+			table.remove(kills, i)
+			p.secretDied = p.secretDied - 1
+			p.secretKills = math.max(p.secretDied, p.secretPartyKill or 0)
+			return
+		end
+	end
+end
+
 local function onDead()
 	if not (Record.On() and sess) then return end
 	local t = now()
@@ -663,6 +740,13 @@ local function onDead()
 		for _, m in ipairs(p.rec.m) do d.ml[#d.ml + 1] = m[2] end
 		d.f = round(t - p.at, 1)
 		if not p.rec.f:find("d", 1, true) then p.rec.f = p.rec.f .. "d" end
+		rollbackPlayerSecretDeath(p, t)
+	else
+		local hp = holder()
+		if hp then
+			if not hp.rec.f:find("d", 1, true) then hp.rec.f = hp.rec.f .. "d" end
+			rollbackPlayerSecretDeath(hp, t)
+		end
 	end
 	death, deadAt = add("d", d), t
 	groupPlayerDead()
@@ -1368,7 +1452,7 @@ ns.RegisterEvent("PLAYER_REGEN_ENABLED", function()
 	endPull()
 	if charDue and Record.On() and charDue <= now() then charDue = now() + 1 end
 end)
-ns.RegisterEvent("UNIT_DIED", function(guid) onDied(guid, false) groupDied(guid) end)
+ns.RegisterEvent("UNIT_DIED", function(guid) onDied(guid, false, false) groupDied(guid) end)
 -- the dungeon gate: zone and roster changes, the recording option
 for _, e in ipairs({ "GROUP_ROSTER_UPDATE", "ZONE_CHANGED_NEW_AREA", "PLAYER_ENTERING_WORLD" }) do
 	ns.RegisterEvent(e, function() if sess then groupCheck() end end)
@@ -1377,7 +1461,7 @@ ns.On("OPTIONS", function(k) if k == "record" and sess then groupCheck() end end
 ns.RegisterEvent("PARTY_KILL", function(attacker, target)
 	local a = str(attacker)
 	local me, pet = str(call(UnitGUID, "player")), str(call(UnitGUID, "pet"))
-	onDied(target, a ~= nil and (a == me or a == pet))
+	onDied(target, a ~= nil and (a == me or a == pet), true)
 end)
 ns.RegisterEvent("CHAT_MSG_COMBAT_XP_GAIN", function(text) activity() onXP(text) end)
 ns.RegisterEvent("UNIT_SPELLCAST_SUCCEEDED", onCast)
@@ -1405,7 +1489,10 @@ end)
 ns.RegisterEvent("NAME_PLATE_UNIT_REMOVED", function(token)
 	for i, t in ipairs(plates) do if t == token then table.remove(plates, i) return end end
 end)
-for _, e in ipairs({ "PLAYER_STARTED_MOVING", "PLAYER_STOPPED_MOVING", "PLAYER_TARGET_CHANGED", "LOOT_OPENED", "QUEST_ACCEPTED",
+ns.RegisterEvent("PLAYER_TARGET_CHANGED", function() activity() if pull then scan() end end)
+ns.RegisterEvent("LOOT_READY", onLoot)
+ns.RegisterEvent("LOOT_OPENED", onLoot)
+for _, e in ipairs({ "PLAYER_STARTED_MOVING", "PLAYER_STOPPED_MOVING", "QUEST_ACCEPTED",
 	"QUEST_TURNED_IN", "MERCHANT_SHOW", "GOSSIP_SHOW", "BAG_UPDATE_DELAYED", "QUEST_DETAIL" }) do
 	ns.RegisterEvent(e, activity)
 end

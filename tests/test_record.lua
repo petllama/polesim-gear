@@ -515,4 +515,344 @@ return {
 		restore()
 		if not ok then error(err, 0) end
 	end,
+
+	level_60_secret_and_nil_unit_died_counts_without_xp = function()
+		for _, badGuid in ipairs({ { secret = true }, false }) do
+			local guid = badGuid or nil
+			local R = RF.setup({ record = true, level = 60 })
+			R.login()
+			R.play(30)
+			R.units.target = { guid = { secret = true }, lvl = 60, ctype = "Humanoid", threat = 1, combat = true }
+			R.pullStart()
+			R.tick()
+			R.cast(23881)
+			R.wait(10)
+			R.event("UNIT_DIED", guid)
+			R.pullEnd()
+			R.units = {}
+			R.wait(3)
+			R.tick()
+			local p = R.all("p")
+			T.eq(#p, 1, "one pull")
+			T.eq(#p[1].k, 1, "one XP-free kill counted")
+			T.eq(p[1].k[1][1], 0, "npc unknown")
+			T.eq(p[1].k[1][2], 0, "level unknown")
+			T.eq(p[1].k[1][3], nil, "no XP at level 60")
+			T.ok(p[1].f:find("s", 1, true), "flagged secret")
+			R.done()
+		end
+	end,
+
+	level_60_multi_mob_secret_aoe_counts_each_kill = function()
+		local R = RF.setup({ record = true, level = 60 })
+		R.login()
+		R.play(30)
+		local s1, s2 = { secret = true }, { secret = true }
+		R.units.target = { guid = s1, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R.units.nameplate2 = { guid = s2, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R.event("NAME_PLATE_UNIT_ADDED", "nameplate2")
+		R.pullStart()
+		R.tick()
+		R.cast(1680)
+		R.wait(12)
+		-- Both mobs die on the same timestamp (AoE cleave) with no XP lines
+		R.event("UNIT_DIED", s1)
+		R.event("UNIT_DIED", s2)
+		R.pullEnd()
+		R.event("NAME_PLATE_UNIT_REMOVED", "nameplate2")
+		R.units = {}
+		R.wait(3)
+		R.tick()
+		local p = R.all("p")[1]
+		T.eq(p.n, 2, "two engaged mobs")
+		T.eq(#p.k, 2, "two secret AoE kills counted")
+		T.eq(p.k[1][1], 0)
+		T.eq(p.k[1][2], 0)
+		T.eq(p.k[1][3], nil)
+		T.eq(p.k[2][1], 0)
+		T.eq(p.k[2][2], 0)
+		T.eq(p.k[2][3], nil)
+		R.done()
+	end,
+
+	level_60_secret_unit_died_and_party_kill_deduplicate = function()
+		local cases = {
+			-- UNIT_DIED then PARTY_KILL (secret attacker)
+			function(R, s)
+				R.event("UNIT_DIED", s)
+				R.event("PARTY_KILL", { secret = true }, s)
+			end,
+			-- PARTY_KILL (secret attacker) then UNIT_DIED
+			function(R, s)
+				R.event("PARTY_KILL", { secret = true }, s)
+				R.event("UNIT_DIED", s)
+			end,
+			-- PARTY_KILL (readable player attacker) then UNIT_DIED
+			function(R, s)
+				R.event("PARTY_KILL", "Player-1-0000ABCD", s)
+				R.event("UNIT_DIED", s)
+			end,
+			-- UNIT_DIED then PARTY_KILL (readable player attacker)
+			function(R, s)
+				R.event("UNIT_DIED", s)
+				R.event("PARTY_KILL", "Player-1-0000ABCD", s)
+			end,
+		}
+		for i, fire in ipairs(cases) do
+			local R = RF.setup({ record = true, level = 60 })
+			R.login()
+			R.play(30)
+			local s = { secret = true }
+			R.units.target = { guid = s, lvl = 60, ctype = "Humanoid", threat = 1, combat = true }
+			R.pullStart()
+			R.tick()
+			R.cast(23881)
+			R.wait(8)
+			fire(R, s)
+			R.pullEnd()
+			R.units = {}
+			R.wait(3)
+			R.tick()
+			local p = R.all("p")[1]
+			T.eq(#p.k, 1, "case " .. i .. ": UNIT_DIED + PARTY_KILL counts once")
+			T.eq(p.k[1][1], 0)
+			T.eq(p.k[1][2], 0)
+			T.eq(p.k[1][3], nil)
+			R.done()
+		end
+	end,
+
+	level_60_player_death_pull_counts_zero_kills = function()
+		for i, diedBeforeEvent in ipairs({ false, true }) do
+			local R = RF.setup({ record = true, level = 60 })
+			R.login()
+			R.play(30)
+			local s = { secret = true }
+			R.units.target = { guid = s, lvl = 60, ctype = "Humanoid", threat = 1, combat = true }
+			R.pullStart()
+			R.tick()
+			R.cast(23881)
+			R.wait(10)
+			if diedBeforeEvent then
+				-- Secret UNIT_DIED for the player arrives at the exact moment of PLAYER_DEAD
+				R.event("UNIT_DIED", { secret = true })
+				R.event("PLAYER_DEAD")
+			else
+				R.event("PLAYER_DEAD")
+				R.event("UNIT_DIED", { secret = true })
+			end
+			R.pullEnd()
+			R.units = {}
+			R.wait(3)
+			R.tick()
+			local p = R.all("p")[1]
+			T.eq(#p.k, 0, "order " .. i .. ": player death is never counted as a kill")
+			T.ok(p.f:find("d", 1, true), "pull flagged died")
+			R.done()
+		end
+	end,
+
+	level_60_evade_and_zero_damage_combat_counts_zero_kills = function()
+		-- Case 1: engaged secret mob with casts, then evade/flee (no death, no loot)
+		local R = RF.setup({ record = true, level = 60 })
+		R.login()
+		R.play(30)
+		R.units.target = { guid = { secret = true }, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R.pullStart()
+		R.tick()
+		R.cast(23881)
+		R.wait(8)
+		R.pullEnd()
+		R.units = {}
+		R.wait(3)
+		R.tick()
+		T.eq(#R.all("p")[1].k, 0, "evade pull with no death/loot counts 0 kills")
+		R.done()
+
+		-- Case 2: zero-cast / zero-damage body-pull evade even if player opens a chest/loot right after
+		local R2 = RF.setup({ record = true, level = 60 })
+		R2.login()
+		R2.play(30)
+		R2.units.target = { guid = { secret = true }, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R2.pullStart()
+		R2.tick()
+		R2.wait(5)
+		R2.pullEnd()
+		R2.wait(1)
+		R2.event("LOOT_READY")
+		R2.event("LOOT_OPENED")
+		R2.units = {}
+		R2.wait(3)
+		R2.tick()
+		T.eq(#R2.all("p")[1].k, 0, "zero-cast evade pull ignores loot and counts 0 kills")
+		R2.done()
+
+		-- Case 3: combat with no engaged/secret mobs ignores stray secret UNIT_DIED
+		local R3 = RF.setup({ record = true, level = 60 })
+		R3.login()
+		R3.play(30)
+		R3.pullStart()
+		R3.tick()
+		R3.wait(4)
+		R3.event("UNIT_DIED", { secret = true })
+		R3.pullEnd()
+		R3.wait(3)
+		R3.tick()
+		T.eq(#R3.all("p")[1].k, 0, "unengaged pull ignores stray secret UNIT_DIED")
+		R3.done()
+	end,
+
+	level_60_loot_fallback_when_unit_died_suppressed = function()
+		-- Secret pull with casts, no UNIT_DIED/PARTY_KILL, player loots corpse right after combat
+		local R = RF.setup({ record = true, level = 60 })
+		R.login()
+		R.play(30)
+		R.units.target = { guid = { secret = true }, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R.pullStart()
+		R.tick()
+		R.cast(23881)
+		R.wait(9)
+		R.pullEnd()
+		R.wait(1)
+		R.event("LOOT_READY")
+		R.event("LOOT_OPENED")
+		R.units = {}
+		R.wait(3)
+		R.tick()
+		local p = R.all("p")[1]
+		T.eq(#p.k, 1, "loot fallback counts 1 kill when UNIT_DIED was suppressed")
+		T.eq(p.k[1][1], 0)
+		T.eq(p.k[1][2], 0)
+		T.eq(p.k[1][3], nil)
+		R.done()
+
+		-- If UNIT_DIED already fired, subsequent LOOT_READY/LOOT_OPENED never double-counts
+		local R2 = RF.setup({ record = true, level = 60 })
+		R2.login()
+		R2.play(30)
+		local s = { secret = true }
+		R2.units.target = { guid = s, lvl = 60, ctype = "Beast", threat = 1, combat = true }
+		R2.pullStart()
+		R2.tick()
+		R2.cast(23881)
+		R2.wait(9)
+		R2.event("UNIT_DIED", s)
+		R2.pullEnd()
+		R2.wait(1)
+		R2.event("LOOT_READY")
+		R2.event("LOOT_OPENED")
+		R2.units = {}
+		R2.wait(3)
+		R2.tick()
+		T.eq(#R2.all("p")[1].k, 1, "loot after UNIT_DIED does not double-count")
+		R2.done()
+	end,
+
+	below_60_xp_and_secret_deaths_never_double_count = function()
+		-- 1) Single mob: XP line BEFORE secret UNIT_DIED (plus PARTY_KILL)
+		local R1 = RF.setup({ record = true, level = 25 })
+		R1.login()
+		R1.play(30)
+		local s = { secret = true }
+		R1.units.target = { guid = s, lvl = 25, ctype = "Beast", threat = 1, combat = true }
+		R1.pullStart()
+		R1.tick()
+		R1.wait(10)
+		R1.event("CHAT_MSG_COMBAT_XP_GAIN", RF.NAMES[4] .. " dies, you gain 142 experience.", "")
+		R1.event("UNIT_DIED", s)
+		R1.event("PARTY_KILL", { secret = true }, s)
+		R1.pullEnd()
+		R1.units = {}
+		R1.wait(3)
+		R1.tick()
+		local p1 = R1.all("p")[1]
+		T.eq(#p1.k, 1, "XP-then-secret-UNIT_DIED is 1 kill")
+		T.eq(p1.k[1][3], 142, "XP preserved")
+		R1.done()
+
+		-- 2) Multi-mob: 2 secret UNIT_DIED events THEN 2 XP lines
+		local R2 = RF.setup({ record = true, level = 25 })
+		R2.login()
+		R2.play(30)
+		local a1, a2 = { secret = true }, { secret = true }
+		R2.units.target = { guid = a1, lvl = 25, ctype = "Beast", threat = 1, combat = true }
+		R2.units.nameplate2 = { guid = a2, lvl = 25, ctype = "Beast", threat = 1, combat = true }
+		R2.event("NAME_PLATE_UNIT_ADDED", "nameplate2")
+		R2.pullStart()
+		R2.tick()
+		R2.wait(12)
+		R2.event("UNIT_DIED", a1)
+		R2.event("UNIT_DIED", a2)
+		R2.event("CHAT_MSG_COMBAT_XP_GAIN", RF.NAMES[4] .. " dies, you gain 110 experience.", "")
+		R2.event("CHAT_MSG_COMBAT_XP_GAIN", RF.NAMES[4] .. " dies, you gain 125 experience.", "")
+		R2.pullEnd()
+		R2.event("NAME_PLATE_UNIT_REMOVED", "nameplate2")
+		R2.units = {}
+		R2.wait(3)
+		R2.tick()
+		local p2 = R2.all("p")[1]
+		T.eq(#p2.k, 2, "2 secret UNIT_DIED then 2 XP lines is 2 kills")
+		T.eq((p2.k[1][3] or 0) + (p2.k[2][3] or 0), 235, "total XP exact")
+		R2.done()
+
+		-- 3) Multi-mob: 2 XP lines THEN 2 secret UNIT_DIED events (+ PARTY_KILL)
+		local R3 = RF.setup({ record = true, level = 25 })
+		R3.login()
+		R3.play(30)
+		local b1, b2 = { secret = true }, { secret = true }
+		R3.units.target = { guid = b1, lvl = 25, ctype = "Beast", threat = 1, combat = true }
+		R3.units.nameplate2 = { guid = b2, lvl = 25, ctype = "Beast", threat = 1, combat = true }
+		R3.event("NAME_PLATE_UNIT_ADDED", "nameplate2")
+		R3.pullStart()
+		R3.tick()
+		R3.wait(12)
+		R3.event("CHAT_MSG_COMBAT_XP_GAIN", RF.NAMES[4] .. " dies, you gain 110 experience.", "")
+		R3.event("CHAT_MSG_COMBAT_XP_GAIN", RF.NAMES[4] .. " dies, you gain 125 experience.", "")
+		R3.event("UNIT_DIED", b1)
+		R3.event("PARTY_KILL", { secret = true }, b1)
+		R3.event("UNIT_DIED", b2)
+		R3.event("PARTY_KILL", { secret = true }, b2)
+		R3.pullEnd()
+		R3.event("NAME_PLATE_UNIT_REMOVED", "nameplate2")
+		R3.units = {}
+		R3.wait(3)
+		R3.tick()
+		local p3 = R3.all("p")[1]
+		T.eq(#p3.k, 2, "2 XP lines then 2 secret UNIT_DIED is 2 kills")
+		T.eq(p3.k[1][3], 110, "first XP exact")
+		T.eq(p3.k[2][3], 125, "second XP exact")
+		R3.done()
+	end,
+
+	record_export_summary_handles_xp_free_secret_kills = function()
+		local R = RF.setup({ record = true, level = 60 })
+		R.login()
+		R.play(30)
+		local s1, s2 = { secret = true }, { secret = true }
+		R.units.target = { guid = s1, lvl = 60, ctype = "Humanoid", threat = 1, combat = true }
+		R.units.nameplate2 = { guid = s2, lvl = 60, ctype = "Humanoid", threat = 1, combat = true }
+		R.event("NAME_PLATE_UNIT_ADDED", "nameplate2")
+		R.pullStart()
+		R.tick()
+		R.cast(23881)
+		R.wait(10)
+		R.event("UNIT_DIED", s1)
+		R.event("UNIT_DIED", s2)
+		R.pullEnd()
+		R.event("NAME_PLATE_UNIT_REMOVED", "nameplate2")
+		R.units = {}
+		R.wait(3)
+		R.tick()
+		local E = R.ns.RecordExport
+		local doc = E.Summary()
+		T.ok(doc, "summary produced")
+		T.eq(#doc.pulls.rows, 1, "one pull row")
+		T.eq(doc.pulls.rows[1][7], "0:0:;0:0:", "two XP-free secret kills encoded cleanly")
+		local parts = E.Build(doc)
+		T.ok(parts and #parts >= 1, "export built")
+		local decoded, err = E.Decode(table.concat(parts, "\n"))
+		T.ok(decoded, err)
+		T.eq(decoded.pulls.rows[1][7], "0:0:;0:0:", "XP-free secret kills round-trip")
+		R.done()
+	end,
 }
