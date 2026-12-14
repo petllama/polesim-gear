@@ -8053,6 +8053,9 @@ ns.DATA.items = [===[
 264908	Ancient Heirloom	1	1	0	11	4	0	inv_jewelry_ring_118	0	0		0		0	0		1			
 265359	Novice's Robe	0	1	1	20	4	1	inv_chest_cloth_34	3	0		0		0	0		0			
 265360	Novice's Pants	0	1	1	7	4	1	inv_pants_01	2	0		0		0	0		0			
+266151	Twisted Bough of the World Tree	4	62	60	17	2	10		0	43.5	heal=169;int=36;spDmg=56;spi=15;sta=10	0		1104	0		0		3	
+266152	Bough of the World Tree	4	65	60	17	2	10		0	45.67	heal=176;int=38;spDmg=58;spi=15;sta=10	0		1104	0		0		3	
+266153	Taldramir, the Whispering Wood	5	65	60	17	2	10		0	45.67	heal=176;int=38;spDmg=58;spi=15;sta=10	0		1104	0		0		3	
 267090	Semblance of Twilight	2	44	0	2	4	0	inv_misc_ear_human_01	0	0	blockValue=8;sta=8	0		0	0		1			
 267369	Wolfsbane	3	31	0	17	2	8	inv_sword_25	0	25.59	int=10;sta=9	0		2	0		1		3.4	
 268484	Moonsilver Blade	2	31	0	17	2	8	inv_sword_25	0	21.03	int=7;sta=7	0		2	0		1		3.4	
@@ -9181,6 +9184,7 @@ ns.DATA.items = [===[
 278408	Chaps of Faded Reverie	4	65	60	7	4	2	inv_pants_cloth_06	173	0	heal=62;int=19;mp5=10;spDmg=21	0		0	0		0			
 278409	Ashleaf Treads	4	65	60	8	4	2	inv_boots_07	136	0	defense=7;hit=1.1;sta=25;str=15	0		0	0		0			
 278410	Spaulders of the King's Hunt	4	65	60	3	4	3	inv_shoulder_10	312	0	agi=14;hit=1;int=14;spi=9;sta=18	0		0	0		0			
+278411	Legplates of Predatory Instinct	4	65	60	7	4	4	inv_pants_mail_21	646	0	hit=1.4;int=15;sp=13;sta=21;str=23	0		0	0		0			
 278412	Cloak of the Unerring	4	65	60	16	4	1	inv_cape_plate_raidwarriorhyjalc60_d_01	50	0	agi=7;hit=1;sta=12;str=15	0		0	0		1			
 278413	Mirewoven Mitts	4	65	60	10	4	1	inv_gauntlets_16	63	0	int=12;spShadow=26;spi=12;sta=18	0		0	0		1			
 278414	Miststalker Leggings	4	65	60	7	4	2	inv_pants_05	173	0	crit=1;int=26;sp=36	0		0	0		1			
@@ -9194,6 +9198,7 @@ ns.DATA.items = [===[
 278424	Girdle of the Drowned	4	65	60	6	4	4	inv_belt_27	415	0	hit=1;int=13;sp=14;sta=14;str=16	0		0	0		1			
 278425	Patient Terror Pauldrons	4	65	60	3	4	4	inv_shoulder_22	553	0	heal=24;int=14;spDmg=8;spi=16;sta=19	0		0	0		1			
 278426	Gloomrunner's Ring	4	65	60	11	4	0	inv_jewelry_ring_08	0	0	agi=13;hit=1.5;sta=13	0		0	0	1	1			
+278427	Worldspine Maul	4	65	60	17	2	5		0	61.43	crit=1;sp=17;sta=31;str=21	0		0	0		0		3.5	
 278428	Cincture of Possession	4	65	60	6	4	1	inv_belt_cloth_raidmagehyjalc60_d_01	56	0	int=13;sp=7;spellPen=5;sta=16	0		0	0		1			
 278429	Dreambound Husk	4	65	60	5	4	2	inv_chest_leather_06	197	0	defense=11;sta=25;str=31	0		0	0		0			
 278430	Rothide Handguards	4	65	60	10	4	2	inv_gauntlets_15	123	0	heal=37;int=14;resShadow=10;spDmg=12;sta=18	0		0	0		1			
@@ -9219,10 +9224,12 @@ ns.DATA.items = [===[
 278451	Crown of Vigilance	4	65	60	1	4	4	inv_helmet_19	599	0	heal=35;int=27;spDmg=12;spi=17;sta=19	0		0	0		1			
 278452	Warplate of Burden	4	65	60	5	4	4	inv_chest_plate12	738	0	agi=20;crit=1;spi=15;str=30	0		0	0		0			
 278453	Whisperchain Amulet	4	65	60	2	4	0	inv_jewelry_necklace_04	0	0	crit=1;heal=20;resShadow=13;spDmg=7;sta=10	0		0	0		1			
+278454	Astralthorn Dagger	4	65	60	21	2	15		0	31.47	sp=94;spellPen=5;sta=6	0		0	0		0		1.7	
 278455	Footwraps of Serenity	4	65	60	8	4	1	inv_boots_cloth_05	69	0	crit=1;heal=20;spDmg=7;spi=17;sta=21	0		0	0		0			
 278456	Rootbinder's Boots	4	65	60	8	4	2	inv_boots_cloth_04	136	0	int=10;spi=10;sta=20	0		0	0		0			
 278457	Starsong Circlet	4	65	60	1	4	2	inv_helmet_55	160	0	int=16;sp=28;spellPen=5;sta=25	0		0	0		0			
 278458	Bracers of Natural Order	4	65	60	9	4	3	inv_bracer_16	182	0	agi=8;int=11;sta=12;str=15	0		0	0		0			
+278459	Direclaw Greaves	4	65	60	8	4	4	inv_boots_plate_06	507	0	crit=1;int=8;spHoly=20;str=24	0		0	0		0			
 278460	Idol of the Wild Court	4	65	60	28	4	8	inv_relics_idolofrejuvenation	0	0		0		0	0		0			
 278461	Secare'alas, Edge of Shattering Skies	4	65	60	13	2	15	inv_weapon_shortblade_39	0	47.19	hit=1;sta=8	0		0	0		0		1.6	
 278463	Shriekstep Slippers	4	65	60	8	4	1	inv_boots_cloth_10	69	0	hit=1.2;spShadow=34;spi=18	0		0	0		1			
@@ -9232,10 +9239,12 @@ ns.DATA.items = [===[
 278475	Gorget of Remorse	4	65	60	2	4	0	inv_jewelry_necklace_12	0	0	expertise=0.5;hit=0.5;spi=5;sta=13;str=16	0		0	0		0			
 278476	Bark of the Scale	4	65	60	12	4	0	inv_misc_herb_nightmareseed	0	0	hp5=15;resNature=20	0		0	0	1	1			
 278477	Sorlandris, Branch of a Thousand Shapes	4	65	60	17	2	10	inv_staff_2h_raidhyjalc60_d_01	0	61.3	agi=24;int=15;sta=18;str=15	0		0	0		0		2.7	
+278478	Temerabor, Greatsword of Reckoning	4	65	60	17	2	8		0	61.52	agi=19;sta=19;str=30	0		0	0		0		3.3	
 278480	Foreststalker Treads	4	65	60	8	4	2	inv_boots_cloth_02	136	0	agi=18;crit=1;sta=20	0		0	0		1			
 278481	Final Bloom Spaulders	4	65	60	3	4	3	inv_misc_desecrated_mailshoulder	312	0	heal=53;mp5=4;spDmg=18;sta=19	0		0	0		0			
 278486	Mortal King Legguards	4	65	60	7	4	4	inv_pants_plate_05	646	0	agi=14;crit=1;sta=24;str=25	0		0	0		0			
 278487	Wild God's Favor	4	65	60	12	4	0	icon_upgradestone_beast_legendary	0	0	resNature=20	0		0	0		0			
+278495	King's Covenant	4	65	60	2	4	0	inv_jewelry_amulet_02	0	0	hit=0.6;int=10;sp=25	0		0	0		0			
 278508	Last Seer's Handwraps	4	65	60	10	4	1	inv_gauntlets_23	63	0	heal=33;int=21;spDmg=11;spi=10;sta=15	0		0	0		1			
 278509	Vest of the Lightless Sky	4	65	60	5	4	2	inv_chest_leather_02	197	0	agi=18;crit=1;sta=23;str=23	0		0	0		1			
 278510	Thunderwake Handguards	4	65	60	10	4	3	inv_gauntlets_09	260	0	hit=1;int=14;sp=20;sta=18	0		0	0		1			
@@ -9345,6 +9354,7 @@ ns.DATA.items = [===[
 279473	Makeshift Belt	2	55	1	6	4	1	inv_misc_clothscrap_02	40	0	int=12;sp=6;spi=10	0		0	0		1			
 279474	Dustwallow Dirk	3	55	1	13	2	15	inv_sword_13	0	36.47	agi=6;sta=10	0		0	0		1		1.7	
 279480	Bigger Rock on Bigger Stick	3	47	1	17	2	5	inv_mace_04	0	41.18	str=14	0		0	0		1		3.4	
+279482	Mantle of Malignant Ascension	4	65	60	3	4	2	inv_shoulder_04	148	0	crit=1;int=11;sp=25;sta=15	0		0	0		0			
 279484	Shawl of the Seventh Vision	4	65	60	1	4	1	inv_helmet_38	81	0	hit=1;spShadow=37;spi=15;sta=26	0		0	0		1			
 279485	Gloves of Unbound Thought	4	65	60	10	4	2	inv_gauntlets_70	123	0	crit=0.5;int=26;sp=12;sta=14	0		0	0		1			
 279486	Dynastic Breastplate	4	65	60	5	4	4	inv_chest_plate13	738	0	crit=1.5;sta=27;str=24	0		0	0		1			
@@ -9495,8 +9505,12 @@ ns.DATA.items = [===[
 280086	Octofinger Gauntlets	3	57	52	10	4	4	inv_gauntlets_21	373	0	dodge=1;hit=0.8;sta=16	0		0	0		1			
 280095	Cryptwalker Bracers	2	17	0	9	4	3	inv_bracer_03	69	0	spi=2;str=2	0		0	0		1			
 280096	Tomb Robber's Gloves	2	17	0	10	4	1	inv_gauntlets_18	19	0	int=2;sta=1	0		0	0		1			
+280205	Cloak of Wild Majesty	4	65	60	16	4	1	inv_misc_cape_03	50	0	haste=1;heal=31;spDmg=10;spi=10;sta=12	0		0	0		0			
 280206	Abysswalker Greathammer	4	65	60	17	2	5	inv_mace_2h_raidbarrowc60_d_01	0	61.53	sta=24;str=26	0		0	0		1		3.6	
+280207	Amalgamation Splitter	4	65	60	13	2	0	spell_fire_enchantweapon	0	47.25	agi=13;sta=9	0		0	0		0		2	
+280209	Gloves of Stolen Divinity	4	65	60	10	4	2	inv_gauntlets_25	123	0	agi=21;crit=1;sta=11;str=11	0		0	0		0			
 280210	Ritualforged Breastplate	4	65	60	5	4	3	inv_chest_leather_08	416	0	agi=19;sp=22;sta=20;str=20	0		0	0		0			
+280211	Bracers of Borrowed Power	4	65	60	9	4	4		323	0	agi=8;int=8;spHoly=11;sta=11;str=15	0		0	0		0			
 280213	Darkened Apotheosis Signet	4	65	60	11	4	0	inv_jewelry_ring_45	0	0	heal=37;int=8;spDmg=12;sta=9	0		0	0	1	0			
 280306	Whimsical Waistwrap	2	35	30	6	4	1	inv_belt_06	26	0		10	12718,12719,12720,12729,12730,12731,12734,12735,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12756,12757,12758,12759,12761	0	0		1			
 280307	Gizmo Girdle	2	35	30	6	4	2	inv_belt_06	57	0		10	12718,12719,12720,12721,12722,12723,12724,12725,12726,12727,12728,12729,12730,12731,12732,12733,12734,12735,12736,12740,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12755,12756,12760	0	0		1			

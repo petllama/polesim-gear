@@ -106,11 +106,11 @@ local function lookup(link, ctx)
 	local hit = c.t[link]
 	if hit ~= nil then return hit end
 	local inst, pending = ns.Live.Instance(link)
-	if pending then return false, true end
+	if pending or (inst and ns.Context.WornPending and ns.Context.WornPending(inst.inv)) then return false, true end
 	local cmp = inst and ns.Equip.CanUse(inst, ctx.cls, ctx.level) and (inst.rl or 0) <= ctx.level + AHEAD
 		and ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules, ctx)
 	hit = cmp and { inst, cmp } or false
-	if inst and inst.fromTable then return hit, true end -- the client's stats may come by the next read
+	if inst and (inst.fromTable or (inst.filled and inst.filled.armor)) then return hit, true end
 	if c.n >= CACHE_MAX then c.t, c.n = {}, 0 end
 	c.t[link], c.n = hit, c.n + 1
 	return hit

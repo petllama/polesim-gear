@@ -542,8 +542,9 @@ for li, L in ipairs(levels) do
 			if ns.AH.Scanning() then note("AH scan", "not finished: " .. tostring(ns.AH.Status())) end
 			local kbScan = kb()
 			step("AH list", function()
-				for _, s in ipairs(P.SORTS) do
-					U.button(P.frame, s[2]):Click()
+				for _, header in ipairs(P.frame.colHeads) do
+					header:Click()
+					assert(P.SortState() == header.key, "column header selects its sort")
 					scroll(P.list)
 					hover(P.list, 5)
 				end
@@ -557,7 +558,7 @@ for li, L in ipairs(levels) do
 				end
 				if #slots > 1 then print(string.format("  AH slot filter: %d slots (%s ... %s)", #slots - 1, slots[2].text, slots[#slots].text)) end
 				P.SetSlot("all")
-				U.button(P.frame, "Gain"):Click()
+				P.SetSort("gain", false)
 				local first = U.rows(P.list, 1)[1]
 				if first then first:Click("LeftButton") assert(ahf.selected == first.d.result, "click selects the row's result") end
 			end)
@@ -651,7 +652,7 @@ for li, L in ipairs(levels) do
 			if not shown then note("loot", "no prompt for " .. tostring(best)) end
 			local rel, relPt
 			if f then _, rel, relPt = f:GetPoint(1) end
-			if shown and not (rel == pf and relPt == "TOP") then note("loot", "not above Polestar's window") end
+			if shown and not (rel == UIParent and relPt) then note("loot", "prompt is not free-floating") end
 			local text = shown and U.texts(f) or ""
 			step("loot hover", function()
 				f.icon.scripts.OnEnter(f.icon)

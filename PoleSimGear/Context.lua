@@ -24,8 +24,34 @@ local SPEC_EVENTS = { TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = tr
 -- then read again after a short wait, a few times, instead of being kept until the talents change.
 local RETRY_DELAY, RETRY_MAX = 2, 5
 local retries, retryQueued = 0, false
+local WEAPON_INV = { [13] = true, [14] = true, [17] = true, [21] = true, [22] = true, [23] = true }
+local pendingSlots, wornRetries, wornQueued = {}, 0, false
+
+-- A slot can have an item ID before its link is readable. No item-info event is
+-- guaranteed when the link or a partial stat table becomes available.
+local function retryWorn(id)
+	if id then pendingItems[id] = true end
+	if wornQueued or wornRetries >= RETRY_MAX or not (C_Timer and C_Timer.After) then return end
+	wornQueued = true
+	local generation = pendingSlots
+	C_Timer.After(0.5, function()
+		if generation ~= pendingSlots then return end
+		wornRetries = wornRetries + 1
+		ns.Fire("STATE", "WORN_RETRY")
+	end)
+end
+
+function Context.WornPending(inv)
+	if not next(pendingSlots) then return false end
+	if inv == 11 then return pendingSlots[11] or pendingSlots[12] end
+	if inv == 12 then return pendingSlots[13] or pendingSlots[14] end
+	if WEAPON_INV[inv] then return pendingSlots[16] or pendingSlots[17] end
+	return pendingSlots[ns.Equip.SLOT_OF_INV[inv]]
+end
 
 ns.On("STATE", function(event, arg)
+	pendingSlots, wornQueued = {}, false
+	if event ~= "WORN_RETRY" and event ~= "ITEM_INFO" then wornRetries = 0 end
 	if event == "PLAYER_LEVEL_UP" then ns.level = arg end
 	if event == "PLAYER_ENTERING_WORLD" then ns.level, retries = nil, 0 end
 	if SPEC_EVENTS[event] then spec = nil end
@@ -109,9 +135,17 @@ function Context.WornAt(cls, band)
 			local inst, pending = ns.Live.Instance(link)
 			if inst then
 				out[slot] = { inst = inst, score = ns.Score.Score(inst, band.w, cls, ns.Equip.ROLE_OF_SLOT[slot] or "gear") }
+				if inst.fromTable or (inst.filled and inst.filled.armor) then retryWorn(inst.id) end
 			elseif pending then
-				local id = tonumber(link:match("item:(%d+)"))
-				if id then pendingItems[id] = true end
+				pendingSlots[slot] = true
+				retryWorn(tonumber(link:match("item:(%d+)")))
+			end
+		elseif GetInventoryItemID then
+			local id = GetInventoryItemID("player", slot)
+			if issecretvalue and issecretvalue(id) then id = nil end
+			if id and id > 0 then
+				pendingSlots[slot] = true
+				retryWorn(id)
 			end
 		end
 	end
@@ -123,7 +157,6 @@ end
 -- the equip locations a weapon set uses (Equip.OwnedBase). An item the client has not loaded yet is
 -- read again when it has (GET_ITEM_INFO_RECEIVED -> STATE, as for worn items).
 -- all: every gear item, not only weapons (the other spec's base, dual spec)
-local WEAPON_INV = { [13] = true, [14] = true, [17] = true, [21] = true, [22] = true, [23] = true }
 function Context.ReadOwned(all)
 	local out = {}
 	local C = C_Container

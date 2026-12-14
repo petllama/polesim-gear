@@ -27,8 +27,9 @@ return {
 		T.ok(r and r.eq > 150, "Flask of Supreme Power scores >150 Frost SP on Raid Frost Mage")
 		T.eq(r.slotRank, 1, "Flask of Supreme Power is #1 Flask for Frost Mage")
 
-		local oil = C.Lookup(20749, mageCtx)
-		T.ok(oil and oil.eq > 30, "Brilliant Wizard Oil scores >30 Frost SP")
+		local oil = C.Lookup(20750, mageCtx)
+		local lesser = C.Lookup(20746, mageCtx)
+		T.ok(oil and lesser and oil.eq > lesser.eq and lesser.eq > 0, "Wizard Oil outranks Lesser Wizard Oil for Frost")
 	end,
 
 	["dual-wield OH values and Engineering filter"] = function()

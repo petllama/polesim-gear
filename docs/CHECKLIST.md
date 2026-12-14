@@ -1,4 +1,10 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 0.8.1 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 1.0.2 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+
+**1.0.2 over 1.0.1:** No new addon files. `/reload` is enough when updating from 1.0.1.
+- **Tanks:** Dungeon and raid stat weights now use simulated threat alongside survival. Protection Paladins benefit from corrected Righteous Fury and multi-target spell usage. A gear score percentage is not a percentage change in threat or survival.
+- **Gear and consumables:** Refreshed affected DPS weights, tank and DPS consumables, item effects and set bonuses. Some raid effects are not yet modeled, and tank proc scores remain estimates.
+- **Gear Plan:** Added 14 Phase 1 raid items. They appear under Raids without a named boss until drop sources are confirmed.
+- **Upgrade arrows:** If the game reports an equipped item but hasn't loaded its link or details, comparisons for that slot now wait instead of treating it as empty. When the game omits Armor, the addon uses its item data and retries the read. This applies to main and secondary spec arrows.
 
 **1.0.1 over 1.0.0:** No new files: `/reload` is enough when updating from 1.0.0.
 - **Open World Questing:** Updated stat weights for Enhancement Shamans and Beast Mastery Hunters across all six level bands. Gear scores and upgrade recommendations may change.

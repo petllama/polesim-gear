@@ -253,8 +253,14 @@ return {
 		local function setupNearQuestSlot(ns)
 			local m = ns.Window.state.model
 			local filters = ns.Options.View().filters
+			-- A set can beat the best individual item even with quest preference off.
+			local bundled = {}
+			for _, e in ipairs(ns.Window.PlanEntries("upgrades") or {}) do
+				local pick = e.entry and e.entry.plan
+				bundled[e.def.key] = pick and pick.bundlePick
+			end
 			for _, def in ipairs(ns.Browser.SLOTS) do
-				if def.key ~= "mainhand" and def.key ~= "offhand" and def.key ~= "finger" and def.key ~= "trinket" then
+				if not bundled[def.key] and def.key ~= "mainhand" and def.key ~= "offhand" and def.key ~= "finger" and def.key ~= "trinket" then
 					local rows = ns.Browser.SlotRows(m, def.key, ns.Window.AheadNum(), filters)
 					if #rows >= 2 and not rows[1].c.kinds.quest then
 						for i = 2, #rows do

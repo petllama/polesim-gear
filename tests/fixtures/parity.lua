@@ -50,11 +50,9 @@ X	rogue	273033	0	ranged	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;h
 X	rogue	275052	0	ranged	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	4.5	ap:10:ap:0.45:4.5
 X	rogue	277518	0	mh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	3.9749999999999996	dps:0.75:dps:4.5:3.375,speed:-0.4:speed:-1.5:0.6
 X	rogue	277518	0	oh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	0.4500000000000002	ohDps:0.75:ohDps:2.2:1.65,ohSpeed:0.6:ohSpeed:-2:-1.2
-X	rogue	280021	0	mh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	202.01500000000001	agi:10:agi:1:10,crit:0.5:crit:9:4.5,dps:41.47:dps:4.5:186.615,speed:-0.6:speed:-1.5:0.9
-X	rogue	280021	0	oh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	105.13400000000001	agi:10:agi:1:10,crit:0.5:crit:9:4.5,ohDps:41.47:ohDps:2.2:91.234,ohSpeed:0.3:ohSpeed:-2:-0.6
-X	rogue	283255	0	mh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	98.30999999999999	agi:4:agi:1:4,str:4:str:0.5:2,dps:20.58:dps:4.5:92.61,speed:0.2:speed:-1.5:-0.3
-X	rogue	286430	0	mh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	140.42000000000002	str:7:str:0.5:3.5,dps:30.26:dps:4.5:136.17,speed:-0.5:speed:-1.5:0.75
-X	rogue	286430	0	oh	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	69.072	str:7:str:0.5:3.5,ohDps:30.26:ohDps:2.2:66.572,ohSpeed:0.5:ohSpeed:-2:-1
+X	rogue	280020	0	ranged	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	10.3	ap:14:ap:0.45:6.3,hit:0.5:hit:8:4
+X	rogue	282710	0	ranged	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	3.0	agi:3:agi:1:3
+X	rogue	285347	0	ranged	_mhSpeed=2.4;_ohSpeed=1.4;agi=1;ap=0.45;crit=9;dps=4.5;hit=8;ohDps=2.2;ohSpeed=-2;speed=-1.5;str=0.5	4.0	agi:4:agi:1:4
 X	warrior	25	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	-2.415	dps:1.05:dps:5.7:5.985,speed:-0.6:speed:14:-8.4
 X	warrior	871	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	192.981	dps:35.33:dps:5.7:201.381,speed:-0.6:speed:14:-8.4
 X	warrior	871	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	100.6905	dps:35.33:dps:2.85:100.691
@@ -137,16 +135,16 @@ X	warrior	274940	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit
 X	warrior	276397	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	242.96800000000002	crit:1:crit:10:10,sta:22:sta:0.3:6.6,dps:38.24:dps:5.7:217.968,speed:0.6:speed:14:8.4
 X	warrior	277979	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	140.331	sta:5:sta:0.3:1.5,dps:25.83:dps:5.7:147.231,speed:-0.6:speed:14:-8.4
 X	warrior	277979	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	75.1155	sta:5:sta:0.3:1.5,dps:25.83:dps:2.85:73.615
-X	warrior	279480	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	252.926	str:14:str:1:14,dps:41.18:dps:5.7:234.726,speed:0.3:speed:14:4.2
-X	warrior	280402	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	-3.0420000000000007	dps:0.94:dps:5.7:5.358,speed:-0.6:speed:14:-8.4
-X	warrior	280402	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	2.679	dps:0.94:dps:2.85:2.679
-X	warrior	282010	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	178.726	agi:4:agi:0.6:2.4,str:7:str:1:7,dps:31.18:dps:5.7:177.726,speed:-0.6:speed:14:-8.4
-X	warrior	282010	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	98.263	agi:4:agi:0.6:2.4,str:7:str:1:7,dps:31.18:dps:2.85:88.863
-X	warrior	284386	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	80.463	dps:15.59:dps:5.7:88.863,speed:-0.6:speed:14:-8.4
-X	warrior	284386	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	44.4315	dps:15.59:dps:2.85:44.431
-X	warrior	286537	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	67.581	dps:13.33:dps:5.7:75.981,speed:-0.6:speed:14:-8.4
-X	warrior	286537	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	37.990500000000004	dps:13.33:dps:2.85:37.991
-X	warrior	287067	0	ranged	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	3.0	str:3:str:1:3
+X	warrior	279392	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	98.475	dps:18.75:dps:5.7:106.875,speed:-0.6:speed:14:-8.4
+X	warrior	279392	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	53.4375	dps:18.75:dps:2.85:53.438
+X	warrior	280206	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	390.921	str:26:str:1:26,sta:24:sta:0.3:7.2,dps:61.53:dps:5.7:350.721,speed:0.5:speed:14:7
+X	warrior	281732	0	ranged	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	0.0	
+X	warrior	281732	12718	ranged	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	0.3	sta:1:sta:0.3:0.3
+X	warrior	281732	12719	ranged	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	0.3	sta:1:sta:0.3:0.3
+X	warrior	284283	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	111.806	sta:5:sta:0.3:1.5,dps:20.58:dps:5.7:117.306,speed:-0.5:speed:14:-7
+X	warrior	284283	0	oh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	60.153	sta:5:sta:0.3:1.5,dps:20.58:dps:2.85:58.653
+X	warrior	285350	0	mh	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	86.64	sta:9:sta:0.3:2.7,dps:16.2:dps:5.7:92.34,speed:-0.6:speed:14:-8.4
+X	warrior	287062	0	ranged	_mhSpeed=3.1;agi=0.6;ap=0.5;armor=0.02;crit=10;dps=5.7;hit=9;speed=14;sta=0.3;str=1	0.6	agi:1:agi:0.6:0.6
 X	hunter	25	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	0.525	dps:1.05:dps:0.5:0.525
 X	hunter	923	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	6.085	dps:12.17:dps:0.5:6.085
 X	hunter	1406	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	12.875	agi:6:agi:1:6,dps:13.75:dps:0.5:6.875
@@ -214,13 +212,12 @@ X	hunter	272080	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0
 X	hunter	274293	0	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	86.91999999999999	ap:8:ap:0.2:1.6,ap:8:rap:0.4:3.2,rdps:20.83:rdps:4:83.32,rspeed:-0.4:rspeed:3:-1.2
 X	hunter	275291	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	19.14	int:12:int:0.2:2.4,dps:33.48:dps:0.5:16.74
 X	hunter	277253	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	17.41	int:6:int:0.2:1.2,dps:32.42:dps:0.5:16.21
-X	hunter	279507	0	oh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	2.5	dps:10:dps:0.25:2.5
-X	hunter	281297	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	5.0649999999999995	int:4:int:0.2:0.8,dps:8.53:dps:0.5:4.265
-X	hunter	284042	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	16.5	dps:33:dps:0.5:16.5
-X	hunter	285282	0	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	30.44	rdps:8.06:rdps:4:32.24,rspeed:-0.6:rspeed:3:-1.8
-X	hunter	285282	12718	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	30.640000000000004	int:1:int:0.2:0.2,rdps:8.06:rdps:4:32.24,rspeed:-0.6:rspeed:3:-1.8
-X	hunter	285282	12719	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	30.44	rdps:8.06:rdps:4:32.24,rspeed:-0.6:rspeed:3:-1.8
-X	hunter	287061	0	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	20.32	rdps:5.53:rdps:4:22.12,rspeed:-0.6:rspeed:3:-1.8
+X	hunter	279474	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	24.235	agi:6:agi:1:6,dps:36.47:dps:0.5:18.235
+X	hunter	279474	0	oh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	15.1175	agi:6:agi:1:6,dps:36.47:dps:0.25:9.117
+X	hunter	281274	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	3.28	int:2:int:0.2:0.4,dps:5.76:dps:0.5:2.88
+X	hunter	282721	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	10.14	dps:20.28:dps:0.5:10.14
+X	hunter	285279	0	ranged	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	38.2	rdps:10:rdps:4:40,rspeed:-0.6:rspeed:3:-1.8
+X	hunter	287046	0	mh	_rSpeed=2.8;agi=1;ap=0.2;crit=8;dps=0.5;hit=7;int=0.2;rap=0.4;rdps=4;rspeed=3	33.105000000000004	hit:1:hit:7:7,dps:52.21:dps:0.5:26.105
 R	priest/shadow	12	1315	0	gear	7.325	sta:10:sta:0.62:6.2,spi:15:spi:0.075:1.125
 R	priest/shadow	12	2140	0	mh	0.0	
 R	priest/shadow	12	2140	12718	mh	0.706	int:1:int:0.086:0.086,sta:1:sta:0.62:0.62
@@ -349,13 +346,14 @@ R	priest/shadow	12	15945	0	oh	1.39	sta:2:sta:0.62:1.24,spi:2:spi:0.075:0.15
 R	priest/shadow	12	22321	0	gear	0.0	
 R	priest/shadow	12	251932	0	mh	0.0	
 R	priest/shadow	12	253953	0	gear	6.585	sta:10:sta:0.62:6.2,armor:35:armor:0.011:0.385
-R	priest/shadow	12	273297	0	mh	2.7	sta:4:sta:0.62:2.48,armor:20:armor:0.011:0.22
-R	priest/shadow	12	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	12	276877	0	gear	37.832	spShadow:29:spShadow:1:29,sta:12:sta:0.62:7.44,int:8:int:0.086:0.688,armor:64:armor:0.011:0.704
-R	priest/shadow	12	278002	0	mh	0.62	sta:1:sta:0.62:0.62
-R	priest/shadow	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	12	281657	0	gear	0.44999999999999996	spi:6:spi:0.075:0.45
-R	priest/shadow	12	284668	0	oh	-2.7600000000000002	sta:-5:sta:0.62:-3.1,mp5:2:mp5:0.17:0.34
+R	priest/shadow	12	271673	0	gear	0.022	armor:2:armor:0.011:0.022
+R	priest/shadow	12	273137	0	oh	4.859999999999999	spDmg:3:sp:1:3,sta:3:sta:0.62:1.86
+R	priest/shadow	12	276745	0	gear	3.4339999999999997	int:16:int:0.086:1.376,spi:16:spi:0.075:1.2,armor:78:armor:0.011:0.858
+R	priest/shadow	12	277980	0	oh	5.304	int:4:int:0.086:0.344,sta:8:sta:0.62:4.96
+R	priest/shadow	12	278664	0	mh	75.881	sta:22:sta:0.62:13.64,int:31:int:0.086:2.666,spi:21:spi:0.075:1.575,spDmg:58:sp:1:58
+R	priest/shadow	12	281539	0	gear	12.684	int:17:int:0.086:1.462,sta:17:sta:0.62:10.54,armor:62:armor:0.011:0.682
+R	priest/shadow	12	284323	0	gear	0.22899999999999998	int:1:int:0.086:0.086,armor:13:armor:0.011:0.143
+R	priest/shadow	12	287036	0	ranged	502.63	sta:9:sta:0.62:5.58,hit:0.5:spellHit:0.96:0.48,rdps:58.42:rdps:8.5:496.57
 R	priest/shadow	25	1315	0	gear	8.399999999999999	sta:10:sta:0.48:4.8,spi:15:spi:0.24:3.6
 R	priest/shadow	25	2140	0	mh	0.0	
 R	priest/shadow	25	2140	12718	mh	0.53	int:1:int:0.05:0.05,sta:1:sta:0.48:0.48
@@ -484,13 +482,14 @@ R	priest/shadow	25	15945	0	oh	1.44	sta:2:sta:0.48:0.96,spi:2:spi:0.24:0.48
 R	priest/shadow	25	22321	0	gear	0.0	
 R	priest/shadow	25	251932	0	mh	0.0	
 R	priest/shadow	25	253953	0	gear	5.5	sta:10:sta:0.48:4.8,armor:35:armor:0.02:0.7
-R	priest/shadow	25	273297	0	mh	2.32	sta:4:sta:0.48:1.92,armor:20:armor:0.02:0.4
-R	priest/shadow	25	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	25	276877	0	gear	36.44	spShadow:29:spShadow:1:29,sta:12:sta:0.48:5.76,int:8:int:0.05:0.4,armor:64:armor:0.02:1.28
-R	priest/shadow	25	278002	0	mh	0.48	sta:1:sta:0.48:0.48
-R	priest/shadow	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	25	281657	0	gear	1.44	spi:6:spi:0.24:1.44
-R	priest/shadow	25	284668	0	oh	-2.0	sta:-5:sta:0.48:-2.4,mp5:2:mp5:0.2:0.4
+R	priest/shadow	25	271673	0	gear	0.04	armor:2:armor:0.02:0.04
+R	priest/shadow	25	273137	0	oh	4.4399999999999995	spDmg:3:sp:1:3,sta:3:sta:0.48:1.44
+R	priest/shadow	25	276745	0	gear	6.199999999999999	int:16:int:0.05:0.8,spi:16:spi:0.24:3.84,armor:78:armor:0.02:1.56
+R	priest/shadow	25	277980	0	oh	4.04	int:4:int:0.05:0.2,sta:8:sta:0.48:3.84
+R	priest/shadow	25	278664	0	mh	75.15	sta:22:sta:0.48:10.56,int:31:int:0.05:1.55,spi:21:spi:0.24:5.04,spDmg:58:sp:1:58
+R	priest/shadow	25	281539	0	gear	10.25	int:17:int:0.05:0.85,sta:17:sta:0.48:8.16,armor:62:armor:0.02:1.24
+R	priest/shadow	25	284323	0	gear	0.31	int:1:int:0.05:0.05,armor:13:armor:0.02:0.26
+R	priest/shadow	25	287036	0	ranged	425.79400000000004	sta:9:sta:0.48:4.32,hit:0.5:spellHit:1.7:0.85,rdps:58.42:rdps:7.2:420.624
 R	priest/shadow	34	1315	0	gear	9.899999999999999	sta:10:sta:0.36:3.6,spi:15:spi:0.42:6.3
 R	priest/shadow	34	2140	0	mh	0.0	
 R	priest/shadow	34	2140	12718	mh	0.48	int:1:int:0.12:0.12,sta:1:sta:0.36:0.36
@@ -619,13 +618,14 @@ R	priest/shadow	34	15945	0	oh	1.56	sta:2:sta:0.36:0.72,spi:2:spi:0.42:0.84
 R	priest/shadow	34	22321	0	gear	0.0	
 R	priest/shadow	34	251932	0	mh	0.0	
 R	priest/shadow	34	253953	0	gear	3.9849999999999994	sta:10:sta:0.36:3.6,armor:35:armor:0.011:0.385
-R	priest/shadow	34	273297	0	mh	1.66	sta:4:sta:0.36:1.44,armor:20:armor:0.011:0.22
-R	priest/shadow	34	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	34	276877	0	gear	34.984	spShadow:29:spShadow:1:29,sta:12:sta:0.36:4.32,int:8:int:0.12:0.96,armor:64:armor:0.011:0.704
-R	priest/shadow	34	278002	0	mh	0.36	sta:1:sta:0.36:0.36
-R	priest/shadow	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	34	281657	0	gear	2.52	spi:6:spi:0.42:2.52
-R	priest/shadow	34	284668	0	oh	-0.5799999999999998	sta:-5:sta:0.36:-1.8,mp5:2:mp5:0.61:1.22
+R	priest/shadow	34	271673	0	gear	0.022	armor:2:armor:0.011:0.022
+R	priest/shadow	34	273137	0	oh	4.08	spDmg:3:sp:1:3,sta:3:sta:0.36:1.08
+R	priest/shadow	34	276745	0	gear	9.498000000000001	int:16:int:0.12:1.92,spi:16:spi:0.42:6.72,armor:78:armor:0.011:0.858
+R	priest/shadow	34	277980	0	oh	3.36	int:4:int:0.12:0.48,sta:8:sta:0.36:2.88
+R	priest/shadow	34	278664	0	mh	78.46000000000001	sta:22:sta:0.36:7.92,int:31:int:0.12:3.72,spi:21:spi:0.42:8.82,spDmg:58:sp:1:58
+R	priest/shadow	34	281539	0	gear	8.842	int:17:int:0.12:2.04,sta:17:sta:0.36:6.12,armor:62:armor:0.011:0.682
+R	priest/shadow	34	284323	0	gear	0.263	int:1:int:0.12:0.12,armor:13:armor:0.011:0.143
+R	priest/shadow	34	287036	0	ranged	344.026	sta:9:sta:0.36:3.24,hit:0.5:spellHit:3.9:1.95,rdps:58.42:rdps:5.8:338.836
 R	priest/shadow	45	1315	0	gear	13.000000000000002	sta:10:sta:0.13:1.3,spi:15:spi:0.78:11.7
 R	priest/shadow	45	2140	0	mh	0.0	
 R	priest/shadow	45	2140	12718	mh	0.48	int:1:int:0.35:0.35,sta:1:sta:0.13:0.13
@@ -754,13 +754,14 @@ R	priest/shadow	45	15945	0	oh	1.82	sta:2:sta:0.13:0.26,spi:2:spi:0.78:1.56
 R	priest/shadow	45	22321	0	gear	0.0	
 R	priest/shadow	45	251932	0	mh	0.0	
 R	priest/shadow	45	253953	0	gear	1.79	sta:10:sta:0.13:1.3,armor:35:armor:0.014:0.49
-R	priest/shadow	45	273297	0	mh	0.8	sta:4:sta:0.13:0.52,armor:20:armor:0.014:0.28
-R	priest/shadow	45	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	45	276877	0	gear	34.256	spShadow:29:spShadow:1:29,sta:12:sta:0.13:1.56,int:8:int:0.35:2.8,armor:64:armor:0.014:0.896
-R	priest/shadow	45	278002	0	mh	0.13	sta:1:sta:0.13:0.13
-R	priest/shadow	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	45	281657	0	gear	4.68	spi:6:spi:0.78:4.68
-R	priest/shadow	45	284668	0	oh	2.75	sta:-5:sta:0.13:-0.65,mp5:2:mp5:1.7:3.4
+R	priest/shadow	45	271673	0	gear	0.028	armor:2:armor:0.014:0.028
+R	priest/shadow	45	273137	0	oh	3.39	spDmg:3:sp:1:3,sta:3:sta:0.13:0.39
+R	priest/shadow	45	276745	0	gear	19.171999999999997	int:16:int:0.35:5.6,spi:16:spi:0.78:12.48,armor:78:armor:0.014:1.092
+R	priest/shadow	45	277980	0	oh	2.44	int:4:int:0.35:1.4,sta:8:sta:0.13:1.04
+R	priest/shadow	45	278664	0	mh	88.09	sta:22:sta:0.13:2.86,int:31:int:0.35:10.85,spi:21:spi:0.78:16.38,spDmg:58:sp:1:58
+R	priest/shadow	45	281539	0	gear	9.028	int:17:int:0.35:5.95,sta:17:sta:0.13:2.21,armor:62:armor:0.014:0.868
+R	priest/shadow	45	284323	0	gear	0.532	int:1:int:0.35:0.35,armor:13:armor:0.014:0.182
+R	priest/shadow	45	287036	0	ranged	6.836740000000001	sta:9:sta:0.13:1.17,rdps:58.42:rdps:0.097:5.667
 R	priest/shadow	55	1315	0	gear	14.33	sta:10:sta:0.098:0.98,spi:15:spi:0.89:13.35
 R	priest/shadow	55	2140	0	mh	0.0	
 R	priest/shadow	55	2140	12718	mh	0.388	int:1:int:0.29:0.29,sta:1:sta:0.098:0.098
@@ -889,13 +890,14 @@ R	priest/shadow	55	15945	0	oh	1.976	sta:2:sta:0.098:0.196,spi:2:spi:0.89:1.78
 R	priest/shadow	55	22321	0	gear	0.0	
 R	priest/shadow	55	251932	0	mh	0.0	
 R	priest/shadow	55	253953	0	gear	1.12	sta:10:sta:0.098:0.98,armor:35:armor:0.004:0.14
-R	priest/shadow	55	273297	0	mh	0.47200000000000003	sta:4:sta:0.098:0.392,armor:20:armor:0.004:0.08
-R	priest/shadow	55	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	55	276877	0	gear	32.752	spShadow:29:spShadow:1:29,sta:12:sta:0.098:1.176,int:8:int:0.29:2.32,armor:64:armor:0.004:0.256
-R	priest/shadow	55	278002	0	mh	0.098	sta:1:sta:0.098:0.098
-R	priest/shadow	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	55	281657	0	gear	5.34	spi:6:spi:0.89:5.34
-R	priest/shadow	55	284668	0	oh	2.91	sta:-5:sta:0.098:-0.49,mp5:2:mp5:1.7:3.4
+R	priest/shadow	55	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	priest/shadow	55	273137	0	oh	3.294	spDmg:3:sp:1:3,sta:3:sta:0.098:0.294
+R	priest/shadow	55	276745	0	gear	19.192	int:16:int:0.29:4.64,spi:16:spi:0.89:14.24,armor:78:armor:0.004:0.312
+R	priest/shadow	55	277980	0	oh	1.944	int:4:int:0.29:1.16,sta:8:sta:0.098:0.784
+R	priest/shadow	55	278664	0	mh	87.836	sta:22:sta:0.098:2.156,int:31:int:0.29:8.99,spi:21:spi:0.89:18.69,spDmg:58:sp:1:58
+R	priest/shadow	55	281539	0	gear	6.844	int:17:int:0.29:4.93,sta:17:sta:0.098:1.666,armor:62:armor:0.004:0.248
+R	priest/shadow	55	284323	0	gear	0.34199999999999997	int:1:int:0.29:0.29,armor:13:armor:0.004:0.052
+R	priest/shadow	55	287036	0	ranged	4.58904	sta:9:sta:0.098:0.882,hit:0.5:spellHit:0.17:0.085,rdps:58.42:rdps:0.062:3.622
 R	priest/shadow	60	1315	0	gear	20.32	sta:10:sta:0.082:0.82,spi:15:spi:1.3:19.5
 R	priest/shadow	60	2140	0	mh	0.0	
 R	priest/shadow	60	2140	12718	mh	0.372	int:1:int:0.29:0.29,sta:1:sta:0.082:0.082
@@ -1024,13 +1026,14 @@ R	priest/shadow	60	15945	0	oh	2.7640000000000002	sta:2:sta:0.082:0.164,spi:2:spi
 R	priest/shadow	60	22321	0	gear	0.0	
 R	priest/shadow	60	251932	0	mh	0.0	
 R	priest/shadow	60	253953	0	gear	0.8550000000000001	sta:10:sta:0.082:0.82,armor:35:armor:0.001:0.035
-R	priest/shadow	60	273297	0	mh	0.34800000000000003	sta:4:sta:0.082:0.328,armor:20:armor:0.001:0.02
-R	priest/shadow	60	274759	0	gear	2.5	effect:1:Prototype Pathcarver (300s CD):2.5:2.5
-R	priest/shadow	60	276877	0	gear	32.368	spShadow:29:spShadow:1:29,sta:12:sta:0.082:0.984,int:8:int:0.29:2.32,armor:64:armor:0.001:0.064
-R	priest/shadow	60	278002	0	mh	0.082	sta:1:sta:0.082:0.082
-R	priest/shadow	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/shadow	60	281657	0	gear	7.800000000000001	spi:6:spi:1.3:7.8
-R	priest/shadow	60	284668	0	oh	3.79	sta:-5:sta:0.082:-0.41,mp5:2:mp5:2.1:4.2
+R	priest/shadow	60	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	priest/shadow	60	273137	0	oh	3.246	spDmg:3:sp:1:3,sta:3:sta:0.082:0.246
+R	priest/shadow	60	276745	0	gear	25.518	int:16:int:0.29:4.64,spi:16:spi:1.3:20.8,armor:78:armor:0.001:0.078
+R	priest/shadow	60	277980	0	oh	1.8159999999999998	int:4:int:0.29:1.16,sta:8:sta:0.082:0.656
+R	priest/shadow	60	278664	0	mh	96.094	sta:22:sta:0.082:1.804,int:31:int:0.29:8.99,spi:21:spi:1.3:27.3,spDmg:58:sp:1:58
+R	priest/shadow	60	281539	0	gear	6.386	int:17:int:0.29:4.93,sta:17:sta:0.082:1.394,armor:62:armor:0.001:0.062
+R	priest/shadow	60	284323	0	gear	0.303	int:1:int:0.29:0.29,armor:13:armor:0.001:0.013
+R	priest/shadow	60	287036	0	ranged	0.91326	sta:9:sta:0.082:0.738,rdps:58.42:rdps:0.003:0.175
 R	priest/holy	12	1315	0	gear	7.8	sta:10:sta:0.63:6.3,spi:15:spi:0.1:1.5
 R	priest/holy	12	2140	0	mh	0.0	
 R	priest/holy	12	2140	12718	mh	0.675	int:1:int:0.045:0.045,sta:1:sta:0.63:0.63
@@ -1159,13 +1162,14 @@ R	priest/holy	12	15945	0	oh	1.46	sta:2:sta:0.63:1.26,spi:2:spi:0.1:0.2
 R	priest/holy	12	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	12	251932	0	mh	0.0	
 R	priest/holy	12	253953	0	gear	6.72	sta:10:sta:0.63:6.3,armor:35:armor:0.012:0.42
-R	priest/holy	12	273297	0	mh	2.76	sta:4:sta:0.63:2.52,armor:20:armor:0.012:0.24
-R	priest/holy	12	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	12	276877	0	gear	37.688	spShadow:29:spShadow:1:29,sta:12:sta:0.63:7.56,int:8:int:0.045:0.36,armor:64:armor:0.012:0.768
-R	priest/holy	12	278002	0	mh	0.63	sta:1:sta:0.63:0.63
-R	priest/holy	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	12	281657	0	gear	0.6000000000000001	spi:6:spi:0.1:0.6
-R	priest/holy	12	284668	0	oh	-2.83	sta:-5:sta:0.63:-3.15,mp5:2:mp5:0.16:0.32
+R	priest/holy	12	271673	0	gear	0.024	armor:2:armor:0.012:0.024
+R	priest/holy	12	273137	0	oh	4.890000000000001	spDmg:3:sp:1:3,sta:3:sta:0.63:1.89
+R	priest/holy	12	276745	0	gear	3.2560000000000002	int:16:int:0.045:0.72,spi:16:spi:0.1:1.6,armor:78:armor:0.012:0.936
+R	priest/holy	12	277980	0	oh	5.22	int:4:int:0.045:0.18,sta:8:sta:0.63:5.04
+R	priest/holy	12	278664	0	mh	75.355	sta:22:sta:0.63:13.86,int:31:int:0.045:1.395,spi:21:spi:0.1:2.1,spDmg:58:sp:1:58
+R	priest/holy	12	281539	0	gear	12.219000000000001	int:17:int:0.045:0.765,sta:17:sta:0.63:10.71,armor:62:armor:0.012:0.744
+R	priest/holy	12	284323	0	gear	0.201	int:1:int:0.045:0.045,armor:13:armor:0.012:0.156
+R	priest/holy	12	287036	0	ranged	456.004	sta:9:sta:0.63:5.67,hit:0.5:spellHit:1:0.5,rdps:58.42:rdps:7.7:449.834
 R	priest/holy	25	1315	0	gear	12.35	sta:10:sta:0.62:6.2,spi:15:spi:0.41:6.15
 R	priest/holy	25	2140	0	mh	0.0	
 R	priest/holy	25	2140	12718	mh	0.77	int:1:int:0.15:0.15,sta:1:sta:0.62:0.62
@@ -1294,13 +1298,14 @@ R	priest/holy	25	15945	0	oh	2.06	sta:2:sta:0.62:1.24,spi:2:spi:0.41:0.82
 R	priest/holy	25	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	25	251932	0	mh	0.0	
 R	priest/holy	25	253953	0	gear	6.9350000000000005	sta:10:sta:0.62:6.2,armor:35:armor:0.021:0.735
-R	priest/holy	25	273297	0	mh	2.9	sta:4:sta:0.62:2.48,armor:20:armor:0.021:0.42
-R	priest/holy	25	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	25	276877	0	gear	38.984	spShadow:29:spShadow:1:29,sta:12:sta:0.62:7.44,int:8:int:0.15:1.2,armor:64:armor:0.021:1.344
-R	priest/holy	25	278002	0	mh	0.62	sta:1:sta:0.62:0.62
-R	priest/holy	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	25	281657	0	gear	2.46	spi:6:spi:0.41:2.46
-R	priest/holy	25	284668	0	oh	-0.7000000000000002	sta:-5:sta:0.62:-3.1,mp5:2:mp5:1.2:2.4
+R	priest/holy	25	271673	0	gear	0.042	armor:2:armor:0.021:0.042
+R	priest/holy	25	273137	0	oh	4.859999999999999	spDmg:3:sp:1:3,sta:3:sta:0.62:1.86
+R	priest/holy	25	276745	0	gear	10.597999999999999	int:16:int:0.15:2.4,spi:16:spi:0.41:6.56,armor:78:armor:0.021:1.638
+R	priest/holy	25	277980	0	oh	5.56	int:4:int:0.15:0.6,sta:8:sta:0.62:4.96
+R	priest/holy	25	278664	0	mh	84.9	sta:22:sta:0.62:13.64,int:31:int:0.15:4.65,spi:21:spi:0.41:8.61,spDmg:58:sp:1:58
+R	priest/holy	25	281539	0	gear	14.392	int:17:int:0.15:2.55,sta:17:sta:0.62:10.54,armor:62:armor:0.021:1.302
+R	priest/holy	25	284323	0	gear	0.42300000000000004	int:1:int:0.15:0.15,armor:13:armor:0.021:0.273
+R	priest/holy	25	287036	0	ranged	520.626	sta:9:sta:0.62:5.58,hit:0.5:spellHit:1.9:0.95,rdps:58.42:rdps:8.8:514.096
 R	priest/holy	34	1315	0	gear	17.0	sta:10:sta:0.83:8.3,spi:15:spi:0.58:8.7
 R	priest/holy	34	2140	0	mh	0.0	
 R	priest/holy	34	2140	12718	mh	1.3199999999999998	int:1:int:0.49:0.49,sta:1:sta:0.83:0.83
@@ -1429,13 +1434,14 @@ R	priest/holy	34	15945	0	oh	2.82	sta:2:sta:0.83:1.66,spi:2:spi:0.58:1.16
 R	priest/holy	34	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	34	251932	0	mh	0.0	
 R	priest/holy	34	253953	0	gear	9.419999999999998	sta:10:sta:0.83:8.3,armor:35:armor:0.032:1.12
-R	priest/holy	34	273297	0	mh	3.96	sta:4:sta:0.83:3.32,armor:20:armor:0.032:0.64
-R	priest/holy	34	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	34	276877	0	gear	44.928000000000004	spShadow:29:spShadow:1:29,sta:12:sta:0.83:9.96,int:8:int:0.49:3.92,armor:64:armor:0.032:2.048
-R	priest/holy	34	278002	0	mh	0.83	sta:1:sta:0.83:0.83
-R	priest/holy	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	34	281657	0	gear	3.4799999999999995	spi:6:spi:0.58:3.48
-R	priest/holy	34	284668	0	oh	-0.34999999999999964	sta:-5:sta:0.83:-4.15,mp5:2:mp5:1.9:3.8
+R	priest/holy	34	271673	0	gear	0.064	armor:2:armor:0.032:0.064
+R	priest/holy	34	273137	0	oh	5.49	spDmg:3:sp:1:3,sta:3:sta:0.83:2.49
+R	priest/holy	34	276745	0	gear	19.615999999999996	int:16:int:0.49:7.84,spi:16:spi:0.58:9.28,armor:78:armor:0.032:2.496
+R	priest/holy	34	277980	0	oh	8.6	int:4:int:0.49:1.96,sta:8:sta:0.83:6.64
+R	priest/holy	34	278664	0	mh	103.63	sta:22:sta:0.83:18.26,int:31:int:0.49:15.19,spi:21:spi:0.58:12.18,spDmg:58:sp:1:58
+R	priest/holy	34	281539	0	gear	24.424	int:17:int:0.49:8.33,sta:17:sta:0.83:14.11,armor:62:armor:0.032:1.984
+R	priest/holy	34	284323	0	gear	0.906	int:1:int:0.49:0.49,armor:13:armor:0.032:0.416
+R	priest/holy	34	287036	0	ranged	506.34	sta:9:sta:0.83:7.47,hit:0.5:spellHit:4.6:2.3,rdps:58.42:rdps:8.5:496.57
 R	priest/holy	45	1315	0	gear	19.799999999999997	sta:10:sta:0.87:8.7,spi:15:spi:0.74:11.1
 R	priest/holy	45	2140	0	mh	0.0	
 R	priest/holy	45	2140	12718	mh	1.26	int:1:int:0.39:0.39,sta:1:sta:0.87:0.87
@@ -1564,13 +1570,14 @@ R	priest/holy	45	15945	0	oh	3.2199999999999998	sta:2:sta:0.87:1.74,spi:2:spi:0.7
 R	priest/holy	45	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	45	251932	0	mh	0.0	
 R	priest/holy	45	253953	0	gear	10.17	sta:10:sta:0.87:8.7,armor:35:armor:0.042:1.47
-R	priest/holy	45	273297	0	mh	4.32	sta:4:sta:0.87:3.48,armor:20:armor:0.042:0.84
-R	priest/holy	45	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	45	276877	0	gear	45.248	spShadow:29:spShadow:1:29,sta:12:sta:0.87:10.44,int:8:int:0.39:3.12,armor:64:armor:0.042:2.688
-R	priest/holy	45	278002	0	mh	0.87	sta:1:sta:0.87:0.87
-R	priest/holy	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	45	281657	0	gear	4.4399999999999995	spi:6:spi:0.74:4.44
-R	priest/holy	45	284668	0	oh	-1.1499999999999995	sta:-5:sta:0.87:-4.35,mp5:2:mp5:1.6:3.2
+R	priest/holy	45	271673	0	gear	0.084	armor:2:armor:0.042:0.084
+R	priest/holy	45	273137	0	oh	5.609999999999999	spDmg:3:sp:1:3,sta:3:sta:0.87:2.61
+R	priest/holy	45	276745	0	gear	21.355999999999998	int:16:int:0.39:6.24,spi:16:spi:0.74:11.84,armor:78:armor:0.042:3.276
+R	priest/holy	45	277980	0	oh	8.52	int:4:int:0.39:1.56,sta:8:sta:0.87:6.96
+R	priest/holy	45	278664	0	mh	104.77	sta:22:sta:0.87:19.14,int:31:int:0.39:12.09,spi:21:spi:0.74:15.54,spDmg:58:sp:1:58
+R	priest/holy	45	281539	0	gear	24.023999999999997	int:17:int:0.39:6.63,sta:17:sta:0.87:14.79,armor:62:armor:0.042:2.604
+R	priest/holy	45	284323	0	gear	0.936	int:1:int:0.39:0.39,armor:13:armor:0.042:0.546
+R	priest/holy	45	287036	0	ranged	583.2460000000001	sta:9:sta:0.87:7.83,hit:0.5:spellHit:5.8:2.9,rdps:58.42:rdps:9.8:572.516
 R	priest/holy	55	1315	0	gear	22.1	sta:10:sta:0.8:8,spi:15:spi:0.94:14.1
 R	priest/holy	55	2140	0	mh	0.0	
 R	priest/holy	55	2140	12718	mh	1.2000000000000002	int:1:int:0.4:0.4,sta:1:sta:0.8:0.8
@@ -1699,13 +1706,14 @@ R	priest/holy	55	15945	0	oh	3.48	sta:2:sta:0.8:1.6,spi:2:spi:0.94:1.88
 R	priest/holy	55	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	55	251932	0	mh	0.0	
 R	priest/holy	55	253953	0	gear	9.504999999999999	sta:10:sta:0.8:8,armor:35:armor:0.043:1.505
-R	priest/holy	55	273297	0	mh	4.0600000000000005	sta:4:sta:0.8:3.2,armor:20:armor:0.043:0.86
-R	priest/holy	55	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	55	276877	0	gear	44.55200000000001	spShadow:29:spShadow:1:29,sta:12:sta:0.8:9.6,int:8:int:0.4:3.2,armor:64:armor:0.043:2.752
-R	priest/holy	55	278002	0	mh	0.8	sta:1:sta:0.8:0.8
-R	priest/holy	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	55	281657	0	gear	5.64	spi:6:spi:0.94:5.64
-R	priest/holy	55	284668	0	oh	0.0	sta:-5:sta:0.8:-4,mp5:2:mp5:2:4
+R	priest/holy	55	271673	0	gear	0.086	armor:2:armor:0.043:0.086
+R	priest/holy	55	273137	0	oh	5.4	spDmg:3:sp:1:3,sta:3:sta:0.8:2.4
+R	priest/holy	55	276745	0	gear	24.793999999999997	int:16:int:0.4:6.4,spi:16:spi:0.94:15.04,armor:78:armor:0.043:3.354
+R	priest/holy	55	277980	0	oh	8.0	int:4:int:0.4:1.6,sta:8:sta:0.8:6.4
+R	priest/holy	55	278664	0	mh	107.74	sta:22:sta:0.8:17.6,int:31:int:0.4:12.4,spi:21:spi:0.94:19.74,spDmg:58:sp:1:58
+R	priest/holy	55	281539	0	gear	23.066000000000003	int:17:int:0.4:6.8,sta:17:sta:0.8:13.6,armor:62:armor:0.043:2.666
+R	priest/holy	55	284323	0	gear	0.959	int:1:int:0.4:0.4,armor:13:armor:0.043:0.559
+R	priest/holy	55	287036	0	ranged	589.3580000000001	sta:9:sta:0.8:7.2,hit:0.5:spellHit:7.6:3.8,rdps:58.42:rdps:9.9:578.358
 R	priest/holy	60	1315	0	gear	23.6	sta:10:sta:0.71:7.1,spi:15:spi:1.1:16.5
 R	priest/holy	60	2140	0	mh	0.0	
 R	priest/holy	60	2140	12718	mh	1.27	int:1:int:0.56:0.56,sta:1:sta:0.71:0.71
@@ -1834,13 +1842,14 @@ R	priest/holy	60	15945	0	oh	3.62	sta:2:sta:0.71:1.42,spi:2:spi:1.1:2.2
 R	priest/holy	60	22321	0	gear	53.6	effect:1:Flame Lash proc (~1.95 PPM):53.6:53.6
 R	priest/holy	60	251932	0	mh	0.0	
 R	priest/holy	60	253953	0	gear	8.815	sta:10:sta:0.71:7.1,armor:35:armor:0.049:1.715
-R	priest/holy	60	273297	0	mh	3.82	sta:4:sta:0.71:2.84,armor:20:armor:0.049:0.98
-R	priest/holy	60	274759	0	gear	12.7	effect:1:Prototype Pathcarver (300s CD):12.7:12.7
-R	priest/holy	60	276877	0	gear	45.136	spShadow:29:spShadow:1:29,sta:12:sta:0.71:8.52,int:8:int:0.56:4.48,armor:64:armor:0.049:3.136
-R	priest/holy	60	278002	0	mh	0.71	sta:1:sta:0.71:0.71
-R	priest/holy	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/holy	60	281657	0	gear	6.6000000000000005	spi:6:spi:1.1:6.6
-R	priest/holy	60	284668	0	oh	0.6500000000000004	sta:-5:sta:0.71:-3.55,mp5:2:mp5:2.1:4.2
+R	priest/holy	60	271673	0	gear	0.098	armor:2:armor:0.049:0.098
+R	priest/holy	60	273137	0	oh	5.13	spDmg:3:sp:1:3,sta:3:sta:0.71:2.13
+R	priest/holy	60	276745	0	gear	30.382	int:16:int:0.56:8.96,spi:16:spi:1.1:17.6,armor:78:armor:0.049:3.822
+R	priest/holy	60	277980	0	oh	7.92	int:4:int:0.56:2.24,sta:8:sta:0.71:5.68
+R	priest/holy	60	278664	0	mh	114.08000000000001	sta:22:sta:0.71:15.62,int:31:int:0.56:17.36,spi:21:spi:1.1:23.1,spDmg:58:sp:1:58
+R	priest/holy	60	281539	0	gear	24.628000000000004	int:17:int:0.56:9.52,sta:17:sta:0.71:12.07,armor:62:armor:0.049:3.038
+R	priest/holy	60	284323	0	gear	1.197	int:1:int:0.56:0.56,armor:13:armor:0.049:0.637
+R	priest/holy	60	287036	0	ranged	595.2900000000001	sta:9:sta:0.71:6.39,hit:0.5:spellHit:9.4:4.7,rdps:58.42:rdps:10:584.2
 R	priest/discipline	12	1315	0	gear	7.355	sta:10:sta:0.62:6.2,spi:15:spi:0.077:1.155
 R	priest/discipline	12	2140	0	mh	0.0	
 R	priest/discipline	12	2140	12718	mh	0.679	int:1:int:0.059:0.059,sta:1:sta:0.62:0.62
@@ -1969,13 +1978,14 @@ R	priest/discipline	12	15945	0	oh	1.394	sta:2:sta:0.62:1.24,spi:2:spi:0.077:0.15
 R	priest/discipline	12	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	12	251932	0	mh	0.0	
 R	priest/discipline	12	253953	0	gear	6.655	sta:10:sta:0.62:6.2,armor:35:armor:0.013:0.455
-R	priest/discipline	12	273297	0	mh	2.74	sta:4:sta:0.62:2.48,armor:20:armor:0.013:0.26
-R	priest/discipline	12	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	12	276877	0	gear	37.744	spShadow:29:spShadow:1:29,sta:12:sta:0.62:7.44,int:8:int:0.059:0.472,armor:64:armor:0.013:0.832
-R	priest/discipline	12	278002	0	mh	0.62	sta:1:sta:0.62:0.62
-R	priest/discipline	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	12	281657	0	gear	0.46199999999999997	spi:6:spi:0.077:0.462
-R	priest/discipline	12	284668	0	oh	-2.7800000000000002	sta:-5:sta:0.62:-3.1,mp5:2:mp5:0.16:0.32
+R	priest/discipline	12	271673	0	gear	0.026	armor:2:armor:0.013:0.026
+R	priest/discipline	12	273137	0	oh	4.859999999999999	spDmg:3:sp:1:3,sta:3:sta:0.62:1.86
+R	priest/discipline	12	276745	0	gear	3.1900000000000004	int:16:int:0.059:0.944,spi:16:spi:0.077:1.232,armor:78:armor:0.013:1.014
+R	priest/discipline	12	277980	0	oh	5.196	int:4:int:0.059:0.236,sta:8:sta:0.62:4.96
+R	priest/discipline	12	278664	0	mh	75.086	sta:22:sta:0.62:13.64,int:31:int:0.059:1.829,spi:21:spi:0.077:1.617,spDmg:58:sp:1:58
+R	priest/discipline	12	281539	0	gear	12.348999999999998	int:17:int:0.059:1.003,sta:17:sta:0.62:10.54,armor:62:armor:0.013:0.806
+R	priest/discipline	12	284323	0	gear	0.22799999999999998	int:1:int:0.059:0.059,armor:13:armor:0.013:0.169
+R	priest/discipline	12	287036	0	ranged	455.914	sta:9:sta:0.62:5.58,hit:0.5:spellHit:1:0.5,rdps:58.42:rdps:7.7:449.834
 R	priest/discipline	25	1315	0	gear	6.6	sta:10:sta:0.45:4.5,spi:15:spi:0.14:2.1
 R	priest/discipline	25	2140	0	mh	0.0	
 R	priest/discipline	25	2140	12718	mh	0.45	sta:1:sta:0.45:0.45
@@ -2104,13 +2114,14 @@ R	priest/discipline	25	15945	0	oh	1.1800000000000002	sta:2:sta:0.45:0.9,spi:2:sp
 R	priest/discipline	25	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	25	251932	0	mh	0.0	
 R	priest/discipline	25	253953	0	gear	5.0600000000000005	sta:10:sta:0.45:4.5,armor:35:armor:0.016:0.56
-R	priest/discipline	25	273297	0	mh	2.12	sta:4:sta:0.45:1.8,armor:20:armor:0.016:0.32
-R	priest/discipline	25	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	25	276877	0	gear	35.424	spShadow:29:spShadow:1:29,sta:12:sta:0.45:5.4,armor:64:armor:0.016:1.024
-R	priest/discipline	25	278002	0	mh	0.45	sta:1:sta:0.45:0.45
-R	priest/discipline	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	25	281657	0	gear	0.8400000000000001	spi:6:spi:0.14:0.84
-R	priest/discipline	25	284668	0	oh	-2.25	sta:-5:sta:0.45:-2.25
+R	priest/discipline	25	271673	0	gear	0.032	armor:2:armor:0.016:0.032
+R	priest/discipline	25	273137	0	oh	4.35	spDmg:3:sp:1:3,sta:3:sta:0.45:1.35
+R	priest/discipline	25	276745	0	gear	3.4880000000000004	spi:16:spi:0.14:2.24,armor:78:armor:0.016:1.248
+R	priest/discipline	25	277980	0	oh	3.6	sta:8:sta:0.45:3.6
+R	priest/discipline	25	278664	0	mh	70.84	sta:22:sta:0.45:9.9,spi:21:spi:0.14:2.94,spDmg:58:sp:1:58
+R	priest/discipline	25	281539	0	gear	8.642	sta:17:sta:0.45:7.65,armor:62:armor:0.016:0.992
+R	priest/discipline	25	284323	0	gear	0.20800000000000002	armor:13:armor:0.016:0.208
+R	priest/discipline	25	287036	0	ranged	454.734	sta:9:sta:0.45:4.05,hit:0.5:spellHit:1.7:0.85,rdps:58.42:rdps:7.7:449.834
 R	priest/discipline	34	1315	0	gear	14.55	sta:10:sta:0.33:3.3,spi:15:spi:0.75:11.25
 R	priest/discipline	34	2140	0	mh	0.0	
 R	priest/discipline	34	2140	12718	mh	0.49	int:1:int:0.16:0.16,sta:1:sta:0.33:0.33
@@ -2239,13 +2250,14 @@ R	priest/discipline	34	15945	0	oh	2.16	sta:2:sta:0.33:0.66,spi:2:spi:0.75:1.5
 R	priest/discipline	34	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	34	251932	0	mh	0.0	
 R	priest/discipline	34	253953	0	gear	3.4400000000000004	sta:10:sta:0.33:3.3,armor:35:armor:0.004:0.14
-R	priest/discipline	34	273297	0	mh	1.4000000000000001	sta:4:sta:0.33:1.32,armor:20:armor:0.004:0.08
-R	priest/discipline	34	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	34	276877	0	gear	34.496	spShadow:29:spShadow:1:29,sta:12:sta:0.33:3.96,int:8:int:0.16:1.28,armor:64:armor:0.004:0.256
-R	priest/discipline	34	278002	0	mh	0.33	sta:1:sta:0.33:0.33
-R	priest/discipline	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	34	281657	0	gear	4.5	spi:6:spi:0.75:4.5
-R	priest/discipline	34	284668	0	oh	0.7499999999999998	sta:-5:sta:0.33:-1.65,mp5:2:mp5:1.2:2.4
+R	priest/discipline	34	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	priest/discipline	34	273137	0	oh	3.99	spDmg:3:sp:1:3,sta:3:sta:0.33:0.99
+R	priest/discipline	34	276745	0	gear	14.872	int:16:int:0.16:2.56,spi:16:spi:0.75:12,armor:78:armor:0.004:0.312
+R	priest/discipline	34	277980	0	oh	3.2800000000000002	int:4:int:0.16:0.64,sta:8:sta:0.33:2.64
+R	priest/discipline	34	278664	0	mh	85.97	sta:22:sta:0.33:7.26,int:31:int:0.16:4.96,spi:21:spi:0.75:15.75,spDmg:58:sp:1:58
+R	priest/discipline	34	281539	0	gear	8.578	int:17:int:0.16:2.72,sta:17:sta:0.33:5.61,armor:62:armor:0.004:0.248
+R	priest/discipline	34	284323	0	gear	0.21200000000000002	int:1:int:0.16:0.16,armor:13:armor:0.004:0.052
+R	priest/discipline	34	287036	0	ranged	378.708	sta:9:sta:0.33:2.97,hit:0.5:spellHit:3.7:1.85,rdps:58.42:rdps:6.4:373.888
 R	priest/discipline	45	1315	0	gear	15.0	sta:10:sta:0.3:3,spi:15:spi:0.8:12
 R	priest/discipline	45	2140	0	mh	0.0	
 R	priest/discipline	45	2140	12718	mh	0.51	int:1:int:0.21:0.21,sta:1:sta:0.3:0.3
@@ -2374,13 +2386,14 @@ R	priest/discipline	45	15945	0	oh	2.2	sta:2:sta:0.3:0.6,spi:2:spi:0.8:1.6
 R	priest/discipline	45	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	45	251932	0	mh	0.0	
 R	priest/discipline	45	253953	0	gear	3.245	sta:10:sta:0.3:3,armor:35:armor:0.007:0.245
-R	priest/discipline	45	273297	0	mh	1.3399999999999999	sta:4:sta:0.3:1.2,armor:20:armor:0.007:0.14
-R	priest/discipline	45	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	45	276877	0	gear	26.607999999999997	spShadow:29:spShadow:0.72:20.88,sta:12:sta:0.3:3.6,int:8:int:0.21:1.68,armor:64:armor:0.007:0.448
-R	priest/discipline	45	278002	0	mh	0.3	sta:1:sta:0.3:0.3
-R	priest/discipline	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	45	281657	0	gear	4.800000000000001	spi:6:spi:0.8:4.8
-R	priest/discipline	45	284668	0	oh	1.1	sta:-5:sta:0.3:-1.5,mp5:2:mp5:1.3:2.6
+R	priest/discipline	45	271673	0	gear	0.014	armor:2:armor:0.007:0.014
+R	priest/discipline	45	273137	0	oh	3.9	spDmg:3:sp:1:3,sta:3:sta:0.3:0.9
+R	priest/discipline	45	276745	0	gear	16.706	int:16:int:0.21:3.36,spi:16:spi:0.8:12.8,armor:78:armor:0.007:0.546
+R	priest/discipline	45	277980	0	oh	3.2399999999999998	int:4:int:0.21:0.84,sta:8:sta:0.3:2.4
+R	priest/discipline	45	278664	0	mh	87.91	sta:22:sta:0.3:6.6,int:31:int:0.21:6.51,spi:21:spi:0.8:16.8,spDmg:58:sp:1:58
+R	priest/discipline	45	281539	0	gear	9.104	int:17:int:0.21:3.57,sta:17:sta:0.3:5.1,armor:62:armor:0.007:0.434
+R	priest/discipline	45	284323	0	gear	0.301	int:1:int:0.21:0.21,armor:13:armor:0.007:0.091
+R	priest/discipline	45	287036	0	ranged	256.006	sta:9:sta:0.3:2.7,hit:0.5:spellHit:4.2:2.1,rdps:58.42:rdps:4.3:251.206
 R	priest/discipline	55	1315	0	gear	15.3	sta:10:sta:0.33:3.3,spi:15:spi:0.8:12
 R	priest/discipline	55	2140	0	mh	0.0	
 R	priest/discipline	55	2140	12718	mh	0.5900000000000001	int:1:int:0.26:0.26,sta:1:sta:0.33:0.33
@@ -2509,13 +2522,14 @@ R	priest/discipline	55	15945	0	oh	2.2600000000000002	sta:2:sta:0.33:0.66,spi:2:s
 R	priest/discipline	55	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	55	251932	0	mh	0.0	
 R	priest/discipline	55	253953	0	gear	3.58	sta:10:sta:0.33:3.3,armor:35:armor:0.008:0.28
-R	priest/discipline	55	273297	0	mh	1.48	sta:4:sta:0.33:1.32,armor:20:armor:0.008:0.16
-R	priest/discipline	55	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	55	276877	0	gear	27.722	spShadow:29:spShadow:0.73:21.17,sta:12:sta:0.33:3.96,int:8:int:0.26:2.08,armor:64:armor:0.008:0.512
-R	priest/discipline	55	278002	0	mh	0.33	sta:1:sta:0.33:0.33
-R	priest/discipline	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	55	281657	0	gear	4.800000000000001	spi:6:spi:0.8:4.8
-R	priest/discipline	55	284668	0	oh	1.1499999999999997	sta:-5:sta:0.33:-1.65,mp5:2:mp5:1.4:2.8
+R	priest/discipline	55	271673	0	gear	0.016	armor:2:armor:0.008:0.016
+R	priest/discipline	55	273137	0	oh	3.99	spDmg:3:sp:1:3,sta:3:sta:0.33:0.99
+R	priest/discipline	55	276745	0	gear	17.584	int:16:int:0.26:4.16,spi:16:spi:0.8:12.8,armor:78:armor:0.008:0.624
+R	priest/discipline	55	277980	0	oh	3.68	int:4:int:0.26:1.04,sta:8:sta:0.33:2.64
+R	priest/discipline	55	278664	0	mh	90.12	sta:22:sta:0.33:7.26,int:31:int:0.26:8.06,spi:21:spi:0.8:16.8,spDmg:58:sp:1:58
+R	priest/discipline	55	281539	0	gear	10.526000000000002	int:17:int:0.26:4.42,sta:17:sta:0.33:5.61,armor:62:armor:0.008:0.496
+R	priest/discipline	55	284323	0	gear	0.364	int:1:int:0.26:0.26,armor:13:armor:0.008:0.104
+R	priest/discipline	55	287036	0	ranged	286.036	sta:9:sta:0.33:2.97,hit:0.5:spellHit:5.3:2.65,rdps:58.42:rdps:4.8:280.416
 R	priest/discipline	60	1315	0	gear	18.15	sta:10:sta:0.36:3.6,spi:15:spi:0.97:14.55
 R	priest/discipline	60	2140	0	mh	0.0	
 R	priest/discipline	60	2140	12718	mh	0.64	int:1:int:0.28:0.28,sta:1:sta:0.36:0.36
@@ -2644,13 +2658,14 @@ R	priest/discipline	60	15945	0	oh	2.66	sta:2:sta:0.36:0.72,spi:2:spi:0.97:1.94
 R	priest/discipline	60	22321	0	gear	39.1	effect:1:Flame Lash proc (~1.95 PPM):39.1:39.1
 R	priest/discipline	60	251932	0	mh	0.0	
 R	priest/discipline	60	253953	0	gear	3.9499999999999997	sta:10:sta:0.36:3.6,armor:35:armor:0.01:0.35
-R	priest/discipline	60	273297	0	mh	1.64	sta:4:sta:0.36:1.44,armor:20:armor:0.01:0.2
-R	priest/discipline	60	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	priest/discipline	60	276877	0	gear	28.950000000000003	spShadow:29:spShadow:0.75:21.75,sta:12:sta:0.36:4.32,int:8:int:0.28:2.24,armor:64:armor:0.01:0.64
-R	priest/discipline	60	278002	0	mh	0.36	sta:1:sta:0.36:0.36
-R	priest/discipline	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	priest/discipline	60	281657	0	gear	5.82	spi:6:spi:0.97:5.82
-R	priest/discipline	60	284668	0	oh	1.2000000000000002	sta:-5:sta:0.36:-1.8,mp5:2:mp5:1.5:3
+R	priest/discipline	60	271673	0	gear	0.02	armor:2:armor:0.01:0.02
+R	priest/discipline	60	273137	0	oh	4.08	spDmg:3:sp:1:3,sta:3:sta:0.36:1.08
+R	priest/discipline	60	276745	0	gear	20.78	int:16:int:0.28:4.48,spi:16:spi:0.97:15.52,armor:78:armor:0.01:0.78
+R	priest/discipline	60	277980	0	oh	4.0	int:4:int:0.28:1.12,sta:8:sta:0.36:2.88
+R	priest/discipline	60	278664	0	mh	94.97	sta:22:sta:0.36:7.92,int:31:int:0.28:8.68,spi:21:spi:0.97:20.37,spDmg:58:sp:1:58
+R	priest/discipline	60	281539	0	gear	11.5	int:17:int:0.28:4.76,sta:17:sta:0.36:6.12,armor:62:armor:0.01:0.62
+R	priest/discipline	60	284323	0	gear	0.41000000000000003	int:1:int:0.28:0.28,armor:13:armor:0.01:0.13
+R	priest/discipline	60	287036	0	ranged	351.06800000000004	sta:9:sta:0.36:3.24,hit:0.5:spellHit:6.3:3.15,rdps:58.42:rdps:5.9:344.678
 R	mage/frost	12	25	0	mh	0.0	
 R	mage/frost	12	1315	0	gear	3.85	sta:10:sta:0.19:1.9,spi:15:spi:0.13:1.95
 R	mage/frost	12	2140	0	mh	0.0	
@@ -2778,11 +2793,14 @@ R	mage/frost	12	15945	0	oh	0.64	sta:2:sta:0.19:0.38,spi:2:spi:0.13:0.26
 R	mage/frost	12	22321	0	gear	0.0	
 R	mage/frost	12	251932	0	mh	0.0	
 R	mage/frost	12	253953	0	gear	2.04	sta:10:sta:0.19:1.9,armor:35:armor:0.004:0.14
-R	mage/frost	12	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	12	276877	0	gear	2.832	sta:12:sta:0.19:2.28,int:8:int:0.037:0.296,armor:64:armor:0.004:0.256
-R	mage/frost	12	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/frost	12	281657	0	gear	0.78	spi:6:spi:0.13:0.78
-R	mage/frost	12	284668	0	oh	-0.30999999999999994	sta:-5:sta:0.19:-0.95,mp5:2:mp5:0.32:0.64
+R	mage/frost	12	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	mage/frost	12	273137	0	oh	3.87	spDmg:3:sp:1.1:3.3,sta:3:sta:0.19:0.57
+R	mage/frost	12	276745	0	gear	2.984	int:16:int:0.037:0.592,spi:16:spi:0.13:2.08,armor:78:armor:0.004:0.312
+R	mage/frost	12	277980	0	oh	1.668	int:4:int:0.037:0.148,sta:8:sta:0.19:1.52
+R	mage/frost	12	278664	0	mh	71.857	sta:22:sta:0.19:4.18,int:31:int:0.037:1.147,spi:21:spi:0.13:2.73,spDmg:58:sp:1.1:63.8
+R	mage/frost	12	281539	0	gear	4.107	int:17:int:0.037:0.629,sta:17:sta:0.19:3.23,armor:62:armor:0.004:0.248
+R	mage/frost	12	284323	0	gear	0.089	int:1:int:0.037:0.037,armor:13:armor:0.004:0.052
+R	mage/frost	12	287036	0	ranged	48.68600000000001	sta:9:sta:0.19:1.71,hit:0.5:spellHit:0.48:0.24,rdps:58.42:rdps:0.8:46.736
 R	mage/frost	25	25	0	mh	0.0	
 R	mage/frost	25	1315	0	gear	4.6	sta:10:sta:0.22:2.2,spi:15:spi:0.16:2.4
 R	mage/frost	25	2140	0	mh	0.0	
@@ -2910,11 +2928,14 @@ R	mage/frost	25	15945	0	oh	0.76	sta:2:sta:0.22:0.44,spi:2:spi:0.16:0.32
 R	mage/frost	25	22321	0	gear	0.0	
 R	mage/frost	25	251932	0	mh	0.0	
 R	mage/frost	25	253953	0	gear	2.585	sta:10:sta:0.22:2.2,armor:35:armor:0.011:0.385
-R	mage/frost	25	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	25	276877	0	gear	3.5680000000000005	sta:12:sta:0.22:2.64,int:8:int:0.028:0.224,armor:64:armor:0.011:0.704
-R	mage/frost	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/frost	25	281657	0	gear	0.96	spi:6:spi:0.16:0.96
-R	mage/frost	25	284668	0	oh	-0.42000000000000004	sta:-5:sta:0.22:-1.1,mp5:2:mp5:0.34:0.68
+R	mage/frost	25	271673	0	gear	0.022	armor:2:armor:0.011:0.022
+R	mage/frost	25	273137	0	oh	3.66	spDmg:3:sp:1:3,sta:3:sta:0.22:0.66
+R	mage/frost	25	276745	0	gear	3.866	int:16:int:0.028:0.448,spi:16:spi:0.16:2.56,armor:78:armor:0.011:0.858
+R	mage/frost	25	277980	0	oh	1.872	int:4:int:0.028:0.112,sta:8:sta:0.22:1.76
+R	mage/frost	25	278664	0	mh	67.068	sta:22:sta:0.22:4.84,int:31:int:0.028:0.868,spi:21:spi:0.16:3.36,spDmg:58:sp:1:58
+R	mage/frost	25	281539	0	gear	4.898	int:17:int:0.028:0.476,sta:17:sta:0.22:3.74,armor:62:armor:0.011:0.682
+R	mage/frost	25	284323	0	gear	0.17099999999999999	int:1:int:0.028:0.028,armor:13:armor:0.011:0.143
+R	mage/frost	25	287036	0	ranged	34.6952	sta:9:sta:0.22:1.98,rdps:58.42:rdps:0.56:32.715
 R	mage/frost	34	25	0	mh	0.0	
 R	mage/frost	34	1315	0	gear	8.850000000000001	sta:10:sta:0.48:4.8,spi:15:spi:0.27:4.05
 R	mage/frost	34	2140	0	mh	0.0	
@@ -3042,11 +3063,14 @@ R	mage/frost	34	15945	0	oh	1.5	sta:2:sta:0.48:0.96,spi:2:spi:0.27:0.54
 R	mage/frost	34	22321	0	gear	0.0	
 R	mage/frost	34	251932	0	mh	0.0	
 R	mage/frost	34	253953	0	gear	5.359999999999999	sta:10:sta:0.48:4.8,armor:35:armor:0.016:0.56
-R	mage/frost	34	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	34	276877	0	gear	7.744	sta:12:sta:0.48:5.76,int:8:int:0.12:0.96,armor:64:armor:0.016:1.024
-R	mage/frost	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/frost	34	281657	0	gear	1.62	spi:6:spi:0.27:1.62
-R	mage/frost	34	284668	0	oh	-0.8199999999999998	sta:-5:sta:0.48:-2.4,mp5:2:mp5:0.79:1.58
+R	mage/frost	34	271673	0	gear	0.032	armor:2:armor:0.016:0.032
+R	mage/frost	34	273137	0	oh	4.4399999999999995	spDmg:3:sp:1:3,sta:3:sta:0.48:1.44
+R	mage/frost	34	276745	0	gear	7.488	int:16:int:0.12:1.92,spi:16:spi:0.27:4.32,armor:78:armor:0.016:1.248
+R	mage/frost	34	277980	0	oh	4.32	int:4:int:0.12:0.48,sta:8:sta:0.48:3.84
+R	mage/frost	34	278664	0	mh	77.94999999999999	sta:22:sta:0.48:10.56,int:31:int:0.12:3.72,spi:21:spi:0.27:5.67,spDmg:58:sp:1:58
+R	mage/frost	34	281539	0	gear	11.192	int:17:int:0.12:2.04,sta:17:sta:0.48:8.16,armor:62:armor:0.016:0.992
+R	mage/frost	34	284323	0	gear	0.328	int:1:int:0.12:0.12,armor:13:armor:0.016:0.208
+R	mage/frost	34	287036	0	ranged	74.424	sta:9:sta:0.48:4.32,rdps:58.42:rdps:1.2:70.104
 R	mage/frost	45	25	0	mh	0.0	
 R	mage/frost	45	1315	0	gear	10.3	sta:10:sta:0.13:1.3,spi:15:spi:0.6:9
 R	mage/frost	45	2140	0	mh	0.0	
@@ -3174,11 +3198,14 @@ R	mage/frost	45	15945	0	oh	1.46	sta:2:sta:0.13:0.26,spi:2:spi:0.6:1.2
 R	mage/frost	45	22321	0	gear	0.0	
 R	mage/frost	45	251932	0	mh	0.0	
 R	mage/frost	45	253953	0	gear	1.615	sta:10:sta:0.13:1.3,armor:35:armor:0.009:0.315
-R	mage/frost	45	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	45	276877	0	gear	4.776	sta:12:sta:0.13:1.56,int:8:int:0.33:2.64,armor:64:armor:0.009:0.576
-R	mage/frost	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/frost	45	281657	0	gear	3.5999999999999996	spi:6:spi:0.6:3.6
-R	mage/frost	45	284668	0	oh	2.15	sta:-5:sta:0.13:-0.65,mp5:2:mp5:1.4:2.8
+R	mage/frost	45	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	mage/frost	45	273137	0	oh	3.39	spDmg:3:sp:1:3,sta:3:sta:0.13:0.39
+R	mage/frost	45	276745	0	gear	15.581999999999999	int:16:int:0.33:5.28,spi:16:spi:0.6:9.6,armor:78:armor:0.009:0.702
+R	mage/frost	45	277980	0	oh	2.3600000000000003	int:4:int:0.33:1.32,sta:8:sta:0.13:1.04
+R	mage/frost	45	278664	0	mh	83.69	sta:22:sta:0.13:2.86,int:31:int:0.33:10.23,spi:21:spi:0.6:12.6,spDmg:58:sp:1:58
+R	mage/frost	45	281539	0	gear	8.378	int:17:int:0.33:5.61,sta:17:sta:0.13:2.21,armor:62:armor:0.009:0.558
+R	mage/frost	45	284323	0	gear	0.447	int:1:int:0.33:0.33,armor:13:armor:0.009:0.117
+R	mage/frost	45	287036	0	ranged	54.9164	sta:9:sta:0.13:1.17,rdps:58.42:rdps:0.92:53.746
 R	mage/frost	55	25	0	mh	0.0	
 R	mage/frost	55	1315	0	gear	9.799999999999999	sta:10:sta:0.11:1.1,spi:15:spi:0.58:8.7
 R	mage/frost	55	2140	0	mh	0.0	
@@ -3306,11 +3333,14 @@ R	mage/frost	55	15945	0	oh	1.38	sta:2:sta:0.11:0.22,spi:2:spi:0.58:1.16
 R	mage/frost	55	22321	0	gear	0.0	
 R	mage/frost	55	251932	0	mh	0.0	
 R	mage/frost	55	253953	0	gear	1.415	sta:10:sta:0.11:1.1,armor:35:armor:0.009:0.315
-R	mage/frost	55	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	55	276877	0	gear	4.856	sta:12:sta:0.11:1.32,int:8:int:0.37:2.96,armor:64:armor:0.009:0.576
-R	mage/frost	55	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/frost	55	281657	0	gear	3.4799999999999995	spi:6:spi:0.58:3.48
-R	mage/frost	55	284668	0	oh	3.05	sta:-5:sta:0.11:-0.55,mp5:2:mp5:1.8:3.6
+R	mage/frost	55	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	mage/frost	55	273137	0	oh	3.6300000000000003	spDmg:3:sp:1.1:3.3,sta:3:sta:0.11:0.33
+R	mage/frost	55	276745	0	gear	15.902	int:16:int:0.37:5.92,spi:16:spi:0.58:9.28,armor:78:armor:0.009:0.702
+R	mage/frost	55	277980	0	oh	2.36	int:4:int:0.37:1.48,sta:8:sta:0.11:0.88
+R	mage/frost	55	278664	0	mh	89.87	sta:22:sta:0.11:2.42,int:31:int:0.37:11.47,spi:21:spi:0.58:12.18,spDmg:58:sp:1.1:63.8
+R	mage/frost	55	281539	0	gear	8.718	int:17:int:0.37:6.29,sta:17:sta:0.11:1.87,armor:62:armor:0.009:0.558
+R	mage/frost	55	284323	0	gear	0.487	int:1:int:0.37:0.37,armor:13:armor:0.009:0.117
+R	mage/frost	55	287036	0	ranged	37.7946	sta:9:sta:0.11:0.99,rdps:58.42:rdps:0.63:36.805
 R	mage/frost	60	25	0	mh	0.0	
 R	mage/frost	60	1315	0	gear	15.49	sta:10:sta:0.064:0.64,spi:15:spi:0.99:14.85
 R	mage/frost	60	2140	0	mh	0.0	
@@ -3438,11 +3468,14 @@ R	mage/frost	60	15945	0	oh	2.108	sta:2:sta:0.064:0.128,spi:2:spi:0.99:1.98
 R	mage/frost	60	22321	0	gear	0.0	
 R	mage/frost	60	251932	0	mh	0.0	
 R	mage/frost	60	253953	0	gear	1.27	sta:10:sta:0.064:0.64,armor:35:armor:0.018:0.63
-R	mage/frost	60	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	mage/frost	60	276877	0	gear	4.32	sta:12:sta:0.064:0.768,int:8:int:0.3:2.4,armor:64:armor:0.018:1.152
-R	mage/frost	60	278921	0	gear	22.8	sp:19:sp:1.2:22.8
-R	mage/frost	60	281657	0	gear	5.9399999999999995	spi:6:spi:0.99:5.94
-R	mage/frost	60	284668	0	oh	3.8800000000000003	sta:-5:sta:0.064:-0.32,mp5:2:mp5:2.1:4.2
+R	mage/frost	60	271673	0	gear	0.036	armor:2:armor:0.018:0.036
+R	mage/frost	60	273137	0	oh	3.792	spDmg:3:sp:1.2:3.6,sta:3:sta:0.064:0.192
+R	mage/frost	60	276745	0	gear	22.044	int:16:int:0.3:4.8,spi:16:spi:0.99:15.84,armor:78:armor:0.018:1.404
+R	mage/frost	60	277980	0	oh	1.712	int:4:int:0.3:1.2,sta:8:sta:0.064:0.512
+R	mage/frost	60	278664	0	mh	101.09799999999998	sta:22:sta:0.064:1.408,int:31:int:0.3:9.3,spi:21:spi:0.99:20.79,spDmg:58:sp:1.2:69.6
+R	mage/frost	60	281539	0	gear	7.303999999999999	int:17:int:0.3:5.1,sta:17:sta:0.064:1.088,armor:62:armor:0.018:1.116
+R	mage/frost	60	284323	0	gear	0.534	int:1:int:0.3:0.3,armor:13:armor:0.018:0.234
+R	mage/frost	60	287036	0	ranged	23.944000000000003	sta:9:sta:0.064:0.576,rdps:58.42:rdps:0.4:23.368
 R	mage/fire	12	25	0	mh	0.0	
 R	mage/fire	12	1315	0	gear	3.3200000000000003	sta:10:sta:0.077:0.77,spi:15:spi:0.17:2.55
 R	mage/fire	12	2140	0	mh	0.0	
@@ -3570,11 +3603,14 @@ R	mage/fire	12	15945	0	oh	0.494	sta:2:sta:0.077:0.154,spi:2:spi:0.17:0.34
 R	mage/fire	12	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	12	251932	0	mh	0.0	
 R	mage/fire	12	253953	0	gear	11.945	sta:10:sta:0.077:0.77,spFire:11:spFire:1:11,armor:35:armor:0.005:0.175
-R	mage/fire	12	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	12	276877	0	gear	1.9160000000000001	sta:12:sta:0.077:0.924,int:8:int:0.084:0.672,armor:64:armor:0.005:0.32
-R	mage/fire	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/fire	12	281657	0	gear	1.02	spi:6:spi:0.17:1.02
-R	mage/fire	12	284668	0	oh	0.595	sta:-5:sta:0.077:-0.385,mp5:2:mp5:0.49:0.98
+R	mage/fire	12	271673	0	gear	0.01	armor:2:armor:0.005:0.01
+R	mage/fire	12	273137	0	oh	3.231	spDmg:3:sp:1:3,sta:3:sta:0.077:0.231
+R	mage/fire	12	276745	0	gear	4.454	int:16:int:0.084:1.344,spi:16:spi:0.17:2.72,armor:78:armor:0.005:0.39
+R	mage/fire	12	277980	0	oh	0.952	int:4:int:0.084:0.336,sta:8:sta:0.077:0.616
+R	mage/fire	12	278664	0	mh	65.868	sta:22:sta:0.077:1.694,int:31:int:0.084:2.604,spi:21:spi:0.17:3.57,spDmg:58:sp:1:58
+R	mage/fire	12	281539	0	gear	3.047	int:17:int:0.084:1.428,sta:17:sta:0.077:1.309,armor:62:armor:0.005:0.31
+R	mage/fire	12	284323	0	gear	0.14900000000000002	int:1:int:0.084:0.084,armor:13:armor:0.005:0.065
+R	mage/fire	12	287036	0	ranged	46.60060000000001	sta:9:sta:0.077:0.693,hit:0.5:spellHit:0.68:0.34,rdps:58.42:rdps:0.78:45.568
 R	mage/fire	25	25	0	mh	0.0	
 R	mage/fire	25	1315	0	gear	8.05	sta:10:sta:0.52:5.2,spi:15:spi:0.19:2.85
 R	mage/fire	25	2140	0	mh	0.0	
@@ -3702,11 +3738,14 @@ R	mage/fire	25	15945	0	oh	1.42	sta:2:sta:0.52:1.04,spi:2:spi:0.19:0.38
 R	mage/fire	25	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	25	251932	0	mh	0.0	
 R	mage/fire	25	253953	0	gear	16.9	sta:10:sta:0.52:5.2,spFire:11:spFire:1:11,armor:35:armor:0.02:0.7
-R	mage/fire	25	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	25	276877	0	gear	7.5200000000000005	sta:12:sta:0.52:6.24,armor:64:armor:0.02:1.28
-R	mage/fire	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/fire	25	281657	0	gear	1.1400000000000001	spi:6:spi:0.19:1.14
-R	mage/fire	25	284668	0	oh	-1.84	sta:-5:sta:0.52:-2.6,mp5:2:mp5:0.38:0.76
+R	mage/fire	25	271673	0	gear	0.04	armor:2:armor:0.02:0.04
+R	mage/fire	25	273137	0	oh	4.5600000000000005	spDmg:3:sp:1:3,sta:3:sta:0.52:1.56
+R	mage/fire	25	276745	0	gear	4.6	spi:16:spi:0.19:3.04,armor:78:armor:0.02:1.56
+R	mage/fire	25	277980	0	oh	4.16	sta:8:sta:0.52:4.16
+R	mage/fire	25	278664	0	mh	73.43	sta:22:sta:0.52:11.44,spi:21:spi:0.19:3.99,spDmg:58:sp:1:58
+R	mage/fire	25	281539	0	gear	10.08	sta:17:sta:0.52:8.84,armor:62:armor:0.02:1.24
+R	mage/fire	25	284323	0	gear	0.26	armor:13:armor:0.02:0.26
+R	mage/fire	25	287036	0	ranged	49.9384	sta:9:sta:0.52:4.68,hit:0.5:spellHit:0.55:0.275,rdps:58.42:rdps:0.77:44.983
 R	mage/fire	34	25	0	mh	0.0	
 R	mage/fire	34	1315	0	gear	10.450000000000001	sta:10:sta:0.79:7.9,spi:15:spi:0.17:2.55
 R	mage/fire	34	2140	0	mh	0.0	
@@ -3834,11 +3873,14 @@ R	mage/fire	34	15945	0	oh	1.9200000000000002	sta:2:sta:0.79:1.58,spi:2:spi:0.17:
 R	mage/fire	34	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	34	251932	0	mh	0.0	
 R	mage/fire	34	253953	0	gear	20.16	sta:10:sta:0.79:7.9,spFire:11:spFire:1:11,armor:35:armor:0.036:1.26
-R	mage/fire	34	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	34	276877	0	gear	11.784	sta:12:sta:0.79:9.48,armor:64:armor:0.036:2.304
-R	mage/fire	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/fire	34	281657	0	gear	1.02	spi:6:spi:0.17:1.02
-R	mage/fire	34	284668	0	oh	-3.27	sta:-5:sta:0.79:-3.95,mp5:2:mp5:0.34:0.68
+R	mage/fire	34	271673	0	gear	0.072	armor:2:armor:0.036:0.072
+R	mage/fire	34	273137	0	oh	5.37	spDmg:3:sp:1:3,sta:3:sta:0.79:2.37
+R	mage/fire	34	276745	0	gear	5.5280000000000005	spi:16:spi:0.17:2.72,armor:78:armor:0.036:2.808
+R	mage/fire	34	277980	0	oh	6.32	sta:8:sta:0.79:6.32
+R	mage/fire	34	278664	0	mh	78.95	sta:22:sta:0.79:17.38,spi:21:spi:0.17:3.57,spDmg:58:sp:1:58
+R	mage/fire	34	281539	0	gear	15.661999999999999	sta:17:sta:0.79:13.43,armor:62:armor:0.036:2.232
+R	mage/fire	34	284323	0	gear	0.46799999999999997	armor:13:armor:0.036:0.468
+R	mage/fire	34	287036	0	ranged	32.0814	sta:9:sta:0.79:7.11,hit:0.5:spellHit:0.87:0.435,rdps:58.42:rdps:0.42:24.536
 R	mage/fire	45	25	0	mh	0.0	
 R	mage/fire	45	1315	0	gear	13.45	sta:10:sta:1:10,spi:15:spi:0.23:3.45
 R	mage/fire	45	2140	0	mh	0.0	
@@ -3966,11 +4008,14 @@ R	mage/fire	45	15945	0	oh	2.46	sta:2:sta:1:2,spi:2:spi:0.23:0.46
 R	mage/fire	45	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	45	251932	0	mh	0.0	
 R	mage/fire	45	253953	0	gear	22.225	sta:10:sta:1:10,spFire:11:spFire:1:11,armor:35:armor:0.035:1.225
-R	mage/fire	45	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	45	276877	0	gear	15.84	sta:12:sta:1:12,int:8:int:0.2:1.6,armor:64:armor:0.035:2.24
-R	mage/fire	45	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/fire	45	281657	0	gear	1.3800000000000001	spi:6:spi:0.23:1.38
-R	mage/fire	45	284668	0	oh	-3.66	sta:-5:sta:1:-5,mp5:2:mp5:0.67:1.34
+R	mage/fire	45	271673	0	gear	0.07	armor:2:armor:0.035:0.07
+R	mage/fire	45	273137	0	oh	6.300000000000001	spDmg:3:sp:1.1:3.3,sta:3:sta:1:3
+R	mage/fire	45	276745	0	gear	9.610000000000001	int:16:int:0.2:3.2,spi:16:spi:0.23:3.68,armor:78:armor:0.035:2.73
+R	mage/fire	45	277980	0	oh	8.8	int:4:int:0.2:0.8,sta:8:sta:1:8
+R	mage/fire	45	278664	0	mh	96.83000000000001	sta:22:sta:1:22,int:31:int:0.2:6.2,spi:21:spi:0.23:4.83,spDmg:58:sp:1.1:63.8
+R	mage/fire	45	281539	0	gear	22.57	int:17:int:0.2:3.4,sta:17:sta:1:17,armor:62:armor:0.035:2.17
+R	mage/fire	45	284323	0	gear	0.655	int:1:int:0.2:0.2,armor:13:armor:0.035:0.455
+R	mage/fire	45	287036	0	ranged	36.039	sta:9:sta:1:9,hit:0.5:spellHit:1.5:0.75,rdps:58.42:rdps:0.45:26.289
 R	mage/fire	55	25	0	mh	0.0	
 R	mage/fire	55	1315	0	gear	13.200000000000001	sta:10:sta:0.93:9.3,spi:15:spi:0.26:3.9
 R	mage/fire	55	2140	0	mh	0.0	
@@ -4098,11 +4143,14 @@ R	mage/fire	55	15945	0	oh	2.38	sta:2:sta:0.93:1.86,spi:2:spi:0.26:0.52
 R	mage/fire	55	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	55	251932	0	mh	0.0	
 R	mage/fire	55	253953	0	gear	21.385	sta:10:sta:0.93:9.3,spFire:11:spFire:1:11,armor:35:armor:0.031:1.085
-R	mage/fire	55	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	55	276877	0	gear	15.464	sta:12:sta:0.93:11.16,int:8:int:0.29:2.32,armor:64:armor:0.031:1.984
-R	mage/fire	55	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/fire	55	281657	0	gear	1.56	spi:6:spi:0.26:1.56
-R	mage/fire	55	284668	0	oh	-3.0900000000000003	sta:-5:sta:0.93:-4.65,mp5:2:mp5:0.78:1.56
+R	mage/fire	55	271673	0	gear	0.062	armor:2:armor:0.031:0.062
+R	mage/fire	55	273137	0	oh	6.09	spDmg:3:sp:1.1:3.3,sta:3:sta:0.93:2.79
+R	mage/fire	55	276745	0	gear	11.218	int:16:int:0.29:4.64,spi:16:spi:0.26:4.16,armor:78:armor:0.031:2.418
+R	mage/fire	55	277980	0	oh	8.6	int:4:int:0.29:1.16,sta:8:sta:0.93:7.44
+R	mage/fire	55	278664	0	mh	98.71000000000001	sta:22:sta:0.93:20.46,int:31:int:0.29:8.99,spi:21:spi:0.26:5.46,spDmg:58:sp:1.1:63.8
+R	mage/fire	55	281539	0	gear	22.662000000000003	int:17:int:0.29:4.93,sta:17:sta:0.93:15.81,armor:62:armor:0.031:1.922
+R	mage/fire	55	284323	0	gear	0.6930000000000001	int:1:int:0.29:0.29,armor:13:armor:0.031:0.403
+R	mage/fire	55	287036	0	ranged	39.827600000000004	sta:9:sta:0.93:8.37,hit:0.5:spellHit:0.99:0.495,rdps:58.42:rdps:0.53:30.963
 R	mage/fire	60	25	0	mh	0.0	
 R	mage/fire	60	1315	0	gear	17.55	sta:10:sta:1.2:12,spi:15:spi:0.37:5.55
 R	mage/fire	60	2140	0	mh	0.0	
@@ -4230,11 +4278,14 @@ R	mage/fire	60	15945	0	oh	3.1399999999999997	sta:2:sta:1.2:2.4,spi:2:spi:0.37:0.
 R	mage/fire	60	22321	0	gear	1.3	effect:1:Flame Lash proc (~1.95 PPM):1.3:1.3
 R	mage/fire	60	251932	0	mh	0.0	
 R	mage/fire	60	253953	0	gear	24.54	sta:10:sta:1.2:12,spFire:11:spFire:1:11,armor:35:armor:0.044:1.54
-R	mage/fire	60	274759	0	gear	3.3	effect:1:Prototype Pathcarver (300s CD):3.3:3.3
-R	mage/fire	60	276877	0	gear	17.904	sta:12:sta:1.2:14.4,int:8:int:0.086:0.688,armor:64:armor:0.044:2.816
-R	mage/fire	60	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/fire	60	281657	0	gear	2.2199999999999998	spi:6:spi:0.37:2.22
-R	mage/fire	60	284668	0	oh	-4.74	sta:-5:sta:1.2:-6,mp5:2:mp5:0.63:1.26
+R	mage/fire	60	271673	0	gear	0.088	armor:2:armor:0.044:0.088
+R	mage/fire	60	273137	0	oh	6.9	spDmg:3:sp:1.1:3.3,sta:3:sta:1.2:3.6
+R	mage/fire	60	276745	0	gear	10.728	int:16:int:0.086:1.376,spi:16:spi:0.37:5.92,armor:78:armor:0.044:3.432
+R	mage/fire	60	277980	0	oh	9.943999999999999	int:4:int:0.086:0.344,sta:8:sta:1.2:9.6
+R	mage/fire	60	278664	0	mh	100.636	sta:22:sta:1.2:26.4,int:31:int:0.086:2.666,spi:21:spi:0.37:7.77,spDmg:58:sp:1.1:63.8
+R	mage/fire	60	281539	0	gear	24.589999999999996	int:17:int:0.086:1.462,sta:17:sta:1.2:20.4,armor:62:armor:0.044:2.728
+R	mage/fire	60	284323	0	gear	0.6579999999999999	int:1:int:0.086:0.086,armor:13:armor:0.044:0.572
+R	mage/fire	60	287036	0	ranged	24.8208	sta:9:sta:1.2:10.8,rdps:58.42:rdps:0.24:14.021
 R	mage/arcane	12	25	0	mh	0.0	
 R	mage/arcane	12	1315	0	gear	6.49	sta:10:sta:0.019:0.19,spi:15:spi:0.42:6.3
 R	mage/arcane	12	2140	0	mh	0.0	
@@ -4362,11 +4413,14 @@ R	mage/arcane	12	15945	0	oh	0.878	sta:2:sta:0.019:0.038,spi:2:spi:0.42:0.84
 R	mage/arcane	12	22321	0	gear	0.0	
 R	mage/arcane	12	251932	0	mh	0.0	
 R	mage/arcane	12	253953	0	gear	0.20750000000000002	sta:10:sta:0.019:0.19,armor:35:armor:0.0005:0.018
-R	mage/arcane	12	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	12	276877	0	gear	1.3	sta:12:sta:0.019:0.228,int:8:int:0.13:1.04,armor:64:armor:0.0005:0.032
-R	mage/arcane	12	278921	0	gear	26.599999999999998	sp:19:sp:1.4:26.6
-R	mage/arcane	12	281657	0	gear	2.52	spi:6:spi:0.42:2.52
-R	mage/arcane	12	284668	0	oh	2.105	sta:-5:sta:0.019:-0.095,mp5:2:mp5:1.1:2.2
+R	mage/arcane	12	271673	0	gear	0.001	armor:2:armor:0.0005:0.001
+R	mage/arcane	12	273137	0	oh	4.257	spDmg:3:sp:1.4:4.2,sta:3:sta:0.019:0.057
+R	mage/arcane	12	276745	0	gear	8.839	int:16:int:0.13:2.08,spi:16:spi:0.42:6.72,armor:78:armor:0.0005:0.039
+R	mage/arcane	12	277980	0	oh	0.672	int:4:int:0.13:0.52,sta:8:sta:0.019:0.152
+R	mage/arcane	12	278664	0	mh	94.46799999999999	sta:22:sta:0.019:0.418,int:31:int:0.13:4.03,spi:21:spi:0.42:8.82,spDmg:58:sp:1.4:81.2
+R	mage/arcane	12	281539	0	gear	2.564	int:17:int:0.13:2.21,sta:17:sta:0.019:0.323,armor:62:armor:0.0005:0.031
+R	mage/arcane	12	284323	0	gear	0.1365	int:1:int:0.13:0.13,armor:13:armor:0.0005:0.007
+R	mage/arcane	12	287036	0	ranged	41.364999999999995	sta:9:sta:0.019:0.171,hit:0.5:spellHit:0.6:0.3,rdps:58.42:rdps:0.7:40.894
 R	mage/arcane	25	25	0	mh	0.0	
 R	mage/arcane	25	1315	0	gear	7.3999999999999995	sta:10:sta:0.2:2,spi:15:spi:0.36:5.4
 R	mage/arcane	25	2140	0	mh	0.0	
@@ -4494,11 +4548,14 @@ R	mage/arcane	25	15945	0	oh	1.12	sta:2:sta:0.2:0.4,spi:2:spi:0.36:0.72
 R	mage/arcane	25	22321	0	gear	0.0	
 R	mage/arcane	25	251932	0	mh	0.0	
 R	mage/arcane	25	253953	0	gear	2.0	sta:10:sta:0.2:2
-R	mage/arcane	25	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	25	276877	0	gear	4.960000000000001	sta:12:sta:0.2:2.4,int:8:int:0.32:2.56
-R	mage/arcane	25	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	mage/arcane	25	281657	0	gear	2.16	spi:6:spi:0.36:2.16
-R	mage/arcane	25	284668	0	oh	0.76	sta:-5:sta:0.2:-1,mp5:2:mp5:0.88:1.76
+R	mage/arcane	25	271673	0	gear	0.0	
+R	mage/arcane	25	273137	0	oh	3.9000000000000004	spDmg:3:sp:1.1:3.3,sta:3:sta:0.2:0.6
+R	mage/arcane	25	276745	0	gear	10.879999999999999	int:16:int:0.32:5.12,spi:16:spi:0.36:5.76
+R	mage/arcane	25	277980	0	oh	2.88	int:4:int:0.32:1.28,sta:8:sta:0.2:1.6
+R	mage/arcane	25	278664	0	mh	85.68	sta:22:sta:0.2:4.4,int:31:int:0.32:9.92,spi:21:spi:0.36:7.56,spDmg:58:sp:1.1:63.8
+R	mage/arcane	25	281539	0	gear	8.84	int:17:int:0.32:5.44,sta:17:sta:0.2:3.4
+R	mage/arcane	25	284323	0	gear	0.32	int:1:int:0.32:0.32
+R	mage/arcane	25	287036	0	ranged	20.864400000000003	sta:9:sta:0.2:1.8,hit:0.5:spellHit:0.74:0.37,rdps:58.42:rdps:0.32:18.694
 R	mage/arcane	34	25	0	mh	0.0	
 R	mage/arcane	34	1315	0	gear	14.350000000000001	sta:10:sta:0.43:4.3,spi:15:spi:0.67:10.05
 R	mage/arcane	34	2140	0	mh	0.0	
@@ -4626,11 +4683,14 @@ R	mage/arcane	34	15945	0	oh	2.2	sta:2:sta:0.43:0.86,spi:2:spi:0.67:1.34
 R	mage/arcane	34	22321	0	gear	0.0	
 R	mage/arcane	34	251932	0	mh	0.0	
 R	mage/arcane	34	253953	0	gear	4.615	sta:10:sta:0.43:4.3,armor:35:armor:0.009:0.315
-R	mage/arcane	34	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	34	276877	0	gear	9.896	sta:12:sta:0.43:5.16,int:8:int:0.52:4.16,armor:64:armor:0.009:0.576
-R	mage/arcane	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/arcane	34	281657	0	gear	4.0200000000000005	spi:6:spi:0.67:4.02
-R	mage/arcane	34	284668	0	oh	0.4500000000000002	sta:-5:sta:0.43:-2.15,mp5:2:mp5:1.3:2.6
+R	mage/arcane	34	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	mage/arcane	34	273137	0	oh	4.29	spDmg:3:sp:1:3,sta:3:sta:0.43:1.29
+R	mage/arcane	34	276745	0	gear	19.741999999999997	int:16:int:0.52:8.32,spi:16:spi:0.67:10.72,armor:78:armor:0.009:0.702
+R	mage/arcane	34	277980	0	oh	5.52	int:4:int:0.52:2.08,sta:8:sta:0.43:3.44
+R	mage/arcane	34	278664	0	mh	97.65	sta:22:sta:0.43:9.46,int:31:int:0.52:16.12,spi:21:spi:0.67:14.07,spDmg:58:sp:1:58
+R	mage/arcane	34	281539	0	gear	16.708	int:17:int:0.52:8.84,sta:17:sta:0.43:7.31,armor:62:armor:0.009:0.558
+R	mage/arcane	34	284323	0	gear	0.637	int:1:int:0.52:0.52,armor:13:armor:0.009:0.117
+R	mage/arcane	34	287036	0	ranged	8.36834	sta:9:sta:0.43:3.87,rdps:58.42:rdps:0.077:4.498
 R	mage/arcane	45	25	0	mh	0.0	
 R	mage/arcane	45	1315	0	gear	15.2	sta:10:sta:0.41:4.1,spi:15:spi:0.74:11.1
 R	mage/arcane	45	2140	0	mh	0.0	
@@ -4758,11 +4818,14 @@ R	mage/arcane	45	15945	0	oh	2.3	sta:2:sta:0.41:0.82,spi:2:spi:0.74:1.48
 R	mage/arcane	45	22321	0	gear	0.0	
 R	mage/arcane	45	251932	0	mh	0.0	
 R	mage/arcane	45	253953	0	gear	4.38	sta:10:sta:0.41:4.1,armor:35:armor:0.008:0.28
-R	mage/arcane	45	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	45	276877	0	gear	10.152000000000001	sta:12:sta:0.41:4.92,int:8:int:0.59:4.72,armor:64:armor:0.008:0.512
-R	mage/arcane	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/arcane	45	281657	0	gear	4.4399999999999995	spi:6:spi:0.74:4.44
-R	mage/arcane	45	284668	0	oh	0.9500000000000002	sta:-5:sta:0.41:-2.05,mp5:2:mp5:1.5:3
+R	mage/arcane	45	271673	0	gear	0.016	armor:2:armor:0.008:0.016
+R	mage/arcane	45	273137	0	oh	4.23	spDmg:3:sp:1:3,sta:3:sta:0.41:1.23
+R	mage/arcane	45	276745	0	gear	21.904	int:16:int:0.59:9.44,spi:16:spi:0.74:11.84,armor:78:armor:0.008:0.624
+R	mage/arcane	45	277980	0	oh	5.64	int:4:int:0.59:2.36,sta:8:sta:0.41:3.28
+R	mage/arcane	45	278664	0	mh	100.85	sta:22:sta:0.41:9.02,int:31:int:0.59:18.29,spi:21:spi:0.74:15.54,spDmg:58:sp:1:58
+R	mage/arcane	45	281539	0	gear	17.496	int:17:int:0.59:10.03,sta:17:sta:0.41:6.97,armor:62:armor:0.008:0.496
+R	mage/arcane	45	284323	0	gear	0.694	int:1:int:0.59:0.59,armor:13:armor:0.008:0.104
+R	mage/arcane	45	287036	0	ranged	8.53886	sta:9:sta:0.41:3.69,rdps:58.42:rdps:0.083:4.849
 R	mage/arcane	55	25	0	mh	0.0	
 R	mage/arcane	55	1315	0	gear	15.5	sta:10:sta:0.41:4.1,spi:15:spi:0.76:11.4
 R	mage/arcane	55	2140	0	mh	0.0	
@@ -4890,11 +4953,14 @@ R	mage/arcane	55	15945	0	oh	2.34	sta:2:sta:0.41:0.82,spi:2:spi:0.76:1.52
 R	mage/arcane	55	22321	0	gear	0.0	
 R	mage/arcane	55	251932	0	mh	0.0	
 R	mage/arcane	55	253953	0	gear	4.625	sta:10:sta:0.41:4.1,armor:35:armor:0.015:0.525
-R	mage/arcane	55	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	55	276877	0	gear	11.559999999999999	sta:12:sta:0.41:4.92,int:8:int:0.71:5.68,armor:64:armor:0.015:0.96
-R	mage/arcane	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/arcane	55	281657	0	gear	4.5600000000000005	spi:6:spi:0.76:4.56
-R	mage/arcane	55	284668	0	oh	1.1500000000000004	sta:-5:sta:0.41:-2.05,mp5:2:mp5:1.6:3.2
+R	mage/arcane	55	271673	0	gear	0.03	armor:2:armor:0.015:0.03
+R	mage/arcane	55	273137	0	oh	4.23	spDmg:3:sp:1:3,sta:3:sta:0.41:1.23
+R	mage/arcane	55	276745	0	gear	24.689999999999998	int:16:int:0.71:11.36,spi:16:spi:0.76:12.16,armor:78:armor:0.015:1.17
+R	mage/arcane	55	277980	0	oh	6.119999999999999	int:4:int:0.71:2.84,sta:8:sta:0.41:3.28
+R	mage/arcane	55	278664	0	mh	104.99	sta:22:sta:0.41:9.02,int:31:int:0.71:22.01,spi:21:spi:0.76:15.96,spDmg:58:sp:1:58
+R	mage/arcane	55	281539	0	gear	19.97	int:17:int:0.71:12.07,sta:17:sta:0.41:6.97,armor:62:armor:0.015:0.93
+R	mage/arcane	55	284323	0	gear	0.905	int:1:int:0.71:0.71,armor:13:armor:0.015:0.195
+R	mage/arcane	55	287036	0	ranged	17.1266	sta:9:sta:0.41:3.69,rdps:58.42:rdps:0.23:13.437
 R	mage/arcane	60	25	0	mh	0.0	
 R	mage/arcane	60	1315	0	gear	14.85	sta:10:sta:0.36:3.6,spi:15:spi:0.75:11.25
 R	mage/arcane	60	2140	0	mh	0.0	
@@ -5022,11 +5088,14 @@ R	mage/arcane	60	15945	0	oh	2.2199999999999998	sta:2:sta:0.36:0.72,spi:2:spi:0.7
 R	mage/arcane	60	22321	0	gear	0.0	
 R	mage/arcane	60	251932	0	mh	0.0	
 R	mage/arcane	60	253953	0	gear	4.3	sta:10:sta:0.36:3.6,armor:35:armor:0.02:0.7
-R	mage/arcane	60	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	mage/arcane	60	276877	0	gear	11.36	sta:12:sta:0.36:4.32,int:8:int:0.72:5.76,armor:64:armor:0.02:1.28
-R	mage/arcane	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	mage/arcane	60	281657	0	gear	4.5	spi:6:spi:0.75:4.5
-R	mage/arcane	60	284668	0	oh	1.2000000000000002	sta:-5:sta:0.36:-1.8,mp5:2:mp5:1.5:3
+R	mage/arcane	60	271673	0	gear	0.04	armor:2:armor:0.02:0.04
+R	mage/arcane	60	273137	0	oh	4.08	spDmg:3:sp:1:3,sta:3:sta:0.36:1.08
+R	mage/arcane	60	276745	0	gear	25.08	int:16:int:0.72:11.52,spi:16:spi:0.75:12,armor:78:armor:0.02:1.56
+R	mage/arcane	60	277980	0	oh	5.76	int:4:int:0.72:2.88,sta:8:sta:0.36:2.88
+R	mage/arcane	60	278664	0	mh	103.99000000000001	sta:22:sta:0.36:7.92,int:31:int:0.72:22.32,spi:21:spi:0.75:15.75,spDmg:58:sp:1:58
+R	mage/arcane	60	281539	0	gear	19.599999999999998	int:17:int:0.72:12.24,sta:17:sta:0.36:6.12,armor:62:armor:0.02:1.24
+R	mage/arcane	60	284323	0	gear	0.98	int:1:int:0.72:0.72,armor:13:armor:0.02:0.26
+R	mage/arcane	60	287036	0	ranged	23.102800000000002	sta:9:sta:0.36:3.24,rdps:58.42:rdps:0.34:19.863
 R	warlock/affliction	12	25	0	mh	0.0	
 R	warlock/affliction	12	1315	0	gear	5.27	sta:10:sta:0.41:4.1,spi:15:spi:0.078:1.17
 R	warlock/affliction	12	2140	0	mh	0.0	
@@ -5155,11 +5224,14 @@ R	warlock/affliction	12	18354	0	gear	0.0
 R	warlock/affliction	12	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	12	251932	0	mh	0.0	
 R	warlock/affliction	12	253953	0	gear	4.257499999999999	sta:10:sta:0.41:4.1,armor:35:armor:0.0045:0.158
-R	warlock/affliction	12	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	12	276877	0	gear	36.288	spShadow:29:spShadow:1:29,sta:12:sta:0.41:4.92,int:8:int:0.26:2.08,armor:64:armor:0.0045:0.288
-R	warlock/affliction	12	278921	0	gear	22.8	sp:19:sp:1.2:22.8
-R	warlock/affliction	12	281657	0	gear	0.46799999999999997	spi:6:spi:0.078:0.468
-R	warlock/affliction	12	284668	0	oh	-1.65	sta:-5:sta:0.41:-2.05,mp5:2:mp5:0.2:0.4
+R	warlock/affliction	12	271673	0	gear	0.009	armor:2:armor:0.0045:0.009
+R	warlock/affliction	12	273137	0	oh	4.83	spDmg:3:sp:1.2:3.6,sta:3:sta:0.41:1.23
+R	warlock/affliction	12	276745	0	gear	5.759	int:16:int:0.26:4.16,spi:16:spi:0.078:1.248,armor:78:armor:0.0045:0.351
+R	warlock/affliction	12	277980	0	oh	4.32	int:4:int:0.26:1.04,sta:8:sta:0.41:3.28
+R	warlock/affliction	12	278664	0	mh	88.31799999999998	sta:22:sta:0.41:9.02,int:31:int:0.26:8.06,spi:21:spi:0.078:1.638,spDmg:58:sp:1.2:69.6
+R	warlock/affliction	12	281539	0	gear	11.669	int:17:int:0.26:4.42,sta:17:sta:0.41:6.97,armor:62:armor:0.0045:0.279
+R	warlock/affliction	12	284323	0	gear	0.3185	int:1:int:0.26:0.26,armor:13:armor:0.0045:0.058
+R	warlock/affliction	12	287036	0	ranged	190.854	sta:9:sta:0.41:3.69,hit:0.5:spellHit:0.44:0.22,rdps:58.42:rdps:3.2:186.944
 R	warlock/affliction	25	25	0	mh	0.0	
 R	warlock/affliction	25	1315	0	gear	2.035	sta:10:sta:0.13:1.3,spi:15:spi:0.049:0.735
 R	warlock/affliction	25	2140	0	mh	0.0	
@@ -5288,11 +5360,14 @@ R	warlock/affliction	25	18354	0	gear	0.0
 R	warlock/affliction	25	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	25	251932	0	mh	0.0	
 R	warlock/affliction	25	253953	0	gear	1.3	sta:10:sta:0.13:1.3
-R	warlock/affliction	25	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	25	276877	0	gear	31.439999999999998	spShadow:29:spShadow:1:29,sta:12:sta:0.13:1.56,int:8:int:0.11:0.88
-R	warlock/affliction	25	278921	0	gear	22.8	sp:19:sp:1.2:22.8
-R	warlock/affliction	25	281657	0	gear	0.29400000000000004	spi:6:spi:0.049:0.294
-R	warlock/affliction	25	284668	0	oh	-0.506	sta:-5:sta:0.13:-0.65,mp5:2:mp5:0.072:0.144
+R	warlock/affliction	25	271673	0	gear	0.0	
+R	warlock/affliction	25	273137	0	oh	3.9899999999999998	spDmg:3:sp:1.2:3.6,sta:3:sta:0.13:0.39
+R	warlock/affliction	25	276745	0	gear	2.544	int:16:int:0.11:1.76,spi:16:spi:0.049:0.784
+R	warlock/affliction	25	277980	0	oh	1.48	int:4:int:0.11:0.44,sta:8:sta:0.13:1.04
+R	warlock/affliction	25	278664	0	mh	76.899	sta:22:sta:0.13:2.86,int:31:int:0.11:3.41,spi:21:spi:0.049:1.029,spDmg:58:sp:1.2:69.6
+R	warlock/affliction	25	281539	0	gear	4.08	int:17:int:0.11:1.87,sta:17:sta:0.13:2.21
+R	warlock/affliction	25	284323	0	gear	0.11	int:1:int:0.11:0.11
+R	warlock/affliction	25	287036	0	ranged	182.487	sta:9:sta:0.13:1.17,hit:0.5:spellHit:0.43:0.215,rdps:58.42:rdps:3.1:181.102
 R	warlock/affliction	34	25	0	mh	0.0	
 R	warlock/affliction	34	1315	0	gear	3.65	sta:10:sta:0.2:2,spi:15:spi:0.11:1.65
 R	warlock/affliction	34	2140	0	mh	0.0	
@@ -5421,11 +5496,14 @@ R	warlock/affliction	34	18354	0	gear	0.0
 R	warlock/affliction	34	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	34	251932	0	mh	0.0	
 R	warlock/affliction	34	253953	0	gear	2.0	sta:10:sta:0.2:2
-R	warlock/affliction	34	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	34	276877	0	gear	32.44	spShadow:29:spShadow:1:29,sta:12:sta:0.2:2.4,int:8:int:0.13:1.04
-R	warlock/affliction	34	278921	0	gear	22.8	sp:19:sp:1.2:22.8
-R	warlock/affliction	34	281657	0	gear	0.66	spi:6:spi:0.11:0.66
-R	warlock/affliction	34	284668	0	oh	-0.42000000000000004	sta:-5:sta:0.2:-1,mp5:2:mp5:0.29:0.58
+R	warlock/affliction	34	271673	0	gear	0.0	
+R	warlock/affliction	34	273137	0	oh	4.199999999999999	spDmg:3:sp:1.2:3.6,sta:3:sta:0.2:0.6
+R	warlock/affliction	34	276745	0	gear	3.84	int:16:int:0.13:2.08,spi:16:spi:0.11:1.76
+R	warlock/affliction	34	277980	0	oh	2.12	int:4:int:0.13:0.52,sta:8:sta:0.2:1.6
+R	warlock/affliction	34	278664	0	mh	80.33999999999999	sta:22:sta:0.2:4.4,int:31:int:0.13:4.03,spi:21:spi:0.11:2.31,spDmg:58:sp:1.2:69.6
+R	warlock/affliction	34	281539	0	gear	5.61	int:17:int:0.13:2.21,sta:17:sta:0.2:3.4
+R	warlock/affliction	34	284323	0	gear	0.13	int:1:int:0.13:0.13
+R	warlock/affliction	34	287036	0	ranged	194.856	sta:9:sta:0.2:1.8,hit:0.5:spellHit:0.54:0.27,rdps:58.42:rdps:3.3:192.786
 R	warlock/affliction	45	25	0	mh	0.0	
 R	warlock/affliction	45	1315	0	gear	3.29	sta:10:sta:0.074:0.74,spi:15:spi:0.17:2.55
 R	warlock/affliction	45	2140	0	mh	0.0	
@@ -5554,11 +5632,14 @@ R	warlock/affliction	45	18354	0	gear	0.0
 R	warlock/affliction	45	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	45	251932	0	mh	0.0	
 R	warlock/affliction	45	253953	0	gear	0.74	sta:10:sta:0.074:0.74
-R	warlock/affliction	45	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	45	276877	0	gear	30.599999999999998	spShadow:29:spShadow:1:29,sta:12:sta:0.074:0.888,int:8:int:0.089:0.712
-R	warlock/affliction	45	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	warlock/affliction	45	281657	0	gear	1.02	spi:6:spi:0.17:1.02
-R	warlock/affliction	45	284668	0	oh	0.22999999999999998	sta:-5:sta:0.074:-0.37,mp5:2:mp5:0.3:0.6
+R	warlock/affliction	45	271673	0	gear	0.0	
+R	warlock/affliction	45	273137	0	oh	3.5220000000000002	spDmg:3:sp:1.1:3.3,sta:3:sta:0.074:0.222
+R	warlock/affliction	45	276745	0	gear	4.144	int:16:int:0.089:1.424,spi:16:spi:0.17:2.72
+R	warlock/affliction	45	277980	0	oh	0.948	int:4:int:0.089:0.356,sta:8:sta:0.074:0.592
+R	warlock/affliction	45	278664	0	mh	71.757	sta:22:sta:0.074:1.628,int:31:int:0.089:2.759,spi:21:spi:0.17:3.57,spDmg:58:sp:1.1:63.8
+R	warlock/affliction	45	281539	0	gear	2.771	int:17:int:0.089:1.513,sta:17:sta:0.074:1.258
+R	warlock/affliction	45	284323	0	gear	0.089	int:1:int:0.089:0.089
+R	warlock/affliction	45	287036	0	ranged	21.8722	sta:9:sta:0.074:0.666,hit:0.5:spellHit:0.35:0.175,rdps:58.42:rdps:0.36:21.031
 R	warlock/affliction	55	25	0	mh	0.0	
 R	warlock/affliction	55	1315	0	gear	2.17	sta:10:sta:0.073:0.73,spi:15:spi:0.096:1.44
 R	warlock/affliction	55	2140	0	mh	0.0	
@@ -5687,11 +5768,14 @@ R	warlock/affliction	55	18354	0	gear	0.0
 R	warlock/affliction	55	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	55	251932	0	mh	0.0	
 R	warlock/affliction	55	253953	0	gear	0.73	sta:10:sta:0.073:0.73
-R	warlock/affliction	55	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	55	276877	0	gear	30.5	spShadow:29:spShadow:1:29,sta:12:sta:0.073:0.876,int:8:int:0.078:0.624
-R	warlock/affliction	55	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	warlock/affliction	55	281657	0	gear	0.5760000000000001	spi:6:spi:0.096:0.576
-R	warlock/affliction	55	284668	0	oh	0.03500000000000003	sta:-5:sta:0.073:-0.365,mp5:2:mp5:0.2:0.4
+R	warlock/affliction	55	271673	0	gear	0.0	
+R	warlock/affliction	55	273137	0	oh	3.519	spDmg:3:sp:1.1:3.3,sta:3:sta:0.073:0.219
+R	warlock/affliction	55	276745	0	gear	2.784	int:16:int:0.078:1.248,spi:16:spi:0.096:1.536
+R	warlock/affliction	55	277980	0	oh	0.8959999999999999	int:4:int:0.078:0.312,sta:8:sta:0.073:0.584
+R	warlock/affliction	55	278664	0	mh	69.84	sta:22:sta:0.073:1.606,int:31:int:0.078:2.418,spi:21:spi:0.096:2.016,spDmg:58:sp:1.1:63.8
+R	warlock/affliction	55	281539	0	gear	2.567	int:17:int:0.078:1.326,sta:17:sta:0.073:1.241
+R	warlock/affliction	55	284323	0	gear	0.078	int:1:int:0.078:0.078
+R	warlock/affliction	55	287036	0	ranged	23.440800000000003	sta:9:sta:0.073:0.657,rdps:58.42:rdps:0.39:22.784
 R	warlock/affliction	60	25	0	mh	0.0	
 R	warlock/affliction	60	1315	0	gear	2.8	sta:10:sta:0.1:1,spi:15:spi:0.12:1.8
 R	warlock/affliction	60	2140	0	mh	0.0	
@@ -5820,11 +5904,14 @@ R	warlock/affliction	60	18354	0	gear	0.0
 R	warlock/affliction	60	22321	0	gear	2.3	effect:1:Flame Lash proc (~1.95 PPM):2.3:2.3
 R	warlock/affliction	60	251932	0	mh	0.0	
 R	warlock/affliction	60	253953	0	gear	1.0	sta:10:sta:0.1:1
-R	warlock/affliction	60	274759	0	gear	2.9	effect:1:Prototype Pathcarver (300s CD):2.9:2.9
-R	warlock/affliction	60	276877	0	gear	30.752	spShadow:29:spShadow:1:29,sta:12:sta:0.1:1.2,int:8:int:0.069:0.552
-R	warlock/affliction	60	278921	0	gear	20.900000000000002	sp:19:sp:1.1:20.9
-R	warlock/affliction	60	281657	0	gear	0.72	spi:6:spi:0.12:0.72
-R	warlock/affliction	60	284668	0	oh	-0.020000000000000018	sta:-5:sta:0.1:-0.5,mp5:2:mp5:0.24:0.48
+R	warlock/affliction	60	271673	0	gear	0.0	
+R	warlock/affliction	60	273137	0	oh	3.6000000000000005	spDmg:3:sp:1.1:3.3,sta:3:sta:0.1:0.3
+R	warlock/affliction	60	276745	0	gear	3.024	int:16:int:0.069:1.104,spi:16:spi:0.12:1.92
+R	warlock/affliction	60	277980	0	oh	1.076	int:4:int:0.069:0.276,sta:8:sta:0.1:0.8
+R	warlock/affliction	60	278664	0	mh	70.659	sta:22:sta:0.1:2.2,int:31:int:0.069:2.139,spi:21:spi:0.12:2.52,spDmg:58:sp:1.1:63.8
+R	warlock/affliction	60	281539	0	gear	2.873	int:17:int:0.069:1.173,sta:17:sta:0.1:1.7
+R	warlock/affliction	60	284323	0	gear	0.069	int:1:int:0.069:0.069
+R	warlock/affliction	60	287036	0	ranged	23.2996	sta:9:sta:0.1:0.9,hit:0.5:spellHit:0.4:0.2,rdps:58.42:rdps:0.38:22.2
 R	warlock/demonology	12	25	0	mh	0.0	
 R	warlock/demonology	12	1315	0	gear	2.1100000000000003	sta:10:sta:0.16:1.6,spi:15:spi:0.034:0.51
 R	warlock/demonology	12	2140	0	mh	0.0	
@@ -5953,11 +6040,14 @@ R	warlock/demonology	12	18354	0	gear	3.36	spFire:14:spFire:0.24:3.36
 R	warlock/demonology	12	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	12	251932	0	mh	0.0	
 R	warlock/demonology	12	253953	0	gear	4.38	sta:10:sta:0.16:1.6,spFire:11:spFire:0.24:2.64,armor:35:armor:0.004:0.14
-R	warlock/demonology	12	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	12	276877	0	gear	24.137999999999998	spShadow:29:spShadow:0.73:21.17,sta:12:sta:0.16:1.92,int:8:int:0.099:0.792,armor:64:armor:0.004:0.256
-R	warlock/demonology	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	12	281657	0	gear	0.20400000000000001	spi:6:spi:0.034:0.204
-R	warlock/demonology	12	284668	0	oh	-0.66	sta:-5:sta:0.16:-0.8,mp5:2:mp5:0.07:0.14
+R	warlock/demonology	12	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	warlock/demonology	12	273137	0	oh	3.48	spDmg:3:sp:1:3,sta:3:sta:0.16:0.48
+R	warlock/demonology	12	276745	0	gear	2.44	int:16:int:0.099:1.584,spi:16:spi:0.034:0.544,armor:78:armor:0.004:0.312
+R	warlock/demonology	12	277980	0	oh	1.6760000000000002	int:4:int:0.099:0.396,sta:8:sta:0.16:1.28
+R	warlock/demonology	12	278664	0	mh	65.303	sta:22:sta:0.16:3.52,int:31:int:0.099:3.069,spi:21:spi:0.034:0.714,spDmg:58:sp:1:58
+R	warlock/demonology	12	281539	0	gear	4.651000000000001	int:17:int:0.099:1.683,sta:17:sta:0.16:2.72,armor:62:armor:0.004:0.248
+R	warlock/demonology	12	284323	0	gear	0.15100000000000002	int:1:int:0.099:0.099,armor:13:armor:0.004:0.052
+R	warlock/demonology	12	287036	0	ranged	12.6698	sta:9:sta:0.16:1.44,hit:0.5:spellHit:0.26:0.13,rdps:58.42:rdps:0.19:11.1
 R	warlock/demonology	25	25	0	mh	0.0	
 R	warlock/demonology	25	1315	0	gear	5.4	sta:10:sta:0.39:3.9,spi:15:spi:0.1:1.5
 R	warlock/demonology	25	2140	0	mh	0.0	
@@ -6086,11 +6176,14 @@ R	warlock/demonology	25	18354	0	gear	6.3	spFire:14:spFire:0.45:6.3
 R	warlock/demonology	25	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	25	251932	0	mh	0.0	
 R	warlock/demonology	25	253953	0	gear	9.340000000000002	sta:10:sta:0.39:3.9,spFire:11:spFire:0.45:4.95,armor:35:armor:0.014:0.49
-R	warlock/demonology	25	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	25	276877	0	gear	22.676000000000002	spShadow:29:spShadow:0.54:15.66,sta:12:sta:0.39:4.68,int:8:int:0.18:1.44,armor:64:armor:0.014:0.896
-R	warlock/demonology	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	25	281657	0	gear	0.6000000000000001	spi:6:spi:0.1:0.6
-R	warlock/demonology	25	284668	0	oh	-1.4500000000000002	sta:-5:sta:0.39:-1.95,mp5:2:mp5:0.25:0.5
+R	warlock/demonology	25	271673	0	gear	0.028	armor:2:armor:0.014:0.028
+R	warlock/demonology	25	273137	0	oh	4.17	spDmg:3:sp:1:3,sta:3:sta:0.39:1.17
+R	warlock/demonology	25	276745	0	gear	5.572000000000001	int:16:int:0.18:2.88,spi:16:spi:0.1:1.6,armor:78:armor:0.014:1.092
+R	warlock/demonology	25	277980	0	oh	3.84	int:4:int:0.18:0.72,sta:8:sta:0.39:3.12
+R	warlock/demonology	25	278664	0	mh	74.26	sta:22:sta:0.39:8.58,int:31:int:0.18:5.58,spi:21:spi:0.1:2.1,spDmg:58:sp:1:58
+R	warlock/demonology	25	281539	0	gear	10.558	int:17:int:0.18:3.06,sta:17:sta:0.39:6.63,armor:62:armor:0.014:0.868
+R	warlock/demonology	25	284323	0	gear	0.362	int:1:int:0.18:0.18,armor:13:armor:0.014:0.182
+R	warlock/demonology	25	287036	0	ranged	22.7044	sta:9:sta:0.39:3.51,hit:0.5:spellHit:1:0.5,rdps:58.42:rdps:0.32:18.694
 R	warlock/demonology	34	25	0	mh	0.0	
 R	warlock/demonology	34	1315	0	gear	7.450000000000001	sta:10:sta:0.34:3.4,spi:15:spi:0.27:4.05
 R	warlock/demonology	34	2140	0	mh	0.0	
@@ -6219,11 +6312,14 @@ R	warlock/demonology	34	18354	0	gear	7.5600000000000005	spFire:14:spFire:0.54:7.
 R	warlock/demonology	34	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	34	251932	0	mh	0.0	
 R	warlock/demonology	34	253953	0	gear	9.935	sta:10:sta:0.34:3.4,spFire:11:spFire:0.54:5.94,armor:35:armor:0.017:0.595
-R	warlock/demonology	34	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	34	276877	0	gear	20.958000000000002	spShadow:29:spShadow:0.47:13.63,sta:12:sta:0.34:4.08,int:8:int:0.27:2.16,armor:64:armor:0.017:1.088
-R	warlock/demonology	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	34	281657	0	gear	1.62	spi:6:spi:0.27:1.62
-R	warlock/demonology	34	284668	0	oh	-0.2400000000000002	sta:-5:sta:0.34:-1.7,mp5:2:mp5:0.73:1.46
+R	warlock/demonology	34	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	warlock/demonology	34	273137	0	oh	4.02	spDmg:3:sp:1:3,sta:3:sta:0.34:1.02
+R	warlock/demonology	34	276745	0	gear	9.966000000000001	int:16:int:0.27:4.32,spi:16:spi:0.27:4.32,armor:78:armor:0.017:1.326
+R	warlock/demonology	34	277980	0	oh	3.8000000000000003	int:4:int:0.27:1.08,sta:8:sta:0.34:2.72
+R	warlock/demonology	34	278664	0	mh	79.52000000000001	sta:22:sta:0.34:7.48,int:31:int:0.27:8.37,spi:21:spi:0.27:5.67,spDmg:58:sp:1:58
+R	warlock/demonology	34	281539	0	gear	11.424000000000001	int:17:int:0.27:4.59,sta:17:sta:0.34:5.78,armor:62:armor:0.017:1.054
+R	warlock/demonology	34	284323	0	gear	0.49100000000000005	int:1:int:0.27:0.27,armor:13:armor:0.017:0.221
+R	warlock/demonology	34	287036	0	ranged	36.441	sta:9:sta:0.34:3.06,hit:0.5:spellHit:2.5:1.25,rdps:58.42:rdps:0.55:32.131
 R	warlock/demonology	45	25	0	mh	0.0	
 R	warlock/demonology	45	1315	0	gear	11.649999999999999	sta:10:sta:0.61:6.1,spi:15:spi:0.37:5.55
 R	warlock/demonology	45	2140	0	mh	0.0	
@@ -6352,11 +6448,14 @@ R	warlock/demonology	45	18354	0	gear	4.760000000000001	spFire:14:spFire:0.34:4.7
 R	warlock/demonology	45	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	45	251932	0	mh	0.0	
 R	warlock/demonology	45	253953	0	gear	10.575	sta:10:sta:0.61:6.1,spFire:11:spFire:0.34:3.74,armor:35:armor:0.021:0.735
-R	warlock/demonology	45	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	45	276877	0	gear	29.404000000000003	spShadow:29:spShadow:0.66:19.14,sta:12:sta:0.61:7.32,int:8:int:0.2:1.6,armor:64:armor:0.021:1.344
-R	warlock/demonology	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	45	281657	0	gear	2.2199999999999998	spi:6:spi:0.37:2.22
-R	warlock/demonology	45	284668	0	oh	-0.8499999999999996	sta:-5:sta:0.61:-3.05,mp5:2:mp5:1.1:2.2
+R	warlock/demonology	45	271673	0	gear	0.042	armor:2:armor:0.021:0.042
+R	warlock/demonology	45	273137	0	oh	4.83	spDmg:3:sp:1:3,sta:3:sta:0.61:1.83
+R	warlock/demonology	45	276745	0	gear	10.758000000000001	int:16:int:0.2:3.2,spi:16:spi:0.37:5.92,armor:78:armor:0.021:1.638
+R	warlock/demonology	45	277980	0	oh	5.68	int:4:int:0.2:0.8,sta:8:sta:0.61:4.88
+R	warlock/demonology	45	278664	0	mh	85.39	sta:22:sta:0.61:13.42,int:31:int:0.2:6.2,spi:21:spi:0.37:7.77,spDmg:58:sp:1:58
+R	warlock/demonology	45	281539	0	gear	15.072	int:17:int:0.2:3.4,sta:17:sta:0.61:10.37,armor:62:armor:0.021:1.302
+R	warlock/demonology	45	284323	0	gear	0.47300000000000003	int:1:int:0.2:0.2,armor:13:armor:0.021:0.273
+R	warlock/demonology	45	287036	0	ranged	32.5106	sta:9:sta:0.61:5.49,hit:0.5:spellHit:3.8:1.9,rdps:58.42:rdps:0.43:25.121
 R	warlock/demonology	55	25	0	mh	0.0	
 R	warlock/demonology	55	1315	0	gear	8.85	sta:10:sta:0.45:4.5,spi:15:spi:0.29:4.35
 R	warlock/demonology	55	2140	0	mh	0.0	
@@ -6485,11 +6584,14 @@ R	warlock/demonology	55	18354	0	gear	4.06	spFire:14:spFire:0.29:4.06
 R	warlock/demonology	55	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	55	251932	0	mh	0.0	
 R	warlock/demonology	55	253953	0	gear	8.25	sta:10:sta:0.45:4.5,spFire:11:spFire:0.29:3.19,armor:35:armor:0.016:0.56
-R	warlock/demonology	55	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	55	276877	0	gear	27.843999999999998	spShadow:29:spShadow:0.7:20.3,sta:12:sta:0.45:5.4,int:8:int:0.14:1.12,armor:64:armor:0.016:1.024
-R	warlock/demonology	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	55	281657	0	gear	1.7399999999999998	spi:6:spi:0.29:1.74
-R	warlock/demonology	55	284668	0	oh	-0.44999999999999996	sta:-5:sta:0.45:-2.25,mp5:2:mp5:0.9:1.8
+R	warlock/demonology	55	271673	0	gear	0.032	armor:2:armor:0.016:0.032
+R	warlock/demonology	55	273137	0	oh	4.35	spDmg:3:sp:1:3,sta:3:sta:0.45:1.35
+R	warlock/demonology	55	276745	0	gear	8.128	int:16:int:0.14:2.24,spi:16:spi:0.29:4.64,armor:78:armor:0.016:1.248
+R	warlock/demonology	55	277980	0	oh	4.16	int:4:int:0.14:0.56,sta:8:sta:0.45:3.6
+R	warlock/demonology	55	278664	0	mh	78.33	sta:22:sta:0.45:9.9,int:31:int:0.14:4.34,spi:21:spi:0.29:6.09,spDmg:58:sp:1:58
+R	warlock/demonology	55	281539	0	gear	11.022000000000002	int:17:int:0.14:2.38,sta:17:sta:0.45:7.65,armor:62:armor:0.016:0.992
+R	warlock/demonology	55	284323	0	gear	0.34800000000000003	int:1:int:0.14:0.14,armor:13:armor:0.016:0.208
+R	warlock/demonology	55	287036	0	ranged	24.877	sta:9:sta:0.45:4.05,hit:0.5:spellHit:0.76:0.38,rdps:58.42:rdps:0.35:20.447
 R	warlock/demonology	60	25	0	mh	0.0	
 R	warlock/demonology	60	1315	0	gear	8.350000000000001	sta:10:sta:0.37:3.7,spi:15:spi:0.31:4.65
 R	warlock/demonology	60	2140	0	mh	0.0	
@@ -6618,11 +6720,14 @@ R	warlock/demonology	60	18354	0	gear	3.36	spFire:14:spFire:0.24:3.36
 R	warlock/demonology	60	22321	0	gear	5.1	effect:1:Flame Lash proc (~1.95 PPM):5.1:5.1
 R	warlock/demonology	60	251932	0	mh	0.0	
 R	warlock/demonology	60	253953	0	gear	6.865	sta:10:sta:0.37:3.7,spFire:11:spFire:0.24:2.64,armor:35:armor:0.015:0.525
-R	warlock/demonology	60	274759	0	gear	2.1	effect:1:Prototype Pathcarver (300s CD):2.1:2.1
-R	warlock/demonology	60	276877	0	gear	27.284	spShadow:29:spShadow:0.74:21.46,sta:12:sta:0.37:4.44,int:8:int:0.053:0.424,armor:64:armor:0.015:0.96
-R	warlock/demonology	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/demonology	60	281657	0	gear	1.8599999999999999	spi:6:spi:0.31:1.86
-R	warlock/demonology	60	284668	0	oh	-0.050000000000000044	sta:-5:sta:0.37:-1.85,mp5:2:mp5:0.9:1.8
+R	warlock/demonology	60	271673	0	gear	0.03	armor:2:armor:0.015:0.03
+R	warlock/demonology	60	273137	0	oh	4.109999999999999	spDmg:3:sp:1:3,sta:3:sta:0.37:1.11
+R	warlock/demonology	60	276745	0	gear	6.978	int:16:int:0.053:0.848,spi:16:spi:0.31:4.96,armor:78:armor:0.015:1.17
+R	warlock/demonology	60	277980	0	oh	3.172	int:4:int:0.053:0.212,sta:8:sta:0.37:2.96
+R	warlock/demonology	60	278664	0	mh	74.293	sta:22:sta:0.37:8.14,int:31:int:0.053:1.643,spi:21:spi:0.31:6.51,spDmg:58:sp:1:58
+R	warlock/demonology	60	281539	0	gear	8.121	int:17:int:0.053:0.901,sta:17:sta:0.37:6.29,armor:62:armor:0.015:0.93
+R	warlock/demonology	60	284323	0	gear	0.248	int:1:int:0.053:0.053,armor:13:armor:0.015:0.195
+R	warlock/demonology	60	287036	0	ranged	20.1076	sta:9:sta:0.37:3.33,hit:0.5:spellHit:0.84:0.42,rdps:58.42:rdps:0.28:16.358
 R	warlock/destruction	12	25	0	mh	0.0	
 R	warlock/destruction	12	1315	0	gear	1.2	sta:10:sta:0.12:1.2
 R	warlock/destruction	12	2140	0	mh	0.0	
@@ -6751,11 +6856,14 @@ R	warlock/destruction	12	18354	0	gear	4.06	spFire:14:spFire:0.29:4.06
 R	warlock/destruction	12	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	12	251932	0	mh	0.0	
 R	warlock/destruction	12	253953	0	gear	4.547499999999999	sta:10:sta:0.12:1.2,spFire:11:spFire:0.29:3.19,armor:35:armor:0.0045:0.158
-R	warlock/destruction	12	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	12	276877	0	gear	23.644000000000002	spShadow:29:spShadow:0.74:21.46,sta:12:sta:0.12:1.44,int:8:int:0.057:0.456,armor:64:armor:0.0045:0.288
-R	warlock/destruction	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	12	281657	0	gear	0.0	
-R	warlock/destruction	12	284668	0	oh	-0.6	sta:-5:sta:0.12:-0.6
+R	warlock/destruction	12	271673	0	gear	0.009	armor:2:armor:0.0045:0.009
+R	warlock/destruction	12	273137	0	oh	3.36	spDmg:3:sp:1:3,sta:3:sta:0.12:0.36
+R	warlock/destruction	12	276745	0	gear	1.263	int:16:int:0.057:0.912,armor:78:armor:0.0045:0.351
+R	warlock/destruction	12	277980	0	oh	1.188	int:4:int:0.057:0.228,sta:8:sta:0.12:0.96
+R	warlock/destruction	12	278664	0	mh	62.407	sta:22:sta:0.12:2.64,int:31:int:0.057:1.767,spDmg:58:sp:1:58
+R	warlock/destruction	12	281539	0	gear	3.2880000000000003	int:17:int:0.057:0.969,sta:17:sta:0.12:2.04,armor:62:armor:0.0045:0.279
+R	warlock/destruction	12	284323	0	gear	0.11549999999999999	int:1:int:0.057:0.057,armor:13:armor:0.0045:0.058
+R	warlock/destruction	12	287036	0	ranged	26.3406	sta:9:sta:0.12:1.08,hit:0.5:spellHit:0.28:0.14,rdps:58.42:rdps:0.43:25.121
 R	warlock/destruction	25	25	0	mh	0.0	
 R	warlock/destruction	25	1315	0	gear	2.77	sta:10:sta:0.052:0.52,spi:15:spi:0.15:2.25
 R	warlock/destruction	25	2140	0	mh	0.0	
@@ -6884,11 +6992,14 @@ R	warlock/destruction	25	18354	0	gear	3.22	spFire:14:spFire:0.23:3.22
 R	warlock/destruction	25	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	25	251932	0	mh	0.0	
 R	warlock/destruction	25	253953	0	gear	3.0500000000000003	sta:10:sta:0.052:0.52,spFire:11:spFire:0.23:2.53
-R	warlock/destruction	25	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	25	276877	0	gear	22.884	spShadow:29:spShadow:0.74:21.46,sta:12:sta:0.052:0.624,int:8:int:0.1:0.8
-R	warlock/destruction	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	25	281657	0	gear	0.8999999999999999	spi:6:spi:0.15:0.9
-R	warlock/destruction	25	284668	0	oh	0.26	sta:-5:sta:0.052:-0.26,mp5:2:mp5:0.26:0.52
+R	warlock/destruction	25	271673	0	gear	0.0	
+R	warlock/destruction	25	273137	0	oh	3.156	spDmg:3:sp:1:3,sta:3:sta:0.052:0.156
+R	warlock/destruction	25	276745	0	gear	4.0	int:16:int:0.1:1.6,spi:16:spi:0.15:2.4
+R	warlock/destruction	25	277980	0	oh	0.8160000000000001	int:4:int:0.1:0.4,sta:8:sta:0.052:0.416
+R	warlock/destruction	25	278664	0	mh	65.394	sta:22:sta:0.052:1.144,int:31:int:0.1:3.1,spi:21:spi:0.15:3.15,spDmg:58:sp:1:58
+R	warlock/destruction	25	281539	0	gear	2.584	int:17:int:0.1:1.7,sta:17:sta:0.052:0.884
+R	warlock/destruction	25	284323	0	gear	0.1	int:1:int:0.1:0.1
+R	warlock/destruction	25	287036	0	ranged	15.7322	sta:9:sta:0.052:0.468,hit:0.5:spellHit:0.15:0.075,rdps:58.42:rdps:0.26:15.189
 R	warlock/destruction	34	25	0	mh	0.0	
 R	warlock/destruction	34	1315	0	gear	5.42	sta:10:sta:0.092:0.92,spi:15:spi:0.3:4.5
 R	warlock/destruction	34	2140	0	mh	0.0	
@@ -7017,11 +7128,14 @@ R	warlock/destruction	34	18354	0	gear	7.840000000000001	spFire:14:spFire:0.56:7.
 R	warlock/destruction	34	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	34	251932	0	mh	0.0	
 R	warlock/destruction	34	253953	0	gear	7.08	sta:10:sta:0.092:0.92,spFire:11:spFire:0.56:6.16
-R	warlock/destruction	34	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	34	276877	0	gear	12.994	spShadow:29:spShadow:0.41:11.89,sta:12:sta:0.092:1.104
-R	warlock/destruction	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	34	281657	0	gear	1.7999999999999998	spi:6:spi:0.3:1.8
-R	warlock/destruction	34	284668	0	oh	0.8200000000000001	sta:-5:sta:0.092:-0.46,mp5:2:mp5:0.64:1.28
+R	warlock/destruction	34	271673	0	gear	0.0	
+R	warlock/destruction	34	273137	0	oh	3.276	spDmg:3:sp:1:3,sta:3:sta:0.092:0.276
+R	warlock/destruction	34	276745	0	gear	4.8	spi:16:spi:0.3:4.8
+R	warlock/destruction	34	277980	0	oh	0.736	sta:8:sta:0.092:0.736
+R	warlock/destruction	34	278664	0	mh	66.324	sta:22:sta:0.092:2.024,spi:21:spi:0.3:6.3,spDmg:58:sp:1:58
+R	warlock/destruction	34	281539	0	gear	1.564	sta:17:sta:0.092:1.564
+R	warlock/destruction	34	284323	0	gear	0.0	
+R	warlock/destruction	34	287036	0	ranged	13.8404	sta:9:sta:0.092:0.828,hit:0.5:spellHit:0.32:0.16,rdps:58.42:rdps:0.22:12.852
 R	warlock/destruction	45	25	0	mh	0.0	
 R	warlock/destruction	45	1315	0	gear	4.5	spi:15:spi:0.3:4.5
 R	warlock/destruction	45	2140	0	mh	0.0	
@@ -7150,11 +7264,14 @@ R	warlock/destruction	45	18354	0	gear	11.479999999999999	spFire:14:spFire:0.82:1
 R	warlock/destruction	45	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	45	251932	0	mh	0.0	
 R	warlock/destruction	45	253953	0	gear	9.02	spFire:11:spFire:0.82:9.02
-R	warlock/destruction	45	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	45	276877	0	gear	6.18	spShadow:29:spShadow:0.18:5.22,int:8:int:0.12:0.96
-R	warlock/destruction	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	45	281657	0	gear	1.7999999999999998	spi:6:spi:0.3:1.8
-R	warlock/destruction	45	284668	0	oh	1.34	mp5:2:mp5:0.67:1.34
+R	warlock/destruction	45	271673	0	gear	0.0	
+R	warlock/destruction	45	273137	0	oh	3.0	spDmg:3:sp:1:3
+R	warlock/destruction	45	276745	0	gear	6.72	int:16:int:0.12:1.92,spi:16:spi:0.3:4.8
+R	warlock/destruction	45	277980	0	oh	0.48	int:4:int:0.12:0.48
+R	warlock/destruction	45	278664	0	mh	68.02	int:31:int:0.12:3.72,spi:21:spi:0.3:6.3,spDmg:58:sp:1:58
+R	warlock/destruction	45	281539	0	gear	2.04	int:17:int:0.12:2.04
+R	warlock/destruction	45	284323	0	gear	0.12	int:1:int:0.12:0.12
+R	warlock/destruction	45	287036	0	ranged	22.3396	hit:0.5:spellHit:0.28:0.14,rdps:58.42:rdps:0.38:22.2
 R	warlock/destruction	55	25	0	mh	0.0	
 R	warlock/destruction	55	1315	0	gear	6.85	sta:10:sta:0.25:2.5,spi:15:spi:0.29:4.35
 R	warlock/destruction	55	2140	0	mh	0.0	
@@ -7283,11 +7400,14 @@ R	warlock/destruction	55	18354	0	gear	9.66	spFire:14:spFire:0.69:9.66
 R	warlock/destruction	55	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	55	251932	0	mh	0.0	
 R	warlock/destruction	55	253953	0	gear	10.09	sta:10:sta:0.25:2.5,spFire:11:spFire:0.69:7.59
-R	warlock/destruction	55	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	55	276877	0	gear	13.639999999999999	spShadow:29:spShadow:0.32:9.28,sta:12:sta:0.25:3,int:8:int:0.17:1.36
-R	warlock/destruction	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	55	281657	0	gear	1.7399999999999998	spi:6:spi:0.29:1.74
-R	warlock/destruction	55	284668	0	oh	0.1100000000000001	sta:-5:sta:0.25:-1.25,mp5:2:mp5:0.68:1.36
+R	warlock/destruction	55	271673	0	gear	0.0	
+R	warlock/destruction	55	273137	0	oh	3.75	spDmg:3:sp:1:3,sta:3:sta:0.25:0.75
+R	warlock/destruction	55	276745	0	gear	7.359999999999999	int:16:int:0.17:2.72,spi:16:spi:0.29:4.64
+R	warlock/destruction	55	277980	0	oh	2.68	int:4:int:0.17:0.68,sta:8:sta:0.25:2
+R	warlock/destruction	55	278664	0	mh	74.86	sta:22:sta:0.25:5.5,int:31:int:0.17:5.27,spi:21:spi:0.29:6.09,spDmg:58:sp:1:58
+R	warlock/destruction	55	281539	0	gear	7.140000000000001	int:17:int:0.17:2.89,sta:17:sta:0.25:4.25
+R	warlock/destruction	55	284323	0	gear	0.17	int:1:int:0.17:0.17
+R	warlock/destruction	55	287036	0	ranged	26.9214	sta:9:sta:0.25:2.25,hit:0.5:spellHit:0.27:0.135,rdps:58.42:rdps:0.42:24.536
 R	warlock/destruction	60	25	0	mh	0.0	
 R	warlock/destruction	60	1315	0	gear	8.899999999999999	sta:10:sta:0.35:3.5,spi:15:spi:0.36:5.4
 R	warlock/destruction	60	2140	0	mh	0.0	
@@ -7416,11 +7536,14 @@ R	warlock/destruction	60	18354	0	gear	8.54	spFire:14:spFire:0.61:8.54
 R	warlock/destruction	60	22321	0	gear	2.0	effect:1:Flame Lash proc (~1.95 PPM):2:2
 R	warlock/destruction	60	251932	0	mh	0.0	
 R	warlock/destruction	60	253953	0	gear	10.21	sta:10:sta:0.35:3.5,spFire:11:spFire:0.61:6.71
-R	warlock/destruction	60	274759	0	gear	1.9	effect:1:Prototype Pathcarver (300s CD):1.9:1.9
-R	warlock/destruction	60	276877	0	gear	15.549999999999997	spShadow:29:spShadow:0.35:10.15,sta:12:sta:0.35:4.2,int:8:int:0.15:1.2
-R	warlock/destruction	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	warlock/destruction	60	281657	0	gear	2.16	spi:6:spi:0.36:2.16
-R	warlock/destruction	60	284668	0	oh	0.16999999999999993	sta:-5:sta:0.35:-1.75,mp5:2:mp5:0.96:1.92
+R	warlock/destruction	60	271673	0	gear	0.0	
+R	warlock/destruction	60	273137	0	oh	4.05	spDmg:3:sp:1:3,sta:3:sta:0.35:1.05
+R	warlock/destruction	60	276745	0	gear	8.16	int:16:int:0.15:2.4,spi:16:spi:0.36:5.76
+R	warlock/destruction	60	277980	0	oh	3.4	int:4:int:0.15:0.6,sta:8:sta:0.35:2.8
+R	warlock/destruction	60	278664	0	mh	77.91	sta:22:sta:0.35:7.7,int:31:int:0.15:4.65,spi:21:spi:0.36:7.56,spDmg:58:sp:1:58
+R	warlock/destruction	60	281539	0	gear	8.5	int:17:int:0.15:2.55,sta:17:sta:0.35:5.95
+R	warlock/destruction	60	284323	0	gear	0.15	int:1:int:0.15:0.15
+R	warlock/destruction	60	287036	0	ranged	19.6826	sta:9:sta:0.35:3.15,hit:0.5:spellHit:0.35:0.175,rdps:58.42:rdps:0.28:16.358
 R	druid/balance	12	1315	0	gear	4.81	sta:10:sta:0.4:4,spi:15:spi:0.054:0.81
 R	druid/balance	12	1808	0	gear	1.85	armor:74:armor:0.025:1.85
 R	druid/balance	12	1990	0	mh	0.0	
@@ -7613,50 +7736,14 @@ R	druid/balance	12	22397	0	ranged	0.0
 R	druid/balance	12	251932	0	mh	0.0	
 R	druid/balance	12	253953	0	gear	4.875	sta:10:sta:0.4:4,armor:35:armor:0.025:0.875
 R	druid/balance	12	263405	0	gear	0.9750000000000001	armor:39:armor:0.025:0.975
-R	druid/balance	12	273297	0	mh	2.1	sta:4:sta:0.4:1.6,armor:20:armor:0.025:0.5
-R	druid/balance	12	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	12	276877	0	gear	7.600000000000001	sta:12:sta:0.4:4.8,int:8:int:0.15:1.2,armor:64:armor:0.025:1.6
-R	druid/balance	12	278002	0	mh	0.4	sta:1:sta:0.4:0.4
-R	druid/balance	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	12	280307	0	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12718	gear	5.275	int:7:int:0.15:1.05,sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12719	gear	4.603000000000001	spi:7:spi:0.054:0.378,sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12720	gear	2.8529999999999998	int:7:int:0.15:1.05,spi:7:spi:0.054:0.378,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12721	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12722	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12723	gear	2.475	int:7:int:0.15:1.05,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12724	gear	2.475	int:7:int:0.15:1.05,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12725	gear	1.803	spi:7:spi:0.054:0.378,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12726	gear	1.803	spi:7:spi:0.054:0.378,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12727	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12728	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12729	gear	2.925	int:10:int:0.15:1.5,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12730	gear	1.965	spi:10:spi:0.054:0.54,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12731	gear	5.425	sta:10:sta:0.4:4,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12732	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12733	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12734	gear	13.425	sp:12:sp:1:12,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12735	gear	8.425	spDmg:7:sp:1:7,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12736	gear	1.425	armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12740	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12741	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12742	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12743	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12744	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12745	gear	8.075000000000001	int:7:int:0.15:1.05,sta:4:sta:0.4:1.6,sp:4:sp:1:4,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12746	gear	6.691	int:7:int:0.15:1.05,spi:4:spi:0.054:0.216,sp:4:sp:1:4,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12747	gear	8.441	spi:4:spi:0.054:0.216,sta:7:sta:0.4:2.8,sp:4:sp:1:4,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12748	gear	6.825	int:4:int:0.15:0.6,sta:7:sta:0.4:2.8,spDmg:2:sp:1:2,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12749	gear	4.691	int:7:int:0.15:1.05,spi:4:spi:0.054:0.216,spDmg:2:sp:1:2,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12750	gear	6.441	spi:4:spi:0.054:0.216,sta:7:sta:0.4:2.8,spDmg:2:sp:1:2,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12751	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12752	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12753	gear	4.2250000000000005	sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12755	gear	8.225000000000001	sp:4:sp:1:4,sta:7:sta:0.4:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12756	gear	4.2250000000000005	spArcane:14:spArcane:0.2:2.8,armor:57:armor:0.025:1.425
-R	druid/balance	12	280307	12760	gear	12.625000000000002	spNature:14:spNature:0.8:11.2,armor:57:armor:0.025:1.425
-R	druid/balance	12	281657	0	gear	0.324	spi:6:spi:0.054:0.324
-R	druid/balance	12	284668	0	oh	-1.0	sta:-5:sta:0.4:-2,mp5:2:mp5:0.5:1
+R	druid/balance	12	271673	0	gear	0.05	armor:2:armor:0.025:0.05
+R	druid/balance	12	273137	0	oh	4.2	spDmg:3:sp:1:3,sta:3:sta:0.4:1.2
+R	druid/balance	12	274756	0	gear	8.125	sta:13:sta:0.4:5.2,armor:117:armor:0.025:2.925
+R	druid/balance	12	276745	0	gear	5.214	int:16:int:0.15:2.4,spi:16:spi:0.054:0.864,armor:78:armor:0.025:1.95
+R	druid/balance	12	277980	0	oh	3.8000000000000003	int:4:int:0.15:0.6,sta:8:sta:0.4:3.2
+R	druid/balance	12	278664	0	mh	72.584	sta:22:sta:0.4:8.8,int:31:int:0.15:4.65,spi:21:spi:0.054:1.134,spDmg:58:sp:1:58
+R	druid/balance	12	281539	0	gear	10.900000000000002	int:17:int:0.15:2.55,sta:17:sta:0.4:6.8,armor:62:armor:0.025:1.55
+R	druid/balance	12	284323	0	gear	0.475	int:1:int:0.15:0.15,armor:13:armor:0.025:0.325
 R	druid/balance	25	1315	0	gear	4.25	sta:10:sta:0.2:2,spi:15:spi:0.15:2.25
 R	druid/balance	25	1808	0	gear	0.814	armor:74:armor:0.011:0.814
 R	druid/balance	25	1990	0	mh	0.0	
@@ -7849,50 +7936,14 @@ R	druid/balance	25	22397	0	ranged	0.0
 R	druid/balance	25	251932	0	mh	0.0	
 R	druid/balance	25	253953	0	gear	2.385	sta:10:sta:0.2:2,armor:35:armor:0.011:0.385
 R	druid/balance	25	263405	0	gear	0.429	armor:39:armor:0.011:0.429
-R	druid/balance	25	273297	0	mh	1.02	sta:4:sta:0.2:0.8,armor:20:armor:0.011:0.22
-R	druid/balance	25	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	25	276877	0	gear	3.3920000000000003	sta:12:sta:0.2:2.4,int:8:int:0.036:0.288,armor:64:armor:0.011:0.704
-R	druid/balance	25	278002	0	mh	0.2	sta:1:sta:0.2:0.2
-R	druid/balance	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	25	280307	0	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12718	gear	2.279	int:7:int:0.036:0.252,sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12719	gear	3.077	spi:7:spi:0.15:1.05,sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12720	gear	1.929	int:7:int:0.036:0.252,spi:7:spi:0.15:1.05,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12721	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12722	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12723	gear	0.879	int:7:int:0.036:0.252,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12724	gear	0.879	int:7:int:0.036:0.252,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12725	gear	1.677	spi:7:spi:0.15:1.05,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12726	gear	1.677	spi:7:spi:0.15:1.05,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12727	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12728	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12729	gear	0.987	int:10:int:0.036:0.36,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12730	gear	2.127	spi:10:spi:0.15:1.5,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12731	gear	2.627	sta:10:sta:0.2:2,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12732	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12733	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12734	gear	12.627	sp:12:sp:1:12,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12735	gear	7.627	spDmg:7:sp:1:7,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12736	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12740	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12741	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12742	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12743	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12744	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12745	gear	5.678999999999999	int:7:int:0.036:0.252,sta:4:sta:0.2:0.8,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12746	gear	5.479	int:7:int:0.036:0.252,spi:4:spi:0.15:0.6,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12747	gear	6.627	spi:4:spi:0.15:0.6,sta:7:sta:0.2:1.4,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12748	gear	4.171	int:4:int:0.036:0.144,sta:7:sta:0.2:1.4,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12749	gear	3.479	int:7:int:0.036:0.252,spi:4:spi:0.15:0.6,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12750	gear	4.627	spi:4:spi:0.15:0.6,sta:7:sta:0.2:1.4,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12751	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12752	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12753	gear	2.027	sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12755	gear	6.027	sp:4:sp:1:4,sta:7:sta:0.2:1.4,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12756	gear	13.227	spArcane:14:spArcane:0.9:12.6,armor:57:armor:0.011:0.627
-R	druid/balance	25	280307	12760	gear	1.8170000000000002	spNature:14:spNature:0.085:1.19,armor:57:armor:0.011:0.627
-R	druid/balance	25	281657	0	gear	0.8999999999999999	spi:6:spi:0.15:0.9
-R	druid/balance	25	284668	0	oh	-0.54	sta:-5:sta:0.2:-1,mp5:2:mp5:0.23:0.46
+R	druid/balance	25	271673	0	gear	0.022	armor:2:armor:0.011:0.022
+R	druid/balance	25	273137	0	oh	3.6	spDmg:3:sp:1:3,sta:3:sta:0.2:0.6
+R	druid/balance	25	274756	0	gear	3.887	sta:13:sta:0.2:2.6,armor:117:armor:0.011:1.287
+R	druid/balance	25	276745	0	gear	3.834	int:16:int:0.036:0.576,spi:16:spi:0.15:2.4,armor:78:armor:0.011:0.858
+R	druid/balance	25	277980	0	oh	1.744	int:4:int:0.036:0.144,sta:8:sta:0.2:1.6
+R	druid/balance	25	278664	0	mh	66.666	sta:22:sta:0.2:4.4,int:31:int:0.036:1.116,spi:21:spi:0.15:3.15,spDmg:58:sp:1:58
+R	druid/balance	25	281539	0	gear	4.694000000000001	int:17:int:0.036:0.612,sta:17:sta:0.2:3.4,armor:62:armor:0.011:0.682
+R	druid/balance	25	284323	0	gear	0.179	int:1:int:0.036:0.036,armor:13:armor:0.011:0.143
 R	druid/balance	34	1315	0	gear	2.81	sta:10:sta:0.086:0.86,spi:15:spi:0.13:1.95
 R	druid/balance	34	1808	0	gear	0.296	armor:74:armor:0.004:0.296
 R	druid/balance	34	1990	0	mh	0.0	
@@ -8085,50 +8136,14 @@ R	druid/balance	34	22397	0	ranged	0.0
 R	druid/balance	34	251932	0	mh	0.0	
 R	druid/balance	34	253953	0	gear	0.9999999999999999	sta:10:sta:0.086:0.86,armor:35:armor:0.004:0.14
 R	druid/balance	34	263405	0	gear	0.156	armor:39:armor:0.004:0.156
-R	druid/balance	34	273297	0	mh	0.424	sta:4:sta:0.086:0.344,armor:20:armor:0.004:0.08
-R	druid/balance	34	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	34	276877	0	gear	2.5680000000000005	sta:12:sta:0.086:1.032,int:8:int:0.16:1.28,armor:64:armor:0.004:0.256
-R	druid/balance	34	278002	0	mh	0.086	sta:1:sta:0.086:0.086
-R	druid/balance	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	34	280307	0	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12718	gear	1.95	int:7:int:0.16:1.12,sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12719	gear	1.74	spi:7:spi:0.13:0.91,sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12720	gear	2.2580000000000005	int:7:int:0.16:1.12,spi:7:spi:0.13:0.91,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12721	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12722	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12723	gear	1.348	int:7:int:0.16:1.12,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12724	gear	1.348	int:7:int:0.16:1.12,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12725	gear	1.1380000000000001	spi:7:spi:0.13:0.91,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12726	gear	1.1380000000000001	spi:7:spi:0.13:0.91,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12727	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12728	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12729	gear	1.828	int:10:int:0.16:1.6,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12730	gear	1.528	spi:10:spi:0.13:1.3,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12731	gear	1.0879999999999999	sta:10:sta:0.086:0.86,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12732	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12733	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12734	gear	12.228	sp:12:sp:1:12,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12735	gear	7.228	spDmg:7:sp:1:7,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12736	gear	0.228	armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12740	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12741	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12742	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12743	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12744	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12745	gear	5.692	int:7:int:0.16:1.12,sta:4:sta:0.086:0.344,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12746	gear	5.868	int:7:int:0.16:1.12,spi:4:spi:0.13:0.52,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12747	gear	5.35	spi:4:spi:0.13:0.52,sta:7:sta:0.086:0.602,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12748	gear	3.47	int:4:int:0.16:0.64,sta:7:sta:0.086:0.602,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12749	gear	3.8680000000000003	int:7:int:0.16:1.12,spi:4:spi:0.13:0.52,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12750	gear	3.35	spi:4:spi:0.13:0.52,sta:7:sta:0.086:0.602,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12751	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12752	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12753	gear	0.83	sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12755	gear	4.83	sp:4:sp:1:4,sta:7:sta:0.086:0.602,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12756	gear	9.048	spArcane:14:spArcane:0.63:8.82,armor:57:armor:0.004:0.228
-R	druid/balance	34	280307	12760	gear	4.287999999999999	spNature:14:spNature:0.29:4.06,armor:57:armor:0.004:0.228
-R	druid/balance	34	281657	0	gear	0.78	spi:6:spi:0.13:0.78
-R	druid/balance	34	284668	0	oh	0.33000000000000007	sta:-5:sta:0.086:-0.43,mp5:2:mp5:0.38:0.76
+R	druid/balance	34	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	druid/balance	34	273137	0	oh	3.258	spDmg:3:sp:1:3,sta:3:sta:0.086:0.258
+R	druid/balance	34	274756	0	gear	1.5859999999999999	sta:13:sta:0.086:1.118,armor:117:armor:0.004:0.468
+R	druid/balance	34	276745	0	gear	4.952000000000001	int:16:int:0.16:2.56,spi:16:spi:0.13:2.08,armor:78:armor:0.004:0.312
+R	druid/balance	34	277980	0	oh	1.3279999999999998	int:4:int:0.16:0.64,sta:8:sta:0.086:0.688
+R	druid/balance	34	278664	0	mh	67.582	sta:22:sta:0.086:1.892,int:31:int:0.16:4.96,spi:21:spi:0.13:2.73,spDmg:58:sp:1:58
+R	druid/balance	34	281539	0	gear	4.430000000000001	int:17:int:0.16:2.72,sta:17:sta:0.086:1.462,armor:62:armor:0.004:0.248
+R	druid/balance	34	284323	0	gear	0.21200000000000002	int:1:int:0.16:0.16,armor:13:armor:0.004:0.052
 R	druid/balance	45	1315	0	gear	3.6500000000000004	sta:10:sta:0.11:1.1,spi:15:spi:0.17:2.55
 R	druid/balance	45	1808	0	gear	0.814	armor:74:armor:0.011:0.814
 R	druid/balance	45	1990	0	mh	0.0	
@@ -8321,50 +8336,14 @@ R	druid/balance	45	22397	0	ranged	0.0
 R	druid/balance	45	251932	0	mh	0.0	
 R	druid/balance	45	253953	0	gear	1.485	sta:10:sta:0.11:1.1,armor:35:armor:0.011:0.385
 R	druid/balance	45	263405	0	gear	0.429	armor:39:armor:0.011:0.429
-R	druid/balance	45	273297	0	mh	0.6599999999999999	sta:4:sta:0.11:0.44,armor:20:armor:0.011:0.22
-R	druid/balance	45	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	45	276877	0	gear	3.224	sta:12:sta:0.11:1.32,int:8:int:0.15:1.2,armor:64:armor:0.011:0.704
-R	druid/balance	45	278002	0	mh	0.11	sta:1:sta:0.11:0.11
-R	druid/balance	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	45	280307	0	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12718	gear	2.447	int:7:int:0.15:1.05,sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12719	gear	2.587	spi:7:spi:0.17:1.19,sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12720	gear	2.867	int:7:int:0.15:1.05,spi:7:spi:0.17:1.19,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12721	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12722	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12723	gear	1.677	int:7:int:0.15:1.05,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12724	gear	1.677	int:7:int:0.15:1.05,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12725	gear	1.8170000000000002	spi:7:spi:0.17:1.19,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12726	gear	1.8170000000000002	spi:7:spi:0.17:1.19,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12727	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12728	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12729	gear	2.127	int:10:int:0.15:1.5,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12730	gear	2.327	spi:10:spi:0.17:1.7,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12731	gear	1.727	sta:10:sta:0.11:1.1,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12732	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12733	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12734	gear	12.627	sp:12:sp:1:12,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12735	gear	7.627	spDmg:7:sp:1:7,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12736	gear	0.627	armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12740	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12741	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12742	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12743	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12744	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12745	gear	6.117	int:7:int:0.15:1.05,sta:4:sta:0.11:0.44,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12746	gear	6.357	int:7:int:0.15:1.05,spi:4:spi:0.17:0.68,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12747	gear	6.077	spi:4:spi:0.17:0.68,sta:7:sta:0.11:0.77,sp:4:sp:1:4,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12748	gear	3.997	int:4:int:0.15:0.6,sta:7:sta:0.11:0.77,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12749	gear	4.357	int:7:int:0.15:1.05,spi:4:spi:0.17:0.68,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12750	gear	4.077	spi:4:spi:0.17:0.68,sta:7:sta:0.11:0.77,spDmg:2:sp:1:2,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12751	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12752	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12753	gear	1.397	sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12755	gear	5.396999999999999	sp:4:sp:1:4,sta:7:sta:0.11:0.77,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12756	gear	9.867	spArcane:14:spArcane:0.66:9.24,armor:57:armor:0.011:0.627
-R	druid/balance	45	280307	12760	gear	5.667	spNature:14:spNature:0.36:5.04,armor:57:armor:0.011:0.627
-R	druid/balance	45	281657	0	gear	1.02	spi:6:spi:0.17:1.02
-R	druid/balance	45	284668	0	oh	0.6099999999999999	sta:-5:sta:0.11:-0.55,mp5:2:mp5:0.58:1.16
+R	druid/balance	45	271673	0	gear	0.022	armor:2:armor:0.011:0.022
+R	druid/balance	45	273137	0	oh	3.33	spDmg:3:sp:1:3,sta:3:sta:0.11:0.33
+R	druid/balance	45	274756	0	gear	2.7169999999999996	sta:13:sta:0.11:1.43,armor:117:armor:0.011:1.287
+R	druid/balance	45	276745	0	gear	5.978	int:16:int:0.15:2.4,spi:16:spi:0.17:2.72,armor:78:armor:0.011:0.858
+R	druid/balance	45	277980	0	oh	1.48	int:4:int:0.15:0.6,sta:8:sta:0.11:0.88
+R	druid/balance	45	278664	0	mh	68.64	sta:22:sta:0.11:2.42,int:31:int:0.15:4.65,spi:21:spi:0.17:3.57,spDmg:58:sp:1:58
+R	druid/balance	45	281539	0	gear	5.102	int:17:int:0.15:2.55,sta:17:sta:0.11:1.87,armor:62:armor:0.011:0.682
+R	druid/balance	45	284323	0	gear	0.293	int:1:int:0.15:0.15,armor:13:armor:0.011:0.143
 R	druid/balance	55	1315	0	gear	4.8999999999999995	sta:10:sta:0.13:1.3,spi:15:spi:0.24:3.6
 R	druid/balance	55	1808	0	gear	0.74	armor:74:armor:0.01:0.74
 R	druid/balance	55	1990	0	mh	0.0	
@@ -8557,50 +8536,14 @@ R	druid/balance	55	22397	0	ranged	0.0
 R	druid/balance	55	251932	0	mh	0.0	
 R	druid/balance	55	253953	0	gear	1.6500000000000001	sta:10:sta:0.13:1.3,armor:35:armor:0.01:0.35
 R	druid/balance	55	263405	0	gear	0.39	armor:39:armor:0.01:0.39
-R	druid/balance	55	273297	0	mh	0.72	sta:4:sta:0.13:0.52,armor:20:armor:0.01:0.2
-R	druid/balance	55	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	55	276877	0	gear	3.0000000000000004	sta:12:sta:0.13:1.56,int:8:int:0.1:0.8,armor:64:armor:0.01:0.64
-R	druid/balance	55	278002	0	mh	0.13	sta:1:sta:0.13:0.13
-R	druid/balance	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	55	280307	0	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12718	gear	2.18	int:7:int:0.1:0.7,sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12719	gear	3.16	spi:7:spi:0.24:1.68,sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12720	gear	2.95	int:7:int:0.1:0.7,spi:7:spi:0.24:1.68,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12721	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12722	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12723	gear	1.27	int:7:int:0.1:0.7,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12724	gear	1.27	int:7:int:0.1:0.7,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12725	gear	2.25	spi:7:spi:0.24:1.68,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12726	gear	2.25	spi:7:spi:0.24:1.68,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12727	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12728	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12729	gear	1.57	int:10:int:0.1:1,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12730	gear	2.9699999999999998	spi:10:spi:0.24:2.4,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12731	gear	1.87	sta:10:sta:0.13:1.3,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12732	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12733	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12734	gear	12.57	sp:12:sp:1:12,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12735	gear	7.57	spDmg:7:sp:1:7,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12736	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12740	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12741	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12742	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12743	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12744	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12745	gear	5.790000000000001	int:7:int:0.1:0.7,sta:4:sta:0.13:0.52,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12746	gear	6.23	int:7:int:0.1:0.7,spi:4:spi:0.24:0.96,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12747	gear	6.44	spi:4:spi:0.24:0.96,sta:7:sta:0.13:0.91,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12748	gear	3.88	int:4:int:0.1:0.4,sta:7:sta:0.13:0.91,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12749	gear	4.23	int:7:int:0.1:0.7,spi:4:spi:0.24:0.96,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12750	gear	4.44	spi:4:spi:0.24:0.96,sta:7:sta:0.13:0.91,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12751	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12752	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12753	gear	1.48	sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12755	gear	5.48	sp:4:sp:1:4,sta:7:sta:0.13:0.91,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12756	gear	8.69	spArcane:14:spArcane:0.58:8.12,armor:57:armor:0.01:0.57
-R	druid/balance	55	280307	12760	gear	6.45	spNature:14:spNature:0.42:5.88,armor:57:armor:0.01:0.57
-R	druid/balance	55	281657	0	gear	1.44	spi:6:spi:0.24:1.44
-R	druid/balance	55	284668	0	oh	0.4700000000000001	sta:-5:sta:0.13:-0.65,mp5:2:mp5:0.56:1.12
+R	druid/balance	55	271673	0	gear	0.02	armor:2:armor:0.01:0.02
+R	druid/balance	55	273137	0	oh	3.39	spDmg:3:sp:1:3,sta:3:sta:0.13:0.39
+R	druid/balance	55	274756	0	gear	2.86	sta:13:sta:0.13:1.69,armor:117:armor:0.01:1.17
+R	druid/balance	55	276745	0	gear	6.22	int:16:int:0.1:1.6,spi:16:spi:0.24:3.84,armor:78:armor:0.01:0.78
+R	druid/balance	55	277980	0	oh	1.44	int:4:int:0.1:0.4,sta:8:sta:0.13:1.04
+R	druid/balance	55	278664	0	mh	69.0	sta:22:sta:0.13:2.86,int:31:int:0.1:3.1,spi:21:spi:0.24:5.04,spDmg:58:sp:1:58
+R	druid/balance	55	281539	0	gear	4.53	int:17:int:0.1:1.7,sta:17:sta:0.13:2.21,armor:62:armor:0.01:0.62
+R	druid/balance	55	284323	0	gear	0.23	int:1:int:0.1:0.1,armor:13:armor:0.01:0.13
 R	druid/balance	60	1315	0	gear	6.45	sta:10:sta:0.15:1.5,spi:15:spi:0.33:4.95
 R	druid/balance	60	1808	0	gear	1.036	armor:74:armor:0.014:1.036
 R	druid/balance	60	1990	0	mh	0.0	
@@ -8793,50 +8736,14 @@ R	druid/balance	60	22397	0	ranged	0.0
 R	druid/balance	60	251932	0	mh	0.0	
 R	druid/balance	60	253953	0	gear	1.99	sta:10:sta:0.15:1.5,armor:35:armor:0.014:0.49
 R	druid/balance	60	263405	0	gear	0.546	armor:39:armor:0.014:0.546
-R	druid/balance	60	273297	0	mh	0.88	sta:4:sta:0.15:0.6,armor:20:armor:0.014:0.28
-R	druid/balance	60	274759	0	gear	3.5	effect:1:Prototype Pathcarver (300s CD):3.5:3.5
-R	druid/balance	60	276877	0	gear	3.896	sta:12:sta:0.15:1.8,int:8:int:0.15:1.2,armor:64:armor:0.014:0.896
-R	druid/balance	60	278002	0	mh	0.15	sta:1:sta:0.15:0.15
-R	druid/balance	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/balance	60	280307	0	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12718	gear	2.898	int:7:int:0.15:1.05,sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12719	gear	4.158	spi:7:spi:0.33:2.31,sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12720	gear	4.158	int:7:int:0.15:1.05,spi:7:spi:0.33:2.31,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12721	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12722	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12723	gear	1.848	int:7:int:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12724	gear	1.848	int:7:int:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12725	gear	3.108	spi:7:spi:0.33:2.31,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12726	gear	3.108	spi:7:spi:0.33:2.31,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12727	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12728	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12729	gear	2.298	int:10:int:0.15:1.5,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12730	gear	4.098000000000001	spi:10:spi:0.33:3.3,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12731	gear	2.298	sta:10:sta:0.15:1.5,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12732	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12733	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12734	gear	12.798	sp:12:sp:1:12,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12735	gear	7.798	spDmg:7:sp:1:7,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12736	gear	0.798	armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12740	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12741	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12742	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12743	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12744	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12745	gear	6.448	int:7:int:0.15:1.05,sta:4:sta:0.15:0.6,sp:4:sp:1:4,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12746	gear	7.168	int:7:int:0.15:1.05,spi:4:spi:0.33:1.32,sp:4:sp:1:4,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12747	gear	7.168	spi:4:spi:0.33:1.32,sta:7:sta:0.15:1.05,sp:4:sp:1:4,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12748	gear	4.448	int:4:int:0.15:0.6,sta:7:sta:0.15:1.05,spDmg:2:sp:1:2,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12749	gear	5.168	int:7:int:0.15:1.05,spi:4:spi:0.33:1.32,spDmg:2:sp:1:2,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12750	gear	5.168	spi:4:spi:0.33:1.32,sta:7:sta:0.15:1.05,spDmg:2:sp:1:2,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12751	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12752	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12753	gear	1.848	sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12755	gear	5.848	sp:4:sp:1:4,sta:7:sta:0.15:1.05,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12756	gear	9.758000000000001	spArcane:14:spArcane:0.64:8.96,armor:57:armor:0.014:0.798
-R	druid/balance	60	280307	12760	gear	5.978	spNature:14:spNature:0.37:5.18,armor:57:armor:0.014:0.798
-R	druid/balance	60	281657	0	gear	1.98	spi:6:spi:0.33:1.98
-R	druid/balance	60	284668	0	oh	0.77	sta:-5:sta:0.15:-0.75,mp5:2:mp5:0.76:1.52
+R	druid/balance	60	271673	0	gear	0.028	armor:2:armor:0.014:0.028
+R	druid/balance	60	273137	0	oh	3.45	spDmg:3:sp:1:3,sta:3:sta:0.15:0.45
+R	druid/balance	60	274756	0	gear	3.588	sta:13:sta:0.15:1.95,armor:117:armor:0.014:1.638
+R	druid/balance	60	276745	0	gear	8.772	int:16:int:0.15:2.4,spi:16:spi:0.33:5.28,armor:78:armor:0.014:1.092
+R	druid/balance	60	277980	0	oh	1.7999999999999998	int:4:int:0.15:0.6,sta:8:sta:0.15:1.2
+R	druid/balance	60	278664	0	mh	72.88	sta:22:sta:0.15:3.3,int:31:int:0.15:4.65,spi:21:spi:0.33:6.93,spDmg:58:sp:1:58
+R	druid/balance	60	281539	0	gear	5.968	int:17:int:0.15:2.55,sta:17:sta:0.15:2.55,armor:62:armor:0.014:0.868
+R	druid/balance	60	284323	0	gear	0.33199999999999996	int:1:int:0.15:0.15,armor:13:armor:0.014:0.182
 R	druid/restoration	12	1315	0	gear	3.71	sta:10:sta:0.26:2.6,spi:15:spi:0.074:1.11
 R	druid/restoration	12	1808	0	gear	0.962	armor:74:armor:0.013:0.962
 R	druid/restoration	12	1990	0	mh	0.0	
@@ -9029,50 +8936,14 @@ R	druid/restoration	12	22397	0	ranged	0.0
 R	druid/restoration	12	251932	0	mh	0.0	
 R	druid/restoration	12	253953	0	gear	3.055	sta:10:sta:0.26:2.6,armor:35:armor:0.013:0.455
 R	druid/restoration	12	263405	0	gear	0.507	armor:39:armor:0.013:0.507
-R	druid/restoration	12	273297	0	mh	1.3	sta:4:sta:0.26:1.04,armor:20:armor:0.013:0.26
-R	druid/restoration	12	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	12	276877	0	gear	4.5200000000000005	sta:12:sta:0.26:3.12,int:8:int:0.071:0.568,armor:64:armor:0.013:0.832
-R	druid/restoration	12	278002	0	mh	0.26	sta:1:sta:0.26:0.26
-R	druid/restoration	12	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	12	280307	0	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12718	gear	3.0580000000000003	int:7:int:0.071:0.497,sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12719	gear	3.079	spi:7:spi:0.074:0.518,sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12720	gear	1.7559999999999998	int:7:int:0.071:0.497,spi:7:spi:0.074:0.518,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12721	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12722	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12723	gear	1.238	int:7:int:0.071:0.497,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12724	gear	1.238	int:7:int:0.071:0.497,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12725	gear	1.259	spi:7:spi:0.074:0.518,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12726	gear	1.259	spi:7:spi:0.074:0.518,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12727	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12728	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12729	gear	1.451	int:10:int:0.071:0.71,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12730	gear	1.4809999999999999	spi:10:spi:0.074:0.74,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12731	gear	3.341	sta:10:sta:0.26:2.6,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12732	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12733	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12734	gear	12.741	sp:12:sp:1:12,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12735	gear	7.741	spDmg:7:sp:1:7,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12736	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12740	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12741	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12742	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12743	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12744	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12745	gear	6.278	int:7:int:0.071:0.497,sta:4:sta:0.26:1.04,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12746	gear	5.534	int:7:int:0.071:0.497,spi:4:spi:0.074:0.296,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12747	gear	6.856999999999999	spi:4:spi:0.074:0.296,sta:7:sta:0.26:1.82,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12748	gear	4.845	int:4:int:0.071:0.284,sta:7:sta:0.26:1.82,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12749	gear	3.5340000000000003	int:7:int:0.071:0.497,spi:4:spi:0.074:0.296,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12750	gear	4.856999999999999	spi:4:spi:0.074:0.296,sta:7:sta:0.26:1.82,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12751	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12752	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12753	gear	2.561	sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12755	gear	6.561	sp:4:sp:1:4,sta:7:sta:0.26:1.82,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12756	gear	3.1210000000000004	spArcane:14:spArcane:0.17:2.38,armor:57:armor:0.013:0.741
-R	druid/restoration	12	280307	12760	gear	12.501	spNature:14:spNature:0.84:11.76,armor:57:armor:0.013:0.741
-R	druid/restoration	12	281657	0	gear	0.44399999999999995	spi:6:spi:0.074:0.444
-R	druid/restoration	12	284668	0	oh	-1.1540000000000001	sta:-5:sta:0.26:-1.3,mp5:2:mp5:0.073:0.146
+R	druid/restoration	12	271673	0	gear	0.026	armor:2:armor:0.013:0.026
+R	druid/restoration	12	273137	0	oh	3.7800000000000002	spDmg:3:sp:1:3,sta:3:sta:0.26:0.78
+R	druid/restoration	12	274756	0	gear	4.901	sta:13:sta:0.26:3.38,armor:117:armor:0.013:1.521
+R	druid/restoration	12	276745	0	gear	3.3339999999999996	int:16:int:0.071:1.136,spi:16:spi:0.074:1.184,armor:78:armor:0.013:1.014
+R	druid/restoration	12	277980	0	oh	2.364	int:4:int:0.071:0.284,sta:8:sta:0.26:2.08
+R	druid/restoration	12	278664	0	mh	67.475	sta:22:sta:0.26:5.72,int:31:int:0.071:2.201,spi:21:spi:0.074:1.554,spDmg:58:sp:1:58
+R	druid/restoration	12	281539	0	gear	6.433	int:17:int:0.071:1.207,sta:17:sta:0.26:4.42,armor:62:armor:0.013:0.806
+R	druid/restoration	12	284323	0	gear	0.24	int:1:int:0.071:0.071,armor:13:armor:0.013:0.169
 R	druid/restoration	25	1315	0	gear	4.9	sta:10:sta:0.22:2.2,spi:15:spi:0.18:2.7
 R	druid/restoration	25	1808	0	gear	0.74	armor:74:armor:0.01:0.74
 R	druid/restoration	25	1990	0	mh	0.0	
@@ -9265,50 +9136,14 @@ R	druid/restoration	25	22397	0	ranged	0.0
 R	druid/restoration	25	251932	0	mh	0.0	
 R	druid/restoration	25	253953	0	gear	2.5500000000000003	sta:10:sta:0.22:2.2,armor:35:armor:0.01:0.35
 R	druid/restoration	25	263405	0	gear	0.39	armor:39:armor:0.01:0.39
-R	druid/restoration	25	273297	0	mh	1.08	sta:4:sta:0.22:0.88,armor:20:armor:0.01:0.2
-R	druid/restoration	25	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	25	276877	0	gear	4.24	sta:12:sta:0.22:2.64,int:8:int:0.12:0.96,armor:64:armor:0.01:0.64
-R	druid/restoration	25	278002	0	mh	0.22	sta:1:sta:0.22:0.22
-R	druid/restoration	25	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	25	280307	0	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12718	gear	2.95	int:7:int:0.12:0.84,sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12719	gear	3.37	spi:7:spi:0.18:1.26,sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12720	gear	2.67	int:7:int:0.12:0.84,spi:7:spi:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12721	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12722	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12723	gear	1.4100000000000001	int:7:int:0.12:0.84,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12724	gear	1.4100000000000001	int:7:int:0.12:0.84,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12725	gear	1.83	spi:7:spi:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12726	gear	1.83	spi:7:spi:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12727	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12728	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12729	gear	1.77	int:10:int:0.12:1.2,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12730	gear	2.37	spi:10:spi:0.18:1.8,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12731	gear	2.7700000000000005	sta:10:sta:0.22:2.2,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12732	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12733	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12734	gear	12.57	sp:12:sp:1:12,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12735	gear	7.57	spDmg:7:sp:1:7,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12736	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12740	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12741	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12742	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12743	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12744	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12745	gear	6.29	int:7:int:0.12:0.84,sta:4:sta:0.22:0.88,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12746	gear	6.130000000000001	int:7:int:0.12:0.84,spi:4:spi:0.18:0.72,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12747	gear	6.83	spi:4:spi:0.18:0.72,sta:7:sta:0.22:1.54,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12748	gear	4.59	int:4:int:0.12:0.48,sta:7:sta:0.22:1.54,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12749	gear	4.13	int:7:int:0.12:0.84,spi:4:spi:0.18:0.72,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12750	gear	4.83	spi:4:spi:0.18:0.72,sta:7:sta:0.22:1.54,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12751	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12752	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12753	gear	2.1100000000000003	sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12755	gear	6.11	sp:4:sp:1:4,sta:7:sta:0.22:1.54,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12756	gear	14.29	spArcane:14:spArcane:0.98:13.72,armor:57:armor:0.01:0.57
-R	druid/restoration	25	280307	12760	gear	0.808	spNature:14:spNature:0.017:0.238,armor:57:armor:0.01:0.57
-R	druid/restoration	25	281657	0	gear	1.08	spi:6:spi:0.18:1.08
-R	druid/restoration	25	284668	0	oh	-0.22000000000000008	sta:-5:sta:0.22:-1.1,mp5:2:mp5:0.44:0.88
+R	druid/restoration	25	271673	0	gear	0.02	armor:2:armor:0.01:0.02
+R	druid/restoration	25	273137	0	oh	3.66	spDmg:3:sp:1:3,sta:3:sta:0.22:0.66
+R	druid/restoration	25	274756	0	gear	4.029999999999999	sta:13:sta:0.22:2.86,armor:117:armor:0.01:1.17
+R	druid/restoration	25	276745	0	gear	5.58	int:16:int:0.12:1.92,spi:16:spi:0.18:2.88,armor:78:armor:0.01:0.78
+R	druid/restoration	25	277980	0	oh	2.24	int:4:int:0.12:0.48,sta:8:sta:0.22:1.76
+R	druid/restoration	25	278664	0	mh	70.34	sta:22:sta:0.22:4.84,int:31:int:0.12:3.72,spi:21:spi:0.18:3.78,spDmg:58:sp:1:58
+R	druid/restoration	25	281539	0	gear	6.4	int:17:int:0.12:2.04,sta:17:sta:0.22:3.74,armor:62:armor:0.01:0.62
+R	druid/restoration	25	284323	0	gear	0.25	int:1:int:0.12:0.12,armor:13:armor:0.01:0.13
 R	druid/restoration	34	1315	0	gear	6.15	sta:10:sta:0.21:2.1,spi:15:spi:0.27:4.05
 R	druid/restoration	34	1808	0	gear	0.6659999999999999	armor:74:armor:0.009:0.666
 R	druid/restoration	34	1990	0	mh	0.0	
@@ -9501,50 +9336,14 @@ R	druid/restoration	34	22397	0	ranged	0.0
 R	druid/restoration	34	251932	0	mh	0.0	
 R	druid/restoration	34	253953	0	gear	2.415	sta:10:sta:0.21:2.1,armor:35:armor:0.009:0.315
 R	druid/restoration	34	263405	0	gear	0.351	armor:39:armor:0.009:0.351
-R	druid/restoration	34	273297	0	mh	1.02	sta:4:sta:0.21:0.84,armor:20:armor:0.009:0.18
-R	druid/restoration	34	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	34	276877	0	gear	5.335999999999999	sta:12:sta:0.21:2.52,int:8:int:0.28:2.24,armor:64:armor:0.009:0.576
-R	druid/restoration	34	278002	0	mh	0.21	sta:1:sta:0.21:0.21
-R	druid/restoration	34	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	34	280307	0	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12718	gear	3.943	int:7:int:0.28:1.96,sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12719	gear	3.873	spi:7:spi:0.27:1.89,sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12720	gear	4.363	int:7:int:0.28:1.96,spi:7:spi:0.27:1.89,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12721	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12722	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12723	gear	2.4730000000000003	int:7:int:0.28:1.96,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12724	gear	2.4730000000000003	int:7:int:0.28:1.96,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12725	gear	2.403	spi:7:spi:0.27:1.89,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12726	gear	2.403	spi:7:spi:0.27:1.89,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12727	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12728	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12729	gear	3.313	int:10:int:0.28:2.8,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12730	gear	3.213	spi:10:spi:0.27:2.7,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12731	gear	2.613	sta:10:sta:0.21:2.1,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12732	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12733	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12734	gear	12.513	sp:12:sp:1:12,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12735	gear	7.513	spDmg:7:sp:1:7,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12736	gear	0.513	armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12740	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12741	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12742	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12743	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12744	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12745	gear	7.313000000000001	int:7:int:0.28:1.96,sta:4:sta:0.21:0.84,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12746	gear	7.553	int:7:int:0.28:1.96,spi:4:spi:0.27:1.08,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12747	gear	7.063	spi:4:spi:0.27:1.08,sta:7:sta:0.21:1.47,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12748	gear	5.103	int:4:int:0.28:1.12,sta:7:sta:0.21:1.47,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12749	gear	5.553	int:7:int:0.28:1.96,spi:4:spi:0.27:1.08,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12750	gear	5.063	spi:4:spi:0.27:1.08,sta:7:sta:0.21:1.47,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12751	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12752	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12753	gear	1.983	sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12755	gear	5.983	sp:4:sp:1:4,sta:7:sta:0.21:1.47,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12756	gear	14.232999999999999	spArcane:14:spArcane:0.98:13.72,armor:57:armor:0.009:0.513
-R	druid/restoration	34	280307	12760	gear	0.779	spNature:14:spNature:0.019:0.266,armor:57:armor:0.009:0.513
-R	druid/restoration	34	281657	0	gear	1.62	spi:6:spi:0.27:1.62
-R	druid/restoration	34	284668	0	oh	0.030000000000000027	sta:-5:sta:0.21:-1.05,mp5:2:mp5:0.54:1.08
+R	druid/restoration	34	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	druid/restoration	34	273137	0	oh	3.63	spDmg:3:sp:1:3,sta:3:sta:0.21:0.63
+R	druid/restoration	34	274756	0	gear	3.783	sta:13:sta:0.21:2.73,armor:117:armor:0.009:1.053
+R	druid/restoration	34	276745	0	gear	9.502	int:16:int:0.28:4.48,spi:16:spi:0.27:4.32,armor:78:armor:0.009:0.702
+R	druid/restoration	34	277980	0	oh	2.8	int:4:int:0.28:1.12,sta:8:sta:0.21:1.68
+R	druid/restoration	34	278664	0	mh	76.97	sta:22:sta:0.21:4.62,int:31:int:0.28:8.68,spi:21:spi:0.27:5.67,spDmg:58:sp:1:58
+R	druid/restoration	34	281539	0	gear	8.888	int:17:int:0.28:4.76,sta:17:sta:0.21:3.57,armor:62:armor:0.009:0.558
+R	druid/restoration	34	284323	0	gear	0.397	int:1:int:0.28:0.28,armor:13:armor:0.009:0.117
 R	druid/restoration	45	1315	0	gear	6.6	sta:10:sta:0.18:1.8,spi:15:spi:0.32:4.8
 R	druid/restoration	45	1808	0	gear	0.74	armor:74:armor:0.01:0.74
 R	druid/restoration	45	1990	0	mh	0.0	
@@ -9737,50 +9536,14 @@ R	druid/restoration	45	22397	0	ranged	0.0
 R	druid/restoration	45	251932	0	mh	0.0	
 R	druid/restoration	45	253953	0	gear	2.15	sta:10:sta:0.18:1.8,armor:35:armor:0.01:0.35
 R	druid/restoration	45	263405	0	gear	0.39	armor:39:armor:0.01:0.39
-R	druid/restoration	45	273297	0	mh	0.9199999999999999	sta:4:sta:0.18:0.72,armor:20:armor:0.01:0.2
-R	druid/restoration	45	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	45	276877	0	gear	4.88	sta:12:sta:0.18:2.16,int:8:int:0.26:2.08,armor:64:armor:0.01:0.64
-R	druid/restoration	45	278002	0	mh	0.18	sta:1:sta:0.18:0.18
-R	druid/restoration	45	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	45	280307	0	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12718	gear	3.6500000000000004	int:7:int:0.26:1.82,sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12719	gear	4.07	spi:7:spi:0.32:2.24,sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12720	gear	4.630000000000001	int:7:int:0.26:1.82,spi:7:spi:0.32:2.24,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12721	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12722	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12723	gear	2.39	int:7:int:0.26:1.82,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12724	gear	2.39	int:7:int:0.26:1.82,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12725	gear	2.8100000000000005	spi:7:spi:0.32:2.24,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12726	gear	2.8100000000000005	spi:7:spi:0.32:2.24,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12727	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12728	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12729	gear	3.17	int:10:int:0.26:2.6,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12730	gear	3.7700000000000005	spi:10:spi:0.32:3.2,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12731	gear	2.37	sta:10:sta:0.18:1.8,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12732	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12733	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12734	gear	12.57	sp:12:sp:1:12,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12735	gear	7.57	spDmg:7:sp:1:7,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12736	gear	0.5700000000000001	armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12740	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12741	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12742	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12743	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12744	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12745	gear	7.11	int:7:int:0.26:1.82,sta:4:sta:0.18:0.72,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12746	gear	7.67	int:7:int:0.26:1.82,spi:4:spi:0.32:1.28,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12747	gear	7.11	spi:4:spi:0.32:1.28,sta:7:sta:0.18:1.26,sp:4:sp:1:4,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12748	gear	4.87	int:4:int:0.26:1.04,sta:7:sta:0.18:1.26,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12749	gear	5.67	int:7:int:0.26:1.82,spi:4:spi:0.32:1.28,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12750	gear	5.11	spi:4:spi:0.32:1.28,sta:7:sta:0.18:1.26,spDmg:2:sp:1:2,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12751	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12752	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12753	gear	1.83	sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12755	gear	5.83	sp:4:sp:1:4,sta:7:sta:0.18:1.26,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12756	gear	14.29	spArcane:14:spArcane:0.98:13.72,armor:57:armor:0.01:0.57
-R	druid/restoration	45	280307	12760	gear	0.8220000000000001	spNature:14:spNature:0.018:0.252,armor:57:armor:0.01:0.57
-R	druid/restoration	45	281657	0	gear	1.92	spi:6:spi:0.32:1.92
-R	druid/restoration	45	284668	0	oh	0.3400000000000001	sta:-5:sta:0.18:-0.9,mp5:2:mp5:0.62:1.24
+R	druid/restoration	45	271673	0	gear	0.02	armor:2:armor:0.01:0.02
+R	druid/restoration	45	273137	0	oh	3.54	spDmg:3:sp:1:3,sta:3:sta:0.18:0.54
+R	druid/restoration	45	274756	0	gear	3.51	sta:13:sta:0.18:2.34,armor:117:armor:0.01:1.17
+R	druid/restoration	45	276745	0	gear	10.06	int:16:int:0.26:4.16,spi:16:spi:0.32:5.12,armor:78:armor:0.01:0.78
+R	druid/restoration	45	277980	0	oh	2.48	int:4:int:0.26:1.04,sta:8:sta:0.18:1.44
+R	druid/restoration	45	278664	0	mh	76.74	sta:22:sta:0.18:3.96,int:31:int:0.26:8.06,spi:21:spi:0.32:6.72,spDmg:58:sp:1:58
+R	druid/restoration	45	281539	0	gear	8.1	int:17:int:0.26:4.42,sta:17:sta:0.18:3.06,armor:62:armor:0.01:0.62
+R	druid/restoration	45	284323	0	gear	0.39	int:1:int:0.26:0.26,armor:13:armor:0.01:0.13
 R	druid/restoration	55	1315	0	gear	6.3500000000000005	sta:10:sta:0.17:1.7,spi:15:spi:0.31:4.65
 R	druid/restoration	55	1808	0	gear	0.962	armor:74:armor:0.013:0.962
 R	druid/restoration	55	1990	0	mh	0.0	
@@ -9973,50 +9736,14 @@ R	druid/restoration	55	22397	0	ranged	0.0
 R	druid/restoration	55	251932	0	mh	0.0	
 R	druid/restoration	55	253953	0	gear	2.1550000000000002	sta:10:sta:0.17:1.7,armor:35:armor:0.013:0.455
 R	druid/restoration	55	263405	0	gear	0.507	armor:39:armor:0.013:0.507
-R	druid/restoration	55	273297	0	mh	0.9400000000000001	sta:4:sta:0.17:0.68,armor:20:armor:0.013:0.26
-R	druid/restoration	55	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	55	276877	0	gear	4.312	sta:12:sta:0.17:2.04,int:8:int:0.18:1.44,armor:64:armor:0.013:0.832
-R	druid/restoration	55	278002	0	mh	0.17	sta:1:sta:0.17:0.17
-R	druid/restoration	55	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	55	280307	0	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12718	gear	3.1910000000000003	int:7:int:0.18:1.26,sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12719	gear	4.101	spi:7:spi:0.31:2.17,sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12720	gear	4.170999999999999	int:7:int:0.18:1.26,spi:7:spi:0.31:2.17,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12721	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12722	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12723	gear	2.001	int:7:int:0.18:1.26,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12724	gear	2.001	int:7:int:0.18:1.26,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12725	gear	2.911	spi:7:spi:0.31:2.17,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12726	gear	2.911	spi:7:spi:0.31:2.17,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12727	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12728	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12729	gear	2.541	int:10:int:0.18:1.8,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12730	gear	3.841	spi:10:spi:0.31:3.1,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12731	gear	2.4410000000000003	sta:10:sta:0.17:1.7,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12732	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12733	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12734	gear	12.741	sp:12:sp:1:12,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12735	gear	7.741	spDmg:7:sp:1:7,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12736	gear	0.741	armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12740	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12741	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12742	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12743	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12744	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12745	gear	6.680999999999999	int:7:int:0.18:1.26,sta:4:sta:0.17:0.68,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12746	gear	7.241	int:7:int:0.18:1.26,spi:4:spi:0.31:1.24,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12747	gear	7.170999999999999	spi:4:spi:0.31:1.24,sta:7:sta:0.17:1.19,sp:4:sp:1:4,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12748	gear	4.651	int:4:int:0.18:0.72,sta:7:sta:0.17:1.19,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12749	gear	5.241	int:7:int:0.18:1.26,spi:4:spi:0.31:1.24,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12750	gear	5.170999999999999	spi:4:spi:0.31:1.24,sta:7:sta:0.17:1.19,spDmg:2:sp:1:2,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12751	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12752	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12753	gear	1.931	sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12755	gear	5.931	sp:4:sp:1:4,sta:7:sta:0.17:1.19,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12756	gear	14.460999999999999	spArcane:14:spArcane:0.98:13.72,armor:57:armor:0.013:0.741
-R	druid/restoration	55	280307	12760	gear	0.993	spNature:14:spNature:0.018:0.252,armor:57:armor:0.013:0.741
-R	druid/restoration	55	281657	0	gear	1.8599999999999999	spi:6:spi:0.31:1.86
-R	druid/restoration	55	284668	0	oh	0.30999999999999983	sta:-5:sta:0.17:-0.85,mp5:2:mp5:0.58:1.16
+R	druid/restoration	55	271673	0	gear	0.026	armor:2:armor:0.013:0.026
+R	druid/restoration	55	273137	0	oh	3.51	spDmg:3:sp:1:3,sta:3:sta:0.17:0.51
+R	druid/restoration	55	274756	0	gear	3.731	sta:13:sta:0.17:2.21,armor:117:armor:0.013:1.521
+R	druid/restoration	55	276745	0	gear	8.854	int:16:int:0.18:2.88,spi:16:spi:0.31:4.96,armor:78:armor:0.013:1.014
+R	druid/restoration	55	277980	0	oh	2.08	int:4:int:0.18:0.72,sta:8:sta:0.17:1.36
+R	druid/restoration	55	278664	0	mh	73.83	sta:22:sta:0.17:3.74,int:31:int:0.18:5.58,spi:21:spi:0.31:6.51,spDmg:58:sp:1:58
+R	druid/restoration	55	281539	0	gear	6.756	int:17:int:0.18:3.06,sta:17:sta:0.17:2.89,armor:62:armor:0.013:0.806
+R	druid/restoration	55	284323	0	gear	0.349	int:1:int:0.18:0.18,armor:13:armor:0.013:0.169
 R	druid/restoration	60	1315	0	gear	8.05	sta:10:sta:0.13:1.3,spi:15:spi:0.45:6.75
 R	druid/restoration	60	1808	0	gear	0.888	armor:74:armor:0.012:0.888
 R	druid/restoration	60	1990	0	mh	0.0	
@@ -10209,50 +9936,14 @@ R	druid/restoration	60	22397	0	ranged	0.0
 R	druid/restoration	60	251932	0	mh	0.0	
 R	druid/restoration	60	253953	0	gear	1.72	sta:10:sta:0.13:1.3,armor:35:armor:0.012:0.42
 R	druid/restoration	60	263405	0	gear	0.468	armor:39:armor:0.012:0.468
-R	druid/restoration	60	273297	0	mh	0.76	sta:4:sta:0.13:0.52,armor:20:armor:0.012:0.24
-R	druid/restoration	60	274759	0	gear	3.2	effect:1:Prototype Pathcarver (300s CD):3.2:3.2
-R	druid/restoration	60	276877	0	gear	4.328	sta:12:sta:0.13:1.56,int:8:int:0.25:2,armor:64:armor:0.012:0.768
-R	druid/restoration	60	278002	0	mh	0.13	sta:1:sta:0.13:0.13
-R	druid/restoration	60	278921	0	gear	19.0	sp:19:sp:1:19
-R	druid/restoration	60	280307	0	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12718	gear	3.3440000000000003	int:7:int:0.25:1.75,sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12719	gear	4.744	spi:7:spi:0.45:3.15,sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12720	gear	5.5840000000000005	int:7:int:0.25:1.75,spi:7:spi:0.45:3.15,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12721	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12722	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12723	gear	2.434	int:7:int:0.25:1.75,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12724	gear	2.434	int:7:int:0.25:1.75,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12725	gear	3.834	spi:7:spi:0.45:3.15,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12726	gear	3.834	spi:7:spi:0.45:3.15,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12727	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12728	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12729	gear	3.184	int:10:int:0.25:2.5,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12730	gear	5.184	spi:10:spi:0.45:4.5,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12731	gear	1.984	sta:10:sta:0.13:1.3,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12732	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12733	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12734	gear	12.684	sp:12:sp:1:12,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12735	gear	7.684	spDmg:7:sp:1:7,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12736	gear	0.684	armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12740	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12741	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12742	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12743	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12744	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12745	gear	6.954	int:7:int:0.25:1.75,sta:4:sta:0.13:0.52,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12746	gear	8.234	int:7:int:0.25:1.75,spi:4:spi:0.45:1.8,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12747	gear	7.394	spi:4:spi:0.45:1.8,sta:7:sta:0.13:0.91,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12748	gear	4.594	int:4:int:0.25:1,sta:7:sta:0.13:0.91,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12749	gear	6.234	int:7:int:0.25:1.75,spi:4:spi:0.45:1.8,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12750	gear	5.394	spi:4:spi:0.45:1.8,sta:7:sta:0.13:0.91,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12751	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12752	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12753	gear	1.594	sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12755	gear	5.594	sp:4:sp:1:4,sta:7:sta:0.13:0.91,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12756	gear	12.024	spArcane:14:spArcane:0.81:11.34,armor:57:armor:0.012:0.684
-R	druid/restoration	60	280307	12760	gear	3.204	spNature:14:spNature:0.18:2.52,armor:57:armor:0.012:0.684
-R	druid/restoration	60	281657	0	gear	2.7	spi:6:spi:0.45:2.7
-R	druid/restoration	60	284668	0	oh	1.1099999999999999	sta:-5:sta:0.13:-0.65,mp5:2:mp5:0.88:1.76
+R	druid/restoration	60	271673	0	gear	0.024	armor:2:armor:0.012:0.024
+R	druid/restoration	60	273137	0	oh	3.39	spDmg:3:sp:1:3,sta:3:sta:0.13:0.39
+R	druid/restoration	60	274756	0	gear	3.0940000000000003	sta:13:sta:0.13:1.69,armor:117:armor:0.012:1.404
+R	druid/restoration	60	276745	0	gear	12.136	int:16:int:0.25:4,spi:16:spi:0.45:7.2,armor:78:armor:0.012:0.936
+R	druid/restoration	60	277980	0	oh	2.04	int:4:int:0.25:1,sta:8:sta:0.13:1.04
+R	druid/restoration	60	278664	0	mh	78.06	sta:22:sta:0.13:2.86,int:31:int:0.25:7.75,spi:21:spi:0.45:9.45,spDmg:58:sp:1:58
+R	druid/restoration	60	281539	0	gear	7.204	int:17:int:0.25:4.25,sta:17:sta:0.13:2.21,armor:62:armor:0.012:0.744
+R	druid/restoration	60	284323	0	gear	0.406	int:1:int:0.25:0.25,armor:13:armor:0.012:0.156
 R	druid/feral	12	1315	0	gear	13.5	sta:10:sta:0.39:3.9,spi:15:spi:0.64:9.6
 R	druid/feral	12	1808	0	gear	3.7	armor:74:armor:0.05:3.7
 R	druid/feral	12	1990	0	mh	175.441	dps:24.71:dps:7.1:175.441
@@ -10445,50 +10136,14 @@ R	druid/feral	12	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	12	251932	0	mh	8.875	dps:1.25:dps:7.1:8.875
 R	druid/feral	12	253953	0	gear	5.65	sta:10:sta:0.39:3.9,armor:35:armor:0.05:1.75
 R	druid/feral	12	263405	0	gear	4.43	agi:2:agi:0.24:0.48,str:2:str:1:2,armor:39:armor:0.05:1.95
-R	druid/feral	12	273297	0	mh	110.835	sta:4:sta:0.39:1.56,armor:20:armor:0.05:1,dps:15.25:dps:7.1:108.275
-R	druid/feral	12	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	12	276877	0	gear	10.120000000000001	sta:12:sta:0.39:4.68,int:8:int:0.28:2.24,armor:64:armor:0.05:3.2
-R	druid/feral	12	278002	0	mh	43.345	sta:1:sta:0.39:0.39,dps:6.05:dps:7.1:42.955
-R	druid/feral	12	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	12	280307	0	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12718	gear	7.540000000000001	int:7:int:0.28:1.96,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12719	gear	10.06	spi:7:spi:0.64:4.48,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12720	gear	9.290000000000001	int:7:int:0.28:1.96,spi:7:spi:0.64:4.48,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12721	gear	7.26	agi:7:agi:0.24:1.68,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12722	gear	12.58	sta:7:sta:0.39:2.73,str:7:str:1:7,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12723	gear	11.81	int:7:int:0.28:1.96,str:7:str:1:7,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12724	gear	6.49	agi:7:agi:0.24:1.68,int:7:int:0.28:1.96,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12725	gear	14.33	spi:7:spi:0.64:4.48,str:7:str:1:7,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12726	gear	9.01	agi:7:agi:0.24:1.68,spi:7:spi:0.64:4.48,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12727	gear	11.53	agi:7:agi:0.24:1.68,str:7:str:1:7,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12728	gear	5.25	agi:10:agi:0.24:2.4,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12729	gear	5.65	int:10:int:0.28:2.8,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12730	gear	9.25	spi:10:spi:0.64:6.4,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12731	gear	6.75	sta:10:sta:0.39:3.9,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12732	gear	12.85	str:10:str:1:10,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12733	gear	12.85	ap:20:ap:0.5:10,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12734	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12735	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12736	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12740	gear	5.58	sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12741	gear	5.58	sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12742	gear	5.58	sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12743	gear	5.58	sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12744	gear	5.58	sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12745	gear	6.370000000000001	int:7:int:0.28:1.96,sta:4:sta:0.39:1.56,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12746	gear	7.370000000000001	int:7:int:0.28:1.96,spi:4:spi:0.64:2.56,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12747	gear	8.14	spi:4:spi:0.64:2.56,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12748	gear	6.7	int:4:int:0.28:1.12,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12749	gear	7.370000000000001	int:7:int:0.28:1.96,spi:4:spi:0.64:2.56,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12750	gear	8.14	spi:4:spi:0.64:2.56,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12751	gear	10.299999999999999	agi:3:agi:0.24:0.72,ap:8:ap:0.5:4,sta:7:sta:0.39:2.73,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12752	gear	9.54	agi:4:agi:0.24:0.96,sta:7:sta:0.39:2.73,str:3:str:1:3,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12753	gear	9.58	sta:7:sta:0.39:2.73,str:4:str:1:4,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12755	gear	9.58	sta:7:sta:0.39:2.73,str:4:str:1:4,armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12756	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	280307	12760	gear	2.85	armor:57:armor:0.05:2.85
-R	druid/feral	12	281657	0	gear	12.0	agi:9:agi:0.24:2.16,str:6:str:1:6,spi:6:spi:0.64:3.84
-R	druid/feral	12	284668	0	oh	-0.8300000000000001	sta:-5:sta:0.39:-1.95,mp5:2:mp5:0.56:1.12
+R	druid/feral	12	271673	0	gear	0.1	armor:2:armor:0.05:0.1
+R	druid/feral	12	273137	0	oh	1.17	sta:3:sta:0.39:1.17
+R	druid/feral	12	274756	0	gear	14.040000000000003	agi:13:agi:0.24:3.12,sta:13:sta:0.39:5.07,armor:117:armor:0.05:5.85
+R	druid/feral	12	276745	0	gear	18.62	int:16:int:0.28:4.48,spi:16:spi:0.64:10.24,armor:78:armor:0.05:3.9
+R	druid/feral	12	277980	0	oh	4.24	int:4:int:0.28:1.12,sta:8:sta:0.39:3.12
+R	druid/feral	12	278664	0	mh	354.53099999999995	sta:22:sta:0.39:8.58,int:31:int:0.28:8.68,spi:21:spi:0.64:13.44,dps:45.61:dps:7.1:323.831
+R	druid/feral	12	281539	0	gear	14.49	int:17:int:0.28:4.76,sta:17:sta:0.39:6.63,armor:62:armor:0.05:3.1
+R	druid/feral	12	284323	0	gear	0.93	int:1:int:0.28:0.28,armor:13:armor:0.05:0.65
 R	druid/feral	25	1315	0	gear	6.45	spi:15:spi:0.43:6.45
 R	druid/feral	25	1808	0	gear	1.406	armor:74:armor:0.019:1.406
 R	druid/feral	25	1990	0	mh	145.78900000000002	dps:24.71:dps:5.9:145.789
@@ -10681,50 +10336,14 @@ R	druid/feral	25	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	25	251932	0	mh	7.375	dps:1.25:dps:5.9:7.375
 R	druid/feral	25	253953	0	gear	0.665	armor:35:armor:0.019:0.665
 R	druid/feral	25	263405	0	gear	4.301	agi:2:agi:0.78:1.56,str:2:str:1:2,armor:39:armor:0.019:0.741
-R	druid/feral	25	273297	0	mh	90.355	armor:20:armor:0.019:0.38,dps:15.25:dps:5.9:89.975
-R	druid/feral	25	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	25	276877	0	gear	1.504	int:8:int:0.036:0.288,armor:64:armor:0.019:1.216
-R	druid/feral	25	278002	0	mh	35.695	dps:6.05:dps:5.9:35.695
-R	druid/feral	25	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	25	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12718	gear	1.335	int:7:int:0.036:0.252,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12719	gear	4.093	spi:7:spi:0.43:3.01,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12720	gear	4.345	int:7:int:0.036:0.252,spi:7:spi:0.43:3.01,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12721	gear	6.543	agi:7:agi:0.78:5.46,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12722	gear	8.083	str:7:str:1:7,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12723	gear	8.334999999999999	int:7:int:0.036:0.252,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12724	gear	6.795	agi:7:agi:0.78:5.46,int:7:int:0.036:0.252,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12725	gear	11.093	spi:7:spi:0.43:3.01,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12726	gear	9.552999999999999	agi:7:agi:0.78:5.46,spi:7:spi:0.43:3.01,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12727	gear	13.543000000000001	agi:7:agi:0.78:5.46,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12728	gear	8.883000000000001	agi:10:agi:0.78:7.8,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12729	gear	1.443	int:10:int:0.036:0.36,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12730	gear	5.383	spi:10:spi:0.43:4.3,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12731	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12732	gear	11.083	str:10:str:1:10,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12733	gear	11.083	ap:20:ap:0.5:10,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12740	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12741	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12742	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12743	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12744	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12745	gear	1.335	int:7:int:0.036:0.252,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12746	gear	3.0549999999999997	int:7:int:0.036:0.252,spi:4:spi:0.43:1.72,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12747	gear	2.803	spi:4:spi:0.43:1.72,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12748	gear	1.2269999999999999	int:4:int:0.036:0.144,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12749	gear	3.0549999999999997	int:7:int:0.036:0.252,spi:4:spi:0.43:1.72,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12750	gear	2.803	spi:4:spi:0.43:1.72,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12751	gear	7.423	agi:3:agi:0.78:2.34,ap:8:ap:0.5:4,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12752	gear	7.203	agi:4:agi:0.78:3.12,str:3:str:1:3,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12753	gear	5.083	str:4:str:1:4,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12755	gear	5.083	str:4:str:1:4,armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	druid/feral	25	281657	0	gear	15.6	agi:9:agi:0.78:7.02,str:6:str:1:6,spi:6:spi:0.43:2.58
-R	druid/feral	25	284668	0	oh	0.24	mp5:2:mp5:0.12:0.24
+R	druid/feral	25	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	druid/feral	25	273137	0	oh	0.0	
+R	druid/feral	25	274756	0	gear	12.363	agi:13:agi:0.78:10.14,armor:117:armor:0.019:2.223
+R	druid/feral	25	276745	0	gear	8.937999999999999	int:16:int:0.036:0.576,spi:16:spi:0.43:6.88,armor:78:armor:0.019:1.482
+R	druid/feral	25	277980	0	oh	0.144	int:4:int:0.036:0.144
+R	druid/feral	25	278664	0	mh	279.245	int:31:int:0.036:1.116,spi:21:spi:0.43:9.03,dps:45.61:dps:5.9:269.099
+R	druid/feral	25	281539	0	gear	1.79	int:17:int:0.036:0.612,armor:62:armor:0.019:1.178
+R	druid/feral	25	284323	0	gear	0.283	int:1:int:0.036:0.036,armor:13:armor:0.019:0.247
 R	druid/feral	34	1315	0	gear	6.0	spi:15:spi:0.4:6
 R	druid/feral	34	1808	0	gear	1.258	armor:74:armor:0.017:1.258
 R	druid/feral	34	1990	0	mh	130.963	dps:24.71:dps:5.3:130.963
@@ -10917,50 +10536,14 @@ R	druid/feral	34	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	34	251932	0	mh	6.625	dps:1.25:dps:5.3:6.625
 R	druid/feral	34	253953	0	gear	0.5950000000000001	armor:35:armor:0.017:0.595
 R	druid/feral	34	263405	0	gear	4.543	agi:2:agi:0.94:1.88,str:2:str:1:2,armor:39:armor:0.017:0.663
-R	druid/feral	34	273297	0	mh	81.165	armor:20:armor:0.017:0.34,dps:15.25:dps:5.3:80.825
-R	druid/feral	34	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	34	276877	0	gear	1.2240000000000002	int:8:int:0.017:0.136,armor:64:armor:0.017:1.088
-R	druid/feral	34	278002	0	mh	32.065	dps:6.05:dps:5.3:32.065
-R	druid/feral	34	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	34	280307	0	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12718	gear	1.088	int:7:int:0.017:0.119,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12719	gear	3.769	spi:7:spi:0.4:2.8,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12720	gear	3.888000000000001	int:7:int:0.017:0.119,spi:7:spi:0.4:2.8,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12721	gear	7.549	agi:7:agi:0.94:6.58,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12722	gear	7.969	str:7:str:1:7,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12723	gear	8.088	int:7:int:0.017:0.119,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12724	gear	7.668	agi:7:agi:0.94:6.58,int:7:int:0.017:0.119,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12725	gear	10.769	spi:7:spi:0.4:2.8,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12726	gear	10.349	agi:7:agi:0.94:6.58,spi:7:spi:0.4:2.8,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12727	gear	14.549	agi:7:agi:0.94:6.58,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12728	gear	10.368999999999998	agi:10:agi:0.94:9.4,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12729	gear	1.139	int:10:int:0.017:0.17,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12730	gear	4.969	spi:10:spi:0.4:4,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12731	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12732	gear	10.969	str:10:str:1:10,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12733	gear	10.969	ap:20:ap:0.5:10,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12734	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12735	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12736	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12740	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12741	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12742	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12743	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12744	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12745	gear	1.088	int:7:int:0.017:0.119,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12746	gear	2.688	int:7:int:0.017:0.119,spi:4:spi:0.4:1.6,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12747	gear	2.569	spi:4:spi:0.4:1.6,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12748	gear	1.0370000000000001	int:4:int:0.017:0.068,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12749	gear	2.688	int:7:int:0.017:0.119,spi:4:spi:0.4:1.6,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12750	gear	2.569	spi:4:spi:0.4:1.6,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12751	gear	7.789000000000001	agi:3:agi:0.94:2.82,ap:8:ap:0.5:4,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12752	gear	7.729	agi:4:agi:0.94:3.76,str:3:str:1:3,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12753	gear	4.969	str:4:str:1:4,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12755	gear	4.969	str:4:str:1:4,armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12756	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	280307	12760	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	druid/feral	34	281657	0	gear	16.86	agi:9:agi:0.94:8.46,str:6:str:1:6,spi:6:spi:0.4:2.4
-R	druid/feral	34	284668	0	oh	0.3	mp5:2:mp5:0.15:0.3
+R	druid/feral	34	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	druid/feral	34	273137	0	oh	0.0	
+R	druid/feral	34	274756	0	gear	14.209	agi:13:agi:0.94:12.22,armor:117:armor:0.017:1.989
+R	druid/feral	34	276745	0	gear	7.998000000000001	int:16:int:0.017:0.272,spi:16:spi:0.4:6.4,armor:78:armor:0.017:1.326
+R	druid/feral	34	277980	0	oh	0.068	int:4:int:0.017:0.068
+R	druid/feral	34	278664	0	mh	250.65999999999997	int:31:int:0.017:0.527,spi:21:spi:0.4:8.4,dps:45.61:dps:5.3:241.733
+R	druid/feral	34	281539	0	gear	1.343	int:17:int:0.017:0.289,armor:62:armor:0.017:1.054
+R	druid/feral	34	284323	0	gear	0.23800000000000004	int:1:int:0.017:0.017,armor:13:armor:0.017:0.221
 R	druid/feral	45	1315	0	gear	13.9	sta:10:sta:0.61:6.1,spi:15:spi:0.52:7.8
 R	druid/feral	45	1808	0	gear	1.998	armor:74:armor:0.027:1.998
 R	druid/feral	45	1990	0	mh	121.07900000000001	dps:24.71:dps:4.9:121.079
@@ -11153,50 +10736,14 @@ R	druid/feral	45	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	45	251932	0	mh	6.125	dps:1.25:dps:4.9:6.125
 R	druid/feral	45	253953	0	gear	7.045	sta:10:sta:0.61:6.1,armor:35:armor:0.027:0.945
 R	druid/feral	45	263405	0	gear	5.453	agi:2:agi:1.2:2.4,str:2:str:1:2,armor:39:armor:0.027:1.053
-R	druid/feral	45	273297	0	mh	77.70500000000001	sta:4:sta:0.61:2.44,armor:20:armor:0.027:0.54,dps:15.25:dps:4.9:74.725
-R	druid/feral	45	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	45	276877	0	gear	9.048	sta:12:sta:0.61:7.32,armor:64:armor:0.027:1.728
-R	druid/feral	45	278002	0	mh	30.255	sta:1:sta:0.61:0.61,dps:6.05:dps:4.9:29.645
-R	druid/feral	45	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	45	280307	0	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12718	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12719	gear	9.449	spi:7:spi:0.52:3.64,sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12720	gear	5.179	spi:7:spi:0.52:3.64,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12721	gear	14.209	agi:7:agi:1.2:8.4,sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12722	gear	12.809	sta:7:sta:0.61:4.27,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12723	gear	8.539	str:7:str:1:7,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12724	gear	9.939	agi:7:agi:1.2:8.4,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12725	gear	12.179	spi:7:spi:0.52:3.64,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12726	gear	13.579	agi:7:agi:1.2:8.4,spi:7:spi:0.52:3.64,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12727	gear	16.939	agi:7:agi:1.2:8.4,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12728	gear	13.539	agi:10:agi:1.2:12,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12729	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12730	gear	6.739	spi:10:spi:0.52:5.2,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12731	gear	7.638999999999999	sta:10:sta:0.61:6.1,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12732	gear	11.539	str:10:str:1:10,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12733	gear	11.539	ap:20:ap:0.5:10,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12734	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12735	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12736	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12740	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12741	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12742	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12743	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12744	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12745	gear	3.979	sta:4:sta:0.61:2.44,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12746	gear	3.6189999999999998	spi:4:spi:0.52:2.08,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12747	gear	7.888999999999999	spi:4:spi:0.52:2.08,sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12748	gear	5.808999999999999	sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12749	gear	3.6189999999999998	spi:4:spi:0.52:2.08,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12750	gear	7.888999999999999	spi:4:spi:0.52:2.08,sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12751	gear	13.408999999999999	agi:3:agi:1.2:3.6,ap:8:ap:0.5:4,sta:7:sta:0.61:4.27,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12752	gear	13.609	agi:4:agi:1.2:4.8,sta:7:sta:0.61:4.27,str:3:str:1:3,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12753	gear	9.809	sta:7:sta:0.61:4.27,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12755	gear	9.809	sta:7:sta:0.61:4.27,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12756	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	280307	12760	gear	1.539	armor:57:armor:0.027:1.539
-R	druid/feral	45	281657	0	gear	19.919999999999998	agi:9:agi:1.2:10.8,str:6:str:1:6,spi:6:spi:0.52:3.12
-R	druid/feral	45	284668	0	oh	-1.3299999999999998	sta:-5:sta:0.61:-3.05,mp5:2:mp5:0.86:1.72
+R	druid/feral	45	271673	0	gear	0.054	armor:2:armor:0.027:0.054
+R	druid/feral	45	273137	0	oh	1.83	sta:3:sta:0.61:1.83
+R	druid/feral	45	274756	0	gear	26.689	agi:13:agi:1.2:15.6,sta:13:sta:0.61:7.93,armor:117:armor:0.027:3.159
+R	druid/feral	45	276745	0	gear	10.426	spi:16:spi:0.52:8.32,armor:78:armor:0.027:2.106
+R	druid/feral	45	277980	0	oh	4.88	sta:8:sta:0.61:4.88
+R	druid/feral	45	278664	0	mh	247.829	sta:22:sta:0.61:13.42,spi:21:spi:0.52:10.92,dps:45.61:dps:4.9:223.489
+R	druid/feral	45	281539	0	gear	12.043999999999999	sta:17:sta:0.61:10.37,armor:62:armor:0.027:1.674
+R	druid/feral	45	284323	0	gear	0.351	armor:13:armor:0.027:0.351
 R	druid/feral	55	1315	0	gear	16.55	sta:10:sta:0.95:9.5,spi:15:spi:0.47:7.05
 R	druid/feral	55	1808	0	gear	2.516	armor:74:armor:0.034:2.516
 R	druid/feral	55	1990	0	mh	106.253	dps:24.71:dps:4.3:106.253
@@ -11389,50 +10936,14 @@ R	druid/feral	55	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	55	251932	0	mh	5.375	dps:1.25:dps:4.3:5.375
 R	druid/feral	55	253953	0	gear	10.69	sta:10:sta:0.95:9.5,armor:35:armor:0.034:1.19
 R	druid/feral	55	263405	0	gear	5.726000000000001	agi:2:agi:1.2:2.4,str:2:str:1:2,armor:39:armor:0.034:1.326
-R	druid/feral	55	273297	0	mh	70.055	sta:4:sta:0.95:3.8,armor:20:armor:0.034:0.68,dps:15.25:dps:4.3:65.575
-R	druid/feral	55	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	55	276877	0	gear	13.575999999999999	sta:12:sta:0.95:11.4,armor:64:armor:0.034:2.176
-R	druid/feral	55	278002	0	mh	26.964999999999996	sta:1:sta:0.95:0.95,dps:6.05:dps:4.3:26.015
-R	druid/feral	55	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	55	280307	0	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12718	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12719	gear	11.878	spi:7:spi:0.47:3.29,sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12720	gear	5.228	spi:7:spi:0.47:3.29,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12721	gear	16.988	agi:7:agi:1.2:8.4,sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12722	gear	15.588	sta:7:sta:0.95:6.65,str:7:str:1:7,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12723	gear	8.938	str:7:str:1:7,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12724	gear	10.338000000000001	agi:7:agi:1.2:8.4,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12725	gear	12.228	spi:7:spi:0.47:3.29,str:7:str:1:7,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12726	gear	13.628000000000002	agi:7:agi:1.2:8.4,spi:7:spi:0.47:3.29,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12727	gear	17.338	agi:7:agi:1.2:8.4,str:7:str:1:7,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12728	gear	13.938	agi:10:agi:1.2:12,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12729	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12730	gear	6.638	spi:10:spi:0.47:4.7,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12731	gear	11.438	sta:10:sta:0.95:9.5,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12732	gear	11.938	str:10:str:1:10,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12733	gear	10.938	ap:20:ap:0.45:9,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12734	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12735	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12736	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12740	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12741	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12742	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12743	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12744	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12745	gear	5.7379999999999995	sta:4:sta:0.95:3.8,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12746	gear	3.818	spi:4:spi:0.47:1.88,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12747	gear	10.468	spi:4:spi:0.47:1.88,sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12748	gear	8.588	sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12749	gear	3.818	spi:4:spi:0.47:1.88,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12750	gear	10.468	spi:4:spi:0.47:1.88,sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12751	gear	15.787999999999998	agi:3:agi:1.2:3.6,ap:8:ap:0.45:3.6,sta:7:sta:0.95:6.65,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12752	gear	16.387999999999998	agi:4:agi:1.2:4.8,sta:7:sta:0.95:6.65,str:3:str:1:3,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12753	gear	12.588	sta:7:sta:0.95:6.65,str:4:str:1:4,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12755	gear	12.588	sta:7:sta:0.95:6.65,str:4:str:1:4,armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12756	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	280307	12760	gear	1.9380000000000002	armor:57:armor:0.034:1.938
-R	druid/feral	55	281657	0	gear	19.619999999999997	agi:9:agi:1.2:10.8,str:6:str:1:6,spi:6:spi:0.47:2.82
-R	druid/feral	55	284668	0	oh	-3.17	sta:-5:sta:0.95:-4.75,mp5:2:mp5:0.79:1.58
+R	druid/feral	55	271673	0	gear	0.068	armor:2:armor:0.034:0.068
+R	druid/feral	55	273137	0	oh	2.8499999999999996	sta:3:sta:0.95:2.85
+R	druid/feral	55	274756	0	gear	31.928	agi:13:agi:1.2:15.6,sta:13:sta:0.95:12.35,armor:117:armor:0.034:3.978
+R	druid/feral	55	276745	0	gear	10.172	spi:16:spi:0.47:7.52,armor:78:armor:0.034:2.652
+R	druid/feral	55	277980	0	oh	7.6	sta:8:sta:0.95:7.6
+R	druid/feral	55	278664	0	mh	226.89299999999997	sta:22:sta:0.95:20.9,spi:21:spi:0.47:9.87,dps:45.61:dps:4.3:196.123
+R	druid/feral	55	281539	0	gear	18.258	sta:17:sta:0.95:16.15,armor:62:armor:0.034:2.108
+R	druid/feral	55	284323	0	gear	0.44200000000000006	armor:13:armor:0.034:0.442
 R	druid/feral	60	1315	0	gear	26.55	sta:10:sta:1.5:15,spi:15:spi:0.77:11.55
 R	druid/feral	60	1808	0	gear	3.9219999999999997	armor:74:armor:0.053:3.922
 R	druid/feral	60	1990	0	mh	98.84	dps:24.71:dps:4:98.84
@@ -11625,50 +11136,14 @@ R	druid/feral	60	22397	0	ranged	16.5	effect:1:Idol of Ferocity effect (sim):16.5
 R	druid/feral	60	251932	0	mh	5.0	dps:1.25:dps:4:5
 R	druid/feral	60	253953	0	gear	16.855	sta:10:sta:1.5:15,armor:35:armor:0.053:1.855
 R	druid/feral	60	263405	0	gear	6.667	agi:2:agi:1.3:2.6,str:2:str:1:2,armor:39:armor:0.053:2.067
-R	druid/feral	60	273297	0	mh	68.06	sta:4:sta:1.5:6,armor:20:armor:0.053:1.06,dps:15.25:dps:4:61
-R	druid/feral	60	274759	0	gear	3.1	effect:1:Prototype Pathcarver (300s CD):3.1:3.1
-R	druid/feral	60	276877	0	gear	21.392	sta:12:sta:1.5:18,armor:64:armor:0.053:3.392
-R	druid/feral	60	278002	0	mh	25.7	sta:1:sta:1.5:1.5,dps:6.05:dps:4:24.2
-R	druid/feral	60	278921	0	gear	16.0	str:16:str:1:16
-R	druid/feral	60	280307	0	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12718	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12719	gear	18.911	spi:7:spi:0.77:5.39,sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12720	gear	8.411000000000001	spi:7:spi:0.77:5.39,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12721	gear	22.621000000000002	agi:7:agi:1.3:9.1,sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12722	gear	20.521	sta:7:sta:1.5:10.5,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12723	gear	10.021	str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12724	gear	12.120999999999999	agi:7:agi:1.3:9.1,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12725	gear	15.411000000000001	spi:7:spi:0.77:5.39,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12726	gear	17.511	agi:7:agi:1.3:9.1,spi:7:spi:0.77:5.39,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12727	gear	19.121000000000002	agi:7:agi:1.3:9.1,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12728	gear	16.021	agi:10:agi:1.3:13,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12729	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12730	gear	10.721	spi:10:spi:0.77:7.7,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12731	gear	18.021	sta:10:sta:1.5:15,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12732	gear	13.021	str:10:str:1:10,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12733	gear	12.221	ap:20:ap:0.46:9.2,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12734	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12735	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12736	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12740	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12741	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12742	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12743	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12744	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12745	gear	9.021	sta:4:sta:1.5:6,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12746	gear	6.101	spi:4:spi:0.77:3.08,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12747	gear	16.601	spi:4:spi:0.77:3.08,sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12748	gear	13.521	sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12749	gear	6.101	spi:4:spi:0.77:3.08,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12750	gear	16.601	spi:4:spi:0.77:3.08,sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12751	gear	21.101	agi:3:agi:1.3:3.9,ap:8:ap:0.46:3.68,sta:7:sta:1.5:10.5,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12752	gear	21.721	agi:4:agi:1.3:5.2,sta:7:sta:1.5:10.5,str:3:str:1:3,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12753	gear	17.521	sta:7:sta:1.5:10.5,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12755	gear	17.521	sta:7:sta:1.5:10.5,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12756	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	280307	12760	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/feral	60	281657	0	gear	22.320000000000004	agi:9:agi:1.3:11.7,str:6:str:1:6,spi:6:spi:0.77:4.62
-R	druid/feral	60	284668	0	oh	-5.1	sta:-5:sta:1.5:-7.5,mp5:2:mp5:1.2:2.4
+R	druid/feral	60	271673	0	gear	0.106	armor:2:armor:0.053:0.106
+R	druid/feral	60	273137	0	oh	4.5	sta:3:sta:1.5:4.5
+R	druid/feral	60	274756	0	gear	42.601000000000006	agi:13:agi:1.3:16.9,sta:13:sta:1.5:19.5,armor:117:armor:0.053:6.201
+R	druid/feral	60	276745	0	gear	16.454	spi:16:spi:0.77:12.32,armor:78:armor:0.053:4.134
+R	druid/feral	60	277980	0	oh	12.0	sta:8:sta:1.5:12
+R	druid/feral	60	278664	0	mh	231.61	sta:22:sta:1.5:33,spi:21:spi:0.77:16.17,dps:45.61:dps:4:182.44
+R	druid/feral	60	281539	0	gear	28.786	sta:17:sta:1.5:25.5,armor:62:armor:0.053:3.286
+R	druid/feral	60	284323	0	gear	0.689	armor:13:armor:0.053:0.689
 R	druid/bear	12	1315	0	gear	11.0	sta:10:sta:0.47:4.7,spi:15:spi:0.42:6.3
 R	druid/bear	12	1808	0	gear	3.9219999999999997	armor:74:armor:0.053:3.922
 R	druid/bear	12	1990	0	mh	168.028	dps:24.71:dps:6.8:168.028
@@ -11861,50 +11336,14 @@ R	druid/bear	12	22397	0	ranged	0.0
 R	druid/bear	12	251932	0	mh	8.5	dps:1.25:dps:6.8:8.5
 R	druid/bear	12	253953	0	gear	6.555	sta:10:sta:0.47:4.7,armor:35:armor:0.053:1.855
 R	druid/bear	12	263405	0	gear	4.547	agi:2:agi:0.24:0.48,str:2:str:1:2,armor:39:armor:0.053:2.067
-R	druid/bear	12	273297	0	mh	106.64	sta:4:sta:0.47:1.88,armor:20:armor:0.053:1.06,dps:15.25:dps:6.8:103.7
-R	druid/bear	12	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	12	276877	0	gear	9.911999999999999	sta:12:sta:0.47:5.64,int:8:int:0.11:0.88,armor:64:armor:0.053:3.392
-R	druid/bear	12	278002	0	mh	41.61	sta:1:sta:0.47:0.47,dps:6.05:dps:6.8:41.14
-R	druid/bear	12	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	12	280307	0	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12718	gear	7.081	int:7:int:0.11:0.77,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12719	gear	9.251000000000001	spi:7:spi:0.42:2.94,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12720	gear	6.731	int:7:int:0.11:0.77,spi:7:spi:0.42:2.94,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12721	gear	7.991	agi:7:agi:0.24:1.68,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12722	gear	13.311	sta:7:sta:0.47:3.29,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12723	gear	10.791	int:7:int:0.11:0.77,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12724	gear	5.471	agi:7:agi:0.24:1.68,int:7:int:0.11:0.77,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12725	gear	12.960999999999999	spi:7:spi:0.42:2.94,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12726	gear	7.641	agi:7:agi:0.24:1.68,spi:7:spi:0.42:2.94,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12727	gear	11.701	agi:7:agi:0.24:1.68,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12728	gear	5.420999999999999	agi:10:agi:0.24:2.4,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12729	gear	4.121	int:10:int:0.11:1.1,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12730	gear	7.221	spi:10:spi:0.42:4.2,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12731	gear	7.720999999999999	sta:10:sta:0.47:4.7,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12732	gear	13.021	str:10:str:1:10,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12733	gear	13.021	ap:20:ap:0.5:10,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12734	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12735	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12736	gear	3.525	defense:7:defense:0.072:0.504,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12740	gear	6.311	sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12741	gear	6.311	sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12742	gear	6.311	sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12743	gear	6.311	sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12744	gear	6.311	sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12745	gear	5.670999999999999	int:7:int:0.11:0.77,sta:4:sta:0.47:1.88,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12746	gear	5.471	int:7:int:0.11:0.77,spi:4:spi:0.42:1.68,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12747	gear	7.991	spi:4:spi:0.42:1.68,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12748	gear	6.7509999999999994	int:4:int:0.11:0.44,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12749	gear	5.471	int:7:int:0.11:0.77,spi:4:spi:0.42:1.68,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12750	gear	7.991	spi:4:spi:0.42:1.68,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12751	gear	11.030999999999999	agi:3:agi:0.24:0.72,ap:8:ap:0.5:4,sta:7:sta:0.47:3.29,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12752	gear	10.271	agi:4:agi:0.24:0.96,sta:7:sta:0.47:3.29,str:3:str:1:3,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12753	gear	10.455	defense:2:defense:0.072:0.144,sta:7:sta:0.47:3.29,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12755	gear	10.311	sta:7:sta:0.47:3.29,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12756	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/bear	12	280307	12760	gear	3.021	armor:57:armor:0.053:3.021
-R	druid/bear	12	281657	0	gear	10.68	agi:9:agi:0.24:2.16,str:6:str:1:6,spi:6:spi:0.42:2.52
-R	druid/bear	12	284668	0	oh	-1.6099999999999997	sta:-5:sta:0.47:-2.35,mp5:2:mp5:0.37:0.74
+R	druid/bear	12	271673	0	gear	0.106	armor:2:armor:0.053:0.106
+R	druid/bear	12	273137	0	oh	1.41	sta:3:sta:0.47:1.41
+R	druid/bear	12	274756	0	gear	15.431000000000001	agi:13:agi:0.24:3.12,sta:13:sta:0.47:6.11,armor:117:armor:0.053:6.201
+R	druid/bear	12	276745	0	gear	12.614	int:16:int:0.11:1.76,spi:16:spi:0.42:6.72,armor:78:armor:0.053:4.134
+R	druid/bear	12	277980	0	oh	4.2	int:4:int:0.11:0.44,sta:8:sta:0.47:3.76
+R	druid/bear	12	278664	0	mh	332.71799999999996	sta:22:sta:0.47:10.34,int:31:int:0.11:3.41,spi:21:spi:0.42:8.82,dps:45.61:dps:6.8:310.148
+R	druid/bear	12	281539	0	gear	13.145999999999999	int:17:int:0.11:1.87,sta:17:sta:0.47:7.99,armor:62:armor:0.053:3.286
+R	druid/bear	12	284323	0	gear	0.7989999999999999	int:1:int:0.11:0.11,armor:13:armor:0.053:0.689
 R	druid/bear	25	1315	0	gear	4.35	spi:15:spi:0.29:4.35
 R	druid/bear	25	1808	0	gear	2.442	armor:74:armor:0.033:2.442
 R	druid/bear	25	1990	0	mh	150.731	dps:24.71:dps:6.1:150.731
@@ -12097,50 +11536,14 @@ R	druid/bear	25	22397	0	ranged	0.0
 R	druid/bear	25	251932	0	mh	7.625	dps:1.25:dps:6.1:7.625
 R	druid/bear	25	253953	0	gear	1.155	armor:35:armor:0.033:1.155
 R	druid/bear	25	263405	0	gear	3.827	agi:2:agi:0.27:0.54,str:2:str:1:2,armor:39:armor:0.033:1.287
-R	druid/bear	25	273297	0	mh	93.68499999999999	armor:20:armor:0.033:0.66,dps:15.25:dps:6.1:93.025
-R	druid/bear	25	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	25	276877	0	gear	2.568	int:8:int:0.057:0.456,armor:64:armor:0.033:2.112
-R	druid/bear	25	278002	0	mh	36.904999999999994	dps:6.05:dps:6.1:36.905
-R	druid/bear	25	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	25	280307	0	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12718	gear	2.2800000000000002	int:7:int:0.057:0.399,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12719	gear	3.9109999999999996	spi:7:spi:0.29:2.03,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12720	gear	4.31	int:7:int:0.057:0.399,spi:7:spi:0.29:2.03,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12721	gear	3.771	agi:7:agi:0.27:1.89,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12722	gear	8.881	str:7:str:1:7,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12723	gear	9.28	int:7:int:0.057:0.399,str:7:str:1:7,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12724	gear	4.17	agi:7:agi:0.27:1.89,int:7:int:0.057:0.399,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12725	gear	10.911	spi:7:spi:0.29:2.03,str:7:str:1:7,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12726	gear	5.801	agi:7:agi:0.27:1.89,spi:7:spi:0.29:2.03,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12727	gear	10.771	agi:7:agi:0.27:1.89,str:7:str:1:7,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12728	gear	4.581	agi:10:agi:0.27:2.7,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12729	gear	2.451	int:10:int:0.057:0.57,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12730	gear	4.781	spi:10:spi:0.29:2.9,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12731	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12732	gear	11.881	str:10:str:1:10,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12733	gear	11.881	ap:20:ap:0.5:10,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12734	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12735	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12736	gear	2.336	defense:7:defense:0.065:0.455,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12740	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12741	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12742	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12743	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12744	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12745	gear	2.2800000000000002	int:7:int:0.057:0.399,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12746	gear	3.44	int:7:int:0.057:0.399,spi:4:spi:0.29:1.16,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12747	gear	3.041	spi:4:spi:0.29:1.16,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12748	gear	2.109	int:4:int:0.057:0.228,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12749	gear	3.44	int:7:int:0.057:0.399,spi:4:spi:0.29:1.16,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12750	gear	3.041	spi:4:spi:0.29:1.16,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12751	gear	6.691000000000001	agi:3:agi:0.27:0.81,ap:8:ap:0.5:4,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12752	gear	5.961	agi:4:agi:0.27:1.08,str:3:str:1:3,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12753	gear	6.011	defense:2:defense:0.065:0.13,str:4:str:1:4,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12755	gear	5.881	str:4:str:1:4,armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12756	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	280307	12760	gear	1.881	armor:57:armor:0.033:1.881
-R	druid/bear	25	281657	0	gear	10.17	agi:9:agi:0.27:2.43,str:6:str:1:6,spi:6:spi:0.29:1.74
-R	druid/bear	25	284668	0	oh	0.196	mp5:2:mp5:0.098:0.196
+R	druid/bear	25	271673	0	gear	0.066	armor:2:armor:0.033:0.066
+R	druid/bear	25	273137	0	oh	0.0	
+R	druid/bear	25	274756	0	gear	7.371	agi:13:agi:0.27:3.51,armor:117:armor:0.033:3.861
+R	druid/bear	25	276745	0	gear	8.126	int:16:int:0.057:0.912,spi:16:spi:0.29:4.64,armor:78:armor:0.033:2.574
+R	druid/bear	25	277980	0	oh	0.228	int:4:int:0.057:0.228
+R	druid/bear	25	278664	0	mh	286.07800000000003	int:31:int:0.057:1.767,spi:21:spi:0.29:6.09,dps:45.61:dps:6.1:278.221
+R	druid/bear	25	281539	0	gear	3.0150000000000006	int:17:int:0.057:0.969,armor:62:armor:0.033:2.046
+R	druid/bear	25	284323	0	gear	0.48600000000000004	int:1:int:0.057:0.057,armor:13:armor:0.033:0.429
 R	druid/bear	34	1315	0	gear	3.75	spi:15:spi:0.25:3.75
 R	druid/bear	34	1808	0	gear	2.294	armor:74:armor:0.031:2.294
 R	druid/bear	34	1990	0	mh	153.202	dps:24.71:dps:6.2:153.202
@@ -12333,50 +11736,14 @@ R	druid/bear	34	22397	0	ranged	0.0
 R	druid/bear	34	251932	0	mh	7.75	dps:1.25:dps:6.2:7.75
 R	druid/bear	34	253953	0	gear	1.085	armor:35:armor:0.031:1.085
 R	druid/bear	34	263405	0	gear	4.149	agi:2:agi:0.47:0.94,str:2:str:1:2,armor:39:armor:0.031:1.209
-R	druid/bear	34	273297	0	mh	95.17	armor:20:armor:0.031:0.62,dps:15.25:dps:6.2:94.55
-R	druid/bear	34	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	34	276877	0	gear	2.008	int:8:int:0.003:0.024,armor:64:armor:0.031:1.984
-R	druid/bear	34	278002	0	mh	37.51	dps:6.05:dps:6.2:37.51
-R	druid/bear	34	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	34	280307	0	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12718	gear	1.7879999999999998	int:7:int:0.003:0.021,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12719	gear	3.517	spi:7:spi:0.25:1.75,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12720	gear	3.538	int:7:int:0.003:0.021,spi:7:spi:0.25:1.75,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12721	gear	5.057	agi:7:agi:0.47:3.29,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12722	gear	8.767	str:7:str:1:7,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12723	gear	8.788	int:7:int:0.003:0.021,str:7:str:1:7,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12724	gear	5.077999999999999	agi:7:agi:0.47:3.29,int:7:int:0.003:0.021,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12725	gear	10.517	spi:7:spi:0.25:1.75,str:7:str:1:7,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12726	gear	6.807	agi:7:agi:0.47:3.29,spi:7:spi:0.25:1.75,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12727	gear	12.056999999999999	agi:7:agi:0.47:3.29,str:7:str:1:7,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12728	gear	6.466999999999999	agi:10:agi:0.47:4.7,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12729	gear	1.797	int:10:int:0.003:0.03,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12730	gear	4.2669999999999995	spi:10:spi:0.25:2.5,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12731	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12732	gear	11.767	str:10:str:1:10,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12733	gear	11.767	ap:20:ap:0.5:10,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12734	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12735	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12736	gear	2.3129999999999997	defense:7:defense:0.078:0.546,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12740	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12741	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12742	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12743	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12744	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12745	gear	1.7879999999999998	int:7:int:0.003:0.021,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12746	gear	2.788	int:7:int:0.003:0.021,spi:4:spi:0.25:1,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12747	gear	2.767	spi:4:spi:0.25:1,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12748	gear	1.779	int:4:int:0.003:0.012,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12749	gear	2.788	int:7:int:0.003:0.021,spi:4:spi:0.25:1,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12750	gear	2.767	spi:4:spi:0.25:1,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12751	gear	7.177	agi:3:agi:0.47:1.41,ap:8:ap:0.5:4,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12752	gear	6.647	agi:4:agi:0.47:1.88,str:3:str:1:3,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12753	gear	5.923	defense:2:defense:0.078:0.156,str:4:str:1:4,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12755	gear	5.7669999999999995	str:4:str:1:4,armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12756	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	280307	12760	gear	1.767	armor:57:armor:0.031:1.767
-R	druid/bear	34	281657	0	gear	11.73	agi:9:agi:0.47:4.23,str:6:str:1:6,spi:6:spi:0.25:1.5
-R	druid/bear	34	284668	0	oh	0.26	mp5:2:mp5:0.13:0.26
+R	druid/bear	34	271673	0	gear	0.062	armor:2:armor:0.031:0.062
+R	druid/bear	34	273137	0	oh	0.0	
+R	druid/bear	34	274756	0	gear	9.736999999999998	agi:13:agi:0.47:6.11,armor:117:armor:0.031:3.627
+R	druid/bear	34	276745	0	gear	6.466	int:16:int:0.003:0.048,spi:16:spi:0.25:4,armor:78:armor:0.031:2.418
+R	druid/bear	34	277980	0	oh	0.012	int:4:int:0.003:0.012
+R	druid/bear	34	278664	0	mh	288.125	int:31:int:0.003:0.093,spi:21:spi:0.25:5.25,dps:45.61:dps:6.2:282.782
+R	druid/bear	34	281539	0	gear	1.9729999999999999	int:17:int:0.003:0.051,armor:62:armor:0.031:1.922
+R	druid/bear	34	284323	0	gear	0.406	int:1:int:0.003:0.003,armor:13:armor:0.031:0.403
 R	druid/bear	45	1315	0	gear	3.8200000000000003	sta:10:sta:0.037:0.37,spi:15:spi:0.23:3.45
 R	druid/bear	45	1808	0	gear	2.2199999999999998	armor:74:armor:0.03:2.22
 R	druid/bear	45	1990	0	mh	153.202	dps:24.71:dps:6.2:153.202
@@ -12569,50 +11936,14 @@ R	druid/bear	45	22397	0	ranged	0.0
 R	druid/bear	45	251932	0	mh	7.75	dps:1.25:dps:6.2:7.75
 R	druid/bear	45	253953	0	gear	1.42	sta:10:sta:0.037:0.37,armor:35:armor:0.03:1.05
 R	druid/bear	45	263405	0	gear	4.45	agi:2:agi:0.64:1.28,str:2:str:1:2,armor:39:armor:0.03:1.17
-R	druid/bear	45	273297	0	mh	95.298	sta:4:sta:0.037:0.148,armor:20:armor:0.03:0.6,dps:15.25:dps:6.2:94.55
-R	druid/bear	45	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	45	276877	0	gear	2.508	sta:12:sta:0.037:0.444,int:8:int:0.018:0.144,armor:64:armor:0.03:1.92
-R	druid/bear	45	278002	0	mh	37.547	sta:1:sta:0.037:0.037,dps:6.05:dps:6.2:37.51
-R	druid/bear	45	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	45	280307	0	gear	1.71	armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12718	gear	2.0949999999999998	int:7:int:0.018:0.126,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12719	gear	3.579	spi:7:spi:0.23:1.61,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12720	gear	3.446	int:7:int:0.018:0.126,spi:7:spi:0.23:1.61,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12721	gear	6.449000000000001	agi:7:agi:0.64:4.48,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12722	gear	8.969000000000001	sta:7:sta:0.037:0.259,str:7:str:1:7,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12723	gear	8.836	int:7:int:0.018:0.126,str:7:str:1:7,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12724	gear	6.316000000000001	agi:7:agi:0.64:4.48,int:7:int:0.018:0.126,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12725	gear	10.32	spi:7:spi:0.23:1.61,str:7:str:1:7,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12726	gear	7.800000000000001	agi:7:agi:0.64:4.48,spi:7:spi:0.23:1.61,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12727	gear	13.190000000000001	agi:7:agi:0.64:4.48,str:7:str:1:7,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12728	gear	8.11	agi:10:agi:0.64:6.4,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12729	gear	1.89	int:10:int:0.018:0.18,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12730	gear	4.01	spi:10:spi:0.23:2.3,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12731	gear	2.08	sta:10:sta:0.037:0.37,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12732	gear	11.71	str:10:str:1:10,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12733	gear	11.71	ap:20:ap:0.5:10,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12734	gear	1.71	armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12735	gear	1.71	armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12736	gear	2.2279999999999998	defense:7:defense:0.074:0.518,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12740	gear	1.9689999999999999	sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12741	gear	1.9689999999999999	sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12742	gear	1.9689999999999999	sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12743	gear	1.9689999999999999	sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12744	gear	1.9689999999999999	sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12745	gear	1.984	int:7:int:0.018:0.126,sta:4:sta:0.037:0.148,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12746	gear	2.7560000000000002	int:7:int:0.018:0.126,spi:4:spi:0.23:0.92,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12747	gear	2.8890000000000002	spi:4:spi:0.23:0.92,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12748	gear	2.041	int:4:int:0.018:0.072,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12749	gear	2.7560000000000002	int:7:int:0.018:0.126,spi:4:spi:0.23:0.92,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12750	gear	2.8890000000000002	spi:4:spi:0.23:0.92,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12751	gear	7.889	agi:3:agi:0.64:1.92,ap:8:ap:0.5:4,sta:7:sta:0.037:0.259,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12752	gear	7.529	agi:4:agi:0.64:2.56,sta:7:sta:0.037:0.259,str:3:str:1:3,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12753	gear	6.117	defense:2:defense:0.074:0.148,sta:7:sta:0.037:0.259,str:4:str:1:4,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12755	gear	5.969	sta:7:sta:0.037:0.259,str:4:str:1:4,armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12756	gear	1.71	armor:57:armor:0.03:1.71
-R	druid/bear	45	280307	12760	gear	1.71	armor:57:armor:0.03:1.71
-R	druid/bear	45	281657	0	gear	13.14	agi:9:agi:0.64:5.76,str:6:str:1:6,spi:6:spi:0.23:1.38
-R	druid/bear	45	284668	0	oh	0.07500000000000001	sta:-5:sta:0.037:-0.185,mp5:2:mp5:0.13:0.26
+R	druid/bear	45	271673	0	gear	0.06	armor:2:armor:0.03:0.06
+R	druid/bear	45	273137	0	oh	0.11099999999999999	sta:3:sta:0.037:0.111
+R	druid/bear	45	274756	0	gear	12.311	agi:13:agi:0.64:8.32,sta:13:sta:0.037:0.481,armor:117:armor:0.03:3.51
+R	druid/bear	45	276745	0	gear	6.308	int:16:int:0.018:0.288,spi:16:spi:0.23:3.68,armor:78:armor:0.03:2.34
+R	druid/bear	45	277980	0	oh	0.368	int:4:int:0.018:0.072,sta:8:sta:0.037:0.296
+R	druid/bear	45	278664	0	mh	288.984	sta:22:sta:0.037:0.814,int:31:int:0.018:0.558,spi:21:spi:0.23:4.83,dps:45.61:dps:6.2:282.782
+R	druid/bear	45	281539	0	gear	2.795	int:17:int:0.018:0.306,sta:17:sta:0.037:0.629,armor:62:armor:0.03:1.86
+R	druid/bear	45	284323	0	gear	0.40800000000000003	int:1:int:0.018:0.018,armor:13:armor:0.03:0.39
 R	druid/bear	55	1315	0	gear	3.3	sta:10:sta:0.09:0.9,spi:15:spi:0.16:2.4
 R	druid/bear	55	1808	0	gear	2.072	armor:74:armor:0.028:2.072
 R	druid/bear	55	1990	0	mh	153.202	dps:24.71:dps:6.2:153.202
@@ -12805,50 +12136,14 @@ R	druid/bear	55	22397	0	ranged	0.0
 R	druid/bear	55	251932	0	mh	7.75	dps:1.25:dps:6.2:7.75
 R	druid/bear	55	253953	0	gear	1.88	sta:10:sta:0.09:0.9,armor:35:armor:0.028:0.98
 R	druid/bear	55	263405	0	gear	4.412000000000001	agi:2:agi:0.66:1.32,str:2:str:1:2,armor:39:armor:0.028:1.092
-R	druid/bear	55	273297	0	mh	95.47	sta:4:sta:0.09:0.36,armor:20:armor:0.028:0.56,dps:15.25:dps:6.2:94.55
-R	druid/bear	55	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	55	276877	0	gear	3.216	sta:12:sta:0.09:1.08,int:8:int:0.043:0.344,armor:64:armor:0.028:1.792
-R	druid/bear	55	278002	0	mh	37.6	sta:1:sta:0.09:0.09,dps:6.05:dps:6.2:37.51
-R	druid/bear	55	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	55	280307	0	gear	1.596	armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12718	gear	2.527	int:7:int:0.043:0.301,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12719	gear	3.346	spi:7:spi:0.16:1.12,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12720	gear	3.0170000000000003	int:7:int:0.043:0.301,spi:7:spi:0.16:1.12,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12721	gear	6.846	agi:7:agi:0.66:4.62,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12722	gear	9.225999999999999	sta:7:sta:0.09:0.63,str:7:str:1:7,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12723	gear	8.897	int:7:int:0.043:0.301,str:7:str:1:7,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12724	gear	6.517	agi:7:agi:0.66:4.62,int:7:int:0.043:0.301,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12725	gear	9.716000000000001	spi:7:spi:0.16:1.12,str:7:str:1:7,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12726	gear	7.336	agi:7:agi:0.66:4.62,spi:7:spi:0.16:1.12,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12727	gear	13.216000000000001	agi:7:agi:0.66:4.62,str:7:str:1:7,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12728	gear	8.196000000000002	agi:10:agi:0.66:6.6,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12729	gear	2.026	int:10:int:0.043:0.43,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12730	gear	3.196	spi:10:spi:0.16:1.6,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12731	gear	2.496	sta:10:sta:0.09:0.9,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12732	gear	11.596	str:10:str:1:10,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12733	gear	11.596	ap:20:ap:0.5:10,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12734	gear	1.596	armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12735	gear	1.596	armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12736	gear	2.044	defense:7:defense:0.064:0.448,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12740	gear	2.226	sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12741	gear	2.226	sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12742	gear	2.226	sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12743	gear	2.226	sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12744	gear	2.226	sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12745	gear	2.257	int:7:int:0.043:0.301,sta:4:sta:0.09:0.36,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12746	gear	2.537	int:7:int:0.043:0.301,spi:4:spi:0.16:0.64,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12747	gear	2.866	spi:4:spi:0.16:0.64,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12748	gear	2.398	int:4:int:0.043:0.172,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12749	gear	2.537	int:7:int:0.043:0.301,spi:4:spi:0.16:0.64,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12750	gear	2.866	spi:4:spi:0.16:0.64,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12751	gear	8.206	agi:3:agi:0.66:1.98,ap:8:ap:0.5:4,sta:7:sta:0.09:0.63,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12752	gear	7.866	agi:4:agi:0.66:2.64,sta:7:sta:0.09:0.63,str:3:str:1:3,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12753	gear	6.354	defense:2:defense:0.064:0.128,sta:7:sta:0.09:0.63,str:4:str:1:4,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12755	gear	6.226	sta:7:sta:0.09:0.63,str:4:str:1:4,armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12756	gear	1.596	armor:57:armor:0.028:1.596
-R	druid/bear	55	280307	12760	gear	1.596	armor:57:armor:0.028:1.596
-R	druid/bear	55	281657	0	gear	12.900000000000002	agi:9:agi:0.66:5.94,str:6:str:1:6,spi:6:spi:0.16:0.96
-R	druid/bear	55	284668	0	oh	-0.14999999999999997	sta:-5:sta:0.09:-0.45,mp5:2:mp5:0.15:0.3
+R	druid/bear	55	271673	0	gear	0.056	armor:2:armor:0.028:0.056
+R	druid/bear	55	273137	0	oh	0.27	sta:3:sta:0.09:0.27
+R	druid/bear	55	274756	0	gear	13.026	agi:13:agi:0.66:8.58,sta:13:sta:0.09:1.17,armor:117:armor:0.028:3.276
+R	druid/bear	55	276745	0	gear	5.432	int:16:int:0.043:0.688,spi:16:spi:0.16:2.56,armor:78:armor:0.028:2.184
+R	druid/bear	55	277980	0	oh	0.8919999999999999	int:4:int:0.043:0.172,sta:8:sta:0.09:0.72
+R	druid/bear	55	278664	0	mh	289.455	sta:22:sta:0.09:1.98,int:31:int:0.043:1.333,spi:21:spi:0.16:3.36,dps:45.61:dps:6.2:282.782
+R	druid/bear	55	281539	0	gear	3.997	int:17:int:0.043:0.731,sta:17:sta:0.09:1.53,armor:62:armor:0.028:1.736
+R	druid/bear	55	284323	0	gear	0.407	int:1:int:0.043:0.043,armor:13:armor:0.028:0.364
 R	druid/bear	60	1315	0	gear	2.77	sta:10:sta:0.037:0.37,spi:15:spi:0.16:2.4
 R	druid/bear	60	1808	0	gear	1.776	armor:74:armor:0.024:1.776
 R	druid/bear	60	1990	0	mh	153.202	dps:24.71:dps:6.2:153.202
@@ -13041,50 +12336,14 @@ R	druid/bear	60	22397	0	ranged	0.0
 R	druid/bear	60	251932	0	mh	7.75	dps:1.25:dps:6.2:7.75
 R	druid/bear	60	253953	0	gear	1.21	sta:10:sta:0.037:0.37,armor:35:armor:0.024:0.84
 R	druid/bear	60	263405	0	gear	4.296	agi:2:agi:0.68:1.36,str:2:str:1:2,armor:39:armor:0.024:0.936
-R	druid/bear	60	273297	0	mh	95.178	sta:4:sta:0.037:0.148,armor:20:armor:0.024:0.48,dps:15.25:dps:6.2:94.55
-R	druid/bear	60	274759	0	gear	6.6	effect:1:Prototype Pathcarver (300s CD):6.6:6.6
-R	druid/bear	60	276877	0	gear	2.2039999999999997	sta:12:sta:0.037:0.444,int:8:int:0.028:0.224,armor:64:armor:0.024:1.536
-R	druid/bear	60	278002	0	mh	37.547	sta:1:sta:0.037:0.037,dps:6.05:dps:6.2:37.51
-R	druid/bear	60	278921	0	gear	16.0	str:16:str:1:16
-R	druid/bear	60	280307	0	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12718	gear	1.8230000000000002	int:7:int:0.028:0.196,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12719	gear	2.747	spi:7:spi:0.16:1.12,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12720	gear	2.684	int:7:int:0.028:0.196,spi:7:spi:0.16:1.12,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12721	gear	6.387000000000001	agi:7:agi:0.68:4.76,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12722	gear	8.627	sta:7:sta:0.037:0.259,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12723	gear	8.564	int:7:int:0.028:0.196,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12724	gear	6.324000000000001	agi:7:agi:0.68:4.76,int:7:int:0.028:0.196,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12725	gear	9.488000000000001	spi:7:spi:0.16:1.12,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12726	gear	7.248000000000001	agi:7:agi:0.68:4.76,spi:7:spi:0.16:1.12,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12727	gear	13.128000000000002	agi:7:agi:0.68:4.76,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12728	gear	8.168000000000001	agi:10:agi:0.68:6.8,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12729	gear	1.6480000000000001	int:10:int:0.028:0.28,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12730	gear	2.968	spi:10:spi:0.16:1.6,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12731	gear	1.738	sta:10:sta:0.037:0.37,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12732	gear	11.368	str:10:str:1:10,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12733	gear	11.368	ap:20:ap:0.5:10,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12734	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12735	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12736	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12740	gear	1.6270000000000002	sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12741	gear	1.6270000000000002	sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12742	gear	1.6270000000000002	sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12743	gear	1.6270000000000002	sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12744	gear	1.6270000000000002	sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12745	gear	1.7120000000000002	int:7:int:0.028:0.196,sta:4:sta:0.037:0.148,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12746	gear	2.204	int:7:int:0.028:0.196,spi:4:spi:0.16:0.64,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12747	gear	2.2670000000000003	spi:4:spi:0.16:0.64,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12748	gear	1.739	int:4:int:0.028:0.112,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12749	gear	2.204	int:7:int:0.028:0.196,spi:4:spi:0.16:0.64,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12750	gear	2.2670000000000003	spi:4:spi:0.16:0.64,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12751	gear	7.667000000000001	agi:3:agi:0.68:2.04,ap:8:ap:0.5:4,sta:7:sta:0.037:0.259,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12752	gear	7.347	agi:4:agi:0.68:2.72,sta:7:sta:0.037:0.259,str:3:str:1:3,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12753	gear	5.627000000000001	sta:7:sta:0.037:0.259,str:4:str:1:4,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12755	gear	5.627000000000001	sta:7:sta:0.037:0.259,str:4:str:1:4,armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12756	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	280307	12760	gear	1.368	armor:57:armor:0.024:1.368
-R	druid/bear	60	281657	0	gear	13.080000000000002	agi:9:agi:0.68:6.12,str:6:str:1:6,spi:6:spi:0.16:0.96
-R	druid/bear	60	284668	0	oh	0.135	sta:-5:sta:0.037:-0.185,mp5:2:mp5:0.16:0.32
+R	druid/bear	60	271673	0	gear	0.048	armor:2:armor:0.024:0.048
+R	druid/bear	60	273137	0	oh	0.11099999999999999	sta:3:sta:0.037:0.111
+R	druid/bear	60	274756	0	gear	12.129	agi:13:agi:0.68:8.84,sta:13:sta:0.037:0.481,armor:117:armor:0.024:2.808
+R	druid/bear	60	276745	0	gear	4.88	int:16:int:0.028:0.448,spi:16:spi:0.16:2.56,armor:78:armor:0.024:1.872
+R	druid/bear	60	277980	0	oh	0.408	int:4:int:0.028:0.112,sta:8:sta:0.037:0.296
+R	druid/bear	60	278664	0	mh	287.82399999999996	sta:22:sta:0.037:0.814,int:31:int:0.028:0.868,spi:21:spi:0.16:3.36,dps:45.61:dps:6.2:282.782
+R	druid/bear	60	281539	0	gear	2.593	int:17:int:0.028:0.476,sta:17:sta:0.037:0.629,armor:62:armor:0.024:1.488
+R	druid/bear	60	284323	0	gear	0.34	int:1:int:0.028:0.028,armor:13:armor:0.024:0.312
 R	shaman/elemental	12	1315	0	gear	3.9800000000000004	sta:10:sta:0.053:0.53,spi:15:spi:0.23:3.45
 R	shaman/elemental	12	1808	0	gear	0.185	armor:74:armor:0.0025:0.185
 R	shaman/elemental	12	1990	0	mh	7.9072000000000005	dps:24.71:dps:0.32:7.907
@@ -13350,51 +12609,14 @@ R	shaman/elemental	12	227013	0	gear	18.183	int:17:int:0.086:1.462,sta:16:sta:0.0
 R	shaman/elemental	12	251932	0	mh	0.4	dps:1.25:dps:0.32:0.4
 R	shaman/elemental	12	253953	0	gear	0.6175	sta:10:sta:0.053:0.53,armor:35:armor:0.0025:0.088
 R	shaman/elemental	12	263405	0	gear	0.2115	agi:2:agi:0.013:0.026,str:2:str:0.044:0.088,armor:39:armor:0.0025:0.098
-R	shaman/elemental	12	271718	0	gear	1.1625	agi:8:agi:0.013:0.104,sta:12:sta:0.053:0.636,armor:169:armor:0.0025:0.422
-R	shaman/elemental	12	273297	0	mh	5.1419999999999995	sta:4:sta:0.053:0.212,armor:20:armor:0.0025:0.05,dps:15.25:dps:0.32:4.88
-R	shaman/elemental	12	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	12	276877	0	gear	1.4839999999999998	sta:12:sta:0.053:0.636,int:8:int:0.086:0.688,armor:64:armor:0.0025:0.16
-R	shaman/elemental	12	278002	0	mh	1.9889999999999999	sta:1:sta:0.053:0.053,dps:6.05:dps:0.32:1.936
-R	shaman/elemental	12	278921	0	gear	19.704	str:16:str:0.044:0.704,sp:19:sp:1:19
-R	shaman/elemental	12	280307	0	gear	0.14250000000000002	armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12718	gear	1.1155	int:7:int:0.086:0.602,sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12719	gear	2.1235	spi:7:spi:0.23:1.61,sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12720	gear	2.3545000000000003	int:7:int:0.086:0.602,spi:7:spi:0.23:1.61,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12721	gear	0.6045	agi:7:agi:0.013:0.091,sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12722	gear	0.8215000000000001	sta:7:sta:0.053:0.371,str:7:str:0.044:0.308,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12723	gear	1.0525	int:7:int:0.086:0.602,str:7:str:0.044:0.308,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12724	gear	0.8354999999999999	agi:7:agi:0.013:0.091,int:7:int:0.086:0.602,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12725	gear	2.0605	spi:7:spi:0.23:1.61,str:7:str:0.044:0.308,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12726	gear	1.8435000000000001	agi:7:agi:0.013:0.091,spi:7:spi:0.23:1.61,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12727	gear	0.5415000000000001	agi:7:agi:0.013:0.091,str:7:str:0.044:0.308,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12728	gear	0.2725	agi:10:agi:0.013:0.13,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12729	gear	1.0025	int:10:int:0.086:0.86,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12730	gear	2.4425000000000003	spi:10:spi:0.23:2.3,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12731	gear	0.6725000000000001	sta:10:sta:0.053:0.53,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12732	gear	0.5825	str:10:str:0.044:0.44,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12733	gear	0.5825	ap:20:ap:0.022:0.44,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12734	gear	12.1425	sp:12:sp:1:12,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12735	gear	7.1425	spDmg:7:sp:1:7,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12736	gear	0.14250000000000002	armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12740	gear	0.5135000000000001	sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12741	gear	0.5135000000000001	sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12742	gear	0.5135000000000001	sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12743	gear	0.5135000000000001	sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12744	gear	0.5135000000000001	sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12745	gear	4.9565	int:7:int:0.086:0.602,sta:4:sta:0.053:0.212,sp:4:sp:1:4,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12746	gear	5.6645	int:7:int:0.086:0.602,spi:4:spi:0.23:0.92,sp:4:sp:1:4,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12747	gear	5.4335	spi:4:spi:0.23:0.92,sta:7:sta:0.053:0.371,sp:4:sp:1:4,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12748	gear	2.8575	int:4:int:0.086:0.344,sta:7:sta:0.053:0.371,spDmg:2:sp:1:2,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12749	gear	3.6645000000000003	int:7:int:0.086:0.602,spi:4:spi:0.23:0.92,spDmg:2:sp:1:2,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12750	gear	3.4335	spi:4:spi:0.23:0.92,sta:7:sta:0.053:0.371,spDmg:2:sp:1:2,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12751	gear	0.7284999999999999	agi:3:agi:0.013:0.039,ap:8:ap:0.022:0.176,sta:7:sta:0.053:0.371,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12752	gear	0.6975	agi:4:agi:0.013:0.052,sta:7:sta:0.053:0.371,str:3:str:0.044:0.132,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12753	gear	0.6895	sta:7:sta:0.053:0.371,str:4:str:0.044:0.176,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12755	gear	4.689500000000001	sp:4:sp:1:4,sta:7:sta:0.053:0.371,str:4:str:0.044:0.176,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12756	gear	0.14250000000000002	armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	280307	12760	gear	12.8825	spNature:14:spNature:0.91:12.74,armor:57:armor:0.0025:0.143
-R	shaman/elemental	12	281657	0	gear	1.7610000000000001	agi:9:agi:0.013:0.117,str:6:str:0.044:0.264,spi:6:spi:0.23:1.38
-R	shaman/elemental	12	284668	0	oh	1.1749999999999998	sta:-5:sta:0.053:-0.265,mp5:2:mp5:0.72:1.44
+R	shaman/elemental	12	271673	0	gear	0.005	armor:2:armor:0.0025:0.005
+R	shaman/elemental	12	273137	0	oh	3.159	spDmg:3:sp:1:3,sta:3:sta:0.053:0.159
+R	shaman/elemental	12	274756	0	gear	1.1504999999999999	agi:13:agi:0.013:0.169,sta:13:sta:0.053:0.689,armor:117:armor:0.0025:0.292
+R	shaman/elemental	12	276745	0	gear	5.251	int:16:int:0.086:1.376,spi:16:spi:0.23:3.68,armor:78:armor:0.0025:0.195
+R	shaman/elemental	12	277980	0	oh	0.768	int:4:int:0.086:0.344,sta:8:sta:0.053:0.424
+R	shaman/elemental	12	278664	0	mh	81.25720000000001	sta:22:sta:0.053:1.166,int:31:int:0.086:2.666,spi:21:spi:0.23:4.83,spDmg:58:sp:1:58,dps:45.61:dps:0.32:14.595
+R	shaman/elemental	12	281539	0	gear	2.518	int:17:int:0.086:1.462,sta:17:sta:0.053:0.901,armor:62:armor:0.0025:0.155
+R	shaman/elemental	12	284323	0	gear	0.1185	int:1:int:0.086:0.086,armor:13:armor:0.0025:0.033
 R	shaman/elemental	25	1315	0	gear	5.8	sta:10:sta:0.25:2.5,spi:15:spi:0.22:3.3
 R	shaman/elemental	25	1808	0	gear	0.481	armor:74:armor:0.0065:0.481
 R	shaman/elemental	25	1990	0	mh	10.625300000000001	dps:24.71:dps:0.43:10.625
@@ -13660,51 +12882,14 @@ R	shaman/elemental	25	227013	0	gear	22.577	int:17:int:0.068:1.156,sta:16:sta:0.2
 R	shaman/elemental	25	251932	0	mh	0.5375	dps:1.25:dps:0.43:0.537
 R	shaman/elemental	25	253953	0	gear	2.7275	sta:10:sta:0.25:2.5,armor:35:armor:0.0065:0.227
 R	shaman/elemental	25	263405	0	gear	0.4415	agi:2:agi:0.034:0.068,str:2:str:0.06:0.12,armor:39:armor:0.0065:0.254
-R	shaman/elemental	25	271718	0	gear	4.3705	agi:8:agi:0.034:0.272,sta:12:sta:0.25:3,armor:169:armor:0.0065:1.099
-R	shaman/elemental	25	273297	0	mh	7.6875	sta:4:sta:0.25:1,armor:20:armor:0.0065:0.13,dps:15.25:dps:0.43:6.558
-R	shaman/elemental	25	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	25	276877	0	gear	3.96	sta:12:sta:0.25:3,int:8:int:0.068:0.544,armor:64:armor:0.0065:0.416
-R	shaman/elemental	25	278002	0	mh	2.8514999999999997	sta:1:sta:0.25:0.25,dps:6.05:dps:0.43:2.601
-R	shaman/elemental	25	278921	0	gear	19.96	str:16:str:0.06:0.96,sp:19:sp:1:19
-R	shaman/elemental	25	280307	0	gear	0.3705	armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12718	gear	2.5965	int:7:int:0.068:0.476,sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12719	gear	3.6605	spi:7:spi:0.22:1.54,sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12720	gear	2.3865	int:7:int:0.068:0.476,spi:7:spi:0.22:1.54,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12721	gear	2.3585	agi:7:agi:0.034:0.238,sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12722	gear	2.5404999999999998	sta:7:sta:0.25:1.75,str:7:str:0.06:0.42,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12723	gear	1.2665	int:7:int:0.068:0.476,str:7:str:0.06:0.42,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12724	gear	1.0845	agi:7:agi:0.034:0.238,int:7:int:0.068:0.476,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12725	gear	2.3305	spi:7:spi:0.22:1.54,str:7:str:0.06:0.42,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12726	gear	2.1485	agi:7:agi:0.034:0.238,spi:7:spi:0.22:1.54,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12727	gear	1.0285	agi:7:agi:0.034:0.238,str:7:str:0.06:0.42,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12728	gear	0.7105	agi:10:agi:0.034:0.34,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12729	gear	1.0505	int:10:int:0.068:0.68,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12730	gear	2.5705	spi:10:spi:0.22:2.2,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12731	gear	2.8705	sta:10:sta:0.25:2.5,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12732	gear	0.9704999999999999	str:10:str:0.06:0.6,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12733	gear	0.9704999999999999	ap:20:ap:0.03:0.6,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12734	gear	12.3705	sp:12:sp:1:12,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12735	gear	7.3705	spDmg:7:sp:1:7,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12736	gear	0.3705	armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12740	gear	2.1205	sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12741	gear	2.1205	sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12742	gear	2.1205	sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12743	gear	2.1205	sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12744	gear	2.1205	sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12745	gear	5.8465	int:7:int:0.068:0.476,sta:4:sta:0.25:1,sp:4:sp:1:4,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12746	gear	5.7265	int:7:int:0.068:0.476,spi:4:spi:0.22:0.88,sp:4:sp:1:4,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12747	gear	7.0005	spi:4:spi:0.22:0.88,sta:7:sta:0.25:1.75,sp:4:sp:1:4,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12748	gear	4.3925	int:4:int:0.068:0.272,sta:7:sta:0.25:1.75,spDmg:2:sp:1:2,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12749	gear	3.7264999999999997	int:7:int:0.068:0.476,spi:4:spi:0.22:0.88,spDmg:2:sp:1:2,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12750	gear	5.0005	spi:4:spi:0.22:0.88,sta:7:sta:0.25:1.75,spDmg:2:sp:1:2,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12751	gear	2.4625	agi:3:agi:0.034:0.102,ap:8:ap:0.03:0.24,sta:7:sta:0.25:1.75,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12752	gear	2.4365	agi:4:agi:0.034:0.136,sta:7:sta:0.25:1.75,str:3:str:0.06:0.18,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12753	gear	2.3605	sta:7:sta:0.25:1.75,str:4:str:0.06:0.24,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12755	gear	6.3605	sp:4:sp:1:4,sta:7:sta:0.25:1.75,str:4:str:0.06:0.24,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12756	gear	0.3705	armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	280307	12760	gear	12.8305	spNature:14:spNature:0.89:12.46,armor:57:armor:0.0065:0.37
-R	shaman/elemental	25	281657	0	gear	1.9860000000000002	agi:9:agi:0.034:0.306,str:6:str:0.06:0.36,spi:6:spi:0.22:1.32
-R	shaman/elemental	25	284668	0	oh	0.09000000000000008	sta:-5:sta:0.25:-1.25,mp5:2:mp5:0.67:1.34
+R	shaman/elemental	25	271673	0	gear	0.013	armor:2:armor:0.0065:0.013
+R	shaman/elemental	25	273137	0	oh	3.75	spDmg:3:sp:1:3,sta:3:sta:0.25:0.75
+R	shaman/elemental	25	274756	0	gear	4.452500000000001	agi:13:agi:0.034:0.442,sta:13:sta:0.25:3.25,armor:117:armor:0.0065:0.76
+R	shaman/elemental	25	276745	0	gear	5.115	int:16:int:0.068:1.088,spi:16:spi:0.22:3.52,armor:78:armor:0.0065:0.507
+R	shaman/elemental	25	277980	0	oh	2.2720000000000002	int:4:int:0.068:0.272,sta:8:sta:0.25:2
+R	shaman/elemental	25	278664	0	mh	89.84030000000001	sta:22:sta:0.25:5.5,int:31:int:0.068:2.108,spi:21:spi:0.22:4.62,spDmg:58:sp:1:58,dps:45.61:dps:0.43:19.612
+R	shaman/elemental	25	281539	0	gear	5.809	int:17:int:0.068:1.156,sta:17:sta:0.25:4.25,armor:62:armor:0.0065:0.403
+R	shaman/elemental	25	284323	0	gear	0.1525	int:1:int:0.068:0.068,armor:13:armor:0.0065:0.084
 R	shaman/elemental	34	1315	0	gear	5.1000000000000005	sta:10:sta:0.045:0.45,spi:15:spi:0.31:4.65
 R	shaman/elemental	34	1808	0	gear	0.296	armor:74:armor:0.004:0.296
 R	shaman/elemental	34	1990	0	mh	7.413	dps:24.71:dps:0.3:7.413
@@ -13970,51 +13155,14 @@ R	shaman/elemental	34	227013	0	gear	22.826	int:17:int:0.21:3.57,sta:16:sta:0.045
 R	shaman/elemental	34	251932	0	mh	0.375	dps:1.25:dps:0.3:0.375
 R	shaman/elemental	34	253953	0	gear	0.59	sta:10:sta:0.045:0.45,armor:35:armor:0.004:0.14
 R	shaman/elemental	34	263405	0	gear	0.29200000000000004	agi:2:agi:0.024:0.048,str:2:str:0.044:0.088,armor:39:armor:0.004:0.156
-R	shaman/elemental	34	271718	0	gear	1.408	agi:8:agi:0.024:0.192,sta:12:sta:0.045:0.54,armor:169:armor:0.004:0.676
-R	shaman/elemental	34	273297	0	mh	4.835	sta:4:sta:0.045:0.18,armor:20:armor:0.004:0.08,dps:15.25:dps:0.3:4.575
-R	shaman/elemental	34	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	34	276877	0	gear	2.476	sta:12:sta:0.045:0.54,int:8:int:0.21:1.68,armor:64:armor:0.004:0.256
-R	shaman/elemental	34	278002	0	mh	1.8599999999999999	sta:1:sta:0.045:0.045,dps:6.05:dps:0.3:1.815
-R	shaman/elemental	34	278921	0	gear	19.704	str:16:str:0.044:0.704,sp:19:sp:1:19
-R	shaman/elemental	34	280307	0	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12718	gear	2.013	int:7:int:0.21:1.47,sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12719	gear	2.713	spi:7:spi:0.31:2.17,sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12720	gear	3.868	int:7:int:0.21:1.47,spi:7:spi:0.31:2.17,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12721	gear	0.711	agi:7:agi:0.024:0.168,sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12722	gear	0.851	sta:7:sta:0.045:0.315,str:7:str:0.044:0.308,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12723	gear	2.0060000000000002	int:7:int:0.21:1.47,str:7:str:0.044:0.308,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12724	gear	1.8659999999999999	agi:7:agi:0.024:0.168,int:7:int:0.21:1.47,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12725	gear	2.706	spi:7:spi:0.31:2.17,str:7:str:0.044:0.308,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12726	gear	2.5660000000000003	agi:7:agi:0.024:0.168,spi:7:spi:0.31:2.17,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12727	gear	0.704	agi:7:agi:0.024:0.168,str:7:str:0.044:0.308,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12728	gear	0.46799999999999997	agi:10:agi:0.024:0.24,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12729	gear	2.3280000000000003	int:10:int:0.21:2.1,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12730	gear	3.3280000000000003	spi:10:spi:0.31:3.1,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12731	gear	0.6779999999999999	sta:10:sta:0.045:0.45,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12732	gear	0.6679999999999999	str:10:str:0.044:0.44,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12733	gear	0.6679999999999999	ap:20:ap:0.022:0.44,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12734	gear	12.228	sp:12:sp:1:12,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12735	gear	7.228	spDmg:7:sp:1:7,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12736	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12740	gear	0.543	sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12741	gear	0.543	sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12742	gear	0.543	sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12743	gear	0.543	sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12744	gear	0.543	sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12745	gear	5.878	int:7:int:0.21:1.47,sta:4:sta:0.045:0.18,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12746	gear	6.938	int:7:int:0.21:1.47,spi:4:spi:0.31:1.24,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12747	gear	5.7829999999999995	spi:4:spi:0.31:1.24,sta:7:sta:0.045:0.315,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12748	gear	3.3830000000000005	int:4:int:0.21:0.84,sta:7:sta:0.045:0.315,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12749	gear	4.938	int:7:int:0.21:1.47,spi:4:spi:0.31:1.24,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12750	gear	3.783	spi:4:spi:0.31:1.24,sta:7:sta:0.045:0.315,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12751	gear	0.7909999999999999	agi:3:agi:0.024:0.072,ap:8:ap:0.022:0.176,sta:7:sta:0.045:0.315,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12752	gear	0.771	agi:4:agi:0.024:0.096,sta:7:sta:0.045:0.315,str:3:str:0.044:0.132,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12753	gear	0.719	sta:7:sta:0.045:0.315,str:4:str:0.044:0.176,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12755	gear	4.719	sp:4:sp:1:4,sta:7:sta:0.045:0.315,str:4:str:0.044:0.176,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12756	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	34	280307	12760	gear	12.408	spNature:14:spNature:0.87:12.18,armor:57:armor:0.004:0.228
-R	shaman/elemental	34	281657	0	gear	2.34	agi:9:agi:0.024:0.216,str:6:str:0.044:0.264,spi:6:spi:0.31:1.86
-R	shaman/elemental	34	284668	0	oh	1.6350000000000002	sta:-5:sta:0.045:-0.225,mp5:2:mp5:0.93:1.86
+R	shaman/elemental	34	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	shaman/elemental	34	273137	0	oh	3.135	spDmg:3:sp:1:3,sta:3:sta:0.045:0.135
+R	shaman/elemental	34	274756	0	gear	1.365	agi:13:agi:0.024:0.312,sta:13:sta:0.045:0.585,armor:117:armor:0.004:0.468
+R	shaman/elemental	34	276745	0	gear	8.632	int:16:int:0.21:3.36,spi:16:spi:0.31:4.96,armor:78:armor:0.004:0.312
+R	shaman/elemental	34	277980	0	oh	1.2	int:4:int:0.21:0.84,sta:8:sta:0.045:0.36
+R	shaman/elemental	34	278664	0	mh	85.69300000000001	sta:22:sta:0.045:0.99,int:31:int:0.21:6.51,spi:21:spi:0.31:6.51,spDmg:58:sp:1:58,dps:45.61:dps:0.3:13.683
+R	shaman/elemental	34	281539	0	gear	4.583	int:17:int:0.21:3.57,sta:17:sta:0.045:0.765,armor:62:armor:0.004:0.248
+R	shaman/elemental	34	284323	0	gear	0.262	int:1:int:0.21:0.21,armor:13:armor:0.004:0.052
 R	shaman/elemental	45	1315	0	gear	7.779999999999999	sta:10:sta:0.073:0.73,spi:15:spi:0.47:7.05
 R	shaman/elemental	45	1808	0	gear	0.296	armor:74:armor:0.004:0.296
 R	shaman/elemental	45	1990	0	mh	5.9304	dps:24.71:dps:0.24:5.93
@@ -14280,51 +13428,14 @@ R	shaman/elemental	45	227013	0	gear	30.104	int:17:int:0.32:5.44,sta:16:sta:0.073
 R	shaman/elemental	45	251932	0	mh	0.3	dps:1.25:dps:0.24:0.3
 R	shaman/elemental	45	253953	0	gear	0.87	sta:10:sta:0.073:0.73,armor:35:armor:0.004:0.14
 R	shaman/elemental	45	263405	0	gear	0.27	agi:2:agi:0.022:0.044,str:2:str:0.035:0.07,armor:39:armor:0.004:0.156
-R	shaman/elemental	45	271718	0	gear	1.7279999999999998	agi:8:agi:0.022:0.176,sta:12:sta:0.073:0.876,armor:169:armor:0.004:0.676
-R	shaman/elemental	45	273297	0	mh	4.032	sta:4:sta:0.073:0.292,armor:20:armor:0.004:0.08,dps:15.25:dps:0.24:3.66
-R	shaman/elemental	45	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	45	276877	0	gear	3.692	sta:12:sta:0.073:0.876,int:8:int:0.32:2.56,armor:64:armor:0.004:0.256
-R	shaman/elemental	45	278002	0	mh	1.525	sta:1:sta:0.073:0.073,dps:6.05:dps:0.24:1.452
-R	shaman/elemental	45	278921	0	gear	19.56	str:16:str:0.035:0.56,sp:19:sp:1:19
-R	shaman/elemental	45	280307	0	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12718	gear	2.9790000000000005	int:7:int:0.32:2.24,sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12719	gear	4.029	spi:7:spi:0.47:3.29,sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12720	gear	5.758	int:7:int:0.32:2.24,spi:7:spi:0.47:3.29,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12721	gear	0.893	agi:7:agi:0.022:0.154,sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12722	gear	0.984	sta:7:sta:0.073:0.511,str:7:str:0.035:0.245,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12723	gear	2.7130000000000005	int:7:int:0.32:2.24,str:7:str:0.035:0.245,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12724	gear	2.6220000000000003	agi:7:agi:0.022:0.154,int:7:int:0.32:2.24,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12725	gear	3.7630000000000003	spi:7:spi:0.47:3.29,str:7:str:0.035:0.245,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12726	gear	3.672	agi:7:agi:0.022:0.154,spi:7:spi:0.47:3.29,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12727	gear	0.627	agi:7:agi:0.022:0.154,str:7:str:0.035:0.245,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12728	gear	0.44799999999999995	agi:10:agi:0.022:0.22,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12729	gear	3.4280000000000004	int:10:int:0.32:3.2,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12730	gear	4.927999999999999	spi:10:spi:0.47:4.7,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12731	gear	0.958	sta:10:sta:0.073:0.73,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12732	gear	0.5780000000000001	str:10:str:0.035:0.35,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12733	gear	0.5680000000000001	ap:20:ap:0.017:0.34,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12734	gear	12.228	sp:12:sp:1:12,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12735	gear	7.228	spDmg:7:sp:1:7,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12736	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12740	gear	0.739	sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12741	gear	0.739	sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12742	gear	0.739	sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12743	gear	0.739	sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12744	gear	0.739	sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12745	gear	6.76	int:7:int:0.32:2.24,sta:4:sta:0.073:0.292,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12746	gear	8.348	int:7:int:0.32:2.24,spi:4:spi:0.47:1.88,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12747	gear	6.619	spi:4:spi:0.47:1.88,sta:7:sta:0.073:0.511,sp:4:sp:1:4,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12748	gear	4.019	int:4:int:0.32:1.28,sta:7:sta:0.073:0.511,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12749	gear	6.348	int:7:int:0.32:2.24,spi:4:spi:0.47:1.88,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12750	gear	4.619	spi:4:spi:0.47:1.88,sta:7:sta:0.073:0.511,spDmg:2:sp:1:2,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12751	gear	0.9410000000000001	agi:3:agi:0.022:0.066,ap:8:ap:0.017:0.136,sta:7:sta:0.073:0.511,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12752	gear	0.9319999999999999	agi:4:agi:0.022:0.088,sta:7:sta:0.073:0.511,str:3:str:0.035:0.105,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12753	gear	0.879	sta:7:sta:0.073:0.511,str:4:str:0.035:0.14,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12755	gear	4.879	sp:4:sp:1:4,sta:7:sta:0.073:0.511,str:4:str:0.035:0.14,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12756	gear	0.228	armor:57:armor:0.004:0.228
-R	shaman/elemental	45	280307	12760	gear	12.688	spNature:14:spNature:0.89:12.46,armor:57:armor:0.004:0.228
-R	shaman/elemental	45	281657	0	gear	3.2279999999999998	agi:9:agi:0.022:0.198,str:6:str:0.035:0.21,spi:6:spi:0.47:2.82
-R	shaman/elemental	45	284668	0	oh	2.835	sta:-5:sta:0.073:-0.365,mp5:2:mp5:1.6:3.2
+R	shaman/elemental	45	271673	0	gear	0.008	armor:2:armor:0.004:0.008
+R	shaman/elemental	45	273137	0	oh	3.219	spDmg:3:sp:1:3,sta:3:sta:0.073:0.219
+R	shaman/elemental	45	274756	0	gear	1.7029999999999998	agi:13:agi:0.022:0.286,sta:13:sta:0.073:0.949,armor:117:armor:0.004:0.468
+R	shaman/elemental	45	276745	0	gear	12.952	int:16:int:0.32:5.12,spi:16:spi:0.47:7.52,armor:78:armor:0.004:0.312
+R	shaman/elemental	45	277980	0	oh	1.8639999999999999	int:4:int:0.32:1.28,sta:8:sta:0.073:0.584
+R	shaman/elemental	45	278664	0	mh	90.3424	sta:22:sta:0.073:1.606,int:31:int:0.32:9.92,spi:21:spi:0.47:9.87,spDmg:58:sp:1:58,dps:45.61:dps:0.24:10.946
+R	shaman/elemental	45	281539	0	gear	6.929	int:17:int:0.32:5.44,sta:17:sta:0.073:1.241,armor:62:armor:0.004:0.248
+R	shaman/elemental	45	284323	0	gear	0.372	int:1:int:0.32:0.32,armor:13:armor:0.004:0.052
 R	shaman/elemental	55	1315	0	gear	11.25	sta:10:sta:0.27:2.7,spi:15:spi:0.57:8.55
 R	shaman/elemental	55	1808	0	gear	0.6659999999999999	armor:74:armor:0.009:0.666
 R	shaman/elemental	55	1990	0	mh	2.471	dps:24.71:dps:0.1:2.471
@@ -14590,51 +13701,14 @@ R	shaman/elemental	55	227013	0	gear	35.117	int:17:int:0.17:2.89,sta:16:sta:0.27:
 R	shaman/elemental	55	251932	0	mh	0.125	dps:1.25:dps:0.1:0.125
 R	shaman/elemental	55	253953	0	gear	3.015	sta:10:sta:0.27:2.7,armor:35:armor:0.009:0.315
 R	shaman/elemental	55	263405	0	gear	0.431	agi:2:agi:0.026:0.052,str:2:str:0.014:0.028,armor:39:armor:0.009:0.351
-R	shaman/elemental	55	271718	0	gear	4.969	agi:8:agi:0.026:0.208,sta:12:sta:0.27:3.24,armor:169:armor:0.009:1.521
-R	shaman/elemental	55	273297	0	mh	2.785	sta:4:sta:0.27:1.08,armor:20:armor:0.009:0.18,dps:15.25:dps:0.1:1.525
-R	shaman/elemental	55	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	55	276877	0	gear	5.176	sta:12:sta:0.27:3.24,int:8:int:0.17:1.36,armor:64:armor:0.009:0.576
-R	shaman/elemental	55	278002	0	mh	0.875	sta:1:sta:0.27:0.27,dps:6.05:dps:0.1:0.605
-R	shaman/elemental	55	278921	0	gear	19.224	str:16:str:0.014:0.224,sp:19:sp:1:19
-R	shaman/elemental	55	280307	0	gear	0.513	armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12718	gear	3.593	int:7:int:0.17:1.19,sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12719	gear	6.393	spi:7:spi:0.57:3.99,sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12720	gear	5.693	int:7:int:0.17:1.19,spi:7:spi:0.57:3.99,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12721	gear	2.585	agi:7:agi:0.026:0.182,sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12722	gear	2.5010000000000003	sta:7:sta:0.27:1.89,str:7:str:0.014:0.098,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12723	gear	1.8010000000000002	int:7:int:0.17:1.19,str:7:str:0.014:0.098,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12724	gear	1.8850000000000002	agi:7:agi:0.026:0.182,int:7:int:0.17:1.19,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12725	gear	4.601	spi:7:spi:0.57:3.99,str:7:str:0.014:0.098,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12726	gear	4.685	agi:7:agi:0.026:0.182,spi:7:spi:0.57:3.99,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12727	gear	0.793	agi:7:agi:0.026:0.182,str:7:str:0.014:0.098,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12728	gear	0.773	agi:10:agi:0.026:0.26,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12729	gear	2.213	int:10:int:0.17:1.7,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12730	gear	6.212999999999999	spi:10:spi:0.57:5.7,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12731	gear	3.213	sta:10:sta:0.27:2.7,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12732	gear	0.653	str:10:str:0.014:0.14,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12733	gear	0.653	ap:20:ap:0.007:0.14,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12734	gear	12.513	sp:12:sp:1:12,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12735	gear	7.513	spDmg:7:sp:1:7,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12736	gear	0.513	armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12740	gear	2.403	sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12741	gear	2.403	sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12742	gear	2.403	sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12743	gear	2.403	sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12744	gear	2.403	sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12745	gear	6.783	int:7:int:0.17:1.19,sta:4:sta:0.27:1.08,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12746	gear	7.983	int:7:int:0.17:1.19,spi:4:spi:0.57:2.28,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12747	gear	8.683	spi:4:spi:0.57:2.28,sta:7:sta:0.27:1.89,sp:4:sp:1:4,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12748	gear	5.083	int:4:int:0.17:0.68,sta:7:sta:0.27:1.89,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12749	gear	5.983	int:7:int:0.17:1.19,spi:4:spi:0.57:2.28,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12750	gear	6.683	spi:4:spi:0.57:2.28,sta:7:sta:0.27:1.89,spDmg:2:sp:1:2,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12751	gear	2.537	agi:3:agi:0.026:0.078,ap:8:ap:0.007:0.056,sta:7:sta:0.27:1.89,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12752	gear	2.549	agi:4:agi:0.026:0.104,sta:7:sta:0.27:1.89,str:3:str:0.014:0.042,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12753	gear	2.459	sta:7:sta:0.27:1.89,str:4:str:0.014:0.056,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12755	gear	6.4590000000000005	sp:4:sp:1:4,sta:7:sta:0.27:1.89,str:4:str:0.014:0.056,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12756	gear	0.513	armor:57:armor:0.009:0.513
-R	shaman/elemental	55	280307	12760	gear	13.113	spNature:14:spNature:0.9:12.6,armor:57:armor:0.009:0.513
-R	shaman/elemental	55	281657	0	gear	3.738	agi:9:agi:0.026:0.234,str:6:str:0.014:0.084,spi:6:spi:0.57:3.42
-R	shaman/elemental	55	284668	0	oh	0.8500000000000001	sta:-5:sta:0.27:-1.35,mp5:2:mp5:1.1:2.2
+R	shaman/elemental	55	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	shaman/elemental	55	273137	0	oh	3.81	spDmg:3:sp:1:3,sta:3:sta:0.27:0.81
+R	shaman/elemental	55	274756	0	gear	4.901	agi:13:agi:0.026:0.338,sta:13:sta:0.27:3.51,armor:117:armor:0.009:1.053
+R	shaman/elemental	55	276745	0	gear	12.542	int:16:int:0.17:2.72,spi:16:spi:0.57:9.12,armor:78:armor:0.009:0.702
+R	shaman/elemental	55	277980	0	oh	2.8400000000000003	int:4:int:0.17:0.68,sta:8:sta:0.27:2.16
+R	shaman/elemental	55	278664	0	mh	85.74100000000001	sta:22:sta:0.27:5.94,int:31:int:0.17:5.27,spi:21:spi:0.57:11.97,spDmg:58:sp:1:58,dps:45.61:dps:0.1:4.561
+R	shaman/elemental	55	281539	0	gear	8.038	int:17:int:0.17:2.89,sta:17:sta:0.27:4.59,armor:62:armor:0.009:0.558
+R	shaman/elemental	55	284323	0	gear	0.28700000000000003	int:1:int:0.17:0.17,armor:13:armor:0.009:0.117
 R	shaman/elemental	60	1315	0	gear	12.15	sta:10:sta:0.42:4.2,spi:15:spi:0.53:7.95
 R	shaman/elemental	60	1808	0	gear	0.888	armor:74:armor:0.012:0.888
 R	shaman/elemental	60	1990	0	mh	1.92738	dps:24.71:dps:0.078:1.927
@@ -14900,51 +13974,14 @@ R	shaman/elemental	60	227013	0	gear	40.407	int:17:int:0.27:4.59,sta:16:sta:0.42:
 R	shaman/elemental	60	251932	0	mh	0.0975	dps:1.25:dps:0.078:0.098
 R	shaman/elemental	60	253953	0	gear	4.62	sta:10:sta:0.42:4.2,armor:35:armor:0.012:0.42
 R	shaman/elemental	60	263405	0	gear	0.56	agi:2:agi:0.035:0.07,str:2:str:0.011:0.022,armor:39:armor:0.012:0.468
-R	shaman/elemental	60	271718	0	gear	7.348000000000001	agi:8:agi:0.035:0.28,sta:12:sta:0.42:5.04,armor:169:armor:0.012:2.028
-R	shaman/elemental	60	273297	0	mh	3.1094999999999997	sta:4:sta:0.42:1.68,armor:20:armor:0.012:0.24,dps:15.25:dps:0.078:1.19
-R	shaman/elemental	60	274759	0	gear	1.3	effect:1:Prototype Pathcarver (300s CD):1.3:1.3
-R	shaman/elemental	60	276877	0	gear	7.968	sta:12:sta:0.42:5.04,int:8:int:0.27:2.16,armor:64:armor:0.012:0.768
-R	shaman/elemental	60	278002	0	mh	0.8918999999999999	sta:1:sta:0.42:0.42,dps:6.05:dps:0.078:0.472
-R	shaman/elemental	60	278921	0	gear	19.176	str:16:str:0.011:0.176,sp:19:sp:1:19
-R	shaman/elemental	60	280307	0	gear	0.684	armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12718	gear	5.514	int:7:int:0.27:1.89,sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12719	gear	7.3340000000000005	spi:7:spi:0.53:3.71,sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12720	gear	6.284	int:7:int:0.27:1.89,spi:7:spi:0.53:3.71,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12721	gear	3.869	agi:7:agi:0.035:0.245,sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12722	gear	3.701	sta:7:sta:0.42:2.94,str:7:str:0.011:0.077,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12723	gear	2.6510000000000002	int:7:int:0.27:1.89,str:7:str:0.011:0.077,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12724	gear	2.8190000000000004	agi:7:agi:0.035:0.245,int:7:int:0.27:1.89,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12725	gear	4.471	spi:7:spi:0.53:3.71,str:7:str:0.011:0.077,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12726	gear	4.639	agi:7:agi:0.035:0.245,spi:7:spi:0.53:3.71,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12727	gear	1.006	agi:7:agi:0.035:0.245,str:7:str:0.011:0.077,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12728	gear	1.034	agi:10:agi:0.035:0.35,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12729	gear	3.3840000000000003	int:10:int:0.27:2.7,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12730	gear	5.984000000000001	spi:10:spi:0.53:5.3,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12731	gear	4.884	sta:10:sta:0.42:4.2,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12732	gear	0.794	str:10:str:0.011:0.11,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12733	gear	0.804	ap:20:ap:0.006:0.12,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12734	gear	12.684	sp:12:sp:1:12,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12735	gear	7.684	spDmg:7:sp:1:7,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12736	gear	0.684	armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12740	gear	3.624	sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12741	gear	3.624	sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12742	gear	3.624	sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12743	gear	3.624	sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12744	gear	3.624	sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12745	gear	8.254	int:7:int:0.27:1.89,sta:4:sta:0.42:1.68,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12746	gear	8.693999999999999	int:7:int:0.27:1.89,spi:4:spi:0.53:2.12,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12747	gear	9.744	spi:4:spi:0.53:2.12,sta:7:sta:0.42:2.94,sp:4:sp:1:4,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12748	gear	6.704	int:4:int:0.27:1.08,sta:7:sta:0.42:2.94,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12749	gear	6.694	int:7:int:0.27:1.89,spi:4:spi:0.53:2.12,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12750	gear	7.744000000000001	spi:4:spi:0.53:2.12,sta:7:sta:0.42:2.94,spDmg:2:sp:1:2,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12751	gear	3.777	agi:3:agi:0.035:0.105,ap:8:ap:0.006:0.048,sta:7:sta:0.42:2.94,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12752	gear	3.797	agi:4:agi:0.035:0.14,sta:7:sta:0.42:2.94,str:3:str:0.011:0.033,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12753	gear	3.668	sta:7:sta:0.42:2.94,str:4:str:0.011:0.044,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12755	gear	7.667999999999999	sp:4:sp:1:4,sta:7:sta:0.42:2.94,str:4:str:0.011:0.044,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12756	gear	0.684	armor:57:armor:0.012:0.684
-R	shaman/elemental	60	280307	12760	gear	13.283999999999999	spNature:14:spNature:0.9:12.6,armor:57:armor:0.012:0.684
-R	shaman/elemental	60	281657	0	gear	3.5610000000000004	agi:9:agi:0.035:0.315,str:6:str:0.011:0.066,spi:6:spi:0.53:3.18
-R	shaman/elemental	60	284668	0	oh	0.10000000000000009	sta:-5:sta:0.42:-2.1,mp5:2:mp5:1.1:2.2
+R	shaman/elemental	60	271673	0	gear	0.024	armor:2:armor:0.012:0.024
+R	shaman/elemental	60	273137	0	oh	4.26	spDmg:3:sp:1:3,sta:3:sta:0.42:1.26
+R	shaman/elemental	60	274756	0	gear	7.319	agi:13:agi:0.035:0.455,sta:13:sta:0.42:5.46,armor:117:armor:0.012:1.404
+R	shaman/elemental	60	276745	0	gear	13.736	int:16:int:0.27:4.32,spi:16:spi:0.53:8.48,armor:78:armor:0.012:0.936
+R	shaman/elemental	60	277980	0	oh	4.4399999999999995	int:4:int:0.27:1.08,sta:8:sta:0.42:3.36
+R	shaman/elemental	60	278664	0	mh	90.29758000000001	sta:22:sta:0.42:9.24,int:31:int:0.27:8.37,spi:21:spi:0.53:11.13,spDmg:58:sp:1:58,dps:45.61:dps:0.078:3.558
+R	shaman/elemental	60	281539	0	gear	12.474	int:17:int:0.27:4.59,sta:17:sta:0.42:7.14,armor:62:armor:0.012:0.744
+R	shaman/elemental	60	284323	0	gear	0.42600000000000005	int:1:int:0.27:0.27,armor:13:armor:0.012:0.156
 R	shaman/restoration	12	1315	0	gear	67.5	sta:10:sta:3.6:36,spi:15:spi:2.1:31.5
 R	shaman/restoration	12	1808	0	gear	5.254	armor:74:armor:0.071:5.254
 R	shaman/restoration	12	1990	0	mh	177.25400000000002	dps:24.71:dps:7.4:182.854,speed:0.4:speed:-14:-5.6
@@ -15210,51 +14247,14 @@ R	shaman/restoration	12	227013	0	gear	241.824	int:17:int:0.79:13.43,sta:16:sta:3
 R	shaman/restoration	12	251932	0	mh	17.65	dps:1.25:dps:7.4:9.25,speed:-0.6:speed:-14:8.4
 R	shaman/restoration	12	253953	0	gear	38.485	sta:10:sta:3.6:36,armor:35:armor:0.071:2.485
 R	shaman/restoration	12	263405	0	gear	5.529	agi:2:agi:0.38:0.76,str:2:str:1:2,armor:39:armor:0.071:2.769
-R	shaman/restoration	12	271718	0	gear	58.239000000000004	agi:8:agi:0.38:3.04,sta:12:sta:3.6:43.2,armor:169:armor:0.071:11.999
-R	shaman/restoration	12	273297	0	mh	137.07000000000002	sta:4:sta:3.6:14.4,armor:20:armor:0.071:1.42,dps:15.25:dps:7.4:112.85,speed:-0.6:speed:-14:8.4
-R	shaman/restoration	12	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	12	276877	0	gear	54.064	sta:12:sta:3.6:43.2,int:8:int:0.79:6.32,armor:64:armor:0.071:4.544
-R	shaman/restoration	12	278002	0	mh	56.77	sta:1:sta:3.6:3.6,dps:6.05:dps:7.4:44.77,speed:-0.6:speed:-14:8.4
-R	shaman/restoration	12	278921	0	gear	206.0	str:16:str:1:16,sp:19:sp:10:190
-R	shaman/restoration	12	280307	0	gear	4.047	armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12718	gear	34.777	int:7:int:0.79:5.53,sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12719	gear	43.946999999999996	spi:7:spi:2.1:14.7,sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12720	gear	24.277	int:7:int:0.79:5.53,spi:7:spi:2.1:14.7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12721	gear	31.907	agi:7:agi:0.38:2.66,sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12722	gear	36.247	sta:7:sta:3.6:25.2,str:7:str:1:7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12723	gear	16.577	int:7:int:0.79:5.53,str:7:str:1:7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12724	gear	12.237000000000002	agi:7:agi:0.38:2.66,int:7:int:0.79:5.53,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12725	gear	25.747000000000003	spi:7:spi:2.1:14.7,str:7:str:1:7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12726	gear	21.407	agi:7:agi:0.38:2.66,spi:7:spi:2.1:14.7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12727	gear	13.707	agi:7:agi:0.38:2.66,str:7:str:1:7,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12728	gear	7.8469999999999995	agi:10:agi:0.38:3.8,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12729	gear	11.947	int:10:int:0.79:7.9,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12730	gear	25.047	spi:10:spi:2.1:21,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12731	gear	40.047	sta:10:sta:3.6:36,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12732	gear	14.047	str:10:str:1:10,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12733	gear	14.047	ap:20:ap:0.5:10,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12734	gear	124.047	sp:12:sp:10:120,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12735	gear	74.047	spDmg:7:sp:10:70,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12736	gear	4.047	armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12740	gear	29.247	sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12741	gear	29.247	sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12742	gear	29.247	sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12743	gear	29.247	sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12744	gear	29.247	sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12745	gear	63.977	int:7:int:0.79:5.53,sta:4:sta:3.6:14.4,sp:4:sp:10:40,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12746	gear	57.977	int:7:int:0.79:5.53,spi:4:spi:2.1:8.4,sp:4:sp:10:40,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12747	gear	77.64699999999999	spi:4:spi:2.1:8.4,sta:7:sta:3.6:25.2,sp:4:sp:10:40,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12748	gear	52.407	int:4:int:0.79:3.16,sta:7:sta:3.6:25.2,spDmg:2:sp:10:20,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12749	gear	37.977	int:7:int:0.79:5.53,spi:4:spi:2.1:8.4,spDmg:2:sp:10:20,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12750	gear	57.647	spi:4:spi:2.1:8.4,sta:7:sta:3.6:25.2,spDmg:2:sp:10:20,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12751	gear	34.387	agi:3:agi:0.38:1.14,ap:8:ap:0.5:4,sta:7:sta:3.6:25.2,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12752	gear	33.766999999999996	agi:4:agi:0.38:1.52,sta:7:sta:3.6:25.2,str:3:str:1:3,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12753	gear	33.247	sta:7:sta:3.6:25.2,str:4:str:1:4,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12755	gear	73.247	sp:4:sp:10:40,sta:7:sta:3.6:25.2,str:4:str:1:4,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12756	gear	4.047	armor:57:armor:0.071:4.047
-R	shaman/restoration	12	280307	12760	gear	139.84699999999998	spNature:14:spNature:9.7:135.8,armor:57:armor:0.071:4.047
-R	shaman/restoration	12	281657	0	gear	22.020000000000003	agi:9:agi:0.38:3.42,str:6:str:1:6,spi:6:spi:2.1:12.6
-R	shaman/restoration	12	284668	0	oh	-6.199999999999999	sta:-5:sta:3.6:-18,mp5:2:mp5:5.9:11.8
+R	shaman/restoration	12	271673	0	gear	0.142	armor:2:armor:0.071:0.142
+R	shaman/restoration	12	273137	0	oh	40.8	spDmg:3:sp:10:30,sta:3:sta:3.6:10.8
+R	shaman/restoration	12	274756	0	gear	60.047	agi:13:agi:0.38:4.94,sta:13:sta:3.6:46.8,armor:117:armor:0.071:8.307
+R	shaman/restoration	12	276745	0	gear	51.778	int:16:int:0.79:12.64,spi:16:spi:2.1:33.6,armor:78:armor:0.071:5.538
+R	shaman/restoration	12	277980	0	oh	31.96	int:4:int:0.79:3.16,sta:8:sta:3.6:28.8
+R	shaman/restoration	12	278664	0	mh	1061.104	sta:22:sta:3.6:79.2,int:31:int:0.79:24.49,spi:21:spi:2.1:44.1,spDmg:58:sp:10:580,dps:45.61:dps:7.4:337.514,speed:0.3:speed:-14:-4.2
+R	shaman/restoration	12	281539	0	gear	79.032	int:17:int:0.79:13.43,sta:17:sta:3.6:61.2,armor:62:armor:0.071:4.402
+R	shaman/restoration	12	284323	0	gear	1.713	int:1:int:0.79:0.79,armor:13:armor:0.071:0.923
 R	shaman/restoration	25	1315	0	gear	41.5	sta:10:sta:1.9:19,spi:15:spi:1.5:22.5
 R	shaman/restoration	25	1808	0	gear	5.180000000000001	armor:74:armor:0.07:5.18
 R	shaman/restoration	25	1990	0	mh	172.97	dps:24.71:dps:7:172.97
@@ -15520,51 +14520,14 @@ R	shaman/restoration	25	227013	0	gear	146.98	int:17:int:1.1:18.7,sta:16:sta:1.9:
 R	shaman/restoration	25	251932	0	mh	14.75	dps:1.25:dps:7:8.75,speed:-0.6:speed:-10:6
 R	shaman/restoration	25	253953	0	gear	21.45	sta:10:sta:1.9:19,armor:35:armor:0.07:2.45
 R	shaman/restoration	25	263405	0	gear	5.87	agi:2:agi:0.57:1.14,str:2:str:1:2,armor:39:armor:0.07:2.73
-R	shaman/restoration	25	271718	0	gear	39.19	agi:8:agi:0.57:4.56,sta:12:sta:1.9:22.8,armor:169:armor:0.07:11.83
-R	shaman/restoration	25	273297	0	mh	121.75	sta:4:sta:1.9:7.6,armor:20:armor:0.07:1.4,dps:15.25:dps:7:106.75,speed:-0.6:speed:-10:6
-R	shaman/restoration	25	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	25	276877	0	gear	36.08	sta:12:sta:1.9:22.8,int:8:int:1.1:8.8,armor:64:armor:0.07:4.48
-R	shaman/restoration	25	278002	0	mh	50.25	sta:1:sta:1.9:1.9,dps:6.05:dps:7:42.35,speed:-0.6:speed:-10:6
-R	shaman/restoration	25	278921	0	gear	93.89999999999999	str:16:str:1:16,sp:19:sp:4.1:77.9
-R	shaman/restoration	25	280307	0	gear	3.99	armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12718	gear	24.990000000000002	int:7:int:1.1:7.7,sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12719	gear	27.79	spi:7:spi:1.5:10.5,sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12720	gear	22.190000000000005	int:7:int:1.1:7.7,spi:7:spi:1.5:10.5,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12721	gear	21.28	agi:7:agi:0.57:3.99,sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12722	gear	24.29	sta:7:sta:1.9:13.3,str:7:str:1:7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12723	gear	18.69	int:7:int:1.1:7.7,str:7:str:1:7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12724	gear	15.680000000000001	agi:7:agi:0.57:3.99,int:7:int:1.1:7.7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12725	gear	21.490000000000002	spi:7:spi:1.5:10.5,str:7:str:1:7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12726	gear	18.48	agi:7:agi:0.57:3.99,spi:7:spi:1.5:10.5,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12727	gear	14.98	agi:7:agi:0.57:3.99,str:7:str:1:7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12728	gear	9.69	agi:10:agi:0.57:5.7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12729	gear	14.99	int:10:int:1.1:11,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12730	gear	18.990000000000002	spi:10:spi:1.5:15,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12731	gear	22.990000000000002	sta:10:sta:1.9:19,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12732	gear	13.99	str:10:str:1:10,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12733	gear	13.99	ap:20:ap:0.5:10,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12734	gear	53.19	sp:12:sp:4.1:49.2,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12735	gear	32.69	spDmg:7:sp:4.1:28.7,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12736	gear	3.99	armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12740	gear	17.29	sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12741	gear	17.29	sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12742	gear	17.29	sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12743	gear	17.29	sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12744	gear	17.29	sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12745	gear	35.69	int:7:int:1.1:7.7,sta:4:sta:1.9:7.6,sp:4:sp:4.1:16.4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12746	gear	34.09	int:7:int:1.1:7.7,spi:4:spi:1.5:6,sp:4:sp:4.1:16.4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12747	gear	39.69	spi:4:spi:1.5:6,sta:7:sta:1.9:13.3,sp:4:sp:4.1:16.4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12748	gear	29.89	int:4:int:1.1:4.4,sta:7:sta:1.9:13.3,spDmg:2:sp:4.1:8.2,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12749	gear	25.89	int:7:int:1.1:7.7,spi:4:spi:1.5:6,spDmg:2:sp:4.1:8.2,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12750	gear	31.489999999999995	spi:4:spi:1.5:6,sta:7:sta:1.9:13.3,spDmg:2:sp:4.1:8.2,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12751	gear	23.0	agi:3:agi:0.57:1.71,ap:8:ap:0.5:4,sta:7:sta:1.9:13.3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12752	gear	22.57	agi:4:agi:0.57:2.28,sta:7:sta:1.9:13.3,str:3:str:1:3,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12753	gear	21.29	sta:7:sta:1.9:13.3,str:4:str:1:4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12755	gear	37.69	sp:4:sp:4.1:16.4,sta:7:sta:1.9:13.3,str:4:str:1:4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12756	gear	3.99	armor:57:armor:0.07:3.99
-R	shaman/restoration	25	280307	12760	gear	54.39	spNature:14:spNature:3.6:50.4,armor:57:armor:0.07:3.99
-R	shaman/restoration	25	281657	0	gear	20.13	agi:9:agi:0.57:5.13,str:6:str:1:6,spi:6:spi:1.5:9
-R	shaman/restoration	25	284668	0	oh	-3.3	sta:-5:sta:1.9:-9.5,mp5:2:mp5:3.1:6.2
+R	shaman/restoration	25	271673	0	gear	0.14	armor:2:armor:0.07:0.14
+R	shaman/restoration	25	273137	0	oh	18.0	spDmg:3:sp:4.1:12.3,sta:3:sta:1.9:5.7
+R	shaman/restoration	25	274756	0	gear	40.3	agi:13:agi:0.57:7.41,sta:13:sta:1.9:24.7,armor:117:armor:0.07:8.19
+R	shaman/restoration	25	276745	0	gear	47.06	int:16:int:1.1:17.6,spi:16:spi:1.5:24,armor:78:armor:0.07:5.46
+R	shaman/restoration	25	277980	0	oh	19.6	int:4:int:1.1:4.4,sta:8:sta:1.9:15.2
+R	shaman/restoration	25	278664	0	mh	665.47	sta:22:sta:1.9:41.8,int:31:int:1.1:34.1,spi:21:spi:1.5:31.5,spDmg:58:sp:4.1:237.8,dps:45.61:dps:7:319.27,speed:-0.1:speed:-10:1
+R	shaman/restoration	25	281539	0	gear	55.34	int:17:int:1.1:18.7,sta:17:sta:1.9:32.3,armor:62:armor:0.07:4.34
+R	shaman/restoration	25	284323	0	gear	2.0100000000000002	int:1:int:1.1:1.1,armor:13:armor:0.07:0.91
 R	shaman/restoration	34	1315	0	gear	39.0	sta:10:sta:1.5:15,spi:15:spi:1.6:24
 R	shaman/restoration	34	1808	0	gear	4.144	armor:74:armor:0.056:4.144
 R	shaman/restoration	34	1990	0	mh	167.841	dps:24.71:dps:7.1:175.441,speed:0.4:speed:-19:-7.6
@@ -15830,51 +14793,14 @@ R	shaman/restoration	34	227013	0	gear	135.48399999999998	int:17:int:1.8:30.6,sta
 R	shaman/restoration	34	251932	0	mh	20.275	dps:1.25:dps:7.1:8.875,speed:-0.6:speed:-19:11.4
 R	shaman/restoration	34	253953	0	gear	16.96	sta:10:sta:1.5:15,armor:35:armor:0.056:1.96
 R	shaman/restoration	34	263405	0	gear	5.024	agi:2:agi:0.42:0.84,str:2:str:1:2,armor:39:armor:0.056:2.184
-R	shaman/restoration	34	271718	0	gear	30.823999999999998	agi:8:agi:0.42:3.36,sta:12:sta:1.5:18,armor:169:armor:0.056:9.464
-R	shaman/restoration	34	273297	0	mh	126.795	sta:4:sta:1.5:6,armor:20:armor:0.056:1.12,dps:15.25:dps:7.1:108.275,speed:-0.6:speed:-19:11.4
-R	shaman/restoration	34	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	34	276877	0	gear	35.984	sta:12:sta:1.5:18,int:8:int:1.8:14.4,armor:64:armor:0.056:3.584
-R	shaman/restoration	34	278002	0	mh	55.855	sta:1:sta:1.5:1.5,dps:6.05:dps:7.1:42.955,speed:-0.6:speed:-19:11.4
-R	shaman/restoration	34	278921	0	gear	69.19999999999999	str:16:str:1:16,sp:19:sp:2.8:53.2
-R	shaman/restoration	34	280307	0	gear	3.192	armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12718	gear	26.292	int:7:int:1.8:12.6,sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12719	gear	24.892000000000003	spi:7:spi:1.6:11.2,sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12720	gear	26.992	int:7:int:1.8:12.6,spi:7:spi:1.6:11.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12721	gear	16.631999999999998	agi:7:agi:0.42:2.94,sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12722	gear	20.692	sta:7:sta:1.5:10.5,str:7:str:1:7,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12723	gear	22.792	int:7:int:1.8:12.6,str:7:str:1:7,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12724	gear	18.732	agi:7:agi:0.42:2.94,int:7:int:1.8:12.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12725	gear	21.392000000000003	spi:7:spi:1.6:11.2,str:7:str:1:7,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12726	gear	17.332	agi:7:agi:0.42:2.94,spi:7:spi:1.6:11.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12727	gear	13.132	agi:7:agi:0.42:2.94,str:7:str:1:7,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12728	gear	7.392	agi:10:agi:0.42:4.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12729	gear	21.192	int:10:int:1.8:18,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12730	gear	19.192	spi:10:spi:1.6:16,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12731	gear	18.192	sta:10:sta:1.5:15,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12732	gear	13.192	str:10:str:1:10,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12733	gear	13.192	ap:20:ap:0.5:10,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12734	gear	36.791999999999994	sp:12:sp:2.8:33.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12735	gear	22.791999999999998	spDmg:7:sp:2.8:19.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12736	gear	3.192	armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12740	gear	13.692	sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12741	gear	13.692	sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12742	gear	13.692	sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12743	gear	13.692	sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12744	gear	13.692	sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12745	gear	32.992000000000004	int:7:int:1.8:12.6,sta:4:sta:1.5:6,sp:4:sp:2.8:11.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12746	gear	33.391999999999996	int:7:int:1.8:12.6,spi:4:spi:1.6:6.4,sp:4:sp:2.8:11.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12747	gear	31.291999999999998	spi:4:spi:1.6:6.4,sta:7:sta:1.5:10.5,sp:4:sp:2.8:11.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12748	gear	26.491999999999997	int:4:int:1.8:7.2,sta:7:sta:1.5:10.5,spDmg:2:sp:2.8:5.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12749	gear	27.792	int:7:int:1.8:12.6,spi:4:spi:1.6:6.4,spDmg:2:sp:2.8:5.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12750	gear	25.692	spi:4:spi:1.6:6.4,sta:7:sta:1.5:10.5,spDmg:2:sp:2.8:5.6,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12751	gear	18.951999999999998	agi:3:agi:0.42:1.26,ap:8:ap:0.5:4,sta:7:sta:1.5:10.5,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12752	gear	18.372	agi:4:agi:0.42:1.68,sta:7:sta:1.5:10.5,str:3:str:1:3,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12753	gear	17.692	sta:7:sta:1.5:10.5,str:4:str:1:4,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12755	gear	28.892	sp:4:sp:2.8:11.2,sta:7:sta:1.5:10.5,str:4:str:1:4,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12756	gear	3.192	armor:57:armor:0.056:3.192
-R	shaman/restoration	34	280307	12760	gear	35.391999999999996	spNature:14:spNature:2.3:32.2,armor:57:armor:0.056:3.192
-R	shaman/restoration	34	281657	0	gear	19.380000000000003	agi:9:agi:0.42:3.78,str:6:str:1:6,spi:6:spi:1.6:9.6
-R	shaman/restoration	34	284668	0	oh	0.2999999999999998	sta:-5:sta:1.5:-7.5,mp5:2:mp5:3.9:7.8
+R	shaman/restoration	34	271673	0	gear	0.112	armor:2:armor:0.056:0.112
+R	shaman/restoration	34	273137	0	oh	12.899999999999999	spDmg:3:sp:2.8:8.4,sta:3:sta:1.5:4.5
+R	shaman/restoration	34	274756	0	gear	31.512	agi:13:agi:0.42:5.46,sta:13:sta:1.5:19.5,armor:117:armor:0.056:6.552
+R	shaman/restoration	34	276745	0	gear	58.76800000000001	int:16:int:1.8:28.8,spi:16:spi:1.6:25.6,armor:78:armor:0.056:4.368
+R	shaman/restoration	34	277980	0	oh	19.2	int:4:int:1.8:7.2,sta:8:sta:1.5:12
+R	shaman/restoration	34	278664	0	mh	602.9309999999998	sta:22:sta:1.5:33,int:31:int:1.8:55.8,spi:21:spi:1.6:33.6,spDmg:58:sp:2.8:162.4,dps:45.61:dps:7.1:323.831,speed:0.3:speed:-19:-5.7
+R	shaman/restoration	34	281539	0	gear	59.572	int:17:int:1.8:30.6,sta:17:sta:1.5:25.5,armor:62:armor:0.056:3.472
+R	shaman/restoration	34	284323	0	gear	2.528	int:1:int:1.8:1.8,armor:13:armor:0.056:0.728
 R	shaman/restoration	45	1315	0	gear	36.9	sta:10:sta:0.99:9.9,spi:15:spi:1.8:27
 R	shaman/restoration	45	1808	0	gear	4.4399999999999995	armor:74:armor:0.06:4.44
 R	shaman/restoration	45	1990	0	mh	161.49900000000002	dps:24.71:dps:6.9:170.499,speed:0.6:speed:-15:-9
@@ -16140,51 +15066,14 @@ R	shaman/restoration	45	227013	0	gear	114.18	int:17:int:1.1:18.7,sta:16:sta:0.99
 R	shaman/restoration	45	251932	0	mh	17.625	dps:1.25:dps:6.9:8.625,speed:-0.6:speed:-15:9
 R	shaman/restoration	45	253953	0	gear	12.0	sta:10:sta:0.99:9.9,armor:35:armor:0.06:2.1
 R	shaman/restoration	45	263405	0	gear	5.4	agi:2:agi:0.53:1.06,str:2:str:1:2,armor:39:armor:0.06:2.34
-R	shaman/restoration	45	271718	0	gear	26.259999999999998	agi:8:agi:0.53:4.24,sta:12:sta:0.99:11.88,armor:169:armor:0.06:10.14
-R	shaman/restoration	45	273297	0	mh	119.385	sta:4:sta:0.99:3.96,armor:20:armor:0.06:1.2,dps:15.25:dps:6.9:105.225,speed:-0.6:speed:-15:9
-R	shaman/restoration	45	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	45	276877	0	gear	24.52	sta:12:sta:0.99:11.88,int:8:int:1.1:8.8,armor:64:armor:0.06:3.84
-R	shaman/restoration	45	278002	0	mh	51.735	sta:1:sta:0.99:0.99,dps:6.05:dps:6.9:41.745,speed:-0.6:speed:-15:9
-R	shaman/restoration	45	278921	0	gear	55.9	str:16:str:1:16,sp:19:sp:2.1:39.9
-R	shaman/restoration	45	280307	0	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12718	gear	18.05	int:7:int:1.1:7.7,sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12719	gear	22.950000000000003	spi:7:spi:1.8:12.6,sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12720	gear	23.72	int:7:int:1.1:7.7,spi:7:spi:1.8:12.6,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12721	gear	14.06	agi:7:agi:0.53:3.71,sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12722	gear	17.35	sta:7:sta:0.99:6.93,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12723	gear	18.12	int:7:int:1.1:7.7,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12724	gear	14.83	agi:7:agi:0.53:3.71,int:7:int:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12725	gear	23.020000000000003	spi:7:spi:1.8:12.6,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12726	gear	19.729999999999997	agi:7:agi:0.53:3.71,spi:7:spi:1.8:12.6,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12727	gear	14.13	agi:7:agi:0.53:3.71,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12728	gear	8.72	agi:10:agi:0.53:5.3,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12729	gear	14.42	int:10:int:1.1:11,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12730	gear	21.42	spi:10:spi:1.8:18,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12731	gear	13.32	sta:10:sta:0.99:9.9,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12732	gear	13.42	str:10:str:1:10,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12733	gear	13.42	ap:20:ap:0.5:10,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12734	gear	28.620000000000005	sp:12:sp:2.1:25.2,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12735	gear	18.12	spDmg:7:sp:2.1:14.7,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12736	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12740	gear	10.35	sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12741	gear	10.35	sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12742	gear	10.35	sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12743	gear	10.35	sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12744	gear	10.35	sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12745	gear	23.480000000000004	int:7:int:1.1:7.7,sta:4:sta:0.99:3.96,sp:4:sp:2.1:8.4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12746	gear	26.720000000000006	int:7:int:1.1:7.7,spi:4:spi:1.8:7.2,sp:4:sp:2.1:8.4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12747	gear	25.950000000000003	spi:4:spi:1.8:7.2,sta:7:sta:0.99:6.93,sp:4:sp:2.1:8.4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12748	gear	18.950000000000003	int:4:int:1.1:4.4,sta:7:sta:0.99:6.93,spDmg:2:sp:2.1:4.2,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12749	gear	22.520000000000003	int:7:int:1.1:7.7,spi:4:spi:1.8:7.2,spDmg:2:sp:2.1:4.2,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12750	gear	21.75	spi:4:spi:1.8:7.2,sta:7:sta:0.99:6.93,spDmg:2:sp:2.1:4.2,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12751	gear	15.94	agi:3:agi:0.53:1.59,ap:8:ap:0.5:4,sta:7:sta:0.99:6.93,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12752	gear	15.47	agi:4:agi:0.53:2.12,sta:7:sta:0.99:6.93,str:3:str:1:3,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12753	gear	14.35	sta:7:sta:0.99:6.93,str:4:str:1:4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12755	gear	22.75	sp:4:sp:2.1:8.4,sta:7:sta:0.99:6.93,str:4:str:1:4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12756	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/restoration	45	280307	12760	gear	25.82	spNature:14:spNature:1.6:22.4,armor:57:armor:0.06:3.42
-R	shaman/restoration	45	281657	0	gear	21.57	agi:9:agi:0.53:4.77,str:6:str:1:6,spi:6:spi:1.8:10.8
-R	shaman/restoration	45	284668	0	oh	1.4500000000000002	sta:-5:sta:0.99:-4.95,mp5:2:mp5:3.2:6.4
+R	shaman/restoration	45	271673	0	gear	0.12	armor:2:armor:0.06:0.12
+R	shaman/restoration	45	273137	0	oh	9.27	spDmg:3:sp:2.1:6.3,sta:3:sta:0.99:2.97
+R	shaman/restoration	45	274756	0	gear	26.779999999999998	agi:13:agi:0.53:6.89,sta:13:sta:0.99:12.87,armor:117:armor:0.06:7.02
+R	shaman/restoration	45	276745	0	gear	51.080000000000005	int:16:int:1.1:17.6,spi:16:spi:1.8:28.8,armor:78:armor:0.06:4.68
+R	shaman/restoration	45	277980	0	oh	12.32	int:4:int:1.1:4.4,sta:8:sta:0.99:7.92
+R	shaman/restoration	45	278664	0	mh	522.6890000000001	sta:22:sta:0.99:21.78,int:31:int:1.1:34.1,spi:21:spi:1.8:37.8,spDmg:58:sp:2.1:121.8,dps:45.61:dps:6.9:314.709,speed:0.5:speed:-15:-7.5
+R	shaman/restoration	45	281539	0	gear	39.25	int:17:int:1.1:18.7,sta:17:sta:0.99:16.83,armor:62:armor:0.06:3.72
+R	shaman/restoration	45	284323	0	gear	1.8800000000000001	int:1:int:1.1:1.1,armor:13:armor:0.06:0.78
 R	shaman/restoration	55	1315	0	gear	34.7	sta:10:sta:0.62:6.2,spi:15:spi:1.9:28.5
 R	shaman/restoration	55	1808	0	gear	4.514	armor:74:armor:0.061:4.514
 R	shaman/restoration	55	1990	0	mh	165.77	dps:24.71:dps:7:172.97,speed:0.4:speed:-18:-7.2
@@ -16450,51 +15339,14 @@ R	shaman/restoration	55	227013	0	gear	120.574	int:17:int:1.6:27.2,sta:16:sta:0.6
 R	shaman/restoration	55	251932	0	mh	19.549999999999997	dps:1.25:dps:7:8.75,speed:-0.6:speed:-18:10.8
 R	shaman/restoration	55	253953	0	gear	8.335	sta:10:sta:0.62:6.2,armor:35:armor:0.061:2.135
 R	shaman/restoration	55	263405	0	gear	5.4190000000000005	agi:2:agi:0.52:1.04,str:2:str:1:2,armor:39:armor:0.061:2.379
-R	shaman/restoration	55	271718	0	gear	21.909	agi:8:agi:0.52:4.16,sta:12:sta:0.62:7.44,armor:169:armor:0.061:10.309
-R	shaman/restoration	55	273297	0	mh	121.25	sta:4:sta:0.62:2.48,armor:20:armor:0.061:1.22,dps:15.25:dps:7:106.75,speed:-0.6:speed:-18:10.8
-R	shaman/restoration	55	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	55	276877	0	gear	24.144000000000002	sta:12:sta:0.62:7.44,int:8:int:1.6:12.8,armor:64:armor:0.061:3.904
-R	shaman/restoration	55	278002	0	mh	53.769999999999996	sta:1:sta:0.62:0.62,dps:6.05:dps:7:42.35,speed:-0.6:speed:-18:10.8
-R	shaman/restoration	55	278921	0	gear	54.0	str:16:str:1:16,sp:19:sp:2:38
-R	shaman/restoration	55	280307	0	gear	3.477	armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12718	gear	19.017	int:7:int:1.6:11.2,sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12719	gear	21.117	spi:7:spi:1.9:13.3,sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12720	gear	27.977	int:7:int:1.6:11.2,spi:7:spi:1.9:13.3,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12721	gear	11.457	agi:7:agi:0.52:3.64,sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12722	gear	14.817	sta:7:sta:0.62:4.34,str:7:str:1:7,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12723	gear	21.677000000000003	int:7:int:1.6:11.2,str:7:str:1:7,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12724	gear	18.317	agi:7:agi:0.52:3.64,int:7:int:1.6:11.2,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12725	gear	23.776999999999997	spi:7:spi:1.9:13.3,str:7:str:1:7,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12726	gear	20.416999999999998	agi:7:agi:0.52:3.64,spi:7:spi:1.9:13.3,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12727	gear	14.117	agi:7:agi:0.52:3.64,str:7:str:1:7,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12728	gear	8.677	agi:10:agi:0.52:5.2,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12729	gear	19.477	int:10:int:1.6:16,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12730	gear	22.477	spi:10:spi:1.9:19,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12731	gear	9.677	sta:10:sta:0.62:6.2,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12732	gear	13.477	str:10:str:1:10,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12733	gear	13.477	ap:20:ap:0.5:10,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12734	gear	27.477	sp:12:sp:2:24,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12735	gear	17.477	spDmg:7:sp:2:14,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12736	gear	3.477	armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12740	gear	7.817	sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12741	gear	7.817	sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12742	gear	7.817	sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12743	gear	7.817	sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12744	gear	7.817	sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12745	gear	25.157	int:7:int:1.6:11.2,sta:4:sta:0.62:2.48,sp:4:sp:2:8,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12746	gear	30.277	int:7:int:1.6:11.2,spi:4:spi:1.9:7.6,sp:4:sp:2:8,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12747	gear	23.416999999999998	spi:4:spi:1.9:7.6,sta:7:sta:0.62:4.34,sp:4:sp:2:8,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12748	gear	18.217	int:4:int:1.6:6.4,sta:7:sta:0.62:4.34,spDmg:2:sp:2:4,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12749	gear	26.277	int:7:int:1.6:11.2,spi:4:spi:1.9:7.6,spDmg:2:sp:2:4,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12750	gear	19.416999999999998	spi:4:spi:1.9:7.6,sta:7:sta:0.62:4.34,spDmg:2:sp:2:4,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12751	gear	13.377	agi:3:agi:0.52:1.56,ap:8:ap:0.5:4,sta:7:sta:0.62:4.34,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12752	gear	12.897	agi:4:agi:0.52:2.08,sta:7:sta:0.62:4.34,str:3:str:1:3,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12753	gear	11.817	sta:7:sta:0.62:4.34,str:4:str:1:4,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12755	gear	19.817	sp:4:sp:2:8,sta:7:sta:0.62:4.34,str:4:str:1:4,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12756	gear	3.477	armor:57:armor:0.061:3.477
-R	shaman/restoration	55	280307	12760	gear	24.477	spNature:14:spNature:1.5:21,armor:57:armor:0.061:3.477
-R	shaman/restoration	55	281657	0	gear	22.08	agi:9:agi:0.52:4.68,str:6:str:1:6,spi:6:spi:1.9:11.4
-R	shaman/restoration	55	284668	0	oh	5.300000000000001	sta:-5:sta:0.62:-3.1,mp5:2:mp5:4.2:8.4
+R	shaman/restoration	55	271673	0	gear	0.122	armor:2:armor:0.061:0.122
+R	shaman/restoration	55	273137	0	oh	7.859999999999999	spDmg:3:sp:2:6,sta:3:sta:0.62:1.86
+R	shaman/restoration	55	274756	0	gear	21.957	agi:13:agi:0.52:6.76,sta:13:sta:0.62:8.06,armor:117:armor:0.061:7.137
+R	shaman/restoration	55	276745	0	gear	60.758	int:16:int:1.6:25.6,spi:16:spi:1.9:30.4,armor:78:armor:0.061:4.758
+R	shaman/restoration	55	277980	0	oh	11.36	int:4:int:1.6:6.4,sta:8:sta:0.62:4.96
+R	shaman/restoration	55	278664	0	mh	533.01	sta:22:sta:0.62:13.64,int:31:int:1.6:49.6,spi:21:spi:1.9:39.9,spDmg:58:sp:2:116,dps:45.61:dps:7:319.27,speed:0.3:speed:-18:-5.4
+R	shaman/restoration	55	281539	0	gear	41.522000000000006	int:17:int:1.6:27.2,sta:17:sta:0.62:10.54,armor:62:armor:0.061:3.782
+R	shaman/restoration	55	284323	0	gear	2.393	int:1:int:1.6:1.6,armor:13:armor:0.061:0.793
 R	shaman/restoration	60	1315	0	gear	44.5	sta:10:sta:1:10,spi:15:spi:2.3:34.5
 R	shaman/restoration	60	1808	0	gear	5.106000000000001	armor:74:armor:0.069:5.106
 R	shaman/restoration	60	1990	0	mh	172.97	dps:24.71:dps:7:172.97
@@ -16760,51 +15612,14 @@ R	shaman/restoration	60	227013	0	gear	140.066	int:17:int:1.7:28.9,sta:16:sta:1:1
 R	shaman/restoration	60	251932	0	mh	21.95	dps:1.25:dps:7:8.75,speed:-0.6:speed:-22:13.2
 R	shaman/restoration	60	253953	0	gear	12.415	sta:10:sta:1:10,armor:35:armor:0.069:2.415
 R	shaman/restoration	60	263405	0	gear	5.931000000000001	agi:2:agi:0.62:1.24,str:2:str:1:2,armor:39:armor:0.069:2.691
-R	shaman/restoration	60	271718	0	gear	28.621000000000002	agi:8:agi:0.62:4.96,sta:12:sta:1:12,armor:169:armor:0.069:11.661
-R	shaman/restoration	60	273297	0	mh	125.33	sta:4:sta:1:4,armor:20:armor:0.069:1.38,dps:15.25:dps:7:106.75,speed:-0.6:speed:-22:13.2
-R	shaman/restoration	60	274759	0	gear	10.1	effect:1:Prototype Pathcarver (300s CD):10.1:10.1
-R	shaman/restoration	60	276877	0	gear	30.016000000000002	sta:12:sta:1:12,int:8:int:1.7:13.6,armor:64:armor:0.069:4.416
-R	shaman/restoration	60	278002	0	mh	56.55	sta:1:sta:1:1,dps:6.05:dps:7:42.35,speed:-0.6:speed:-22:13.2
-R	shaman/restoration	60	278921	0	gear	54.0	str:16:str:1:16,sp:19:sp:2:38
-R	shaman/restoration	60	280307	0	gear	3.9330000000000003	armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12718	gear	22.833	int:7:int:1.7:11.9,sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12719	gear	27.032999999999998	spi:7:spi:2.3:16.1,sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12720	gear	31.933	int:7:int:1.7:11.9,spi:7:spi:2.3:16.1,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12721	gear	15.273	agi:7:agi:0.62:4.34,sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12722	gear	17.933	sta:7:sta:1:7,str:7:str:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12723	gear	22.833	int:7:int:1.7:11.9,str:7:str:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12724	gear	20.173000000000002	agi:7:agi:0.62:4.34,int:7:int:1.7:11.9,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12725	gear	27.032999999999998	spi:7:spi:2.3:16.1,str:7:str:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12726	gear	24.372999999999998	agi:7:agi:0.62:4.34,spi:7:spi:2.3:16.1,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12727	gear	15.273	agi:7:agi:0.62:4.34,str:7:str:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12728	gear	10.133000000000001	agi:10:agi:0.62:6.2,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12729	gear	20.933	int:10:int:1.7:17,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12730	gear	26.933	spi:10:spi:2.3:23,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12731	gear	13.933	sta:10:sta:1:10,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12732	gear	13.933	str:10:str:1:10,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12733	gear	13.933	ap:20:ap:0.5:10,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12734	gear	27.933	sp:12:sp:2:24,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12735	gear	17.933	spDmg:7:sp:2:14,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12736	gear	3.9330000000000003	armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12740	gear	10.933	sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12741	gear	10.933	sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12742	gear	10.933	sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12743	gear	10.933	sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12744	gear	10.933	sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12745	gear	27.833	int:7:int:1.7:11.9,sta:4:sta:1:4,sp:4:sp:2:8,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12746	gear	33.033	int:7:int:1.7:11.9,spi:4:spi:2.3:9.2,sp:4:sp:2:8,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12747	gear	28.133	spi:4:spi:2.3:9.2,sta:7:sta:1:7,sp:4:sp:2:8,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12748	gear	21.733	int:4:int:1.7:6.8,sta:7:sta:1:7,spDmg:2:sp:2:4,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12749	gear	29.033	int:7:int:1.7:11.9,spi:4:spi:2.3:9.2,spDmg:2:sp:2:4,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12750	gear	24.133	spi:4:spi:2.3:9.2,sta:7:sta:1:7,spDmg:2:sp:2:4,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12751	gear	16.793	agi:3:agi:0.62:1.86,ap:8:ap:0.5:4,sta:7:sta:1:7,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12752	gear	16.413	agi:4:agi:0.62:2.48,sta:7:sta:1:7,str:3:str:1:3,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12753	gear	14.933	sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12755	gear	22.933	sp:4:sp:2:8,sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12756	gear	3.9330000000000003	armor:57:armor:0.069:3.933
-R	shaman/restoration	60	280307	12760	gear	24.933	spNature:14:spNature:1.5:21,armor:57:armor:0.069:3.933
-R	shaman/restoration	60	281657	0	gear	25.38	agi:9:agi:0.62:5.58,str:6:str:1:6,spi:6:spi:2.3:13.8
-R	shaman/restoration	60	284668	0	oh	5.0	sta:-5:sta:1:-5,mp5:2:mp5:5:10
+R	shaman/restoration	60	271673	0	gear	0.138	armor:2:armor:0.069:0.138
+R	shaman/restoration	60	273137	0	oh	9.0	spDmg:3:sp:2:6,sta:3:sta:1:3
+R	shaman/restoration	60	274756	0	gear	29.133000000000003	agi:13:agi:0.62:8.06,sta:13:sta:1:13,armor:117:armor:0.069:8.073
+R	shaman/restoration	60	276745	0	gear	69.382	int:16:int:1.7:27.2,spi:16:spi:2.3:36.8,armor:78:armor:0.069:5.382
+R	shaman/restoration	60	277980	0	oh	14.8	int:4:int:1.7:6.8,sta:8:sta:1:8
+R	shaman/restoration	60	278664	0	mh	560.47	sta:22:sta:1:22,int:31:int:1.7:52.7,spi:21:spi:2.3:48.3,spDmg:58:sp:2:116,dps:45.61:dps:7:319.27,speed:-0.1:speed:-22:2.2
+R	shaman/restoration	60	281539	0	gear	50.178	int:17:int:1.7:28.9,sta:17:sta:1:17,armor:62:armor:0.069:4.278
+R	shaman/restoration	60	284323	0	gear	2.597	int:1:int:1.7:1.7,armor:13:armor:0.069:0.897
 R	shaman/enhancement	12	1315	0	gear	10.3	sta:10:sta:0.28:2.8,spi:15:spi:0.5:7.5
 R	shaman/enhancement	12	1808	0	gear	1.258	armor:74:armor:0.017:1.258
 R	shaman/enhancement	12	1990	0	mh	187.245	dps:24.71:dps:7.5:185.325,speed:0.4:speed:4.8:1.92
@@ -17070,51 +15885,14 @@ R	shaman/enhancement	12	227013	0	gear	36.327999999999996	int:17:int:0.35:5.95,st
 R	shaman/enhancement	12	251932	0	mh	6.495	dps:1.25:dps:7.5:9.375,speed:-0.6:speed:4.8:-2.88
 R	shaman/enhancement	12	253953	0	gear	3.3950000000000005	sta:10:sta:0.28:2.8,armor:35:armor:0.017:0.595
 R	shaman/enhancement	12	263405	0	gear	3.2830000000000004	agi:2:agi:0.31:0.62,str:2:str:1:2,armor:39:armor:0.017:0.663
-R	shaman/enhancement	12	271718	0	gear	8.713000000000001	agi:8:agi:0.31:2.48,sta:12:sta:0.28:3.36,armor:169:armor:0.017:2.873
-R	shaman/enhancement	12	273297	0	mh	112.955	sta:4:sta:0.28:1.12,armor:20:armor:0.017:0.34,dps:15.25:dps:7.5:114.375,speed:-0.6:speed:4.8:-2.88
-R	shaman/enhancement	12	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	12	276877	0	gear	7.248	sta:12:sta:0.28:3.36,int:8:int:0.35:2.8,armor:64:armor:0.017:1.088
-R	shaman/enhancement	12	278002	0	mh	42.775	sta:1:sta:0.28:0.28,dps:6.05:dps:7.5:45.375,speed:-0.6:speed:4.8:-2.88
-R	shaman/enhancement	12	278921	0	gear	33.29	str:16:str:1:16,sp:19:sp:0.91:17.29
-R	shaman/enhancement	12	280307	0	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12718	gear	5.3790000000000004	int:7:int:0.35:2.45,sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12719	gear	6.429	spi:7:spi:0.5:3.5,sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12720	gear	6.919	int:7:int:0.35:2.45,spi:7:spi:0.5:3.5,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12721	gear	5.099	agi:7:agi:0.31:2.17,sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12722	gear	9.929	sta:7:sta:0.28:1.96,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12723	gear	10.418999999999999	int:7:int:0.35:2.45,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12724	gear	5.5889999999999995	agi:7:agi:0.31:2.17,int:7:int:0.35:2.45,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12725	gear	11.469	spi:7:spi:0.5:3.5,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12726	gear	6.639	agi:7:agi:0.31:2.17,spi:7:spi:0.5:3.5,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12727	gear	10.139	agi:7:agi:0.31:2.17,str:7:str:1:7,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12728	gear	4.069	agi:10:agi:0.31:3.1,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12729	gear	4.469	int:10:int:0.35:3.5,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12730	gear	5.969	spi:10:spi:0.5:5,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12731	gear	3.769	sta:10:sta:0.28:2.8,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12732	gear	10.969	str:10:str:1:10,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12733	gear	10.969	ap:20:ap:0.5:10,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12734	gear	11.889	sp:12:sp:0.91:10.92,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12735	gear	7.339	spDmg:7:sp:0.91:6.37,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12736	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12740	gear	2.9290000000000003	sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12741	gear	2.9290000000000003	sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12742	gear	2.9290000000000003	sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12743	gear	2.9290000000000003	sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12744	gear	2.9290000000000003	sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12745	gear	8.179	int:7:int:0.35:2.45,sta:4:sta:0.28:1.12,sp:4:sp:0.91:3.64,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12746	gear	9.059	int:7:int:0.35:2.45,spi:4:spi:0.5:2,sp:4:sp:0.91:3.64,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12747	gear	8.568999999999999	spi:4:spi:0.5:2,sta:7:sta:0.28:1.96,sp:4:sp:0.91:3.64,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12748	gear	6.149000000000001	int:4:int:0.35:1.4,sta:7:sta:0.28:1.96,spDmg:2:sp:0.91:1.82,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12749	gear	7.239	int:7:int:0.35:2.45,spi:4:spi:0.5:2,spDmg:2:sp:0.91:1.82,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12750	gear	6.7490000000000006	spi:4:spi:0.5:2,sta:7:sta:0.28:1.96,spDmg:2:sp:0.91:1.82,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12751	gear	7.859	agi:3:agi:0.31:0.93,ap:8:ap:0.5:4,sta:7:sta:0.28:1.96,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12752	gear	7.1690000000000005	agi:4:agi:0.31:1.24,sta:7:sta:0.28:1.96,str:3:str:1:3,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12753	gear	6.929	sta:7:sta:0.28:1.96,str:4:str:1:4,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12755	gear	10.569	sp:4:sp:0.91:3.64,sta:7:sta:0.28:1.96,str:4:str:1:4,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12756	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	280307	12760	gear	10.349	spNature:14:spNature:0.67:9.38,armor:57:armor:0.017:0.969
-R	shaman/enhancement	12	281657	0	gear	11.79	agi:9:agi:0.31:2.79,str:6:str:1:6,spi:6:spi:0.5:3
-R	shaman/enhancement	12	284668	0	oh	0.21999999999999997	sta:-5:sta:0.28:-1.4,mp5:2:mp5:0.81:1.62
+R	shaman/enhancement	12	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	shaman/enhancement	12	273137	0	oh	3.5700000000000003	spDmg:3:sp:0.91:2.73,sta:3:sta:0.28:0.84
+R	shaman/enhancement	12	274756	0	gear	9.659	agi:13:agi:0.31:4.03,sta:13:sta:0.28:3.64,armor:117:armor:0.017:1.989
+R	shaman/enhancement	12	276745	0	gear	14.926	int:16:int:0.35:5.6,spi:16:spi:0.5:8,armor:78:armor:0.017:1.326
+R	shaman/enhancement	12	277980	0	oh	3.64	int:4:int:0.35:1.4,sta:8:sta:0.28:2.24
+R	shaman/enhancement	12	278664	0	mh	423.805	sta:22:sta:0.28:6.16,int:31:int:0.35:10.85,spi:21:spi:0.5:10.5,spDmg:58:sp:0.91:52.78,dps:45.61:dps:7.5:342.075,speed:0.3:speed:4.8:1.44
+R	shaman/enhancement	12	281539	0	gear	11.764000000000001	int:17:int:0.35:5.95,sta:17:sta:0.28:4.76,armor:62:armor:0.017:1.054
+R	shaman/enhancement	12	284323	0	gear	0.571	int:1:int:0.35:0.35,armor:13:armor:0.017:0.221
 R	shaman/enhancement	25	1315	0	gear	18.949999999999996	sta:10:sta:0.83:8.3,spi:15:spi:0.71:10.65
 R	shaman/enhancement	25	1808	0	gear	3.9219999999999997	armor:74:armor:0.053:3.922
 R	shaman/enhancement	25	1990	0	mh	175.441	dps:24.71:dps:7.1:175.441
@@ -17380,51 +16158,14 @@ R	shaman/enhancement	25	227013	0	gear	61.372	int:17:int:0.41:6.97,sta:16:sta:0.8
 R	shaman/enhancement	25	251932	0	mh	0.47499999999999964	dps:1.25:dps:7.1:8.875,speed:-0.6:speed:14:-8.4
 R	shaman/enhancement	25	253953	0	gear	10.155	sta:10:sta:0.83:8.3,armor:35:armor:0.053:1.855
 R	shaman/enhancement	25	263405	0	gear	5.227	agi:2:agi:0.58:1.16,str:2:str:1:2,armor:39:armor:0.053:2.067
-R	shaman/enhancement	25	271718	0	gear	23.556999999999995	agi:8:agi:0.58:4.64,sta:12:sta:0.83:9.96,armor:169:armor:0.053:8.957
-R	shaman/enhancement	25	273297	0	mh	104.25499999999998	sta:4:sta:0.83:3.32,armor:20:armor:0.053:1.06,dps:15.25:dps:7.1:108.275,speed:-0.6:speed:14:-8.4
-R	shaman/enhancement	25	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	25	276877	0	gear	16.631999999999998	sta:12:sta:0.83:9.96,int:8:int:0.41:3.28,armor:64:armor:0.053:3.392
-R	shaman/enhancement	25	278002	0	mh	35.385	sta:1:sta:0.83:0.83,dps:6.05:dps:7.1:42.955,speed:-0.6:speed:14:-8.4
-R	shaman/enhancement	25	278921	0	gear	31.58	str:16:str:1:16,sp:19:sp:0.82:15.58
-R	shaman/enhancement	25	280307	0	gear	3.021	armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12718	gear	11.701	int:7:int:0.41:2.87,sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12719	gear	13.800999999999998	spi:7:spi:0.71:4.97,sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12720	gear	10.861	int:7:int:0.41:2.87,spi:7:spi:0.71:4.97,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12721	gear	12.890999999999998	agi:7:agi:0.58:4.06,sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12722	gear	15.831	sta:7:sta:0.83:5.81,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12723	gear	12.890999999999998	int:7:int:0.41:2.87,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12724	gear	9.951	agi:7:agi:0.58:4.06,int:7:int:0.41:2.87,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12725	gear	14.991	spi:7:spi:0.71:4.97,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12726	gear	12.050999999999998	agi:7:agi:0.58:4.06,spi:7:spi:0.71:4.97,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12727	gear	14.081	agi:7:agi:0.58:4.06,str:7:str:1:7,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12728	gear	8.821	agi:10:agi:0.58:5.8,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12729	gear	7.1209999999999996	int:10:int:0.41:4.1,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12730	gear	10.120999999999999	spi:10:spi:0.71:7.1,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12731	gear	11.320999999999998	sta:10:sta:0.83:8.3,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12732	gear	13.021	str:10:str:1:10,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12733	gear	13.021	ap:20:ap:0.5:10,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12734	gear	12.861	sp:12:sp:0.82:9.84,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12735	gear	8.761	spDmg:7:sp:0.82:5.74,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12736	gear	3.021	armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12740	gear	8.831	sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12741	gear	8.831	sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12742	gear	8.831	sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12743	gear	8.831	sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12744	gear	8.831	sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12745	gear	12.491	int:7:int:0.41:2.87,sta:4:sta:0.83:3.32,sp:4:sp:0.82:3.28,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12746	gear	12.011	int:7:int:0.41:2.87,spi:4:spi:0.71:2.84,sp:4:sp:0.82:3.28,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12747	gear	14.950999999999997	spi:4:spi:0.71:2.84,sta:7:sta:0.83:5.81,sp:4:sp:0.82:3.28,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12748	gear	12.111	int:4:int:0.41:1.64,sta:7:sta:0.83:5.81,spDmg:2:sp:0.82:1.64,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12749	gear	10.370999999999999	int:7:int:0.41:2.87,spi:4:spi:0.71:2.84,spDmg:2:sp:0.82:1.64,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12750	gear	13.311	spi:4:spi:0.71:2.84,sta:7:sta:0.83:5.81,spDmg:2:sp:0.82:1.64,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12751	gear	14.571000000000002	agi:3:agi:0.58:1.74,ap:8:ap:0.5:4,sta:7:sta:0.83:5.81,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12752	gear	14.151	agi:4:agi:0.58:2.32,sta:7:sta:0.83:5.81,str:3:str:1:3,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12753	gear	12.831	sta:7:sta:0.83:5.81,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12755	gear	16.111	sp:4:sp:0.82:3.28,sta:7:sta:0.83:5.81,str:4:str:1:4,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12756	gear	3.021	armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	280307	12760	gear	11.140999999999998	spNature:14:spNature:0.58:8.12,armor:57:armor:0.053:3.021
-R	shaman/enhancement	25	281657	0	gear	15.479999999999999	agi:9:agi:0.58:5.22,str:6:str:1:6,spi:6:spi:0.71:4.26
-R	shaman/enhancement	25	284668	0	oh	-4.021999999999999	sta:-5:sta:0.83:-4.15,mp5:2:mp5:0.064:0.128
+R	shaman/enhancement	25	271673	0	gear	0.106	armor:2:armor:0.053:0.106
+R	shaman/enhancement	25	273137	0	oh	4.949999999999999	spDmg:3:sp:0.82:2.46,sta:3:sta:0.83:2.49
+R	shaman/enhancement	25	274756	0	gear	24.531	agi:13:agi:0.58:7.54,sta:13:sta:0.83:10.79,armor:117:armor:0.053:6.201
+R	shaman/enhancement	25	276745	0	gear	22.054	int:16:int:0.41:6.56,spi:16:spi:0.71:11.36,armor:78:armor:0.053:4.134
+R	shaman/enhancement	25	277980	0	oh	8.28	int:4:int:0.41:1.64,sta:8:sta:0.83:6.64
+R	shaman/enhancement	25	278664	0	mh	415.871	sta:22:sta:0.83:18.26,int:31:int:0.41:12.71,spi:21:spi:0.71:14.91,spDmg:58:sp:0.82:47.56,dps:45.61:dps:7.1:323.831,speed:-0.1:speed:14:-1.4
+R	shaman/enhancement	25	281539	0	gear	24.366	int:17:int:0.41:6.97,sta:17:sta:0.83:14.11,armor:62:armor:0.053:3.286
+R	shaman/enhancement	25	284323	0	gear	1.099	int:1:int:0.41:0.41,armor:13:armor:0.053:0.689
 R	shaman/enhancement	34	1315	0	gear	19.45	sta:10:sta:0.91:9.1,spi:15:spi:0.69:10.35
 R	shaman/enhancement	34	1808	0	gear	3.33	armor:74:armor:0.045:3.33
 R	shaman/enhancement	34	1990	0	mh	180.09900000000002	dps:24.71:dps:6.9:170.499,speed:0.4:speed:24:9.6
@@ -17690,51 +16431,14 @@ R	shaman/enhancement	34	227013	0	gear	68.92999999999999	int:17:int:0.94:15.98,st
 R	shaman/enhancement	34	251932	0	mh	-5.774999999999999	dps:1.25:dps:6.9:8.625,speed:-0.6:speed:24:-14.4
 R	shaman/enhancement	34	253953	0	gear	10.674999999999999	sta:10:sta:0.91:9.1,armor:35:armor:0.045:1.575
 R	shaman/enhancement	34	263405	0	gear	5.275	agi:2:agi:0.76:1.52,str:2:str:1:2,armor:39:armor:0.045:1.755
-R	shaman/enhancement	34	271718	0	gear	24.605	agi:8:agi:0.76:6.08,sta:12:sta:0.91:10.92,armor:169:armor:0.045:7.605
-R	shaman/enhancement	34	273297	0	mh	95.36500000000001	sta:4:sta:0.91:3.64,armor:20:armor:0.045:0.9,dps:15.25:dps:6.9:105.225,speed:-0.6:speed:24:-14.4
-R	shaman/enhancement	34	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	34	276877	0	gear	21.319999999999997	sta:12:sta:0.91:10.92,int:8:int:0.94:7.52,armor:64:armor:0.045:2.88
-R	shaman/enhancement	34	278002	0	mh	28.254999999999995	sta:1:sta:0.91:0.91,dps:6.05:dps:6.9:41.745,speed:-0.6:speed:24:-14.4
-R	shaman/enhancement	34	278921	0	gear	27.78	str:16:str:1:16,sp:19:sp:0.62:11.78
-R	shaman/enhancement	34	280307	0	gear	2.565	armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12718	gear	15.514999999999999	int:7:int:0.94:6.58,sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12719	gear	13.764999999999999	spi:7:spi:0.69:4.83,sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12720	gear	13.975	int:7:int:0.94:6.58,spi:7:spi:0.69:4.83,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12721	gear	14.255	agi:7:agi:0.76:5.32,sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12722	gear	15.935	sta:7:sta:0.91:6.37,str:7:str:1:7,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12723	gear	16.145	int:7:int:0.94:6.58,str:7:str:1:7,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12724	gear	14.465	agi:7:agi:0.76:5.32,int:7:int:0.94:6.58,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12725	gear	14.395	spi:7:spi:0.69:4.83,str:7:str:1:7,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12726	gear	12.715	agi:7:agi:0.76:5.32,spi:7:spi:0.69:4.83,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12727	gear	14.885	agi:7:agi:0.76:5.32,str:7:str:1:7,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12728	gear	10.165	agi:10:agi:0.76:7.6,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12729	gear	11.964999999999998	int:10:int:0.94:9.4,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12730	gear	9.465	spi:10:spi:0.69:6.9,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12731	gear	11.665	sta:10:sta:0.91:9.1,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12732	gear	12.565	str:10:str:1:10,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12733	gear	12.565	ap:20:ap:0.5:10,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12734	gear	10.004999999999999	sp:12:sp:0.62:7.44,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12735	gear	6.904999999999999	spDmg:7:sp:0.62:4.34,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12736	gear	2.565	armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12740	gear	8.935	sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12741	gear	8.935	sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12742	gear	8.935	sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12743	gear	8.935	sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12744	gear	8.935	sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12745	gear	15.265	int:7:int:0.94:6.58,sta:4:sta:0.91:3.64,sp:4:sp:0.62:2.48,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12746	gear	14.385	int:7:int:0.94:6.58,spi:4:spi:0.69:2.76,sp:4:sp:0.62:2.48,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12747	gear	14.174999999999999	spi:4:spi:0.69:2.76,sta:7:sta:0.91:6.37,sp:4:sp:0.62:2.48,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12748	gear	13.934999999999999	int:4:int:0.94:3.76,sta:7:sta:0.91:6.37,spDmg:2:sp:0.62:1.24,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12749	gear	13.145	int:7:int:0.94:6.58,spi:4:spi:0.69:2.76,spDmg:2:sp:0.62:1.24,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12750	gear	12.934999999999999	spi:4:spi:0.69:2.76,sta:7:sta:0.91:6.37,spDmg:2:sp:0.62:1.24,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12751	gear	15.215	agi:3:agi:0.76:2.28,ap:8:ap:0.5:4,sta:7:sta:0.91:6.37,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12752	gear	14.975	agi:4:agi:0.76:3.04,sta:7:sta:0.91:6.37,str:3:str:1:3,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12753	gear	12.935	sta:7:sta:0.91:6.37,str:4:str:1:4,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12755	gear	15.415	sp:4:sp:0.62:2.48,sta:7:sta:0.91:6.37,str:4:str:1:4,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12756	gear	2.565	armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	280307	12760	gear	6.625	spNature:14:spNature:0.29:4.06,armor:57:armor:0.045:2.565
-R	shaman/enhancement	34	281657	0	gear	16.98	agi:9:agi:0.76:6.84,str:6:str:1:6,spi:6:spi:0.69:4.14
-R	shaman/enhancement	34	284668	0	oh	-1.5499999999999998	sta:-5:sta:0.91:-4.55,mp5:2:mp5:1.5:3
+R	shaman/enhancement	34	271673	0	gear	0.09	armor:2:armor:0.045:0.09
+R	shaman/enhancement	34	273137	0	oh	4.59	spDmg:3:sp:0.62:1.86,sta:3:sta:0.91:2.73
+R	shaman/enhancement	34	274756	0	gear	26.975	agi:13:agi:0.76:9.88,sta:13:sta:0.91:11.83,armor:117:armor:0.045:5.265
+R	shaman/enhancement	34	276745	0	gear	29.589999999999996	int:16:int:0.94:15.04,spi:16:spi:0.69:11.04,armor:78:armor:0.045:3.51
+R	shaman/enhancement	34	277980	0	oh	11.04	int:4:int:0.94:3.76,sta:8:sta:0.91:7.28
+R	shaman/enhancement	34	278664	0	mh	421.51899999999995	sta:22:sta:0.91:20.02,int:31:int:0.94:29.14,spi:21:spi:0.69:14.49,spDmg:58:sp:0.62:35.96,dps:45.61:dps:6.9:314.709,speed:0.3:speed:24:7.2
+R	shaman/enhancement	34	281539	0	gear	34.24	int:17:int:0.94:15.98,sta:17:sta:0.91:15.47,armor:62:armor:0.045:2.79
+R	shaman/enhancement	34	284323	0	gear	1.525	int:1:int:0.94:0.94,armor:13:armor:0.045:0.585
 R	shaman/enhancement	45	1315	0	gear	28.1	sta:10:sta:0.26:2.6,spi:15:spi:1.7:25.5
 R	shaman/enhancement	45	1808	0	gear	1.554	armor:74:armor:0.021:1.554
 R	shaman/enhancement	45	1990	0	mh	198.628	dps:24.71:dps:6.8:168.028,speed:0.6:speed:51:30.6
@@ -18000,51 +16704,14 @@ R	shaman/enhancement	45	227013	0	gear	75.15399999999998	int:17:int:0.98:16.66,st
 R	shaman/enhancement	45	251932	0	mh	-22.099999999999998	dps:1.25:dps:6.8:8.5,speed:-0.6:speed:51:-30.6
 R	shaman/enhancement	45	253953	0	gear	3.335	sta:10:sta:0.26:2.6,armor:35:armor:0.021:0.735
 R	shaman/enhancement	45	263405	0	gear	4.559	agi:2:agi:0.87:1.74,str:2:str:1:2,armor:39:armor:0.021:0.819
-R	shaman/enhancement	45	271718	0	gear	13.629000000000001	agi:8:agi:0.87:6.96,sta:12:sta:0.26:3.12,armor:169:armor:0.021:3.549
-R	shaman/enhancement	45	273297	0	mh	74.56	sta:4:sta:0.26:1.04,armor:20:armor:0.021:0.42,dps:15.25:dps:6.8:103.7,speed:-0.6:speed:51:-30.6
-R	shaman/enhancement	45	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	45	276877	0	gear	12.304	sta:12:sta:0.26:3.12,int:8:int:0.98:7.84,armor:64:armor:0.021:1.344
-R	shaman/enhancement	45	278002	0	mh	10.8	sta:1:sta:0.26:0.26,dps:6.05:dps:6.8:41.14,speed:-0.6:speed:51:-30.6
-R	shaman/enhancement	45	278921	0	gear	31.96	str:16:str:1:16,sp:19:sp:0.84:15.96
-R	shaman/enhancement	45	280307	0	gear	1.197	armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12718	gear	9.876999999999999	int:7:int:0.98:6.86,sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12719	gear	14.917000000000002	spi:7:spi:1.7:11.9,sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12720	gear	19.956999999999997	int:7:int:0.98:6.86,spi:7:spi:1.7:11.9,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12721	gear	9.107	agi:7:agi:0.87:6.09,sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12722	gear	10.017	sta:7:sta:0.26:1.82,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12723	gear	15.056999999999999	int:7:int:0.98:6.86,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12724	gear	14.146999999999998	agi:7:agi:0.87:6.09,int:7:int:0.98:6.86,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12725	gear	20.096999999999998	spi:7:spi:1.7:11.9,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12726	gear	19.187	agi:7:agi:0.87:6.09,spi:7:spi:1.7:11.9,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12727	gear	14.286999999999999	agi:7:agi:0.87:6.09,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12728	gear	9.896999999999998	agi:10:agi:0.87:8.7,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12729	gear	10.997	int:10:int:0.98:9.8,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12730	gear	18.197	spi:10:spi:1.7:17,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12731	gear	3.797	sta:10:sta:0.26:2.6,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12732	gear	11.197	str:10:str:1:10,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12733	gear	11.197	ap:20:ap:0.5:10,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12734	gear	11.277000000000001	sp:12:sp:0.84:10.08,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12735	gear	7.077	spDmg:7:sp:0.84:5.88,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12736	gear	1.197	armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12740	gear	3.0170000000000003	sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12741	gear	3.0170000000000003	sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12742	gear	3.0170000000000003	sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12743	gear	3.0170000000000003	sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12744	gear	3.0170000000000003	sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12745	gear	12.457	int:7:int:0.98:6.86,sta:4:sta:0.26:1.04,sp:4:sp:0.84:3.36,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12746	gear	18.217	int:7:int:0.98:6.86,spi:4:spi:1.7:6.8,sp:4:sp:0.84:3.36,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12747	gear	13.177	spi:4:spi:1.7:6.8,sta:7:sta:0.26:1.82,sp:4:sp:0.84:3.36,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12748	gear	8.617	int:4:int:0.98:3.92,sta:7:sta:0.26:1.82,spDmg:2:sp:0.84:1.68,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12749	gear	16.537	int:7:int:0.98:6.86,spi:4:spi:1.7:6.8,spDmg:2:sp:0.84:1.68,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12750	gear	11.497	spi:4:spi:1.7:6.8,sta:7:sta:0.26:1.82,spDmg:2:sp:0.84:1.68,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12751	gear	9.626999999999999	agi:3:agi:0.87:2.61,ap:8:ap:0.5:4,sta:7:sta:0.26:1.82,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12752	gear	9.497	agi:4:agi:0.87:3.48,sta:7:sta:0.26:1.82,str:3:str:1:3,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12753	gear	7.017	sta:7:sta:0.26:1.82,str:4:str:1:4,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12755	gear	10.376999999999999	sp:4:sp:0.84:3.36,sta:7:sta:0.26:1.82,str:4:str:1:4,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12756	gear	1.197	armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	280307	12760	gear	8.477	spNature:14:spNature:0.52:7.28,armor:57:armor:0.021:1.197
-R	shaman/enhancement	45	281657	0	gear	24.03	agi:9:agi:0.87:7.83,str:6:str:1:6,spi:6:spi:1.7:10.2
-R	shaman/enhancement	45	284668	0	oh	4.3	sta:-5:sta:0.26:-1.3,mp5:2:mp5:2.8:5.6
+R	shaman/enhancement	45	271673	0	gear	0.042	armor:2:armor:0.021:0.042
+R	shaman/enhancement	45	273137	0	oh	3.3	spDmg:3:sp:0.84:2.52,sta:3:sta:0.26:0.78
+R	shaman/enhancement	45	274756	0	gear	17.147000000000002	agi:13:agi:0.87:11.31,sta:13:sta:0.26:3.38,armor:117:armor:0.021:2.457
+R	shaman/enhancement	45	276745	0	gear	44.517999999999994	int:16:int:0.98:15.68,spi:16:spi:1.7:27.2,armor:78:armor:0.021:1.638
+R	shaman/enhancement	45	277980	0	oh	6.0	int:4:int:0.98:3.92,sta:8:sta:0.26:2.08
+R	shaman/enhancement	45	278664	0	mh	456.16799999999995	sta:22:sta:0.26:5.72,int:31:int:0.98:30.38,spi:21:spi:1.7:35.7,spDmg:58:sp:0.84:48.72,dps:45.61:dps:6.8:310.148,speed:0.5:speed:51:25.5
+R	shaman/enhancement	45	281539	0	gear	22.381999999999998	int:17:int:0.98:16.66,sta:17:sta:0.26:4.42,armor:62:armor:0.021:1.302
+R	shaman/enhancement	45	284323	0	gear	1.2530000000000001	int:1:int:0.98:0.98,armor:13:armor:0.021:0.273
 R	shaman/enhancement	55	1315	0	gear	30.5	sta:10:sta:1.1:11,spi:15:spi:1.3:19.5
 R	shaman/enhancement	55	1808	0	gear	4.4399999999999995	armor:74:armor:0.06:4.44
 R	shaman/enhancement	55	1990	0	mh	193.22799999999998	dps:24.71:dps:6.8:168.028,speed:0.4:speed:63:25.2
@@ -18310,51 +16977,14 @@ R	shaman/enhancement	55	227013	0	gear	96.54	int:17:int:0.87:14.79,sta:16:sta:1.1
 R	shaman/enhancement	55	251932	0	mh	-29.299999999999997	dps:1.25:dps:6.8:8.5,speed:-0.6:speed:63:-37.8
 R	shaman/enhancement	55	253953	0	gear	13.1	sta:10:sta:1.1:11,armor:35:armor:0.06:2.1
 R	shaman/enhancement	55	263405	0	gear	6.54	agi:2:agi:1.1:2.2,str:2:str:1:2,armor:39:armor:0.06:2.34
-R	shaman/enhancement	55	271718	0	gear	32.14	agi:8:agi:1.1:8.8,sta:12:sta:1.1:13.2,armor:169:armor:0.06:10.14
-R	shaman/enhancement	55	273297	0	mh	71.5	sta:4:sta:1.1:4.4,armor:20:armor:0.06:1.2,dps:15.25:dps:6.8:103.7,speed:-0.6:speed:63:-37.8
-R	shaman/enhancement	55	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	55	276877	0	gear	24.0	sta:12:sta:1.1:13.2,int:8:int:0.87:6.96,armor:64:armor:0.06:3.84
-R	shaman/enhancement	55	278002	0	mh	4.440000000000005	sta:1:sta:1.1:1.1,dps:6.05:dps:6.8:41.14,speed:-0.6:speed:63:-37.8
-R	shaman/enhancement	55	278921	0	gear	33.29	str:16:str:1:16,sp:19:sp:0.91:17.29
-R	shaman/enhancement	55	280307	0	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12718	gear	17.21	int:7:int:0.87:6.09,sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12719	gear	20.22	spi:7:spi:1.3:9.1,sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12720	gear	18.61	int:7:int:0.87:6.09,spi:7:spi:1.3:9.1,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12721	gear	18.82	agi:7:agi:1.1:7.7,sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12722	gear	18.12	sta:7:sta:1.1:7.7,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12723	gear	16.509999999999998	int:7:int:0.87:6.09,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12724	gear	17.21	agi:7:agi:1.1:7.7,int:7:int:0.87:6.09,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12725	gear	19.520000000000003	spi:7:spi:1.3:9.1,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12726	gear	20.22	agi:7:agi:1.1:7.7,spi:7:spi:1.3:9.1,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12727	gear	18.12	agi:7:agi:1.1:7.7,str:7:str:1:7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12728	gear	14.42	agi:10:agi:1.1:11,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12729	gear	12.12	int:10:int:0.87:8.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12730	gear	16.42	spi:10:spi:1.3:13,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12731	gear	14.42	sta:10:sta:1.1:11,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12732	gear	13.42	str:10:str:1:10,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12733	gear	13.42	ap:20:ap:0.5:10,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12734	gear	14.34	sp:12:sp:0.91:10.92,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12735	gear	9.79	spDmg:7:sp:0.91:6.37,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12736	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12740	gear	11.120000000000001	sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12741	gear	11.120000000000001	sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12742	gear	11.120000000000001	sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12743	gear	11.120000000000001	sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12744	gear	11.120000000000001	sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12745	gear	17.55	int:7:int:0.87:6.09,sta:4:sta:1.1:4.4,sp:4:sp:0.91:3.64,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12746	gear	18.35	int:7:int:0.87:6.09,spi:4:spi:1.3:5.2,sp:4:sp:0.91:3.64,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12747	gear	19.96	spi:4:spi:1.3:5.2,sta:7:sta:1.1:7.7,sp:4:sp:0.91:3.64,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12748	gear	16.42	int:4:int:0.87:3.48,sta:7:sta:1.1:7.7,spDmg:2:sp:0.91:1.82,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12749	gear	16.53	int:7:int:0.87:6.09,spi:4:spi:1.3:5.2,spDmg:2:sp:0.91:1.82,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12750	gear	18.14	spi:4:spi:1.3:5.2,sta:7:sta:1.1:7.7,spDmg:2:sp:0.91:1.82,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12751	gear	18.42	agi:3:agi:1.1:3.3,ap:8:ap:0.5:4,sta:7:sta:1.1:7.7,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12752	gear	18.520000000000003	agi:4:agi:1.1:4.4,sta:7:sta:1.1:7.7,str:3:str:1:3,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12753	gear	15.120000000000001	sta:7:sta:1.1:7.7,str:4:str:1:4,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12755	gear	18.76	sp:4:sp:0.91:3.64,sta:7:sta:1.1:7.7,str:4:str:1:4,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12756	gear	3.42	armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	280307	12760	gear	12.66	spNature:14:spNature:0.66:9.24,armor:57:armor:0.06:3.42
-R	shaman/enhancement	55	281657	0	gear	23.700000000000003	agi:9:agi:1.1:9.9,str:6:str:1:6,spi:6:spi:1.3:7.8
-R	shaman/enhancement	55	284668	0	oh	-2.9	sta:-5:sta:1.1:-5.5,mp5:2:mp5:1.3:2.6
+R	shaman/enhancement	55	271673	0	gear	0.12	armor:2:armor:0.06:0.12
+R	shaman/enhancement	55	273137	0	oh	6.03	spDmg:3:sp:0.91:2.73,sta:3:sta:1.1:3.3
+R	shaman/enhancement	55	274756	0	gear	35.620000000000005	agi:13:agi:1.1:14.3,sta:13:sta:1.1:14.3,armor:117:armor:0.06:7.02
+R	shaman/enhancement	55	276745	0	gear	39.4	int:16:int:0.87:13.92,spi:16:spi:1.3:20.8,armor:78:armor:0.06:4.68
+R	shaman/enhancement	55	277980	0	oh	12.280000000000001	int:4:int:0.87:3.48,sta:8:sta:1.1:8.8
+R	shaman/enhancement	55	278664	0	mh	460.29799999999994	sta:22:sta:1.1:24.2,int:31:int:0.87:26.97,spi:21:spi:1.3:27.3,spDmg:58:sp:0.91:52.78,dps:45.61:dps:6.8:310.148,speed:0.3:speed:63:18.9
+R	shaman/enhancement	55	281539	0	gear	37.21	int:17:int:0.87:14.79,sta:17:sta:1.1:18.7,armor:62:armor:0.06:3.72
+R	shaman/enhancement	55	284323	0	gear	1.65	int:1:int:0.87:0.87,armor:13:armor:0.06:0.78
 R	shaman/enhancement	60	1315	0	gear	41.0	sta:10:sta:2:20,spi:15:spi:1.4:21
 R	shaman/enhancement	60	1808	0	gear	7.104	armor:74:armor:0.096:7.104
 R	shaman/enhancement	60	1990	0	mh	172.97	dps:24.71:dps:7:172.97
@@ -18620,51 +17250,14 @@ R	shaman/enhancement	60	227013	0	gear	128.924	int:17:int:0.84:14.28,sta:16:sta:2
 R	shaman/enhancement	60	251932	0	mh	-26.049999999999997	dps:1.25:dps:7:8.75,speed:-0.6:speed:58:-34.8
 R	shaman/enhancement	60	253953	0	gear	23.36	sta:10:sta:2:20,armor:35:armor:0.096:3.36
 R	shaman/enhancement	60	263405	0	gear	8.544	agi:2:agi:1.4:2.8,str:2:str:1:2,armor:39:armor:0.096:3.744
-R	shaman/enhancement	60	271718	0	gear	51.42400000000001	agi:8:agi:1.4:11.2,sta:12:sta:2:24,armor:169:armor:0.096:16.224
-R	shaman/enhancement	60	273297	0	mh	81.87	sta:4:sta:2:8,armor:20:armor:0.096:1.92,dps:15.25:dps:7:106.75,speed:-0.6:speed:58:-34.8
-R	shaman/enhancement	60	274759	0	gear	7.6	effect:1:Prototype Pathcarver (300s CD):7.6:7.6
-R	shaman/enhancement	60	276877	0	gear	36.864	sta:12:sta:2:24,int:8:int:0.84:6.72,armor:64:armor:0.096:6.144
-R	shaman/enhancement	60	278002	0	mh	9.550000000000004	sta:1:sta:2:2,dps:6.05:dps:7:42.35,speed:-0.6:speed:58:-34.8
-R	shaman/enhancement	60	278921	0	gear	35.0	str:16:str:1:16,sp:19:sp:1:19
-R	shaman/enhancement	60	280307	0	gear	5.472	armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12718	gear	25.352	int:7:int:0.84:5.88,sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12719	gear	29.272	spi:7:spi:1.4:9.8,sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12720	gear	21.152	int:7:int:0.84:5.88,spi:7:spi:1.4:9.8,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12721	gear	29.272	agi:7:agi:1.4:9.8,sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12722	gear	26.472	sta:7:sta:2:14,str:7:str:1:7,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12723	gear	18.352	int:7:int:0.84:5.88,str:7:str:1:7,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12724	gear	21.152	agi:7:agi:1.4:9.8,int:7:int:0.84:5.88,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12725	gear	22.272	spi:7:spi:1.4:9.8,str:7:str:1:7,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12726	gear	25.072	agi:7:agi:1.4:9.8,spi:7:spi:1.4:9.8,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12727	gear	22.272	agi:7:agi:1.4:9.8,str:7:str:1:7,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12728	gear	19.472	agi:10:agi:1.4:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12729	gear	13.872	int:10:int:0.84:8.4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12730	gear	19.472	spi:10:spi:1.4:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12731	gear	25.472	sta:10:sta:2:20,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12732	gear	15.472000000000001	str:10:str:1:10,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12733	gear	15.472000000000001	ap:20:ap:0.5:10,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12734	gear	17.472	sp:12:sp:1:12,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12735	gear	12.472000000000001	spDmg:7:sp:1:7,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12736	gear	5.472	armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12740	gear	19.472	sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12741	gear	19.472	sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12742	gear	19.472	sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12743	gear	19.472	sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12744	gear	19.472	sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12745	gear	23.352	int:7:int:0.84:5.88,sta:4:sta:2:8,sp:4:sp:1:4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12746	gear	20.952	int:7:int:0.84:5.88,spi:4:spi:1.4:5.6,sp:4:sp:1:4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12747	gear	29.072000000000003	spi:4:spi:1.4:5.6,sta:7:sta:2:14,sp:4:sp:1:4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12748	gear	24.832	int:4:int:0.84:3.36,sta:7:sta:2:14,spDmg:2:sp:1:2,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12749	gear	18.952	int:7:int:0.84:5.88,spi:4:spi:1.4:5.6,spDmg:2:sp:1:2,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12750	gear	27.072000000000003	spi:4:spi:1.4:5.6,sta:7:sta:2:14,spDmg:2:sp:1:2,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12751	gear	27.672	agi:3:agi:1.4:4.2,ap:8:ap:0.5:4,sta:7:sta:2:14,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12752	gear	28.072000000000003	agi:4:agi:1.4:5.6,sta:7:sta:2:14,str:3:str:1:3,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12753	gear	23.472	sta:7:sta:2:14,str:4:str:1:4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12755	gear	27.472	sp:4:sp:1:4,sta:7:sta:2:14,str:4:str:1:4,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12756	gear	5.472	armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	280307	12760	gear	14.432000000000002	spNature:14:spNature:0.64:8.96,armor:57:armor:0.096:5.472
-R	shaman/enhancement	60	281657	0	gear	27.0	agi:9:agi:1.4:12.6,str:6:str:1:6,spi:6:spi:1.4:8.4
-R	shaman/enhancement	60	284668	0	oh	-7.6	sta:-5:sta:2:-10,mp5:2:mp5:1.2:2.4
+R	shaman/enhancement	60	271673	0	gear	0.192	armor:2:armor:0.096:0.192
+R	shaman/enhancement	60	273137	0	oh	9.0	spDmg:3:sp:1:3,sta:3:sta:2:6
+R	shaman/enhancement	60	274756	0	gear	55.432	agi:13:agi:1.4:18.2,sta:13:sta:2:26,armor:117:armor:0.096:11.232
+R	shaman/enhancement	60	276745	0	gear	43.327999999999996	int:16:int:0.84:13.44,spi:16:spi:1.4:22.4,armor:78:armor:0.096:7.488
+R	shaman/enhancement	60	277980	0	oh	19.36	int:4:int:0.84:3.36,sta:8:sta:2:16
+R	shaman/enhancement	60	278664	0	mh	470.90999999999997	sta:22:sta:2:44,int:31:int:0.84:26.04,spi:21:spi:1.4:29.4,spDmg:58:sp:1:58,dps:45.61:dps:7:319.27,speed:-0.1:speed:58:-5.8
+R	shaman/enhancement	60	281539	0	gear	54.232	int:17:int:0.84:14.28,sta:17:sta:2:34,armor:62:armor:0.096:5.952
+R	shaman/enhancement	60	284323	0	gear	2.088	int:1:int:0.84:0.84,armor:13:armor:0.096:1.248
 R	paladin/holy	12	25	0	mh	2.4300000000000015	dps:1.05:dps:7:7.35,speed:-0.6:speed:8.2:-4.92
 R	paladin/holy	12	1315	0	gear	8.7	sta:10:sta:0.57:5.7,spi:15:spi:0.2:3
 R	paladin/holy	12	1808	0	gear	1.85	armor:74:armor:0.025:1.85
@@ -18988,51 +17581,13 @@ R	paladin/holy	12	22400	0	ranged	0.0
 R	paladin/holy	12	217273	0	gear	20.15	str:11:str:1:11,sp:5:sp:1.1:5.5,armor:146:armor:0.025:3.65
 R	paladin/holy	12	253953	0	gear	6.574999999999999	sta:10:sta:0.57:5.7,armor:35:armor:0.025:0.875
 R	paladin/holy	12	263405	0	gear	3.915	agi:2:agi:0.47:0.94,str:2:str:1:2,armor:39:armor:0.025:0.975
-R	paladin/holy	12	271718	0	gear	14.825	agi:8:agi:0.47:3.76,sta:12:sta:0.57:6.84,armor:169:armor:0.025:4.225
-R	paladin/holy	12	273297	0	mh	104.61	sta:4:sta:0.57:2.28,armor:20:armor:0.025:0.5,dps:15.25:dps:7:106.75,speed:-0.6:speed:8.2:-4.92
-R	paladin/holy	12	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	12	276877	0	gear	8.44	sta:12:sta:0.57:6.84,armor:64:armor:0.025:1.6
-R	paladin/holy	12	278002	0	mh	38.0	sta:1:sta:0.57:0.57,dps:6.05:dps:7:42.35,speed:-0.6:speed:8.2:-4.92
-R	paladin/holy	12	278921	0	gear	36.900000000000006	str:16:str:1:16,sp:19:sp:1.1:20.9
-R	paladin/holy	12	280307	0	gear	1.425	armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12718	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12719	gear	6.8149999999999995	spi:7:spi:0.2:1.4,sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12720	gear	2.825	spi:7:spi:0.2:1.4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12721	gear	8.705	agi:7:agi:0.47:3.29,sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12722	gear	12.415000000000001	sta:7:sta:0.57:3.99,str:7:str:1:7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12723	gear	8.425	str:7:str:1:7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12724	gear	4.715	agi:7:agi:0.47:3.29,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12725	gear	9.825000000000001	spi:7:spi:0.2:1.4,str:7:str:1:7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12726	gear	6.115	agi:7:agi:0.47:3.29,spi:7:spi:0.2:1.4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12727	gear	11.715	agi:7:agi:0.47:3.29,str:7:str:1:7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12728	gear	6.124999999999999	agi:10:agi:0.47:4.7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12729	gear	1.425	armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12730	gear	3.425	spi:10:spi:0.2:2,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12731	gear	7.124999999999999	sta:10:sta:0.57:5.7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12732	gear	11.425	str:10:str:1:10,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12733	gear	11.425	ap:20:ap:0.5:10,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12734	gear	14.625000000000002	sp:12:sp:1.1:13.2,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12735	gear	9.125000000000002	spDmg:7:spDmg:1.1:7.7,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12736	gear	1.425	armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12740	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12741	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12742	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12743	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12744	gear	5.415	sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12745	gear	8.105	sta:4:sta:0.57:2.28,sp:4:sp:1.1:4.4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12746	gear	6.625	spi:4:spi:0.2:0.8,sp:4:sp:1.1:4.4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12747	gear	10.615000000000002	spi:4:spi:0.2:0.8,sta:7:sta:0.57:3.99,sp:4:sp:1.1:4.4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12748	gear	7.614999999999999	sta:7:sta:0.57:3.99,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12749	gear	4.425	spi:4:spi:0.2:0.8,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12750	gear	8.415000000000001	spi:4:spi:0.2:0.8,sta:7:sta:0.57:3.99,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12751	gear	10.825000000000001	agi:3:agi:0.47:1.41,ap:8:ap:0.5:4,sta:7:sta:0.57:3.99,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12752	gear	10.295	agi:4:agi:0.47:1.88,sta:7:sta:0.57:3.99,str:3:str:1:3,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12753	gear	9.415000000000001	sta:7:sta:0.57:3.99,str:4:str:1:4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12755	gear	13.815000000000001	sp:4:sp:1.1:4.4,sta:7:sta:0.57:3.99,str:4:str:1:4,armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12756	gear	1.425	armor:57:armor:0.025:1.425
-R	paladin/holy	12	280307	12760	gear	1.425	armor:57:armor:0.025:1.425
-R	paladin/holy	12	281657	0	gear	11.43	agi:9:agi:0.47:4.23,str:6:str:1:6,spi:6:spi:0.2:1.2
-R	paladin/holy	12	284668	0	oh	-2.8499999999999996	sta:-5:sta:0.57:-2.85
+R	paladin/holy	12	271673	0	gear	0.05	armor:2:armor:0.025:0.05
+R	paladin/holy	12	273137	0	oh	5.01	spDmg:3:spDmg:1.1:3.3,sta:3:sta:0.57:1.71
+R	paladin/holy	12	274756	0	gear	16.445	agi:13:agi:0.47:6.11,sta:13:sta:0.57:7.41,armor:117:armor:0.025:2.925
+R	paladin/holy	12	276745	0	gear	5.15	spi:16:spi:0.2:3.2,armor:78:armor:0.025:1.95
+R	paladin/holy	12	277980	0	oh	4.56	sta:8:sta:0.57:4.56
+R	paladin/holy	12	281539	0	gear	11.24	sta:17:sta:0.57:9.69,armor:62:armor:0.025:1.55
+R	paladin/holy	12	284323	0	gear	0.325	armor:13:armor:0.025:0.325
 R	paladin/holy	25	25	0	mh	0.8550000000000004	dps:1.05:dps:7.1:7.455,speed:-0.6:speed:11:-6.6
 R	paladin/holy	25	1315	0	gear	14.649999999999999	sta:10:sta:0.82:8.2,spi:15:spi:0.43:6.45
 R	paladin/holy	25	1808	0	gear	2.6639999999999997	armor:74:armor:0.036:2.664
@@ -19356,51 +17911,13 @@ R	paladin/holy	25	22400	0	ranged	0.0
 R	paladin/holy	25	217273	0	gear	22.756	str:11:str:1:11,sp:5:sp:1.3:6.5,armor:146:armor:0.036:5.256
 R	paladin/holy	25	253953	0	gear	9.459999999999999	sta:10:sta:0.82:8.2,armor:35:armor:0.036:1.26
 R	paladin/holy	25	263405	0	gear	4.604	agi:2:agi:0.6:1.2,str:2:str:1:2,armor:39:armor:0.036:1.404
-R	paladin/holy	25	271718	0	gear	20.724	agi:8:agi:0.6:4.8,sta:12:sta:0.82:9.84,armor:169:armor:0.036:6.084
-R	paladin/holy	25	273297	0	mh	105.675	sta:4:sta:0.82:3.28,armor:20:armor:0.036:0.72,dps:15.25:dps:7.1:108.275,speed:-0.6:speed:11:-6.6
-R	paladin/holy	25	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	25	276877	0	gear	13.024000000000001	sta:12:sta:0.82:9.84,int:8:int:0.11:0.88,armor:64:armor:0.036:2.304
-R	paladin/holy	25	278002	0	mh	37.175	sta:1:sta:0.82:0.82,dps:6.05:dps:7.1:42.955,speed:-0.6:speed:11:-6.6
-R	paladin/holy	25	278921	0	gear	40.7	str:16:str:1:16,sp:19:sp:1.3:24.7
-R	paladin/holy	25	280307	0	gear	2.052	armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12718	gear	8.562	int:7:int:0.11:0.77,sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12719	gear	10.802	spi:7:spi:0.43:3.01,sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12720	gear	5.832	int:7:int:0.11:0.77,spi:7:spi:0.43:3.01,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12721	gear	11.991999999999999	agi:7:agi:0.6:4.2,sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12722	gear	14.791999999999998	sta:7:sta:0.82:5.74,str:7:str:1:7,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12723	gear	9.822	int:7:int:0.11:0.77,str:7:str:1:7,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12724	gear	7.022	agi:7:agi:0.6:4.2,int:7:int:0.11:0.77,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12725	gear	12.062	spi:7:spi:0.43:3.01,str:7:str:1:7,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12726	gear	9.262	agi:7:agi:0.6:4.2,spi:7:spi:0.43:3.01,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12727	gear	13.251999999999999	agi:7:agi:0.6:4.2,str:7:str:1:7,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12728	gear	8.052	agi:10:agi:0.6:6,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12729	gear	3.152	int:10:int:0.11:1.1,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12730	gear	6.352	spi:10:spi:0.43:4.3,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12731	gear	10.251999999999999	sta:10:sta:0.82:8.2,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12732	gear	12.052	str:10:str:1:10,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12733	gear	12.052	ap:20:ap:0.5:10,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12734	gear	17.652	sp:12:sp:1.3:15.6,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12735	gear	11.152	spDmg:7:spDmg:1.3:9.1,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12736	gear	2.052	armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12740	gear	7.792	sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12741	gear	7.792	sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12742	gear	7.792	sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12743	gear	7.792	sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12744	gear	7.792	sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12745	gear	11.302	int:7:int:0.11:0.77,sta:4:sta:0.82:3.28,sp:4:sp:1.3:5.2,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12746	gear	9.742	int:7:int:0.11:0.77,spi:4:spi:0.43:1.72,sp:4:sp:1.3:5.2,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12747	gear	14.712	spi:4:spi:0.43:1.72,sta:7:sta:0.82:5.74,sp:4:sp:1.3:5.2,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12748	gear	10.831999999999999	int:4:int:0.11:0.44,sta:7:sta:0.82:5.74,spDmg:2:spDmg:1.3:2.6,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12749	gear	7.1419999999999995	int:7:int:0.11:0.77,spi:4:spi:0.43:1.72,spDmg:2:spDmg:1.3:2.6,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12750	gear	12.111999999999998	spi:4:spi:0.43:1.72,sta:7:sta:0.82:5.74,spDmg:2:spDmg:1.3:2.6,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12751	gear	13.591999999999999	agi:3:agi:0.6:1.8,ap:8:ap:0.5:4,sta:7:sta:0.82:5.74,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12752	gear	13.191999999999998	agi:4:agi:0.6:2.4,sta:7:sta:0.82:5.74,str:3:str:1:3,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12753	gear	11.791999999999998	sta:7:sta:0.82:5.74,str:4:str:1:4,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12755	gear	16.992	sp:4:sp:1.3:5.2,sta:7:sta:0.82:5.74,str:4:str:1:4,armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12756	gear	2.052	armor:57:armor:0.036:2.052
-R	paladin/holy	25	280307	12760	gear	2.052	armor:57:armor:0.036:2.052
-R	paladin/holy	25	281657	0	gear	13.979999999999999	agi:9:agi:0.6:5.4,str:6:str:1:6,spi:6:spi:0.43:2.58
-R	paladin/holy	25	284668	0	oh	-3.4199999999999995	sta:-5:sta:0.82:-4.1,mp5:2:mp5:0.34:0.68
+R	paladin/holy	25	271673	0	gear	0.072	armor:2:armor:0.036:0.072
+R	paladin/holy	25	273137	0	oh	6.36	spDmg:3:spDmg:1.3:3.9,sta:3:sta:0.82:2.46
+R	paladin/holy	25	274756	0	gear	22.672	agi:13:agi:0.6:7.8,sta:13:sta:0.82:10.66,armor:117:armor:0.036:4.212
+R	paladin/holy	25	276745	0	gear	11.448	int:16:int:0.11:1.76,spi:16:spi:0.43:6.88,armor:78:armor:0.036:2.808
+R	paladin/holy	25	277980	0	oh	7.0	int:4:int:0.11:0.44,sta:8:sta:0.82:6.56
+R	paladin/holy	25	281539	0	gear	18.041999999999998	int:17:int:0.11:1.87,sta:17:sta:0.82:13.94,armor:62:armor:0.036:2.232
+R	paladin/holy	25	284323	0	gear	0.578	int:1:int:0.11:0.11,armor:13:armor:0.036:0.468
 R	paladin/holy	34	25	0	mh	-0.4499999999999993	dps:1.05:dps:7:7.35,speed:-0.6:speed:13:-7.8
 R	paladin/holy	34	1315	0	gear	18.35	sta:10:sta:0.98:9.8,spi:15:spi:0.57:8.55
 R	paladin/holy	34	1808	0	gear	3.182	armor:74:armor:0.043:3.182
@@ -19724,51 +18241,13 @@ R	paladin/holy	34	22400	0	ranged	0.0
 R	paladin/holy	34	217273	0	gear	24.778	str:11:str:1:11,sp:5:sp:1.5:7.5,armor:146:armor:0.043:6.278
 R	paladin/holy	34	253953	0	gear	11.305	sta:10:sta:0.98:9.8,armor:35:armor:0.043:1.505
 R	paladin/holy	34	263405	0	gear	5.0569999999999995	agi:2:agi:0.69:1.38,str:2:str:1:2,armor:39:armor:0.043:1.677
-R	paladin/holy	34	271718	0	gear	24.547	agi:8:agi:0.69:5.52,sta:12:sta:0.98:11.76,armor:169:armor:0.043:7.267
-R	paladin/holy	34	273297	0	mh	103.73	sta:4:sta:0.98:3.92,armor:20:armor:0.043:0.86,dps:15.25:dps:7:106.75,speed:-0.6:speed:13:-7.8
-R	paladin/holy	34	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	34	276877	0	gear	14.823999999999998	sta:12:sta:0.98:11.76,int:8:int:0.039:0.312,armor:64:armor:0.043:2.752
-R	paladin/holy	34	278002	0	mh	35.53	sta:1:sta:0.98:0.98,dps:6.05:dps:7:42.35,speed:-0.6:speed:13:-7.8
-R	paladin/holy	34	278921	0	gear	44.5	str:16:str:1:16,sp:19:sp:1.5:28.5
-R	paladin/holy	34	280307	0	gear	2.4509999999999996	armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12718	gear	9.584	int:7:int:0.039:0.273,sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12719	gear	13.300999999999998	spi:7:spi:0.57:3.99,sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12720	gear	6.7139999999999995	int:7:int:0.039:0.273,spi:7:spi:0.57:3.99,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12721	gear	14.140999999999998	agi:7:agi:0.69:4.83,sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12722	gear	16.311	sta:7:sta:0.98:6.86,str:7:str:1:7,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12723	gear	9.724	int:7:int:0.039:0.273,str:7:str:1:7,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12724	gear	7.553999999999999	agi:7:agi:0.69:4.83,int:7:int:0.039:0.273,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12725	gear	13.440999999999999	spi:7:spi:0.57:3.99,str:7:str:1:7,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12726	gear	11.271	agi:7:agi:0.69:4.83,spi:7:spi:0.57:3.99,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12727	gear	14.280999999999999	agi:7:agi:0.69:4.83,str:7:str:1:7,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12728	gear	9.350999999999999	agi:10:agi:0.69:6.9,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12729	gear	2.8409999999999997	int:10:int:0.039:0.39,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12730	gear	8.151	spi:10:spi:0.57:5.7,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12731	gear	12.251000000000001	sta:10:sta:0.98:9.8,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12732	gear	12.451	str:10:str:1:10,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12733	gear	12.451	ap:20:ap:0.5:10,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12734	gear	20.451	sp:12:sp:1.5:18,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12735	gear	12.951	spDmg:7:spDmg:1.5:10.5,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12736	gear	2.4509999999999996	armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12740	gear	9.311	sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12741	gear	9.311	sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12742	gear	9.311	sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12743	gear	9.311	sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12744	gear	9.311	sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12745	gear	12.643999999999998	int:7:int:0.039:0.273,sta:4:sta:0.98:3.92,sp:4:sp:1.5:6,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12746	gear	11.004000000000001	int:7:int:0.039:0.273,spi:4:spi:0.57:2.28,sp:4:sp:1.5:6,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12747	gear	17.590999999999998	spi:4:spi:0.57:2.28,sta:7:sta:0.98:6.86,sp:4:sp:1.5:6,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12748	gear	12.466999999999999	int:4:int:0.039:0.156,sta:7:sta:0.98:6.86,spDmg:2:spDmg:1.5:3,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12749	gear	8.004	int:7:int:0.039:0.273,spi:4:spi:0.57:2.28,spDmg:2:spDmg:1.5:3,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12750	gear	14.590999999999998	spi:4:spi:0.57:2.28,sta:7:sta:0.98:6.86,spDmg:2:spDmg:1.5:3,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12751	gear	15.381	agi:3:agi:0.69:2.07,ap:8:ap:0.5:4,sta:7:sta:0.98:6.86,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12752	gear	15.070999999999998	agi:4:agi:0.69:2.76,sta:7:sta:0.98:6.86,str:3:str:1:3,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12753	gear	13.311	sta:7:sta:0.98:6.86,str:4:str:1:4,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12755	gear	19.311	sp:4:sp:1.5:6,sta:7:sta:0.98:6.86,str:4:str:1:4,armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12756	gear	2.4509999999999996	armor:57:armor:0.043:2.451
-R	paladin/holy	34	280307	12760	gear	2.4509999999999996	armor:57:armor:0.043:2.451
-R	paladin/holy	34	281657	0	gear	15.629999999999999	agi:9:agi:0.69:6.21,str:6:str:1:6,spi:6:spi:0.57:3.42
-R	paladin/holy	34	284668	0	oh	-3.7200000000000006	sta:-5:sta:0.98:-4.9,mp5:2:mp5:0.59:1.18
+R	paladin/holy	34	271673	0	gear	0.086	armor:2:armor:0.043:0.086
+R	paladin/holy	34	273137	0	oh	7.4399999999999995	spDmg:3:spDmg:1.5:4.5,sta:3:sta:0.98:2.94
+R	paladin/holy	34	274756	0	gear	26.741	agi:13:agi:0.69:8.97,sta:13:sta:0.98:12.74,armor:117:armor:0.043:5.031
+R	paladin/holy	34	276745	0	gear	13.097999999999999	int:16:int:0.039:0.624,spi:16:spi:0.57:9.12,armor:78:armor:0.043:3.354
+R	paladin/holy	34	277980	0	oh	7.9959999999999996	int:4:int:0.039:0.156,sta:8:sta:0.98:7.84
+R	paladin/holy	34	281539	0	gear	19.989	int:17:int:0.039:0.663,sta:17:sta:0.98:16.66,armor:62:armor:0.043:2.666
+R	paladin/holy	34	284323	0	gear	0.598	int:1:int:0.039:0.039,armor:13:armor:0.043:0.559
 R	paladin/holy	45	25	0	mh	-3.0599999999999996	dps:1.05:dps:6.8:7.14,speed:-0.6:speed:17:-10.2
 R	paladin/holy	45	1315	0	gear	18.0	spi:15:spi:1.2:18
 R	paladin/holy	45	1808	0	gear	0.888	armor:74:armor:0.012:0.888
@@ -20092,51 +18571,13 @@ R	paladin/holy	45	22400	0	ranged	0.0
 R	paladin/holy	45	217273	0	gear	22.252	str:11:str:1:11,sp:5:sp:1.9:9.5,armor:146:armor:0.012:1.752
 R	paladin/holy	45	253953	0	gear	0.42	armor:35:armor:0.012:0.42
 R	paladin/holy	45	263405	0	gear	3.6479999999999997	agi:2:agi:0.59:1.18,str:2:str:1:2,armor:39:armor:0.012:0.468
-R	paladin/holy	45	271718	0	gear	6.747999999999999	agi:8:agi:0.59:4.72,armor:169:armor:0.012:2.028
-R	paladin/holy	45	273297	0	mh	93.74	armor:20:armor:0.012:0.24,dps:15.25:dps:6.8:103.7,speed:-0.6:speed:17:-10.2
-R	paladin/holy	45	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	45	276877	0	gear	1.808	int:8:int:0.13:1.04,armor:64:armor:0.012:0.768
-R	paladin/holy	45	278002	0	mh	30.94	dps:6.05:dps:6.8:41.14,speed:-0.6:speed:17:-10.2
-R	paladin/holy	45	278921	0	gear	52.1	str:16:str:1:16,sp:19:sp:1.9:36.1
-R	paladin/holy	45	280307	0	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12718	gear	1.594	int:7:int:0.13:0.91,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12719	gear	9.084	spi:7:spi:1.2:8.4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12720	gear	9.994	int:7:int:0.13:0.91,spi:7:spi:1.2:8.4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12721	gear	4.814	agi:7:agi:0.59:4.13,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12722	gear	7.684	str:7:str:1:7,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12723	gear	8.594	int:7:int:0.13:0.91,str:7:str:1:7,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12724	gear	5.724	agi:7:agi:0.59:4.13,int:7:int:0.13:0.91,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12725	gear	16.084	spi:7:spi:1.2:8.4,str:7:str:1:7,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12726	gear	13.214	agi:7:agi:0.59:4.13,spi:7:spi:1.2:8.4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12727	gear	11.813999999999998	agi:7:agi:0.59:4.13,str:7:str:1:7,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12728	gear	6.584	agi:10:agi:0.59:5.9,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12729	gear	1.984	int:10:int:0.13:1.3,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12730	gear	12.684	spi:10:spi:1.2:12,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12731	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12732	gear	10.684	str:10:str:1:10,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12733	gear	10.684	ap:20:ap:0.5:10,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12734	gear	23.483999999999998	sp:12:sp:1.9:22.8,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12735	gear	13.983999999999998	spDmg:7:spDmg:1.9:13.3,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12736	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12740	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12741	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12742	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12743	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12744	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12745	gear	9.193999999999999	int:7:int:0.13:0.91,sp:4:sp:1.9:7.6,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12746	gear	13.993999999999998	int:7:int:0.13:0.91,spi:4:spi:1.2:4.8,sp:4:sp:1.9:7.6,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12747	gear	13.083999999999998	spi:4:spi:1.2:4.8,sp:4:sp:1.9:7.6,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12748	gear	5.0040000000000004	int:4:int:0.13:0.52,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12749	gear	10.193999999999999	int:7:int:0.13:0.91,spi:4:spi:1.2:4.8,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12750	gear	9.283999999999999	spi:4:spi:1.2:4.8,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12751	gear	6.454	agi:3:agi:0.59:1.77,ap:8:ap:0.5:4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12752	gear	6.044	agi:4:agi:0.59:2.36,str:3:str:1:3,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12753	gear	4.684	str:4:str:1:4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12755	gear	12.283999999999999	sp:4:sp:1.9:7.6,str:4:str:1:4,armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12756	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	280307	12760	gear	0.684	armor:57:armor:0.012:0.684
-R	paladin/holy	45	281657	0	gear	18.509999999999998	agi:9:agi:0.59:5.31,str:6:str:1:6,spi:6:spi:1.2:7.2
-R	paladin/holy	45	284668	0	oh	5.4	mp5:2:mp5:2.7:5.4
+R	paladin/holy	45	271673	0	gear	0.024	armor:2:armor:0.012:0.024
+R	paladin/holy	45	273137	0	oh	5.699999999999999	spDmg:3:spDmg:1.9:5.7
+R	paladin/holy	45	274756	0	gear	9.074	agi:13:agi:0.59:7.67,armor:117:armor:0.012:1.404
+R	paladin/holy	45	276745	0	gear	22.216	int:16:int:0.13:2.08,spi:16:spi:1.2:19.2,armor:78:armor:0.012:0.936
+R	paladin/holy	45	277980	0	oh	0.52	int:4:int:0.13:0.52
+R	paladin/holy	45	281539	0	gear	2.9539999999999997	int:17:int:0.13:2.21,armor:62:armor:0.012:0.744
+R	paladin/holy	45	284323	0	gear	0.28600000000000003	int:1:int:0.13:0.13,armor:13:armor:0.012:0.156
 R	paladin/holy	55	25	0	mh	-3.4499999999999984	dps:1.05:dps:7:7.35,speed:-0.6:speed:18:-10.8
 R	paladin/holy	55	1315	0	gear	20.8	sta:10:sta:0.58:5.8,spi:15:spi:1:15
 R	paladin/holy	55	1808	0	gear	0.0	
@@ -20460,51 +18901,13 @@ R	paladin/holy	55	22400	0	ranged	0.0
 R	paladin/holy	55	217273	0	gear	21.0	str:11:str:1:11,sp:5:sp:2:10
 R	paladin/holy	55	253953	0	gear	5.8	sta:10:sta:0.58:5.8
 R	paladin/holy	55	263405	0	gear	3.4	agi:2:agi:0.7:1.4,str:2:str:1:2
-R	paladin/holy	55	271718	0	gear	12.559999999999999	agi:8:agi:0.7:5.6,sta:12:sta:0.58:6.96
-R	paladin/holy	55	273297	0	mh	98.27	sta:4:sta:0.58:2.32,dps:15.25:dps:7:106.75,speed:-0.6:speed:18:-10.8
-R	paladin/holy	55	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	55	276877	0	gear	9.52	sta:12:sta:0.58:6.96,int:8:int:0.32:2.56
-R	paladin/holy	55	278002	0	mh	32.13	sta:1:sta:0.58:0.58,dps:6.05:dps:7:42.35,speed:-0.6:speed:18:-10.8
-R	paladin/holy	55	278921	0	gear	54.0	str:16:str:1:16,sp:19:sp:2:38
-R	paladin/holy	55	280307	0	gear	0.0	
-R	paladin/holy	55	280307	12718	gear	6.3	int:7:int:0.32:2.24,sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12719	gear	11.059999999999999	spi:7:spi:1:7,sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12720	gear	9.24	int:7:int:0.32:2.24,spi:7:spi:1:7
-R	paladin/holy	55	280307	12721	gear	8.959999999999999	agi:7:agi:0.7:4.9,sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12722	gear	11.059999999999999	sta:7:sta:0.58:4.06,str:7:str:1:7
-R	paladin/holy	55	280307	12723	gear	9.24	int:7:int:0.32:2.24,str:7:str:1:7
-R	paladin/holy	55	280307	12724	gear	7.14	agi:7:agi:0.7:4.9,int:7:int:0.32:2.24
-R	paladin/holy	55	280307	12725	gear	14.0	spi:7:spi:1:7,str:7:str:1:7
-R	paladin/holy	55	280307	12726	gear	11.899999999999999	agi:7:agi:0.7:4.9,spi:7:spi:1:7
-R	paladin/holy	55	280307	12727	gear	11.899999999999999	agi:7:agi:0.7:4.9,str:7:str:1:7
-R	paladin/holy	55	280307	12728	gear	7.0	agi:10:agi:0.7:7
-R	paladin/holy	55	280307	12729	gear	3.2	int:10:int:0.32:3.2
-R	paladin/holy	55	280307	12730	gear	10.0	spi:10:spi:1:10
-R	paladin/holy	55	280307	12731	gear	5.8	sta:10:sta:0.58:5.8
-R	paladin/holy	55	280307	12732	gear	10.0	str:10:str:1:10
-R	paladin/holy	55	280307	12733	gear	10.0	ap:20:ap:0.5:10
-R	paladin/holy	55	280307	12734	gear	24.0	sp:12:sp:2:24
-R	paladin/holy	55	280307	12735	gear	14.0	spDmg:7:spDmg:2:14
-R	paladin/holy	55	280307	12736	gear	0.0	
-R	paladin/holy	55	280307	12740	gear	4.06	sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12741	gear	4.06	sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12742	gear	4.06	sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12743	gear	4.06	sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12744	gear	4.06	sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12745	gear	12.56	int:7:int:0.32:2.24,sta:4:sta:0.58:2.32,sp:4:sp:2:8
-R	paladin/holy	55	280307	12746	gear	14.24	int:7:int:0.32:2.24,spi:4:spi:1:4,sp:4:sp:2:8
-R	paladin/holy	55	280307	12747	gear	16.06	spi:4:spi:1:4,sta:7:sta:0.58:4.06,sp:4:sp:2:8
-R	paladin/holy	55	280307	12748	gear	9.34	int:4:int:0.32:1.28,sta:7:sta:0.58:4.06,spDmg:2:spDmg:2:4
-R	paladin/holy	55	280307	12749	gear	10.24	int:7:int:0.32:2.24,spi:4:spi:1:4,spDmg:2:spDmg:2:4
-R	paladin/holy	55	280307	12750	gear	12.059999999999999	spi:4:spi:1:4,sta:7:sta:0.58:4.06,spDmg:2:spDmg:2:4
-R	paladin/holy	55	280307	12751	gear	10.16	agi:3:agi:0.7:2.1,ap:8:ap:0.5:4,sta:7:sta:0.58:4.06
-R	paladin/holy	55	280307	12752	gear	9.86	agi:4:agi:0.7:2.8,sta:7:sta:0.58:4.06,str:3:str:1:3
-R	paladin/holy	55	280307	12753	gear	8.059999999999999	sta:7:sta:0.58:4.06,str:4:str:1:4
-R	paladin/holy	55	280307	12755	gear	16.06	sp:4:sp:2:8,sta:7:sta:0.58:4.06,str:4:str:1:4
-R	paladin/holy	55	280307	12756	gear	0.0	
-R	paladin/holy	55	280307	12760	gear	0.0	
-R	paladin/holy	55	281657	0	gear	18.3	agi:9:agi:0.7:6.3,str:6:str:1:6,spi:6:spi:1:6
-R	paladin/holy	55	284668	0	oh	2.1	sta:-5:sta:0.58:-2.9,mp5:2:mp5:2.5:5
+R	paladin/holy	55	271673	0	gear	0.0	
+R	paladin/holy	55	273137	0	oh	7.74	spDmg:3:spDmg:2:6,sta:3:sta:0.58:1.74
+R	paladin/holy	55	274756	0	gear	16.64	agi:13:agi:0.7:9.1,sta:13:sta:0.58:7.54
+R	paladin/holy	55	276745	0	gear	21.12	int:16:int:0.32:5.12,spi:16:spi:1:16
+R	paladin/holy	55	277980	0	oh	5.92	int:4:int:0.32:1.28,sta:8:sta:0.58:4.64
+R	paladin/holy	55	281539	0	gear	15.3	int:17:int:0.32:5.44,sta:17:sta:0.58:9.86
+R	paladin/holy	55	284323	0	gear	0.32	int:1:int:0.32:0.32
 R	paladin/holy	60	25	0	mh	-15.765	dps:1.05:dps:6.7:7.035,speed:-0.6:speed:38:-22.8
 R	paladin/holy	60	1315	0	gear	20.6	sta:10:sta:0.41:4.1,spi:15:spi:1.1:16.5
 R	paladin/holy	60	1808	0	gear	1.628	armor:74:armor:0.022:1.628
@@ -20828,51 +19231,13 @@ R	paladin/holy	60	22400	0	ranged	0.0
 R	paladin/holy	60	217273	0	gear	23.712	str:11:str:1:11,sp:5:sp:1.9:9.5,armor:146:armor:0.022:3.212
 R	paladin/holy	60	253953	0	gear	4.869999999999999	sta:10:sta:0.41:4.1,armor:35:armor:0.022:0.77
 R	paladin/holy	60	263405	0	gear	4.258	agi:2:agi:0.7:1.4,str:2:str:1:2,armor:39:armor:0.022:0.858
-R	paladin/holy	60	271718	0	gear	14.238	agi:8:agi:0.7:5.6,sta:12:sta:0.41:4.92,armor:169:armor:0.022:3.718
-R	paladin/holy	60	273297	0	mh	81.455	sta:4:sta:0.41:1.64,armor:20:armor:0.022:0.44,dps:15.25:dps:6.7:102.175,speed:-0.6:speed:38:-22.8
-R	paladin/holy	60	274759	0	gear	11.2	effect:1:Prototype Pathcarver (300s CD):11.2:11.2
-R	paladin/holy	60	276877	0	gear	9.528	sta:12:sta:0.41:4.92,int:8:int:0.4:3.2,armor:64:armor:0.022:1.408
-R	paladin/holy	60	278002	0	mh	18.144999999999992	sta:1:sta:0.41:0.41,dps:6.05:dps:6.7:40.535,speed:-0.6:speed:38:-22.8
-R	paladin/holy	60	278921	0	gear	52.1	str:16:str:1:16,sp:19:sp:1.9:36.1
-R	paladin/holy	60	280307	0	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12718	gear	6.9239999999999995	int:7:int:0.4:2.8,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12719	gear	11.824	spi:7:spi:1.1:7.7,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12720	gear	11.754000000000001	int:7:int:0.4:2.8,spi:7:spi:1.1:7.7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12721	gear	9.024	agi:7:agi:0.7:4.9,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12722	gear	11.123999999999999	sta:7:sta:0.41:2.87,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12723	gear	11.054	int:7:int:0.4:2.8,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12724	gear	8.953999999999999	agi:7:agi:0.7:4.9,int:7:int:0.4:2.8,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12725	gear	15.954	spi:7:spi:1.1:7.7,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12726	gear	13.854000000000001	agi:7:agi:0.7:4.9,spi:7:spi:1.1:7.7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12727	gear	13.153999999999998	agi:7:agi:0.7:4.9,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12728	gear	8.254	agi:10:agi:0.7:7,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12729	gear	5.254	int:10:int:0.4:4,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12730	gear	12.254	spi:10:spi:1.1:11,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12731	gear	5.353999999999999	sta:10:sta:0.41:4.1,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12732	gear	11.254	str:10:str:1:10,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12733	gear	11.254	ap:20:ap:0.5:10,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12734	gear	24.054	sp:12:sp:1.9:22.8,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12735	gear	14.553999999999998	spDmg:7:spDmg:1.9:13.3,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12736	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12740	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12741	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12742	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12743	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12744	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12745	gear	13.293999999999999	int:7:int:0.4:2.8,sta:4:sta:0.41:1.64,sp:4:sp:1.9:7.6,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12746	gear	16.054000000000002	int:7:int:0.4:2.8,spi:4:spi:1.1:4.4,sp:4:sp:1.9:7.6,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12747	gear	16.124	spi:4:spi:1.1:4.4,sta:7:sta:0.41:2.87,sp:4:sp:1.9:7.6,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12748	gear	9.524	int:4:int:0.4:1.6,sta:7:sta:0.41:2.87,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12749	gear	12.254	int:7:int:0.4:2.8,spi:4:spi:1.1:4.4,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12750	gear	12.324	spi:4:spi:1.1:4.4,sta:7:sta:0.41:2.87,spDmg:2:spDmg:1.9:3.8,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12751	gear	10.223999999999998	agi:3:agi:0.7:2.1,ap:8:ap:0.5:4,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12752	gear	9.924	agi:4:agi:0.7:2.8,sta:7:sta:0.41:2.87,str:3:str:1:3,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12753	gear	8.123999999999999	sta:7:sta:0.41:2.87,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12755	gear	15.723999999999998	sp:4:sp:1.9:7.6,sta:7:sta:0.41:2.87,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12756	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/holy	60	280307	12760	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/holy	60	281657	0	gear	18.900000000000002	agi:9:agi:0.7:6.3,str:6:str:1:6,spi:6:spi:1.1:6.6
-R	paladin/holy	60	284668	0	oh	3.3500000000000005	sta:-5:sta:0.41:-2.05,mp5:2:mp5:2.7:5.4
+R	paladin/holy	60	271673	0	gear	0.044	armor:2:armor:0.022:0.044
+R	paladin/holy	60	273137	0	oh	6.93	spDmg:3:spDmg:1.9:5.7,sta:3:sta:0.41:1.23
+R	paladin/holy	60	274756	0	gear	17.003999999999998	agi:13:agi:0.7:9.1,sta:13:sta:0.41:5.33,armor:117:armor:0.022:2.574
+R	paladin/holy	60	276745	0	gear	25.716	int:16:int:0.4:6.4,spi:16:spi:1.1:17.6,armor:78:armor:0.022:1.716
+R	paladin/holy	60	277980	0	oh	4.88	int:4:int:0.4:1.6,sta:8:sta:0.41:3.28
+R	paladin/holy	60	281539	0	gear	15.134	int:17:int:0.4:6.8,sta:17:sta:0.41:6.97,armor:62:armor:0.022:1.364
+R	paladin/holy	60	284323	0	gear	0.6859999999999999	int:1:int:0.4:0.4,armor:13:armor:0.022:0.286
 R	paladin/retribution	12	25	0	mh	2.6550000000000002	dps:1.05:dps:7.1:7.455,speed:-0.6:speed:8:-4.8
 R	paladin/retribution	12	1315	0	gear	9.25	sta:10:sta:0.61:6.1,spi:15:spi:0.21:3.15
 R	paladin/retribution	12	1808	0	gear	2.146	armor:74:armor:0.029:2.146
@@ -21196,51 +19561,13 @@ R	paladin/retribution	12	22400	0	ranged	0.0
 R	paladin/retribution	12	217273	0	gear	20.234	str:11:str:1:11,sp:5:sp:1:5,armor:146:armor:0.029:4.234
 R	paladin/retribution	12	253953	0	gear	7.115	sta:10:sta:0.61:6.1,armor:35:armor:0.029:1.015
 R	paladin/retribution	12	263405	0	gear	4.051	agi:2:agi:0.46:0.92,str:2:str:1:2,armor:39:armor:0.029:1.131
-R	paladin/retribution	12	271718	0	gear	15.901	agi:8:agi:0.46:3.68,sta:12:sta:0.61:7.32,armor:169:armor:0.029:4.901
-R	paladin/retribution	12	273297	0	mh	106.49499999999999	sta:4:sta:0.61:2.44,armor:20:armor:0.029:0.58,dps:15.25:dps:7.1:108.275,speed:-0.6:speed:8:-4.8
-R	paladin/retribution	12	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	12	276877	0	gear	9.424000000000001	sta:12:sta:0.61:7.32,int:8:int:0.031:0.248,armor:64:armor:0.029:1.856
-R	paladin/retribution	12	278002	0	mh	38.765	sta:1:sta:0.61:0.61,dps:6.05:dps:7.1:42.955,speed:-0.6:speed:8:-4.8
-R	paladin/retribution	12	278921	0	gear	35.0	str:16:str:1:16,sp:19:sp:1:19
-R	paladin/retribution	12	280307	0	gear	1.653	armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12718	gear	6.139999999999999	int:7:int:0.031:0.217,sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12719	gear	7.392999999999999	spi:7:spi:0.21:1.47,sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12720	gear	3.34	int:7:int:0.031:0.217,spi:7:spi:0.21:1.47,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12721	gear	9.143	agi:7:agi:0.46:3.22,sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12722	gear	12.923	sta:7:sta:0.61:4.27,str:7:str:1:7,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12723	gear	8.87	int:7:int:0.031:0.217,str:7:str:1:7,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12724	gear	5.09	agi:7:agi:0.46:3.22,int:7:int:0.031:0.217,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12725	gear	10.123000000000001	spi:7:spi:0.21:1.47,str:7:str:1:7,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12726	gear	6.343	agi:7:agi:0.46:3.22,spi:7:spi:0.21:1.47,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12727	gear	11.873000000000001	agi:7:agi:0.46:3.22,str:7:str:1:7,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12728	gear	6.253	agi:10:agi:0.46:4.6,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12729	gear	1.963	int:10:int:0.031:0.31,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12730	gear	3.753	spi:10:spi:0.21:2.1,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12731	gear	7.753	sta:10:sta:0.61:6.1,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12732	gear	11.653	str:10:str:1:10,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12733	gear	11.653	ap:20:ap:0.5:10,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12734	gear	13.653	sp:12:sp:1:12,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12735	gear	8.653	spDmg:7:spDmg:1:7,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12736	gear	1.653	armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12740	gear	5.923	sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12741	gear	5.923	sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12742	gear	5.923	sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12743	gear	5.923	sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12744	gear	5.923	sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12745	gear	8.31	int:7:int:0.031:0.217,sta:4:sta:0.61:2.44,sp:4:sp:1:4,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12746	gear	6.710000000000001	int:7:int:0.031:0.217,spi:4:spi:0.21:0.84,sp:4:sp:1:4,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12747	gear	10.763	spi:4:spi:0.21:0.84,sta:7:sta:0.61:4.27,sp:4:sp:1:4,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12748	gear	8.046999999999999	int:4:int:0.031:0.124,sta:7:sta:0.61:4.27,spDmg:2:spDmg:1:2,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12749	gear	4.71	int:7:int:0.031:0.217,spi:4:spi:0.21:0.84,spDmg:2:spDmg:1:2,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12750	gear	8.763	spi:4:spi:0.21:0.84,sta:7:sta:0.61:4.27,spDmg:2:spDmg:1:2,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12751	gear	11.302999999999999	agi:3:agi:0.46:1.38,ap:8:ap:0.5:4,sta:7:sta:0.61:4.27,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12752	gear	10.763	agi:4:agi:0.46:1.84,sta:7:sta:0.61:4.27,str:3:str:1:3,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12753	gear	9.923	sta:7:sta:0.61:4.27,str:4:str:1:4,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12755	gear	13.923	sp:4:sp:1:4,sta:7:sta:0.61:4.27,str:4:str:1:4,armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12756	gear	1.653	armor:57:armor:0.029:1.653
-R	paladin/retribution	12	280307	12760	gear	1.653	armor:57:armor:0.029:1.653
-R	paladin/retribution	12	281657	0	gear	11.4	agi:9:agi:0.46:4.14,str:6:str:1:6,spi:6:spi:0.21:1.26
-R	paladin/retribution	12	284668	0	oh	-2.9339999999999997	sta:-5:sta:0.61:-3.05,mp5:2:mp5:0.058:0.116
+R	paladin/retribution	12	271673	0	gear	0.058	armor:2:armor:0.029:0.058
+R	paladin/retribution	12	273137	0	oh	4.83	spDmg:3:spDmg:1:3,sta:3:sta:0.61:1.83
+R	paladin/retribution	12	274756	0	gear	17.303	agi:13:agi:0.46:5.98,sta:13:sta:0.61:7.93,armor:117:armor:0.029:3.393
+R	paladin/retribution	12	276745	0	gear	6.118	int:16:int:0.031:0.496,spi:16:spi:0.21:3.36,armor:78:armor:0.029:2.262
+R	paladin/retribution	12	277980	0	oh	5.004	int:4:int:0.031:0.124,sta:8:sta:0.61:4.88
+R	paladin/retribution	12	281539	0	gear	12.694999999999999	int:17:int:0.031:0.527,sta:17:sta:0.61:10.37,armor:62:armor:0.029:1.798
+R	paladin/retribution	12	284323	0	gear	0.40800000000000003	int:1:int:0.031:0.031,armor:13:armor:0.029:0.377
 R	paladin/retribution	25	25	0	mh	-7.049999999999998	dps:1.05:dps:7:7.35,speed:-0.6:speed:24:-14.4
 R	paladin/retribution	25	1315	0	gear	13.6	sta:10:sta:1:10,spi:15:spi:0.24:3.6
 R	paladin/retribution	25	1808	0	gear	2.5900000000000003	armor:74:armor:0.035:2.59
@@ -21564,51 +19891,13 @@ R	paladin/retribution	25	22400	0	ranged	0.0
 R	paladin/retribution	25	217273	0	gear	21.11	str:11:str:1:11,sp:5:sp:1:5,armor:146:armor:0.035:5.11
 R	paladin/retribution	25	253953	0	gear	11.225	sta:10:sta:1:10,armor:35:armor:0.035:1.225
 R	paladin/retribution	25	263405	0	gear	4.485	agi:2:agi:0.56:1.12,str:2:str:1:2,armor:39:armor:0.035:1.365
-R	paladin/retribution	25	271718	0	gear	22.395000000000003	agi:8:agi:0.56:4.48,sta:12:sta:1:12,armor:169:armor:0.035:5.915
-R	paladin/retribution	25	273297	0	mh	97.05000000000001	sta:4:sta:1:4,armor:20:armor:0.035:0.7,dps:15.25:dps:7:106.75,speed:-0.6:speed:24:-14.4
-R	paladin/retribution	25	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	25	276877	0	gear	14.24	sta:12:sta:1:12,armor:64:armor:0.035:2.24
-R	paladin/retribution	25	278002	0	mh	28.950000000000003	sta:1:sta:1:1,dps:6.05:dps:7:42.35,speed:-0.6:speed:24:-14.4
-R	paladin/retribution	25	278921	0	gear	35.0	str:16:str:1:16,sp:19:sp:1:19
-R	paladin/retribution	25	280307	0	gear	1.995	armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12718	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12719	gear	10.675	spi:7:spi:0.24:1.68,sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12720	gear	3.675	spi:7:spi:0.24:1.68,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12721	gear	12.915	agi:7:agi:0.56:3.92,sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12722	gear	15.995000000000001	sta:7:sta:1:7,str:7:str:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12723	gear	8.995000000000001	str:7:str:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12724	gear	5.915000000000001	agi:7:agi:0.56:3.92,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12725	gear	10.675	spi:7:spi:0.24:1.68,str:7:str:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12726	gear	7.595000000000001	agi:7:agi:0.56:3.92,spi:7:spi:0.24:1.68,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12727	gear	12.915	agi:7:agi:0.56:3.92,str:7:str:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12728	gear	7.595000000000001	agi:10:agi:0.56:5.6,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12729	gear	1.995	armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12730	gear	4.395	spi:10:spi:0.24:2.4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12731	gear	11.995000000000001	sta:10:sta:1:10,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12732	gear	11.995000000000001	str:10:str:1:10,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12733	gear	11.995000000000001	ap:20:ap:0.5:10,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12734	gear	13.995000000000001	sp:12:sp:1:12,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12735	gear	8.995000000000001	spDmg:7:spDmg:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12736	gear	1.995	armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12740	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12741	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12742	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12743	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12744	gear	8.995000000000001	sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12745	gear	9.995000000000001	sta:4:sta:1:4,sp:4:sp:1:4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12746	gear	6.955	spi:4:spi:0.24:0.96,sp:4:sp:1:4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12747	gear	13.955000000000002	spi:4:spi:0.24:0.96,sta:7:sta:1:7,sp:4:sp:1:4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12748	gear	10.995000000000001	sta:7:sta:1:7,spDmg:2:spDmg:1:2,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12749	gear	4.955	spi:4:spi:0.24:0.96,spDmg:2:spDmg:1:2,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12750	gear	11.955000000000002	spi:4:spi:0.24:0.96,sta:7:sta:1:7,spDmg:2:spDmg:1:2,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12751	gear	14.675	agi:3:agi:0.56:1.68,ap:8:ap:0.5:4,sta:7:sta:1:7,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12752	gear	14.235	agi:4:agi:0.56:2.24,sta:7:sta:1:7,str:3:str:1:3,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12753	gear	12.995000000000001	sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12755	gear	16.995	sp:4:sp:1:4,sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12756	gear	1.995	armor:57:armor:0.035:1.995
-R	paladin/retribution	25	280307	12760	gear	1.995	armor:57:armor:0.035:1.995
-R	paladin/retribution	25	281657	0	gear	12.48	agi:9:agi:0.56:5.04,str:6:str:1:6,spi:6:spi:0.24:1.44
-R	paladin/retribution	25	284668	0	oh	-5.0	sta:-5:sta:1:-5
+R	paladin/retribution	25	271673	0	gear	0.07	armor:2:armor:0.035:0.07
+R	paladin/retribution	25	273137	0	oh	6.0	spDmg:3:spDmg:1:3,sta:3:sta:1:3
+R	paladin/retribution	25	274756	0	gear	24.375	agi:13:agi:0.56:7.28,sta:13:sta:1:13,armor:117:armor:0.035:4.095
+R	paladin/retribution	25	276745	0	gear	6.57	spi:16:spi:0.24:3.84,armor:78:armor:0.035:2.73
+R	paladin/retribution	25	277980	0	oh	8.0	sta:8:sta:1:8
+R	paladin/retribution	25	281539	0	gear	19.17	sta:17:sta:1:17,armor:62:armor:0.035:2.17
+R	paladin/retribution	25	284323	0	gear	0.45500000000000007	armor:13:armor:0.035:0.455
 R	paladin/retribution	34	25	0	mh	-13.965	dps:1.05:dps:6.7:7.035,speed:-0.6:speed:35:-21
 R	paladin/retribution	34	1315	0	gear	16.75	sta:10:sta:0.97:9.7,spi:15:spi:0.47:7.05
 R	paladin/retribution	34	1808	0	gear	2.738	armor:74:armor:0.037:2.738
@@ -21932,51 +20221,13 @@ R	paladin/retribution	34	22400	0	ranged	0.0
 R	paladin/retribution	34	217273	0	gear	21.402	str:11:str:1:11,sp:5:sp:1:5,armor:146:armor:0.037:5.402
 R	paladin/retribution	34	253953	0	gear	10.995	sta:10:sta:0.97:9.7,armor:35:armor:0.037:1.295
 R	paladin/retribution	34	263405	0	gear	4.742999999999999	agi:2:agi:0.65:1.3,str:2:str:1:2,armor:39:armor:0.037:1.443
-R	paladin/retribution	34	271718	0	gear	23.093	agi:8:agi:0.65:5.2,sta:12:sta:0.97:11.64,armor:169:armor:0.037:6.253
-R	paladin/retribution	34	273297	0	mh	85.795	sta:4:sta:0.97:3.88,armor:20:armor:0.037:0.74,dps:15.25:dps:6.7:102.175,speed:-0.6:speed:35:-21
-R	paladin/retribution	34	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	34	276877	0	gear	14.512	sta:12:sta:0.97:11.64,int:8:int:0.063:0.504,armor:64:armor:0.037:2.368
-R	paladin/retribution	34	278002	0	mh	20.504999999999995	sta:1:sta:0.97:0.97,dps:6.05:dps:6.7:40.535,speed:-0.6:speed:35:-21
-R	paladin/retribution	34	278921	0	gear	35.0	str:16:str:1:16,sp:19:sp:1:19
-R	paladin/retribution	34	280307	0	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12718	gear	9.34	int:7:int:0.063:0.441,sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12719	gear	12.189	spi:7:spi:0.47:3.29,sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12720	gear	5.84	int:7:int:0.063:0.441,spi:7:spi:0.47:3.29,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12721	gear	13.449	agi:7:agi:0.65:4.55,sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12722	gear	15.899	sta:7:sta:0.97:6.79,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12723	gear	9.55	int:7:int:0.063:0.441,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12724	gear	7.1	agi:7:agi:0.65:4.55,int:7:int:0.063:0.441,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12725	gear	12.399	spi:7:spi:0.47:3.29,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12726	gear	9.949	agi:7:agi:0.65:4.55,spi:7:spi:0.47:3.29,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12727	gear	13.659	agi:7:agi:0.65:4.55,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12728	gear	8.609	agi:10:agi:0.65:6.5,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12729	gear	2.739	int:10:int:0.063:0.63,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12730	gear	6.808999999999999	spi:10:spi:0.47:4.7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12731	gear	11.809	sta:10:sta:0.97:9.7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12732	gear	12.109	str:10:str:1:10,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12733	gear	12.109	ap:20:ap:0.5:10,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12734	gear	14.109	sp:12:sp:1:12,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12735	gear	9.109	spDmg:7:spDmg:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12736	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12740	gear	8.899000000000001	sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12741	gear	8.899000000000001	sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12742	gear	8.899000000000001	sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12743	gear	8.899000000000001	sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12744	gear	8.899000000000001	sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12745	gear	10.43	int:7:int:0.063:0.441,sta:4:sta:0.97:3.88,sp:4:sp:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12746	gear	8.43	int:7:int:0.063:0.441,spi:4:spi:0.47:1.88,sp:4:sp:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12747	gear	14.779	spi:4:spi:0.47:1.88,sta:7:sta:0.97:6.79,sp:4:sp:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12748	gear	11.151	int:4:int:0.063:0.252,sta:7:sta:0.97:6.79,spDmg:2:spDmg:1:2,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12749	gear	6.43	int:7:int:0.063:0.441,spi:4:spi:0.47:1.88,spDmg:2:spDmg:1:2,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12750	gear	12.779	spi:4:spi:0.47:1.88,sta:7:sta:0.97:6.79,spDmg:2:spDmg:1:2,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12751	gear	14.849	agi:3:agi:0.65:1.95,ap:8:ap:0.5:4,sta:7:sta:0.97:6.79,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12752	gear	14.499	agi:4:agi:0.65:2.6,sta:7:sta:0.97:6.79,str:3:str:1:3,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12753	gear	12.899	sta:7:sta:0.97:6.79,str:4:str:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12755	gear	16.899	sp:4:sp:1:4,sta:7:sta:0.97:6.79,str:4:str:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12756	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	34	280307	12760	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	34	281657	0	gear	14.670000000000002	agi:9:agi:0.65:5.85,str:6:str:1:6,spi:6:spi:0.47:2.82
-R	paladin/retribution	34	284668	0	oh	-3.1099999999999994	sta:-5:sta:0.97:-4.85,mp5:2:mp5:0.87:1.74
+R	paladin/retribution	34	271673	0	gear	0.074	armor:2:armor:0.037:0.074
+R	paladin/retribution	34	273137	0	oh	5.91	spDmg:3:spDmg:1:3,sta:3:sta:0.97:2.91
+R	paladin/retribution	34	274756	0	gear	25.389000000000003	agi:13:agi:0.65:8.45,sta:13:sta:0.97:12.61,armor:117:armor:0.037:4.329
+R	paladin/retribution	34	276745	0	gear	11.413999999999998	int:16:int:0.063:1.008,spi:16:spi:0.47:7.52,armor:78:armor:0.037:2.886
+R	paladin/retribution	34	277980	0	oh	8.012	int:4:int:0.063:0.252,sta:8:sta:0.97:7.76
+R	paladin/retribution	34	281539	0	gear	19.855	int:17:int:0.063:1.071,sta:17:sta:0.97:16.49,armor:62:armor:0.037:2.294
+R	paladin/retribution	34	284323	0	gear	0.544	int:1:int:0.063:0.063,armor:13:armor:0.037:0.481
 R	paladin/retribution	45	25	0	mh	-28.184999999999995	dps:1.05:dps:6.3:6.615,speed:-0.6:speed:58:-34.8
 R	paladin/retribution	45	1315	0	gear	18.299999999999997	sta:10:sta:0.75:7.5,spi:15:spi:0.72:10.8
 R	paladin/retribution	45	1808	0	gear	1.924	armor:74:armor:0.026:1.924
@@ -22300,51 +20551,13 @@ R	paladin/retribution	45	22400	0	ranged	0.0
 R	paladin/retribution	45	217273	0	gear	20.796	str:11:str:1:11,sp:5:sp:1.2:6,armor:146:armor:0.026:3.796
 R	paladin/retribution	45	253953	0	gear	8.41	sta:10:sta:0.75:7.5,armor:35:armor:0.026:0.91
 R	paladin/retribution	45	263405	0	gear	4.534	agi:2:agi:0.76:1.52,str:2:str:1:2,armor:39:armor:0.026:1.014
-R	paladin/retribution	45	271718	0	gear	19.474	agi:8:agi:0.76:6.08,sta:12:sta:0.75:9,armor:169:armor:0.026:4.394
-R	paladin/retribution	45	273297	0	mh	64.795	sta:4:sta:0.75:3,armor:20:armor:0.026:0.52,dps:15.25:dps:6.3:96.075,speed:-0.6:speed:58:-34.8
-R	paladin/retribution	45	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	45	276877	0	gear	15.624	sta:12:sta:0.75:9,int:8:int:0.62:4.96,armor:64:armor:0.026:1.664
-R	paladin/retribution	45	278002	0	mh	4.064999999999998	sta:1:sta:0.75:0.75,dps:6.05:dps:6.3:38.115,speed:-0.6:speed:58:-34.8
-R	paladin/retribution	45	278921	0	gear	38.8	str:16:str:1:16,sp:19:sp:1.2:22.8
-R	paladin/retribution	45	280307	0	gear	1.482	armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12718	gear	11.072	int:7:int:0.62:4.34,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12719	gear	11.771999999999998	spi:7:spi:0.72:5.04,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12720	gear	10.861999999999998	int:7:int:0.62:4.34,spi:7:spi:0.72:5.04,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12721	gear	12.052	agi:7:agi:0.76:5.32,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12722	gear	13.732	sta:7:sta:0.75:5.25,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12723	gear	12.822	int:7:int:0.62:4.34,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12724	gear	11.142	agi:7:agi:0.76:5.32,int:7:int:0.62:4.34,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12725	gear	13.521999999999998	spi:7:spi:0.72:5.04,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12726	gear	11.841999999999999	agi:7:agi:0.76:5.32,spi:7:spi:0.72:5.04,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12727	gear	13.802	agi:7:agi:0.76:5.32,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12728	gear	9.081999999999999	agi:10:agi:0.76:7.6,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12729	gear	7.682	int:10:int:0.62:6.2,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12730	gear	8.681999999999999	spi:10:spi:0.72:7.2,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12731	gear	8.982	sta:10:sta:0.75:7.5,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12732	gear	11.482	str:10:str:1:10,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12733	gear	10.682	ap:20:ap:0.46:9.2,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12734	gear	15.881999999999998	sp:12:sp:1.2:14.4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12735	gear	9.882	spDmg:7:spDmg:1.2:8.4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12736	gear	1.482	armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12740	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12741	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12742	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12743	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12744	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12745	gear	13.622	int:7:int:0.62:4.34,sta:4:sta:0.75:3,sp:4:sp:1.2:4.8,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12746	gear	13.501999999999999	int:7:int:0.62:4.34,spi:4:spi:0.72:2.88,sp:4:sp:1.2:4.8,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12747	gear	14.411999999999999	spi:4:spi:0.72:2.88,sta:7:sta:0.75:5.25,sp:4:sp:1.2:4.8,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12748	gear	11.612	int:4:int:0.62:2.48,sta:7:sta:0.75:5.25,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12749	gear	11.101999999999999	int:7:int:0.62:4.34,spi:4:spi:0.72:2.88,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12750	gear	12.011999999999999	spi:4:spi:0.72:2.88,sta:7:sta:0.75:5.25,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12751	gear	12.692	agi:3:agi:0.76:2.28,ap:8:ap:0.46:3.68,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12752	gear	12.771999999999998	agi:4:agi:0.76:3.04,sta:7:sta:0.75:5.25,str:3:str:1:3,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12753	gear	10.732	sta:7:sta:0.75:5.25,str:4:str:1:4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12755	gear	15.532	sp:4:sp:1.2:4.8,sta:7:sta:0.75:5.25,str:4:str:1:4,armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12756	gear	1.482	armor:57:armor:0.026:1.482
-R	paladin/retribution	45	280307	12760	gear	1.482	armor:57:armor:0.026:1.482
-R	paladin/retribution	45	281657	0	gear	17.16	agi:9:agi:0.76:6.84,str:6:str:1:6,spi:6:spi:0.72:4.32
-R	paladin/retribution	45	284668	0	oh	-1.85	sta:-5:sta:0.75:-3.75,mp5:2:mp5:0.95:1.9
+R	paladin/retribution	45	271673	0	gear	0.052	armor:2:armor:0.026:0.052
+R	paladin/retribution	45	273137	0	oh	5.85	spDmg:3:spDmg:1.2:3.6,sta:3:sta:0.75:2.25
+R	paladin/retribution	45	274756	0	gear	22.672000000000004	agi:13:agi:0.76:9.88,sta:13:sta:0.75:9.75,armor:117:armor:0.026:3.042
+R	paladin/retribution	45	276745	0	gear	23.467999999999996	int:16:int:0.62:9.92,spi:16:spi:0.72:11.52,armor:78:armor:0.026:2.028
+R	paladin/retribution	45	277980	0	oh	8.48	int:4:int:0.62:2.48,sta:8:sta:0.75:6
+R	paladin/retribution	45	281539	0	gear	24.901999999999997	int:17:int:0.62:10.54,sta:17:sta:0.75:12.75,armor:62:armor:0.026:1.612
+R	paladin/retribution	45	284323	0	gear	0.958	int:1:int:0.62:0.62,armor:13:armor:0.026:0.338
 R	paladin/retribution	55	25	0	mh	-21.479999999999997	dps:1.05:dps:6.4:6.72,speed:-0.6:speed:47:-28.2
 R	paladin/retribution	55	1315	0	gear	17.35	sta:10:sta:1:10,spi:15:spi:0.49:7.35
 R	paladin/retribution	55	1808	0	gear	2.738	armor:74:armor:0.037:2.738
@@ -22668,51 +20881,13 @@ R	paladin/retribution	55	22400	0	ranged	0.0
 R	paladin/retribution	55	217273	0	gear	21.902	str:11:str:1:11,sp:5:sp:1.1:5.5,armor:146:armor:0.037:5.402
 R	paladin/retribution	55	253953	0	gear	11.295	sta:10:sta:1:10,armor:35:armor:0.037:1.295
 R	paladin/retribution	55	263405	0	gear	5.202999999999999	agi:2:agi:0.88:1.76,str:2:str:1:2,armor:39:armor:0.037:1.443
-R	paladin/retribution	55	271718	0	gear	25.293	agi:8:agi:0.88:7.04,sta:12:sta:1:12,armor:169:armor:0.037:6.253
-R	paladin/retribution	55	273297	0	mh	74.14	sta:4:sta:1:4,armor:20:armor:0.037:0.74,dps:15.25:dps:6.4:97.6,speed:-0.6:speed:47:-28.2
-R	paladin/retribution	55	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	55	276877	0	gear	21.087999999999997	sta:12:sta:1:12,int:8:int:0.84:6.72,armor:64:armor:0.037:2.368
-R	paladin/retribution	55	278002	0	mh	11.52	sta:1:sta:1:1,dps:6.05:dps:6.4:38.72,speed:-0.6:speed:47:-28.2
-R	paladin/retribution	55	278921	0	gear	36.900000000000006	str:16:str:1:16,sp:19:sp:1.1:20.9
-R	paladin/retribution	55	280307	0	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12718	gear	14.988999999999999	int:7:int:0.84:5.88,sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12719	gear	12.539	spi:7:spi:0.49:3.43,sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12720	gear	11.418999999999999	int:7:int:0.84:5.88,spi:7:spi:0.49:3.43,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12721	gear	15.269	agi:7:agi:0.88:6.16,sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12722	gear	16.109	sta:7:sta:1:7,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12723	gear	14.988999999999999	int:7:int:0.84:5.88,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12724	gear	14.149	agi:7:agi:0.88:6.16,int:7:int:0.84:5.88,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12725	gear	12.539	spi:7:spi:0.49:3.43,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12726	gear	11.699	agi:7:agi:0.88:6.16,spi:7:spi:0.49:3.43,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12727	gear	15.269	agi:7:agi:0.88:6.16,str:7:str:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12728	gear	10.909	agi:10:agi:0.88:8.8,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12729	gear	10.509	int:10:int:0.84:8.4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12730	gear	7.009	spi:10:spi:0.49:4.9,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12731	gear	12.109	sta:10:sta:1:10,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12732	gear	12.109	str:10:str:1:10,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12733	gear	11.309000000000001	ap:20:ap:0.46:9.2,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12734	gear	15.309000000000001	sp:12:sp:1.1:13.2,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12735	gear	9.809000000000001	spDmg:7:spDmg:1.1:7.7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12736	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12740	gear	9.109	sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12741	gear	9.109	sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12742	gear	9.109	sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12743	gear	9.109	sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12744	gear	9.109	sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12745	gear	16.389	int:7:int:0.84:5.88,sta:4:sta:1:4,sp:4:sp:1.1:4.4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12746	gear	14.349	int:7:int:0.84:5.88,spi:4:spi:0.49:1.96,sp:4:sp:1.1:4.4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12747	gear	15.469000000000001	spi:4:spi:0.49:1.96,sta:7:sta:1:7,sp:4:sp:1.1:4.4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12748	gear	14.668999999999999	int:4:int:0.84:3.36,sta:7:sta:1:7,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12749	gear	12.149	int:7:int:0.84:5.88,spi:4:spi:0.49:1.96,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12750	gear	13.269	spi:4:spi:0.49:1.96,sta:7:sta:1:7,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12751	gear	15.429	agi:3:agi:0.88:2.64,ap:8:ap:0.46:3.68,sta:7:sta:1:7,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12752	gear	15.629	agi:4:agi:0.88:3.52,sta:7:sta:1:7,str:3:str:1:3,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12753	gear	13.109	sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12755	gear	17.509	sp:4:sp:1.1:4.4,sta:7:sta:1:7,str:4:str:1:4,armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12756	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	55	280307	12760	gear	2.109	armor:57:armor:0.037:2.109
-R	paladin/retribution	55	281657	0	gear	16.86	agi:9:agi:0.88:7.92,str:6:str:1:6,spi:6:spi:0.49:2.94
-R	paladin/retribution	55	284668	0	oh	-3.1399999999999997	sta:-5:sta:1:-5,mp5:2:mp5:0.93:1.86
+R	paladin/retribution	55	271673	0	gear	0.074	armor:2:armor:0.037:0.074
+R	paladin/retribution	55	273137	0	oh	6.300000000000001	spDmg:3:spDmg:1.1:3.3,sta:3:sta:1:3
+R	paladin/retribution	55	274756	0	gear	28.769	agi:13:agi:0.88:11.44,sta:13:sta:1:13,armor:117:armor:0.037:4.329
+R	paladin/retribution	55	276745	0	gear	24.166	int:16:int:0.84:13.44,spi:16:spi:0.49:7.84,armor:78:armor:0.037:2.886
+R	paladin/retribution	55	277980	0	oh	11.36	int:4:int:0.84:3.36,sta:8:sta:1:8
+R	paladin/retribution	55	281539	0	gear	33.574	int:17:int:0.84:14.28,sta:17:sta:1:17,armor:62:armor:0.037:2.294
+R	paladin/retribution	55	284323	0	gear	1.321	int:1:int:0.84:0.84,armor:13:armor:0.037:0.481
 R	paladin/retribution	60	25	0	mh	-10.395	dps:1.05:dps:6.1:6.405,speed:-0.6:speed:28:-16.8
 R	paladin/retribution	60	1315	0	gear	16.349999999999998	sta:10:sta:0.57:5.7,spi:15:spi:0.71:10.65
 R	paladin/retribution	60	1808	0	gear	2.96	armor:74:armor:0.04:2.96
@@ -23036,51 +21211,13 @@ R	paladin/retribution	60	22400	0	ranged	0.0
 R	paladin/retribution	60	217273	0	gear	22.84	str:11:str:1:11,sp:5:sp:1.2:6,armor:146:armor:0.04:5.84
 R	paladin/retribution	60	253953	0	gear	7.1	sta:10:sta:0.57:5.7,armor:35:armor:0.04:1.4
 R	paladin/retribution	60	263405	0	gear	5.76	agi:2:agi:1.1:2.2,str:2:str:1:2,armor:39:armor:0.04:1.56
-R	paladin/retribution	60	271718	0	gear	22.4	agi:8:agi:1.1:8.8,sta:12:sta:0.57:6.84,armor:169:armor:0.04:6.76
-R	paladin/retribution	60	273297	0	mh	79.30499999999999	sta:4:sta:0.57:2.28,armor:20:armor:0.04:0.8,dps:15.25:dps:6.1:93.025,speed:-0.6:speed:28:-16.8
-R	paladin/retribution	60	274759	0	gear	12.8	effect:1:Prototype Pathcarver (300s CD):12.8:12.8
-R	paladin/retribution	60	276877	0	gear	14.6	sta:12:sta:0.57:6.84,int:8:int:0.65:5.2,armor:64:armor:0.04:2.56
-R	paladin/retribution	60	278002	0	mh	20.674999999999994	sta:1:sta:0.57:0.57,dps:6.05:dps:6.1:36.905,speed:-0.6:speed:28:-16.8
-R	paladin/retribution	60	278921	0	gear	38.8	str:16:str:1:16,sp:19:sp:1.2:22.8
-R	paladin/retribution	60	280307	0	gear	2.2800000000000002	armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12718	gear	10.82	int:7:int:0.65:4.55,sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12719	gear	11.239999999999998	spi:7:spi:0.71:4.97,sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12720	gear	11.8	int:7:int:0.65:4.55,spi:7:spi:0.71:4.97,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12721	gear	13.970000000000002	agi:7:agi:1.1:7.7,sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12722	gear	13.27	sta:7:sta:0.57:3.99,str:7:str:1:7,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12723	gear	13.830000000000002	int:7:int:0.65:4.55,str:7:str:1:7,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12724	gear	14.530000000000001	agi:7:agi:1.1:7.7,int:7:int:0.65:4.55,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12725	gear	14.25	spi:7:spi:0.71:4.97,str:7:str:1:7,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12726	gear	14.950000000000003	agi:7:agi:1.1:7.7,spi:7:spi:0.71:4.97,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12727	gear	16.98	agi:7:agi:1.1:7.7,str:7:str:1:7,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12728	gear	13.280000000000001	agi:10:agi:1.1:11,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12729	gear	8.780000000000001	int:10:int:0.65:6.5,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12730	gear	9.379999999999999	spi:10:spi:0.71:7.1,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12731	gear	7.9799999999999995	sta:10:sta:0.57:5.7,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12732	gear	12.280000000000001	str:10:str:1:10,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12733	gear	11.48	ap:20:ap:0.46:9.2,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12734	gear	16.68	sp:12:sp:1.2:14.4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12735	gear	10.68	spDmg:7:spDmg:1.2:8.4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12736	gear	2.2800000000000002	armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12740	gear	6.27	sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12741	gear	6.27	sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12742	gear	6.27	sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12743	gear	6.27	sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12744	gear	6.27	sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12745	gear	13.91	int:7:int:0.65:4.55,sta:4:sta:0.57:2.28,sp:4:sp:1.2:4.8,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12746	gear	14.469999999999999	int:7:int:0.65:4.55,spi:4:spi:0.71:2.84,sp:4:sp:1.2:4.8,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12747	gear	13.91	spi:4:spi:0.71:2.84,sta:7:sta:0.57:3.99,sp:4:sp:1.2:4.8,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12748	gear	11.27	int:4:int:0.65:2.6,sta:7:sta:0.57:3.99,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12749	gear	12.07	int:7:int:0.65:4.55,spi:4:spi:0.71:2.84,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12750	gear	11.510000000000002	spi:4:spi:0.71:2.84,sta:7:sta:0.57:3.99,spDmg:2:spDmg:1.2:2.4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12751	gear	13.25	agi:3:agi:1.1:3.3,ap:8:ap:0.46:3.68,sta:7:sta:0.57:3.99,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12752	gear	13.670000000000002	agi:4:agi:1.1:4.4,sta:7:sta:0.57:3.99,str:3:str:1:3,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12753	gear	10.27	sta:7:sta:0.57:3.99,str:4:str:1:4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12755	gear	15.07	sp:4:sp:1.2:4.8,sta:7:sta:0.57:3.99,str:4:str:1:4,armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12756	gear	2.2800000000000002	armor:57:armor:0.04:2.28
-R	paladin/retribution	60	280307	12760	gear	2.2800000000000002	armor:57:armor:0.04:2.28
-R	paladin/retribution	60	281657	0	gear	20.16	agi:9:agi:1.1:9.9,str:6:str:1:6,spi:6:spi:0.71:4.26
-R	paladin/retribution	60	284668	0	oh	-2.8499999999999996	sta:-5:sta:0.57:-2.85
+R	paladin/retribution	60	271673	0	gear	0.08	armor:2:armor:0.04:0.08
+R	paladin/retribution	60	273137	0	oh	5.31	spDmg:3:spDmg:1.2:3.6,sta:3:sta:0.57:1.71
+R	paladin/retribution	60	274756	0	gear	26.39	agi:13:agi:1.1:14.3,sta:13:sta:0.57:7.41,armor:117:armor:0.04:4.68
+R	paladin/retribution	60	276745	0	gear	24.88	int:16:int:0.65:10.4,spi:16:spi:0.71:11.36,armor:78:armor:0.04:3.12
+R	paladin/retribution	60	277980	0	oh	7.16	int:4:int:0.65:2.6,sta:8:sta:0.57:4.56
+R	paladin/retribution	60	281539	0	gear	23.220000000000002	int:17:int:0.65:11.05,sta:17:sta:0.57:9.69,armor:62:armor:0.04:2.48
+R	paladin/retribution	60	284323	0	gear	1.17	int:1:int:0.65:0.65,armor:13:armor:0.04:0.52
 R	paladin/protection	12	25	0	mh	8.254999999999999	dps:1.05:dps:7.1:7.455,speed:-0.4:speed:-2:0.8
 R	paladin/protection	12	1315	0	gear	7.699999999999999	sta:10:sta:0.5:5,spi:15:spi:0.18:2.7
 R	paladin/protection	12	1808	0	gear	1.3319999999999999	armor:74:armor:0.018:1.332
@@ -23404,51 +21541,13 @@ R	paladin/protection	12	22400	0	ranged	0.0
 R	paladin/protection	12	217273	0	gear	19.128	str:11:str:1:11,sp:5:sp:1.1:5.5,armor:146:armor:0.018:2.628
 R	paladin/protection	12	253953	0	gear	5.63	sta:10:sta:0.5:5,armor:35:armor:0.018:0.63
 R	paladin/protection	12	263405	0	gear	3.542	agi:2:agi:0.42:0.84,str:2:str:1:2,armor:39:armor:0.018:0.702
-R	paladin/protection	12	271718	0	gear	12.402	agi:8:agi:0.42:3.36,sta:12:sta:0.5:6,armor:169:armor:0.018:3.042
-R	paladin/protection	12	273297	0	mh	111.23499999999999	sta:4:sta:0.5:2,armor:20:armor:0.018:0.36,dps:15.25:dps:7.1:108.275,speed:-0.3:speed:-2:0.6
-R	paladin/protection	12	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	12	276877	0	gear	7.24	sta:12:sta:0.5:6,int:8:int:0.011:0.088,armor:64:armor:0.018:1.152
-R	paladin/protection	12	278002	0	mh	44.254999999999995	sta:1:sta:0.5:0.5,dps:6.05:dps:7.1:42.955,speed:-0.4:speed:-2:0.8
-R	paladin/protection	12	278921	0	gear	36.900000000000006	str:16:str:1:16,sp:19:sp:1.1:20.9
-R	paladin/protection	12	280307	0	gear	1.026	armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12718	gear	4.603	int:7:int:0.011:0.077,sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12719	gear	5.786	spi:7:spi:0.18:1.26,sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12720	gear	2.363	int:7:int:0.011:0.077,spi:7:spi:0.18:1.26,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12721	gear	7.465999999999999	agi:7:agi:0.42:2.94,sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12722	gear	11.526	sta:7:sta:0.5:3.5,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12723	gear	8.103	int:7:int:0.011:0.077,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12724	gear	4.043	agi:7:agi:0.42:2.94,int:7:int:0.011:0.077,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12725	gear	9.286	spi:7:spi:0.18:1.26,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12726	gear	5.226	agi:7:agi:0.42:2.94,spi:7:spi:0.18:1.26,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12727	gear	10.966	agi:7:agi:0.42:2.94,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12728	gear	5.226	agi:10:agi:0.42:4.2,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12729	gear	1.1360000000000001	int:10:int:0.011:0.11,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12730	gear	2.8259999999999996	spi:10:spi:0.18:1.8,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12731	gear	6.026	sta:10:sta:0.5:5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12732	gear	11.026	str:10:str:1:10,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12733	gear	11.026	ap:20:ap:0.5:10,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12734	gear	14.226	sp:12:sp:1.1:13.2,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12735	gear	8.726	spDmg:7:spDmg:1.1:7.7,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12736	gear	1.866	defense:7:defense:0.12:0.84,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12740	gear	4.526	sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12741	gear	4.526	sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12742	gear	4.526	sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12743	gear	4.526	sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12744	gear	4.526	sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12745	gear	7.503	int:7:int:0.011:0.077,sta:4:sta:0.5:2,sp:4:sp:1.1:4.4,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12746	gear	6.223	int:7:int:0.011:0.077,spi:4:spi:0.18:0.72,sp:4:sp:1.1:4.4,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12747	gear	9.646	spi:4:spi:0.18:0.72,sta:7:sta:0.5:3.5,sp:4:sp:1.1:4.4,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12748	gear	6.77	int:4:int:0.011:0.044,sta:7:sta:0.5:3.5,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12749	gear	4.023	int:7:int:0.011:0.077,spi:4:spi:0.18:0.72,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12750	gear	7.446	spi:4:spi:0.18:0.72,sta:7:sta:0.5:3.5,spDmg:2:spDmg:1.1:2.2,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12751	gear	9.786	agi:3:agi:0.42:1.26,ap:8:ap:0.5:4,sta:7:sta:0.5:3.5,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12752	gear	9.206	agi:4:agi:0.42:1.68,sta:7:sta:0.5:3.5,str:3:str:1:3,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12753	gear	8.766	defense:2:defense:0.12:0.24,sta:7:sta:0.5:3.5,str:4:str:1:4,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12755	gear	12.926	sp:4:sp:1.1:4.4,sta:7:sta:0.5:3.5,str:4:str:1:4,armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12756	gear	1.026	armor:57:armor:0.018:1.026
-R	paladin/protection	12	280307	12760	gear	1.026	armor:57:armor:0.018:1.026
-R	paladin/protection	12	281657	0	gear	10.86	agi:9:agi:0.42:3.78,str:6:str:1:6,spi:6:spi:0.18:1.08
-R	paladin/protection	12	284668	0	oh	-2.444	sta:-5:sta:0.5:-2.5,mp5:2:mp5:0.028:0.056
+R	paladin/protection	12	271673	0	gear	0.036	armor:2:armor:0.018:0.036
+R	paladin/protection	12	273137	0	oh	4.800000000000001	spDmg:3:spDmg:1.1:3.3,sta:3:sta:0.5:1.5
+R	paladin/protection	12	274756	0	gear	14.066	agi:13:agi:0.42:5.46,sta:13:sta:0.5:6.5,armor:117:armor:0.018:2.106
+R	paladin/protection	12	276745	0	gear	4.46	int:16:int:0.011:0.176,spi:16:spi:0.18:2.88,armor:78:armor:0.018:1.404
+R	paladin/protection	12	277980	0	oh	4.044	int:4:int:0.011:0.044,sta:8:sta:0.5:4
+R	paladin/protection	12	281539	0	gear	9.802999999999999	int:17:int:0.011:0.187,sta:17:sta:0.5:8.5,armor:62:armor:0.018:1.116
+R	paladin/protection	12	284323	0	gear	0.245	int:1:int:0.011:0.011,armor:13:armor:0.018:0.234
 R	paladin/protection	25	25	0	mh	7.245000000000001	dps:1.05:dps:6.9:7.245
 R	paladin/protection	25	1315	0	gear	11.45	sta:10:sta:0.38:3.8,spi:15:spi:0.51:7.65
 R	paladin/protection	25	1808	0	gear	1.998	armor:74:armor:0.027:1.998
@@ -23772,51 +21871,13 @@ R	paladin/protection	25	22400	0	ranged	0.0
 R	paladin/protection	25	217273	0	gear	22.442	str:11:str:1:11,sp:5:sp:1.5:7.5,armor:146:armor:0.027:3.942
 R	paladin/protection	25	253953	0	gear	4.745	sta:10:sta:0.38:3.8,armor:35:armor:0.027:0.945
 R	paladin/protection	25	263405	0	gear	4.1129999999999995	agi:2:agi:0.53:1.06,str:2:str:1:2,armor:39:armor:0.027:1.053
-R	paladin/protection	25	271718	0	gear	13.363	agi:8:agi:0.53:4.24,sta:12:sta:0.38:4.56,armor:169:armor:0.027:4.563
-R	paladin/protection	25	273297	0	mh	107.28500000000001	sta:4:sta:0.38:1.52,armor:20:armor:0.027:0.54,dps:15.25:dps:6.9:105.225
-R	paladin/protection	25	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	25	276877	0	gear	6.288	sta:12:sta:0.38:4.56,armor:64:armor:0.027:1.728
-R	paladin/protection	25	278002	0	mh	42.125	sta:1:sta:0.38:0.38,dps:6.05:dps:6.9:41.745
-R	paladin/protection	25	278921	0	gear	44.5	str:16:str:1:16,sp:19:sp:1.5:28.5
-R	paladin/protection	25	280307	0	gear	1.539	armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12718	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12719	gear	7.769	spi:7:spi:0.51:3.57,sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12720	gear	5.109	spi:7:spi:0.51:3.57,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12721	gear	7.909	agi:7:agi:0.53:3.71,sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12722	gear	11.199	sta:7:sta:0.38:2.66,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12723	gear	8.539	str:7:str:1:7,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12724	gear	5.249	agi:7:agi:0.53:3.71,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12725	gear	12.109	spi:7:spi:0.51:3.57,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12726	gear	8.819	agi:7:agi:0.53:3.71,spi:7:spi:0.51:3.57,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12727	gear	12.249	agi:7:agi:0.53:3.71,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12728	gear	6.839	agi:10:agi:0.53:5.3,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12729	gear	1.539	armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12730	gear	6.638999999999999	spi:10:spi:0.51:5.1,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12731	gear	5.3389999999999995	sta:10:sta:0.38:3.8,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12732	gear	11.539	str:10:str:1:10,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12733	gear	11.139	ap:20:ap:0.48:9.6,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12734	gear	19.539	sp:12:sp:1.5:18,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12735	gear	12.039	spDmg:7:spDmg:1.5:10.5,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12736	gear	3.359	defense:7:defense:0.26:1.82,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12740	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12741	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12742	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12743	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12744	gear	4.199	sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12745	gear	9.059	sta:4:sta:0.38:1.52,sp:4:sp:1.5:6,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12746	gear	9.578999999999999	spi:4:spi:0.51:2.04,sp:4:sp:1.5:6,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12747	gear	12.238999999999999	spi:4:spi:0.51:2.04,sta:7:sta:0.38:2.66,sp:4:sp:1.5:6,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12748	gear	7.199	sta:7:sta:0.38:2.66,spDmg:2:spDmg:1.5:3,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12749	gear	6.579	spi:4:spi:0.51:2.04,spDmg:2:spDmg:1.5:3,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12750	gear	9.239	spi:4:spi:0.51:2.04,sta:7:sta:0.38:2.66,spDmg:2:spDmg:1.5:3,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12751	gear	9.629	agi:3:agi:0.53:1.59,ap:8:ap:0.48:3.84,sta:7:sta:0.38:2.66,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12752	gear	9.319	agi:4:agi:0.53:2.12,sta:7:sta:0.38:2.66,str:3:str:1:3,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12753	gear	8.719	defense:2:defense:0.26:0.52,sta:7:sta:0.38:2.66,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12755	gear	14.199	sp:4:sp:1.5:6,sta:7:sta:0.38:2.66,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12756	gear	1.539	armor:57:armor:0.027:1.539
-R	paladin/protection	25	280307	12760	gear	1.539	armor:57:armor:0.027:1.539
-R	paladin/protection	25	281657	0	gear	13.83	agi:9:agi:0.53:4.77,str:6:str:1:6,spi:6:spi:0.51:3.06
-R	paladin/protection	25	284668	0	oh	-1.9	sta:-5:sta:0.38:-1.9
+R	paladin/protection	25	271673	0	gear	0.054	armor:2:armor:0.027:0.054
+R	paladin/protection	25	273137	0	oh	5.640000000000001	spDmg:3:spDmg:1.5:4.5,sta:3:sta:0.38:1.14
+R	paladin/protection	25	274756	0	gear	14.989	agi:13:agi:0.53:6.89,sta:13:sta:0.38:4.94,armor:117:armor:0.027:3.159
+R	paladin/protection	25	276745	0	gear	10.266	spi:16:spi:0.51:8.16,armor:78:armor:0.027:2.106
+R	paladin/protection	25	277980	0	oh	3.04	sta:8:sta:0.38:3.04
+R	paladin/protection	25	281539	0	gear	8.134	sta:17:sta:0.38:6.46,armor:62:armor:0.027:1.674
+R	paladin/protection	25	284323	0	gear	0.351	armor:13:armor:0.027:0.351
 R	paladin/protection	34	25	0	mh	13.035000000000005	dps:1.05:dps:6.7:7.035,speed:-0.2:speed:-30:6
 R	paladin/protection	34	1315	0	gear	10.399999999999999	sta:10:sta:0.41:4.1,spi:15:spi:0.42:6.3
 R	paladin/protection	34	1808	0	gear	1.628	armor:74:armor:0.022:1.628
@@ -24140,51 +22201,13 @@ R	paladin/protection	34	22400	0	ranged	0.0
 R	paladin/protection	34	217273	0	gear	22.212	str:11:str:1:11,sp:5:sp:1.6:8,armor:146:armor:0.022:3.212
 R	paladin/protection	34	253953	0	gear	4.869999999999999	sta:10:sta:0.41:4.1,armor:35:armor:0.022:0.77
 R	paladin/protection	34	263405	0	gear	3.918	agi:2:agi:0.53:1.06,str:2:str:1:2,armor:39:armor:0.022:0.858
-R	paladin/protection	34	271718	0	gear	12.878	agi:8:agi:0.53:4.24,sta:12:sta:0.41:4.92,armor:169:armor:0.022:3.718
-R	paladin/protection	34	273297	0	mh	107.255	sta:4:sta:0.41:1.64,armor:20:armor:0.022:0.44,dps:15.25:dps:6.7:102.175,speed:-0.1:speed:-30:3
-R	paladin/protection	34	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	34	276877	0	gear	6.327999999999999	sta:12:sta:0.41:4.92,armor:64:armor:0.022:1.408
-R	paladin/protection	34	278002	0	mh	46.945	sta:1:sta:0.41:0.41,dps:6.05:dps:6.7:40.535,speed:-0.2:speed:-30:6
-R	paladin/protection	34	278921	0	gear	46.400000000000006	str:16:str:1:16,sp:19:sp:1.6:30.4
-R	paladin/protection	34	280307	0	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12718	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12719	gear	7.064	spi:7:spi:0.42:2.94,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12720	gear	4.194	spi:7:spi:0.42:2.94,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12721	gear	7.834	agi:7:agi:0.53:3.71,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12722	gear	11.123999999999999	sta:7:sta:0.41:2.87,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12723	gear	8.254	str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12724	gear	4.964	agi:7:agi:0.53:3.71,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12725	gear	11.193999999999999	spi:7:spi:0.42:2.94,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12726	gear	7.904	agi:7:agi:0.53:3.71,spi:7:spi:0.42:2.94,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12727	gear	11.964	agi:7:agi:0.53:3.71,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12728	gear	6.554	agi:10:agi:0.53:5.3,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12729	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12730	gear	5.454000000000001	spi:10:spi:0.42:4.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12731	gear	5.353999999999999	sta:10:sta:0.41:4.1,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12732	gear	11.254	str:10:str:1:10,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12733	gear	10.854	ap:20:ap:0.48:9.6,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12734	gear	20.454000000000004	sp:12:sp:1.6:19.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12735	gear	12.454	spDmg:7:spDmg:1.6:11.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12736	gear	2.934	defense:7:defense:0.24:1.68,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12740	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12741	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12742	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12743	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12744	gear	4.124	sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12745	gear	9.294	sta:4:sta:0.41:1.64,sp:4:sp:1.6:6.4,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12746	gear	9.334	spi:4:spi:0.42:1.68,sp:4:sp:1.6:6.4,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12747	gear	12.203999999999999	spi:4:spi:0.42:1.68,sta:7:sta:0.41:2.87,sp:4:sp:1.6:6.4,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12748	gear	7.324	sta:7:sta:0.41:2.87,spDmg:2:spDmg:1.6:3.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12749	gear	6.134	spi:4:spi:0.42:1.68,spDmg:2:spDmg:1.6:3.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12750	gear	9.004	spi:4:spi:0.42:1.68,sta:7:sta:0.41:2.87,spDmg:2:spDmg:1.6:3.2,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12751	gear	9.553999999999998	agi:3:agi:0.53:1.59,ap:8:ap:0.48:3.84,sta:7:sta:0.41:2.87,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12752	gear	9.244	agi:4:agi:0.53:2.12,sta:7:sta:0.41:2.87,str:3:str:1:3,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12753	gear	8.604	defense:2:defense:0.24:0.48,sta:7:sta:0.41:2.87,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12755	gear	14.524	sp:4:sp:1.6:6.4,sta:7:sta:0.41:2.87,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12756	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/protection	34	280307	12760	gear	1.254	armor:57:armor:0.022:1.254
-R	paladin/protection	34	281657	0	gear	13.29	agi:9:agi:0.53:4.77,str:6:str:1:6,spi:6:spi:0.42:2.52
-R	paladin/protection	34	284668	0	oh	-0.10999999999999988	sta:-5:sta:0.41:-2.05,mp5:2:mp5:0.97:1.94
+R	paladin/protection	34	271673	0	gear	0.044	armor:2:armor:0.022:0.044
+R	paladin/protection	34	273137	0	oh	6.030000000000001	spDmg:3:spDmg:1.6:4.8,sta:3:sta:0.41:1.23
+R	paladin/protection	34	274756	0	gear	14.794	agi:13:agi:0.53:6.89,sta:13:sta:0.41:5.33,armor:117:armor:0.022:2.574
+R	paladin/protection	34	276745	0	gear	8.436	spi:16:spi:0.42:6.72,armor:78:armor:0.022:1.716
+R	paladin/protection	34	277980	0	oh	3.28	sta:8:sta:0.41:3.28
+R	paladin/protection	34	281539	0	gear	8.334	sta:17:sta:0.41:6.97,armor:62:armor:0.022:1.364
+R	paladin/protection	34	284323	0	gear	0.286	armor:13:armor:0.022:0.286
 R	paladin/protection	45	25	0	mh	-9.36	dps:1.05:dps:6.8:7.14,speed:-0.5:speed:33:-16.5
 R	paladin/protection	45	1315	0	gear	11.9	sta:10:sta:0.2:2,spi:15:spi:0.66:9.9
 R	paladin/protection	45	1808	0	gear	0.37	armor:74:armor:0.005:0.37
@@ -24508,51 +22531,13 @@ R	paladin/protection	45	22400	0	ranged	0.0
 R	paladin/protection	45	217273	0	gear	20.73	str:11:str:1:11,sp:5:sp:1.8:9,armor:146:armor:0.005:0.73
 R	paladin/protection	45	253953	0	gear	2.175	sta:10:sta:0.2:2,armor:35:armor:0.005:0.175
 R	paladin/protection	45	263405	0	gear	3.195	agi:2:agi:0.5:1,str:2:str:1:2,armor:39:armor:0.005:0.195
-R	paladin/protection	45	271718	0	gear	7.245	agi:8:agi:0.5:4,sta:12:sta:0.2:2.4,armor:169:armor:0.005:0.845
-R	paladin/protection	45	273297	0	mh	91.4	sta:4:sta:0.2:0.8,armor:20:armor:0.005:0.1,dps:15.25:dps:6.8:103.7,speed:-0.4:speed:33:-13.2
-R	paladin/protection	45	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	45	276877	0	gear	7.920000000000001	sta:12:sta:0.2:2.4,int:8:int:0.65:5.2,armor:64:armor:0.005:0.32
-R	paladin/protection	45	278002	0	mh	24.840000000000003	sta:1:sta:0.2:0.2,dps:6.05:dps:6.8:41.14,speed:-0.5:speed:33:-16.5
-R	paladin/protection	45	278921	0	gear	50.2	str:16:str:1:16,sp:19:sp:1.8:34.2
-R	paladin/protection	45	280307	0	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12718	gear	6.235	int:7:int:0.65:4.55,sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12719	gear	6.305000000000001	spi:7:spi:0.66:4.62,sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12720	gear	9.455	int:7:int:0.65:4.55,spi:7:spi:0.66:4.62,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12721	gear	5.1850000000000005	agi:7:agi:0.5:3.5,sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12722	gear	8.685	sta:7:sta:0.2:1.4,str:7:str:1:7,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12723	gear	11.835	int:7:int:0.65:4.55,str:7:str:1:7,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12724	gear	8.335	agi:7:agi:0.5:3.5,int:7:int:0.65:4.55,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12725	gear	11.905000000000001	spi:7:spi:0.66:4.62,str:7:str:1:7,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12726	gear	8.405000000000001	agi:7:agi:0.5:3.5,spi:7:spi:0.66:4.62,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12727	gear	10.785	agi:7:agi:0.5:3.5,str:7:str:1:7,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12728	gear	5.285	agi:10:agi:0.5:5,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12729	gear	6.785	int:10:int:0.65:6.5,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12730	gear	6.885000000000001	spi:10:spi:0.66:6.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12731	gear	2.285	sta:10:sta:0.2:2,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12732	gear	10.285	str:10:str:1:10,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12733	gear	10.085	ap:20:ap:0.49:9.8,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12734	gear	21.885	sp:12:sp:1.8:21.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12735	gear	12.885	spDmg:7:spDmg:1.8:12.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12736	gear	1.6150000000000002	defense:7:defense:0.19:1.33,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12740	gear	1.685	sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12741	gear	1.685	sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12742	gear	1.685	sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12743	gear	1.685	sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12744	gear	1.685	sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12745	gear	12.835	int:7:int:0.65:4.55,sta:4:sta:0.2:0.8,sp:4:sp:1.8:7.2,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12746	gear	14.675	int:7:int:0.65:4.55,spi:4:spi:0.66:2.64,sp:4:sp:1.8:7.2,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12747	gear	11.525	spi:4:spi:0.66:2.64,sta:7:sta:0.2:1.4,sp:4:sp:1.8:7.2,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12748	gear	7.885	int:4:int:0.65:2.6,sta:7:sta:0.2:1.4,spDmg:2:spDmg:1.8:3.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12749	gear	11.075	int:7:int:0.65:4.55,spi:4:spi:0.66:2.64,spDmg:2:spDmg:1.8:3.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12750	gear	7.925000000000001	spi:4:spi:0.66:2.64,sta:7:sta:0.2:1.4,spDmg:2:spDmg:1.8:3.6,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12751	gear	7.105	agi:3:agi:0.5:1.5,ap:8:ap:0.49:3.92,sta:7:sta:0.2:1.4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12752	gear	6.6850000000000005	agi:4:agi:0.5:2,sta:7:sta:0.2:1.4,str:3:str:1:3,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12753	gear	6.065	defense:2:defense:0.19:0.38,sta:7:sta:0.2:1.4,str:4:str:1:4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12755	gear	12.885	sp:4:sp:1.8:7.2,sta:7:sta:0.2:1.4,str:4:str:1:4,armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12756	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	paladin/protection	45	280307	12760	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	paladin/protection	45	281657	0	gear	14.46	agi:9:agi:0.5:4.5,str:6:str:1:6,spi:6:spi:0.66:3.96
-R	paladin/protection	45	284668	0	oh	2.8	sta:-5:sta:0.2:-1,mp5:2:mp5:1.9:3.8
+R	paladin/protection	45	271673	0	gear	0.01	armor:2:armor:0.005:0.01
+R	paladin/protection	45	273137	0	oh	6.0	spDmg:3:spDmg:1.8:5.4,sta:3:sta:0.2:0.6
+R	paladin/protection	45	274756	0	gear	9.684999999999999	agi:13:agi:0.5:6.5,sta:13:sta:0.2:2.6,armor:117:armor:0.005:0.585
+R	paladin/protection	45	276745	0	gear	21.35	int:16:int:0.65:10.4,spi:16:spi:0.66:10.56,armor:78:armor:0.005:0.39
+R	paladin/protection	45	277980	0	oh	4.2	int:4:int:0.65:2.6,sta:8:sta:0.2:1.6
+R	paladin/protection	45	281539	0	gear	14.760000000000002	int:17:int:0.65:11.05,sta:17:sta:0.2:3.4,armor:62:armor:0.005:0.31
+R	paladin/protection	45	284323	0	gear	0.7150000000000001	int:1:int:0.65:0.65,armor:13:armor:0.005:0.065
 R	paladin/protection	55	25	0	mh	-24.609999999999992	dps:1.05:dps:7.8:8.19,speed:-0.4:speed:82:-32.8
 R	paladin/protection	55	1315	0	gear	13.7	sta:10:sta:0.29:2.9,spi:15:spi:0.72:10.8
 R	paladin/protection	55	1808	0	gear	0.0	
@@ -24876,51 +22861,13 @@ R	paladin/protection	55	22400	0	ranged	0.0
 R	paladin/protection	55	217273	0	gear	21.0	str:11:str:1:11,sp:5:sp:2:10
 R	paladin/protection	55	253953	0	gear	2.9	sta:10:sta:0.29:2.9
 R	paladin/protection	55	263405	0	gear	3.12	agi:2:agi:0.56:1.12,str:2:str:1:2
-R	paladin/protection	55	271718	0	gear	7.96	agi:8:agi:0.56:4.48,sta:12:sta:0.29:3.48
-R	paladin/protection	55	273297	0	mh	95.51000000000002	sta:4:sta:0.29:1.16,dps:15.25:dps:7.8:118.95,speed:-0.3:speed:82:-24.6
-R	paladin/protection	55	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	55	276877	0	gear	9.0	sta:12:sta:0.29:3.48,int:8:int:0.69:5.52
-R	paladin/protection	55	278002	0	mh	14.680000000000007	sta:1:sta:0.29:0.29,dps:6.05:dps:7.8:47.19,speed:-0.4:speed:82:-32.8
-R	paladin/protection	55	278921	0	gear	54.0	str:16:str:1:16,sp:19:sp:2:38
-R	paladin/protection	55	280307	0	gear	0.0	
-R	paladin/protection	55	280307	12718	gear	6.859999999999999	int:7:int:0.69:4.83,sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12719	gear	7.07	spi:7:spi:0.72:5.04,sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12720	gear	9.870000000000001	int:7:int:0.69:4.83,spi:7:spi:0.72:5.04
-R	paladin/protection	55	280307	12721	gear	5.95	agi:7:agi:0.56:3.92,sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12722	gear	9.03	sta:7:sta:0.29:2.03,str:7:str:1:7
-R	paladin/protection	55	280307	12723	gear	11.83	int:7:int:0.69:4.83,str:7:str:1:7
-R	paladin/protection	55	280307	12724	gear	8.75	agi:7:agi:0.56:3.92,int:7:int:0.69:4.83
-R	paladin/protection	55	280307	12725	gear	12.04	spi:7:spi:0.72:5.04,str:7:str:1:7
-R	paladin/protection	55	280307	12726	gear	8.96	agi:7:agi:0.56:3.92,spi:7:spi:0.72:5.04
-R	paladin/protection	55	280307	12727	gear	10.92	agi:7:agi:0.56:3.92,str:7:str:1:7
-R	paladin/protection	55	280307	12728	gear	5.6000000000000005	agi:10:agi:0.56:5.6
-R	paladin/protection	55	280307	12729	gear	6.8999999999999995	int:10:int:0.69:6.9
-R	paladin/protection	55	280307	12730	gear	7.199999999999999	spi:10:spi:0.72:7.2
-R	paladin/protection	55	280307	12731	gear	2.9	sta:10:sta:0.29:2.9
-R	paladin/protection	55	280307	12732	gear	10.0	str:10:str:1:10
-R	paladin/protection	55	280307	12733	gear	11.0	ap:20:ap:0.55:11
-R	paladin/protection	55	280307	12734	gear	24.0	sp:12:sp:2:24
-R	paladin/protection	55	280307	12735	gear	14.0	spDmg:7:spDmg:2:14
-R	paladin/protection	55	280307	12736	gear	1.8900000000000001	defense:7:defense:0.27:1.89
-R	paladin/protection	55	280307	12740	gear	2.03	sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12741	gear	2.03	sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12742	gear	2.03	sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12743	gear	2.03	sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12744	gear	2.03	sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12745	gear	13.99	int:7:int:0.69:4.83,sta:4:sta:0.29:1.16,sp:4:sp:2:8
-R	paladin/protection	55	280307	12746	gear	15.71	int:7:int:0.69:4.83,spi:4:spi:0.72:2.88,sp:4:sp:2:8
-R	paladin/protection	55	280307	12747	gear	12.91	spi:4:spi:0.72:2.88,sta:7:sta:0.29:2.03,sp:4:sp:2:8
-R	paladin/protection	55	280307	12748	gear	8.79	int:4:int:0.69:2.76,sta:7:sta:0.29:2.03,spDmg:2:spDmg:2:4
-R	paladin/protection	55	280307	12749	gear	11.71	int:7:int:0.69:4.83,spi:4:spi:0.72:2.88,spDmg:2:spDmg:2:4
-R	paladin/protection	55	280307	12750	gear	8.91	spi:4:spi:0.72:2.88,sta:7:sta:0.29:2.03,spDmg:2:spDmg:2:4
-R	paladin/protection	55	280307	12751	gear	8.11	agi:3:agi:0.56:1.68,ap:8:ap:0.55:4.4,sta:7:sta:0.29:2.03
-R	paladin/protection	55	280307	12752	gear	7.27	agi:4:agi:0.56:2.24,sta:7:sta:0.29:2.03,str:3:str:1:3
-R	paladin/protection	55	280307	12753	gear	6.57	defense:2:defense:0.27:0.54,sta:7:sta:0.29:2.03,str:4:str:1:4
-R	paladin/protection	55	280307	12755	gear	14.03	sp:4:sp:2:8,sta:7:sta:0.29:2.03,str:4:str:1:4
-R	paladin/protection	55	280307	12756	gear	0.0	
-R	paladin/protection	55	280307	12760	gear	0.0	
-R	paladin/protection	55	281657	0	gear	15.360000000000001	agi:9:agi:0.56:5.04,str:6:str:1:6,spi:6:spi:0.72:4.32
-R	paladin/protection	55	284668	0	oh	1.95	sta:-5:sta:0.29:-1.45,mp5:2:mp5:1.7:3.4
+R	paladin/protection	55	271673	0	gear	0.0	
+R	paladin/protection	55	273137	0	oh	6.87	spDmg:3:spDmg:2:6,sta:3:sta:0.29:0.87
+R	paladin/protection	55	274756	0	gear	11.05	agi:13:agi:0.56:7.28,sta:13:sta:0.29:3.77
+R	paladin/protection	55	276745	0	gear	22.56	int:16:int:0.69:11.04,spi:16:spi:0.72:11.52
+R	paladin/protection	55	277980	0	oh	5.08	int:4:int:0.69:2.76,sta:8:sta:0.29:2.32
+R	paladin/protection	55	281539	0	gear	16.659999999999997	int:17:int:0.69:11.73,sta:17:sta:0.29:4.93
+R	paladin/protection	55	284323	0	gear	0.69	int:1:int:0.69:0.69
 R	paladin/protection	60	25	0	mh	8.4	dps:1.05:dps:8:8.4
 R	paladin/protection	60	1315	0	gear	14.85	sta:10:sta:0.21:2.1,spi:15:spi:0.85:12.75
 R	paladin/protection	60	1808	0	gear	0.0	
@@ -25244,51 +23191,13 @@ R	paladin/protection	60	22400	0	ranged	0.0
 R	paladin/protection	60	217273	0	gear	21.0	str:11:str:1:11,sp:5:sp:2:10
 R	paladin/protection	60	253953	0	gear	2.1	sta:10:sta:0.21:2.1
 R	paladin/protection	60	263405	0	gear	3.1	agi:2:agi:0.55:1.1,str:2:str:1:2
-R	paladin/protection	60	271718	0	gear	6.92	agi:8:agi:0.55:4.4,sta:12:sta:0.21:2.52
-R	paladin/protection	60	273297	0	mh	122.84	sta:4:sta:0.21:0.84,dps:15.25:dps:8:122
-R	paladin/protection	60	274759	0	gear	9.5	effect:1:Prototype Pathcarver (300s CD):9.5:9.5
-R	paladin/protection	60	276877	0	gear	12.92	sta:12:sta:0.21:2.52,int:8:int:1.3:10.4
-R	paladin/protection	60	278002	0	mh	48.61	sta:1:sta:0.21:0.21,dps:6.05:dps:8:48.4
-R	paladin/protection	60	278921	0	gear	54.0	str:16:str:1:16,sp:19:sp:2:38
-R	paladin/protection	60	280307	0	gear	0.0	
-R	paladin/protection	60	280307	12718	gear	10.57	int:7:int:1.3:9.1,sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12719	gear	7.42	spi:7:spi:0.85:5.95,sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12720	gear	15.05	int:7:int:1.3:9.1,spi:7:spi:0.85:5.95
-R	paladin/protection	60	280307	12721	gear	5.32	agi:7:agi:0.55:3.85,sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12722	gear	8.47	sta:7:sta:0.21:1.47,str:7:str:1:7
-R	paladin/protection	60	280307	12723	gear	16.1	int:7:int:1.3:9.1,str:7:str:1:7
-R	paladin/protection	60	280307	12724	gear	12.95	agi:7:agi:0.55:3.85,int:7:int:1.3:9.1
-R	paladin/protection	60	280307	12725	gear	12.95	spi:7:spi:0.85:5.95,str:7:str:1:7
-R	paladin/protection	60	280307	12726	gear	9.8	agi:7:agi:0.55:3.85,spi:7:spi:0.85:5.95
-R	paladin/protection	60	280307	12727	gear	10.850000000000001	agi:7:agi:0.55:3.85,str:7:str:1:7
-R	paladin/protection	60	280307	12728	gear	5.5	agi:10:agi:0.55:5.5
-R	paladin/protection	60	280307	12729	gear	13.0	int:10:int:1.3:13
-R	paladin/protection	60	280307	12730	gear	8.5	spi:10:spi:0.85:8.5
-R	paladin/protection	60	280307	12731	gear	2.1	sta:10:sta:0.21:2.1
-R	paladin/protection	60	280307	12732	gear	10.0	str:10:str:1:10
-R	paladin/protection	60	280307	12733	gear	11.6	ap:20:ap:0.58:11.6
-R	paladin/protection	60	280307	12734	gear	24.0	sp:12:sp:2:24
-R	paladin/protection	60	280307	12735	gear	14.0	spDmg:7:spDmg:2:14
-R	paladin/protection	60	280307	12736	gear	3.08	defense:7:defense:0.44:3.08
-R	paladin/protection	60	280307	12740	gear	1.47	sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12741	gear	1.47	sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12742	gear	1.47	sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12743	gear	1.47	sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12744	gear	1.47	sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12745	gear	17.939999999999998	int:7:int:1.3:9.1,sta:4:sta:0.21:0.84,sp:4:sp:2:8
-R	paladin/protection	60	280307	12746	gear	20.5	int:7:int:1.3:9.1,spi:4:spi:0.85:3.4,sp:4:sp:2:8
-R	paladin/protection	60	280307	12747	gear	12.870000000000001	spi:4:spi:0.85:3.4,sta:7:sta:0.21:1.47,sp:4:sp:2:8
-R	paladin/protection	60	280307	12748	gear	10.67	int:4:int:1.3:5.2,sta:7:sta:0.21:1.47,spDmg:2:spDmg:2:4
-R	paladin/protection	60	280307	12749	gear	16.5	int:7:int:1.3:9.1,spi:4:spi:0.85:3.4,spDmg:2:spDmg:2:4
-R	paladin/protection	60	280307	12750	gear	8.870000000000001	spi:4:spi:0.85:3.4,sta:7:sta:0.21:1.47,spDmg:2:spDmg:2:4
-R	paladin/protection	60	280307	12751	gear	7.76	agi:3:agi:0.55:1.65,ap:8:ap:0.58:4.64,sta:7:sta:0.21:1.47
-R	paladin/protection	60	280307	12752	gear	6.67	agi:4:agi:0.55:2.2,sta:7:sta:0.21:1.47,str:3:str:1:3
-R	paladin/protection	60	280307	12753	gear	6.35	defense:2:defense:0.44:0.88,sta:7:sta:0.21:1.47,str:4:str:1:4
-R	paladin/protection	60	280307	12755	gear	13.47	sp:4:sp:2:8,sta:7:sta:0.21:1.47,str:4:str:1:4
-R	paladin/protection	60	280307	12756	gear	0.0	
-R	paladin/protection	60	280307	12760	gear	0.0	
-R	paladin/protection	60	281657	0	gear	16.049999999999997	agi:9:agi:0.55:4.95,str:6:str:1:6,spi:6:spi:0.85:5.1
-R	paladin/protection	60	284668	0	oh	3.55	sta:-5:sta:0.21:-1.05,mp5:2:mp5:2.3:4.6
+R	paladin/protection	60	271673	0	gear	0.0	
+R	paladin/protection	60	273137	0	oh	6.63	spDmg:3:spDmg:2:6,sta:3:sta:0.21:0.63
+R	paladin/protection	60	274756	0	gear	9.88	agi:13:agi:0.55:7.15,sta:13:sta:0.21:2.73
+R	paladin/protection	60	276745	0	gear	34.4	int:16:int:1.3:20.8,spi:16:spi:0.85:13.6
+R	paladin/protection	60	277980	0	oh	6.88	int:4:int:1.3:5.2,sta:8:sta:0.21:1.68
+R	paladin/protection	60	281539	0	gear	25.67	int:17:int:1.3:22.1,sta:17:sta:0.21:3.57
+R	paladin/protection	60	284323	0	gear	1.3	int:1:int:1.3:1.3
 R	warrior/arms	12	25	0	mh	6.309	dps:1.05:dps:6.1:6.405,speed:-0.6:speed:0.16:-0.096
 R	warrior/arms	12	1315	0	gear	16.599999999999998	sta:10:sta:0.19:1.9,spi:15:spi:0.98:14.7
 R	warrior/arms	12	1808	0	gear	1.3319999999999999	armor:74:armor:0.018:1.332
@@ -25652,52 +23561,15 @@ R	warrior/arms	12	217273	0	gear	13.628	str:11:str:1:11,armor:146:armor:0.018:2.6
 R	warrior/arms	12	251932	0	mh	7.529	dps:1.25:dps:6.1:7.625,speed:-0.6:speed:0.16:-0.096
 R	warrior/arms	12	253953	0	gear	2.53	sta:10:sta:0.19:1.9,armor:35:armor:0.018:0.63
 R	warrior/arms	12	263405	0	gear	3.502	agi:2:agi:0.4:0.8,str:2:str:1:2,armor:39:armor:0.018:0.702
-R	warrior/arms	12	271718	0	gear	8.522	agi:8:agi:0.4:3.2,sta:12:sta:0.19:2.28,armor:169:armor:0.018:3.042
-R	warrior/arms	12	273297	0	mh	94.04899999999999	sta:4:sta:0.19:0.76,armor:20:armor:0.018:0.36,dps:15.25:dps:6.1:93.025,speed:-0.6:speed:0.16:-0.096
-R	warrior/arms	12	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	12	276877	0	gear	3.4320000000000004	sta:12:sta:0.19:2.28,armor:64:armor:0.018:1.152
-R	warrior/arms	12	278002	0	mh	36.998999999999995	sta:1:sta:0.19:0.19,dps:6.05:dps:6.1:36.905,speed:-0.6:speed:0.16:-0.096
-R	warrior/arms	12	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	12	280307	0	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12718	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12719	gear	9.216	spi:7:spi:0.98:6.86,sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12720	gear	7.885999999999999	spi:7:spi:0.98:6.86,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12721	gear	5.156000000000001	agi:7:agi:0.4:2.8,sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12722	gear	9.356	sta:7:sta:0.19:1.33,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12723	gear	8.026	str:7:str:1:7,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12724	gear	3.8260000000000005	agi:7:agi:0.4:2.8,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12725	gear	14.886	spi:7:spi:0.98:6.86,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12726	gear	10.686	agi:7:agi:0.4:2.8,spi:7:spi:0.98:6.86,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12727	gear	10.826	agi:7:agi:0.4:2.8,str:7:str:1:7,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12728	gear	5.026	agi:10:agi:0.4:4,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12729	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12730	gear	10.826	spi:10:spi:0.98:9.8,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12731	gear	2.926	sta:10:sta:0.19:1.9,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12732	gear	11.026	str:10:str:1:10,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12733	gear	11.026	ap:20:ap:0.5:10,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12734	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12735	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12736	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12740	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12741	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12742	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12743	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12744	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12745	gear	1.786	sta:4:sta:0.19:0.76,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12746	gear	4.946	spi:4:spi:0.98:3.92,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12747	gear	6.276	spi:4:spi:0.98:3.92,sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12748	gear	2.356	sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12749	gear	4.946	spi:4:spi:0.98:3.92,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12750	gear	6.276	spi:4:spi:0.98:3.92,sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12751	gear	7.556	agi:3:agi:0.4:1.2,ap:8:ap:0.5:4,sta:7:sta:0.19:1.33,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12752	gear	6.9559999999999995	agi:4:agi:0.4:1.6,sta:7:sta:0.19:1.33,str:3:str:1:3,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12753	gear	6.356	sta:7:sta:0.19:1.33,str:4:str:1:4,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12755	gear	6.356	sta:7:sta:0.19:1.33,str:4:str:1:4,armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12756	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	280307	12760	gear	1.026	armor:57:armor:0.018:1.026
-R	warrior/arms	12	281657	0	gear	15.48	agi:9:agi:0.4:3.6,str:6:str:1:6,spi:6:spi:0.98:5.88
-R	warrior/arms	12	284668	0	oh	-0.95	sta:-5:sta:0.19:-0.95
-R	warrior/arms	12	287062	0	ranged	0.4	agi:1:agi:0.4:0.4
+R	warrior/arms	12	271673	0	gear	0.036	armor:2:armor:0.018:0.036
+R	warrior/arms	12	273137	0	oh	0.5700000000000001	sta:3:sta:0.19:0.57
+R	warrior/arms	12	274756	0	gear	9.776	agi:13:agi:0.4:5.2,sta:13:sta:0.19:2.47,armor:117:armor:0.018:2.106
+R	warrior/arms	12	276745	0	gear	17.084	spi:16:spi:0.98:15.68,armor:78:armor:0.018:1.404
+R	warrior/arms	12	277980	0	oh	1.52	sta:8:sta:0.19:1.52
+R	warrior/arms	12	278664	0	mh	303.029	sta:22:sta:0.19:4.18,spi:21:spi:0.98:20.58,dps:45.61:dps:6.1:278.221,speed:0.3:speed:0.16:0.048
+R	warrior/arms	12	280083	0	ranged	5.76	crit:0.5:crit:2:1,ap:8:ap:0.5:4,sta:4:sta:0.19:0.76
+R	warrior/arms	12	281539	0	gear	4.346	sta:17:sta:0.19:3.23,armor:62:armor:0.018:1.116
+R	warrior/arms	12	284323	0	gear	0.23399999999999999	armor:13:armor:0.018:0.234
 R	warrior/arms	25	25	0	mh	5.220000000000001	dps:1.05:dps:6:6.3,speed:-0.6:speed:1.8:-1.08
 R	warrior/arms	25	1315	0	gear	20.1	sta:10:sta:0.75:7.5,spi:15:spi:0.84:12.6
 R	warrior/arms	25	1808	0	gear	1.924	armor:74:armor:0.026:1.924
@@ -26061,52 +23933,15 @@ R	warrior/arms	25	217273	0	gear	14.796	str:11:str:1:11,armor:146:armor:0.026:3.7
 R	warrior/arms	25	251932	0	mh	6.42	dps:1.25:dps:6:7.5,speed:-0.6:speed:1.8:-1.08
 R	warrior/arms	25	253953	0	gear	8.41	sta:10:sta:0.75:7.5,armor:35:armor:0.026:0.91
 R	warrior/arms	25	263405	0	gear	4.034	agi:2:agi:0.51:1.02,str:2:str:1:2,armor:39:armor:0.026:1.014
-R	warrior/arms	25	271718	0	gear	17.474	agi:8:agi:0.51:4.08,sta:12:sta:0.75:9,armor:169:armor:0.026:4.394
-R	warrior/arms	25	273297	0	mh	93.94	sta:4:sta:0.75:3,armor:20:armor:0.026:0.52,dps:15.25:dps:6:91.5,speed:-0.6:speed:1.8:-1.08
-R	warrior/arms	25	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	25	276877	0	gear	10.664	sta:12:sta:0.75:9,armor:64:armor:0.026:1.664
-R	warrior/arms	25	278002	0	mh	35.97	sta:1:sta:0.75:0.75,dps:6.05:dps:6:36.3,speed:-0.6:speed:1.8:-1.08
-R	warrior/arms	25	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	25	280307	0	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12718	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12719	gear	12.611999999999998	spi:7:spi:0.84:5.88,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12720	gear	7.362	spi:7:spi:0.84:5.88,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12721	gear	10.302	agi:7:agi:0.51:3.57,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12722	gear	13.732	sta:7:sta:0.75:5.25,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12723	gear	8.482	str:7:str:1:7,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12724	gear	5.0520000000000005	agi:7:agi:0.51:3.57,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12725	gear	14.361999999999998	spi:7:spi:0.84:5.88,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12726	gear	10.931999999999999	agi:7:agi:0.51:3.57,spi:7:spi:0.84:5.88,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12727	gear	12.052	agi:7:agi:0.51:3.57,str:7:str:1:7,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12728	gear	6.582	agi:10:agi:0.51:5.1,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12729	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12730	gear	9.882	spi:10:spi:0.84:8.4,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12731	gear	8.982	sta:10:sta:0.75:7.5,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12732	gear	11.482	str:10:str:1:10,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12733	gear	11.482	ap:20:ap:0.5:10,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12734	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12735	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12736	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12740	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12741	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12742	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12743	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12744	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12745	gear	4.482	sta:4:sta:0.75:3,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12746	gear	4.842	spi:4:spi:0.84:3.36,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12747	gear	10.091999999999999	spi:4:spi:0.84:3.36,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12748	gear	6.732	sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12749	gear	4.842	spi:4:spi:0.84:3.36,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12750	gear	10.091999999999999	spi:4:spi:0.84:3.36,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12751	gear	12.262	agi:3:agi:0.51:1.53,ap:8:ap:0.5:4,sta:7:sta:0.75:5.25,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12752	gear	11.771999999999998	agi:4:agi:0.51:2.04,sta:7:sta:0.75:5.25,str:3:str:1:3,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12753	gear	10.732	sta:7:sta:0.75:5.25,str:4:str:1:4,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12755	gear	10.732	sta:7:sta:0.75:5.25,str:4:str:1:4,armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12756	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	280307	12760	gear	1.482	armor:57:armor:0.026:1.482
-R	warrior/arms	25	281657	0	gear	15.629999999999999	agi:9:agi:0.51:4.59,str:6:str:1:6,spi:6:spi:0.84:5.04
-R	warrior/arms	25	284668	0	oh	-3.75	sta:-5:sta:0.75:-3.75
-R	warrior/arms	25	287062	0	ranged	0.51	agi:1:agi:0.51:0.51
+R	warrior/arms	25	271673	0	gear	0.052	armor:2:armor:0.026:0.052
+R	warrior/arms	25	273137	0	oh	2.25	sta:3:sta:0.75:2.25
+R	warrior/arms	25	274756	0	gear	19.421999999999997	agi:13:agi:0.51:6.63,sta:13:sta:0.75:9.75,armor:117:armor:0.026:3.042
+R	warrior/arms	25	276745	0	gear	15.468	spi:16:spi:0.84:13.44,armor:78:armor:0.026:2.028
+R	warrior/arms	25	277980	0	oh	6.0	sta:8:sta:0.75:6
+R	warrior/arms	25	278664	0	mh	307.61999999999995	sta:22:sta:0.75:16.5,spi:21:spi:0.84:17.64,dps:45.61:dps:6:273.66,speed:-0.1:speed:1.8:-0.18
+R	warrior/arms	25	280083	0	ranged	8.6	crit:0.5:crit:3.2:1.6,ap:8:ap:0.5:4,sta:4:sta:0.75:3
+R	warrior/arms	25	281539	0	gear	14.362	sta:17:sta:0.75:12.75,armor:62:armor:0.026:1.612
+R	warrior/arms	25	284323	0	gear	0.33799999999999997	armor:13:armor:0.026:0.338
 R	warrior/arms	34	25	0	mh	10.094999999999999	dps:1.05:dps:6.7:7.035,speed:-0.6:speed:-5.1:3.06
 R	warrior/arms	34	1315	0	gear	19.2	sta:10:sta:0.72:7.2,spi:15:spi:0.8:12
 R	warrior/arms	34	1808	0	gear	1.998	armor:74:armor:0.027:1.998
@@ -26470,52 +24305,15 @@ R	warrior/arms	34	217273	0	gear	14.942	str:11:str:1:11,armor:146:armor:0.027:3.9
 R	warrior/arms	34	251932	0	mh	11.434999999999999	dps:1.25:dps:6.7:8.375,speed:-0.6:speed:-5.1:3.06
 R	warrior/arms	34	253953	0	gear	8.145	sta:10:sta:0.72:7.2,armor:35:armor:0.027:0.945
 R	warrior/arms	34	263405	0	gear	3.913	agi:2:agi:0.43:0.86,str:2:str:1:2,armor:39:armor:0.027:1.053
-R	warrior/arms	34	271718	0	gear	16.643	agi:8:agi:0.43:3.44,sta:12:sta:0.72:8.64,armor:169:armor:0.027:4.563
-R	warrior/arms	34	273297	0	mh	108.655	sta:4:sta:0.72:2.88,armor:20:armor:0.027:0.54,dps:15.25:dps:6.7:102.175,speed:-0.6:speed:-5.1:3.06
-R	warrior/arms	34	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	34	276877	0	gear	10.368	sta:12:sta:0.72:8.64,armor:64:armor:0.027:1.728
-R	warrior/arms	34	278002	0	mh	44.315	sta:1:sta:0.72:0.72,dps:6.05:dps:6.7:40.535,speed:-0.6:speed:-5.1:3.06
-R	warrior/arms	34	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	34	280307	0	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12718	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12719	gear	12.179	spi:7:spi:0.8:5.6,sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12720	gear	7.139	spi:7:spi:0.8:5.6,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12721	gear	9.589	agi:7:agi:0.43:3.01,sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12722	gear	13.578999999999999	sta:7:sta:0.72:5.04,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12723	gear	8.539	str:7:str:1:7,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12724	gear	4.5489999999999995	agi:7:agi:0.43:3.01,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12725	gear	14.139000000000001	spi:7:spi:0.8:5.6,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12726	gear	10.149	agi:7:agi:0.43:3.01,spi:7:spi:0.8:5.6,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12727	gear	11.549	agi:7:agi:0.43:3.01,str:7:str:1:7,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12728	gear	5.8389999999999995	agi:10:agi:0.43:4.3,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12729	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12730	gear	9.539	spi:10:spi:0.8:8,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12731	gear	8.738999999999999	sta:10:sta:0.72:7.2,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12732	gear	11.539	str:10:str:1:10,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12733	gear	11.539	ap:20:ap:0.5:10,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12734	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12735	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12736	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12740	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12741	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12742	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12743	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12744	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12745	gear	4.419	sta:4:sta:0.72:2.88,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12746	gear	4.739	spi:4:spi:0.8:3.2,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12747	gear	9.779	spi:4:spi:0.8:3.2,sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12748	gear	6.579	sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12749	gear	4.739	spi:4:spi:0.8:3.2,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12750	gear	9.779	spi:4:spi:0.8:3.2,sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12751	gear	11.869	agi:3:agi:0.43:1.29,ap:8:ap:0.5:4,sta:7:sta:0.72:5.04,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12752	gear	11.299	agi:4:agi:0.43:1.72,sta:7:sta:0.72:5.04,str:3:str:1:3,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12753	gear	10.578999999999999	sta:7:sta:0.72:5.04,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12755	gear	10.578999999999999	sta:7:sta:0.72:5.04,str:4:str:1:4,armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12756	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	280307	12760	gear	1.539	armor:57:armor:0.027:1.539
-R	warrior/arms	34	281657	0	gear	14.670000000000002	agi:9:agi:0.43:3.87,str:6:str:1:6,spi:6:spi:0.8:4.8
-R	warrior/arms	34	284668	0	oh	-3.5999999999999996	sta:-5:sta:0.72:-3.6
-R	warrior/arms	34	287062	0	ranged	0.43	agi:1:agi:0.43:0.43
+R	warrior/arms	34	271673	0	gear	0.054	armor:2:armor:0.027:0.054
+R	warrior/arms	34	273137	0	oh	2.16	sta:3:sta:0.72:2.16
+R	warrior/arms	34	274756	0	gear	18.108999999999998	agi:13:agi:0.43:5.59,sta:13:sta:0.72:9.36,armor:117:armor:0.027:3.159
+R	warrior/arms	34	276745	0	gear	14.906	spi:16:spi:0.8:12.8,armor:78:armor:0.027:2.106
+R	warrior/arms	34	277980	0	oh	5.76	sta:8:sta:0.72:5.76
+R	warrior/arms	34	278664	0	mh	336.697	sta:22:sta:0.72:15.84,spi:21:spi:0.8:16.8,dps:45.61:dps:6.7:305.587,speed:0.3:speed:-5.1:-1.53
+R	warrior/arms	34	280083	0	ranged	9.18	crit:0.5:crit:4.6:2.3,ap:8:ap:0.5:4,sta:4:sta:0.72:2.88
+R	warrior/arms	34	281539	0	gear	13.914	sta:17:sta:0.72:12.24,armor:62:armor:0.027:1.674
+R	warrior/arms	34	284323	0	gear	0.351	armor:13:armor:0.027:0.351
 R	warrior/arms	45	25	0	mh	-23.985	dps:1.05:dps:6.3:6.615,speed:-0.6:speed:51:-30.6
 R	warrior/arms	45	1315	0	gear	18.5	sta:10:sta:0.68:6.8,spi:15:spi:0.78:11.7
 R	warrior/arms	45	1808	0	gear	1.628	armor:74:armor:0.022:1.628
@@ -26879,52 +24677,15 @@ R	warrior/arms	45	217273	0	gear	14.212	str:11:str:1:11,armor:146:armor:0.022:3.2
 R	warrior/arms	45	251932	0	mh	-22.724999999999998	dps:1.25:dps:6.3:7.875,speed:-0.6:speed:51:-30.6
 R	warrior/arms	45	253953	0	gear	7.57	sta:10:sta:0.68:6.8,armor:35:armor:0.022:0.77
 R	warrior/arms	45	263405	0	gear	4.058	agi:2:agi:0.6:1.2,str:2:str:1:2,armor:39:armor:0.022:0.858
-R	warrior/arms	45	271718	0	gear	16.678	agi:8:agi:0.6:4.8,sta:12:sta:0.68:8.16,armor:169:armor:0.022:3.718
-R	warrior/arms	45	273297	0	mh	68.635	sta:4:sta:0.68:2.72,armor:20:armor:0.022:0.44,dps:15.25:dps:6.3:96.075,speed:-0.6:speed:51:-30.6
-R	warrior/arms	45	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	45	276877	0	gear	9.568	sta:12:sta:0.68:8.16,armor:64:armor:0.022:1.408
-R	warrior/arms	45	278002	0	mh	8.194999999999997	sta:1:sta:0.68:0.68,dps:6.05:dps:6.3:38.115,speed:-0.6:speed:51:-30.6
-R	warrior/arms	45	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	45	280307	0	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12718	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12719	gear	11.474	spi:7:spi:0.78:5.46,sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12720	gear	6.714	spi:7:spi:0.78:5.46,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12721	gear	10.214	agi:7:agi:0.6:4.2,sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12722	gear	13.014000000000001	sta:7:sta:0.68:4.76,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12723	gear	8.254	str:7:str:1:7,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12724	gear	5.454000000000001	agi:7:agi:0.6:4.2,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12725	gear	13.714	spi:7:spi:0.78:5.46,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12726	gear	10.914	agi:7:agi:0.6:4.2,spi:7:spi:0.78:5.46,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12727	gear	12.453999999999999	agi:7:agi:0.6:4.2,str:7:str:1:7,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12728	gear	7.254	agi:10:agi:0.6:6,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12729	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12730	gear	9.054	spi:10:spi:0.78:7.8,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12731	gear	8.054	sta:10:sta:0.68:6.8,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12732	gear	11.254	str:10:str:1:10,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12733	gear	11.254	ap:20:ap:0.5:10,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12734	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12735	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12736	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12740	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12741	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12742	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12743	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12744	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12745	gear	3.974	sta:4:sta:0.68:2.72,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12746	gear	4.3740000000000006	spi:4:spi:0.78:3.12,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12747	gear	9.134	spi:4:spi:0.78:3.12,sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12748	gear	6.014000000000001	sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12749	gear	4.3740000000000006	spi:4:spi:0.78:3.12,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12750	gear	9.134	spi:4:spi:0.78:3.12,sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12751	gear	11.814	agi:3:agi:0.6:1.8,ap:8:ap:0.5:4,sta:7:sta:0.68:4.76,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12752	gear	11.414	agi:4:agi:0.6:2.4,sta:7:sta:0.68:4.76,str:3:str:1:3,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12753	gear	10.014000000000001	sta:7:sta:0.68:4.76,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12755	gear	10.014000000000001	sta:7:sta:0.68:4.76,str:4:str:1:4,armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12756	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	280307	12760	gear	1.254	armor:57:armor:0.022:1.254
-R	warrior/arms	45	281657	0	gear	16.08	agi:9:agi:0.6:5.4,str:6:str:1:6,spi:6:spi:0.78:4.68
-R	warrior/arms	45	284668	0	oh	-3.4000000000000004	sta:-5:sta:0.68:-3.4
-R	warrior/arms	45	287062	0	ranged	0.6	agi:1:agi:0.6:0.6
+R	warrior/arms	45	271673	0	gear	0.044	armor:2:armor:0.022:0.044
+R	warrior/arms	45	273137	0	oh	2.04	sta:3:sta:0.68:2.04
+R	warrior/arms	45	274756	0	gear	19.214	agi:13:agi:0.6:7.8,sta:13:sta:0.68:8.84,armor:117:armor:0.022:2.574
+R	warrior/arms	45	276745	0	gear	14.196	spi:16:spi:0.78:12.48,armor:78:armor:0.022:1.716
+R	warrior/arms	45	277980	0	oh	5.44	sta:8:sta:0.68:5.44
+R	warrior/arms	45	278664	0	mh	344.18299999999994	sta:22:sta:0.68:14.96,spi:21:spi:0.78:16.38,dps:45.61:dps:6.3:287.343,speed:0.5:speed:51:25.5
+R	warrior/arms	45	280083	0	ranged	10.120000000000001	crit:0.5:crit:6.8:3.4,ap:8:ap:0.5:4,sta:4:sta:0.68:2.72
+R	warrior/arms	45	281539	0	gear	12.924	sta:17:sta:0.68:11.56,armor:62:armor:0.022:1.364
+R	warrior/arms	45	284323	0	gear	0.286	armor:13:armor:0.022:0.286
 R	warrior/arms	55	25	0	mh	-14.459999999999997	dps:1.05:dps:6.8:7.14,speed:-0.6:speed:36:-21.6
 R	warrior/arms	55	1315	0	gear	13.95	sta:10:sta:0.9:9,spi:15:spi:0.33:4.95
 R	warrior/arms	55	1808	0	gear	1.554	armor:74:armor:0.021:1.554
@@ -27288,52 +25049,15 @@ R	warrior/arms	55	217273	0	gear	14.066	str:11:str:1:11,armor:146:armor:0.021:3.0
 R	warrior/arms	55	251932	0	mh	-13.099999999999998	dps:1.25:dps:6.8:8.5,speed:-0.6:speed:36:-21.6
 R	warrior/arms	55	253953	0	gear	9.735	sta:10:sta:0.9:9,armor:35:armor:0.021:0.735
 R	warrior/arms	55	263405	0	gear	4.119	agi:2:agi:0.65:1.3,str:2:str:1:2,armor:39:armor:0.021:0.819
-R	warrior/arms	55	271718	0	gear	19.549	agi:8:agi:0.65:5.2,sta:12:sta:0.9:10.8,armor:169:armor:0.021:3.549
-R	warrior/arms	55	273297	0	mh	86.12	sta:4:sta:0.9:3.6,armor:20:armor:0.021:0.42,dps:15.25:dps:6.8:103.7,speed:-0.6:speed:36:-21.6
-R	warrior/arms	55	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	55	276877	0	gear	12.144	sta:12:sta:0.9:10.8,armor:64:armor:0.021:1.344
-R	warrior/arms	55	278002	0	mh	20.44	sta:1:sta:0.9:0.9,dps:6.05:dps:6.8:41.14,speed:-0.6:speed:36:-21.6
-R	warrior/arms	55	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	55	280307	0	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12718	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12719	gear	9.806999999999999	spi:7:spi:0.33:2.31,sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12720	gear	3.507	spi:7:spi:0.33:2.31,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12721	gear	12.047	agi:7:agi:0.65:4.55,sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12722	gear	14.497	sta:7:sta:0.9:6.3,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12723	gear	8.197	str:7:str:1:7,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12724	gear	5.747	agi:7:agi:0.65:4.55,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12725	gear	10.507000000000001	spi:7:spi:0.33:2.31,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12726	gear	8.056999999999999	agi:7:agi:0.65:4.55,spi:7:spi:0.33:2.31,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12727	gear	12.747	agi:7:agi:0.65:4.55,str:7:str:1:7,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12728	gear	7.697	agi:10:agi:0.65:6.5,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12729	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12730	gear	4.497	spi:10:spi:0.33:3.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12731	gear	10.197	sta:10:sta:0.9:9,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12732	gear	11.197	str:10:str:1:10,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12733	gear	11.197	ap:20:ap:0.5:10,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12734	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12735	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12736	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12740	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12741	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12742	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12743	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12744	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12745	gear	4.797000000000001	sta:4:sta:0.9:3.6,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12746	gear	2.5170000000000003	spi:4:spi:0.33:1.32,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12747	gear	8.817	spi:4:spi:0.33:1.32,sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12748	gear	7.497	sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12749	gear	2.5170000000000003	spi:4:spi:0.33:1.32,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12750	gear	8.817	spi:4:spi:0.33:1.32,sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12751	gear	13.447	agi:3:agi:0.65:1.95,ap:8:ap:0.5:4,sta:7:sta:0.9:6.3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12752	gear	13.097000000000001	agi:4:agi:0.65:2.6,sta:7:sta:0.9:6.3,str:3:str:1:3,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12753	gear	11.497	sta:7:sta:0.9:6.3,str:4:str:1:4,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12755	gear	11.497	sta:7:sta:0.9:6.3,str:4:str:1:4,armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12756	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	280307	12760	gear	1.197	armor:57:armor:0.021:1.197
-R	warrior/arms	55	281657	0	gear	13.830000000000002	agi:9:agi:0.65:5.85,str:6:str:1:6,spi:6:spi:0.33:1.98
-R	warrior/arms	55	284668	0	oh	-4.5	sta:-5:sta:0.9:-4.5
-R	warrior/arms	55	287062	0	ranged	0.65	agi:1:agi:0.65:0.65
+R	warrior/arms	55	271673	0	gear	0.042	armor:2:armor:0.021:0.042
+R	warrior/arms	55	273137	0	oh	2.7	sta:3:sta:0.9:2.7
+R	warrior/arms	55	274756	0	gear	22.607000000000003	agi:13:agi:0.65:8.45,sta:13:sta:0.9:11.7,armor:117:armor:0.021:2.457
+R	warrior/arms	55	276745	0	gear	6.918	spi:16:spi:0.33:5.28,armor:78:armor:0.021:1.638
+R	warrior/arms	55	277980	0	oh	7.2	sta:8:sta:0.9:7.2
+R	warrior/arms	55	278664	0	mh	336.878	sta:22:sta:0.9:19.8,spi:21:spi:0.33:6.93,dps:45.61:dps:6.8:310.148
+R	warrior/arms	55	280083	0	ranged	12.049999999999999	crit:0.5:crit:8.9:4.45,ap:8:ap:0.5:4,sta:4:sta:0.9:3.6
+R	warrior/arms	55	281539	0	gear	16.602	sta:17:sta:0.9:15.3,armor:62:armor:0.021:1.302
+R	warrior/arms	55	284323	0	gear	0.273	armor:13:armor:0.021:0.273
 R	warrior/arms	60	25	0	mh	-37.08	dps:1.05:dps:6.4:6.72,speed:-0.6:speed:73:-43.8
 R	warrior/arms	60	1315	0	gear	11.3	sta:10:sta:0.98:9.8,spi:15:spi:0.1:1.5
 R	warrior/arms	60	1808	0	gear	1.776	armor:74:armor:0.024:1.776
@@ -27697,52 +25421,15 @@ R	warrior/arms	60	217273	0	gear	14.504	str:11:str:1:11,armor:146:armor:0.024:3.5
 R	warrior/arms	60	251932	0	mh	-35.8	dps:1.25:dps:6.4:8,speed:-0.6:speed:73:-43.8
 R	warrior/arms	60	253953	0	gear	10.64	sta:10:sta:0.98:9.8,armor:35:armor:0.024:0.84
 R	warrior/arms	60	263405	0	gear	4.196	agi:2:agi:0.63:1.26,str:2:str:1:2,armor:39:armor:0.024:0.936
-R	warrior/arms	60	271718	0	gear	20.856	agi:8:agi:0.63:5.04,sta:12:sta:0.98:11.76,armor:169:armor:0.024:4.056
-R	warrior/arms	60	273297	0	mh	58.20000000000002	sta:4:sta:0.98:3.92,armor:20:armor:0.024:0.48,dps:15.25:dps:6.4:97.6,speed:-0.6:speed:73:-43.8
-R	warrior/arms	60	274759	0	gear	7.9	effect:1:Prototype Pathcarver (300s CD):7.9:7.9
-R	warrior/arms	60	276877	0	gear	13.296	sta:12:sta:0.98:11.76,armor:64:armor:0.024:1.536
-R	warrior/arms	60	278002	0	mh	-4.100000000000001	sta:1:sta:0.98:0.98,dps:6.05:dps:6.4:38.72,speed:-0.6:speed:73:-43.8
-R	warrior/arms	60	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/arms	60	280307	0	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12718	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12719	gear	8.927999999999999	spi:7:spi:0.1:0.7,sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12720	gear	2.068	spi:7:spi:0.1:0.7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12721	gear	12.638	agi:7:agi:0.63:4.41,sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12722	gear	15.228	sta:7:sta:0.98:6.86,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12723	gear	8.368	str:7:str:1:7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12724	gear	5.7780000000000005	agi:7:agi:0.63:4.41,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12725	gear	9.068	spi:7:spi:0.1:0.7,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12726	gear	6.478000000000001	agi:7:agi:0.63:4.41,spi:7:spi:0.1:0.7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12727	gear	12.778	agi:7:agi:0.63:4.41,str:7:str:1:7,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12728	gear	7.668	agi:10:agi:0.63:6.3,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12729	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12730	gear	2.3680000000000003	spi:10:spi:0.1:1,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12731	gear	11.168000000000001	sta:10:sta:0.98:9.8,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12732	gear	11.368	str:10:str:1:10,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12733	gear	11.368	ap:20:ap:0.5:10,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12734	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12735	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12736	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12740	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12741	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12742	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12743	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12744	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12745	gear	5.288	sta:4:sta:0.98:3.92,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12746	gear	1.7680000000000002	spi:4:spi:0.1:0.4,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12747	gear	8.628	spi:4:spi:0.1:0.4,sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12748	gear	8.228	sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12749	gear	1.7680000000000002	spi:4:spi:0.1:0.4,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12750	gear	8.628	spi:4:spi:0.1:0.4,sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12751	gear	14.118	agi:3:agi:0.63:1.89,ap:8:ap:0.5:4,sta:7:sta:0.98:6.86,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12752	gear	13.748	agi:4:agi:0.63:2.52,sta:7:sta:0.98:6.86,str:3:str:1:3,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12753	gear	12.228	sta:7:sta:0.98:6.86,str:4:str:1:4,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12755	gear	12.228	sta:7:sta:0.98:6.86,str:4:str:1:4,armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12756	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	280307	12760	gear	1.368	armor:57:armor:0.024:1.368
-R	warrior/arms	60	281657	0	gear	12.27	agi:9:agi:0.63:5.67,str:6:str:1:6,spi:6:spi:0.1:0.6
-R	warrior/arms	60	284668	0	oh	-4.9	sta:-5:sta:0.98:-4.9
-R	warrior/arms	60	287062	0	ranged	0.63	agi:1:agi:0.63:0.63
+R	warrior/arms	60	271673	0	gear	0.048	armor:2:armor:0.024:0.048
+R	warrior/arms	60	273137	0	oh	2.94	sta:3:sta:0.98:2.94
+R	warrior/arms	60	274756	0	gear	23.738	agi:13:agi:0.63:8.19,sta:13:sta:0.98:12.74,armor:117:armor:0.024:2.808
+R	warrior/arms	60	276745	0	gear	3.4720000000000004	spi:16:spi:0.1:1.6,armor:78:armor:0.024:1.872
+R	warrior/arms	60	277980	0	oh	7.84	sta:8:sta:0.98:7.84
+R	warrior/arms	60	278664	0	mh	359.364	sta:22:sta:0.98:21.56,spi:21:spi:0.1:2.1,dps:45.61:dps:6.4:291.904,speed:0.6:speed:73:43.8
+R	warrior/arms	60	280083	0	ranged	12.92	crit:0.5:crit:10:5,ap:8:ap:0.5:4,sta:4:sta:0.98:3.92
+R	warrior/arms	60	281539	0	gear	18.148	sta:17:sta:0.98:16.66,armor:62:armor:0.024:1.488
+R	warrior/arms	60	284323	0	gear	0.312	armor:13:armor:0.024:0.312
 R	warrior/fury	12	25	0	mh	6.195	dps:1.05:dps:5.9:6.195
 R	warrior/fury	12	1315	0	gear	15.9	sta:10:sta:0.21:2.1,spi:15:spi:0.92:13.8
 R	warrior/fury	12	1808	0	gear	1.406	armor:74:armor:0.019:1.406
@@ -28106,52 +25793,15 @@ R	warrior/fury	12	217273	0	gear	13.774000000000001	str:11:str:1:11,armor:146:arm
 R	warrior/fury	12	251932	0	mh	7.375	dps:1.25:dps:5.9:7.375
 R	warrior/fury	12	253953	0	gear	2.765	sta:10:sta:0.21:2.1,armor:35:armor:0.019:0.665
 R	warrior/fury	12	263405	0	gear	3.501	agi:2:agi:0.38:0.76,str:2:str:1:2,armor:39:armor:0.019:0.741
-R	warrior/fury	12	271718	0	gear	8.771	agi:8:agi:0.38:3.04,sta:12:sta:0.21:2.52,armor:169:armor:0.019:3.211
-R	warrior/fury	12	273297	0	mh	91.19500000000001	sta:4:sta:0.21:0.84,armor:20:armor:0.019:0.38,dps:15.25:dps:5.9:89.975
-R	warrior/fury	12	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	12	276877	0	gear	3.7359999999999998	sta:12:sta:0.21:2.52,armor:64:armor:0.019:1.216
-R	warrior/fury	12	278002	0	mh	35.905	sta:1:sta:0.21:0.21,dps:6.05:dps:5.9:35.695
-R	warrior/fury	12	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	12	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12718	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12719	gear	8.993	spi:7:spi:0.92:6.44,sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12720	gear	7.523000000000001	spi:7:spi:0.92:6.44,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12721	gear	5.213	agi:7:agi:0.38:2.66,sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12722	gear	9.553	sta:7:sta:0.21:1.47,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12723	gear	8.083	str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12724	gear	3.7430000000000003	agi:7:agi:0.38:2.66,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12725	gear	14.523000000000001	spi:7:spi:0.92:6.44,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12726	gear	10.183000000000002	agi:7:agi:0.38:2.66,spi:7:spi:0.92:6.44,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12727	gear	10.743	agi:7:agi:0.38:2.66,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12728	gear	4.883	agi:10:agi:0.38:3.8,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12729	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12730	gear	10.283000000000001	spi:10:spi:0.92:9.2,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12731	gear	3.183	sta:10:sta:0.21:2.1,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12732	gear	11.083	str:10:str:1:10,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12733	gear	11.083	ap:20:ap:0.5:10,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12740	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12741	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12742	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12743	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12744	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12745	gear	1.923	sta:4:sta:0.21:0.84,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12746	gear	4.763	spi:4:spi:0.92:3.68,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12747	gear	6.2330000000000005	spi:4:spi:0.92:3.68,sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12748	gear	2.553	sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12749	gear	4.763	spi:4:spi:0.92:3.68,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12750	gear	6.2330000000000005	spi:4:spi:0.92:3.68,sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12751	gear	7.6930000000000005	agi:3:agi:0.38:1.14,ap:8:ap:0.5:4,sta:7:sta:0.21:1.47,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12752	gear	7.073	agi:4:agi:0.38:1.52,sta:7:sta:0.21:1.47,str:3:str:1:3,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12753	gear	6.553	sta:7:sta:0.21:1.47,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12755	gear	6.553	sta:7:sta:0.21:1.47,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	12	281657	0	gear	14.940000000000001	agi:9:agi:0.38:3.42,str:6:str:1:6,spi:6:spi:0.92:5.52
-R	warrior/fury	12	284668	0	oh	-1.05	sta:-5:sta:0.21:-1.05
-R	warrior/fury	12	287062	0	ranged	0.38	agi:1:agi:0.38:0.38
+R	warrior/fury	12	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	warrior/fury	12	273137	0	oh	0.63	sta:3:sta:0.21:0.63
+R	warrior/fury	12	274756	0	gear	9.893	agi:13:agi:0.38:4.94,sta:13:sta:0.21:2.73,armor:117:armor:0.019:2.223
+R	warrior/fury	12	276745	0	gear	16.202	spi:16:spi:0.92:14.72,armor:78:armor:0.019:1.482
+R	warrior/fury	12	277980	0	oh	1.68	sta:8:sta:0.21:1.68
+R	warrior/fury	12	278664	0	mh	293.039	sta:22:sta:0.21:4.62,spi:21:spi:0.92:19.32,dps:45.61:dps:5.9:269.099
+R	warrior/fury	12	280083	0	ranged	5.6899999999999995	crit:0.5:crit:1.7:0.85,ap:8:ap:0.5:4,sta:4:sta:0.21:0.84
+R	warrior/fury	12	281539	0	gear	4.747999999999999	sta:17:sta:0.21:3.57,armor:62:armor:0.019:1.178
+R	warrior/fury	12	284323	0	gear	0.247	armor:13:armor:0.019:0.247
 R	warrior/fury	25	25	0	mh	1.3650000000000007	dps:1.05:dps:4.5:4.725,speed:-0.6:speed:5.6:-3.36
 R	warrior/fury	25	1315	0	gear	19.6	sta:10:sta:0.46:4.6,spi:15:spi:1:15
 R	warrior/fury	25	1808	0	gear	1.406	armor:74:armor:0.019:1.406
@@ -28515,52 +26165,15 @@ R	warrior/fury	25	217273	0	gear	13.774000000000001	str:11:str:1:11,armor:146:arm
 R	warrior/fury	25	251932	0	mh	2.265	dps:1.25:dps:4.5:5.625,speed:-0.6:speed:5.6:-3.36
 R	warrior/fury	25	253953	0	gear	5.265000000000001	sta:10:sta:0.46:4.6,armor:35:armor:0.019:0.665
 R	warrior/fury	25	263405	0	gear	3.661	agi:2:agi:0.46:0.92,str:2:str:1:2,armor:39:armor:0.019:0.741
-R	warrior/fury	25	271718	0	gear	12.411000000000001	agi:8:agi:0.46:3.68,sta:12:sta:0.46:5.52,armor:169:armor:0.019:3.211
-R	warrior/fury	25	273297	0	mh	67.485	sta:4:sta:0.46:1.84,armor:20:armor:0.019:0.38,dps:15.25:dps:4.5:68.625,speed:-0.6:speed:5.6:-3.36
-R	warrior/fury	25	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	25	276877	0	gear	6.736000000000001	sta:12:sta:0.46:5.52,armor:64:armor:0.019:1.216
-R	warrior/fury	25	278002	0	mh	24.325	sta:1:sta:0.46:0.46,dps:6.05:dps:4.5:27.225,speed:-0.6:speed:5.6:-3.36
-R	warrior/fury	25	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	25	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12718	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12719	gear	11.303	spi:7:spi:1:7,sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12720	gear	8.083	spi:7:spi:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12721	gear	7.523000000000001	agi:7:agi:0.46:3.22,sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12722	gear	11.303	sta:7:sta:0.46:3.22,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12723	gear	8.083	str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12724	gear	4.303	agi:7:agi:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12725	gear	15.083	spi:7:spi:1:7,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12726	gear	11.303	agi:7:agi:0.46:3.22,spi:7:spi:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12727	gear	11.303	agi:7:agi:0.46:3.22,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12728	gear	5.683000000000001	agi:10:agi:0.46:4.6,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12729	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12730	gear	11.083	spi:10:spi:1:10,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12731	gear	5.683000000000001	sta:10:sta:0.46:4.6,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12732	gear	11.083	str:10:str:1:10,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12733	gear	11.083	ap:20:ap:0.5:10,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12740	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12741	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12742	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12743	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12744	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12745	gear	2.923	sta:4:sta:0.46:1.84,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12746	gear	5.083	spi:4:spi:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12747	gear	8.303	spi:4:spi:1:4,sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12748	gear	4.303	sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12749	gear	5.083	spi:4:spi:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12750	gear	8.303	spi:4:spi:1:4,sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12751	gear	9.683	agi:3:agi:0.46:1.38,ap:8:ap:0.5:4,sta:7:sta:0.46:3.22,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12752	gear	9.143	agi:4:agi:0.46:1.84,sta:7:sta:0.46:3.22,str:3:str:1:3,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12753	gear	8.303	sta:7:sta:0.46:3.22,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12755	gear	8.303	sta:7:sta:0.46:3.22,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	25	281657	0	gear	16.14	agi:9:agi:0.46:4.14,str:6:str:1:6,spi:6:spi:1:6
-R	warrior/fury	25	284668	0	oh	-2.3000000000000003	sta:-5:sta:0.46:-2.3
-R	warrior/fury	25	287062	0	ranged	0.46	agi:1:agi:0.46:0.46
+R	warrior/fury	25	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	warrior/fury	25	273137	0	oh	1.3800000000000001	sta:3:sta:0.46:1.38
+R	warrior/fury	25	274756	0	gear	14.183	agi:13:agi:0.46:5.98,sta:13:sta:0.46:5.98,armor:117:armor:0.019:2.223
+R	warrior/fury	25	276745	0	gear	17.482	spi:16:spi:1:16,armor:78:armor:0.019:1.482
+R	warrior/fury	25	277980	0	oh	3.68	sta:8:sta:0.46:3.68
+R	warrior/fury	25	278664	0	mh	238.88500000000002	sta:22:sta:0.46:10.12,spi:21:spi:1:21,dps:45.61:dps:4.5:205.245,speed:0.45:speed:5.6:2.52
+R	warrior/fury	25	280083	0	ranged	7.29	crit:0.5:crit:2.9:1.45,ap:8:ap:0.5:4,sta:4:sta:0.46:1.84
+R	warrior/fury	25	281539	0	gear	8.998000000000001	sta:17:sta:0.46:7.82,armor:62:armor:0.019:1.178
+R	warrior/fury	25	284323	0	gear	0.247	armor:13:armor:0.019:0.247
 R	warrior/fury	34	25	0	mh	2.25	dps:1.05:dps:4.2:4.41,speed:-0.6:speed:3.6:-2.16
 R	warrior/fury	34	1315	0	gear	13.75	sta:10:sta:0.25:2.5,spi:15:spi:0.75:11.25
 R	warrior/fury	34	1808	0	gear	1.406	armor:74:armor:0.019:1.406
@@ -28924,52 +26537,15 @@ R	warrior/fury	34	217273	0	gear	13.774000000000001	str:11:str:1:11,armor:146:arm
 R	warrior/fury	34	251932	0	mh	3.09	dps:1.25:dps:4.2:5.25,speed:-0.6:speed:3.6:-2.16
 R	warrior/fury	34	253953	0	gear	3.165	sta:10:sta:0.25:2.5,armor:35:armor:0.019:0.665
 R	warrior/fury	34	263405	0	gear	3.681	agi:2:agi:0.47:0.94,str:2:str:1:2,armor:39:armor:0.019:0.741
-R	warrior/fury	34	271718	0	gear	9.971	agi:8:agi:0.47:3.76,sta:12:sta:0.25:3,armor:169:armor:0.019:3.211
-R	warrior/fury	34	273297	0	mh	63.269999999999996	sta:4:sta:0.25:1,armor:20:armor:0.019:0.38,dps:15.25:dps:4.2:64.05,speed:-0.6:speed:3.6:-2.16
-R	warrior/fury	34	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	34	276877	0	gear	4.216	sta:12:sta:0.25:3,armor:64:armor:0.019:1.216
-R	warrior/fury	34	278002	0	mh	23.5	sta:1:sta:0.25:0.25,dps:6.05:dps:4.2:25.41,speed:-0.6:speed:3.6:-2.16
-R	warrior/fury	34	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	34	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12718	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12719	gear	8.083	spi:7:spi:0.75:5.25,sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12720	gear	6.333	spi:7:spi:0.75:5.25,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12721	gear	6.123	agi:7:agi:0.47:3.29,sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12722	gear	9.833	sta:7:sta:0.25:1.75,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12723	gear	8.083	str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12724	gear	4.373	agi:7:agi:0.47:3.29,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12725	gear	13.333	spi:7:spi:0.75:5.25,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12726	gear	9.623	agi:7:agi:0.47:3.29,spi:7:spi:0.75:5.25,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12727	gear	11.373	agi:7:agi:0.47:3.29,str:7:str:1:7,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12728	gear	5.7829999999999995	agi:10:agi:0.47:4.7,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12729	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12730	gear	8.583	spi:10:spi:0.75:7.5,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12731	gear	3.583	sta:10:sta:0.25:2.5,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12732	gear	11.083	str:10:str:1:10,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12733	gear	11.083	ap:20:ap:0.5:10,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12740	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12741	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12742	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12743	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12744	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12745	gear	2.083	sta:4:sta:0.25:1,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12746	gear	4.083	spi:4:spi:0.75:3,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12747	gear	5.833	spi:4:spi:0.75:3,sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12748	gear	2.833	sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12749	gear	4.083	spi:4:spi:0.75:3,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12750	gear	5.833	spi:4:spi:0.75:3,sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12751	gear	8.243	agi:3:agi:0.47:1.41,ap:8:ap:0.5:4,sta:7:sta:0.25:1.75,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12752	gear	7.713	agi:4:agi:0.47:1.88,sta:7:sta:0.25:1.75,str:3:str:1:3,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12753	gear	6.833	sta:7:sta:0.25:1.75,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12755	gear	6.833	sta:7:sta:0.25:1.75,str:4:str:1:4,armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	warrior/fury	34	281657	0	gear	14.73	agi:9:agi:0.47:4.23,str:6:str:1:6,spi:6:spi:0.75:4.5
-R	warrior/fury	34	284668	0	oh	-1.25	sta:-5:sta:0.25:-1.25
-R	warrior/fury	34	287062	0	ranged	0.47	agi:1:agi:0.47:0.47
+R	warrior/fury	34	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	warrior/fury	34	273137	0	oh	0.75	sta:3:sta:0.25:0.75
+R	warrior/fury	34	274756	0	gear	11.582999999999998	agi:13:agi:0.47:6.11,sta:13:sta:0.25:3.25,armor:117:armor:0.019:2.223
+R	warrior/fury	34	276745	0	gear	13.482	spi:16:spi:0.75:12,armor:78:armor:0.019:1.482
+R	warrior/fury	34	277980	0	oh	2.0	sta:8:sta:0.25:2
+R	warrior/fury	34	278664	0	mh	214.61200000000002	sta:22:sta:0.25:5.5,spi:21:spi:0.75:15.75,dps:45.61:dps:4.2:191.562,speed:0.5:speed:3.6:1.8
+R	warrior/fury	34	280083	0	ranged	7.15	crit:0.5:crit:4.3:2.15,ap:8:ap:0.5:4,sta:4:sta:0.25:1
+R	warrior/fury	34	281539	0	gear	5.428	sta:17:sta:0.25:4.25,armor:62:armor:0.019:1.178
+R	warrior/fury	34	284323	0	gear	0.247	armor:13:armor:0.019:0.247
 R	warrior/fury	45	25	0	mh	-2.43	dps:1.05:dps:3.4:3.57,speed:-0.5:speed:12:-6
 R	warrior/fury	45	1315	0	gear	6.8	sta:10:sta:0.14:1.4,spi:15:spi:0.36:5.4
 R	warrior/fury	45	1808	0	gear	0.592	armor:74:armor:0.008:0.592
@@ -29333,52 +26909,15 @@ R	warrior/fury	45	217273	0	gear	12.168	str:11:str:1:11,armor:146:armor:0.008:1.1
 R	warrior/fury	45	251932	0	mh	-2.9499999999999993	dps:1.25:dps:3.4:4.25,speed:-0.6:speed:12:-7.2
 R	warrior/fury	45	253953	0	gear	1.6800000000000002	sta:10:sta:0.14:1.4,armor:35:armor:0.008:0.28
 R	warrior/fury	45	263405	0	gear	3.472	agi:2:agi:0.58:1.16,str:2:str:1:2,armor:39:armor:0.008:0.312
-R	warrior/fury	45	271718	0	gear	7.672000000000001	agi:8:agi:0.58:4.64,sta:12:sta:0.14:1.68,armor:169:armor:0.008:1.352
-R	warrior/fury	45	273297	0	mh	47.77	sta:4:sta:0.14:0.56,armor:20:armor:0.008:0.16,dps:15.25:dps:3.4:51.85,speed:-0.4:speed:12:-4.8
-R	warrior/fury	45	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	45	276877	0	gear	2.192	sta:12:sta:0.14:1.68,armor:64:armor:0.008:0.512
-R	warrior/fury	45	278002	0	mh	14.71	sta:1:sta:0.14:0.14,dps:6.05:dps:3.4:20.57,speed:-0.5:speed:12:-6
-R	warrior/fury	45	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	45	280307	0	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12718	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12719	gear	3.956	spi:7:spi:0.36:2.52,sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12720	gear	2.976	spi:7:spi:0.36:2.52,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12721	gear	5.496	agi:7:agi:0.58:4.06,sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12722	gear	8.436	sta:7:sta:0.14:0.98,str:7:str:1:7,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12723	gear	7.456	str:7:str:1:7,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12724	gear	4.516	agi:7:agi:0.58:4.06,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12725	gear	9.975999999999999	spi:7:spi:0.36:2.52,str:7:str:1:7,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12726	gear	7.0360000000000005	agi:7:agi:0.58:4.06,spi:7:spi:0.36:2.52,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12727	gear	11.515999999999998	agi:7:agi:0.58:4.06,str:7:str:1:7,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12728	gear	6.256	agi:10:agi:0.58:5.8,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12729	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12730	gear	4.056	spi:10:spi:0.36:3.6,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12731	gear	1.856	sta:10:sta:0.14:1.4,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12732	gear	10.456	str:10:str:1:10,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12733	gear	10.456	ap:20:ap:0.5:10,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12734	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12735	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12736	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12740	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12741	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12742	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12743	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12744	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12745	gear	1.016	sta:4:sta:0.14:0.56,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12746	gear	1.896	spi:4:spi:0.36:1.44,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12747	gear	2.876	spi:4:spi:0.36:1.44,sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12748	gear	1.4360000000000002	sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12749	gear	1.896	spi:4:spi:0.36:1.44,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12750	gear	2.876	spi:4:spi:0.36:1.44,sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12751	gear	7.176000000000001	agi:3:agi:0.58:1.74,ap:8:ap:0.5:4,sta:7:sta:0.14:0.98,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12752	gear	6.756	agi:4:agi:0.58:2.32,sta:7:sta:0.14:0.98,str:3:str:1:3,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12753	gear	5.436000000000001	sta:7:sta:0.14:0.98,str:4:str:1:4,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12755	gear	5.436000000000001	sta:7:sta:0.14:0.98,str:4:str:1:4,armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12756	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	280307	12760	gear	0.456	armor:57:armor:0.008:0.456
-R	warrior/fury	45	281657	0	gear	13.379999999999999	agi:9:agi:0.58:5.22,str:6:str:1:6,spi:6:spi:0.36:2.16
-R	warrior/fury	45	284668	0	oh	-0.7000000000000001	sta:-5:sta:0.14:-0.7
-R	warrior/fury	45	287062	0	ranged	0.58	agi:1:agi:0.58:0.58
+R	warrior/fury	45	271673	0	gear	0.016	armor:2:armor:0.008:0.016
+R	warrior/fury	45	273137	0	oh	0.42000000000000004	sta:3:sta:0.14:0.42
+R	warrior/fury	45	274756	0	gear	10.296	agi:13:agi:0.58:7.54,sta:13:sta:0.14:1.82,armor:117:armor:0.008:0.936
+R	warrior/fury	45	276745	0	gear	6.3839999999999995	spi:16:spi:0.36:5.76,armor:78:armor:0.008:0.624
+R	warrior/fury	45	277980	0	oh	1.12	sta:8:sta:0.14:1.12
+R	warrior/fury	45	278664	0	mh	172.914	sta:22:sta:0.14:3.08,spi:21:spi:0.36:7.56,dps:45.61:dps:3.4:155.074,speed:0.6:speed:12:7.2
+R	warrior/fury	45	280083	0	ranged	8.16	crit:0.5:crit:7.2:3.6,ap:8:ap:0.5:4,sta:4:sta:0.14:0.56
+R	warrior/fury	45	281539	0	gear	2.8760000000000003	sta:17:sta:0.14:2.38,armor:62:armor:0.008:0.496
+R	warrior/fury	45	284323	0	gear	0.10400000000000001	armor:13:armor:0.008:0.104
 R	warrior/fury	55	25	0	mh	-6.839999999999999	dps:1.05:dps:3.2:3.36,speed:-0.6:speed:17:-10.2
 R	warrior/fury	55	1315	0	gear	10.2	sta:10:sta:0.3:3,spi:15:spi:0.48:7.2
 R	warrior/fury	55	1808	0	gear	0.962	armor:74:armor:0.013:0.962
@@ -29742,52 +27281,15 @@ R	warrior/fury	55	217273	0	gear	12.898	str:11:str:1:11,armor:146:armor:0.013:1.8
 R	warrior/fury	55	251932	0	mh	-6.199999999999999	dps:1.25:dps:3.2:4,speed:-0.6:speed:17:-10.2
 R	warrior/fury	55	253953	0	gear	3.455	sta:10:sta:0.3:3,armor:35:armor:0.013:0.455
 R	warrior/fury	55	263405	0	gear	3.6270000000000002	agi:2:agi:0.56:1.12,str:2:str:1:2,armor:39:armor:0.013:0.507
-R	warrior/fury	55	271718	0	gear	10.277000000000001	agi:8:agi:0.56:4.48,sta:12:sta:0.3:3.6,armor:169:armor:0.013:2.197
-R	warrior/fury	55	273297	0	mh	40.91000000000001	sta:4:sta:0.3:1.2,armor:20:armor:0.013:0.26,dps:15.25:dps:3.2:48.8,speed:-0.55:speed:17:-9.35
-R	warrior/fury	55	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	55	276877	0	gear	4.4319999999999995	sta:12:sta:0.3:3.6,armor:64:armor:0.013:0.832
-R	warrior/fury	55	278002	0	mh	9.46	sta:1:sta:0.3:0.3,dps:6.05:dps:3.2:19.36,speed:-0.6:speed:17:-10.2
-R	warrior/fury	55	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	55	280307	0	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12718	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12719	gear	6.201	spi:7:spi:0.48:3.36,sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12720	gear	4.101	spi:7:spi:0.48:3.36,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12721	gear	6.761	agi:7:agi:0.56:3.92,sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12722	gear	9.841	sta:7:sta:0.3:2.1,str:7:str:1:7,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12723	gear	7.741	str:7:str:1:7,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12724	gear	4.6610000000000005	agi:7:agi:0.56:3.92,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12725	gear	11.100999999999999	spi:7:spi:0.48:3.36,str:7:str:1:7,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12726	gear	8.021	agi:7:agi:0.56:3.92,spi:7:spi:0.48:3.36,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12727	gear	11.661	agi:7:agi:0.56:3.92,str:7:str:1:7,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12728	gear	6.341	agi:10:agi:0.56:5.6,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12729	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12730	gear	5.5409999999999995	spi:10:spi:0.48:4.8,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12731	gear	3.741	sta:10:sta:0.3:3,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12732	gear	10.741	str:10:str:1:10,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12733	gear	10.741	ap:20:ap:0.5:10,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12734	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12735	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12736	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12740	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12741	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12742	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12743	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12744	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12745	gear	1.9409999999999998	sta:4:sta:0.3:1.2,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12746	gear	2.661	spi:4:spi:0.48:1.92,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12747	gear	4.760999999999999	spi:4:spi:0.48:1.92,sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12748	gear	2.841	sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12749	gear	2.661	spi:4:spi:0.48:1.92,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12750	gear	4.760999999999999	spi:4:spi:0.48:1.92,sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12751	gear	8.520999999999999	agi:3:agi:0.56:1.68,ap:8:ap:0.5:4,sta:7:sta:0.3:2.1,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12752	gear	8.081	agi:4:agi:0.56:2.24,sta:7:sta:0.3:2.1,str:3:str:1:3,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12753	gear	6.840999999999999	sta:7:sta:0.3:2.1,str:4:str:1:4,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12755	gear	6.840999999999999	sta:7:sta:0.3:2.1,str:4:str:1:4,armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12756	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	280307	12760	gear	0.741	armor:57:armor:0.013:0.741
-R	warrior/fury	55	281657	0	gear	13.920000000000002	agi:9:agi:0.56:5.04,str:6:str:1:6,spi:6:spi:0.48:2.88
-R	warrior/fury	55	284668	0	oh	-1.5	sta:-5:sta:0.3:-1.5
-R	warrior/fury	55	287062	0	ranged	0.56	agi:1:agi:0.56:0.56
+R	warrior/fury	55	271673	0	gear	0.026	armor:2:armor:0.013:0.026
+R	warrior/fury	55	273137	0	oh	0.8999999999999999	sta:3:sta:0.3:0.9
+R	warrior/fury	55	274756	0	gear	12.701	agi:13:agi:0.56:7.28,sta:13:sta:0.3:3.9,armor:117:armor:0.013:1.521
+R	warrior/fury	55	276745	0	gear	8.693999999999999	spi:16:spi:0.48:7.68,armor:78:armor:0.013:1.014
+R	warrior/fury	55	277980	0	oh	2.4	sta:8:sta:0.3:2.4
+R	warrior/fury	55	278664	0	mh	172.832	sta:22:sta:0.3:6.6,spi:21:spi:0.48:10.08,dps:45.61:dps:3.2:145.952,speed:0.6:speed:17:10.2
+R	warrior/fury	55	280083	0	ranged	9.5	crit:0.5:crit:8.6:4.3,ap:8:ap:0.5:4,sta:4:sta:0.3:1.2
+R	warrior/fury	55	281539	0	gear	5.906	sta:17:sta:0.3:5.1,armor:62:armor:0.013:0.806
+R	warrior/fury	55	284323	0	gear	0.16899999999999998	armor:13:armor:0.013:0.169
 R	warrior/fury	60	25	0	mh	-2.744999999999998	dps:1.05:dps:3.1:3.255,speed:-0.4:speed:15:-6
 R	warrior/fury	60	1315	0	gear	13.15	sta:10:sta:0.4:4,spi:15:spi:0.61:9.15
 R	warrior/fury	60	1808	0	gear	1.184	armor:74:armor:0.016:1.184
@@ -30151,52 +27653,15 @@ R	warrior/fury	60	217273	0	gear	13.336	str:11:str:1:11,armor:146:armor:0.016:2.3
 R	warrior/fury	60	251932	0	mh	-5.125	dps:1.25:dps:3.1:3.875,speed:-0.6:speed:15:-9
 R	warrior/fury	60	253953	0	gear	4.5600000000000005	sta:10:sta:0.4:4,armor:35:armor:0.016:0.56
 R	warrior/fury	60	263405	0	gear	3.7840000000000003	agi:2:agi:0.58:1.16,str:2:str:1:2,armor:39:armor:0.016:0.624
-R	warrior/fury	60	271718	0	gear	12.144000000000002	agi:8:agi:0.58:4.64,sta:12:sta:0.4:4.8,armor:169:armor:0.016:2.704
-R	warrior/fury	60	273297	0	mh	44.695	sta:4:sta:0.4:1.6,armor:20:armor:0.016:0.32,dps:15.25:dps:3.1:47.275,speed:-0.3:speed:15:-4.5
-R	warrior/fury	60	274759	0	gear	5.3	effect:1:Prototype Pathcarver (300s CD):5.3:5.3
-R	warrior/fury	60	276877	0	gear	5.824000000000001	sta:12:sta:0.4:4.8,armor:64:armor:0.016:1.024
-R	warrior/fury	60	278002	0	mh	13.155	sta:1:sta:0.4:0.4,dps:6.05:dps:3.1:18.755,speed:-0.4:speed:15:-6
-R	warrior/fury	60	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/fury	60	280307	0	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12718	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12719	gear	7.982	spi:7:spi:0.61:4.27,sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12720	gear	5.1819999999999995	spi:7:spi:0.61:4.27,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12721	gear	7.771999999999999	agi:7:agi:0.58:4.06,sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12722	gear	10.712000000000002	sta:7:sta:0.4:2.8,str:7:str:1:7,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12723	gear	7.912	str:7:str:1:7,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12724	gear	4.9719999999999995	agi:7:agi:0.58:4.06,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12725	gear	12.182	spi:7:spi:0.61:4.27,str:7:str:1:7,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12726	gear	9.241999999999999	agi:7:agi:0.58:4.06,spi:7:spi:0.61:4.27,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12727	gear	11.972	agi:7:agi:0.58:4.06,str:7:str:1:7,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12728	gear	6.712	agi:10:agi:0.58:5.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12729	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12730	gear	7.012	spi:10:spi:0.61:6.1,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12731	gear	4.912	sta:10:sta:0.4:4,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12732	gear	10.912	str:10:str:1:10,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12733	gear	10.912	ap:20:ap:0.5:10,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12734	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12735	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12736	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12740	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12741	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12742	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12743	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12744	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12745	gear	2.512	sta:4:sta:0.4:1.6,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12746	gear	3.352	spi:4:spi:0.61:2.44,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12747	gear	6.152	spi:4:spi:0.61:2.44,sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12748	gear	3.712	sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12749	gear	3.352	spi:4:spi:0.61:2.44,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12750	gear	6.152	spi:4:spi:0.61:2.44,sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12751	gear	9.452000000000002	agi:3:agi:0.58:1.74,ap:8:ap:0.5:4,sta:7:sta:0.4:2.8,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12752	gear	9.032000000000002	agi:4:agi:0.58:2.32,sta:7:sta:0.4:2.8,str:3:str:1:3,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12753	gear	7.712000000000001	sta:7:sta:0.4:2.8,str:4:str:1:4,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12755	gear	7.712000000000001	sta:7:sta:0.4:2.8,str:4:str:1:4,armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12756	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	280307	12760	gear	0.912	armor:57:armor:0.016:0.912
-R	warrior/fury	60	281657	0	gear	14.879999999999999	agi:9:agi:0.58:5.22,str:6:str:1:6,spi:6:spi:0.61:3.66
-R	warrior/fury	60	284668	0	oh	-2.0	sta:-5:sta:0.4:-2
-R	warrior/fury	60	287062	0	ranged	0.58	agi:1:agi:0.58:0.58
+R	warrior/fury	60	271673	0	gear	0.032	armor:2:armor:0.016:0.032
+R	warrior/fury	60	273137	0	oh	1.2000000000000002	sta:3:sta:0.4:1.2
+R	warrior/fury	60	274756	0	gear	14.611999999999998	agi:13:agi:0.58:7.54,sta:13:sta:0.4:5.2,armor:117:armor:0.016:1.872
+R	warrior/fury	60	276745	0	gear	11.008	spi:16:spi:0.61:9.76,armor:78:armor:0.016:1.248
+R	warrior/fury	60	277980	0	oh	3.2	sta:8:sta:0.4:3.2
+R	warrior/fury	60	278664	0	mh	172.00099999999998	sta:22:sta:0.4:8.8,spi:21:spi:0.61:12.81,dps:45.61:dps:3.1:141.391,speed:0.6:speed:15:9
+R	warrior/fury	60	280083	0	ranged	10.549999999999999	crit:0.5:crit:9.9:4.95,ap:8:ap:0.5:4,sta:4:sta:0.4:1.6
+R	warrior/fury	60	281539	0	gear	7.792000000000001	sta:17:sta:0.4:6.8,armor:62:armor:0.016:0.992
+R	warrior/fury	60	284323	0	gear	0.20800000000000002	armor:13:armor:0.016:0.208
 R	warrior/protection	12	25	0	mh	4.83	dps:1.05:dps:4.6:4.83
 R	warrior/protection	12	1315	0	gear	10.919999999999998	sta:10:sta:0.027:0.27,spi:15:spi:0.71:10.65
 R	warrior/protection	12	1808	0	gear	0.629	armor:74:armor:0.0085:0.629
@@ -30560,52 +28025,15 @@ R	warrior/protection	12	217273	0	gear	12.241	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	12	251932	0	mh	5.75	dps:1.25:dps:4.6:5.75
 R	warrior/protection	12	253953	0	gear	0.5675000000000001	sta:10:sta:0.027:0.27,armor:35:armor:0.0085:0.298
 R	warrior/protection	12	263405	0	gear	2.9315	agi:2:agi:0.3:0.6,str:2:str:1:2,armor:39:armor:0.0085:0.332
-R	warrior/protection	12	271718	0	gear	4.1605	agi:8:agi:0.3:2.4,sta:12:sta:0.027:0.324,armor:169:armor:0.0085:1.437
-R	warrior/protection	12	273297	0	mh	70.428	sta:4:sta:0.027:0.108,armor:20:armor:0.0085:0.17,dps:15.25:dps:4.6:70.15
-R	warrior/protection	12	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	12	276877	0	gear	0.8680000000000001	sta:12:sta:0.027:0.324,armor:64:armor:0.0085:0.544
-R	warrior/protection	12	278002	0	mh	27.857	sta:1:sta:0.027:0.027,dps:6.05:dps:4.6:27.83
-R	warrior/protection	12	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	12	280307	0	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12718	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12719	gear	5.6434999999999995	spi:7:spi:0.71:4.97,sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12720	gear	5.4544999999999995	spi:7:spi:0.71:4.97,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12721	gear	2.7735000000000003	agi:7:agi:0.3:2.1,sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12722	gear	7.6735	sta:7:sta:0.027:0.189,str:7:str:1:7,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12723	gear	7.4845	str:7:str:1:7,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12724	gear	2.5845000000000002	agi:7:agi:0.3:2.1,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12725	gear	12.4545	spi:7:spi:0.71:4.97,str:7:str:1:7,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12726	gear	7.5545	agi:7:agi:0.3:2.1,spi:7:spi:0.71:4.97,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12727	gear	9.5845	agi:7:agi:0.3:2.1,str:7:str:1:7,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12728	gear	3.4845	agi:10:agi:0.3:3,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12729	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12730	gear	7.584499999999999	spi:10:spi:0.71:7.1,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12731	gear	0.7545000000000001	sta:10:sta:0.027:0.27,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12732	gear	10.4845	str:10:str:1:10,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12733	gear	10.4845	ap:20:ap:0.5:10,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12734	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12735	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12736	gear	0.8065	defense:7:defense:0.046:0.322,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12740	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12741	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12742	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12743	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12744	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12745	gear	0.5925	sta:4:sta:0.027:0.108,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12746	gear	3.3245	spi:4:spi:0.71:2.84,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12747	gear	3.5135	spi:4:spi:0.71:2.84,sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12748	gear	0.6735	sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12749	gear	3.3245	spi:4:spi:0.71:2.84,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12750	gear	3.5135	spi:4:spi:0.71:2.84,sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12751	gear	5.5735	agi:3:agi:0.3:0.9,ap:8:ap:0.5:4,sta:7:sta:0.027:0.189,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12752	gear	4.8735	agi:4:agi:0.3:1.2,sta:7:sta:0.027:0.189,str:3:str:1:3,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12753	gear	4.765499999999999	defense:2:defense:0.046:0.092,sta:7:sta:0.027:0.189,str:4:str:1:4,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12755	gear	4.6735	sta:7:sta:0.027:0.189,str:4:str:1:4,armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12756	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	280307	12760	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	warrior/protection	12	281657	0	gear	12.959999999999999	agi:9:agi:0.3:2.7,str:6:str:1:6,spi:6:spi:0.71:4.26
-R	warrior/protection	12	284668	0	oh	-0.135	sta:-5:sta:0.027:-0.135
-R	warrior/protection	12	287062	0	ranged	0.3	agi:1:agi:0.3:0.3
+R	warrior/protection	12	271673	0	gear	0.017	armor:2:armor:0.0085:0.017
+R	warrior/protection	12	273137	0	oh	0.081	sta:3:sta:0.027:0.081
+R	warrior/protection	12	274756	0	gear	5.2455	agi:13:agi:0.3:3.9,sta:13:sta:0.027:0.351,armor:117:armor:0.0085:0.995
+R	warrior/protection	12	276745	0	gear	12.023	spi:16:spi:0.71:11.36,armor:78:armor:0.0085:0.663
+R	warrior/protection	12	277980	0	oh	0.216	sta:8:sta:0.027:0.216
+R	warrior/protection	12	278664	0	mh	225.30999999999997	sta:22:sta:0.027:0.594,spi:21:spi:0.71:14.91,dps:45.61:dps:4.6:209.806
+R	warrior/protection	12	280083	0	ranged	4.858	crit:0.5:crit:1.5:0.75,ap:8:ap:0.5:4,sta:4:sta:0.027:0.108
+R	warrior/protection	12	281539	0	gear	0.986	sta:17:sta:0.027:0.459,armor:62:armor:0.0085:0.527
+R	warrior/protection	12	284323	0	gear	0.11050000000000001	armor:13:armor:0.0085:0.111
 R	warrior/protection	25	25	0	mh	2.2000000000000006	dps:1.05:dps:3.2:3.36,speed:-0.4:speed:2.9:-1.16
 R	warrior/protection	25	1315	0	gear	1.615	sta:10:sta:0.046:0.46,spi:15:spi:0.077:1.155
 R	warrior/protection	25	1808	0	gear	0.148	armor:74:armor:0.002:0.148
@@ -30969,52 +28397,15 @@ R	warrior/protection	25	217273	0	gear	11.292	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	25	251932	0	mh	2.26	dps:1.25:dps:3.2:4,speed:-0.6:speed:2.9:-1.74
 R	warrior/protection	25	253953	0	gear	0.53	sta:10:sta:0.046:0.46,armor:35:armor:0.002:0.07
 R	warrior/protection	25	263405	0	gear	2.638	agi:2:agi:0.28:0.56,str:2:str:1:2,armor:39:armor:0.002:0.078
-R	warrior/protection	25	271718	0	gear	3.1300000000000003	agi:8:agi:0.28:2.24,sta:12:sta:0.046:0.552,armor:169:armor:0.002:0.338
-R	warrior/protection	25	273297	0	mh	48.154	sta:4:sta:0.046:0.184,armor:20:armor:0.002:0.04,dps:15.25:dps:3.2:48.8,speed:-0.3:speed:2.9:-0.87
-R	warrior/protection	25	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	25	276877	0	gear	0.68	sta:12:sta:0.046:0.552,armor:64:armor:0.002:0.128
-R	warrior/protection	25	278002	0	mh	18.246	sta:1:sta:0.046:0.046,dps:6.05:dps:3.2:19.36,speed:-0.4:speed:2.9:-1.16
-R	warrior/protection	25	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	25	280307	0	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12718	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12719	gear	0.975	spi:7:spi:0.077:0.539,sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12720	gear	0.653	spi:7:spi:0.077:0.539,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12721	gear	2.396	agi:7:agi:0.28:1.96,sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12722	gear	7.436	sta:7:sta:0.046:0.322,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12723	gear	7.114	str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12724	gear	2.0740000000000003	agi:7:agi:0.28:1.96,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12725	gear	7.653	spi:7:spi:0.077:0.539,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12726	gear	2.613	agi:7:agi:0.28:1.96,spi:7:spi:0.077:0.539,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12727	gear	9.074000000000002	agi:7:agi:0.28:1.96,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12728	gear	2.914	agi:10:agi:0.28:2.8,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12729	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12730	gear	0.884	spi:10:spi:0.077:0.77,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12731	gear	0.574	sta:10:sta:0.046:0.46,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12732	gear	10.114	str:10:str:1:10,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12733	gear	9.914000000000001	ap:20:ap:0.49:9.8,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12734	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12735	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12736	gear	0.317	defense:7:defense:0.029:0.203,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12740	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12741	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12742	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12743	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12744	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12745	gear	0.298	sta:4:sta:0.046:0.184,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12746	gear	0.422	spi:4:spi:0.077:0.308,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12747	gear	0.744	spi:4:spi:0.077:0.308,sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12748	gear	0.436	sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12749	gear	0.422	spi:4:spi:0.077:0.308,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12750	gear	0.744	spi:4:spi:0.077:0.308,sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12751	gear	5.196	agi:3:agi:0.28:0.84,ap:8:ap:0.49:3.92,sta:7:sta:0.046:0.322,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12752	gear	4.556	agi:4:agi:0.28:1.12,sta:7:sta:0.046:0.322,str:3:str:1:3,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12753	gear	4.494	defense:2:defense:0.029:0.058,sta:7:sta:0.046:0.322,str:4:str:1:4,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12755	gear	4.436	sta:7:sta:0.046:0.322,str:4:str:1:4,armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12756	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	280307	12760	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	25	281657	0	gear	8.982	agi:9:agi:0.28:2.52,str:6:str:1:6,spi:6:spi:0.077:0.462
-R	warrior/protection	25	284668	0	oh	-0.22999999999999998	sta:-5:sta:0.046:-0.23
-R	warrior/protection	25	287062	0	ranged	0.28	agi:1:agi:0.28:0.28
+R	warrior/protection	25	271673	0	gear	0.004	armor:2:armor:0.002:0.004
+R	warrior/protection	25	273137	0	oh	0.138	sta:3:sta:0.046:0.138
+R	warrior/protection	25	274756	0	gear	4.472	agi:13:agi:0.28:3.64,sta:13:sta:0.046:0.598,armor:117:armor:0.002:0.234
+R	warrior/protection	25	276745	0	gear	1.388	spi:16:spi:0.077:1.232,armor:78:armor:0.002:0.156
+R	warrior/protection	25	277980	0	oh	0.368	sta:8:sta:0.046:0.368
+R	warrior/protection	25	278664	0	mh	150.321	sta:22:sta:0.046:1.012,spi:21:spi:0.077:1.617,dps:45.61:dps:3.2:145.952,speed:0.6:speed:2.9:1.74
+R	warrior/protection	25	280083	0	ranged	5.2540000000000004	crit:0.5:crit:2.3:1.15,ap:8:ap:0.49:3.92,sta:4:sta:0.046:0.184
+R	warrior/protection	25	281539	0	gear	0.906	sta:17:sta:0.046:0.782,armor:62:armor:0.002:0.124
+R	warrior/protection	25	284323	0	gear	0.026000000000000002	armor:13:armor:0.002:0.026
 R	warrior/protection	34	25	0	mh	1.545	dps:1.05:dps:3.3:3.465,speed:-0.6:speed:3.2:-1.92
 R	warrior/protection	34	1315	0	gear	0.9	sta:10:sta:0.039:0.39,spi:15:spi:0.034:0.51
 R	warrior/protection	34	1808	0	gear	0.148	armor:74:armor:0.002:0.148
@@ -31378,52 +28769,15 @@ R	warrior/protection	34	217273	0	gear	11.292	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	34	251932	0	mh	2.205	dps:1.25:dps:3.3:4.125,speed:-0.6:speed:3.2:-1.92
 R	warrior/protection	34	253953	0	gear	0.46	sta:10:sta:0.039:0.39,armor:35:armor:0.002:0.07
 R	warrior/protection	34	263405	0	gear	2.678	agi:2:agi:0.3:0.6,str:2:str:1:2,armor:39:armor:0.002:0.078
-R	warrior/protection	34	271718	0	gear	3.206	agi:8:agi:0.3:2.4,sta:12:sta:0.039:0.468,armor:169:armor:0.002:0.338
-R	warrior/protection	34	273297	0	mh	48.60099999999999	sta:4:sta:0.039:0.156,armor:20:armor:0.002:0.04,dps:15.25:dps:3.3:50.325,speed:-0.6:speed:3.2:-1.92
-R	warrior/protection	34	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	34	276877	0	gear	0.596	sta:12:sta:0.039:0.468,armor:64:armor:0.002:0.128
-R	warrior/protection	34	278002	0	mh	18.084000000000003	sta:1:sta:0.039:0.039,dps:6.05:dps:3.3:19.965,speed:-0.6:speed:3.2:-1.92
-R	warrior/protection	34	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	34	280307	0	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12718	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12719	gear	0.625	spi:7:spi:0.034:0.238,sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12720	gear	0.35200000000000004	spi:7:spi:0.034:0.238,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12721	gear	2.487	agi:7:agi:0.3:2.1,sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12722	gear	7.387	sta:7:sta:0.039:0.273,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12723	gear	7.114	str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12724	gear	2.214	agi:7:agi:0.3:2.1,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12725	gear	7.352	spi:7:spi:0.034:0.238,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12726	gear	2.452	agi:7:agi:0.3:2.1,spi:7:spi:0.034:0.238,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12727	gear	9.214	agi:7:agi:0.3:2.1,str:7:str:1:7,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12728	gear	3.114	agi:10:agi:0.3:3,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12729	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12730	gear	0.454	spi:10:spi:0.034:0.34,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12731	gear	0.504	sta:10:sta:0.039:0.39,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12732	gear	10.114	str:10:str:1:10,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12733	gear	9.914000000000001	ap:20:ap:0.49:9.8,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12734	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12735	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12736	gear	0.40800000000000003	defense:7:defense:0.042:0.294,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12740	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12741	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12742	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12743	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12744	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12745	gear	0.27	sta:4:sta:0.039:0.156,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12746	gear	0.25	spi:4:spi:0.034:0.136,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12747	gear	0.523	spi:4:spi:0.034:0.136,sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12748	gear	0.387	sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12749	gear	0.25	spi:4:spi:0.034:0.136,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12750	gear	0.523	spi:4:spi:0.034:0.136,sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12751	gear	5.207	agi:3:agi:0.3:0.9,ap:8:ap:0.49:3.92,sta:7:sta:0.039:0.273,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12752	gear	4.587	agi:4:agi:0.3:1.2,sta:7:sta:0.039:0.273,str:3:str:1:3,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12753	gear	4.471	defense:2:defense:0.042:0.084,sta:7:sta:0.039:0.273,str:4:str:1:4,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12755	gear	4.387	sta:7:sta:0.039:0.273,str:4:str:1:4,armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12756	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	280307	12760	gear	0.114	armor:57:armor:0.002:0.114
-R	warrior/protection	34	281657	0	gear	8.904	agi:9:agi:0.3:2.7,str:6:str:1:6,spi:6:spi:0.034:0.204
-R	warrior/protection	34	284668	0	oh	-0.195	sta:-5:sta:0.039:-0.195
-R	warrior/protection	34	287062	0	ranged	0.3	agi:1:agi:0.3:0.3
+R	warrior/protection	34	271673	0	gear	0.004	armor:2:armor:0.002:0.004
+R	warrior/protection	34	273137	0	oh	0.11699999999999999	sta:3:sta:0.039:0.117
+R	warrior/protection	34	274756	0	gear	4.641	agi:13:agi:0.3:3.9,sta:13:sta:0.039:0.507,armor:117:armor:0.002:0.234
+R	warrior/protection	34	276745	0	gear	0.7000000000000001	spi:16:spi:0.034:0.544,armor:78:armor:0.002:0.156
+R	warrior/protection	34	277980	0	oh	0.312	sta:8:sta:0.039:0.312
+R	warrior/protection	34	278664	0	mh	153.68499999999997	sta:22:sta:0.039:0.858,spi:21:spi:0.034:0.714,dps:45.61:dps:3.3:150.513,speed:0.5:speed:3.2:1.6
+R	warrior/protection	34	280083	0	ranged	5.675999999999999	crit:0.5:crit:3.2:1.6,ap:8:ap:0.49:3.92,sta:4:sta:0.039:0.156
+R	warrior/protection	34	281539	0	gear	0.787	sta:17:sta:0.039:0.663,armor:62:armor:0.002:0.124
+R	warrior/protection	34	284323	0	gear	0.026000000000000002	armor:13:armor:0.002:0.026
 R	warrior/protection	45	25	0	mh	1.6550000000000002	dps:1.05:dps:3.1:3.255,speed:-0.5:speed:3.2:-1.6
 R	warrior/protection	45	1315	0	gear	1.79	sta:10:sta:0.065:0.65,spi:15:spi:0.076:1.14
 R	warrior/protection	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -31787,52 +29141,15 @@ R	warrior/protection	45	217273	0	gear	11.146	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	45	251932	0	mh	1.955	dps:1.25:dps:3.1:3.875,speed:-0.6:speed:3.2:-1.92
 R	warrior/protection	45	253953	0	gear	0.685	sta:10:sta:0.065:0.65,armor:35:armor:0.001:0.035
 R	warrior/protection	45	263405	0	gear	2.919	agi:2:agi:0.44:0.88,str:2:str:1:2,armor:39:armor:0.001:0.039
-R	warrior/protection	45	271718	0	gear	4.468999999999999	agi:8:agi:0.44:3.52,sta:12:sta:0.065:0.78,armor:169:armor:0.001:0.169
-R	warrior/protection	45	273297	0	mh	46.275	sta:4:sta:0.065:0.26,armor:20:armor:0.001:0.02,dps:15.25:dps:3.1:47.275,speed:-0.4:speed:3.2:-1.28
-R	warrior/protection	45	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	45	276877	0	gear	0.8440000000000001	sta:12:sta:0.065:0.78,armor:64:armor:0.001:0.064
-R	warrior/protection	45	278002	0	mh	17.22	sta:1:sta:0.065:0.065,dps:6.05:dps:3.1:18.755,speed:-0.5:speed:3.2:-1.6
-R	warrior/protection	45	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	45	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12718	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12719	gear	1.044	spi:7:spi:0.076:0.532,sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12720	gear	0.5890000000000001	spi:7:spi:0.076:0.532,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12721	gear	3.592	agi:7:agi:0.44:3.08,sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12722	gear	7.5120000000000005	sta:7:sta:0.065:0.455,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12723	gear	7.057	str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12724	gear	3.137	agi:7:agi:0.44:3.08,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12725	gear	7.589	spi:7:spi:0.076:0.532,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12726	gear	3.669	agi:7:agi:0.44:3.08,spi:7:spi:0.076:0.532,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12727	gear	10.137	agi:7:agi:0.44:3.08,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12728	gear	4.457000000000001	agi:10:agi:0.44:4.4,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12729	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12730	gear	0.8170000000000001	spi:10:spi:0.076:0.76,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12731	gear	0.7070000000000001	sta:10:sta:0.065:0.65,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12732	gear	10.057	str:10:str:1:10,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12733	gear	9.456999999999999	ap:20:ap:0.47:9.4,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12736	gear	0.232	defense:7:defense:0.025:0.175,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12740	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12741	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12742	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12743	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12744	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12745	gear	0.317	sta:4:sta:0.065:0.26,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12746	gear	0.361	spi:4:spi:0.076:0.304,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12747	gear	0.8160000000000001	spi:4:spi:0.076:0.304,sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12748	gear	0.512	sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12749	gear	0.361	spi:4:spi:0.076:0.304,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12750	gear	0.8160000000000001	spi:4:spi:0.076:0.304,sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12751	gear	5.5920000000000005	agi:3:agi:0.44:1.32,ap:8:ap:0.47:3.76,sta:7:sta:0.065:0.455,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12752	gear	5.272	agi:4:agi:0.44:1.76,sta:7:sta:0.065:0.455,str:3:str:1:3,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12753	gear	4.562	defense:2:defense:0.025:0.05,sta:7:sta:0.065:0.455,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12755	gear	4.5120000000000005	sta:7:sta:0.065:0.455,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	45	281657	0	gear	10.416	agi:9:agi:0.44:3.96,str:6:str:1:6,spi:6:spi:0.076:0.456
-R	warrior/protection	45	284668	0	oh	-0.325	sta:-5:sta:0.065:-0.325
-R	warrior/protection	45	287062	0	ranged	0.44	agi:1:agi:0.44:0.44
+R	warrior/protection	45	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	warrior/protection	45	273137	0	oh	0.195	sta:3:sta:0.065:0.195
+R	warrior/protection	45	274756	0	gear	6.6819999999999995	agi:13:agi:0.44:5.72,sta:13:sta:0.065:0.845,armor:117:armor:0.001:0.117
+R	warrior/protection	45	276745	0	gear	1.294	spi:16:spi:0.076:1.216,armor:78:armor:0.001:0.078
+R	warrior/protection	45	277980	0	oh	0.52	sta:8:sta:0.065:0.52
+R	warrior/protection	45	278664	0	mh	146.337	sta:22:sta:0.065:1.43,spi:21:spi:0.076:1.596,dps:45.61:dps:3.1:141.391,speed:0.6:speed:3.2:1.92
+R	warrior/protection	45	280083	0	ranged	7.02	crit:0.5:crit:6:3,ap:8:ap:0.47:3.76,sta:4:sta:0.065:0.26
+R	warrior/protection	45	281539	0	gear	1.167	sta:17:sta:0.065:1.105,armor:62:armor:0.001:0.062
+R	warrior/protection	45	284323	0	gear	0.013000000000000001	armor:13:armor:0.001:0.013
 R	warrior/protection	55	25	0	mh	3.3810000000000002	dps:1.05:dps:3.1:3.255,speed:-0.15:speed:-0.84:0.126
 R	warrior/protection	55	1315	0	gear	1.9	sta:10:sta:0.04:0.4,spi:15:spi:0.1:1.5
 R	warrior/protection	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -32196,52 +29513,15 @@ R	warrior/protection	55	217273	0	gear	11.146	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	55	251932	0	mh	4.253	dps:1.25:dps:3.1:3.875,speed:-0.45:speed:-0.84:0.378
 R	warrior/protection	55	253953	0	gear	0.43500000000000005	sta:10:sta:0.04:0.4,armor:35:armor:0.001:0.035
 R	warrior/protection	55	263405	0	gear	2.919	agi:2:agi:0.44:0.88,str:2:str:1:2,armor:39:armor:0.001:0.039
-R	warrior/protection	55	271718	0	gear	4.169	agi:8:agi:0.44:3.52,sta:12:sta:0.04:0.48,armor:169:armor:0.001:0.169
-R	warrior/protection	55	273297	0	mh	47.497	sta:4:sta:0.04:0.16,armor:20:armor:0.001:0.02,dps:15.25:dps:3.1:47.275,speed:-0.05:speed:-0.84:0.042
-R	warrior/protection	55	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	55	276877	0	gear	0.544	sta:12:sta:0.04:0.48,armor:64:armor:0.001:0.064
-R	warrior/protection	55	278002	0	mh	18.921	sta:1:sta:0.04:0.04,dps:6.05:dps:3.1:18.755,speed:-0.15:speed:-0.84:0.126
-R	warrior/protection	55	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	55	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12718	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12719	gear	1.0370000000000001	spi:7:spi:0.1:0.7,sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12720	gear	0.7570000000000001	spi:7:spi:0.1:0.7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12721	gear	3.4170000000000003	agi:7:agi:0.44:3.08,sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12722	gear	7.337000000000001	sta:7:sta:0.04:0.28,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12723	gear	7.057	str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12724	gear	3.137	agi:7:agi:0.44:3.08,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12725	gear	7.757000000000001	spi:7:spi:0.1:0.7,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12726	gear	3.837	agi:7:agi:0.44:3.08,spi:7:spi:0.1:0.7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12727	gear	10.137	agi:7:agi:0.44:3.08,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12728	gear	4.457000000000001	agi:10:agi:0.44:4.4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12729	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12730	gear	1.057	spi:10:spi:0.1:1,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12731	gear	0.457	sta:10:sta:0.04:0.4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12732	gear	10.057	str:10:str:1:10,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12733	gear	9.456999999999999	ap:20:ap:0.47:9.4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12740	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12741	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12742	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12743	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12744	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12745	gear	0.217	sta:4:sta:0.04:0.16,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12746	gear	0.457	spi:4:spi:0.1:0.4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12747	gear	0.7370000000000001	spi:4:spi:0.1:0.4,sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12748	gear	0.337	sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12749	gear	0.457	spi:4:spi:0.1:0.4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12750	gear	0.7370000000000001	spi:4:spi:0.1:0.4,sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12751	gear	5.417000000000001	agi:3:agi:0.44:1.32,ap:8:ap:0.47:3.76,sta:7:sta:0.04:0.28,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12752	gear	5.097	agi:4:agi:0.44:1.76,sta:7:sta:0.04:0.28,str:3:str:1:3,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12753	gear	4.337000000000001	sta:7:sta:0.04:0.28,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12755	gear	4.337000000000001	sta:7:sta:0.04:0.28,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	55	281657	0	gear	10.56	agi:9:agi:0.44:3.96,str:6:str:1:6,spi:6:spi:0.1:0.6
-R	warrior/protection	55	284668	0	oh	-0.2	sta:-5:sta:0.04:-0.2
-R	warrior/protection	55	287062	0	ranged	0.44	agi:1:agi:0.44:0.44
+R	warrior/protection	55	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	warrior/protection	55	273137	0	oh	0.12	sta:3:sta:0.04:0.12
+R	warrior/protection	55	274756	0	gear	6.357	agi:13:agi:0.44:5.72,sta:13:sta:0.04:0.52,armor:117:armor:0.001:0.117
+R	warrior/protection	55	276745	0	gear	1.6780000000000002	spi:16:spi:0.1:1.6,armor:78:armor:0.001:0.078
+R	warrior/protection	55	277980	0	oh	0.32	sta:8:sta:0.04:0.32
+R	warrior/protection	55	278664	0	mh	143.867	sta:22:sta:0.04:0.88,spi:21:spi:0.1:2.1,dps:45.61:dps:3.1:141.391,speed:0.6:speed:-0.84:-0.504
+R	warrior/protection	55	280083	0	ranged	7.72	crit:0.5:crit:7.6:3.8,ap:8:ap:0.47:3.76,sta:4:sta:0.04:0.16
+R	warrior/protection	55	281539	0	gear	0.742	sta:17:sta:0.04:0.68,armor:62:armor:0.001:0.062
+R	warrior/protection	55	284323	0	gear	0.013000000000000001	armor:13:armor:0.001:0.013
 R	warrior/protection	60	25	0	mh	2.4599999999999995	dps:1.05:dps:3.2:3.36,speed:-0.3:speed:3:-0.9
 R	warrior/protection	60	1315	0	gear	2.68	sta:10:sta:0.058:0.58,spi:15:spi:0.14:2.1
 R	warrior/protection	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -32605,52 +29885,15 @@ R	warrior/protection	60	217273	0	gear	11.146	str:11:str:1:11,armor:146:armor:0.0
 R	warrior/protection	60	251932	0	mh	2.2	dps:1.25:dps:3.2:4,speed:-0.6:speed:3:-1.8
 R	warrior/protection	60	253953	0	gear	0.6150000000000001	sta:10:sta:0.058:0.58,armor:35:armor:0.001:0.035
 R	warrior/protection	60	263405	0	gear	2.999	agi:2:agi:0.48:0.96,str:2:str:1:2,armor:39:armor:0.001:0.039
-R	warrior/protection	60	271718	0	gear	4.704999999999999	agi:8:agi:0.48:3.84,sta:12:sta:0.058:0.696,armor:169:armor:0.001:0.169
-R	warrior/protection	60	273297	0	mh	48.452000000000005	sta:4:sta:0.058:0.232,armor:20:armor:0.001:0.02,dps:15.25:dps:3.2:48.8,speed:-0.2:speed:3:-0.6
-R	warrior/protection	60	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	warrior/protection	60	276877	0	gear	0.76	sta:12:sta:0.058:0.696,armor:64:armor:0.001:0.064
-R	warrior/protection	60	278002	0	mh	18.517999999999997	sta:1:sta:0.058:0.058,dps:6.05:dps:3.2:19.36,speed:-0.3:speed:3:-0.9
-R	warrior/protection	60	278921	0	gear	16.0	str:16:str:1:16
-R	warrior/protection	60	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12718	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12719	gear	1.443	spi:7:spi:0.14:0.98,sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12720	gear	1.0370000000000001	spi:7:spi:0.14:0.98,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12721	gear	3.823	agi:7:agi:0.48:3.36,sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12722	gear	7.463	sta:7:sta:0.058:0.406,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12723	gear	7.057	str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12724	gear	3.417	agi:7:agi:0.48:3.36,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12725	gear	8.037	spi:7:spi:0.14:0.98,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12726	gear	4.397	agi:7:agi:0.48:3.36,spi:7:spi:0.14:0.98,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12727	gear	10.417	agi:7:agi:0.48:3.36,str:7:str:1:7,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12728	gear	4.857	agi:10:agi:0.48:4.8,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12729	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12730	gear	1.457	spi:10:spi:0.14:1.4,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12731	gear	0.6370000000000001	sta:10:sta:0.058:0.58,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12732	gear	10.057	str:10:str:1:10,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12733	gear	9.456999999999999	ap:20:ap:0.47:9.4,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12736	gear	0.28800000000000003	defense:7:defense:0.033:0.231,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12740	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12741	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12742	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12743	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12744	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12745	gear	0.28900000000000003	sta:4:sta:0.058:0.232,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12746	gear	0.6170000000000001	spi:4:spi:0.14:0.56,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12747	gear	1.0230000000000001	spi:4:spi:0.14:0.56,sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12748	gear	0.463	sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12749	gear	0.6170000000000001	spi:4:spi:0.14:0.56,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12750	gear	1.0230000000000001	spi:4:spi:0.14:0.56,sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12751	gear	5.662999999999999	agi:3:agi:0.48:1.44,ap:8:ap:0.47:3.76,sta:7:sta:0.058:0.406,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12752	gear	5.383000000000001	agi:4:agi:0.48:1.92,sta:7:sta:0.058:0.406,str:3:str:1:3,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12753	gear	4.529000000000001	defense:2:defense:0.033:0.066,sta:7:sta:0.058:0.406,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12755	gear	4.463	sta:7:sta:0.058:0.406,str:4:str:1:4,armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	warrior/protection	60	281657	0	gear	11.16	agi:9:agi:0.48:4.32,str:6:str:1:6,spi:6:spi:0.14:0.84
-R	warrior/protection	60	284668	0	oh	-0.29000000000000004	sta:-5:sta:0.058:-0.29
-R	warrior/protection	60	287062	0	ranged	0.48	agi:1:agi:0.48:0.48
+R	warrior/protection	60	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	warrior/protection	60	273137	0	oh	0.17400000000000002	sta:3:sta:0.058:0.174
+R	warrior/protection	60	274756	0	gear	7.111	agi:13:agi:0.48:6.24,sta:13:sta:0.058:0.754,armor:117:armor:0.001:0.117
+R	warrior/protection	60	276745	0	gear	2.318	spi:16:spi:0.14:2.24,armor:78:armor:0.001:0.078
+R	warrior/protection	60	277980	0	oh	0.464	sta:8:sta:0.058:0.464
+R	warrior/protection	60	278664	0	mh	151.96800000000002	sta:22:sta:0.058:1.276,spi:21:spi:0.14:2.94,dps:45.61:dps:3.2:145.952,speed:0.6:speed:3:1.8
+R	warrior/protection	60	280083	0	ranged	8.741999999999999	crit:0.5:crit:9.5:4.75,ap:8:ap:0.47:3.76,sta:4:sta:0.058:0.232
+R	warrior/protection	60	281539	0	gear	1.048	sta:17:sta:0.058:0.986,armor:62:armor:0.001:0.062
+R	warrior/protection	60	284323	0	gear	0.013000000000000001	armor:13:armor:0.001:0.013
 R	rogue/combat	12	25	0	mh	-1.6499999999999995	dps:1.05:dps:7:7.35,speed:-0.5:speed:18:-9
 R	rogue/combat	12	1315	0	gear	2.28	sta:10:sta:0.048:0.48,spi:15:spi:0.12:1.8
 R	rogue/combat	12	1808	0	gear	0.259	armor:74:armor:0.0035:0.259
@@ -32814,51 +30057,14 @@ R	rogue/combat	12	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	12	251932	0	mh	-2.049999999999999	dps:1.25:dps:7:8.75,speed:-0.6:speed:18:-10.8
 R	rogue/combat	12	253953	0	gear	0.6025	sta:10:sta:0.048:0.48,armor:35:armor:0.0035:0.122
 R	rogue/combat	12	263405	0	gear	3.3564999999999996	agi:2:agi:1:2,str:2:str:0.61:1.22,armor:39:armor:0.0035:0.137
-R	rogue/combat	12	273297	0	mh	99.812	sta:4:sta:0.048:0.192,armor:20:armor:0.0035:0.07,dps:15.25:dps:7:106.75,speed:-0.4:speed:18:-7.2
-R	rogue/combat	12	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	12	276877	0	gear	0.8	sta:12:sta:0.048:0.576,armor:64:armor:0.0035:0.224
-R	rogue/combat	12	278002	0	mh	33.398	sta:1:sta:0.048:0.048,dps:6.05:dps:7:42.35,speed:-0.5:speed:18:-9
-R	rogue/combat	12	278921	0	gear	9.76	str:16:str:0.61:9.76
-R	rogue/combat	12	280307	0	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12718	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12719	gear	1.3755	spi:7:spi:0.12:0.84,sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12720	gear	1.0394999999999999	spi:7:spi:0.12:0.84,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12721	gear	7.535500000000001	agi:7:agi:1:7,sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12722	gear	4.8055	sta:7:sta:0.048:0.336,str:7:str:0.61:4.27,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12723	gear	4.4695	str:7:str:0.61:4.27,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12724	gear	7.1995000000000005	agi:7:agi:1:7,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12725	gear	5.3095	spi:7:spi:0.12:0.84,str:7:str:0.61:4.27,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12726	gear	8.0395	agi:7:agi:1:7,spi:7:spi:0.12:0.84,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12727	gear	11.4695	agi:7:agi:1:7,str:7:str:0.61:4.27,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12728	gear	10.1995	agi:10:agi:1:10,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12729	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12730	gear	1.3995	spi:10:spi:0.12:1.2,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12731	gear	0.6795	sta:10:sta:0.048:0.48,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12732	gear	6.2995	str:10:str:0.61:6.1,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12733	gear	12.5995	ap:20:ap:0.62:12.4,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12734	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12735	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12736	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12740	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12741	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12742	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12743	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12744	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12745	gear	0.3915	sta:4:sta:0.048:0.192,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12746	gear	0.6795	spi:4:spi:0.12:0.48,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12747	gear	1.0155	spi:4:spi:0.12:0.48,sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12748	gear	0.5355000000000001	sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12749	gear	0.6795	spi:4:spi:0.12:0.48,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12750	gear	1.0155	spi:4:spi:0.12:0.48,sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12751	gear	8.4955	agi:3:agi:1:3,ap:8:ap:0.62:4.96,sta:7:sta:0.048:0.336,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12752	gear	6.365500000000001	agi:4:agi:1:4,sta:7:sta:0.048:0.336,str:3:str:0.61:1.83,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12753	gear	2.9755	sta:7:sta:0.048:0.336,str:4:str:0.61:2.44,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12755	gear	2.9755	sta:7:sta:0.048:0.336,str:4:str:0.61:2.44,armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12756	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	280307	12760	gear	0.1995	armor:57:armor:0.0035:0.2
-R	rogue/combat	12	281657	0	gear	13.38	agi:9:agi:1:9,str:6:str:0.61:3.66,spi:6:spi:0.12:0.72
-R	rogue/combat	12	284668	0	oh	-0.24	sta:-5:sta:0.048:-0.24
-R	rogue/combat	12	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	12	271673	0	gear	0.007	armor:2:armor:0.0035:0.007
+R	rogue/combat	12	273137	0	oh	0.14400000000000002	sta:3:sta:0.048:0.144
+R	rogue/combat	12	274756	0	gear	14.0335	agi:13:agi:1:13,sta:13:sta:0.048:0.624,armor:117:armor:0.0035:0.41
+R	rogue/combat	12	276745	0	gear	2.193	spi:16:spi:0.12:1.92,armor:78:armor:0.0035:0.273
+R	rogue/combat	12	277980	0	oh	0.384	sta:8:sta:0.048:0.384
+R	rogue/combat	12	280083	0	ranged	6.002	crit:0.5:crit:1.7:0.85,ap:8:ap:0.62:4.96,sta:4:sta:0.048:0.192
+R	rogue/combat	12	281539	0	gear	1.0330000000000001	sta:17:sta:0.048:0.816,armor:62:armor:0.0035:0.217
+R	rogue/combat	12	284323	0	gear	0.0455	armor:13:armor:0.0035:0.045
 R	rogue/combat	25	25	0	mh	-7.154999999999998	dps:1.05:dps:6.9:7.245,speed:-0.6:speed:24:-14.4
 R	rogue/combat	25	1315	0	gear	5.35	sta:10:sta:0.1:1,spi:15:spi:0.29:4.35
 R	rogue/combat	25	1808	0	gear	0.629	armor:74:armor:0.0085:0.629
@@ -33022,51 +30228,14 @@ R	rogue/combat	25	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	25	251932	0	mh	-5.774999999999999	dps:1.25:dps:6.9:8.625,speed:-0.6:speed:24:-14.4
 R	rogue/combat	25	253953	0	gear	1.2975	sta:10:sta:0.1:1,armor:35:armor:0.0085:0.298
 R	rogue/combat	25	263405	0	gear	3.5515	agi:2:agi:1:2,str:2:str:0.61:1.22,armor:39:armor:0.0085:0.332
-R	rogue/combat	25	273297	0	mh	91.39500000000001	sta:4:sta:0.1:0.4,armor:20:armor:0.0085:0.17,dps:15.25:dps:6.9:105.225,speed:-0.6:speed:24:-14.4
-R	rogue/combat	25	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	25	276877	0	gear	1.7440000000000002	sta:12:sta:0.1:1.2,armor:64:armor:0.0085:0.544
-R	rogue/combat	25	278002	0	mh	27.445	sta:1:sta:0.1:0.1,dps:6.05:dps:6.9:41.745,speed:-0.6:speed:24:-14.4
-R	rogue/combat	25	278921	0	gear	9.76	str:16:str:0.61:9.76
-R	rogue/combat	25	280307	0	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12718	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12719	gear	3.2145	spi:7:spi:0.29:2.03,sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12720	gear	2.5145	spi:7:spi:0.29:2.03,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12721	gear	8.1845	agi:7:agi:1:7,sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12722	gear	5.4544999999999995	sta:7:sta:0.1:0.7,str:7:str:0.61:4.27,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12723	gear	4.754499999999999	str:7:str:0.61:4.27,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12724	gear	7.4845	agi:7:agi:1:7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12725	gear	6.784499999999999	spi:7:spi:0.29:2.03,str:7:str:0.61:4.27,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12726	gear	9.5145	agi:7:agi:1:7,spi:7:spi:0.29:2.03,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12727	gear	11.7545	agi:7:agi:1:7,str:7:str:0.61:4.27,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12728	gear	10.4845	agi:10:agi:1:10,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12729	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12730	gear	3.3845	spi:10:spi:0.29:2.9,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12731	gear	1.4845000000000002	sta:10:sta:0.1:1,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12732	gear	6.584499999999999	str:10:str:0.61:6.1,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12733	gear	12.6845	ap:20:ap:0.61:12.2,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12734	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12735	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12736	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12740	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12741	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12742	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12743	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12744	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12745	gear	0.8845000000000001	sta:4:sta:0.1:0.4,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12746	gear	1.6444999999999999	spi:4:spi:0.29:1.16,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12747	gear	2.3445	spi:4:spi:0.29:1.16,sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12748	gear	1.1845	sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12749	gear	1.6444999999999999	spi:4:spi:0.29:1.16,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12750	gear	2.3445	spi:4:spi:0.29:1.16,sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12751	gear	9.0645	agi:3:agi:1:3,ap:8:ap:0.61:4.88,sta:7:sta:0.1:0.7,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12752	gear	7.0145	agi:4:agi:1:4,sta:7:sta:0.1:0.7,str:3:str:0.61:1.83,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12753	gear	3.6245000000000003	sta:7:sta:0.1:0.7,str:4:str:0.61:2.44,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12755	gear	3.6245000000000003	sta:7:sta:0.1:0.7,str:4:str:0.61:2.44,armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12756	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	280307	12760	gear	0.48450000000000004	armor:57:armor:0.0085:0.485
-R	rogue/combat	25	281657	0	gear	14.4	agi:9:agi:1:9,str:6:str:0.61:3.66,spi:6:spi:0.29:1.74
-R	rogue/combat	25	284668	0	oh	-0.5	sta:-5:sta:0.1:-0.5
-R	rogue/combat	25	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	25	271673	0	gear	0.017	armor:2:armor:0.0085:0.017
+R	rogue/combat	25	273137	0	oh	0.30000000000000004	sta:3:sta:0.1:0.3
+R	rogue/combat	25	274756	0	gear	15.294500000000001	agi:13:agi:1:13,sta:13:sta:0.1:1.3,armor:117:armor:0.0085:0.995
+R	rogue/combat	25	276745	0	gear	5.303	spi:16:spi:0.29:4.64,armor:78:armor:0.0085:0.663
+R	rogue/combat	25	277980	0	oh	0.8	sta:8:sta:0.1:0.8
+R	rogue/combat	25	280083	0	ranged	6.68	crit:0.5:crit:2.8:1.4,ap:8:ap:0.61:4.88,sta:4:sta:0.1:0.4
+R	rogue/combat	25	281539	0	gear	2.2270000000000003	sta:17:sta:0.1:1.7,armor:62:armor:0.0085:0.527
+R	rogue/combat	25	284323	0	gear	0.11050000000000001	armor:13:armor:0.0085:0.111
 R	rogue/combat	34	25	0	mh	-12.975000000000001	dps:1.05:dps:6.5:6.825,speed:-0.6:speed:33:-19.8
 R	rogue/combat	34	1315	0	gear	3.81	sta:10:sta:0.036:0.36,spi:15:spi:0.23:3.45
 R	rogue/combat	34	1808	0	gear	0.37	armor:74:armor:0.005:0.37
@@ -33230,51 +30399,14 @@ R	rogue/combat	34	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	34	251932	0	mh	-11.675	dps:1.25:dps:6.5:8.125,speed:-0.6:speed:33:-19.8
 R	rogue/combat	34	253953	0	gear	0.535	sta:10:sta:0.036:0.36,armor:35:armor:0.005:0.175
 R	rogue/combat	34	263405	0	gear	3.475	agi:2:agi:1:2,str:2:str:0.64:1.28,armor:39:armor:0.005:0.195
-R	rogue/combat	34	273297	0	mh	79.569	sta:4:sta:0.036:0.144,armor:20:armor:0.005:0.1,dps:15.25:dps:6.5:99.125,speed:-0.6:speed:33:-19.8
-R	rogue/combat	34	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	34	276877	0	gear	0.752	sta:12:sta:0.036:0.432,armor:64:armor:0.005:0.32
-R	rogue/combat	34	278002	0	mh	19.560999999999996	sta:1:sta:0.036:0.036,dps:6.05:dps:6.5:39.325,speed:-0.6:speed:33:-19.8
-R	rogue/combat	34	278921	0	gear	10.24	str:16:str:0.64:10.24
-R	rogue/combat	34	280307	0	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12718	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12719	gear	2.1470000000000002	spi:7:spi:0.23:1.61,sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12720	gear	1.895	spi:7:spi:0.23:1.61,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12721	gear	7.537	agi:7:agi:1:7,sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12722	gear	5.017	sta:7:sta:0.036:0.252,str:7:str:0.64:4.48,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12723	gear	4.765000000000001	str:7:str:0.64:4.48,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12724	gear	7.285	agi:7:agi:1:7,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12725	gear	6.375000000000001	spi:7:spi:0.23:1.61,str:7:str:0.64:4.48,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12726	gear	8.895	agi:7:agi:1:7,spi:7:spi:0.23:1.61,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12727	gear	11.765	agi:7:agi:1:7,str:7:str:0.64:4.48,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12728	gear	10.285	agi:10:agi:1:10,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12729	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12730	gear	2.5850000000000004	spi:10:spi:0.23:2.3,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12731	gear	0.645	sta:10:sta:0.036:0.36,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12732	gear	6.6850000000000005	str:10:str:0.64:6.4,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12733	gear	13.285	ap:20:ap:0.65:13,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12734	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12735	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12736	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12740	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12741	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12742	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12743	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12744	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12745	gear	0.42900000000000005	sta:4:sta:0.036:0.144,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12746	gear	1.205	spi:4:spi:0.23:0.92,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12747	gear	1.4570000000000003	spi:4:spi:0.23:0.92,sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12748	gear	0.537	sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12749	gear	1.205	spi:4:spi:0.23:0.92,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12750	gear	1.4570000000000003	spi:4:spi:0.23:0.92,sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12751	gear	8.737	agi:3:agi:1:3,ap:8:ap:0.65:5.2,sta:7:sta:0.036:0.252,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12752	gear	6.457	agi:4:agi:1:4,sta:7:sta:0.036:0.252,str:3:str:0.64:1.92,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12753	gear	3.0970000000000004	sta:7:sta:0.036:0.252,str:4:str:0.64:2.56,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12755	gear	3.0970000000000004	sta:7:sta:0.036:0.252,str:4:str:0.64:2.56,armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12756	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	280307	12760	gear	0.28500000000000003	armor:57:armor:0.005:0.285
-R	rogue/combat	34	281657	0	gear	14.22	agi:9:agi:1:9,str:6:str:0.64:3.84,spi:6:spi:0.23:1.38
-R	rogue/combat	34	284668	0	oh	-0.18	sta:-5:sta:0.036:-0.18
-R	rogue/combat	34	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	34	271673	0	gear	0.01	armor:2:armor:0.005:0.01
+R	rogue/combat	34	273137	0	oh	0.10799999999999998	sta:3:sta:0.036:0.108
+R	rogue/combat	34	274756	0	gear	14.053	agi:13:agi:1:13,sta:13:sta:0.036:0.468,armor:117:armor:0.005:0.585
+R	rogue/combat	34	276745	0	gear	4.07	spi:16:spi:0.23:3.68,armor:78:armor:0.005:0.39
+R	rogue/combat	34	277980	0	oh	0.288	sta:8:sta:0.036:0.288
+R	rogue/combat	34	280083	0	ranged	7.444000000000001	crit:0.5:crit:4.2:2.1,ap:8:ap:0.65:5.2,sta:4:sta:0.036:0.144
+R	rogue/combat	34	281539	0	gear	0.9219999999999999	sta:17:sta:0.036:0.612,armor:62:armor:0.005:0.31
+R	rogue/combat	34	284323	0	gear	0.065	armor:13:armor:0.005:0.065
 R	rogue/combat	45	25	0	mh	-14.329999999999998	dps:1.05:dps:5.4:5.67,speed:-0.5:speed:40:-20
 R	rogue/combat	45	1315	0	gear	6.75	sta:10:sta:0.09:0.9,spi:15:spi:0.39:5.85
 R	rogue/combat	45	1808	0	gear	0.6659999999999999	armor:74:armor:0.009:0.666
@@ -33438,51 +30570,14 @@ R	rogue/combat	45	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	45	251932	0	mh	-17.25	dps:1.25:dps:5.4:6.75,speed:-0.6:speed:40:-24
 R	rogue/combat	45	253953	0	gear	1.2149999999999999	sta:10:sta:0.09:0.9,armor:35:armor:0.009:0.315
 R	rogue/combat	45	263405	0	gear	3.6109999999999998	agi:2:agi:1:2,str:2:str:0.63:1.26,armor:39:armor:0.009:0.351
-R	rogue/combat	45	273297	0	mh	66.89000000000001	sta:4:sta:0.09:0.36,armor:20:armor:0.009:0.18,dps:15.25:dps:5.4:82.35,speed:-0.4:speed:40:-16
-R	rogue/combat	45	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	45	276877	0	gear	1.6560000000000001	sta:12:sta:0.09:1.08,armor:64:armor:0.009:0.576
-R	rogue/combat	45	278002	0	mh	12.760000000000005	sta:1:sta:0.09:0.09,dps:6.05:dps:5.4:32.67,speed:-0.5:speed:40:-20
-R	rogue/combat	45	278921	0	gear	10.08	str:16:str:0.63:10.08
-R	rogue/combat	45	280307	0	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12718	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12719	gear	3.8729999999999998	spi:7:spi:0.39:2.73,sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12720	gear	3.243	spi:7:spi:0.39:2.73,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12721	gear	8.143	agi:7:agi:1:7,sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12722	gear	5.553	sta:7:sta:0.09:0.63,str:7:str:0.63:4.41,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12723	gear	4.923	str:7:str:0.63:4.41,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12724	gear	7.513	agi:7:agi:1:7,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12725	gear	7.6530000000000005	spi:7:spi:0.39:2.73,str:7:str:0.63:4.41,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12726	gear	10.243	agi:7:agi:1:7,spi:7:spi:0.39:2.73,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12727	gear	11.923	agi:7:agi:1:7,str:7:str:0.63:4.41,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12728	gear	10.513	agi:10:agi:1:10,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12729	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12730	gear	4.413	spi:10:spi:0.39:3.9,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12731	gear	1.4129999999999998	sta:10:sta:0.09:0.9,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12732	gear	6.813	str:10:str:0.63:6.3,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12733	gear	13.113	ap:20:ap:0.63:12.6,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12734	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12735	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12736	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12740	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12741	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12742	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12743	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12744	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12745	gear	0.873	sta:4:sta:0.09:0.36,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12746	gear	2.073	spi:4:spi:0.39:1.56,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12747	gear	2.703	spi:4:spi:0.39:1.56,sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12748	gear	1.143	sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12749	gear	2.073	spi:4:spi:0.39:1.56,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12750	gear	2.703	spi:4:spi:0.39:1.56,sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12751	gear	9.183	agi:3:agi:1:3,ap:8:ap:0.63:5.04,sta:7:sta:0.09:0.63,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12752	gear	7.0329999999999995	agi:4:agi:1:4,sta:7:sta:0.09:0.63,str:3:str:0.63:1.89,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12753	gear	3.663	sta:7:sta:0.09:0.63,str:4:str:0.63:2.52,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12755	gear	3.663	sta:7:sta:0.09:0.63,str:4:str:0.63:2.52,armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12756	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	280307	12760	gear	0.513	armor:57:armor:0.009:0.513
-R	rogue/combat	45	281657	0	gear	15.120000000000001	agi:9:agi:1:9,str:6:str:0.63:3.78,spi:6:spi:0.39:2.34
-R	rogue/combat	45	284668	0	oh	-0.44999999999999996	sta:-5:sta:0.09:-0.45
-R	rogue/combat	45	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	45	271673	0	gear	0.018	armor:2:armor:0.009:0.018
+R	rogue/combat	45	273137	0	oh	0.27	sta:3:sta:0.09:0.27
+R	rogue/combat	45	274756	0	gear	15.222999999999999	agi:13:agi:1:13,sta:13:sta:0.09:1.17,armor:117:armor:0.009:1.053
+R	rogue/combat	45	276745	0	gear	6.942	spi:16:spi:0.39:6.24,armor:78:armor:0.009:0.702
+R	rogue/combat	45	277980	0	oh	0.72	sta:8:sta:0.09:0.72
+R	rogue/combat	45	280083	0	ranged	8.2	crit:0.5:crit:5.6:2.8,ap:8:ap:0.63:5.04,sta:4:sta:0.09:0.36
+R	rogue/combat	45	281539	0	gear	2.088	sta:17:sta:0.09:1.53,armor:62:armor:0.009:0.558
+R	rogue/combat	45	284323	0	gear	0.11699999999999999	armor:13:armor:0.009:0.117
 R	rogue/combat	55	25	0	mh	-23.339999999999996	dps:1.05:dps:5.2:5.46,speed:-0.6:speed:48:-28.8
 R	rogue/combat	55	1315	0	gear	6.699999999999999	sta:10:sta:0.19:1.9,spi:15:spi:0.32:4.8
 R	rogue/combat	55	1808	0	gear	1.036	armor:74:armor:0.014:1.036
@@ -33646,51 +30741,14 @@ R	rogue/combat	55	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	55	251932	0	mh	-22.299999999999997	dps:1.25:dps:5.2:6.5,speed:-0.6:speed:48:-28.8
 R	rogue/combat	55	253953	0	gear	2.3899999999999997	sta:10:sta:0.19:1.9,armor:35:armor:0.014:0.49
 R	rogue/combat	55	263405	0	gear	3.7060000000000004	agi:2:agi:1:2,str:2:str:0.58:1.16,armor:39:armor:0.014:0.546
-R	rogue/combat	55	273297	0	mh	53.94000000000001	sta:4:sta:0.19:0.76,armor:20:armor:0.014:0.28,dps:15.25:dps:5.2:79.3,speed:-0.55:speed:48:-26.4
-R	rogue/combat	55	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	55	276877	0	gear	3.176	sta:12:sta:0.19:2.28,armor:64:armor:0.014:0.896
-R	rogue/combat	55	278002	0	mh	2.850000000000005	sta:1:sta:0.19:0.19,dps:6.05:dps:5.2:31.46,speed:-0.6:speed:48:-28.8
-R	rogue/combat	55	278921	0	gear	9.28	str:16:str:0.58:9.28
-R	rogue/combat	55	280307	0	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12718	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12719	gear	4.368	spi:7:spi:0.32:2.24,sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12720	gear	3.0380000000000003	spi:7:spi:0.32:2.24,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12721	gear	9.128	agi:7:agi:1:7,sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12722	gear	6.188	sta:7:sta:0.19:1.33,str:7:str:0.58:4.06,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12723	gear	4.858	str:7:str:0.58:4.06,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12724	gear	7.798	agi:7:agi:1:7,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12725	gear	7.098	spi:7:spi:0.32:2.24,str:7:str:0.58:4.06,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12726	gear	10.038	agi:7:agi:1:7,spi:7:spi:0.32:2.24,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12727	gear	11.857999999999999	agi:7:agi:1:7,str:7:str:0.58:4.06,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12728	gear	10.798	agi:10:agi:1:10,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12729	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12730	gear	3.998	spi:10:spi:0.32:3.2,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12731	gear	2.698	sta:10:sta:0.19:1.9,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12732	gear	6.598	str:10:str:0.58:5.8,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12733	gear	12.398	ap:20:ap:0.58:11.6,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12734	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12735	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12736	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12740	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12741	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12742	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12743	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12744	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12745	gear	1.558	sta:4:sta:0.19:0.76,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12746	gear	2.0780000000000003	spi:4:spi:0.32:1.28,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12747	gear	3.4080000000000004	spi:4:spi:0.32:1.28,sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12748	gear	2.128	sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12749	gear	2.0780000000000003	spi:4:spi:0.32:1.28,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12750	gear	3.4080000000000004	spi:4:spi:0.32:1.28,sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12751	gear	9.767999999999999	agi:3:agi:1:3,ap:8:ap:0.58:4.64,sta:7:sta:0.19:1.33,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12752	gear	7.868	agi:4:agi:1:4,sta:7:sta:0.19:1.33,str:3:str:0.58:1.74,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12753	gear	4.448	sta:7:sta:0.19:1.33,str:4:str:0.58:2.32,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12755	gear	4.448	sta:7:sta:0.19:1.33,str:4:str:0.58:2.32,armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12756	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	280307	12760	gear	0.798	armor:57:armor:0.014:0.798
-R	rogue/combat	55	281657	0	gear	14.4	agi:9:agi:1:9,str:6:str:0.58:3.48,spi:6:spi:0.32:1.92
-R	rogue/combat	55	284668	0	oh	-0.95	sta:-5:sta:0.19:-0.95
-R	rogue/combat	55	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	55	271673	0	gear	0.028	armor:2:armor:0.014:0.028
+R	rogue/combat	55	273137	0	oh	0.5700000000000001	sta:3:sta:0.19:0.57
+R	rogue/combat	55	274756	0	gear	17.108	agi:13:agi:1:13,sta:13:sta:0.19:2.47,armor:117:armor:0.014:1.638
+R	rogue/combat	55	276745	0	gear	6.212	spi:16:spi:0.32:5.12,armor:78:armor:0.014:1.092
+R	rogue/combat	55	277980	0	oh	1.52	sta:8:sta:0.19:1.52
+R	rogue/combat	55	280083	0	ranged	8.85	crit:0.5:crit:6.9:3.45,ap:8:ap:0.58:4.64,sta:4:sta:0.19:0.76
+R	rogue/combat	55	281539	0	gear	4.098	sta:17:sta:0.19:3.23,armor:62:armor:0.014:0.868
+R	rogue/combat	55	284323	0	gear	0.182	armor:13:armor:0.014:0.182
 R	rogue/combat	60	25	0	mh	-14.264999999999995	dps:1.05:dps:4.7:4.935,speed:-0.4:speed:48:-19.2
 R	rogue/combat	60	1315	0	gear	8.75	sta:10:sta:0.26:2.6,spi:15:spi:0.41:6.15
 R	rogue/combat	60	1808	0	gear	1.258	armor:74:armor:0.017:1.258
@@ -33854,51 +30912,14 @@ R	rogue/combat	60	22321	0	gear	64.9	effect:1:Flame Lash proc (~1.95 PPM):64.9:64
 R	rogue/combat	60	251932	0	mh	-22.924999999999997	dps:1.25:dps:4.7:5.875,speed:-0.6:speed:48:-28.8
 R	rogue/combat	60	253953	0	gear	3.1950000000000003	sta:10:sta:0.26:2.6,armor:35:armor:0.017:0.595
 R	rogue/combat	60	263405	0	gear	3.763	agi:2:agi:1:2,str:2:str:0.55:1.1,armor:39:armor:0.017:0.663
-R	rogue/combat	60	273297	0	mh	58.655	sta:4:sta:0.26:1.04,armor:20:armor:0.017:0.34,dps:15.25:dps:4.7:71.675,speed:-0.3:speed:48:-14.4
-R	rogue/combat	60	274759	0	gear	5.4	effect:1:Prototype Pathcarver (300s CD):5.4:5.4
-R	rogue/combat	60	276877	0	gear	4.208	sta:12:sta:0.26:3.12,armor:64:armor:0.017:1.088
-R	rogue/combat	60	278002	0	mh	9.495000000000005	sta:1:sta:0.26:0.26,dps:6.05:dps:4.7:28.435,speed:-0.4:speed:48:-19.2
-R	rogue/combat	60	278921	0	gear	8.8	str:16:str:0.55:8.8
-R	rogue/combat	60	280307	0	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12718	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12719	gear	5.659	spi:7:spi:0.41:2.87,sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12720	gear	3.8389999999999995	spi:7:spi:0.41:2.87,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12721	gear	9.789	agi:7:agi:1:7,sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12722	gear	6.639000000000001	sta:7:sta:0.26:1.82,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12723	gear	4.819000000000001	str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12724	gear	7.969	agi:7:agi:1:7,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12725	gear	7.689000000000001	spi:7:spi:0.41:2.87,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12726	gear	10.838999999999999	agi:7:agi:1:7,spi:7:spi:0.41:2.87,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12727	gear	11.819	agi:7:agi:1:7,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12728	gear	10.969	agi:10:agi:1:10,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12729	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12730	gear	5.069	spi:10:spi:0.41:4.1,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12731	gear	3.569	sta:10:sta:0.26:2.6,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12732	gear	6.469	str:10:str:0.55:5.5,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12733	gear	11.969	ap:20:ap:0.55:11,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12734	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12735	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12736	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12740	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12741	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12742	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12743	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12744	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12745	gear	2.0090000000000003	sta:4:sta:0.26:1.04,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12746	gear	2.609	spi:4:spi:0.41:1.64,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12747	gear	4.429	spi:4:spi:0.41:1.64,sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12748	gear	2.789	sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12749	gear	2.609	spi:4:spi:0.41:1.64,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12750	gear	4.429	spi:4:spi:0.41:1.64,sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12751	gear	10.189	agi:3:agi:1:3,ap:8:ap:0.55:4.4,sta:7:sta:0.26:1.82,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12752	gear	8.439	agi:4:agi:1:4,sta:7:sta:0.26:1.82,str:3:str:0.55:1.65,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12753	gear	4.989000000000001	sta:7:sta:0.26:1.82,str:4:str:0.55:2.2,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12755	gear	4.989000000000001	sta:7:sta:0.26:1.82,str:4:str:0.55:2.2,armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12756	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	280307	12760	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/combat	60	281657	0	gear	14.760000000000002	agi:9:agi:1:9,str:6:str:0.55:3.3,spi:6:spi:0.41:2.46
-R	rogue/combat	60	284668	0	oh	-1.3	sta:-5:sta:0.26:-1.3
-R	rogue/combat	60	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/combat	60	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	rogue/combat	60	273137	0	oh	0.78	sta:3:sta:0.26:0.78
+R	rogue/combat	60	274756	0	gear	18.369	agi:13:agi:1:13,sta:13:sta:0.26:3.38,armor:117:armor:0.017:1.989
+R	rogue/combat	60	276745	0	gear	7.885999999999999	spi:16:spi:0.41:6.56,armor:78:armor:0.017:1.326
+R	rogue/combat	60	277980	0	oh	2.08	sta:8:sta:0.26:2.08
+R	rogue/combat	60	280083	0	ranged	9.34	crit:0.5:crit:7.8:3.9,ap:8:ap:0.55:4.4,sta:4:sta:0.26:1.04
+R	rogue/combat	60	281539	0	gear	5.474	sta:17:sta:0.26:4.42,armor:62:armor:0.017:1.054
+R	rogue/combat	60	284323	0	gear	0.22100000000000003	armor:13:armor:0.017:0.221
 R	rogue/assassination	12	25	0	mh	11.009999999999998	dps:1.05:dps:6.2:6.51,speed:0.3:speed:15:4.5
 R	rogue/assassination	12	1315	0	gear	3.6499999999999995	sta:10:sta:0.095:0.95,spi:15:spi:0.18:2.7
 R	rogue/assassination	12	1808	0	gear	0.5549999999999999	armor:74:armor:0.0075:0.555
@@ -34062,51 +31083,14 @@ R	rogue/assassination	12	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	12	251932	0	mh	7.75	dps:1.25:dps:6.2:7.75
 R	rogue/assassination	12	253953	0	gear	1.2125	sta:10:sta:0.095:0.95,armor:35:armor:0.0075:0.263
 R	rogue/assassination	12	263405	0	gear	3.4724999999999997	agi:2:agi:1:2,str:2:str:0.59:1.18,armor:39:armor:0.0075:0.292
-R	rogue/assassination	12	273297	0	mh	101.08	sta:4:sta:0.095:0.38,armor:20:armor:0.0075:0.15,dps:15.25:dps:6.2:94.55,speed:0.4:speed:15:6
-R	rogue/assassination	12	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	12	276877	0	gear	1.62	sta:12:sta:0.095:1.14,armor:64:armor:0.0075:0.48
-R	rogue/assassination	12	278002	0	mh	42.105	sta:1:sta:0.095:0.095,dps:6.05:dps:6.2:37.51,speed:0.3:speed:15:4.5
-R	rogue/assassination	12	278921	0	gear	9.44	str:16:str:0.59:9.44
-R	rogue/assassination	12	280307	0	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12718	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12719	gear	2.3525	spi:7:spi:0.18:1.26,sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12720	gear	1.6875	spi:7:spi:0.18:1.26,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12721	gear	8.0925	agi:7:agi:1:7,sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12722	gear	5.2225	sta:7:sta:0.095:0.665,str:7:str:0.59:4.13,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12723	gear	4.5575	str:7:str:0.59:4.13,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12724	gear	7.4275	agi:7:agi:1:7,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12725	gear	5.8175	spi:7:spi:0.18:1.26,str:7:str:0.59:4.13,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12726	gear	8.6875	agi:7:agi:1:7,spi:7:spi:0.18:1.26,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12727	gear	11.5575	agi:7:agi:1:7,str:7:str:0.59:4.13,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12728	gear	10.4275	agi:10:agi:1:10,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12729	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12730	gear	2.2275	spi:10:spi:0.18:1.8,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12731	gear	1.3775	sta:10:sta:0.095:0.95,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12732	gear	6.3275	str:10:str:0.59:5.9,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12733	gear	12.2275	ap:20:ap:0.59:11.8,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12734	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12735	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12736	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12740	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12741	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12742	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12743	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12744	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12745	gear	0.8075	sta:4:sta:0.095:0.38,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12746	gear	1.1475	spi:4:spi:0.18:0.72,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12747	gear	1.8125	spi:4:spi:0.18:0.72,sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12748	gear	1.0925	sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12749	gear	1.1475	spi:4:spi:0.18:0.72,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12750	gear	1.8125	spi:4:spi:0.18:0.72,sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12751	gear	8.8125	agi:3:agi:1:3,ap:8:ap:0.59:4.72,sta:7:sta:0.095:0.665,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12752	gear	6.862500000000001	agi:4:agi:1:4,sta:7:sta:0.095:0.665,str:3:str:0.59:1.77,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12753	gear	3.4524999999999997	sta:7:sta:0.095:0.665,str:4:str:0.59:2.36,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12755	gear	3.4524999999999997	sta:7:sta:0.095:0.665,str:4:str:0.59:2.36,armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12756	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	280307	12760	gear	0.4275	armor:57:armor:0.0075:0.427
-R	rogue/assassination	12	281657	0	gear	13.62	agi:9:agi:1:9,str:6:str:0.59:3.54,spi:6:spi:0.18:1.08
-R	rogue/assassination	12	284668	0	oh	-0.475	sta:-5:sta:0.095:-0.475
-R	rogue/assassination	12	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	12	271673	0	gear	0.015	armor:2:armor:0.0075:0.015
+R	rogue/assassination	12	273137	0	oh	0.28500000000000003	sta:3:sta:0.095:0.285
+R	rogue/assassination	12	274756	0	gear	15.112499999999999	agi:13:agi:1:13,sta:13:sta:0.095:1.235,armor:117:armor:0.0075:0.877
+R	rogue/assassination	12	276745	0	gear	3.465	spi:16:spi:0.18:2.88,armor:78:armor:0.0075:0.585
+R	rogue/assassination	12	277980	0	oh	0.76	sta:8:sta:0.095:0.76
+R	rogue/assassination	12	280083	0	ranged	5.949999999999999	crit:0.5:crit:1.7:0.85,ap:8:ap:0.59:4.72,sta:4:sta:0.095:0.38
+R	rogue/assassination	12	281539	0	gear	2.08	sta:17:sta:0.095:1.615,armor:62:armor:0.0075:0.465
+R	rogue/assassination	12	284323	0	gear	0.0975	armor:13:armor:0.0075:0.098
 R	rogue/assassination	25	25	0	mh	9.27	dps:1.05:dps:5.4:5.67,speed:0.3:speed:12:3.6
 R	rogue/assassination	25	1315	0	gear	10.0	sta:10:sta:0.31:3.1,spi:15:spi:0.46:6.9
 R	rogue/assassination	25	1808	0	gear	1.258	armor:74:armor:0.017:1.258
@@ -34270,51 +31254,14 @@ R	rogue/assassination	25	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	25	251932	0	mh	6.75	dps:1.25:dps:5.4:6.75
 R	rogue/assassination	25	253953	0	gear	3.6950000000000003	sta:10:sta:0.31:3.1,armor:35:armor:0.017:0.595
 R	rogue/assassination	25	263405	0	gear	3.763	agi:2:agi:1:2,str:2:str:0.55:1.1,armor:39:armor:0.017:0.663
-R	rogue/assassination	25	273297	0	mh	88.73	sta:4:sta:0.31:1.24,armor:20:armor:0.017:0.34,dps:15.25:dps:5.4:82.35,speed:0.4:speed:12:4.8
-R	rogue/assassination	25	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	25	276877	0	gear	4.808	sta:12:sta:0.31:3.72,armor:64:armor:0.017:1.088
-R	rogue/assassination	25	278002	0	mh	36.58	sta:1:sta:0.31:0.31,dps:6.05:dps:5.4:32.67,speed:0.3:speed:12:3.6
-R	rogue/assassination	25	278921	0	gear	8.8	str:16:str:0.55:8.8
-R	rogue/assassination	25	280307	0	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12718	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12719	gear	6.359000000000001	spi:7:spi:0.46:3.22,sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12720	gear	4.189	spi:7:spi:0.46:3.22,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12721	gear	10.139	agi:7:agi:1:7,sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12722	gear	6.989000000000001	sta:7:sta:0.31:2.17,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12723	gear	4.819000000000001	str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12724	gear	7.969	agi:7:agi:1:7,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12725	gear	8.039	spi:7:spi:0.46:3.22,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12726	gear	11.189	agi:7:agi:1:7,spi:7:spi:0.46:3.22,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12727	gear	11.819	agi:7:agi:1:7,str:7:str:0.55:3.85,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12728	gear	10.969	agi:10:agi:1:10,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12729	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12730	gear	5.569000000000001	spi:10:spi:0.46:4.6,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12731	gear	4.069	sta:10:sta:0.31:3.1,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12732	gear	6.469	str:10:str:0.55:5.5,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12733	gear	11.969	ap:20:ap:0.55:11,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12734	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12735	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12736	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12740	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12741	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12742	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12743	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12744	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12745	gear	2.209	sta:4:sta:0.31:1.24,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12746	gear	2.809	spi:4:spi:0.46:1.84,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12747	gear	4.979	spi:4:spi:0.46:1.84,sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12748	gear	3.1390000000000002	sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12749	gear	2.809	spi:4:spi:0.46:1.84,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12750	gear	4.979	spi:4:spi:0.46:1.84,sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12751	gear	10.539	agi:3:agi:1:3,ap:8:ap:0.55:4.4,sta:7:sta:0.31:2.17,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12752	gear	8.789	agi:4:agi:1:4,sta:7:sta:0.31:2.17,str:3:str:0.55:1.65,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12753	gear	5.339	sta:7:sta:0.31:2.17,str:4:str:0.55:2.2,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12755	gear	5.339	sta:7:sta:0.31:2.17,str:4:str:0.55:2.2,armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12756	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	280307	12760	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/assassination	25	281657	0	gear	15.06	agi:9:agi:1:9,str:6:str:0.55:3.3,spi:6:spi:0.46:2.76
-R	rogue/assassination	25	284668	0	oh	-1.55	sta:-5:sta:0.31:-1.55
-R	rogue/assassination	25	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	25	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	rogue/assassination	25	273137	0	oh	0.9299999999999999	sta:3:sta:0.31:0.93
+R	rogue/assassination	25	274756	0	gear	19.019000000000002	agi:13:agi:1:13,sta:13:sta:0.31:4.03,armor:117:armor:0.017:1.989
+R	rogue/assassination	25	276745	0	gear	8.686	spi:16:spi:0.46:7.36,armor:78:armor:0.017:1.326
+R	rogue/assassination	25	277980	0	oh	2.48	sta:8:sta:0.31:2.48
+R	rogue/assassination	25	280083	0	ranged	6.890000000000001	crit:0.5:crit:2.5:1.25,ap:8:ap:0.55:4.4,sta:4:sta:0.31:1.24
+R	rogue/assassination	25	281539	0	gear	6.324	sta:17:sta:0.31:5.27,armor:62:armor:0.017:1.054
+R	rogue/assassination	25	284323	0	gear	0.22100000000000003	armor:13:armor:0.017:0.221
 R	rogue/assassination	34	25	0	mh	7.325000000000001	dps:1.05:dps:4.5:4.725,speed:0.5:speed:5.2:2.6
 R	rogue/assassination	34	1315	0	gear	11.65	sta:10:sta:0.49:4.9,spi:15:spi:0.45:6.75
 R	rogue/assassination	34	1808	0	gear	1.776	armor:74:armor:0.024:1.776
@@ -34478,51 +31425,14 @@ R	rogue/assassination	34	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	34	251932	0	mh	6.665000000000001	dps:1.25:dps:4.5:5.625,speed:0.2:speed:5.2:1.04
 R	rogue/assassination	34	253953	0	gear	5.74	sta:10:sta:0.49:4.9,armor:35:armor:0.024:0.84
 R	rogue/assassination	34	263405	0	gear	3.976	agi:2:agi:1:2,str:2:str:0.52:1.04,armor:39:armor:0.024:0.936
-R	rogue/assassination	34	273297	0	mh	74.185	sta:4:sta:0.49:1.96,armor:20:armor:0.024:0.48,dps:15.25:dps:4.5:68.625,speed:0.6:speed:5.2:3.12
-R	rogue/assassination	34	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	34	276877	0	gear	7.416	sta:12:sta:0.49:5.88,armor:64:armor:0.024:1.536
-R	rogue/assassination	34	278002	0	mh	30.314999999999998	sta:1:sta:0.49:0.49,dps:6.05:dps:4.5:27.225,speed:0.5:speed:5.2:2.6
-R	rogue/assassination	34	278921	0	gear	8.32	str:16:str:0.52:8.32
-R	rogue/assassination	34	280307	0	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12718	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12719	gear	7.948	spi:7:spi:0.45:3.15,sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12720	gear	4.518	spi:7:spi:0.45:3.15,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12721	gear	11.798	agi:7:agi:1:7,sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12722	gear	8.438	sta:7:sta:0.49:3.43,str:7:str:0.52:3.64,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12723	gear	5.008	str:7:str:0.52:3.64,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12724	gear	8.368	agi:7:agi:1:7,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12725	gear	8.158	spi:7:spi:0.45:3.15,str:7:str:0.52:3.64,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12726	gear	11.518	agi:7:agi:1:7,spi:7:spi:0.45:3.15,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12727	gear	12.008000000000001	agi:7:agi:1:7,str:7:str:0.52:3.64,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12728	gear	11.368	agi:10:agi:1:10,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12729	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12730	gear	5.868	spi:10:spi:0.45:4.5,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12731	gear	6.268000000000001	sta:10:sta:0.49:4.9,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12732	gear	6.5680000000000005	str:10:str:0.52:5.2,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12733	gear	11.768	ap:20:ap:0.52:10.4,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12734	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12735	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12736	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12740	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12741	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12742	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12743	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12744	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12745	gear	3.3280000000000003	sta:4:sta:0.49:1.96,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12746	gear	3.168	spi:4:spi:0.45:1.8,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12747	gear	6.598	spi:4:spi:0.45:1.8,sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12748	gear	4.798	sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12749	gear	3.168	spi:4:spi:0.45:1.8,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12750	gear	6.598	spi:4:spi:0.45:1.8,sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12751	gear	11.958	agi:3:agi:1:3,ap:8:ap:0.52:4.16,sta:7:sta:0.49:3.43,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12752	gear	10.358	agi:4:agi:1:4,sta:7:sta:0.49:3.43,str:3:str:0.52:1.56,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12753	gear	6.878	sta:7:sta:0.49:3.43,str:4:str:0.52:2.08,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12755	gear	6.878	sta:7:sta:0.49:3.43,str:4:str:0.52:2.08,armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12756	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	280307	12760	gear	1.368	armor:57:armor:0.024:1.368
-R	rogue/assassination	34	281657	0	gear	14.82	agi:9:agi:1:9,str:6:str:0.52:3.12,spi:6:spi:0.45:2.7
-R	rogue/assassination	34	284668	0	oh	-2.45	sta:-5:sta:0.49:-2.45
-R	rogue/assassination	34	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	34	271673	0	gear	0.048	armor:2:armor:0.024:0.048
+R	rogue/assassination	34	273137	0	oh	1.47	sta:3:sta:0.49:1.47
+R	rogue/assassination	34	274756	0	gear	22.178	agi:13:agi:1:13,sta:13:sta:0.49:6.37,armor:117:armor:0.024:2.808
+R	rogue/assassination	34	276745	0	gear	9.072000000000001	spi:16:spi:0.45:7.2,armor:78:armor:0.024:1.872
+R	rogue/assassination	34	277980	0	oh	3.92	sta:8:sta:0.49:3.92
+R	rogue/assassination	34	280083	0	ranged	7.67	crit:0.5:crit:3.1:1.55,ap:8:ap:0.52:4.16,sta:4:sta:0.49:1.96
+R	rogue/assassination	34	281539	0	gear	9.818	sta:17:sta:0.49:8.33,armor:62:armor:0.024:1.488
+R	rogue/assassination	34	284323	0	gear	0.312	armor:13:armor:0.024:0.312
 R	rogue/assassination	45	25	0	mh	-4.724999999999998	dps:1.05:dps:3.5:3.675,speed:0.4:speed:-21:-8.4
 R	rogue/assassination	45	1315	0	gear	12.9	sta:10:sta:0.51:5.1,spi:15:spi:0.52:7.8
 R	rogue/assassination	45	1808	0	gear	2.072	armor:74:armor:0.028:2.072
@@ -34686,51 +31596,14 @@ R	rogue/assassination	45	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	45	251932	0	mh	2.274999999999998	dps:1.25:dps:3.5:4.375,speed:0.1:speed:-21:-2.1
 R	rogue/assassination	45	253953	0	gear	6.08	sta:10:sta:0.51:5.1,armor:35:armor:0.028:0.98
 R	rogue/assassination	45	263405	0	gear	4.032	agi:2:agi:1:2,str:2:str:0.47:0.94,armor:39:armor:0.028:1.092
-R	rogue/assassination	45	273297	0	mh	45.475	sta:4:sta:0.51:2.04,armor:20:armor:0.028:0.56,dps:15.25:dps:3.5:53.375,speed:0.5:speed:-21:-10.5
-R	rogue/assassination	45	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	45	276877	0	gear	7.912	sta:12:sta:0.51:6.12,armor:64:armor:0.028:1.792
-R	rogue/assassination	45	278002	0	mh	13.285000000000004	sta:1:sta:0.51:0.51,dps:6.05:dps:3.5:21.175,speed:0.4:speed:-21:-8.4
-R	rogue/assassination	45	278921	0	gear	7.52	str:16:str:0.47:7.52
-R	rogue/assassination	45	280307	0	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12718	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12719	gear	8.806000000000001	spi:7:spi:0.52:3.64,sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12720	gear	5.236000000000001	spi:7:spi:0.52:3.64,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12721	gear	12.166	agi:7:agi:1:7,sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12722	gear	8.456	sta:7:sta:0.51:3.57,str:7:str:0.47:3.29,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12723	gear	4.886	str:7:str:0.47:3.29,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12724	gear	8.596	agi:7:agi:1:7,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12725	gear	8.526	spi:7:spi:0.52:3.64,str:7:str:0.47:3.29,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12726	gear	12.236	agi:7:agi:1:7,spi:7:spi:0.52:3.64,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12727	gear	11.886	agi:7:agi:1:7,str:7:str:0.47:3.29,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12728	gear	11.596	agi:10:agi:1:10,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12729	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12730	gear	6.796	spi:10:spi:0.52:5.2,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12731	gear	6.696	sta:10:sta:0.51:5.1,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12732	gear	6.295999999999999	str:10:str:0.47:4.7,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12733	gear	10.995999999999999	ap:20:ap:0.47:9.4,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12734	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12735	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12736	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12740	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12741	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12742	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12743	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12744	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12745	gear	3.636	sta:4:sta:0.51:2.04,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12746	gear	3.676	spi:4:spi:0.52:2.08,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12747	gear	7.246	spi:4:spi:0.52:2.08,sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12748	gear	5.166	sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12749	gear	3.676	spi:4:spi:0.52:2.08,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12750	gear	7.246	spi:4:spi:0.52:2.08,sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12751	gear	11.926	agi:3:agi:1:3,ap:8:ap:0.47:3.76,sta:7:sta:0.51:3.57,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12752	gear	10.576	agi:4:agi:1:4,sta:7:sta:0.51:3.57,str:3:str:0.47:1.41,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12753	gear	7.046	sta:7:sta:0.51:3.57,str:4:str:0.47:1.88,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12755	gear	7.046	sta:7:sta:0.51:3.57,str:4:str:0.47:1.88,armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12756	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	280307	12760	gear	1.596	armor:57:armor:0.028:1.596
-R	rogue/assassination	45	281657	0	gear	14.940000000000001	agi:9:agi:1:9,str:6:str:0.47:2.82,spi:6:spi:0.52:3.12
-R	rogue/assassination	45	284668	0	oh	-2.55	sta:-5:sta:0.51:-2.55
-R	rogue/assassination	45	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	45	271673	0	gear	0.056	armor:2:armor:0.028:0.056
+R	rogue/assassination	45	273137	0	oh	1.53	sta:3:sta:0.51:1.53
+R	rogue/assassination	45	274756	0	gear	22.906	agi:13:agi:1:13,sta:13:sta:0.51:6.63,armor:117:armor:0.028:3.276
+R	rogue/assassination	45	276745	0	gear	10.504000000000001	spi:16:spi:0.52:8.32,armor:78:armor:0.028:2.184
+R	rogue/assassination	45	277980	0	oh	4.08	sta:8:sta:0.51:4.08
+R	rogue/assassination	45	280083	0	ranged	8.1	crit:0.5:crit:4.6:2.3,ap:8:ap:0.47:3.76,sta:4:sta:0.51:2.04
+R	rogue/assassination	45	281539	0	gear	10.406	sta:17:sta:0.51:8.67,armor:62:armor:0.028:1.736
+R	rogue/assassination	45	284323	0	gear	0.364	armor:13:armor:0.028:0.364
 R	rogue/assassination	55	25	0	mh	0.42500000000000027	dps:1.05:dps:3.5:3.675,speed:0.25:speed:-13:-3.25
 R	rogue/assassination	55	1315	0	gear	11.95	sta:10:sta:0.64:6.4,spi:15:spi:0.37:5.55
 R	rogue/assassination	55	1808	0	gear	2.368	armor:74:armor:0.032:2.368
@@ -34894,51 +31767,14 @@ R	rogue/assassination	55	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	55	251932	0	mh	5.024999999999998	dps:1.25:dps:3.5:4.375,speed:-0.05:speed:-13:0.65
 R	rogue/assassination	55	253953	0	gear	7.5200000000000005	sta:10:sta:0.64:6.4,armor:35:armor:0.032:1.12
 R	rogue/assassination	55	263405	0	gear	4.168	agi:2:agi:1:2,str:2:str:0.46:0.92,armor:39:armor:0.032:1.248
-R	rogue/assassination	55	273297	0	mh	52.025000000000006	sta:4:sta:0.64:2.56,armor:20:armor:0.032:0.64,dps:15.25:dps:3.5:53.375,speed:0.35:speed:-13:-4.55
-R	rogue/assassination	55	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	55	276877	0	gear	9.728	sta:12:sta:0.64:7.68,armor:64:armor:0.032:2.048
-R	rogue/assassination	55	278002	0	mh	18.565	sta:1:sta:0.64:0.64,dps:6.05:dps:3.5:21.175,speed:0.25:speed:-13:-3.25
-R	rogue/assassination	55	278921	0	gear	7.36	str:16:str:0.46:7.36
-R	rogue/assassination	55	280307	0	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12718	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12719	gear	8.894	spi:7:spi:0.37:2.59,sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12720	gear	4.414	spi:7:spi:0.37:2.59,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12721	gear	13.304	agi:7:agi:1:7,sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12722	gear	9.524000000000001	sta:7:sta:0.64:4.48,str:7:str:0.46:3.22,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12723	gear	5.0440000000000005	str:7:str:0.46:3.22,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12724	gear	8.824	agi:7:agi:1:7,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12725	gear	7.634	spi:7:spi:0.37:2.59,str:7:str:0.46:3.22,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12726	gear	11.414	agi:7:agi:1:7,spi:7:spi:0.37:2.59,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12727	gear	12.044	agi:7:agi:1:7,str:7:str:0.46:3.22,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12728	gear	11.824	agi:10:agi:1:10,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12729	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12730	gear	5.524	spi:10:spi:0.37:3.7,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12731	gear	8.224	sta:10:sta:0.64:6.4,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12732	gear	6.424	str:10:str:0.46:4.6,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12733	gear	10.824	ap:20:ap:0.45:9,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12734	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12735	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12736	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12740	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12741	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12742	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12743	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12744	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12745	gear	4.384	sta:4:sta:0.64:2.56,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12746	gear	3.3040000000000003	spi:4:spi:0.37:1.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12747	gear	7.784000000000001	spi:4:spi:0.37:1.48,sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12748	gear	6.304	sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12749	gear	3.3040000000000003	spi:4:spi:0.37:1.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12750	gear	7.784000000000001	spi:4:spi:0.37:1.48,sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12751	gear	12.904	agi:3:agi:1:3,ap:8:ap:0.45:3.6,sta:7:sta:0.64:4.48,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12752	gear	11.684000000000001	agi:4:agi:1:4,sta:7:sta:0.64:4.48,str:3:str:0.46:1.38,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12753	gear	8.144	sta:7:sta:0.64:4.48,str:4:str:0.46:1.84,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12755	gear	8.144	sta:7:sta:0.64:4.48,str:4:str:0.46:1.84,armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12756	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	280307	12760	gear	1.824	armor:57:armor:0.032:1.824
-R	rogue/assassination	55	281657	0	gear	13.98	agi:9:agi:1:9,str:6:str:0.46:2.76,spi:6:spi:0.37:2.22
-R	rogue/assassination	55	284668	0	oh	-3.2	sta:-5:sta:0.64:-3.2
-R	rogue/assassination	55	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	55	271673	0	gear	0.064	armor:2:armor:0.032:0.064
+R	rogue/assassination	55	273137	0	oh	1.92	sta:3:sta:0.64:1.92
+R	rogue/assassination	55	274756	0	gear	25.064	agi:13:agi:1:13,sta:13:sta:0.64:8.32,armor:117:armor:0.032:3.744
+R	rogue/assassination	55	276745	0	gear	8.416	spi:16:spi:0.37:5.92,armor:78:armor:0.032:2.496
+R	rogue/assassination	55	277980	0	oh	5.12	sta:8:sta:0.64:5.12
+R	rogue/assassination	55	280083	0	ranged	9.06	crit:0.5:crit:5.8:2.9,ap:8:ap:0.45:3.6,sta:4:sta:0.64:2.56
+R	rogue/assassination	55	281539	0	gear	12.864	sta:17:sta:0.64:10.88,armor:62:armor:0.032:1.984
+R	rogue/assassination	55	284323	0	gear	0.41600000000000004	armor:13:armor:0.032:0.416
 R	rogue/assassination	60	25	0	mh	1.2750000000000008	dps:1.05:dps:3.5:3.675,speed:0.2:speed:-12:-2.4
 R	rogue/assassination	60	1315	0	gear	14.5	sta:10:sta:0.43:4.3,spi:15:spi:0.68:10.2
 R	rogue/assassination	60	1808	0	gear	2.146	armor:74:armor:0.029:2.146
@@ -35102,51 +31938,14 @@ R	rogue/assassination	60	22321	0	gear	59.1	effect:1:Flame Lash proc (~1.95 PPM):
 R	rogue/assassination	60	251932	0	mh	5.574999999999998	dps:1.25:dps:3.5:4.375,speed:-0.1:speed:-12:1.2
 R	rogue/assassination	60	253953	0	gear	5.3149999999999995	sta:10:sta:0.43:4.3,armor:35:armor:0.029:1.015
 R	rogue/assassination	60	263405	0	gear	4.031	agi:2:agi:1:2,str:2:str:0.45:0.9,armor:39:armor:0.029:1.131
-R	rogue/assassination	60	273297	0	mh	52.074999999999996	sta:4:sta:0.43:1.72,armor:20:armor:0.029:0.58,dps:15.25:dps:3.5:53.375,speed:0.3:speed:-12:-3.6
-R	rogue/assassination	60	274759	0	gear	5.0	effect:1:Prototype Pathcarver (300s CD):5:5
-R	rogue/assassination	60	276877	0	gear	7.016	sta:12:sta:0.43:5.16,armor:64:armor:0.029:1.856
-R	rogue/assassination	60	278002	0	mh	19.205000000000002	sta:1:sta:0.43:0.43,dps:6.05:dps:3.5:21.175,speed:0.2:speed:-12:-2.4
-R	rogue/assassination	60	278921	0	gear	7.2	str:16:str:0.45:7.2
-R	rogue/assassination	60	280307	0	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12718	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12719	gear	9.423	spi:7:spi:0.68:4.76,sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12720	gear	6.413	spi:7:spi:0.68:4.76,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12721	gear	11.663	agi:7:agi:1:7,sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12722	gear	7.813000000000001	sta:7:sta:0.43:3.01,str:7:str:0.45:3.15,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12723	gear	4.803	str:7:str:0.45:3.15,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12724	gear	8.653	agi:7:agi:1:7,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12725	gear	9.563	spi:7:spi:0.68:4.76,str:7:str:0.45:3.15,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12726	gear	13.413000000000002	agi:7:agi:1:7,spi:7:spi:0.68:4.76,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12727	gear	11.803	agi:7:agi:1:7,str:7:str:0.45:3.15,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12728	gear	11.653	agi:10:agi:1:10,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12729	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12730	gear	8.453000000000001	spi:10:spi:0.68:6.8,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12731	gear	5.952999999999999	sta:10:sta:0.43:4.3,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12732	gear	6.1530000000000005	str:10:str:0.45:4.5,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12733	gear	10.653	ap:20:ap:0.45:9,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12734	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12735	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12736	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12740	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12741	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12742	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12743	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12744	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12745	gear	3.373	sta:4:sta:0.43:1.72,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12746	gear	4.373	spi:4:spi:0.68:2.72,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12747	gear	7.383000000000001	spi:4:spi:0.68:2.72,sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12748	gear	4.663	sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12749	gear	4.373	spi:4:spi:0.68:2.72,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12750	gear	7.383000000000001	spi:4:spi:0.68:2.72,sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12751	gear	11.263	agi:3:agi:1:3,ap:8:ap:0.45:3.6,sta:7:sta:0.43:3.01,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12752	gear	10.013	agi:4:agi:1:4,sta:7:sta:0.43:3.01,str:3:str:0.45:1.35,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12753	gear	6.462999999999999	sta:7:sta:0.43:3.01,str:4:str:0.45:1.8,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12755	gear	6.462999999999999	sta:7:sta:0.43:3.01,str:4:str:0.45:1.8,armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12756	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	280307	12760	gear	1.653	armor:57:armor:0.029:1.653
-R	rogue/assassination	60	281657	0	gear	15.78	agi:9:agi:1:9,str:6:str:0.45:2.7,spi:6:spi:0.68:4.08
-R	rogue/assassination	60	284668	0	oh	-2.15	sta:-5:sta:0.43:-2.15
-R	rogue/assassination	60	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/assassination	60	271673	0	gear	0.058	armor:2:armor:0.029:0.058
+R	rogue/assassination	60	273137	0	oh	1.29	sta:3:sta:0.43:1.29
+R	rogue/assassination	60	274756	0	gear	21.983	agi:13:agi:1:13,sta:13:sta:0.43:5.59,armor:117:armor:0.029:3.393
+R	rogue/assassination	60	276745	0	gear	13.142000000000001	spi:16:spi:0.68:10.88,armor:78:armor:0.029:2.262
+R	rogue/assassination	60	277980	0	oh	3.44	sta:8:sta:0.43:3.44
+R	rogue/assassination	60	280083	0	ranged	8.92	crit:0.5:crit:7.2:3.6,ap:8:ap:0.45:3.6,sta:4:sta:0.43:1.72
+R	rogue/assassination	60	281539	0	gear	9.108	sta:17:sta:0.43:7.31,armor:62:armor:0.029:1.798
+R	rogue/assassination	60	284323	0	gear	0.377	armor:13:armor:0.029:0.377
 R	rogue/subtlety	12	25	0	mh	10.904999999999998	dps:1.05:dps:6.1:6.405,speed:0.3:speed:15:4.5
 R	rogue/subtlety	12	1315	0	gear	3.5999999999999996	sta:10:sta:0.09:0.9,spi:15:spi:0.18:2.7
 R	rogue/subtlety	12	1808	0	gear	0.481	armor:74:armor:0.0065:0.481
@@ -35310,51 +32109,14 @@ R	rogue/subtlety	12	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	12	251932	0	mh	7.625	dps:1.25:dps:6.1:7.625
 R	rogue/subtlety	12	253953	0	gear	1.1275	sta:10:sta:0.09:0.9,armor:35:armor:0.0065:0.227
 R	rogue/subtlety	12	263405	0	gear	3.4334999999999996	agi:2:agi:1:2,str:2:str:0.59:1.18,armor:39:armor:0.0065:0.254
-R	rogue/subtlety	12	273297	0	mh	99.51499999999999	sta:4:sta:0.09:0.36,armor:20:armor:0.0065:0.13,dps:15.25:dps:6.1:93.025,speed:0.4:speed:15:6
-R	rogue/subtlety	12	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	12	276877	0	gear	1.496	sta:12:sta:0.09:1.08,armor:64:armor:0.0065:0.416
-R	rogue/subtlety	12	278002	0	mh	41.495	sta:1:sta:0.09:0.09,dps:6.05:dps:6.1:36.905,speed:0.3:speed:15:4.5
-R	rogue/subtlety	12	278921	0	gear	9.44	str:16:str:0.59:9.44
-R	rogue/subtlety	12	280307	0	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12718	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12719	gear	2.2605	spi:7:spi:0.18:1.26,sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12720	gear	1.6305	spi:7:spi:0.18:1.26,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12721	gear	8.0005	agi:7:agi:1:7,sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12722	gear	5.1305	sta:7:sta:0.09:0.63,str:7:str:0.59:4.13,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12723	gear	4.5005	str:7:str:0.59:4.13,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12724	gear	7.3705	agi:7:agi:1:7,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12725	gear	5.7604999999999995	spi:7:spi:0.18:1.26,str:7:str:0.59:4.13,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12726	gear	8.6305	agi:7:agi:1:7,spi:7:spi:0.18:1.26,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12727	gear	11.500499999999999	agi:7:agi:1:7,str:7:str:0.59:4.13,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12728	gear	10.3705	agi:10:agi:1:10,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12729	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12730	gear	2.1704999999999997	spi:10:spi:0.18:1.8,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12731	gear	1.2705	sta:10:sta:0.09:0.9,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12732	gear	6.270499999999999	str:10:str:0.59:5.9,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12733	gear	11.9705	ap:20:ap:0.58:11.6,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12734	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12735	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12736	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12740	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12741	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12742	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12743	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12744	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12745	gear	0.7304999999999999	sta:4:sta:0.09:0.36,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12746	gear	1.0905	spi:4:spi:0.18:0.72,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12747	gear	1.7205000000000001	spi:4:spi:0.18:0.72,sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12748	gear	1.0005	sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12749	gear	1.0905	spi:4:spi:0.18:0.72,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12750	gear	1.7205000000000001	spi:4:spi:0.18:0.72,sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12751	gear	8.6405	agi:3:agi:1:3,ap:8:ap:0.58:4.64,sta:7:sta:0.09:0.63,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12752	gear	6.7705	agi:4:agi:1:4,sta:7:sta:0.09:0.63,str:3:str:0.59:1.77,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12753	gear	3.3604999999999996	sta:7:sta:0.09:0.63,str:4:str:0.59:2.36,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12755	gear	3.3604999999999996	sta:7:sta:0.09:0.63,str:4:str:0.59:2.36,armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12756	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	280307	12760	gear	0.3705	armor:57:armor:0.0065:0.37
-R	rogue/subtlety	12	281657	0	gear	13.62	agi:9:agi:1:9,str:6:str:0.59:3.54,spi:6:spi:0.18:1.08
-R	rogue/subtlety	12	284668	0	oh	-0.44999999999999996	sta:-5:sta:0.09:-0.45
-R	rogue/subtlety	12	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	12	271673	0	gear	0.013	armor:2:armor:0.0065:0.013
+R	rogue/subtlety	12	273137	0	oh	0.27	sta:3:sta:0.09:0.27
+R	rogue/subtlety	12	274756	0	gear	14.9305	agi:13:agi:1:13,sta:13:sta:0.09:1.17,armor:117:armor:0.0065:0.76
+R	rogue/subtlety	12	276745	0	gear	3.387	spi:16:spi:0.18:2.88,armor:78:armor:0.0065:0.507
+R	rogue/subtlety	12	277980	0	oh	0.72	sta:8:sta:0.09:0.72
+R	rogue/subtlety	12	280083	0	ranged	5.85	crit:0.5:crit:1.7:0.85,ap:8:ap:0.58:4.64,sta:4:sta:0.09:0.36
+R	rogue/subtlety	12	281539	0	gear	1.933	sta:17:sta:0.09:1.53,armor:62:armor:0.0065:0.403
+R	rogue/subtlety	12	284323	0	gear	0.08449999999999999	armor:13:armor:0.0065:0.084
 R	rogue/subtlety	25	25	0	mh	14.819999999999995	dps:1.05:dps:6.4:6.72,speed:0.3:speed:27:8.1
 R	rogue/subtlety	25	1315	0	gear	7.5	sta:10:sta:0.24:2.4,spi:15:spi:0.34:5.1
 R	rogue/subtlety	25	1808	0	gear	0.962	armor:74:armor:0.013:0.962
@@ -35518,51 +32280,14 @@ R	rogue/subtlety	25	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	25	251932	0	mh	8.0	dps:1.25:dps:6.4:8
 R	rogue/subtlety	25	253953	0	gear	2.855	sta:10:sta:0.24:2.4,armor:35:armor:0.013:0.455
 R	rogue/subtlety	25	263405	0	gear	3.7070000000000003	agi:2:agi:1:2,str:2:str:0.6:1.2,armor:39:armor:0.013:0.507
-R	rogue/subtlety	25	273297	0	mh	109.62	sta:4:sta:0.24:0.96,armor:20:armor:0.013:0.26,dps:15.25:dps:6.4:97.6,speed:0.4:speed:27:10.8
-R	rogue/subtlety	25	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	25	276877	0	gear	3.7119999999999997	sta:12:sta:0.24:2.88,armor:64:armor:0.013:0.832
-R	rogue/subtlety	25	278002	0	mh	47.059999999999995	sta:1:sta:0.24:0.24,dps:6.05:dps:6.4:38.72,speed:0.3:speed:27:8.1
-R	rogue/subtlety	25	278921	0	gear	9.6	str:16:str:0.6:9.6
-R	rogue/subtlety	25	280307	0	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12718	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12719	gear	4.801	spi:7:spi:0.34:2.38,sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12720	gear	3.1210000000000004	spi:7:spi:0.34:2.38,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12721	gear	9.421	agi:7:agi:1:7,sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12722	gear	6.6209999999999996	sta:7:sta:0.24:1.68,str:7:str:0.6:4.2,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12723	gear	4.941	str:7:str:0.6:4.2,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12724	gear	7.741	agi:7:agi:1:7,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12725	gear	7.321	spi:7:spi:0.34:2.38,str:7:str:0.6:4.2,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12726	gear	10.121	agi:7:agi:1:7,spi:7:spi:0.34:2.38,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12727	gear	11.940999999999999	agi:7:agi:1:7,str:7:str:0.6:4.2,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12728	gear	10.741	agi:10:agi:1:10,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12729	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12730	gear	4.141	spi:10:spi:0.34:3.4,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12731	gear	3.141	sta:10:sta:0.24:2.4,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12732	gear	6.741	str:10:str:0.6:6,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12733	gear	12.741	ap:20:ap:0.6:12,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12734	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12735	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12736	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12740	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12741	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12742	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12743	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12744	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12745	gear	1.701	sta:4:sta:0.24:0.96,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12746	gear	2.101	spi:4:spi:0.34:1.36,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12747	gear	3.781	spi:4:spi:0.34:1.36,sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12748	gear	2.421	sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12749	gear	2.101	spi:4:spi:0.34:1.36,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12750	gear	3.781	spi:4:spi:0.34:1.36,sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12751	gear	10.221	agi:3:agi:1:3,ap:8:ap:0.6:4.8,sta:7:sta:0.24:1.68,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12752	gear	8.221	agi:4:agi:1:4,sta:7:sta:0.24:1.68,str:3:str:0.6:1.8,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12753	gear	4.821	sta:7:sta:0.24:1.68,str:4:str:0.6:2.4,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12755	gear	4.821	sta:7:sta:0.24:1.68,str:4:str:0.6:2.4,armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12756	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	280307	12760	gear	0.741	armor:57:armor:0.013:0.741
-R	rogue/subtlety	25	281657	0	gear	14.64	agi:9:agi:1:9,str:6:str:0.6:3.6,spi:6:spi:0.34:2.04
-R	rogue/subtlety	25	284668	0	oh	-1.2	sta:-5:sta:0.24:-1.2
-R	rogue/subtlety	25	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	25	271673	0	gear	0.026	armor:2:armor:0.013:0.026
+R	rogue/subtlety	25	273137	0	oh	0.72	sta:3:sta:0.24:0.72
+R	rogue/subtlety	25	274756	0	gear	17.641000000000002	agi:13:agi:1:13,sta:13:sta:0.24:3.12,armor:117:armor:0.013:1.521
+R	rogue/subtlety	25	276745	0	gear	6.454000000000001	spi:16:spi:0.34:5.44,armor:78:armor:0.013:1.014
+R	rogue/subtlety	25	277980	0	oh	1.92	sta:8:sta:0.24:1.92
+R	rogue/subtlety	25	280083	0	ranged	7.01	crit:0.5:crit:2.5:1.25,ap:8:ap:0.6:4.8,sta:4:sta:0.24:0.96
+R	rogue/subtlety	25	281539	0	gear	4.886	sta:17:sta:0.24:4.08,armor:62:armor:0.013:0.806
+R	rogue/subtlety	25	284323	0	gear	0.16899999999999998	armor:13:armor:0.013:0.169
 R	rogue/subtlety	34	25	0	mh	25.405	dps:1.05:dps:6.1:6.405,speed:0.5:speed:38:19
 R	rogue/subtlety	34	1315	0	gear	8.05	sta:10:sta:0.31:3.1,spi:15:spi:0.33:4.95
 R	rogue/subtlety	34	1808	0	gear	1.406	armor:74:armor:0.019:1.406
@@ -35726,51 +32451,14 @@ R	rogue/subtlety	34	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	34	251932	0	mh	15.225000000000007	dps:1.25:dps:6.1:7.625,speed:0.2:speed:38:7.6
 R	rogue/subtlety	34	253953	0	gear	3.765	sta:10:sta:0.31:3.1,armor:35:armor:0.019:0.665
 R	rogue/subtlety	34	263405	0	gear	3.9410000000000003	agi:2:agi:1:2,str:2:str:0.6:1.2,armor:39:armor:0.019:0.741
-R	rogue/subtlety	34	273297	0	mh	117.445	sta:4:sta:0.31:1.24,armor:20:armor:0.019:0.38,dps:15.25:dps:6.1:93.025,speed:0.6:speed:38:22.8
-R	rogue/subtlety	34	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	34	276877	0	gear	4.936	sta:12:sta:0.31:3.72,armor:64:armor:0.019:1.216
-R	rogue/subtlety	34	278002	0	mh	56.214999999999996	sta:1:sta:0.31:0.31,dps:6.05:dps:6.1:36.905,speed:0.5:speed:38:19
-R	rogue/subtlety	34	278921	0	gear	9.6	str:16:str:0.6:9.6
-R	rogue/subtlety	34	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12718	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12719	gear	5.563000000000001	spi:7:spi:0.33:2.31,sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12720	gear	3.393	spi:7:spi:0.33:2.31,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12721	gear	10.253	agi:7:agi:1:7,sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12722	gear	7.453	sta:7:sta:0.31:2.17,str:7:str:0.6:4.2,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12723	gear	5.283	str:7:str:0.6:4.2,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12724	gear	8.083	agi:7:agi:1:7,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12725	gear	7.593	spi:7:spi:0.33:2.31,str:7:str:0.6:4.2,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12726	gear	10.393	agi:7:agi:1:7,spi:7:spi:0.33:2.31,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12727	gear	12.283	agi:7:agi:1:7,str:7:str:0.6:4.2,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12728	gear	11.083	agi:10:agi:1:10,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12729	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12730	gear	4.383	spi:10:spi:0.33:3.3,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12731	gear	4.183	sta:10:sta:0.31:3.1,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12732	gear	7.083	str:10:str:0.6:6,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12733	gear	13.283	ap:20:ap:0.61:12.2,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12740	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12741	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12742	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12743	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12744	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12745	gear	2.323	sta:4:sta:0.31:1.24,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12746	gear	2.403	spi:4:spi:0.33:1.32,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12747	gear	4.573	spi:4:spi:0.33:1.32,sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12748	gear	3.253	sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12749	gear	2.403	spi:4:spi:0.33:1.32,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12750	gear	4.573	spi:4:spi:0.33:1.32,sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12751	gear	11.133000000000001	agi:3:agi:1:3,ap:8:ap:0.61:4.88,sta:7:sta:0.31:2.17,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12752	gear	9.052999999999999	agi:4:agi:1:4,sta:7:sta:0.31:2.17,str:3:str:0.6:1.8,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12753	gear	5.6530000000000005	sta:7:sta:0.31:2.17,str:4:str:0.6:2.4,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12755	gear	5.6530000000000005	sta:7:sta:0.31:2.17,str:4:str:0.6:2.4,armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	34	281657	0	gear	14.58	agi:9:agi:1:9,str:6:str:0.6:3.6,spi:6:spi:0.33:1.98
-R	rogue/subtlety	34	284668	0	oh	-1.55	sta:-5:sta:0.31:-1.55
-R	rogue/subtlety	34	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	34	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	rogue/subtlety	34	273137	0	oh	0.9299999999999999	sta:3:sta:0.31:0.93
+R	rogue/subtlety	34	274756	0	gear	19.253	agi:13:agi:1:13,sta:13:sta:0.31:4.03,armor:117:armor:0.019:2.223
+R	rogue/subtlety	34	276745	0	gear	6.7620000000000005	spi:16:spi:0.33:5.28,armor:78:armor:0.019:1.482
+R	rogue/subtlety	34	277980	0	oh	2.48	sta:8:sta:0.31:2.48
+R	rogue/subtlety	34	280083	0	ranged	7.720000000000001	crit:0.5:crit:3.2:1.6,ap:8:ap:0.61:4.88,sta:4:sta:0.31:1.24
+R	rogue/subtlety	34	281539	0	gear	6.4479999999999995	sta:17:sta:0.31:5.27,armor:62:armor:0.019:1.178
+R	rogue/subtlety	34	284323	0	gear	0.247	armor:13:armor:0.019:0.247
 R	rogue/subtlety	45	25	0	mh	25.079999999999995	dps:1.05:dps:5.6:5.88,speed:0.4:speed:48:19.2
 R	rogue/subtlety	45	1315	0	gear	8.55	sta:10:sta:0.36:3.6,spi:15:spi:0.33:4.95
 R	rogue/subtlety	45	1808	0	gear	1.406	armor:74:armor:0.019:1.406
@@ -35934,51 +32622,14 @@ R	rogue/subtlety	45	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	45	251932	0	mh	11.800000000000004	dps:1.25:dps:5.6:7,speed:0.1:speed:48:4.8
 R	rogue/subtlety	45	253953	0	gear	4.265	sta:10:sta:0.36:3.6,armor:35:armor:0.019:0.665
 R	rogue/subtlety	45	263405	0	gear	3.861	agi:2:agi:1:2,str:2:str:0.56:1.12,armor:39:armor:0.019:0.741
-R	rogue/subtlety	45	273297	0	mh	111.21999999999998	sta:4:sta:0.36:1.44,armor:20:armor:0.019:0.38,dps:15.25:dps:5.6:85.4,speed:0.5:speed:48:24
-R	rogue/subtlety	45	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	45	276877	0	gear	5.5360000000000005	sta:12:sta:0.36:4.32,armor:64:armor:0.019:1.216
-R	rogue/subtlety	45	278002	0	mh	53.43999999999999	sta:1:sta:0.36:0.36,dps:6.05:dps:5.6:33.88,speed:0.4:speed:48:19.2
-R	rogue/subtlety	45	278921	0	gear	8.96	str:16:str:0.56:8.96
-R	rogue/subtlety	45	280307	0	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12718	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12719	gear	5.913	spi:7:spi:0.33:2.31,sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12720	gear	3.393	spi:7:spi:0.33:2.31,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12721	gear	10.603	agi:7:agi:1:7,sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12722	gear	7.523000000000001	sta:7:sta:0.36:2.52,str:7:str:0.56:3.92,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12723	gear	5.003	str:7:str:0.56:3.92,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12724	gear	8.083	agi:7:agi:1:7,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12725	gear	7.313000000000001	spi:7:spi:0.33:2.31,str:7:str:0.56:3.92,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12726	gear	10.393	agi:7:agi:1:7,spi:7:spi:0.33:2.31,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12727	gear	12.003	agi:7:agi:1:7,str:7:str:0.56:3.92,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12728	gear	11.083	agi:10:agi:1:10,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12729	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12730	gear	4.383	spi:10:spi:0.33:3.3,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12731	gear	4.683	sta:10:sta:0.36:3.6,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12732	gear	6.683000000000001	str:10:str:0.56:5.6,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12733	gear	12.482999999999999	ap:20:ap:0.57:11.4,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12734	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12735	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12736	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12740	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12741	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12742	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12743	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12744	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12745	gear	2.5229999999999997	sta:4:sta:0.36:1.44,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12746	gear	2.403	spi:4:spi:0.33:1.32,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12747	gear	4.923	spi:4:spi:0.33:1.32,sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12748	gear	3.6029999999999998	sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12749	gear	2.403	spi:4:spi:0.33:1.32,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12750	gear	4.923	spi:4:spi:0.33:1.32,sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12751	gear	11.163	agi:3:agi:1:3,ap:8:ap:0.57:4.56,sta:7:sta:0.36:2.52,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12752	gear	9.283	agi:4:agi:1:4,sta:7:sta:0.36:2.52,str:3:str:0.56:1.68,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12753	gear	5.843	sta:7:sta:0.36:2.52,str:4:str:0.56:2.24,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12755	gear	5.843	sta:7:sta:0.36:2.52,str:4:str:0.56:2.24,armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12756	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	280307	12760	gear	1.083	armor:57:armor:0.019:1.083
-R	rogue/subtlety	45	281657	0	gear	14.34	agi:9:agi:1:9,str:6:str:0.56:3.36,spi:6:spi:0.33:1.98
-R	rogue/subtlety	45	284668	0	oh	-1.7999999999999998	sta:-5:sta:0.36:-1.8
-R	rogue/subtlety	45	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	45	271673	0	gear	0.038	armor:2:armor:0.019:0.038
+R	rogue/subtlety	45	273137	0	oh	1.08	sta:3:sta:0.36:1.08
+R	rogue/subtlety	45	274756	0	gear	19.903	agi:13:agi:1:13,sta:13:sta:0.36:4.68,armor:117:armor:0.019:2.223
+R	rogue/subtlety	45	276745	0	gear	6.7620000000000005	spi:16:spi:0.33:5.28,armor:78:armor:0.019:1.482
+R	rogue/subtlety	45	277980	0	oh	2.88	sta:8:sta:0.36:2.88
+R	rogue/subtlety	45	280083	0	ranged	8.2	crit:0.5:crit:4.4:2.2,ap:8:ap:0.57:4.56,sta:4:sta:0.36:1.44
+R	rogue/subtlety	45	281539	0	gear	7.298	sta:17:sta:0.36:6.12,armor:62:armor:0.019:1.178
+R	rogue/subtlety	45	284323	0	gear	0.247	armor:13:armor:0.019:0.247
 R	rogue/subtlety	55	25	0	mh	18.485	dps:1.05:dps:5.7:5.985,speed:0.25:speed:50:12.5
 R	rogue/subtlety	55	1315	0	gear	7.4	sta:10:sta:0.32:3.2,spi:15:spi:0.28:4.2
 R	rogue/subtlety	55	1808	0	gear	1.258	armor:74:armor:0.017:1.258
@@ -36142,51 +32793,14 @@ R	rogue/subtlety	55	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	55	251932	0	mh	4.625000000000009	dps:1.25:dps:5.7:7.125,speed:-0.05:speed:50:-2.5
 R	rogue/subtlety	55	253953	0	gear	3.7950000000000004	sta:10:sta:0.32:3.2,armor:35:armor:0.017:0.595
 R	rogue/subtlety	55	263405	0	gear	3.803	agi:2:agi:1:2,str:2:str:0.57:1.14,armor:39:armor:0.017:0.663
-R	rogue/subtlety	55	273297	0	mh	106.045	sta:4:sta:0.32:1.28,armor:20:armor:0.017:0.34,dps:15.25:dps:5.7:86.925,speed:0.35:speed:50:17.5
-R	rogue/subtlety	55	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	55	276877	0	gear	4.928	sta:12:sta:0.32:3.84,armor:64:armor:0.017:1.088
-R	rogue/subtlety	55	278002	0	mh	47.305	sta:1:sta:0.32:0.32,dps:6.05:dps:5.7:34.485,speed:0.25:speed:50:12.5
-R	rogue/subtlety	55	278921	0	gear	9.12	str:16:str:0.57:9.12
-R	rogue/subtlety	55	280307	0	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12718	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12719	gear	5.1690000000000005	spi:7:spi:0.28:1.96,sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12720	gear	2.9290000000000003	spi:7:spi:0.28:1.96,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12721	gear	10.209	agi:7:agi:1:7,sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12722	gear	7.199000000000001	sta:7:sta:0.32:2.24,str:7:str:0.57:3.99,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12723	gear	4.959	str:7:str:0.57:3.99,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12724	gear	7.969	agi:7:agi:1:7,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12725	gear	6.9190000000000005	spi:7:spi:0.28:1.96,str:7:str:0.57:3.99,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12726	gear	9.929	agi:7:agi:1:7,spi:7:spi:0.28:1.96,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12727	gear	11.959	agi:7:agi:1:7,str:7:str:0.57:3.99,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12728	gear	10.969	agi:10:agi:1:10,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12729	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12730	gear	3.769	spi:10:spi:0.28:2.8,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12731	gear	4.1690000000000005	sta:10:sta:0.32:3.2,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12732	gear	6.669	str:10:str:0.57:5.7,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12733	gear	12.368999999999998	ap:20:ap:0.57:11.4,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12734	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12735	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12736	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12740	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12741	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12742	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12743	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12744	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12745	gear	2.249	sta:4:sta:0.32:1.28,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12746	gear	2.0890000000000004	spi:4:spi:0.28:1.12,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12747	gear	4.329000000000001	spi:4:spi:0.28:1.12,sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12748	gear	3.2090000000000005	sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12749	gear	2.0890000000000004	spi:4:spi:0.28:1.12,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12750	gear	4.329000000000001	spi:4:spi:0.28:1.12,sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12751	gear	10.769	agi:3:agi:1:3,ap:8:ap:0.57:4.56,sta:7:sta:0.32:2.24,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12752	gear	8.919	agi:4:agi:1:4,sta:7:sta:0.32:2.24,str:3:str:0.57:1.71,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12753	gear	5.489	sta:7:sta:0.32:2.24,str:4:str:0.57:2.28,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12755	gear	5.489	sta:7:sta:0.32:2.24,str:4:str:0.57:2.28,armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12756	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	280307	12760	gear	0.9690000000000001	armor:57:armor:0.017:0.969
-R	rogue/subtlety	55	281657	0	gear	14.1	agi:9:agi:1:9,str:6:str:0.57:3.42,spi:6:spi:0.28:1.68
-R	rogue/subtlety	55	284668	0	oh	-1.6	sta:-5:sta:0.32:-1.6
-R	rogue/subtlety	55	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	55	271673	0	gear	0.034	armor:2:armor:0.017:0.034
+R	rogue/subtlety	55	273137	0	oh	0.96	sta:3:sta:0.32:0.96
+R	rogue/subtlety	55	274756	0	gear	19.149	agi:13:agi:1:13,sta:13:sta:0.32:4.16,armor:117:armor:0.017:1.989
+R	rogue/subtlety	55	276745	0	gear	5.806000000000001	spi:16:spi:0.28:4.48,armor:78:armor:0.017:1.326
+R	rogue/subtlety	55	277980	0	oh	2.56	sta:8:sta:0.32:2.56
+R	rogue/subtlety	55	280083	0	ranged	8.79	crit:0.5:crit:5.9:2.95,ap:8:ap:0.57:4.56,sta:4:sta:0.32:1.28
+R	rogue/subtlety	55	281539	0	gear	6.494000000000001	sta:17:sta:0.32:5.44,armor:62:armor:0.017:1.054
+R	rogue/subtlety	55	284323	0	gear	0.22100000000000003	armor:13:armor:0.017:0.221
 R	rogue/subtlety	60	25	0	mh	17.679999999999996	dps:1.05:dps:5.6:5.88,speed:0.2:speed:59:11.8
 R	rogue/subtlety	60	1315	0	gear	9.2	sta:10:sta:0.32:3.2,spi:15:spi:0.4:6
 R	rogue/subtlety	60	1808	0	gear	1.554	armor:74:armor:0.021:1.554
@@ -36350,51 +32964,14 @@ R	rogue/subtlety	60	22321	0	gear	58.3	effect:1:Flame Lash proc (~1.95 PPM):58.3:
 R	rogue/subtlety	60	251932	0	mh	1.1000000000000076	dps:1.25:dps:5.6:7,speed:-0.1:speed:59:-5.9
 R	rogue/subtlety	60	253953	0	gear	3.9350000000000005	sta:10:sta:0.32:3.2,armor:35:armor:0.021:0.735
 R	rogue/subtlety	60	263405	0	gear	3.919	agi:2:agi:1:2,str:2:str:0.55:1.1,armor:39:armor:0.021:0.819
-R	rogue/subtlety	60	273297	0	mh	104.8	sta:4:sta:0.32:1.28,armor:20:armor:0.021:0.42,dps:15.25:dps:5.6:85.4,speed:0.3:speed:59:17.7
-R	rogue/subtlety	60	274759	0	gear	4.9	effect:1:Prototype Pathcarver (300s CD):4.9:4.9
-R	rogue/subtlety	60	276877	0	gear	5.184	sta:12:sta:0.32:3.84,armor:64:armor:0.021:1.344
-R	rogue/subtlety	60	278002	0	mh	45.99999999999999	sta:1:sta:0.32:0.32,dps:6.05:dps:5.6:33.88,speed:0.2:speed:59:11.8
-R	rogue/subtlety	60	278921	0	gear	8.8	str:16:str:0.55:8.8
-R	rogue/subtlety	60	280307	0	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12718	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12719	gear	6.237000000000001	spi:7:spi:0.4:2.8,sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12720	gear	3.9970000000000003	spi:7:spi:0.4:2.8,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12721	gear	10.437000000000001	agi:7:agi:1:7,sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12722	gear	7.287000000000001	sta:7:sta:0.32:2.24,str:7:str:0.55:3.85,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12723	gear	5.047000000000001	str:7:str:0.55:3.85,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12724	gear	8.197	agi:7:agi:1:7,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12725	gear	7.847	spi:7:spi:0.4:2.8,str:7:str:0.55:3.85,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12726	gear	10.997	agi:7:agi:1:7,spi:7:spi:0.4:2.8,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12727	gear	12.047	agi:7:agi:1:7,str:7:str:0.55:3.85,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12728	gear	11.197	agi:10:agi:1:10,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12729	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12730	gear	5.197	spi:10:spi:0.4:4,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12731	gear	4.397	sta:10:sta:0.32:3.2,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12732	gear	6.697	str:10:str:0.55:5.5,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12733	gear	12.197	ap:20:ap:0.55:11,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12734	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12735	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12736	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12740	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12741	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12742	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12743	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12744	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12745	gear	2.4770000000000003	sta:4:sta:0.32:1.28,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12746	gear	2.797	spi:4:spi:0.4:1.6,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12747	gear	5.037000000000001	spi:4:spi:0.4:1.6,sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12748	gear	3.4370000000000003	sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12749	gear	2.797	spi:4:spi:0.4:1.6,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12750	gear	5.037000000000001	spi:4:spi:0.4:1.6,sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12751	gear	10.837	agi:3:agi:1:3,ap:8:ap:0.55:4.4,sta:7:sta:0.32:2.24,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12752	gear	9.087	agi:4:agi:1:4,sta:7:sta:0.32:2.24,str:3:str:0.55:1.65,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12753	gear	5.6370000000000005	sta:7:sta:0.32:2.24,str:4:str:0.55:2.2,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12755	gear	5.6370000000000005	sta:7:sta:0.32:2.24,str:4:str:0.55:2.2,armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12756	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	280307	12760	gear	1.197	armor:57:armor:0.021:1.197
-R	rogue/subtlety	60	281657	0	gear	14.700000000000001	agi:9:agi:1:9,str:6:str:0.55:3.3,spi:6:spi:0.4:2.4
-R	rogue/subtlety	60	284668	0	oh	-1.6	sta:-5:sta:0.32:-1.6
-R	rogue/subtlety	60	287062	0	ranged	1.0	agi:1:agi:1:1
+R	rogue/subtlety	60	271673	0	gear	0.042	armor:2:armor:0.021:0.042
+R	rogue/subtlety	60	273137	0	oh	0.96	sta:3:sta:0.32:0.96
+R	rogue/subtlety	60	274756	0	gear	19.617	agi:13:agi:1:13,sta:13:sta:0.32:4.16,armor:117:armor:0.021:2.457
+R	rogue/subtlety	60	276745	0	gear	8.038	spi:16:spi:0.4:6.4,armor:78:armor:0.021:1.638
+R	rogue/subtlety	60	277980	0	oh	2.56	sta:8:sta:0.32:2.56
+R	rogue/subtlety	60	280083	0	ranged	8.93	crit:0.5:crit:6.5:3.25,ap:8:ap:0.55:4.4,sta:4:sta:0.32:1.28
+R	rogue/subtlety	60	281539	0	gear	6.742000000000001	sta:17:sta:0.32:5.44,armor:62:armor:0.021:1.302
+R	rogue/subtlety	60	284323	0	gear	0.273	armor:13:armor:0.021:0.273
 R	hunter/beastmastery	12	25	0	mh	0.05145	dps:1.05:dps:0.049:0.051
 R	hunter/beastmastery	12	1315	0	gear	8.555	sta:10:sta:0.0005:0.005,spi:15:spi:0.57:8.55
 R	hunter/beastmastery	12	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -36657,50 +33234,15 @@ R	hunter/beastmastery	12	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	12	251932	0	mh	0.06125	dps:1.25:dps:0.049:0.061
 R	hunter/beastmastery	12	253953	0	gear	0.04	sta:10:sta:0.0005:0.005,armor:35:armor:0.001:0.035
 R	hunter/beastmastery	12	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	12	271718	0	gear	8.175	agi:8:agi:1:8,sta:12:sta:0.0005:0.006,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	12	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	12	276877	0	gear	3.3499999999999996	sta:12:sta:0.0005:0.006,int:8:int:0.41:3.28,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	12	278921	0	gear	0.0	
-R	hunter/beastmastery	12	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12718	gear	2.9304999999999994	int:7:int:0.41:2.87,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12719	gear	4.0504999999999995	spi:7:spi:0.57:3.99,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12720	gear	6.917	int:7:int:0.41:2.87,spi:7:spi:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12721	gear	7.0605	agi:7:agi:1:7,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12722	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12723	gear	2.9269999999999996	int:7:int:0.41:2.87,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12724	gear	9.927	agi:7:agi:1:7,int:7:int:0.41:2.87,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12725	gear	4.047	spi:7:spi:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12726	gear	11.047	agi:7:agi:1:7,spi:7:spi:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12729	gear	4.157	int:10:int:0.41:4.1,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12730	gear	5.757	spi:10:spi:0.57:5.7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12731	gear	0.062	sta:10:sta:0.0005:0.005,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12733	gear	8.327	ap:20:ap:0.0035:0.07,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12740	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12741	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12742	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12743	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12744	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12745	gear	2.9289999999999994	int:7:int:0.41:2.87,sta:4:sta:0.0005:0.002,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12746	gear	5.207	int:7:int:0.41:2.87,spi:4:spi:0.57:2.28,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12747	gear	2.3404999999999996	spi:4:spi:0.57:2.28,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12748	gear	1.7005	int:4:int:0.41:1.64,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12749	gear	5.207	int:7:int:0.41:2.87,spi:4:spi:0.57:2.28,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12750	gear	2.3404999999999996	spi:4:spi:0.57:2.28,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12751	gear	6.3685	agi:3:agi:1:3,ap:8:ap:0.0035:0.028,ap:8:rap:0.41:3.28,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12752	gear	4.0605	agi:4:agi:1:4,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12753	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12755	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	12	281657	0	gear	12.42	agi:9:agi:1:9,spi:6:spi:0.57:3.42
-R	hunter/beastmastery	12	284668	0	oh	2.9975	sta:-5:sta:0.0005:-0.003,mp5:2:mp5:1.5:3
-R	hunter/beastmastery	12	287062	0	ranged	24.557	agi:1:agi:1:1,rdps:6.56:rdps:3.7:24.272,rspeed:-0.55:rspeed:1.3:-0.715
+R	hunter/beastmastery	12	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	12	273137	0	oh	0.0015	sta:3:sta:0.0005:0.002
+R	hunter/beastmastery	12	274756	0	gear	13.123500000000002	agi:13:agi:1:13,sta:13:sta:0.0005:0.007,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	12	276745	0	gear	15.758	int:16:int:0.41:6.56,spi:16:spi:0.57:9.12,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	12	277980	0	oh	1.644	int:4:int:0.41:1.64,sta:8:sta:0.0005:0.004
+R	hunter/beastmastery	12	278664	0	mh	26.925889999999995	sta:22:sta:0.0005:0.011,int:31:int:0.41:12.71,spi:21:spi:0.57:11.97,dps:45.61:dps:0.049:2.235
+R	hunter/beastmastery	12	280083	0	ranged	113.46300000000001	crit:0.5:crit:2:1,ap:8:ap:0.0035:0.028,ap:8:rap:0.41:3.28,sta:4:sta:0.0005:0.002,rdps:29.29:rdps:3.7:108.373,rspeed:0.6:rspeed:1.3:0.78
+R	hunter/beastmastery	12	281539	0	gear	7.0405	int:17:int:0.41:6.97,sta:17:sta:0.0005:0.009,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	12	284323	0	gear	0.423	int:1:int:0.41:0.41,armor:13:armor:0.001:0.013
 R	hunter/beastmastery	25	25	0	mh	0.189	dps:1.05:dps:0.18:0.189
 R	hunter/beastmastery	25	1315	0	gear	9.629999999999999	sta:10:sta:0.003:0.03,spi:15:spi:0.64:9.6
 R	hunter/beastmastery	25	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -36963,50 +33505,15 @@ R	hunter/beastmastery	25	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	25	251932	0	mh	0.22499999999999998	dps:1.25:dps:0.18:0.225
 R	hunter/beastmastery	25	253953	0	gear	0.065	sta:10:sta:0.003:0.03,armor:35:armor:0.001:0.035
 R	hunter/beastmastery	25	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	25	271718	0	gear	8.205	agi:8:agi:1:8,sta:12:sta:0.003:0.036,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	25	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	25	276877	0	gear	2.2600000000000002	sta:12:sta:0.003:0.036,int:8:int:0.27:2.16,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	25	278921	0	gear	0.0	
-R	hunter/beastmastery	25	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12718	gear	1.968	int:7:int:0.27:1.89,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12719	gear	4.558000000000001	spi:7:spi:0.64:4.48,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12720	gear	6.427000000000001	int:7:int:0.27:1.89,spi:7:spi:0.64:4.48,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12721	gear	7.078	agi:7:agi:1:7,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12722	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12723	gear	1.947	int:7:int:0.27:1.89,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12724	gear	8.947000000000001	agi:7:agi:1:7,int:7:int:0.27:1.89,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12725	gear	4.537000000000001	spi:7:spi:0.64:4.48,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12726	gear	11.537	agi:7:agi:1:7,spi:7:spi:0.64:4.48,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12729	gear	2.757	int:10:int:0.27:2.7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12730	gear	6.457000000000001	spi:10:spi:0.64:6.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12731	gear	0.087	sta:10:sta:0.003:0.03,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12733	gear	8.317	ap:20:ap:0.003:0.06,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12740	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12741	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12742	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12743	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12744	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12745	gear	1.959	int:7:int:0.27:1.89,sta:4:sta:0.003:0.012,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12746	gear	4.507000000000001	int:7:int:0.27:1.89,spi:4:spi:0.64:2.56,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12747	gear	2.638	spi:4:spi:0.64:2.56,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12748	gear	1.158	int:4:int:0.27:1.08,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12749	gear	4.507000000000001	int:7:int:0.27:1.89,spi:4:spi:0.64:2.56,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12750	gear	2.638	spi:4:spi:0.64:2.56,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12751	gear	6.382000000000001	agi:3:agi:1:3,ap:8:ap:0.003:0.024,ap:8:rap:0.41:3.28,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12752	gear	4.078	agi:4:agi:1:4,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12753	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12755	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	25	281657	0	gear	12.84	agi:9:agi:1:9,spi:6:spi:0.64:3.84
-R	hunter/beastmastery	25	284668	0	oh	4.585	sta:-5:sta:0.003:-0.015,mp5:2:mp5:2.3:4.6
-R	hunter/beastmastery	25	287062	0	ranged	27.895999999999997	agi:1:agi:1:1,rdps:6.56:rdps:4.1:26.896
+R	hunter/beastmastery	25	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	25	273137	0	oh	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/beastmastery	25	274756	0	gear	13.156	agi:13:agi:1:13,sta:13:sta:0.003:0.039,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	25	276745	0	gear	14.638	int:16:int:0.27:4.32,spi:16:spi:0.64:10.24,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	25	277980	0	oh	1.104	int:4:int:0.27:1.08,sta:8:sta:0.003:0.024
+R	hunter/beastmastery	25	278664	0	mh	30.0858	sta:22:sta:0.003:0.066,int:31:int:0.27:8.37,spi:21:spi:0.64:13.44,dps:45.61:dps:0.18:8.21
+R	hunter/beastmastery	25	280083	0	ranged	125.15499999999999	crit:0.5:crit:3.5:1.75,ap:8:ap:0.003:0.024,ap:8:rap:0.41:3.28,sta:4:sta:0.003:0.012,rdps:29.29:rdps:4.1:120.089
+R	hunter/beastmastery	25	281539	0	gear	4.703	int:17:int:0.27:4.59,sta:17:sta:0.003:0.051,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	25	284323	0	gear	0.28300000000000003	int:1:int:0.27:0.27,armor:13:armor:0.001:0.013
 R	hunter/beastmastery	34	25	0	mh	0.168	dps:1.05:dps:0.16:0.168
 R	hunter/beastmastery	34	1315	0	gear	15.0	spi:15:spi:1:15
 R	hunter/beastmastery	34	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -37269,50 +33776,15 @@ R	hunter/beastmastery	34	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	34	251932	0	mh	0.2	dps:1.25:dps:0.16:0.2
 R	hunter/beastmastery	34	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/beastmastery	34	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	34	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	34	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	34	276877	0	gear	1.744	int:8:int:0.21:1.68,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	34	278921	0	gear	0.0	
-R	hunter/beastmastery	34	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12718	gear	1.527	int:7:int:0.21:1.47,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12719	gear	7.057	spi:7:spi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12720	gear	8.527000000000001	int:7:int:0.21:1.47,spi:7:spi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12723	gear	1.527	int:7:int:0.21:1.47,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12724	gear	8.527000000000001	agi:7:agi:1:7,int:7:int:0.21:1.47,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12725	gear	7.057	spi:7:spi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12726	gear	14.057	agi:7:agi:1:7,spi:7:spi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12729	gear	2.157	int:10:int:0.21:2.1,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12730	gear	10.057	spi:10:spi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12733	gear	8.277	ap:20:ap:0.001:0.02,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12745	gear	1.527	int:7:int:0.21:1.47,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12746	gear	5.527	int:7:int:0.21:1.47,spi:4:spi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12747	gear	4.057	spi:4:spi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12748	gear	0.897	int:4:int:0.21:0.84,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12749	gear	5.527	int:7:int:0.21:1.47,spi:4:spi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12750	gear	4.057	spi:4:spi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12751	gear	6.345000000000001	agi:3:agi:1:3,ap:8:ap:0.001:0.008,ap:8:rap:0.41:3.28,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	34	281657	0	gear	15.0	agi:9:agi:1:9,spi:6:spi:1:6
-R	hunter/beastmastery	34	284668	0	oh	5.0	mp5:2:mp5:2.5:5
-R	hunter/beastmastery	34	287062	0	ranged	26.395999999999997	agi:1:agi:1:1,rdps:6.56:rdps:4.1:26.896,rspeed:-0.6:rspeed:2.5:-1.5
+R	hunter/beastmastery	34	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	34	273137	0	oh	0.0	
+R	hunter/beastmastery	34	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	34	276745	0	gear	19.438	int:16:int:0.21:3.36,spi:16:spi:1:16,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	34	277980	0	oh	0.84	int:4:int:0.21:0.84
+R	hunter/beastmastery	34	278664	0	mh	34.8076	int:31:int:0.21:6.51,spi:21:spi:1:21,dps:45.61:dps:0.16:7.298
+R	hunter/beastmastery	34	280083	0	ranged	126.52699999999999	crit:0.5:crit:4.8:2.4,ap:8:ap:0.001:0.008,ap:8:rap:0.41:3.28,rdps:29.29:rdps:4.1:120.089,rspeed:0.3:rspeed:2.5:0.75
+R	hunter/beastmastery	34	281539	0	gear	3.6319999999999997	int:17:int:0.21:3.57,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	34	284323	0	gear	0.223	int:1:int:0.21:0.21,armor:13:armor:0.001:0.013
 R	hunter/beastmastery	45	25	0	mh	0.1365	dps:1.05:dps:0.13:0.137
 R	hunter/beastmastery	45	1315	0	gear	21.0	spi:15:spi:1.4:21
 R	hunter/beastmastery	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -37575,50 +34047,15 @@ R	hunter/beastmastery	45	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	45	251932	0	mh	0.1625	dps:1.25:dps:0.13:0.163
 R	hunter/beastmastery	45	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/beastmastery	45	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	45	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	45	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	45	276877	0	gear	1.504	int:8:int:0.18:1.44,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	45	278921	0	gear	0.0	
-R	hunter/beastmastery	45	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12718	gear	1.317	int:7:int:0.18:1.26,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12719	gear	9.857	spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12720	gear	11.116999999999999	int:7:int:0.18:1.26,spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12723	gear	1.317	int:7:int:0.18:1.26,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12724	gear	8.317	agi:7:agi:1:7,int:7:int:0.18:1.26,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12725	gear	9.857	spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12726	gear	16.856999999999996	agi:7:agi:1:7,spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12729	gear	1.8569999999999998	int:10:int:0.18:1.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12730	gear	14.057	spi:10:spi:1.4:14,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12733	gear	7.897000000000001	ap:20:ap:0.002:0.04,ap:20:rap:0.39:7.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12745	gear	1.317	int:7:int:0.18:1.26,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12746	gear	6.917	int:7:int:0.18:1.26,spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12747	gear	5.657	spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12748	gear	0.777	int:4:int:0.18:0.72,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12749	gear	6.917	int:7:int:0.18:1.26,spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12750	gear	5.657	spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12751	gear	6.1930000000000005	agi:3:agi:1:3,ap:8:ap:0.002:0.016,ap:8:rap:0.39:3.12,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	45	281657	0	gear	17.4	agi:9:agi:1:9,spi:6:spi:1.4:8.4
-R	hunter/beastmastery	45	284668	0	oh	6.4	mp5:2:mp5:3.2:6.4
-R	hunter/beastmastery	45	287062	0	ranged	23.947999999999997	agi:1:agi:1:1,rdps:6.56:rdps:3.8:24.928,rspeed:-0.6:rspeed:3.3:-1.98
+R	hunter/beastmastery	45	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	45	273137	0	oh	0.0	
+R	hunter/beastmastery	45	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	45	276745	0	gear	25.357999999999997	int:16:int:0.18:2.88,spi:16:spi:1.4:22.4,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	45	277980	0	oh	0.72	int:4:int:0.18:0.72
+R	hunter/beastmastery	45	278664	0	mh	40.909299999999995	int:31:int:0.18:5.58,spi:21:spi:1.4:29.4,dps:45.61:dps:0.13:5.929
+R	hunter/beastmastery	45	280083	0	ranged	120.038	crit:0.5:crit:7.9:3.95,ap:8:ap:0.002:0.016,ap:8:rap:0.39:3.12,rdps:29.29:rdps:3.8:111.302,rspeed:0.5:rspeed:3.3:1.65
+R	hunter/beastmastery	45	281539	0	gear	3.122	int:17:int:0.18:3.06,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	45	284323	0	gear	0.193	int:1:int:0.18:0.18,armor:13:armor:0.001:0.013
 R	hunter/beastmastery	55	25	0	mh	0.1575	dps:1.05:dps:0.15:0.158
 R	hunter/beastmastery	55	1315	0	gear	18.005	sta:10:sta:0.0005:0.005,spi:15:spi:1.2:18
 R	hunter/beastmastery	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -37881,50 +34318,15 @@ R	hunter/beastmastery	55	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	55	251932	0	mh	0.1875	dps:1.25:dps:0.15:0.188
 R	hunter/beastmastery	55	253953	0	gear	0.04	sta:10:sta:0.0005:0.005,armor:35:armor:0.001:0.035
 R	hunter/beastmastery	55	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	55	271718	0	gear	8.175	agi:8:agi:1:8,sta:12:sta:0.0005:0.006,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	55	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	55	276877	0	gear	4.3100000000000005	sta:12:sta:0.0005:0.006,int:8:int:0.53:4.24,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	55	278921	0	gear	0.0	
-R	hunter/beastmastery	55	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12718	gear	3.7704999999999997	int:7:int:0.53:3.71,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12719	gear	8.460500000000001	spi:7:spi:1.2:8.4,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12720	gear	12.167	int:7:int:0.53:3.71,spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12721	gear	7.0605	agi:7:agi:1:7,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12722	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12723	gear	3.767	int:7:int:0.53:3.71,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12724	gear	10.767000000000001	agi:7:agi:1:7,int:7:int:0.53:3.71,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12725	gear	8.457	spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12726	gear	15.457	agi:7:agi:1:7,spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12729	gear	5.357000000000001	int:10:int:0.53:5.3,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12730	gear	12.057	spi:10:spi:1.2:12,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12731	gear	0.062	sta:10:sta:0.0005:0.005,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12733	gear	7.897000000000001	ap:20:ap:0.002:0.04,ap:20:rap:0.39:7.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12740	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12741	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12742	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12743	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12744	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12745	gear	3.7689999999999997	int:7:int:0.53:3.71,sta:4:sta:0.0005:0.002,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12746	gear	8.567	int:7:int:0.53:3.71,spi:4:spi:1.2:4.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12747	gear	4.8605	spi:4:spi:1.2:4.8,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12748	gear	2.1805	int:4:int:0.53:2.12,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12749	gear	8.567	int:7:int:0.53:3.71,spi:4:spi:1.2:4.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12750	gear	4.8605	spi:4:spi:1.2:4.8,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12751	gear	6.1965	agi:3:agi:1:3,ap:8:ap:0.002:0.016,ap:8:rap:0.39:3.12,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12752	gear	4.0605	agi:4:agi:1:4,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12753	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12755	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	55	281657	0	gear	16.2	agi:9:agi:1:9,spi:6:spi:1.2:7.2
-R	hunter/beastmastery	55	284668	0	oh	5.3975	sta:-5:sta:0.0005:-0.003,mp5:2:mp5:2.7:5.4
-R	hunter/beastmastery	55	287062	0	ranged	25.927999999999997	agi:1:agi:1:1,rdps:6.56:rdps:3.8:24.928
+R	hunter/beastmastery	55	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	55	273137	0	oh	0.0015	sta:3:sta:0.0005:0.002
+R	hunter/beastmastery	55	274756	0	gear	13.123500000000002	agi:13:agi:1:13,sta:13:sta:0.0005:0.007,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	55	276745	0	gear	27.758	int:16:int:0.53:8.48,spi:16:spi:1.2:19.2,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	55	277980	0	oh	2.124	int:4:int:0.53:2.12,sta:8:sta:0.0005:0.004
+R	hunter/beastmastery	55	278664	0	mh	48.4825	sta:22:sta:0.0005:0.011,int:31:int:0.53:16.43,spi:21:spi:1.2:25.2,dps:45.61:dps:0.15:6.841
+R	hunter/beastmastery	55	280083	0	ranged	119.44	crit:0.5:crit:10:5,ap:8:ap:0.002:0.016,ap:8:rap:0.39:3.12,sta:4:sta:0.0005:0.002,rdps:29.29:rdps:3.8:111.302
+R	hunter/beastmastery	55	281539	0	gear	9.080499999999999	int:17:int:0.53:9.01,sta:17:sta:0.0005:0.009,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	55	284323	0	gear	0.543	int:1:int:0.53:0.53,armor:13:armor:0.001:0.013
 R	hunter/beastmastery	60	25	0	mh	0.21000000000000002	dps:1.05:dps:0.2:0.21
 R	hunter/beastmastery	60	1315	0	gear	18.01	sta:10:sta:0.001:0.01,spi:15:spi:1.2:18
 R	hunter/beastmastery	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -38187,50 +34589,15 @@ R	hunter/beastmastery	60	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/beastmastery	60	251932	0	mh	0.25	dps:1.25:dps:0.2:0.25
 R	hunter/beastmastery	60	253953	0	gear	0.045000000000000005	sta:10:sta:0.001:0.01,armor:35:armor:0.001:0.035
 R	hunter/beastmastery	60	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/beastmastery	60	271718	0	gear	8.181000000000001	agi:8:agi:1:8,sta:12:sta:0.001:0.012,armor:169:armor:0.001:0.169
-R	hunter/beastmastery	60	274759	0	gear	2.7	effect:1:Prototype Pathcarver (300s CD):2.7:2.7
-R	hunter/beastmastery	60	276877	0	gear	3.916	sta:12:sta:0.001:0.012,int:8:int:0.48:3.84,armor:64:armor:0.001:0.064
-R	hunter/beastmastery	60	278921	0	gear	0.0	
-R	hunter/beastmastery	60	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12718	gear	3.424	int:7:int:0.48:3.36,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12719	gear	8.464	spi:7:spi:1.2:8.4,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12720	gear	11.817	int:7:int:0.48:3.36,spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12721	gear	7.064	agi:7:agi:1:7,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12722	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12723	gear	3.417	int:7:int:0.48:3.36,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12724	gear	10.417	agi:7:agi:1:7,int:7:int:0.48:3.36,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12725	gear	8.457	spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12726	gear	15.457	agi:7:agi:1:7,spi:7:spi:1.2:8.4,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12729	gear	4.857	int:10:int:0.48:4.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12730	gear	12.057	spi:10:spi:1.2:12,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12731	gear	0.067	sta:10:sta:0.001:0.01,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12733	gear	7.677	ap:20:ap:0.001:0.02,ap:20:rap:0.38:7.6,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12740	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12741	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12742	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12743	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12744	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12745	gear	3.421	int:7:int:0.48:3.36,sta:4:sta:0.001:0.004,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12746	gear	8.217	int:7:int:0.48:3.36,spi:4:spi:1.2:4.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12747	gear	4.864	spi:4:spi:1.2:4.8,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12748	gear	1.9839999999999998	int:4:int:0.48:1.92,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12749	gear	8.217	int:7:int:0.48:3.36,spi:4:spi:1.2:4.8,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12750	gear	4.864	spi:4:spi:1.2:4.8,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12751	gear	6.112	agi:3:agi:1:3,ap:8:ap:0.001:0.008,ap:8:rap:0.38:3.04,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12752	gear	4.064	agi:4:agi:1:4,sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12753	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12755	gear	0.064	sta:7:sta:0.001:0.007,armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/beastmastery	60	281657	0	gear	16.2	agi:9:agi:1:9,spi:6:spi:1.2:7.2
-R	hunter/beastmastery	60	284668	0	oh	5.595	sta:-5:sta:0.001:-0.005,mp5:2:mp5:2.8:5.6
-R	hunter/beastmastery	60	287062	0	ranged	28.096	agi:1:agi:1:1,rdps:6.56:rdps:3.6:23.616,rspeed:-0.6:rspeed:-5.8:3.48
+R	hunter/beastmastery	60	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/beastmastery	60	273137	0	oh	0.003	sta:3:sta:0.001:0.003
+R	hunter/beastmastery	60	274756	0	gear	13.13	agi:13:agi:1:13,sta:13:sta:0.001:0.013,armor:117:armor:0.001:0.117
+R	hunter/beastmastery	60	276745	0	gear	26.958	int:16:int:0.48:7.68,spi:16:spi:1.2:19.2,armor:78:armor:0.001:0.078
+R	hunter/beastmastery	60	277980	0	oh	1.928	int:4:int:0.48:1.92,sta:8:sta:0.001:0.008
+R	hunter/beastmastery	60	278664	0	mh	49.224	sta:22:sta:0.001:0.022,int:31:int:0.48:14.88,spi:21:spi:1.2:25.2,dps:45.61:dps:0.2:9.122
+R	hunter/beastmastery	60	280083	0	ranged	112.096	crit:0.5:crit:13:6.5,ap:8:ap:0.001:0.008,ap:8:rap:0.38:3.04,sta:4:sta:0.001:0.004,rdps:29.29:rdps:3.6:105.444,rspeed:0.5:rspeed:-5.8:-2.9
+R	hunter/beastmastery	60	281539	0	gear	8.238999999999999	int:17:int:0.48:8.16,sta:17:sta:0.001:0.017,armor:62:armor:0.001:0.062
+R	hunter/beastmastery	60	284323	0	gear	0.493	int:1:int:0.48:0.48,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	12	25	0	mh	0.0693	dps:1.05:dps:0.066:0.069
 R	hunter/marksmanship	12	1315	0	gear	9.45	spi:15:spi:0.63:9.45
 R	hunter/marksmanship	12	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -38493,50 +34860,15 @@ R	hunter/marksmanship	12	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	12	251932	0	mh	0.0825	dps:1.25:dps:0.066:0.083
 R	hunter/marksmanship	12	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/marksmanship	12	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	12	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	12	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	12	276877	0	gear	4.704	int:8:int:0.58:4.64,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	12	278921	0	gear	0.0	
-R	hunter/marksmanship	12	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12718	gear	4.117	int:7:int:0.58:4.06,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12719	gear	4.4670000000000005	spi:7:spi:0.63:4.41,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12720	gear	8.527	int:7:int:0.58:4.06,spi:7:spi:0.63:4.41,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12723	gear	4.117	int:7:int:0.58:4.06,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12724	gear	11.116999999999999	agi:7:agi:1:7,int:7:int:0.58:4.06,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12725	gear	4.4670000000000005	spi:7:spi:0.63:4.41,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12726	gear	11.467	agi:7:agi:1:7,spi:7:spi:0.63:4.41,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12729	gear	5.857	int:10:int:0.58:5.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12730	gear	6.357	spi:10:spi:0.63:6.3,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12733	gear	8.357	ap:20:ap:0.005:0.1,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12745	gear	4.117	int:7:int:0.58:4.06,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12746	gear	6.6370000000000005	int:7:int:0.58:4.06,spi:4:spi:0.63:2.52,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12747	gear	2.577	spi:4:spi:0.63:2.52,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12748	gear	2.377	int:4:int:0.58:2.32,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12749	gear	6.6370000000000005	int:7:int:0.58:4.06,spi:4:spi:0.63:2.52,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12750	gear	2.577	spi:4:spi:0.63:2.52,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12751	gear	6.377000000000001	agi:3:agi:1:3,ap:8:ap:0.005:0.04,ap:8:rap:0.41:3.28,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	12	281657	0	gear	12.780000000000001	agi:9:agi:1:9,spi:6:spi:0.63:3.78
-R	hunter/marksmanship	12	284668	0	oh	3.2	mp5:2:mp5:1.6:3.2
-R	hunter/marksmanship	12	287062	0	ranged	23.189999999999998	agi:1:agi:1:1,rdps:6.56:rdps:3.5:22.96,rspeed:-0.55:rspeed:1.4:-0.77
+R	hunter/marksmanship	12	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	12	273137	0	oh	0.0	
+R	hunter/marksmanship	12	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	12	276745	0	gear	19.438	int:16:int:0.58:9.28,spi:16:spi:0.63:10.08,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	12	277980	0	oh	2.32	int:4:int:0.58:2.32
+R	hunter/marksmanship	12	278664	0	mh	34.22026	int:31:int:0.58:17.98,spi:21:spi:0.63:13.23,dps:45.61:dps:0.066:3.01
+R	hunter/marksmanship	12	280083	0	ranged	107.67500000000001	crit:0.5:crit:2:1,ap:8:ap:0.005:0.04,ap:8:rap:0.41:3.28,rdps:29.29:rdps:3.5:102.515,rspeed:0.6:rspeed:1.4:0.84
+R	hunter/marksmanship	12	281539	0	gear	9.921999999999999	int:17:int:0.58:9.86,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	12	284323	0	gear	0.593	int:1:int:0.58:0.58,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	25	25	0	mh	0.126	dps:1.05:dps:0.12:0.126
 R	hunter/marksmanship	25	1315	0	gear	10.35	spi:15:spi:0.69:10.35
 R	hunter/marksmanship	25	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -38799,50 +35131,15 @@ R	hunter/marksmanship	25	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	25	251932	0	mh	0.15	dps:1.25:dps:0.12:0.15
 R	hunter/marksmanship	25	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/marksmanship	25	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	25	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	25	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	25	276877	0	gear	4.944	int:8:int:0.61:4.88,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	25	278921	0	gear	0.0	
-R	hunter/marksmanship	25	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12718	gear	4.327	int:7:int:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12719	gear	4.8870000000000005	spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12720	gear	9.157	int:7:int:0.61:4.27,spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12723	gear	4.327	int:7:int:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12724	gear	11.327	agi:7:agi:1:7,int:7:int:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12725	gear	4.8870000000000005	spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12726	gear	11.887	agi:7:agi:1:7,spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12729	gear	6.157	int:10:int:0.61:6.1,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12730	gear	6.957	spi:10:spi:0.69:6.9,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12733	gear	8.027000000000001	ap:20:ap:0.0085:0.17,ap:20:rap:0.39:7.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12745	gear	4.327	int:7:int:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12746	gear	7.087	int:7:int:0.61:4.27,spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12747	gear	2.8169999999999997	spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12748	gear	2.497	int:4:int:0.61:2.44,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12749	gear	7.087	int:7:int:0.61:4.27,spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12750	gear	2.8169999999999997	spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12751	gear	6.245000000000001	agi:3:agi:1:3,ap:8:ap:0.0085:0.068,ap:8:rap:0.39:3.12,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	25	281657	0	gear	13.14	agi:9:agi:1:9,spi:6:spi:0.69:4.14
-R	hunter/marksmanship	25	284668	0	oh	5.0	mp5:2:mp5:2.5:5
-R	hunter/marksmanship	25	287062	0	ranged	23.355999999999998	agi:1:agi:1:1,rdps:6.56:rdps:3.6:23.616,rspeed:-0.6:rspeed:2.1:-1.26
+R	hunter/marksmanship	25	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	25	273137	0	oh	0.0	
+R	hunter/marksmanship	25	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	25	276745	0	gear	20.877999999999997	int:16:int:0.61:9.76,spi:16:spi:0.69:11.04,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	25	277980	0	oh	2.44	int:4:int:0.61:2.44
+R	hunter/marksmanship	25	278664	0	mh	38.8732	int:31:int:0.61:18.91,spi:21:spi:0.69:14.49,dps:45.61:dps:0.12:5.473
+R	hunter/marksmanship	25	280083	0	ranged	111.42200000000001	crit:0.5:crit:3.9:1.95,ap:8:ap:0.0085:0.068,ap:8:rap:0.39:3.12,rdps:29.29:rdps:3.6:105.444,rspeed:0.4:rspeed:2.1:0.84
+R	hunter/marksmanship	25	281539	0	gear	10.431999999999999	int:17:int:0.61:10.37,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	25	284323	0	gear	0.623	int:1:int:0.61:0.61,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	34	25	0	mh	0.189	dps:1.05:dps:0.18:0.189
 R	hunter/marksmanship	34	1315	0	gear	16.5	spi:15:spi:1.1:16.5
 R	hunter/marksmanship	34	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -39105,50 +35402,15 @@ R	hunter/marksmanship	34	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	34	251932	0	mh	0.22499999999999998	dps:1.25:dps:0.18:0.225
 R	hunter/marksmanship	34	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/marksmanship	34	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	34	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	34	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	34	276877	0	gear	4.624	int:8:int:0.57:4.56,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	34	278921	0	gear	0.0	
-R	hunter/marksmanship	34	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12718	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12719	gear	7.7570000000000014	spi:7:spi:1.1:7.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12720	gear	11.747000000000002	int:7:int:0.57:3.99,spi:7:spi:1.1:7.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12723	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12724	gear	11.047	agi:7:agi:1:7,int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12725	gear	7.7570000000000014	spi:7:spi:1.1:7.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12726	gear	14.757000000000001	agi:7:agi:1:7,spi:7:spi:1.1:7.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12729	gear	5.757	int:10:int:0.57:5.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12730	gear	11.057	spi:10:spi:1.1:11,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12733	gear	8.117	ap:20:ap:0.013:0.26,ap:20:rap:0.39:7.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12745	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12746	gear	8.447000000000001	int:7:int:0.57:3.99,spi:4:spi:1.1:4.4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12747	gear	4.457000000000001	spi:4:spi:1.1:4.4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12748	gear	2.3369999999999997	int:4:int:0.57:2.28,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12749	gear	8.447000000000001	int:7:int:0.57:3.99,spi:4:spi:1.1:4.4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12750	gear	4.457000000000001	spi:4:spi:1.1:4.4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12751	gear	6.281000000000001	agi:3:agi:1:3,ap:8:ap:0.013:0.104,ap:8:rap:0.39:3.12,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	34	281657	0	gear	15.600000000000001	agi:9:agi:1:9,spi:6:spi:1.1:6.6
-R	hunter/marksmanship	34	284668	0	oh	5.6	mp5:2:mp5:2.8:5.6
-R	hunter/marksmanship	34	287062	0	ranged	18.016	agi:1:agi:1:1,rdps:6.56:rdps:3.6:23.616,rspeed:-0.6:rspeed:11:-6.6
+R	hunter/marksmanship	34	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	34	273137	0	oh	0.0	
+R	hunter/marksmanship	34	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	34	276745	0	gear	26.798	int:16:int:0.57:9.12,spi:16:spi:1.1:17.6,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	34	277980	0	oh	2.28	int:4:int:0.57:2.28
+R	hunter/marksmanship	34	278664	0	mh	48.9798	int:31:int:0.57:17.67,spi:21:spi:1.1:23.1,dps:45.61:dps:0.18:8.21
+R	hunter/marksmanship	34	280083	0	ranged	114.868	crit:0.5:crit:5.8:2.9,ap:8:ap:0.013:0.104,ap:8:rap:0.39:3.12,rdps:29.29:rdps:3.6:105.444,rspeed:0.3:rspeed:11:3.3
+R	hunter/marksmanship	34	281539	0	gear	9.751999999999999	int:17:int:0.57:9.69,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	34	284323	0	gear	0.583	int:1:int:0.57:0.57,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	45	25	0	mh	0.29400000000000004	dps:1.05:dps:0.28:0.294
 R	hunter/marksmanship	45	1315	0	gear	19.5	spi:15:spi:1.3:19.5
 R	hunter/marksmanship	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -39411,50 +35673,15 @@ R	hunter/marksmanship	45	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	45	251932	0	mh	0.35000000000000003	dps:1.25:dps:0.28:0.35
 R	hunter/marksmanship	45	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/marksmanship	45	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	45	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	45	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	45	276877	0	gear	4.384	int:8:int:0.54:4.32,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	45	278921	0	gear	0.0	
-R	hunter/marksmanship	45	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12718	gear	3.837	int:7:int:0.54:3.78,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12719	gear	9.157	spi:7:spi:1.3:9.1,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12720	gear	12.937	int:7:int:0.54:3.78,spi:7:spi:1.3:9.1,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12723	gear	3.837	int:7:int:0.54:3.78,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12724	gear	10.837000000000002	agi:7:agi:1:7,int:7:int:0.54:3.78,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12725	gear	9.157	spi:7:spi:1.3:9.1,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12726	gear	16.157	agi:7:agi:1:7,spi:7:spi:1.3:9.1,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12729	gear	5.457000000000001	int:10:int:0.54:5.4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12730	gear	13.057	spi:10:spi:1.3:13,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12733	gear	8.036999999999999	ap:20:ap:0.019:0.38,ap:20:rap:0.38:7.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12745	gear	3.837	int:7:int:0.54:3.78,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12746	gear	9.037	int:7:int:0.54:3.78,spi:4:spi:1.3:5.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12747	gear	5.257000000000001	spi:4:spi:1.3:5.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12748	gear	2.217	int:4:int:0.54:2.16,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12749	gear	9.037	int:7:int:0.54:3.78,spi:4:spi:1.3:5.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12750	gear	5.257000000000001	spi:4:spi:1.3:5.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12751	gear	6.2490000000000006	agi:3:agi:1:3,ap:8:ap:0.019:0.152,ap:8:rap:0.38:3.04,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	45	281657	0	gear	16.8	agi:9:agi:1:9,spi:6:spi:1.3:7.8
-R	hunter/marksmanship	45	284668	0	oh	5.8	mp5:2:mp5:2.9:5.8
-R	hunter/marksmanship	45	287062	0	ranged	21.144	agi:1:agi:1:1,rdps:6.56:rdps:3.4:22.304,rspeed:-0.6:rspeed:3.6:-2.16
+R	hunter/marksmanship	45	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	45	273137	0	oh	0.0	
+R	hunter/marksmanship	45	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	45	276745	0	gear	29.518	int:16:int:0.54:8.64,spi:16:spi:1.3:20.8,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	45	277980	0	oh	2.16	int:4:int:0.54:2.16
+R	hunter/marksmanship	45	278664	0	mh	56.81080000000001	int:31:int:0.54:16.74,spi:21:spi:1.3:27.3,dps:45.61:dps:0.28:12.771
+R	hunter/marksmanship	45	280083	0	ranged	108.628	crit:0.5:crit:8.1:4.05,ap:8:ap:0.019:0.152,ap:8:rap:0.38:3.04,rdps:29.29:rdps:3.4:99.586,rspeed:0.5:rspeed:3.6:1.8
+R	hunter/marksmanship	45	281539	0	gear	9.241999999999999	int:17:int:0.54:9.18,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	45	284323	0	gear	0.553	int:1:int:0.54:0.54,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	55	25	0	mh	0.525	dps:1.05:dps:0.5:0.525
 R	hunter/marksmanship	55	1315	0	gear	21.0	spi:15:spi:1.4:21
 R	hunter/marksmanship	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -39717,50 +35944,15 @@ R	hunter/marksmanship	55	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	55	251932	0	mh	0.625	dps:1.25:dps:0.5:0.625
 R	hunter/marksmanship	55	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/marksmanship	55	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	55	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	55	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	55	276877	0	gear	4.624	int:8:int:0.57:4.56,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	55	278921	0	gear	0.0	
-R	hunter/marksmanship	55	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12718	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12719	gear	9.857	spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12720	gear	13.847	int:7:int:0.57:3.99,spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12723	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12724	gear	11.047	agi:7:agi:1:7,int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12725	gear	9.857	spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12726	gear	16.856999999999996	agi:7:agi:1:7,spi:7:spi:1.4:9.8,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12729	gear	5.757	int:10:int:0.57:5.7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12730	gear	14.057	spi:10:spi:1.4:14,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12733	gear	8.036999999999999	ap:20:ap:0.019:0.38,ap:20:rap:0.38:7.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12745	gear	4.047	int:7:int:0.57:3.99,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12746	gear	9.647	int:7:int:0.57:3.99,spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12747	gear	5.657	spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12748	gear	2.3369999999999997	int:4:int:0.57:2.28,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12749	gear	9.647	int:7:int:0.57:3.99,spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12750	gear	5.657	spi:4:spi:1.4:5.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12751	gear	6.2490000000000006	agi:3:agi:1:3,ap:8:ap:0.019:0.152,ap:8:rap:0.38:3.04,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	55	281657	0	gear	17.4	agi:9:agi:1:9,spi:6:spi:1.4:8.4
-R	hunter/marksmanship	55	284668	0	oh	6.2	mp5:2:mp5:3.1:6.2
-R	hunter/marksmanship	55	287062	0	ranged	26.375999999999998	agi:1:agi:1:1,rdps:6.56:rdps:3.1:20.336,rspeed:-0.6:rspeed:-8.4:5.04
+R	hunter/marksmanship	55	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	55	273137	0	oh	0.0	
+R	hunter/marksmanship	55	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	55	276745	0	gear	31.597999999999995	int:16:int:0.57:9.12,spi:16:spi:1.4:22.4,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	55	277980	0	oh	2.28	int:4:int:0.57:2.28
+R	hunter/marksmanship	55	278664	0	mh	69.875	int:31:int:0.57:17.67,spi:21:spi:1.4:29.4,dps:45.61:dps:0.5:22.805
+R	hunter/marksmanship	55	280083	0	ranged	96.05100000000002	crit:0.5:crit:10:5,ap:8:ap:0.019:0.152,ap:8:rap:0.38:3.04,rdps:29.29:rdps:3.1:90.799,rspeed:0.35:rspeed:-8.4:-2.94
+R	hunter/marksmanship	55	281539	0	gear	9.751999999999999	int:17:int:0.57:9.69,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	55	284323	0	gear	0.583	int:1:int:0.57:0.57,armor:13:armor:0.001:0.013
 R	hunter/marksmanship	60	25	0	mh	0.6405	dps:1.05:dps:0.61:0.64
 R	hunter/marksmanship	60	1315	0	gear	22.53	sta:10:sta:0.003:0.03,spi:15:spi:1.5:22.5
 R	hunter/marksmanship	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -40023,50 +36215,15 @@ R	hunter/marksmanship	60	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/marksmanship	60	251932	0	mh	0.7625	dps:1.25:dps:0.61:0.762
 R	hunter/marksmanship	60	253953	0	gear	0.065	sta:10:sta:0.003:0.03,armor:35:armor:0.001:0.035
 R	hunter/marksmanship	60	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/marksmanship	60	271718	0	gear	8.205	agi:8:agi:1:8,sta:12:sta:0.003:0.036,armor:169:armor:0.001:0.169
-R	hunter/marksmanship	60	274759	0	gear	4.5	effect:1:Prototype Pathcarver (300s CD):4.5:4.5
-R	hunter/marksmanship	60	276877	0	gear	4.26	sta:12:sta:0.003:0.036,int:8:int:0.52:4.16,armor:64:armor:0.001:0.064
-R	hunter/marksmanship	60	278921	0	gear	0.0	
-R	hunter/marksmanship	60	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12718	gear	3.718	int:7:int:0.52:3.64,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12719	gear	10.578000000000001	spi:7:spi:1.5:10.5,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12720	gear	14.197000000000001	int:7:int:0.52:3.64,spi:7:spi:1.5:10.5,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12721	gear	7.078	agi:7:agi:1:7,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12722	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12723	gear	3.697	int:7:int:0.52:3.64,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12724	gear	10.697000000000001	agi:7:agi:1:7,int:7:int:0.52:3.64,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12725	gear	10.557	spi:7:spi:1.5:10.5,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12726	gear	17.557	agi:7:agi:1:7,spi:7:spi:1.5:10.5,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12729	gear	5.257000000000001	int:10:int:0.52:5.2,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12730	gear	15.057	spi:10:spi:1.5:15,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12731	gear	0.087	sta:10:sta:0.003:0.03,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12733	gear	7.837	ap:20:ap:0.009:0.18,ap:20:rap:0.38:7.6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12740	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12741	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12742	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12743	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12744	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12745	gear	3.709	int:7:int:0.52:3.64,sta:4:sta:0.003:0.012,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12746	gear	9.697000000000001	int:7:int:0.52:3.64,spi:4:spi:1.5:6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12747	gear	6.078	spi:4:spi:1.5:6,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12748	gear	2.158	int:4:int:0.52:2.08,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12749	gear	9.697000000000001	int:7:int:0.52:3.64,spi:4:spi:1.5:6,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12750	gear	6.078	spi:4:spi:1.5:6,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12751	gear	6.19	agi:3:agi:1:3,ap:8:ap:0.009:0.072,ap:8:rap:0.38:3.04,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12752	gear	4.078	agi:4:agi:1:4,sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12753	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12755	gear	0.078	sta:7:sta:0.003:0.021,armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/marksmanship	60	281657	0	gear	18.0	agi:9:agi:1:9,spi:6:spi:1.5:9
-R	hunter/marksmanship	60	284668	0	oh	6.585	sta:-5:sta:0.003:-0.015,mp5:2:mp5:3.3:6.6
-R	hunter/marksmanship	60	287062	0	ranged	26.68	agi:1:agi:1:1,rdps:6.56:rdps:3:19.68,rspeed:-0.6:rspeed:-10:6
+R	hunter/marksmanship	60	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/marksmanship	60	273137	0	oh	0.009000000000000001	sta:3:sta:0.003:0.009
+R	hunter/marksmanship	60	274756	0	gear	13.156	agi:13:agi:1:13,sta:13:sta:0.003:0.039,armor:117:armor:0.001:0.117
+R	hunter/marksmanship	60	276745	0	gear	32.398	int:16:int:0.52:8.32,spi:16:spi:1.5:24,armor:78:armor:0.001:0.078
+R	hunter/marksmanship	60	277980	0	oh	2.104	int:4:int:0.52:2.08,sta:8:sta:0.003:0.024
+R	hunter/marksmanship	60	278664	0	mh	75.5081	sta:22:sta:0.003:0.066,int:31:int:0.52:16.12,spi:21:spi:1.5:31.5,dps:45.61:dps:0.61:27.822
+R	hunter/marksmanship	60	280083	0	ranged	91.994	crit:0.5:crit:12:6,ap:8:ap:0.009:0.072,ap:8:rap:0.38:3.04,sta:4:sta:0.003:0.012,rdps:29.29:rdps:3:87.87,rspeed:0.5:rspeed:-10:-5
+R	hunter/marksmanship	60	281539	0	gear	8.953	int:17:int:0.52:8.84,sta:17:sta:0.003:0.051,armor:62:armor:0.001:0.062
+R	hunter/marksmanship	60	284323	0	gear	0.533	int:1:int:0.52:0.52,armor:13:armor:0.001:0.013
 R	hunter/survival	12	25	0	mh	0.07875	dps:1.05:dps:0.075:0.079
 R	hunter/survival	12	1315	0	gear	9.905000000000001	sta:10:sta:0.0005:0.005,spi:15:spi:0.66:9.9
 R	hunter/survival	12	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -40329,50 +36486,15 @@ R	hunter/survival	12	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	12	251932	0	mh	0.09375	dps:1.25:dps:0.075:0.094
 R	hunter/survival	12	253953	0	gear	0.04	sta:10:sta:0.0005:0.005,armor:35:armor:0.001:0.035
 R	hunter/survival	12	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	12	271718	0	gear	8.175	agi:8:agi:1:8,sta:12:sta:0.0005:0.006,armor:169:armor:0.001:0.169
-R	hunter/survival	12	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	12	276877	0	gear	3.67	sta:12:sta:0.0005:0.006,int:8:int:0.45:3.6,armor:64:armor:0.001:0.064
-R	hunter/survival	12	278921	0	gear	0.0	
-R	hunter/survival	12	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12718	gear	3.2104999999999997	int:7:int:0.45:3.15,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12719	gear	4.6805	spi:7:spi:0.66:4.62,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12720	gear	7.827	int:7:int:0.45:3.15,spi:7:spi:0.66:4.62,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12721	gear	7.0605	agi:7:agi:1:7,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12722	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12723	gear	3.207	int:7:int:0.45:3.15,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12724	gear	10.207	agi:7:agi:1:7,int:7:int:0.45:3.15,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12725	gear	4.6770000000000005	spi:7:spi:0.66:4.62,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12726	gear	11.677000000000001	agi:7:agi:1:7,spi:7:spi:0.66:4.62,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12729	gear	4.557	int:10:int:0.45:4.5,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12730	gear	6.657000000000001	spi:10:spi:0.66:6.6,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12731	gear	0.062	sta:10:sta:0.0005:0.005,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12733	gear	8.366999999999999	ap:20:ap:0.0055:0.11,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12740	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12741	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12742	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12743	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12744	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12745	gear	3.2089999999999996	int:7:int:0.45:3.15,sta:4:sta:0.0005:0.002,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12746	gear	5.847	int:7:int:0.45:3.15,spi:4:spi:0.66:2.64,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12747	gear	2.7005	spi:4:spi:0.66:2.64,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12748	gear	1.8605	int:4:int:0.45:1.8,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12749	gear	5.847	int:7:int:0.45:3.15,spi:4:spi:0.66:2.64,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12750	gear	2.7005	spi:4:spi:0.66:2.64,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12751	gear	6.3845	agi:3:agi:1:3,ap:8:ap:0.0055:0.044,ap:8:rap:0.41:3.28,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12752	gear	4.0605	agi:4:agi:1:4,sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12753	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12755	gear	0.060500000000000005	sta:7:sta:0.0005:0.004,armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	12	281657	0	gear	12.96	agi:9:agi:1:9,spi:6:spi:0.66:3.96
-R	hunter/survival	12	284668	0	oh	3.3975	sta:-5:sta:0.0005:-0.003,mp5:2:mp5:1.7:3.4
-R	hunter/survival	12	287062	0	ranged	23.08	agi:1:agi:1:1,rdps:6.56:rdps:3.5:22.96,rspeed:-0.55:rspeed:1.6:-0.88
+R	hunter/survival	12	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	12	273137	0	oh	0.0015	sta:3:sta:0.0005:0.002
+R	hunter/survival	12	274756	0	gear	13.123500000000002	agi:13:agi:1:13,sta:13:sta:0.0005:0.007,armor:117:armor:0.001:0.117
+R	hunter/survival	12	276745	0	gear	17.838	int:16:int:0.45:7.2,spi:16:spi:0.66:10.56,armor:78:armor:0.001:0.078
+R	hunter/survival	12	277980	0	oh	1.804	int:4:int:0.45:1.8,sta:8:sta:0.0005:0.004
+R	hunter/survival	12	278664	0	mh	31.241750000000003	sta:22:sta:0.0005:0.011,int:31:int:0.45:13.95,spi:21:spi:0.66:13.86,dps:45.61:dps:0.075:3.421
+R	hunter/survival	12	280083	0	ranged	107.80099999999999	crit:0.5:crit:2:1,ap:8:ap:0.0055:0.044,ap:8:rap:0.41:3.28,sta:4:sta:0.0005:0.002,rdps:29.29:rdps:3.5:102.515,rspeed:0.6:rspeed:1.6:0.96
+R	hunter/survival	12	281539	0	gear	7.7205	int:17:int:0.45:7.65,sta:17:sta:0.0005:0.009,armor:62:armor:0.001:0.062
+R	hunter/survival	12	284323	0	gear	0.463	int:1:int:0.45:0.45,armor:13:armor:0.001:0.013
 R	hunter/survival	25	25	0	mh	0.07454999999999999	dps:1.05:dps:0.071:0.075
 R	hunter/survival	25	1315	0	gear	9.75	spi:15:spi:0.65:9.75
 R	hunter/survival	25	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -40635,50 +36757,15 @@ R	hunter/survival	25	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	25	251932	0	mh	0.08875	dps:1.25:dps:0.071:0.089
 R	hunter/survival	25	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/survival	25	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	25	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/survival	25	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	25	276877	0	gear	1.344	int:8:int:0.16:1.28,armor:64:armor:0.001:0.064
-R	hunter/survival	25	278921	0	gear	0.0	
-R	hunter/survival	25	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12718	gear	1.177	int:7:int:0.16:1.12,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12719	gear	4.607	spi:7:spi:0.65:4.55,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12720	gear	5.727	int:7:int:0.16:1.12,spi:7:spi:0.65:4.55,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12723	gear	1.177	int:7:int:0.16:1.12,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12724	gear	8.177000000000001	agi:7:agi:1:7,int:7:int:0.16:1.12,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12725	gear	4.607	spi:7:spi:0.65:4.55,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12726	gear	11.607000000000001	agi:7:agi:1:7,spi:7:spi:0.65:4.55,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12729	gear	1.657	int:10:int:0.16:1.6,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12730	gear	6.557	spi:10:spi:0.65:6.5,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12733	gear	8.366999999999999	ap:20:ap:0.0055:0.11,ap:20:rap:0.41:8.2,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12745	gear	1.177	int:7:int:0.16:1.12,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12746	gear	3.777	int:7:int:0.16:1.12,spi:4:spi:0.65:2.6,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12747	gear	2.657	spi:4:spi:0.65:2.6,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12748	gear	0.6970000000000001	int:4:int:0.16:0.64,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12749	gear	3.777	int:7:int:0.16:1.12,spi:4:spi:0.65:2.6,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12750	gear	2.657	spi:4:spi:0.65:2.6,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12751	gear	6.381	agi:3:agi:1:3,ap:8:ap:0.0055:0.044,ap:8:rap:0.41:3.28,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	25	281657	0	gear	12.9	agi:9:agi:1:9,spi:6:spi:0.65:3.9
-R	hunter/survival	25	284668	0	oh	4.6	mp5:2:mp5:2.3:4.6
-R	hunter/survival	25	287062	0	ranged	23.939999999999998	agi:1:agi:1:1,rdps:6.56:rdps:4:26.24,rspeed:-0.6:rspeed:5.5:-3.3
+R	hunter/survival	25	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	25	273137	0	oh	0.0	
+R	hunter/survival	25	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/survival	25	276745	0	gear	13.038	int:16:int:0.16:2.56,spi:16:spi:0.65:10.4,armor:78:armor:0.001:0.078
+R	hunter/survival	25	277980	0	oh	0.64	int:4:int:0.16:0.64
+R	hunter/survival	25	278664	0	mh	21.848309999999998	int:31:int:0.16:4.96,spi:21:spi:0.65:13.65,dps:45.61:dps:0.071:3.238
+R	hunter/survival	25	280083	0	ranged	124.384	crit:0.5:crit:3.4:1.7,ap:8:ap:0.0055:0.044,ap:8:rap:0.41:3.28,rdps:29.29:rdps:4:117.16,rspeed:0.4:rspeed:5.5:2.2
+R	hunter/survival	25	281539	0	gear	2.782	int:17:int:0.16:2.72,armor:62:armor:0.001:0.062
+R	hunter/survival	25	284323	0	gear	0.17300000000000001	int:1:int:0.16:0.16,armor:13:armor:0.001:0.013
 R	hunter/survival	34	25	0	mh	0.1155	dps:1.05:dps:0.11:0.116
 R	hunter/survival	34	1315	0	gear	10.35	spi:15:spi:0.69:10.35
 R	hunter/survival	34	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -40941,50 +37028,15 @@ R	hunter/survival	34	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	34	251932	0	mh	0.1375	dps:1.25:dps:0.11:0.138
 R	hunter/survival	34	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/survival	34	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	34	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/survival	34	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	34	276877	0	gear	0.8160000000000001	int:8:int:0.094:0.752,armor:64:armor:0.001:0.064
-R	hunter/survival	34	278921	0	gear	0.0	
-R	hunter/survival	34	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12718	gear	0.7150000000000001	int:7:int:0.094:0.658,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12719	gear	4.8870000000000005	spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12720	gear	5.545000000000001	int:7:int:0.094:0.658,spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12723	gear	0.7150000000000001	int:7:int:0.094:0.658,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12724	gear	7.715000000000001	agi:7:agi:1:7,int:7:int:0.094:0.658,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12725	gear	4.8870000000000005	spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12726	gear	11.887	agi:7:agi:1:7,spi:7:spi:0.69:4.83,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12729	gear	0.997	int:10:int:0.094:0.94,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12730	gear	6.957	spi:10:spi:0.69:6.9,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12733	gear	8.217	ap:20:ap:0.008:0.16,ap:20:rap:0.4:8,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12745	gear	0.7150000000000001	int:7:int:0.094:0.658,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12746	gear	3.4749999999999996	int:7:int:0.094:0.658,spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12747	gear	2.8169999999999997	spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12748	gear	0.433	int:4:int:0.094:0.376,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12749	gear	3.4749999999999996	int:7:int:0.094:0.658,spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12750	gear	2.8169999999999997	spi:4:spi:0.69:2.76,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12751	gear	6.321000000000001	agi:3:agi:1:3,ap:8:ap:0.008:0.064,ap:8:rap:0.4:3.2,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	34	281657	0	gear	13.14	agi:9:agi:1:9,spi:6:spi:0.69:4.14
-R	hunter/survival	34	284668	0	oh	4.6	mp5:2:mp5:2.3:4.6
-R	hunter/survival	34	287062	0	ranged	24.724	agi:1:agi:1:1,rdps:6.56:rdps:3.9:25.584,rspeed:-0.6:rspeed:3.1:-1.86
+R	hunter/survival	34	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	34	273137	0	oh	0.0	
+R	hunter/survival	34	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/survival	34	276745	0	gear	12.621999999999998	int:16:int:0.094:1.504,spi:16:spi:0.69:11.04,armor:78:armor:0.001:0.078
+R	hunter/survival	34	277980	0	oh	0.376	int:4:int:0.094:0.376
+R	hunter/survival	34	278664	0	mh	22.4211	int:31:int:0.094:2.914,spi:21:spi:0.69:14.49,dps:45.61:dps:0.11:5.017
+R	hunter/survival	34	280083	0	ranged	120.97499999999998	crit:0.5:crit:5.1:2.55,ap:8:ap:0.008:0.064,ap:8:rap:0.4:3.2,rdps:29.29:rdps:3.9:114.231,rspeed:0.3:rspeed:3.1:0.93
+R	hunter/survival	34	281539	0	gear	1.6600000000000001	int:17:int:0.094:1.598,armor:62:armor:0.001:0.062
+R	hunter/survival	34	284323	0	gear	0.107	int:1:int:0.094:0.094,armor:13:armor:0.001:0.013
 R	hunter/survival	45	25	0	mh	0.17850000000000002	dps:1.05:dps:0.17:0.179
 R	hunter/survival	45	1315	0	gear	9.15	spi:15:spi:0.61:9.15
 R	hunter/survival	45	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -41247,50 +37299,15 @@ R	hunter/survival	45	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	45	251932	0	mh	0.21250000000000002	dps:1.25:dps:0.17:0.213
 R	hunter/survival	45	253953	0	gear	0.035	armor:35:armor:0.001:0.035
 R	hunter/survival	45	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	45	271718	0	gear	8.169	agi:8:agi:1:8,armor:169:armor:0.001:0.169
-R	hunter/survival	45	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	45	276877	0	gear	0.944	int:8:int:0.11:0.88,armor:64:armor:0.001:0.064
-R	hunter/survival	45	278921	0	gear	0.0	
-R	hunter/survival	45	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12718	gear	0.8270000000000001	int:7:int:0.11:0.77,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12719	gear	4.327	spi:7:spi:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12720	gear	5.0969999999999995	int:7:int:0.11:0.77,spi:7:spi:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12721	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12722	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12723	gear	0.8270000000000001	int:7:int:0.11:0.77,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12724	gear	7.827	agi:7:agi:1:7,int:7:int:0.11:0.77,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12725	gear	4.327	spi:7:spi:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12726	gear	11.327	agi:7:agi:1:7,spi:7:spi:0.61:4.27,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12729	gear	1.157	int:10:int:0.11:1.1,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12730	gear	6.157	spi:10:spi:0.61:6.1,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12731	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12733	gear	7.097000000000001	ap:20:ap:0.012:0.24,ap:20:rap:0.34:6.8,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12740	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12741	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12742	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12743	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12744	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12745	gear	0.8270000000000001	int:7:int:0.11:0.77,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12746	gear	3.267	int:7:int:0.11:0.77,spi:4:spi:0.61:2.44,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12747	gear	2.497	spi:4:spi:0.61:2.44,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12748	gear	0.497	int:4:int:0.11:0.44,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12749	gear	3.267	int:7:int:0.11:0.77,spi:4:spi:0.61:2.44,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12750	gear	2.497	spi:4:spi:0.61:2.44,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12751	gear	5.873000000000001	agi:3:agi:1:3,ap:8:ap:0.012:0.096,ap:8:rap:0.34:2.72,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12752	gear	4.057	agi:4:agi:1:4,armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12753	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12755	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	45	281657	0	gear	12.66	agi:9:agi:1:9,spi:6:spi:0.61:3.66
-R	hunter/survival	45	284668	0	oh	4.0	mp5:2:mp5:2:4
-R	hunter/survival	45	287062	0	ranged	21.728	agi:1:agi:1:1,rdps:6.56:rdps:3.2:20.992,rspeed:-0.6:rspeed:0.44:-0.264
+R	hunter/survival	45	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	45	273137	0	oh	0.0	
+R	hunter/survival	45	274756	0	gear	13.117	agi:13:agi:1:13,armor:117:armor:0.001:0.117
+R	hunter/survival	45	276745	0	gear	11.597999999999999	int:16:int:0.11:1.76,spi:16:spi:0.61:9.76,armor:78:armor:0.001:0.078
+R	hunter/survival	45	277980	0	oh	0.44	int:4:int:0.11:0.44
+R	hunter/survival	45	278664	0	mh	23.9737	int:31:int:0.11:3.41,spi:21:spi:0.61:12.81,dps:45.61:dps:0.17:7.754
+R	hunter/survival	45	280083	0	ranged	99.96400000000001	crit:0.5:crit:6.4:3.2,ap:8:ap:0.012:0.096,ap:8:rap:0.34:2.72,rdps:29.29:rdps:3.2:93.728,rspeed:0.5:rspeed:0.44:0.22
+R	hunter/survival	45	281539	0	gear	1.9320000000000002	int:17:int:0.11:1.87,armor:62:armor:0.001:0.062
+R	hunter/survival	45	284323	0	gear	0.123	int:1:int:0.11:0.11,armor:13:armor:0.001:0.013
 R	hunter/survival	55	25	0	mh	0.24150000000000002	dps:1.05:dps:0.23:0.242
 R	hunter/survival	55	1315	0	gear	7.219999999999999	sta:10:sta:0.002:0.02,spi:15:spi:0.48:7.2
 R	hunter/survival	55	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -41553,50 +37570,15 @@ R	hunter/survival	55	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	55	251932	0	mh	0.28750000000000003	dps:1.25:dps:0.23:0.288
 R	hunter/survival	55	253953	0	gear	0.05500000000000001	sta:10:sta:0.002:0.02,armor:35:armor:0.001:0.035
 R	hunter/survival	55	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	55	271718	0	gear	8.193	agi:8:agi:1:8,sta:12:sta:0.002:0.024,armor:169:armor:0.001:0.169
-R	hunter/survival	55	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	55	276877	0	gear	0.464	sta:12:sta:0.002:0.024,int:8:int:0.047:0.376,armor:64:armor:0.001:0.064
-R	hunter/survival	55	278921	0	gear	0.0	
-R	hunter/survival	55	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12718	gear	0.4	int:7:int:0.047:0.329,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12719	gear	3.4309999999999996	spi:7:spi:0.48:3.36,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12720	gear	3.746	int:7:int:0.047:0.329,spi:7:spi:0.48:3.36,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12721	gear	7.071000000000001	agi:7:agi:1:7,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12722	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12723	gear	0.386	int:7:int:0.047:0.329,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12724	gear	7.386	agi:7:agi:1:7,int:7:int:0.047:0.329,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12725	gear	3.417	spi:7:spi:0.48:3.36,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12726	gear	10.417	agi:7:agi:1:7,spi:7:spi:0.48:3.36,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12729	gear	0.527	int:10:int:0.047:0.47,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12730	gear	4.857	spi:10:spi:0.48:4.8,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12731	gear	0.077	sta:10:sta:0.002:0.02,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12733	gear	7.207000000000001	ap:20:ap:0.0075:0.15,ap:20:rap:0.35:7,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12740	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12741	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12742	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12743	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12744	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12745	gear	0.394	int:7:int:0.047:0.329,sta:4:sta:0.002:0.008,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12746	gear	2.306	int:7:int:0.047:0.329,spi:4:spi:0.48:1.92,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12747	gear	1.9909999999999999	spi:4:spi:0.48:1.92,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12748	gear	0.259	int:4:int:0.047:0.188,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12749	gear	2.306	int:7:int:0.047:0.329,spi:4:spi:0.48:1.92,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12750	gear	1.9909999999999999	spi:4:spi:0.48:1.92,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12751	gear	5.931	agi:3:agi:1:3,ap:8:ap:0.0075:0.06,ap:8:rap:0.35:2.8,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12752	gear	4.071000000000001	agi:4:agi:1:4,sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12753	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12755	gear	0.07100000000000001	sta:7:sta:0.002:0.014,armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	55	281657	0	gear	11.879999999999999	agi:9:agi:1:9,spi:6:spi:0.48:2.88
-R	hunter/survival	55	284668	0	oh	3.1900000000000004	sta:-5:sta:0.002:-0.01,mp5:2:mp5:1.6:3.2
-R	hunter/survival	55	287062	0	ranged	25.944	agi:1:agi:1:1,rdps:6.56:rdps:3.4:22.304,rspeed:-0.6:rspeed:-4.4:2.64
+R	hunter/survival	55	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	55	273137	0	oh	0.006	sta:3:sta:0.002:0.006
+R	hunter/survival	55	274756	0	gear	13.143	agi:13:agi:1:13,sta:13:sta:0.002:0.026,armor:117:armor:0.001:0.117
+R	hunter/survival	55	276745	0	gear	8.51	int:16:int:0.047:0.752,spi:16:spi:0.48:7.68,armor:78:armor:0.001:0.078
+R	hunter/survival	55	277980	0	oh	0.20400000000000001	int:4:int:0.047:0.188,sta:8:sta:0.002:0.016
+R	hunter/survival	55	278664	0	mh	22.0713	sta:22:sta:0.002:0.044,int:31:int:0.047:1.457,spi:21:spi:0.48:10.08,dps:45.61:dps:0.23:10.49
+R	hunter/survival	55	280083	0	ranged	104.614	crit:0.5:crit:7.4:3.7,ap:8:ap:0.0075:0.06,ap:8:rap:0.35:2.8,sta:4:sta:0.002:0.008,rdps:29.29:rdps:3.4:99.586,rspeed:0.35:rspeed:-4.4:-1.54
+R	hunter/survival	55	281539	0	gear	0.895	int:17:int:0.047:0.799,sta:17:sta:0.002:0.034,armor:62:armor:0.001:0.062
+R	hunter/survival	55	284323	0	gear	0.06	int:1:int:0.047:0.047,armor:13:armor:0.001:0.013
 R	hunter/survival	60	25	0	mh	0.28350000000000003	dps:1.05:dps:0.27:0.284
 R	hunter/survival	60	1315	0	gear	8.47	sta:10:sta:0.007:0.07,spi:15:spi:0.56:8.4
 R	hunter/survival	60	1808	0	gear	0.074	armor:74:armor:0.001:0.074
@@ -41859,50 +37841,15 @@ R	hunter/survival	60	217273	0	gear	0.146	armor:146:armor:0.001:0.146
 R	hunter/survival	60	251932	0	mh	0.3375	dps:1.25:dps:0.27:0.338
 R	hunter/survival	60	253953	0	gear	0.10500000000000001	sta:10:sta:0.007:0.07,armor:35:armor:0.001:0.035
 R	hunter/survival	60	263405	0	gear	2.039	agi:2:agi:1:2,armor:39:armor:0.001:0.039
-R	hunter/survival	60	271718	0	gear	8.253	agi:8:agi:1:8,sta:12:sta:0.007:0.084,armor:169:armor:0.001:0.169
-R	hunter/survival	60	274759	0	gear	5.2	effect:1:Prototype Pathcarver (300s CD):5.2:5.2
-R	hunter/survival	60	276877	0	gear	0.748	sta:12:sta:0.007:0.084,int:8:int:0.075:0.6,armor:64:armor:0.001:0.064
-R	hunter/survival	60	278921	0	gear	0.0	
-R	hunter/survival	60	280307	0	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12718	gear	0.6310000000000001	int:7:int:0.075:0.525,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12719	gear	4.026000000000001	spi:7:spi:0.56:3.92,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12720	gear	4.502000000000001	int:7:int:0.075:0.525,spi:7:spi:0.56:3.92,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12721	gear	7.106000000000001	agi:7:agi:1:7,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12722	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12723	gear	0.5820000000000001	int:7:int:0.075:0.525,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12724	gear	7.582000000000001	agi:7:agi:1:7,int:7:int:0.075:0.525,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12725	gear	3.9770000000000003	spi:7:spi:0.56:3.92,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12726	gear	10.977	agi:7:agi:1:7,spi:7:spi:0.56:3.92,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12727	gear	7.057	agi:7:agi:1:7,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12728	gear	10.057	agi:10:agi:1:10,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12729	gear	0.807	int:10:int:0.075:0.75,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12730	gear	5.657000000000001	spi:10:spi:0.56:5.6,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12731	gear	0.127	sta:10:sta:0.007:0.07,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12732	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12733	gear	7.097	ap:20:ap:0.002:0.04,ap:20:rap:0.35:7,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12734	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12735	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12736	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12740	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12741	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12742	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12743	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12744	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12745	gear	0.6100000000000001	int:7:int:0.075:0.525,sta:4:sta:0.007:0.028,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12746	gear	2.822	int:7:int:0.075:0.525,spi:4:spi:0.56:2.24,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12747	gear	2.346	spi:4:spi:0.56:2.24,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12748	gear	0.40599999999999997	int:4:int:0.075:0.3,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12749	gear	2.822	int:7:int:0.075:0.525,spi:4:spi:0.56:2.24,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12750	gear	2.346	spi:4:spi:0.56:2.24,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12751	gear	5.922000000000001	agi:3:agi:1:3,ap:8:ap:0.002:0.016,ap:8:rap:0.35:2.8,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12752	gear	4.106000000000001	agi:4:agi:1:4,sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12753	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12755	gear	0.10600000000000001	sta:7:sta:0.007:0.049,armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12756	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	280307	12760	gear	0.057	armor:57:armor:0.001:0.057
-R	hunter/survival	60	281657	0	gear	12.36	agi:9:agi:1:9,spi:6:spi:0.56:3.36
-R	hunter/survival	60	284668	0	oh	3.7649999999999997	sta:-5:sta:0.007:-0.035,mp5:2:mp5:1.9:3.8
-R	hunter/survival	60	287062	0	ranged	26.427999999999997	agi:1:agi:1:1,rdps:6.56:rdps:3.3:21.648,rspeed:-0.6:rspeed:-6.3:3.78
+R	hunter/survival	60	271673	0	gear	0.002	armor:2:armor:0.001:0.002
+R	hunter/survival	60	273137	0	oh	0.021	sta:3:sta:0.007:0.021
+R	hunter/survival	60	274756	0	gear	13.208	agi:13:agi:1:13,sta:13:sta:0.007:0.091,armor:117:armor:0.001:0.117
+R	hunter/survival	60	276745	0	gear	10.238	int:16:int:0.075:1.2,spi:16:spi:0.56:8.96,armor:78:armor:0.001:0.078
+R	hunter/survival	60	277980	0	oh	0.356	int:4:int:0.075:0.3,sta:8:sta:0.007:0.056
+R	hunter/survival	60	278664	0	mh	26.5537	sta:22:sta:0.007:0.154,int:31:int:0.075:2.325,spi:21:spi:0.56:11.76,dps:45.61:dps:0.27:12.315
+R	hunter/survival	60	280083	0	ranged	100.60099999999998	crit:0.5:crit:8.5:4.25,ap:8:ap:0.002:0.016,ap:8:rap:0.35:2.8,sta:4:sta:0.007:0.028,rdps:29.29:rdps:3.3:96.657,rspeed:0.5:rspeed:-6.3:-3.15
+R	hunter/survival	60	281539	0	gear	1.456	int:17:int:0.075:1.275,sta:17:sta:0.007:0.119,armor:62:armor:0.001:0.062
+R	hunter/survival	60	284323	0	gear	0.088	int:1:int:0.075:0.075,armor:13:armor:0.001:0.013
 B	priest/shadow	12	1315	gear	0	7.325
 B	priest/shadow	12	2140	mh	12917	5.086
 B	priest/shadow	12	2225	mh	0	0.0
@@ -41923,13 +37870,14 @@ B	priest/shadow	12	15945	oh	0	1.39
 B	priest/shadow	12	22321	gear	0	0.0
 B	priest/shadow	12	251932	mh	0	0.0
 B	priest/shadow	12	253953	gear	0	6.585
-B	priest/shadow	12	273297	mh	0	2.7
-B	priest/shadow	12	274759	gear	0	2.5
-B	priest/shadow	12	276877	gear	0	37.832
-B	priest/shadow	12	278002	mh	0	0.62
-B	priest/shadow	12	278921	gear	0	19.0
-B	priest/shadow	12	281657	gear	0	0.44999999999999996
-B	priest/shadow	12	284668	oh	0	-2.7600000000000002
+B	priest/shadow	12	271673	gear	0	0.022
+B	priest/shadow	12	273137	oh	0	4.859999999999999
+B	priest/shadow	12	276745	gear	0	3.4339999999999997
+B	priest/shadow	12	277980	oh	0	5.304
+B	priest/shadow	12	278664	mh	0	75.881
+B	priest/shadow	12	281539	gear	0	12.684
+B	priest/shadow	12	284323	gear	0	0.22899999999999998
+B	priest/shadow	12	287036	ranged	0	502.63
 B	priest/shadow	25	1315	gear	0	8.399999999999999
 B	priest/shadow	25	2140	mh	12917	5.05
 B	priest/shadow	25	2225	mh	0	0.0
@@ -41950,13 +37898,14 @@ B	priest/shadow	25	15945	oh	0	1.44
 B	priest/shadow	25	22321	gear	0	0.0
 B	priest/shadow	25	251932	mh	0	0.0
 B	priest/shadow	25	253953	gear	0	5.5
-B	priest/shadow	25	273297	mh	0	2.32
-B	priest/shadow	25	274759	gear	0	2.5
-B	priest/shadow	25	276877	gear	0	36.44
-B	priest/shadow	25	278002	mh	0	0.48
-B	priest/shadow	25	278921	gear	0	19.0
-B	priest/shadow	25	281657	gear	0	1.44
-B	priest/shadow	25	284668	oh	0	-2.0
+B	priest/shadow	25	271673	gear	0	0.04
+B	priest/shadow	25	273137	oh	0	4.4399999999999995
+B	priest/shadow	25	276745	gear	0	6.199999999999999
+B	priest/shadow	25	277980	oh	0	4.04
+B	priest/shadow	25	278664	mh	0	75.15
+B	priest/shadow	25	281539	gear	0	10.25
+B	priest/shadow	25	284323	gear	0	0.31
+B	priest/shadow	25	287036	ranged	0	425.79400000000004
 B	priest/shadow	34	1315	gear	0	9.899999999999999
 B	priest/shadow	34	2140	mh	12917	5.12
 B	priest/shadow	34	2225	mh	0	0.0
@@ -41977,13 +37926,14 @@ B	priest/shadow	34	15945	oh	0	1.56
 B	priest/shadow	34	22321	gear	0	0.0
 B	priest/shadow	34	251932	mh	0	0.0
 B	priest/shadow	34	253953	gear	0	3.9849999999999994
-B	priest/shadow	34	273297	mh	0	1.66
-B	priest/shadow	34	274759	gear	0	2.5
-B	priest/shadow	34	276877	gear	0	34.984
-B	priest/shadow	34	278002	mh	0	0.36
-B	priest/shadow	34	278921	gear	0	19.0
-B	priest/shadow	34	281657	gear	0	2.52
-B	priest/shadow	34	284668	oh	0	-0.5799999999999998
+B	priest/shadow	34	271673	gear	0	0.022
+B	priest/shadow	34	273137	oh	0	4.08
+B	priest/shadow	34	276745	gear	0	9.498000000000001
+B	priest/shadow	34	277980	oh	0	3.36
+B	priest/shadow	34	278664	mh	0	78.46000000000001
+B	priest/shadow	34	281539	gear	0	8.842
+B	priest/shadow	34	284323	gear	0	0.263
+B	priest/shadow	34	287036	ranged	0	344.026
 B	priest/shadow	45	1315	gear	0	13.000000000000002
 B	priest/shadow	45	2140	mh	12917	5.35
 B	priest/shadow	45	2225	mh	0	0.0
@@ -42004,13 +37954,14 @@ B	priest/shadow	45	15945	oh	0	1.82
 B	priest/shadow	45	22321	gear	0	0.0
 B	priest/shadow	45	251932	mh	0	0.0
 B	priest/shadow	45	253953	gear	0	1.79
-B	priest/shadow	45	273297	mh	0	0.8
-B	priest/shadow	45	274759	gear	0	2.5
-B	priest/shadow	45	276877	gear	0	34.256
-B	priest/shadow	45	278002	mh	0	0.13
-B	priest/shadow	45	278921	gear	0	19.0
-B	priest/shadow	45	281657	gear	0	4.68
-B	priest/shadow	45	284668	oh	0	2.75
+B	priest/shadow	45	271673	gear	0	0.028
+B	priest/shadow	45	273137	oh	0	3.39
+B	priest/shadow	45	276745	gear	0	19.171999999999997
+B	priest/shadow	45	277980	oh	0	2.44
+B	priest/shadow	45	278664	mh	0	88.09
+B	priest/shadow	45	281539	gear	0	9.028
+B	priest/shadow	45	284323	gear	0	0.532
+B	priest/shadow	45	287036	ranged	0	6.836740000000001
 B	priest/shadow	55	1315	gear	0	14.33
 B	priest/shadow	55	2140	mh	12917	5.29
 B	priest/shadow	55	2225	mh	0	0.0
@@ -42031,13 +37982,14 @@ B	priest/shadow	55	15945	oh	0	1.976
 B	priest/shadow	55	22321	gear	0	0.0
 B	priest/shadow	55	251932	mh	0	0.0
 B	priest/shadow	55	253953	gear	0	1.12
-B	priest/shadow	55	273297	mh	0	0.47200000000000003
-B	priest/shadow	55	274759	gear	0	2.5
-B	priest/shadow	55	276877	gear	0	32.752
-B	priest/shadow	55	278002	mh	0	0.098
-B	priest/shadow	55	278921	gear	0	19.0
-B	priest/shadow	55	281657	gear	0	5.34
-B	priest/shadow	55	284668	oh	0	2.91
+B	priest/shadow	55	271673	gear	0	0.008
+B	priest/shadow	55	273137	oh	0	3.294
+B	priest/shadow	55	276745	gear	0	19.192
+B	priest/shadow	55	277980	oh	0	1.944
+B	priest/shadow	55	278664	mh	0	87.836
+B	priest/shadow	55	281539	gear	0	6.844
+B	priest/shadow	55	284323	gear	0	0.34199999999999997
+B	priest/shadow	55	287036	ranged	0	4.58904
 B	priest/shadow	60	1315	gear	0	20.32
 B	priest/shadow	60	2140	mh	12917	5.29
 B	priest/shadow	60	2225	mh	0	0.0
@@ -42058,13 +38010,14 @@ B	priest/shadow	60	15945	oh	0	2.7640000000000002
 B	priest/shadow	60	22321	gear	0	0.0
 B	priest/shadow	60	251932	mh	0	0.0
 B	priest/shadow	60	253953	gear	0	0.8550000000000001
-B	priest/shadow	60	273297	mh	0	0.34800000000000003
-B	priest/shadow	60	274759	gear	0	2.5
-B	priest/shadow	60	276877	gear	0	32.368
-B	priest/shadow	60	278002	mh	0	0.082
-B	priest/shadow	60	278921	gear	0	19.0
-B	priest/shadow	60	281657	gear	0	7.800000000000001
-B	priest/shadow	60	284668	oh	0	3.79
+B	priest/shadow	60	271673	gear	0	0.002
+B	priest/shadow	60	273137	oh	0	3.246
+B	priest/shadow	60	276745	gear	0	25.518
+B	priest/shadow	60	277980	oh	0	1.8159999999999998
+B	priest/shadow	60	278664	mh	0	96.094
+B	priest/shadow	60	281539	gear	0	6.386
+B	priest/shadow	60	284323	gear	0	0.303
+B	priest/shadow	60	287036	ranged	0	0.91326
 B	priest/holy	12	1315	gear	0	7.8
 B	priest/holy	12	2140	mh	12917	5.045
 B	priest/holy	12	2225	mh	0	0.0
@@ -42085,13 +38038,14 @@ B	priest/holy	12	15945	oh	0	1.46
 B	priest/holy	12	22321	gear	0	53.6
 B	priest/holy	12	251932	mh	0	0.0
 B	priest/holy	12	253953	gear	0	6.72
-B	priest/holy	12	273297	mh	0	2.76
-B	priest/holy	12	274759	gear	0	12.7
-B	priest/holy	12	276877	gear	0	37.688
-B	priest/holy	12	278002	mh	0	0.63
-B	priest/holy	12	278921	gear	0	19.0
-B	priest/holy	12	281657	gear	0	0.6000000000000001
-B	priest/holy	12	284668	oh	0	-2.83
+B	priest/holy	12	271673	gear	0	0.024
+B	priest/holy	12	273137	oh	0	4.890000000000001
+B	priest/holy	12	276745	gear	0	3.2560000000000002
+B	priest/holy	12	277980	oh	0	5.22
+B	priest/holy	12	278664	mh	0	75.355
+B	priest/holy	12	281539	gear	0	12.219000000000001
+B	priest/holy	12	284323	gear	0	0.201
+B	priest/holy	12	287036	ranged	0	456.004
 B	priest/holy	25	1315	gear	0	12.35
 B	priest/holy	25	2140	mh	12917	5.15
 B	priest/holy	25	2225	mh	0	0.0
@@ -42112,13 +38066,14 @@ B	priest/holy	25	15945	oh	0	2.06
 B	priest/holy	25	22321	gear	0	53.6
 B	priest/holy	25	251932	mh	0	0.0
 B	priest/holy	25	253953	gear	0	6.9350000000000005
-B	priest/holy	25	273297	mh	0	2.9
-B	priest/holy	25	274759	gear	0	12.7
-B	priest/holy	25	276877	gear	0	38.984
-B	priest/holy	25	278002	mh	0	0.62
-B	priest/holy	25	278921	gear	0	19.0
-B	priest/holy	25	281657	gear	0	2.46
-B	priest/holy	25	284668	oh	0	-0.7000000000000002
+B	priest/holy	25	271673	gear	0	0.042
+B	priest/holy	25	273137	oh	0	4.859999999999999
+B	priest/holy	25	276745	gear	0	10.597999999999999
+B	priest/holy	25	277980	oh	0	5.56
+B	priest/holy	25	278664	mh	0	84.9
+B	priest/holy	25	281539	gear	0	14.392
+B	priest/holy	25	284323	gear	0	0.42300000000000004
+B	priest/holy	25	287036	ranged	0	520.626
 B	priest/holy	34	1315	gear	0	17.0
 B	priest/holy	34	2140	mh	12917	5.49
 B	priest/holy	34	2225	mh	0	0.0
@@ -42139,13 +38094,14 @@ B	priest/holy	34	15945	oh	0	2.82
 B	priest/holy	34	22321	gear	0	53.6
 B	priest/holy	34	251932	mh	0	0.0
 B	priest/holy	34	253953	gear	0	9.419999999999998
-B	priest/holy	34	273297	mh	0	3.96
-B	priest/holy	34	274759	gear	0	12.7
-B	priest/holy	34	276877	gear	0	44.928000000000004
-B	priest/holy	34	278002	mh	0	0.83
-B	priest/holy	34	278921	gear	0	19.0
-B	priest/holy	34	281657	gear	0	3.4799999999999995
-B	priest/holy	34	284668	oh	0	-0.34999999999999964
+B	priest/holy	34	271673	gear	0	0.064
+B	priest/holy	34	273137	oh	0	5.49
+B	priest/holy	34	276745	gear	0	19.615999999999996
+B	priest/holy	34	277980	oh	0	8.6
+B	priest/holy	34	278664	mh	0	103.63
+B	priest/holy	34	281539	gear	0	24.424
+B	priest/holy	34	284323	gear	0	0.906
+B	priest/holy	34	287036	ranged	0	506.34
 B	priest/holy	45	1315	gear	0	19.799999999999997
 B	priest/holy	45	2140	mh	12917	5.39
 B	priest/holy	45	2225	mh	0	0.0
@@ -42166,13 +38122,14 @@ B	priest/holy	45	15945	oh	0	3.2199999999999998
 B	priest/holy	45	22321	gear	0	53.6
 B	priest/holy	45	251932	mh	0	0.0
 B	priest/holy	45	253953	gear	0	10.17
-B	priest/holy	45	273297	mh	0	4.32
-B	priest/holy	45	274759	gear	0	12.7
-B	priest/holy	45	276877	gear	0	45.248
-B	priest/holy	45	278002	mh	0	0.87
-B	priest/holy	45	278921	gear	0	19.0
-B	priest/holy	45	281657	gear	0	4.4399999999999995
-B	priest/holy	45	284668	oh	0	-1.1499999999999995
+B	priest/holy	45	271673	gear	0	0.084
+B	priest/holy	45	273137	oh	0	5.609999999999999
+B	priest/holy	45	276745	gear	0	21.355999999999998
+B	priest/holy	45	277980	oh	0	8.52
+B	priest/holy	45	278664	mh	0	104.77
+B	priest/holy	45	281539	gear	0	24.023999999999997
+B	priest/holy	45	284323	gear	0	0.936
+B	priest/holy	45	287036	ranged	0	583.2460000000001
 B	priest/holy	55	1315	gear	0	22.1
 B	priest/holy	55	2140	mh	12917	5.4
 B	priest/holy	55	2225	mh	0	0.0
@@ -42193,13 +38150,14 @@ B	priest/holy	55	15945	oh	0	3.48
 B	priest/holy	55	22321	gear	0	53.6
 B	priest/holy	55	251932	mh	0	0.0
 B	priest/holy	55	253953	gear	0	9.504999999999999
-B	priest/holy	55	273297	mh	0	4.0600000000000005
-B	priest/holy	55	274759	gear	0	12.7
-B	priest/holy	55	276877	gear	0	44.55200000000001
-B	priest/holy	55	278002	mh	0	0.8
-B	priest/holy	55	278921	gear	0	19.0
-B	priest/holy	55	281657	gear	0	5.64
-B	priest/holy	55	284668	oh	0	0.0
+B	priest/holy	55	271673	gear	0	0.086
+B	priest/holy	55	273137	oh	0	5.4
+B	priest/holy	55	276745	gear	0	24.793999999999997
+B	priest/holy	55	277980	oh	0	8.0
+B	priest/holy	55	278664	mh	0	107.74
+B	priest/holy	55	281539	gear	0	23.066000000000003
+B	priest/holy	55	284323	gear	0	0.959
+B	priest/holy	55	287036	ranged	0	589.3580000000001
 B	priest/holy	60	1315	gear	0	23.6
 B	priest/holy	60	2140	mh	12917	5.5600000000000005
 B	priest/holy	60	2225	mh	0	0.0
@@ -42220,13 +38178,14 @@ B	priest/holy	60	15945	oh	0	3.62
 B	priest/holy	60	22321	gear	0	53.6
 B	priest/holy	60	251932	mh	0	0.0
 B	priest/holy	60	253953	gear	0	8.815
-B	priest/holy	60	273297	mh	0	3.82
-B	priest/holy	60	274759	gear	0	12.7
-B	priest/holy	60	276877	gear	0	45.136
-B	priest/holy	60	278002	mh	0	0.71
-B	priest/holy	60	278921	gear	0	19.0
-B	priest/holy	60	281657	gear	0	6.6000000000000005
-B	priest/holy	60	284668	oh	0	0.6500000000000004
+B	priest/holy	60	271673	gear	0	0.098
+B	priest/holy	60	273137	oh	0	5.13
+B	priest/holy	60	276745	gear	0	30.382
+B	priest/holy	60	277980	oh	0	7.92
+B	priest/holy	60	278664	mh	0	114.08000000000001
+B	priest/holy	60	281539	gear	0	24.628000000000004
+B	priest/holy	60	284323	gear	0	1.197
+B	priest/holy	60	287036	ranged	0	595.2900000000001
 B	priest/discipline	12	1315	gear	0	7.355
 B	priest/discipline	12	2140	mh	12917	5.059
 B	priest/discipline	12	2225	mh	0	0.0
@@ -42247,13 +38206,14 @@ B	priest/discipline	12	15945	oh	0	1.394
 B	priest/discipline	12	22321	gear	0	39.1
 B	priest/discipline	12	251932	mh	0	0.0
 B	priest/discipline	12	253953	gear	0	6.655
-B	priest/discipline	12	273297	mh	0	2.74
-B	priest/discipline	12	274759	gear	0	7.9
-B	priest/discipline	12	276877	gear	0	37.744
-B	priest/discipline	12	278002	mh	0	0.62
-B	priest/discipline	12	278921	gear	0	19.0
-B	priest/discipline	12	281657	gear	0	0.46199999999999997
-B	priest/discipline	12	284668	oh	0	-2.7800000000000002
+B	priest/discipline	12	271673	gear	0	0.026
+B	priest/discipline	12	273137	oh	0	4.859999999999999
+B	priest/discipline	12	276745	gear	0	3.1900000000000004
+B	priest/discipline	12	277980	oh	0	5.196
+B	priest/discipline	12	278664	mh	0	75.086
+B	priest/discipline	12	281539	gear	0	12.348999999999998
+B	priest/discipline	12	284323	gear	0	0.22799999999999998
+B	priest/discipline	12	287036	ranged	0	455.914
 B	priest/discipline	25	1315	gear	0	6.6
 B	priest/discipline	25	2140	mh	12917	5.0
 B	priest/discipline	25	2225	mh	0	0.0
@@ -42274,13 +38234,14 @@ B	priest/discipline	25	15945	oh	0	1.1800000000000002
 B	priest/discipline	25	22321	gear	0	39.1
 B	priest/discipline	25	251932	mh	0	0.0
 B	priest/discipline	25	253953	gear	0	5.0600000000000005
-B	priest/discipline	25	273297	mh	0	2.12
-B	priest/discipline	25	274759	gear	0	7.9
-B	priest/discipline	25	276877	gear	0	35.424
-B	priest/discipline	25	278002	mh	0	0.45
-B	priest/discipline	25	278921	gear	0	19.0
-B	priest/discipline	25	281657	gear	0	0.8400000000000001
-B	priest/discipline	25	284668	oh	0	-2.25
+B	priest/discipline	25	271673	gear	0	0.032
+B	priest/discipline	25	273137	oh	0	4.35
+B	priest/discipline	25	276745	gear	0	3.4880000000000004
+B	priest/discipline	25	277980	oh	0	3.6
+B	priest/discipline	25	278664	mh	0	70.84
+B	priest/discipline	25	281539	gear	0	8.642
+B	priest/discipline	25	284323	gear	0	0.20800000000000002
+B	priest/discipline	25	287036	ranged	0	454.734
 B	priest/discipline	34	1315	gear	0	14.55
 B	priest/discipline	34	2140	mh	12917	5.16
 B	priest/discipline	34	2225	mh	0	0.0
@@ -42301,13 +38262,14 @@ B	priest/discipline	34	15945	oh	0	2.16
 B	priest/discipline	34	22321	gear	0	39.1
 B	priest/discipline	34	251932	mh	0	0.0
 B	priest/discipline	34	253953	gear	0	3.4400000000000004
-B	priest/discipline	34	273297	mh	0	1.4000000000000001
-B	priest/discipline	34	274759	gear	0	7.9
-B	priest/discipline	34	276877	gear	0	34.496
-B	priest/discipline	34	278002	mh	0	0.33
-B	priest/discipline	34	278921	gear	0	19.0
-B	priest/discipline	34	281657	gear	0	4.5
-B	priest/discipline	34	284668	oh	0	0.7499999999999998
+B	priest/discipline	34	271673	gear	0	0.008
+B	priest/discipline	34	273137	oh	0	3.99
+B	priest/discipline	34	276745	gear	0	14.872
+B	priest/discipline	34	277980	oh	0	3.2800000000000002
+B	priest/discipline	34	278664	mh	0	85.97
+B	priest/discipline	34	281539	gear	0	8.578
+B	priest/discipline	34	284323	gear	0	0.21200000000000002
+B	priest/discipline	34	287036	ranged	0	378.708
 B	priest/discipline	45	1315	gear	0	15.0
 B	priest/discipline	45	2140	mh	12917	5.21
 B	priest/discipline	45	2225	mh	0	0.0
@@ -42328,13 +38290,14 @@ B	priest/discipline	45	15945	oh	0	2.2
 B	priest/discipline	45	22321	gear	0	39.1
 B	priest/discipline	45	251932	mh	0	0.0
 B	priest/discipline	45	253953	gear	0	3.245
-B	priest/discipline	45	273297	mh	0	1.3399999999999999
-B	priest/discipline	45	274759	gear	0	7.9
-B	priest/discipline	45	276877	gear	0	26.607999999999997
-B	priest/discipline	45	278002	mh	0	0.3
-B	priest/discipline	45	278921	gear	0	19.0
-B	priest/discipline	45	281657	gear	0	4.800000000000001
-B	priest/discipline	45	284668	oh	0	1.1
+B	priest/discipline	45	271673	gear	0	0.014
+B	priest/discipline	45	273137	oh	0	3.9
+B	priest/discipline	45	276745	gear	0	16.706
+B	priest/discipline	45	277980	oh	0	3.2399999999999998
+B	priest/discipline	45	278664	mh	0	87.91
+B	priest/discipline	45	281539	gear	0	9.104
+B	priest/discipline	45	284323	gear	0	0.301
+B	priest/discipline	45	287036	ranged	0	256.006
 B	priest/discipline	55	1315	gear	0	15.3
 B	priest/discipline	55	2140	mh	12917	5.26
 B	priest/discipline	55	2225	mh	0	0.0
@@ -42355,13 +38318,14 @@ B	priest/discipline	55	15945	oh	0	2.2600000000000002
 B	priest/discipline	55	22321	gear	0	39.1
 B	priest/discipline	55	251932	mh	0	0.0
 B	priest/discipline	55	253953	gear	0	3.58
-B	priest/discipline	55	273297	mh	0	1.48
-B	priest/discipline	55	274759	gear	0	7.9
-B	priest/discipline	55	276877	gear	0	27.722
-B	priest/discipline	55	278002	mh	0	0.33
-B	priest/discipline	55	278921	gear	0	19.0
-B	priest/discipline	55	281657	gear	0	4.800000000000001
-B	priest/discipline	55	284668	oh	0	1.1499999999999997
+B	priest/discipline	55	271673	gear	0	0.016
+B	priest/discipline	55	273137	oh	0	3.99
+B	priest/discipline	55	276745	gear	0	17.584
+B	priest/discipline	55	277980	oh	0	3.68
+B	priest/discipline	55	278664	mh	0	90.12
+B	priest/discipline	55	281539	gear	0	10.526000000000002
+B	priest/discipline	55	284323	gear	0	0.364
+B	priest/discipline	55	287036	ranged	0	286.036
 B	priest/discipline	60	1315	gear	0	18.15
 B	priest/discipline	60	2140	mh	12917	5.28
 B	priest/discipline	60	2225	mh	0	0.0
@@ -42382,13 +38346,14 @@ B	priest/discipline	60	15945	oh	0	2.66
 B	priest/discipline	60	22321	gear	0	39.1
 B	priest/discipline	60	251932	mh	0	0.0
 B	priest/discipline	60	253953	gear	0	3.9499999999999997
-B	priest/discipline	60	273297	mh	0	1.64
-B	priest/discipline	60	274759	gear	0	7.9
-B	priest/discipline	60	276877	gear	0	28.950000000000003
-B	priest/discipline	60	278002	mh	0	0.36
-B	priest/discipline	60	278921	gear	0	19.0
-B	priest/discipline	60	281657	gear	0	5.82
-B	priest/discipline	60	284668	oh	0	1.2000000000000002
+B	priest/discipline	60	271673	gear	0	0.02
+B	priest/discipline	60	273137	oh	0	4.08
+B	priest/discipline	60	276745	gear	0	20.78
+B	priest/discipline	60	277980	oh	0	4.0
+B	priest/discipline	60	278664	mh	0	94.97
+B	priest/discipline	60	281539	gear	0	11.5
+B	priest/discipline	60	284323	gear	0	0.41000000000000003
+B	priest/discipline	60	287036	ranged	0	351.06800000000004
 B	mage/frost	12	25	mh	0	0.0
 B	mage/frost	12	1315	gear	0	3.85
 B	mage/frost	12	2140	mh	12917	5.537
@@ -42408,11 +38373,14 @@ B	mage/frost	12	15945	oh	0	0.64
 B	mage/frost	12	22321	gear	0	0.0
 B	mage/frost	12	251932	mh	0	0.0
 B	mage/frost	12	253953	gear	0	2.04
-B	mage/frost	12	274759	gear	0	3.2
-B	mage/frost	12	276877	gear	0	2.832
-B	mage/frost	12	278921	gear	0	20.900000000000002
-B	mage/frost	12	281657	gear	0	0.78
-B	mage/frost	12	284668	oh	0	-0.30999999999999994
+B	mage/frost	12	271673	gear	0	0.008
+B	mage/frost	12	273137	oh	0	3.87
+B	mage/frost	12	276745	gear	0	2.984
+B	mage/frost	12	277980	oh	0	1.668
+B	mage/frost	12	278664	mh	0	71.857
+B	mage/frost	12	281539	gear	0	4.107
+B	mage/frost	12	284323	gear	0	0.089
+B	mage/frost	12	287036	ranged	0	48.68600000000001
 B	mage/frost	25	25	mh	0	0.0
 B	mage/frost	25	1315	gear	0	4.6
 B	mage/frost	25	2140	mh	12917	5.028
@@ -42432,11 +38400,14 @@ B	mage/frost	25	15945	oh	0	0.76
 B	mage/frost	25	22321	gear	0	0.0
 B	mage/frost	25	251932	mh	0	0.0
 B	mage/frost	25	253953	gear	0	2.585
-B	mage/frost	25	274759	gear	0	3.2
-B	mage/frost	25	276877	gear	0	3.5680000000000005
-B	mage/frost	25	278921	gear	0	19.0
-B	mage/frost	25	281657	gear	0	0.96
-B	mage/frost	25	284668	oh	0	-0.42000000000000004
+B	mage/frost	25	271673	gear	0	0.022
+B	mage/frost	25	273137	oh	0	3.66
+B	mage/frost	25	276745	gear	0	3.866
+B	mage/frost	25	277980	oh	0	1.872
+B	mage/frost	25	278664	mh	0	67.068
+B	mage/frost	25	281539	gear	0	4.898
+B	mage/frost	25	284323	gear	0	0.17099999999999999
+B	mage/frost	25	287036	ranged	0	34.6952
 B	mage/frost	34	25	mh	0	0.0
 B	mage/frost	34	1315	gear	0	8.850000000000001
 B	mage/frost	34	2140	mh	12917	5.12
@@ -42456,11 +38427,14 @@ B	mage/frost	34	15945	oh	0	1.5
 B	mage/frost	34	22321	gear	0	0.0
 B	mage/frost	34	251932	mh	0	0.0
 B	mage/frost	34	253953	gear	0	5.359999999999999
-B	mage/frost	34	274759	gear	0	3.2
-B	mage/frost	34	276877	gear	0	7.744
-B	mage/frost	34	278921	gear	0	19.0
-B	mage/frost	34	281657	gear	0	1.62
-B	mage/frost	34	284668	oh	0	-0.8199999999999998
+B	mage/frost	34	271673	gear	0	0.032
+B	mage/frost	34	273137	oh	0	4.4399999999999995
+B	mage/frost	34	276745	gear	0	7.488
+B	mage/frost	34	277980	oh	0	4.32
+B	mage/frost	34	278664	mh	0	77.94999999999999
+B	mage/frost	34	281539	gear	0	11.192
+B	mage/frost	34	284323	gear	0	0.328
+B	mage/frost	34	287036	ranged	0	74.424
 B	mage/frost	45	25	mh	0	0.0
 B	mage/frost	45	1315	gear	0	10.3
 B	mage/frost	45	2140	mh	12917	5.33
@@ -42480,11 +38454,14 @@ B	mage/frost	45	15945	oh	0	1.46
 B	mage/frost	45	22321	gear	0	0.0
 B	mage/frost	45	251932	mh	0	0.0
 B	mage/frost	45	253953	gear	0	1.615
-B	mage/frost	45	274759	gear	0	3.2
-B	mage/frost	45	276877	gear	0	4.776
-B	mage/frost	45	278921	gear	0	19.0
-B	mage/frost	45	281657	gear	0	3.5999999999999996
-B	mage/frost	45	284668	oh	0	2.15
+B	mage/frost	45	271673	gear	0	0.018
+B	mage/frost	45	273137	oh	0	3.39
+B	mage/frost	45	276745	gear	0	15.581999999999999
+B	mage/frost	45	277980	oh	0	2.3600000000000003
+B	mage/frost	45	278664	mh	0	83.69
+B	mage/frost	45	281539	gear	0	8.378
+B	mage/frost	45	284323	gear	0	0.447
+B	mage/frost	45	287036	ranged	0	54.9164
 B	mage/frost	55	25	mh	0	0.0
 B	mage/frost	55	1315	gear	0	9.799999999999999
 B	mage/frost	55	2140	mh	12917	5.87
@@ -42504,11 +38481,14 @@ B	mage/frost	55	15945	oh	0	1.38
 B	mage/frost	55	22321	gear	0	0.0
 B	mage/frost	55	251932	mh	0	0.0
 B	mage/frost	55	253953	gear	0	1.415
-B	mage/frost	55	274759	gear	0	3.2
-B	mage/frost	55	276877	gear	0	4.856
-B	mage/frost	55	278921	gear	0	20.900000000000002
-B	mage/frost	55	281657	gear	0	3.4799999999999995
-B	mage/frost	55	284668	oh	0	3.05
+B	mage/frost	55	271673	gear	0	0.018
+B	mage/frost	55	273137	oh	0	3.6300000000000003
+B	mage/frost	55	276745	gear	0	15.902
+B	mage/frost	55	277980	oh	0	2.36
+B	mage/frost	55	278664	mh	0	89.87
+B	mage/frost	55	281539	gear	0	8.718
+B	mage/frost	55	284323	gear	0	0.487
+B	mage/frost	55	287036	ranged	0	37.7946
 B	mage/frost	60	25	mh	0	0.0
 B	mage/frost	60	1315	gear	0	15.49
 B	mage/frost	60	2140	mh	12917	6.3
@@ -42528,11 +38508,14 @@ B	mage/frost	60	15945	oh	0	2.108
 B	mage/frost	60	22321	gear	0	0.0
 B	mage/frost	60	251932	mh	0	0.0
 B	mage/frost	60	253953	gear	0	1.27
-B	mage/frost	60	274759	gear	0	3.2
-B	mage/frost	60	276877	gear	0	4.32
-B	mage/frost	60	278921	gear	0	22.8
-B	mage/frost	60	281657	gear	0	5.9399999999999995
-B	mage/frost	60	284668	oh	0	3.8800000000000003
+B	mage/frost	60	271673	gear	0	0.036
+B	mage/frost	60	273137	oh	0	3.792
+B	mage/frost	60	276745	gear	0	22.044
+B	mage/frost	60	277980	oh	0	1.712
+B	mage/frost	60	278664	mh	0	101.09799999999998
+B	mage/frost	60	281539	gear	0	7.303999999999999
+B	mage/frost	60	284323	gear	0	0.534
+B	mage/frost	60	287036	ranged	0	23.944000000000003
 B	mage/fire	12	25	mh	0	0.0
 B	mage/fire	12	1315	gear	0	3.3200000000000003
 B	mage/fire	12	2140	mh	12917	5.084
@@ -42552,11 +38535,14 @@ B	mage/fire	12	15945	oh	0	0.494
 B	mage/fire	12	22321	gear	0	1.3
 B	mage/fire	12	251932	mh	0	0.0
 B	mage/fire	12	253953	gear	0	11.945
-B	mage/fire	12	274759	gear	0	3.3
-B	mage/fire	12	276877	gear	0	1.9160000000000001
-B	mage/fire	12	278921	gear	0	19.0
-B	mage/fire	12	281657	gear	0	1.02
-B	mage/fire	12	284668	oh	0	0.595
+B	mage/fire	12	271673	gear	0	0.01
+B	mage/fire	12	273137	oh	0	3.231
+B	mage/fire	12	276745	gear	0	4.454
+B	mage/fire	12	277980	oh	0	0.952
+B	mage/fire	12	278664	mh	0	65.868
+B	mage/fire	12	281539	gear	0	3.047
+B	mage/fire	12	284323	gear	0	0.14900000000000002
+B	mage/fire	12	287036	ranged	0	46.60060000000001
 B	mage/fire	25	25	mh	0	0.0
 B	mage/fire	25	1315	gear	0	8.05
 B	mage/fire	25	2140	mh	12917	5.0
@@ -42576,11 +38562,14 @@ B	mage/fire	25	15945	oh	0	1.42
 B	mage/fire	25	22321	gear	0	1.3
 B	mage/fire	25	251932	mh	0	0.0
 B	mage/fire	25	253953	gear	0	16.9
-B	mage/fire	25	274759	gear	0	3.3
-B	mage/fire	25	276877	gear	0	7.5200000000000005
-B	mage/fire	25	278921	gear	0	19.0
-B	mage/fire	25	281657	gear	0	1.1400000000000001
-B	mage/fire	25	284668	oh	0	-1.84
+B	mage/fire	25	271673	gear	0	0.04
+B	mage/fire	25	273137	oh	0	4.5600000000000005
+B	mage/fire	25	276745	gear	0	4.6
+B	mage/fire	25	277980	oh	0	4.16
+B	mage/fire	25	278664	mh	0	73.43
+B	mage/fire	25	281539	gear	0	10.08
+B	mage/fire	25	284323	gear	0	0.26
+B	mage/fire	25	287036	ranged	0	49.9384
 B	mage/fire	34	25	mh	0	0.0
 B	mage/fire	34	1315	gear	0	10.450000000000001
 B	mage/fire	34	2140	mh	12917	5.0
@@ -42600,11 +38589,14 @@ B	mage/fire	34	15945	oh	0	1.9200000000000002
 B	mage/fire	34	22321	gear	0	1.3
 B	mage/fire	34	251932	mh	0	0.0
 B	mage/fire	34	253953	gear	0	20.16
-B	mage/fire	34	274759	gear	0	3.3
-B	mage/fire	34	276877	gear	0	11.784
-B	mage/fire	34	278921	gear	0	19.0
-B	mage/fire	34	281657	gear	0	1.02
-B	mage/fire	34	284668	oh	0	-3.27
+B	mage/fire	34	271673	gear	0	0.072
+B	mage/fire	34	273137	oh	0	5.37
+B	mage/fire	34	276745	gear	0	5.5280000000000005
+B	mage/fire	34	277980	oh	0	6.32
+B	mage/fire	34	278664	mh	0	78.95
+B	mage/fire	34	281539	gear	0	15.661999999999999
+B	mage/fire	34	284323	gear	0	0.46799999999999997
+B	mage/fire	34	287036	ranged	0	32.0814
 B	mage/fire	45	25	mh	0	0.0
 B	mage/fire	45	1315	gear	0	13.45
 B	mage/fire	45	2140	mh	12917	5.7
@@ -42624,11 +38616,14 @@ B	mage/fire	45	15945	oh	0	2.46
 B	mage/fire	45	22321	gear	0	1.3
 B	mage/fire	45	251932	mh	0	0.0
 B	mage/fire	45	253953	gear	0	22.225
-B	mage/fire	45	274759	gear	0	3.3
-B	mage/fire	45	276877	gear	0	15.84
-B	mage/fire	45	278921	gear	0	20.900000000000002
-B	mage/fire	45	281657	gear	0	1.3800000000000001
-B	mage/fire	45	284668	oh	0	-3.66
+B	mage/fire	45	271673	gear	0	0.07
+B	mage/fire	45	273137	oh	0	6.300000000000001
+B	mage/fire	45	276745	gear	0	9.610000000000001
+B	mage/fire	45	277980	oh	0	8.8
+B	mage/fire	45	278664	mh	0	96.83000000000001
+B	mage/fire	45	281539	gear	0	22.57
+B	mage/fire	45	284323	gear	0	0.655
+B	mage/fire	45	287036	ranged	0	36.039
 B	mage/fire	55	25	mh	0	0.0
 B	mage/fire	55	1315	gear	0	13.200000000000001
 B	mage/fire	55	2140	mh	12917	5.79
@@ -42648,11 +38643,14 @@ B	mage/fire	55	15945	oh	0	2.38
 B	mage/fire	55	22321	gear	0	1.3
 B	mage/fire	55	251932	mh	0	0.0
 B	mage/fire	55	253953	gear	0	21.385
-B	mage/fire	55	274759	gear	0	3.3
-B	mage/fire	55	276877	gear	0	15.464
-B	mage/fire	55	278921	gear	0	20.900000000000002
-B	mage/fire	55	281657	gear	0	1.56
-B	mage/fire	55	284668	oh	0	-3.0900000000000003
+B	mage/fire	55	271673	gear	0	0.062
+B	mage/fire	55	273137	oh	0	6.09
+B	mage/fire	55	276745	gear	0	11.218
+B	mage/fire	55	277980	oh	0	8.6
+B	mage/fire	55	278664	mh	0	98.71000000000001
+B	mage/fire	55	281539	gear	0	22.662000000000003
+B	mage/fire	55	284323	gear	0	0.6930000000000001
+B	mage/fire	55	287036	ranged	0	39.827600000000004
 B	mage/fire	60	25	mh	0	0.0
 B	mage/fire	60	1315	gear	0	17.55
 B	mage/fire	60	2140	mh	12917	5.586
@@ -42672,11 +38670,14 @@ B	mage/fire	60	15945	oh	0	3.1399999999999997
 B	mage/fire	60	22321	gear	0	1.3
 B	mage/fire	60	251932	mh	0	0.0
 B	mage/fire	60	253953	gear	0	24.54
-B	mage/fire	60	274759	gear	0	3.3
-B	mage/fire	60	276877	gear	0	17.904
-B	mage/fire	60	278921	gear	0	20.900000000000002
-B	mage/fire	60	281657	gear	0	2.2199999999999998
-B	mage/fire	60	284668	oh	0	-4.74
+B	mage/fire	60	271673	gear	0	0.088
+B	mage/fire	60	273137	oh	0	6.9
+B	mage/fire	60	276745	gear	0	10.728
+B	mage/fire	60	277980	oh	0	9.943999999999999
+B	mage/fire	60	278664	mh	0	100.636
+B	mage/fire	60	281539	gear	0	24.589999999999996
+B	mage/fire	60	284323	gear	0	0.6579999999999999
+B	mage/fire	60	287036	ranged	0	24.8208
 B	mage/arcane	12	25	mh	0	0.0
 B	mage/arcane	12	1315	gear	0	6.49
 B	mage/arcane	12	2140	mh	12917	7.13
@@ -42696,11 +38697,14 @@ B	mage/arcane	12	15945	oh	0	0.878
 B	mage/arcane	12	22321	gear	0	0.0
 B	mage/arcane	12	251932	mh	0	0.0
 B	mage/arcane	12	253953	gear	0	0.20750000000000002
-B	mage/arcane	12	274759	gear	0	3.5
-B	mage/arcane	12	276877	gear	0	1.3
-B	mage/arcane	12	278921	gear	0	26.599999999999998
-B	mage/arcane	12	281657	gear	0	2.52
-B	mage/arcane	12	284668	oh	0	2.105
+B	mage/arcane	12	271673	gear	0	0.001
+B	mage/arcane	12	273137	oh	0	4.257
+B	mage/arcane	12	276745	gear	0	8.839
+B	mage/arcane	12	277980	oh	0	0.672
+B	mage/arcane	12	278664	mh	0	94.46799999999999
+B	mage/arcane	12	281539	gear	0	2.564
+B	mage/arcane	12	284323	gear	0	0.1365
+B	mage/arcane	12	287036	ranged	0	41.364999999999995
 B	mage/arcane	25	25	mh	0	0.0
 B	mage/arcane	25	1315	gear	0	7.3999999999999995
 B	mage/arcane	25	2140	mh	12917	5.82
@@ -42720,11 +38724,14 @@ B	mage/arcane	25	15945	oh	0	1.12
 B	mage/arcane	25	22321	gear	0	0.0
 B	mage/arcane	25	251932	mh	0	0.0
 B	mage/arcane	25	253953	gear	0	2.0
-B	mage/arcane	25	274759	gear	0	3.5
-B	mage/arcane	25	276877	gear	0	4.960000000000001
-B	mage/arcane	25	278921	gear	0	20.900000000000002
-B	mage/arcane	25	281657	gear	0	2.16
-B	mage/arcane	25	284668	oh	0	0.76
+B	mage/arcane	25	271673	gear	0	0.0
+B	mage/arcane	25	273137	oh	0	3.9000000000000004
+B	mage/arcane	25	276745	gear	0	10.879999999999999
+B	mage/arcane	25	277980	oh	0	2.88
+B	mage/arcane	25	278664	mh	0	85.68
+B	mage/arcane	25	281539	gear	0	8.84
+B	mage/arcane	25	284323	gear	0	0.32
+B	mage/arcane	25	287036	ranged	0	20.864400000000003
 B	mage/arcane	34	25	mh	0	0.0
 B	mage/arcane	34	1315	gear	0	14.350000000000001
 B	mage/arcane	34	2140	mh	12917	5.52
@@ -42744,11 +38751,14 @@ B	mage/arcane	34	15945	oh	0	2.2
 B	mage/arcane	34	22321	gear	0	0.0
 B	mage/arcane	34	251932	mh	0	0.0
 B	mage/arcane	34	253953	gear	0	4.615
-B	mage/arcane	34	274759	gear	0	3.5
-B	mage/arcane	34	276877	gear	0	9.896
-B	mage/arcane	34	278921	gear	0	19.0
-B	mage/arcane	34	281657	gear	0	4.0200000000000005
-B	mage/arcane	34	284668	oh	0	0.4500000000000002
+B	mage/arcane	34	271673	gear	0	0.018
+B	mage/arcane	34	273137	oh	0	4.29
+B	mage/arcane	34	276745	gear	0	19.741999999999997
+B	mage/arcane	34	277980	oh	0	5.52
+B	mage/arcane	34	278664	mh	0	97.65
+B	mage/arcane	34	281539	gear	0	16.708
+B	mage/arcane	34	284323	gear	0	0.637
+B	mage/arcane	34	287036	ranged	0	8.36834
 B	mage/arcane	45	25	mh	0	0.0
 B	mage/arcane	45	1315	gear	0	15.2
 B	mage/arcane	45	2140	mh	12917	5.59
@@ -42768,11 +38778,14 @@ B	mage/arcane	45	15945	oh	0	2.3
 B	mage/arcane	45	22321	gear	0	0.0
 B	mage/arcane	45	251932	mh	0	0.0
 B	mage/arcane	45	253953	gear	0	4.38
-B	mage/arcane	45	274759	gear	0	3.5
-B	mage/arcane	45	276877	gear	0	10.152000000000001
-B	mage/arcane	45	278921	gear	0	19.0
-B	mage/arcane	45	281657	gear	0	4.4399999999999995
-B	mage/arcane	45	284668	oh	0	0.9500000000000002
+B	mage/arcane	45	271673	gear	0	0.016
+B	mage/arcane	45	273137	oh	0	4.23
+B	mage/arcane	45	276745	gear	0	21.904
+B	mage/arcane	45	277980	oh	0	5.64
+B	mage/arcane	45	278664	mh	0	100.85
+B	mage/arcane	45	281539	gear	0	17.496
+B	mage/arcane	45	284323	gear	0	0.694
+B	mage/arcane	45	287036	ranged	0	8.53886
 B	mage/arcane	55	25	mh	0	0.0
 B	mage/arcane	55	1315	gear	0	15.5
 B	mage/arcane	55	2140	mh	12917	5.71
@@ -42792,11 +38805,14 @@ B	mage/arcane	55	15945	oh	0	2.34
 B	mage/arcane	55	22321	gear	0	0.0
 B	mage/arcane	55	251932	mh	0	0.0
 B	mage/arcane	55	253953	gear	0	4.625
-B	mage/arcane	55	274759	gear	0	3.5
-B	mage/arcane	55	276877	gear	0	11.559999999999999
-B	mage/arcane	55	278921	gear	0	19.0
-B	mage/arcane	55	281657	gear	0	4.5600000000000005
-B	mage/arcane	55	284668	oh	0	1.1500000000000004
+B	mage/arcane	55	271673	gear	0	0.03
+B	mage/arcane	55	273137	oh	0	4.23
+B	mage/arcane	55	276745	gear	0	24.689999999999998
+B	mage/arcane	55	277980	oh	0	6.119999999999999
+B	mage/arcane	55	278664	mh	0	104.99
+B	mage/arcane	55	281539	gear	0	19.97
+B	mage/arcane	55	284323	gear	0	0.905
+B	mage/arcane	55	287036	ranged	0	17.1266
 B	mage/arcane	60	25	mh	0	0.0
 B	mage/arcane	60	1315	gear	0	14.85
 B	mage/arcane	60	2140	mh	12917	5.72
@@ -42816,11 +38832,14 @@ B	mage/arcane	60	15945	oh	0	2.2199999999999998
 B	mage/arcane	60	22321	gear	0	0.0
 B	mage/arcane	60	251932	mh	0	0.0
 B	mage/arcane	60	253953	gear	0	4.3
-B	mage/arcane	60	274759	gear	0	3.5
-B	mage/arcane	60	276877	gear	0	11.36
-B	mage/arcane	60	278921	gear	0	19.0
-B	mage/arcane	60	281657	gear	0	4.5
-B	mage/arcane	60	284668	oh	0	1.2000000000000002
+B	mage/arcane	60	271673	gear	0	0.04
+B	mage/arcane	60	273137	oh	0	4.08
+B	mage/arcane	60	276745	gear	0	25.08
+B	mage/arcane	60	277980	oh	0	5.76
+B	mage/arcane	60	278664	mh	0	103.99000000000001
+B	mage/arcane	60	281539	gear	0	19.599999999999998
+B	mage/arcane	60	284323	gear	0	0.98
+B	mage/arcane	60	287036	ranged	0	23.102800000000002
 B	warlock/affliction	12	25	mh	0	0.0
 B	warlock/affliction	12	1315	gear	0	5.27
 B	warlock/affliction	12	2140	mh	12917	6.26
@@ -42841,11 +38860,14 @@ B	warlock/affliction	12	18354	gear	0	0.0
 B	warlock/affliction	12	22321	gear	0	2.3
 B	warlock/affliction	12	251932	mh	0	0.0
 B	warlock/affliction	12	253953	gear	0	4.257499999999999
-B	warlock/affliction	12	274759	gear	0	2.9
-B	warlock/affliction	12	276877	gear	0	36.288
-B	warlock/affliction	12	278921	gear	0	22.8
-B	warlock/affliction	12	281657	gear	0	0.46799999999999997
-B	warlock/affliction	12	284668	oh	0	-1.65
+B	warlock/affliction	12	271673	gear	0	0.009
+B	warlock/affliction	12	273137	oh	0	4.83
+B	warlock/affliction	12	276745	gear	0	5.759
+B	warlock/affliction	12	277980	oh	0	4.32
+B	warlock/affliction	12	278664	mh	0	88.31799999999998
+B	warlock/affliction	12	281539	gear	0	11.669
+B	warlock/affliction	12	284323	gear	0	0.3185
+B	warlock/affliction	12	287036	ranged	0	190.854
 B	warlock/affliction	25	25	mh	0	0.0
 B	warlock/affliction	25	1315	gear	0	2.035
 B	warlock/affliction	25	2140	mh	12917	6.11
@@ -42866,11 +38888,14 @@ B	warlock/affliction	25	18354	gear	0	0.0
 B	warlock/affliction	25	22321	gear	0	2.3
 B	warlock/affliction	25	251932	mh	0	0.0
 B	warlock/affliction	25	253953	gear	0	1.3
-B	warlock/affliction	25	274759	gear	0	2.9
-B	warlock/affliction	25	276877	gear	0	31.439999999999998
-B	warlock/affliction	25	278921	gear	0	22.8
-B	warlock/affliction	25	281657	gear	0	0.29400000000000004
-B	warlock/affliction	25	284668	oh	0	-0.506
+B	warlock/affliction	25	271673	gear	0	0.0
+B	warlock/affliction	25	273137	oh	0	3.9899999999999998
+B	warlock/affliction	25	276745	gear	0	2.544
+B	warlock/affliction	25	277980	oh	0	1.48
+B	warlock/affliction	25	278664	mh	0	76.899
+B	warlock/affliction	25	281539	gear	0	4.08
+B	warlock/affliction	25	284323	gear	0	0.11
+B	warlock/affliction	25	287036	ranged	0	182.487
 B	warlock/affliction	34	25	mh	0	0.0
 B	warlock/affliction	34	1315	gear	0	3.65
 B	warlock/affliction	34	2140	mh	12917	6.13
@@ -42891,11 +38916,14 @@ B	warlock/affliction	34	18354	gear	0	0.0
 B	warlock/affliction	34	22321	gear	0	2.3
 B	warlock/affliction	34	251932	mh	0	0.0
 B	warlock/affliction	34	253953	gear	0	2.0
-B	warlock/affliction	34	274759	gear	0	2.9
-B	warlock/affliction	34	276877	gear	0	32.44
-B	warlock/affliction	34	278921	gear	0	22.8
-B	warlock/affliction	34	281657	gear	0	0.66
-B	warlock/affliction	34	284668	oh	0	-0.42000000000000004
+B	warlock/affliction	34	271673	gear	0	0.0
+B	warlock/affliction	34	273137	oh	0	4.199999999999999
+B	warlock/affliction	34	276745	gear	0	3.84
+B	warlock/affliction	34	277980	oh	0	2.12
+B	warlock/affliction	34	278664	mh	0	80.33999999999999
+B	warlock/affliction	34	281539	gear	0	5.61
+B	warlock/affliction	34	284323	gear	0	0.13
+B	warlock/affliction	34	287036	ranged	0	194.856
 B	warlock/affliction	45	25	mh	0	0.0
 B	warlock/affliction	45	1315	gear	0	3.29
 B	warlock/affliction	45	2140	mh	12917	5.589
@@ -42916,11 +38944,14 @@ B	warlock/affliction	45	18354	gear	0	0.0
 B	warlock/affliction	45	22321	gear	0	2.3
 B	warlock/affliction	45	251932	mh	0	0.0
 B	warlock/affliction	45	253953	gear	0	0.74
-B	warlock/affliction	45	274759	gear	0	2.9
-B	warlock/affliction	45	276877	gear	0	30.599999999999998
-B	warlock/affliction	45	278921	gear	0	20.900000000000002
-B	warlock/affliction	45	281657	gear	0	1.02
-B	warlock/affliction	45	284668	oh	0	0.22999999999999998
+B	warlock/affliction	45	271673	gear	0	0.0
+B	warlock/affliction	45	273137	oh	0	3.5220000000000002
+B	warlock/affliction	45	276745	gear	0	4.144
+B	warlock/affliction	45	277980	oh	0	0.948
+B	warlock/affliction	45	278664	mh	0	71.757
+B	warlock/affliction	45	281539	gear	0	2.771
+B	warlock/affliction	45	284323	gear	0	0.089
+B	warlock/affliction	45	287036	ranged	0	21.8722
 B	warlock/affliction	55	25	mh	0	0.0
 B	warlock/affliction	55	1315	gear	0	2.17
 B	warlock/affliction	55	2140	mh	12917	5.578
@@ -42941,11 +38972,14 @@ B	warlock/affliction	55	18354	gear	0	0.0
 B	warlock/affliction	55	22321	gear	0	2.3
 B	warlock/affliction	55	251932	mh	0	0.0
 B	warlock/affliction	55	253953	gear	0	0.73
-B	warlock/affliction	55	274759	gear	0	2.9
-B	warlock/affliction	55	276877	gear	0	30.5
-B	warlock/affliction	55	278921	gear	0	20.900000000000002
-B	warlock/affliction	55	281657	gear	0	0.5760000000000001
-B	warlock/affliction	55	284668	oh	0	0.03500000000000003
+B	warlock/affliction	55	271673	gear	0	0.0
+B	warlock/affliction	55	273137	oh	0	3.519
+B	warlock/affliction	55	276745	gear	0	2.784
+B	warlock/affliction	55	277980	oh	0	0.8959999999999999
+B	warlock/affliction	55	278664	mh	0	69.84
+B	warlock/affliction	55	281539	gear	0	2.567
+B	warlock/affliction	55	284323	gear	0	0.078
+B	warlock/affliction	55	287036	ranged	0	23.440800000000003
 B	warlock/affliction	60	25	mh	0	0.0
 B	warlock/affliction	60	1315	gear	0	2.8
 B	warlock/affliction	60	2140	mh	12917	5.569
@@ -42966,11 +39000,14 @@ B	warlock/affliction	60	18354	gear	0	0.0
 B	warlock/affliction	60	22321	gear	0	2.3
 B	warlock/affliction	60	251932	mh	0	0.0
 B	warlock/affliction	60	253953	gear	0	1.0
-B	warlock/affliction	60	274759	gear	0	2.9
-B	warlock/affliction	60	276877	gear	0	30.752
-B	warlock/affliction	60	278921	gear	0	20.900000000000002
-B	warlock/affliction	60	281657	gear	0	0.72
-B	warlock/affliction	60	284668	oh	0	-0.020000000000000018
+B	warlock/affliction	60	271673	gear	0	0.0
+B	warlock/affliction	60	273137	oh	0	3.6000000000000005
+B	warlock/affliction	60	276745	gear	0	3.024
+B	warlock/affliction	60	277980	oh	0	1.076
+B	warlock/affliction	60	278664	mh	0	70.659
+B	warlock/affliction	60	281539	gear	0	2.873
+B	warlock/affliction	60	284323	gear	0	0.069
+B	warlock/affliction	60	287036	ranged	0	23.2996
 B	warlock/demonology	12	25	mh	0	0.0
 B	warlock/demonology	12	1315	gear	0	2.1100000000000003
 B	warlock/demonology	12	2140	mh	12917	5.099
@@ -42991,11 +39028,14 @@ B	warlock/demonology	12	18354	gear	0	3.36
 B	warlock/demonology	12	22321	gear	0	5.1
 B	warlock/demonology	12	251932	mh	0	0.0
 B	warlock/demonology	12	253953	gear	0	4.38
-B	warlock/demonology	12	274759	gear	0	2.1
-B	warlock/demonology	12	276877	gear	0	24.137999999999998
-B	warlock/demonology	12	278921	gear	0	19.0
-B	warlock/demonology	12	281657	gear	0	0.20400000000000001
-B	warlock/demonology	12	284668	oh	0	-0.66
+B	warlock/demonology	12	271673	gear	0	0.008
+B	warlock/demonology	12	273137	oh	0	3.48
+B	warlock/demonology	12	276745	gear	0	2.44
+B	warlock/demonology	12	277980	oh	0	1.6760000000000002
+B	warlock/demonology	12	278664	mh	0	65.303
+B	warlock/demonology	12	281539	gear	0	4.651000000000001
+B	warlock/demonology	12	284323	gear	0	0.15100000000000002
+B	warlock/demonology	12	287036	ranged	0	12.6698
 B	warlock/demonology	25	25	mh	0	0.0
 B	warlock/demonology	25	1315	gear	0	5.4
 B	warlock/demonology	25	2140	mh	12917	5.18
@@ -43016,11 +39056,14 @@ B	warlock/demonology	25	18354	gear	0	6.3
 B	warlock/demonology	25	22321	gear	0	5.1
 B	warlock/demonology	25	251932	mh	0	0.0
 B	warlock/demonology	25	253953	gear	0	9.340000000000002
-B	warlock/demonology	25	274759	gear	0	2.1
-B	warlock/demonology	25	276877	gear	0	22.676000000000002
-B	warlock/demonology	25	278921	gear	0	19.0
-B	warlock/demonology	25	281657	gear	0	0.6000000000000001
-B	warlock/demonology	25	284668	oh	0	-1.4500000000000002
+B	warlock/demonology	25	271673	gear	0	0.028
+B	warlock/demonology	25	273137	oh	0	4.17
+B	warlock/demonology	25	276745	gear	0	5.572000000000001
+B	warlock/demonology	25	277980	oh	0	3.84
+B	warlock/demonology	25	278664	mh	0	74.26
+B	warlock/demonology	25	281539	gear	0	10.558
+B	warlock/demonology	25	284323	gear	0	0.362
+B	warlock/demonology	25	287036	ranged	0	22.7044
 B	warlock/demonology	34	25	mh	0	0.0
 B	warlock/demonology	34	1315	gear	0	7.450000000000001
 B	warlock/demonology	34	2140	mh	12917	5.27
@@ -43041,11 +39084,14 @@ B	warlock/demonology	34	18354	gear	0	7.5600000000000005
 B	warlock/demonology	34	22321	gear	0	5.1
 B	warlock/demonology	34	251932	mh	0	0.0
 B	warlock/demonology	34	253953	gear	0	9.935
-B	warlock/demonology	34	274759	gear	0	2.1
-B	warlock/demonology	34	276877	gear	0	20.958000000000002
-B	warlock/demonology	34	278921	gear	0	19.0
-B	warlock/demonology	34	281657	gear	0	1.62
-B	warlock/demonology	34	284668	oh	0	-0.2400000000000002
+B	warlock/demonology	34	271673	gear	0	0.034
+B	warlock/demonology	34	273137	oh	0	4.02
+B	warlock/demonology	34	276745	gear	0	9.966000000000001
+B	warlock/demonology	34	277980	oh	0	3.8000000000000003
+B	warlock/demonology	34	278664	mh	0	79.52000000000001
+B	warlock/demonology	34	281539	gear	0	11.424000000000001
+B	warlock/demonology	34	284323	gear	0	0.49100000000000005
+B	warlock/demonology	34	287036	ranged	0	36.441
 B	warlock/demonology	45	25	mh	0	0.0
 B	warlock/demonology	45	1315	gear	0	11.649999999999999
 B	warlock/demonology	45	2140	mh	12917	5.2
@@ -43066,11 +39112,14 @@ B	warlock/demonology	45	18354	gear	0	4.760000000000001
 B	warlock/demonology	45	22321	gear	0	5.1
 B	warlock/demonology	45	251932	mh	0	0.0
 B	warlock/demonology	45	253953	gear	0	10.575
-B	warlock/demonology	45	274759	gear	0	2.1
-B	warlock/demonology	45	276877	gear	0	29.404000000000003
-B	warlock/demonology	45	278921	gear	0	19.0
-B	warlock/demonology	45	281657	gear	0	2.2199999999999998
-B	warlock/demonology	45	284668	oh	0	-0.8499999999999996
+B	warlock/demonology	45	271673	gear	0	0.042
+B	warlock/demonology	45	273137	oh	0	4.83
+B	warlock/demonology	45	276745	gear	0	10.758000000000001
+B	warlock/demonology	45	277980	oh	0	5.68
+B	warlock/demonology	45	278664	mh	0	85.39
+B	warlock/demonology	45	281539	gear	0	15.072
+B	warlock/demonology	45	284323	gear	0	0.47300000000000003
+B	warlock/demonology	45	287036	ranged	0	32.5106
 B	warlock/demonology	55	25	mh	0	0.0
 B	warlock/demonology	55	1315	gear	0	8.85
 B	warlock/demonology	55	2140	mh	12917	5.14
@@ -43091,11 +39140,14 @@ B	warlock/demonology	55	18354	gear	0	4.06
 B	warlock/demonology	55	22321	gear	0	5.1
 B	warlock/demonology	55	251932	mh	0	0.0
 B	warlock/demonology	55	253953	gear	0	8.25
-B	warlock/demonology	55	274759	gear	0	2.1
-B	warlock/demonology	55	276877	gear	0	27.843999999999998
-B	warlock/demonology	55	278921	gear	0	19.0
-B	warlock/demonology	55	281657	gear	0	1.7399999999999998
-B	warlock/demonology	55	284668	oh	0	-0.44999999999999996
+B	warlock/demonology	55	271673	gear	0	0.032
+B	warlock/demonology	55	273137	oh	0	4.35
+B	warlock/demonology	55	276745	gear	0	8.128
+B	warlock/demonology	55	277980	oh	0	4.16
+B	warlock/demonology	55	278664	mh	0	78.33
+B	warlock/demonology	55	281539	gear	0	11.022000000000002
+B	warlock/demonology	55	284323	gear	0	0.34800000000000003
+B	warlock/demonology	55	287036	ranged	0	24.877
 B	warlock/demonology	60	25	mh	0	0.0
 B	warlock/demonology	60	1315	gear	0	8.350000000000001
 B	warlock/demonology	60	2140	mh	12917	5.053
@@ -43116,11 +39168,14 @@ B	warlock/demonology	60	18354	gear	0	3.36
 B	warlock/demonology	60	22321	gear	0	5.1
 B	warlock/demonology	60	251932	mh	0	0.0
 B	warlock/demonology	60	253953	gear	0	6.865
-B	warlock/demonology	60	274759	gear	0	2.1
-B	warlock/demonology	60	276877	gear	0	27.284
-B	warlock/demonology	60	278921	gear	0	19.0
-B	warlock/demonology	60	281657	gear	0	1.8599999999999999
-B	warlock/demonology	60	284668	oh	0	-0.050000000000000044
+B	warlock/demonology	60	271673	gear	0	0.03
+B	warlock/demonology	60	273137	oh	0	4.109999999999999
+B	warlock/demonology	60	276745	gear	0	6.978
+B	warlock/demonology	60	277980	oh	0	3.172
+B	warlock/demonology	60	278664	mh	0	74.293
+B	warlock/demonology	60	281539	gear	0	8.121
+B	warlock/demonology	60	284323	gear	0	0.248
+B	warlock/demonology	60	287036	ranged	0	20.1076
 B	warlock/destruction	12	25	mh	0	0.0
 B	warlock/destruction	12	1315	gear	0	1.2
 B	warlock/destruction	12	2140	mh	12917	5.057
@@ -43141,11 +39196,14 @@ B	warlock/destruction	12	18354	gear	0	4.06
 B	warlock/destruction	12	22321	gear	0	2.0
 B	warlock/destruction	12	251932	mh	0	0.0
 B	warlock/destruction	12	253953	gear	0	4.547499999999999
-B	warlock/destruction	12	274759	gear	0	1.9
-B	warlock/destruction	12	276877	gear	0	23.644000000000002
-B	warlock/destruction	12	278921	gear	0	19.0
-B	warlock/destruction	12	281657	gear	0	0.0
-B	warlock/destruction	12	284668	oh	0	-0.6
+B	warlock/destruction	12	271673	gear	0	0.009
+B	warlock/destruction	12	273137	oh	0	3.36
+B	warlock/destruction	12	276745	gear	0	1.263
+B	warlock/destruction	12	277980	oh	0	1.188
+B	warlock/destruction	12	278664	mh	0	62.407
+B	warlock/destruction	12	281539	gear	0	3.2880000000000003
+B	warlock/destruction	12	284323	gear	0	0.11549999999999999
+B	warlock/destruction	12	287036	ranged	0	26.3406
 B	warlock/destruction	25	25	mh	0	0.0
 B	warlock/destruction	25	1315	gear	0	2.77
 B	warlock/destruction	25	2140	mh	12917	5.1
@@ -43166,11 +39224,14 @@ B	warlock/destruction	25	18354	gear	0	3.22
 B	warlock/destruction	25	22321	gear	0	2.0
 B	warlock/destruction	25	251932	mh	0	0.0
 B	warlock/destruction	25	253953	gear	0	3.0500000000000003
-B	warlock/destruction	25	274759	gear	0	1.9
-B	warlock/destruction	25	276877	gear	0	22.884
-B	warlock/destruction	25	278921	gear	0	19.0
-B	warlock/destruction	25	281657	gear	0	0.8999999999999999
-B	warlock/destruction	25	284668	oh	0	0.26
+B	warlock/destruction	25	271673	gear	0	0.0
+B	warlock/destruction	25	273137	oh	0	3.156
+B	warlock/destruction	25	276745	gear	0	4.0
+B	warlock/destruction	25	277980	oh	0	0.8160000000000001
+B	warlock/destruction	25	278664	mh	0	65.394
+B	warlock/destruction	25	281539	gear	0	2.584
+B	warlock/destruction	25	284323	gear	0	0.1
+B	warlock/destruction	25	287036	ranged	0	15.7322
 B	warlock/destruction	34	25	mh	0	0.0
 B	warlock/destruction	34	1315	gear	0	5.42
 B	warlock/destruction	34	2140	mh	12917	5.0
@@ -43191,11 +39252,14 @@ B	warlock/destruction	34	18354	gear	0	7.840000000000001
 B	warlock/destruction	34	22321	gear	0	2.0
 B	warlock/destruction	34	251932	mh	0	0.0
 B	warlock/destruction	34	253953	gear	0	7.08
-B	warlock/destruction	34	274759	gear	0	1.9
-B	warlock/destruction	34	276877	gear	0	12.994
-B	warlock/destruction	34	278921	gear	0	19.0
-B	warlock/destruction	34	281657	gear	0	1.7999999999999998
-B	warlock/destruction	34	284668	oh	0	0.8200000000000001
+B	warlock/destruction	34	271673	gear	0	0.0
+B	warlock/destruction	34	273137	oh	0	3.276
+B	warlock/destruction	34	276745	gear	0	4.8
+B	warlock/destruction	34	277980	oh	0	0.736
+B	warlock/destruction	34	278664	mh	0	66.324
+B	warlock/destruction	34	281539	gear	0	1.564
+B	warlock/destruction	34	284323	gear	0	0.0
+B	warlock/destruction	34	287036	ranged	0	13.8404
 B	warlock/destruction	45	25	mh	0	0.0
 B	warlock/destruction	45	1315	gear	0	4.5
 B	warlock/destruction	45	2140	mh	12917	5.12
@@ -43216,11 +39280,14 @@ B	warlock/destruction	45	18354	gear	0	11.479999999999999
 B	warlock/destruction	45	22321	gear	0	2.0
 B	warlock/destruction	45	251932	mh	0	0.0
 B	warlock/destruction	45	253953	gear	0	9.02
-B	warlock/destruction	45	274759	gear	0	1.9
-B	warlock/destruction	45	276877	gear	0	6.18
-B	warlock/destruction	45	278921	gear	0	19.0
-B	warlock/destruction	45	281657	gear	0	1.7999999999999998
-B	warlock/destruction	45	284668	oh	0	1.34
+B	warlock/destruction	45	271673	gear	0	0.0
+B	warlock/destruction	45	273137	oh	0	3.0
+B	warlock/destruction	45	276745	gear	0	6.72
+B	warlock/destruction	45	277980	oh	0	0.48
+B	warlock/destruction	45	278664	mh	0	68.02
+B	warlock/destruction	45	281539	gear	0	2.04
+B	warlock/destruction	45	284323	gear	0	0.12
+B	warlock/destruction	45	287036	ranged	0	22.3396
 B	warlock/destruction	55	25	mh	0	0.0
 B	warlock/destruction	55	1315	gear	0	6.85
 B	warlock/destruction	55	2140	mh	12917	5.17
@@ -43241,11 +39308,14 @@ B	warlock/destruction	55	18354	gear	0	9.66
 B	warlock/destruction	55	22321	gear	0	2.0
 B	warlock/destruction	55	251932	mh	0	0.0
 B	warlock/destruction	55	253953	gear	0	10.09
-B	warlock/destruction	55	274759	gear	0	1.9
-B	warlock/destruction	55	276877	gear	0	13.639999999999999
-B	warlock/destruction	55	278921	gear	0	19.0
-B	warlock/destruction	55	281657	gear	0	1.7399999999999998
-B	warlock/destruction	55	284668	oh	0	0.1100000000000001
+B	warlock/destruction	55	271673	gear	0	0.0
+B	warlock/destruction	55	273137	oh	0	3.75
+B	warlock/destruction	55	276745	gear	0	7.359999999999999
+B	warlock/destruction	55	277980	oh	0	2.68
+B	warlock/destruction	55	278664	mh	0	74.86
+B	warlock/destruction	55	281539	gear	0	7.140000000000001
+B	warlock/destruction	55	284323	gear	0	0.17
+B	warlock/destruction	55	287036	ranged	0	26.9214
 B	warlock/destruction	60	25	mh	0	0.0
 B	warlock/destruction	60	1315	gear	0	8.899999999999999
 B	warlock/destruction	60	2140	mh	12917	5.15
@@ -43266,11 +39336,14 @@ B	warlock/destruction	60	18354	gear	0	8.54
 B	warlock/destruction	60	22321	gear	0	2.0
 B	warlock/destruction	60	251932	mh	0	0.0
 B	warlock/destruction	60	253953	gear	0	10.21
-B	warlock/destruction	60	274759	gear	0	1.9
-B	warlock/destruction	60	276877	gear	0	15.549999999999997
-B	warlock/destruction	60	278921	gear	0	19.0
-B	warlock/destruction	60	281657	gear	0	2.16
-B	warlock/destruction	60	284668	oh	0	0.16999999999999993
+B	warlock/destruction	60	271673	gear	0	0.0
+B	warlock/destruction	60	273137	oh	0	4.05
+B	warlock/destruction	60	276745	gear	0	8.16
+B	warlock/destruction	60	277980	oh	0	3.4
+B	warlock/destruction	60	278664	mh	0	77.91
+B	warlock/destruction	60	281539	gear	0	8.5
+B	warlock/destruction	60	284323	gear	0	0.15
+B	warlock/destruction	60	287036	ranged	0	19.6826
 B	druid/balance	12	1315	gear	0	4.81
 B	druid/balance	12	1808	gear	0	1.85
 B	druid/balance	12	1990	mh	12909	32.778
@@ -43302,14 +39375,14 @@ B	druid/balance	12	22397	ranged	0	0.0
 B	druid/balance	12	251932	mh	0	0.0
 B	druid/balance	12	253953	gear	0	4.875
 B	druid/balance	12	263405	gear	0	0.9750000000000001
-B	druid/balance	12	273297	mh	0	2.1
-B	druid/balance	12	274759	gear	0	3.5
-B	druid/balance	12	276877	gear	0	7.600000000000001
-B	druid/balance	12	278002	mh	0	0.4
-B	druid/balance	12	278921	gear	0	19.0
-B	druid/balance	12	280307	gear	12734	13.425
-B	druid/balance	12	281657	gear	0	0.324
-B	druid/balance	12	284668	oh	0	-1.0
+B	druid/balance	12	271673	gear	0	0.05
+B	druid/balance	12	273137	oh	0	4.2
+B	druid/balance	12	274756	gear	0	8.125
+B	druid/balance	12	276745	gear	0	5.214
+B	druid/balance	12	277980	oh	0	3.8000000000000003
+B	druid/balance	12	278664	mh	0	72.584
+B	druid/balance	12	281539	gear	0	10.900000000000002
+B	druid/balance	12	284323	gear	0	0.475
 B	druid/balance	25	1315	gear	0	4.25
 B	druid/balance	25	1808	gear	0	0.814
 B	druid/balance	25	1990	mh	12909	31.25
@@ -43341,14 +39414,14 @@ B	druid/balance	25	22397	ranged	0	0.0
 B	druid/balance	25	251932	mh	0	0.0
 B	druid/balance	25	253953	gear	0	2.385
 B	druid/balance	25	263405	gear	0	0.429
-B	druid/balance	25	273297	mh	0	1.02
-B	druid/balance	25	274759	gear	0	3.5
-B	druid/balance	25	276877	gear	0	3.3920000000000003
-B	druid/balance	25	278002	mh	0	0.2
-B	druid/balance	25	278921	gear	0	19.0
-B	druid/balance	25	280307	gear	12756	13.227
-B	druid/balance	25	281657	gear	0	0.8999999999999999
-B	druid/balance	25	284668	oh	0	-0.54
+B	druid/balance	25	271673	gear	0	0.022
+B	druid/balance	25	273137	oh	0	3.6
+B	druid/balance	25	274756	gear	0	3.887
+B	druid/balance	25	276745	gear	0	3.834
+B	druid/balance	25	277980	oh	0	1.744
+B	druid/balance	25	278664	mh	0	66.666
+B	druid/balance	25	281539	gear	0	4.694000000000001
+B	druid/balance	25	284323	gear	0	0.179
 B	druid/balance	34	1315	gear	0	2.81
 B	druid/balance	34	1808	gear	0	0.296
 B	druid/balance	34	1990	mh	12907	30.67
@@ -43380,14 +39453,14 @@ B	druid/balance	34	22397	ranged	0	0.0
 B	druid/balance	34	251932	mh	0	0.0
 B	druid/balance	34	253953	gear	0	0.9999999999999999
 B	druid/balance	34	263405	gear	0	0.156
-B	druid/balance	34	273297	mh	0	0.424
-B	druid/balance	34	274759	gear	0	3.5
-B	druid/balance	34	276877	gear	0	2.5680000000000005
-B	druid/balance	34	278002	mh	0	0.086
-B	druid/balance	34	278921	gear	0	19.0
-B	druid/balance	34	280307	gear	12734	12.228
-B	druid/balance	34	281657	gear	0	0.78
-B	druid/balance	34	284668	oh	0	0.33000000000000007
+B	druid/balance	34	271673	gear	0	0.008
+B	druid/balance	34	273137	oh	0	3.258
+B	druid/balance	34	274756	gear	0	1.5859999999999999
+B	druid/balance	34	276745	gear	0	4.952000000000001
+B	druid/balance	34	277980	oh	0	1.3279999999999998
+B	druid/balance	34	278664	mh	0	67.582
+B	druid/balance	34	281539	gear	0	4.430000000000001
+B	druid/balance	34	284323	gear	0	0.21200000000000002
 B	druid/balance	45	1315	gear	0	3.6500000000000004
 B	druid/balance	45	1808	gear	0	0.814
 B	druid/balance	45	1990	mh	12907	30.84
@@ -43419,14 +39492,14 @@ B	druid/balance	45	22397	ranged	0	0.0
 B	druid/balance	45	251932	mh	0	0.0
 B	druid/balance	45	253953	gear	0	1.485
 B	druid/balance	45	263405	gear	0	0.429
-B	druid/balance	45	273297	mh	0	0.6599999999999999
-B	druid/balance	45	274759	gear	0	3.5
-B	druid/balance	45	276877	gear	0	3.224
-B	druid/balance	45	278002	mh	0	0.11
-B	druid/balance	45	278921	gear	0	19.0
-B	druid/balance	45	280307	gear	12734	12.627
-B	druid/balance	45	281657	gear	0	1.02
-B	druid/balance	45	284668	oh	0	0.6099999999999999
+B	druid/balance	45	271673	gear	0	0.022
+B	druid/balance	45	273137	oh	0	3.33
+B	druid/balance	45	274756	gear	0	2.7169999999999996
+B	druid/balance	45	276745	gear	0	5.978
+B	druid/balance	45	277980	oh	0	1.48
+B	druid/balance	45	278664	mh	0	68.64
+B	druid/balance	45	281539	gear	0	5.102
+B	druid/balance	45	284323	gear	0	0.293
 B	druid/balance	55	1315	gear	0	4.8999999999999995
 B	druid/balance	55	1808	gear	0	0.74
 B	druid/balance	55	1990	mh	12909	31.11
@@ -43458,14 +39531,14 @@ B	druid/balance	55	22397	ranged	0	0.0
 B	druid/balance	55	251932	mh	0	0.0
 B	druid/balance	55	253953	gear	0	1.6500000000000001
 B	druid/balance	55	263405	gear	0	0.39
-B	druid/balance	55	273297	mh	0	0.72
-B	druid/balance	55	274759	gear	0	3.5
-B	druid/balance	55	276877	gear	0	3.0000000000000004
-B	druid/balance	55	278002	mh	0	0.13
-B	druid/balance	55	278921	gear	0	19.0
-B	druid/balance	55	280307	gear	12734	12.57
-B	druid/balance	55	281657	gear	0	1.44
-B	druid/balance	55	284668	oh	0	0.4700000000000001
+B	druid/balance	55	271673	gear	0	0.02
+B	druid/balance	55	273137	oh	0	3.39
+B	druid/balance	55	274756	gear	0	2.86
+B	druid/balance	55	276745	gear	0	6.22
+B	druid/balance	55	277980	oh	0	1.44
+B	druid/balance	55	278664	mh	0	69.0
+B	druid/balance	55	281539	gear	0	4.53
+B	druid/balance	55	284323	gear	0	0.23
 B	druid/balance	60	1315	gear	0	6.45
 B	druid/balance	60	1808	gear	0	1.036
 B	druid/balance	60	1990	mh	12907	31.959999999999997
@@ -43497,14 +39570,14 @@ B	druid/balance	60	22397	ranged	0	0.0
 B	druid/balance	60	251932	mh	0	0.0
 B	druid/balance	60	253953	gear	0	1.99
 B	druid/balance	60	263405	gear	0	0.546
-B	druid/balance	60	273297	mh	0	0.88
-B	druid/balance	60	274759	gear	0	3.5
-B	druid/balance	60	276877	gear	0	3.896
-B	druid/balance	60	278002	mh	0	0.15
-B	druid/balance	60	278921	gear	0	19.0
-B	druid/balance	60	280307	gear	12734	12.798
-B	druid/balance	60	281657	gear	0	1.98
-B	druid/balance	60	284668	oh	0	0.77
+B	druid/balance	60	271673	gear	0	0.028
+B	druid/balance	60	273137	oh	0	3.45
+B	druid/balance	60	274756	gear	0	3.588
+B	druid/balance	60	276745	gear	0	8.772
+B	druid/balance	60	277980	oh	0	1.7999999999999998
+B	druid/balance	60	278664	mh	0	72.88
+B	druid/balance	60	281539	gear	0	5.968
+B	druid/balance	60	284323	gear	0	0.33199999999999996
 B	druid/restoration	12	1315	gear	0	3.71
 B	druid/restoration	12	1808	gear	0	0.962
 B	druid/restoration	12	1990	mh	12909	31.378
@@ -43536,14 +39609,14 @@ B	druid/restoration	12	22397	ranged	0	0.0
 B	druid/restoration	12	251932	mh	0	0.0
 B	druid/restoration	12	253953	gear	0	3.055
 B	druid/restoration	12	263405	gear	0	0.507
-B	druid/restoration	12	273297	mh	0	1.3
-B	druid/restoration	12	274759	gear	0	3.2
-B	druid/restoration	12	276877	gear	0	4.5200000000000005
-B	druid/restoration	12	278002	mh	0	0.26
-B	druid/restoration	12	278921	gear	0	19.0
-B	druid/restoration	12	280307	gear	12734	12.741
-B	druid/restoration	12	281657	gear	0	0.44399999999999995
-B	druid/restoration	12	284668	oh	0	-1.1540000000000001
+B	druid/restoration	12	271673	gear	0	0.026
+B	druid/restoration	12	273137	oh	0	3.7800000000000002
+B	druid/restoration	12	274756	gear	0	4.901
+B	druid/restoration	12	276745	gear	0	3.3339999999999996
+B	druid/restoration	12	277980	oh	0	2.364
+B	druid/restoration	12	278664	mh	0	67.475
+B	druid/restoration	12	281539	gear	0	6.433
+B	druid/restoration	12	284323	gear	0	0.24
 B	druid/restoration	25	1315	gear	0	4.9
 B	druid/restoration	25	1808	gear	0	0.74
 B	druid/restoration	25	1990	mh	12909	31.68
@@ -43575,14 +39648,14 @@ B	druid/restoration	25	22397	ranged	0	0.0
 B	druid/restoration	25	251932	mh	0	0.0
 B	druid/restoration	25	253953	gear	0	2.5500000000000003
 B	druid/restoration	25	263405	gear	0	0.39
-B	druid/restoration	25	273297	mh	0	1.08
-B	druid/restoration	25	274759	gear	0	3.2
-B	druid/restoration	25	276877	gear	0	4.24
-B	druid/restoration	25	278002	mh	0	0.22
-B	druid/restoration	25	278921	gear	0	19.0
-B	druid/restoration	25	280307	gear	12756	14.29
-B	druid/restoration	25	281657	gear	0	1.08
-B	druid/restoration	25	284668	oh	0	-0.22000000000000008
+B	druid/restoration	25	271673	gear	0	0.02
+B	druid/restoration	25	273137	oh	0	3.66
+B	druid/restoration	25	274756	gear	0	4.029999999999999
+B	druid/restoration	25	276745	gear	0	5.58
+B	druid/restoration	25	277980	oh	0	2.24
+B	druid/restoration	25	278664	mh	0	70.34
+B	druid/restoration	25	281539	gear	0	6.4
+B	druid/restoration	25	284323	gear	0	0.25
 B	druid/restoration	34	1315	gear	0	6.15
 B	druid/restoration	34	1808	gear	0	0.6659999999999999
 B	druid/restoration	34	1990	mh	12907	32.97
@@ -43614,14 +39687,14 @@ B	druid/restoration	34	22397	ranged	0	0.0
 B	druid/restoration	34	251932	mh	0	0.0
 B	druid/restoration	34	253953	gear	0	2.415
 B	druid/restoration	34	263405	gear	0	0.351
-B	druid/restoration	34	273297	mh	0	1.02
-B	druid/restoration	34	274759	gear	0	3.2
-B	druid/restoration	34	276877	gear	0	5.335999999999999
-B	druid/restoration	34	278002	mh	0	0.21
-B	druid/restoration	34	278921	gear	0	19.0
-B	druid/restoration	34	280307	gear	12756	14.232999999999999
-B	druid/restoration	34	281657	gear	0	1.62
-B	druid/restoration	34	284668	oh	0	0.030000000000000027
+B	druid/restoration	34	271673	gear	0	0.018
+B	druid/restoration	34	273137	oh	0	3.63
+B	druid/restoration	34	274756	gear	0	3.783
+B	druid/restoration	34	276745	gear	0	9.502
+B	druid/restoration	34	277980	oh	0	2.8
+B	druid/restoration	34	278664	mh	0	76.97
+B	druid/restoration	34	281539	gear	0	8.888
+B	druid/restoration	34	284323	gear	0	0.397
 B	druid/restoration	45	1315	gear	0	6.6
 B	druid/restoration	45	1808	gear	0	0.74
 B	druid/restoration	45	1990	mh	12907	33.1
@@ -43653,14 +39726,14 @@ B	druid/restoration	45	22397	ranged	0	0.0
 B	druid/restoration	45	251932	mh	0	0.0
 B	druid/restoration	45	253953	gear	0	2.15
 B	druid/restoration	45	263405	gear	0	0.39
-B	druid/restoration	45	273297	mh	0	0.9199999999999999
-B	druid/restoration	45	274759	gear	0	3.2
-B	druid/restoration	45	276877	gear	0	4.88
-B	druid/restoration	45	278002	mh	0	0.18
-B	druid/restoration	45	278921	gear	0	19.0
-B	druid/restoration	45	280307	gear	12756	14.29
-B	druid/restoration	45	281657	gear	0	1.92
-B	druid/restoration	45	284668	oh	0	0.3400000000000001
+B	druid/restoration	45	271673	gear	0	0.02
+B	druid/restoration	45	273137	oh	0	3.54
+B	druid/restoration	45	274756	gear	0	3.51
+B	druid/restoration	45	276745	gear	0	10.06
+B	druid/restoration	45	277980	oh	0	2.48
+B	druid/restoration	45	278664	mh	0	76.74
+B	druid/restoration	45	281539	gear	0	8.1
+B	druid/restoration	45	284323	gear	0	0.39
 B	druid/restoration	55	1315	gear	0	6.3500000000000005
 B	druid/restoration	55	1808	gear	0	0.962
 B	druid/restoration	55	1990	mh	12907	32.15
@@ -43692,14 +39765,14 @@ B	druid/restoration	55	22397	ranged	0	0.0
 B	druid/restoration	55	251932	mh	0	0.0
 B	druid/restoration	55	253953	gear	0	2.1550000000000002
 B	druid/restoration	55	263405	gear	0	0.507
-B	druid/restoration	55	273297	mh	0	0.9400000000000001
-B	druid/restoration	55	274759	gear	0	3.2
-B	druid/restoration	55	276877	gear	0	4.312
-B	druid/restoration	55	278002	mh	0	0.17
-B	druid/restoration	55	278921	gear	0	19.0
-B	druid/restoration	55	280307	gear	12756	14.460999999999999
-B	druid/restoration	55	281657	gear	0	1.8599999999999999
-B	druid/restoration	55	284668	oh	0	0.30999999999999983
+B	druid/restoration	55	271673	gear	0	0.026
+B	druid/restoration	55	273137	oh	0	3.51
+B	druid/restoration	55	274756	gear	0	3.731
+B	druid/restoration	55	276745	gear	0	8.854
+B	druid/restoration	55	277980	oh	0	2.08
+B	druid/restoration	55	278664	mh	0	73.83
+B	druid/restoration	55	281539	gear	0	6.756
+B	druid/restoration	55	284323	gear	0	0.349
 B	druid/restoration	60	1315	gear	0	8.05
 B	druid/restoration	60	1808	gear	0	0.888
 B	druid/restoration	60	1990	mh	12907	33.9
@@ -43731,14 +39804,14 @@ B	druid/restoration	60	22397	ranged	0	0.0
 B	druid/restoration	60	251932	mh	0	0.0
 B	druid/restoration	60	253953	gear	0	1.72
 B	druid/restoration	60	263405	gear	0	0.468
-B	druid/restoration	60	273297	mh	0	0.76
-B	druid/restoration	60	274759	gear	0	3.2
-B	druid/restoration	60	276877	gear	0	4.328
-B	druid/restoration	60	278002	mh	0	0.13
-B	druid/restoration	60	278921	gear	0	19.0
-B	druid/restoration	60	280307	gear	12734	12.684
-B	druid/restoration	60	281657	gear	0	2.7
-B	druid/restoration	60	284668	oh	0	1.1099999999999999
+B	druid/restoration	60	271673	gear	0	0.024
+B	druid/restoration	60	273137	oh	0	3.39
+B	druid/restoration	60	274756	gear	0	3.0940000000000003
+B	druid/restoration	60	276745	gear	0	12.136
+B	druid/restoration	60	277980	oh	0	2.04
+B	druid/restoration	60	278664	mh	0	78.06
+B	druid/restoration	60	281539	gear	0	7.204
+B	druid/restoration	60	284323	gear	0	0.406
 B	druid/feral	12	1315	gear	0	13.5
 B	druid/feral	12	1808	gear	0	3.7
 B	druid/feral	12	1990	mh	12725	190.201
@@ -43770,14 +39843,14 @@ B	druid/feral	12	22397	ranged	0	16.5
 B	druid/feral	12	251932	mh	0	8.875
 B	druid/feral	12	253953	gear	0	5.65
 B	druid/feral	12	263405	gear	0	4.43
-B	druid/feral	12	273297	mh	0	110.835
-B	druid/feral	12	274759	gear	0	3.1
-B	druid/feral	12	276877	gear	0	10.120000000000001
-B	druid/feral	12	278002	mh	0	43.345
-B	druid/feral	12	278921	gear	0	16.0
-B	druid/feral	12	280307	gear	12725	14.33
-B	druid/feral	12	281657	gear	0	12.0
-B	druid/feral	12	284668	oh	0	-0.8300000000000001
+B	druid/feral	12	271673	gear	0	0.1
+B	druid/feral	12	273137	oh	0	1.17
+B	druid/feral	12	274756	gear	0	14.040000000000003
+B	druid/feral	12	276745	gear	0	18.62
+B	druid/feral	12	277980	oh	0	4.24
+B	druid/feral	12	278664	mh	0	354.53099999999995
+B	druid/feral	12	281539	gear	0	14.49
+B	druid/feral	12	284323	gear	0	0.93
 B	druid/feral	25	1315	gear	0	6.45
 B	druid/feral	25	1808	gear	0	1.406
 B	druid/feral	25	1990	mh	12727	161.80900000000003
@@ -43809,14 +39882,14 @@ B	druid/feral	25	22397	ranged	0	16.5
 B	druid/feral	25	251932	mh	0	7.375
 B	druid/feral	25	253953	gear	0	0.665
 B	druid/feral	25	263405	gear	0	4.301
-B	druid/feral	25	273297	mh	0	90.355
-B	druid/feral	25	274759	gear	0	3.1
-B	druid/feral	25	276877	gear	0	1.504
-B	druid/feral	25	278002	mh	0	35.695
-B	druid/feral	25	278921	gear	0	16.0
-B	druid/feral	25	280307	gear	12727	13.543000000000001
-B	druid/feral	25	281657	gear	0	15.6
-B	druid/feral	25	284668	oh	0	0.24
+B	druid/feral	25	271673	gear	0	0.038
+B	druid/feral	25	273137	oh	0	0.0
+B	druid/feral	25	274756	gear	0	12.363
+B	druid/feral	25	276745	gear	0	8.937999999999999
+B	druid/feral	25	277980	oh	0	0.144
+B	druid/feral	25	278664	mh	0	279.245
+B	druid/feral	25	281539	gear	0	1.79
+B	druid/feral	25	284323	gear	0	0.283
 B	druid/feral	34	1315	gear	0	6.0
 B	druid/feral	34	1808	gear	0	1.258
 B	druid/feral	34	1990	mh	12727	148.423
@@ -43848,14 +39921,14 @@ B	druid/feral	34	22397	ranged	0	16.5
 B	druid/feral	34	251932	mh	0	6.625
 B	druid/feral	34	253953	gear	0	0.5950000000000001
 B	druid/feral	34	263405	gear	0	4.543
-B	druid/feral	34	273297	mh	0	81.165
-B	druid/feral	34	274759	gear	0	3.1
-B	druid/feral	34	276877	gear	0	1.2240000000000002
-B	druid/feral	34	278002	mh	0	32.065
-B	druid/feral	34	278921	gear	0	16.0
-B	druid/feral	34	280307	gear	12727	14.549
-B	druid/feral	34	281657	gear	0	16.86
-B	druid/feral	34	284668	oh	0	0.3
+B	druid/feral	34	271673	gear	0	0.034
+B	druid/feral	34	273137	oh	0	0.0
+B	druid/feral	34	274756	gear	0	14.209
+B	druid/feral	34	276745	gear	0	7.998000000000001
+B	druid/feral	34	277980	oh	0	0.068
+B	druid/feral	34	278664	mh	0	250.65999999999997
+B	druid/feral	34	281539	gear	0	1.343
+B	druid/feral	34	284323	gear	0	0.23800000000000004
 B	druid/feral	45	1315	gear	0	13.9
 B	druid/feral	45	1808	gear	0	1.998
 B	druid/feral	45	1990	mh	12727	140.87900000000002
@@ -43887,14 +39960,14 @@ B	druid/feral	45	22397	ranged	0	16.5
 B	druid/feral	45	251932	mh	0	6.125
 B	druid/feral	45	253953	gear	0	7.045
 B	druid/feral	45	263405	gear	0	5.453
-B	druid/feral	45	273297	mh	0	77.70500000000001
-B	druid/feral	45	274759	gear	0	3.1
-B	druid/feral	45	276877	gear	0	9.048
-B	druid/feral	45	278002	mh	0	30.255
-B	druid/feral	45	278921	gear	0	16.0
-B	druid/feral	45	280307	gear	12727	16.939
-B	druid/feral	45	281657	gear	0	19.919999999999998
-B	druid/feral	45	284668	oh	0	-1.3299999999999998
+B	druid/feral	45	271673	gear	0	0.054
+B	druid/feral	45	273137	oh	0	1.83
+B	druid/feral	45	274756	gear	0	26.689
+B	druid/feral	45	276745	gear	0	10.426
+B	druid/feral	45	277980	oh	0	4.88
+B	druid/feral	45	278664	mh	0	247.829
+B	druid/feral	45	281539	gear	0	12.043999999999999
+B	druid/feral	45	284323	gear	0	0.351
 B	druid/feral	55	1315	gear	0	16.55
 B	druid/feral	55	1808	gear	0	2.516
 B	druid/feral	55	1990	mh	12752	126.953
@@ -43926,14 +39999,14 @@ B	druid/feral	55	22397	ranged	0	16.5
 B	druid/feral	55	251932	mh	0	5.375
 B	druid/feral	55	253953	gear	0	10.69
 B	druid/feral	55	263405	gear	0	5.726000000000001
-B	druid/feral	55	273297	mh	0	70.055
-B	druid/feral	55	274759	gear	0	3.1
-B	druid/feral	55	276877	gear	0	13.575999999999999
-B	druid/feral	55	278002	mh	0	26.964999999999996
-B	druid/feral	55	278921	gear	0	16.0
-B	druid/feral	55	280307	gear	12727	17.338
-B	druid/feral	55	281657	gear	0	19.619999999999997
-B	druid/feral	55	284668	oh	0	-3.17
+B	druid/feral	55	271673	gear	0	0.068
+B	druid/feral	55	273137	oh	0	2.8499999999999996
+B	druid/feral	55	274756	gear	0	31.928
+B	druid/feral	55	276745	gear	0	10.172
+B	druid/feral	55	277980	oh	0	7.6
+B	druid/feral	55	278664	mh	0	226.89299999999997
+B	druid/feral	55	281539	gear	0	18.258
+B	druid/feral	55	284323	gear	0	0.44200000000000006
 B	druid/feral	60	1315	gear	0	26.55
 B	druid/feral	60	1808	gear	0	3.9219999999999997
 B	druid/feral	60	1990	mh	12752	125.64
@@ -43965,14 +40038,14 @@ B	druid/feral	60	22397	ranged	0	16.5
 B	druid/feral	60	251932	mh	0	5.0
 B	druid/feral	60	253953	gear	0	16.855
 B	druid/feral	60	263405	gear	0	6.667
-B	druid/feral	60	273297	mh	0	68.06
-B	druid/feral	60	274759	gear	0	3.1
-B	druid/feral	60	276877	gear	0	21.392
-B	druid/feral	60	278002	mh	0	25.7
-B	druid/feral	60	278921	gear	0	16.0
-B	druid/feral	60	280307	gear	12721	22.621000000000002
-B	druid/feral	60	281657	gear	0	22.320000000000004
-B	druid/feral	60	284668	oh	0	-5.1
+B	druid/feral	60	271673	gear	0	0.106
+B	druid/feral	60	273137	oh	0	4.5
+B	druid/feral	60	274756	gear	0	42.601000000000006
+B	druid/feral	60	276745	gear	0	16.454
+B	druid/feral	60	277980	oh	0	12.0
+B	druid/feral	60	278664	mh	0	231.61
+B	druid/feral	60	281539	gear	0	28.786
+B	druid/feral	60	284323	gear	0	0.689
 B	druid/bear	12	1315	gear	0	11.0
 B	druid/bear	12	1808	gear	0	3.9219999999999997
 B	druid/bear	12	1990	mh	12732	182.028
@@ -44004,14 +40077,14 @@ B	druid/bear	12	22397	ranged	0	0.0
 B	druid/bear	12	251932	mh	0	8.5
 B	druid/bear	12	253953	gear	0	6.555
 B	druid/bear	12	263405	gear	0	4.547
-B	druid/bear	12	273297	mh	0	106.64
-B	druid/bear	12	274759	gear	0	6.6
-B	druid/bear	12	276877	gear	0	9.911999999999999
-B	druid/bear	12	278002	mh	0	41.61
-B	druid/bear	12	278921	gear	0	16.0
-B	druid/bear	12	280307	gear	12722	13.311
-B	druid/bear	12	281657	gear	0	10.68
-B	druid/bear	12	284668	oh	0	-1.6099999999999997
+B	druid/bear	12	271673	gear	0	0.106
+B	druid/bear	12	273137	oh	0	1.41
+B	druid/bear	12	274756	gear	0	15.431000000000001
+B	druid/bear	12	276745	gear	0	12.614
+B	druid/bear	12	277980	oh	0	4.2
+B	druid/bear	12	278664	mh	0	332.71799999999996
+B	druid/bear	12	281539	gear	0	13.145999999999999
+B	druid/bear	12	284323	gear	0	0.7989999999999999
 B	druid/bear	25	1315	gear	0	4.35
 B	druid/bear	25	1808	gear	0	2.442
 B	druid/bear	25	1990	mh	12732	164.731
@@ -44043,14 +40116,14 @@ B	druid/bear	25	22397	ranged	0	0.0
 B	druid/bear	25	251932	mh	0	7.625
 B	druid/bear	25	253953	gear	0	1.155
 B	druid/bear	25	263405	gear	0	3.827
-B	druid/bear	25	273297	mh	0	93.68499999999999
-B	druid/bear	25	274759	gear	0	6.6
-B	druid/bear	25	276877	gear	0	2.568
-B	druid/bear	25	278002	mh	0	36.904999999999994
-B	druid/bear	25	278921	gear	0	16.0
-B	druid/bear	25	280307	gear	12732	11.881
-B	druid/bear	25	281657	gear	0	10.17
-B	druid/bear	25	284668	oh	0	0.196
+B	druid/bear	25	271673	gear	0	0.066
+B	druid/bear	25	273137	oh	0	0.0
+B	druid/bear	25	274756	gear	0	7.371
+B	druid/bear	25	276745	gear	0	8.126
+B	druid/bear	25	277980	oh	0	0.228
+B	druid/bear	25	278664	mh	0	286.07800000000003
+B	druid/bear	25	281539	gear	0	3.0150000000000006
+B	druid/bear	25	284323	gear	0	0.48600000000000004
 B	druid/bear	34	1315	gear	0	3.75
 B	druid/bear	34	1808	gear	0	2.294
 B	druid/bear	34	1990	mh	12732	167.202
@@ -44082,14 +40155,14 @@ B	druid/bear	34	22397	ranged	0	0.0
 B	druid/bear	34	251932	mh	0	7.75
 B	druid/bear	34	253953	gear	0	1.085
 B	druid/bear	34	263405	gear	0	4.149
-B	druid/bear	34	273297	mh	0	95.17
-B	druid/bear	34	274759	gear	0	6.6
-B	druid/bear	34	276877	gear	0	2.008
-B	druid/bear	34	278002	mh	0	37.51
-B	druid/bear	34	278921	gear	0	16.0
-B	druid/bear	34	280307	gear	12727	12.056999999999999
-B	druid/bear	34	281657	gear	0	11.73
-B	druid/bear	34	284668	oh	0	0.26
+B	druid/bear	34	271673	gear	0	0.062
+B	druid/bear	34	273137	oh	0	0.0
+B	druid/bear	34	274756	gear	0	9.736999999999998
+B	druid/bear	34	276745	gear	0	6.466
+B	druid/bear	34	277980	oh	0	0.012
+B	druid/bear	34	278664	mh	0	288.125
+B	druid/bear	34	281539	gear	0	1.9729999999999999
+B	druid/bear	34	284323	gear	0	0.406
 B	druid/bear	45	1315	gear	0	3.8200000000000003
 B	druid/bear	45	1808	gear	0	2.2199999999999998
 B	druid/bear	45	1990	mh	12727	167.962
@@ -44121,14 +40194,14 @@ B	druid/bear	45	22397	ranged	0	0.0
 B	druid/bear	45	251932	mh	0	7.75
 B	druid/bear	45	253953	gear	0	1.42
 B	druid/bear	45	263405	gear	0	4.45
-B	druid/bear	45	273297	mh	0	95.298
-B	druid/bear	45	274759	gear	0	6.6
-B	druid/bear	45	276877	gear	0	2.508
-B	druid/bear	45	278002	mh	0	37.547
-B	druid/bear	45	278921	gear	0	16.0
-B	druid/bear	45	280307	gear	12727	13.190000000000001
-B	druid/bear	45	281657	gear	0	13.14
-B	druid/bear	45	284668	oh	0	0.07500000000000001
+B	druid/bear	45	271673	gear	0	0.06
+B	druid/bear	45	273137	oh	0	0.11099999999999999
+B	druid/bear	45	274756	gear	0	12.311
+B	druid/bear	45	276745	gear	0	6.308
+B	druid/bear	45	277980	oh	0	0.368
+B	druid/bear	45	278664	mh	0	288.984
+B	druid/bear	45	281539	gear	0	2.795
+B	druid/bear	45	284323	gear	0	0.40800000000000003
 B	druid/bear	55	1315	gear	0	3.3
 B	druid/bear	55	1808	gear	0	2.072
 B	druid/bear	55	1990	mh	12727	168.142
@@ -44160,14 +40233,14 @@ B	druid/bear	55	22397	ranged	0	0.0
 B	druid/bear	55	251932	mh	0	7.75
 B	druid/bear	55	253953	gear	0	1.88
 B	druid/bear	55	263405	gear	0	4.412000000000001
-B	druid/bear	55	273297	mh	0	95.47
-B	druid/bear	55	274759	gear	0	6.6
-B	druid/bear	55	276877	gear	0	3.216
-B	druid/bear	55	278002	mh	0	37.6
-B	druid/bear	55	278921	gear	0	16.0
-B	druid/bear	55	280307	gear	12727	13.216000000000001
-B	druid/bear	55	281657	gear	0	12.900000000000002
-B	druid/bear	55	284668	oh	0	-0.14999999999999997
+B	druid/bear	55	271673	gear	0	0.056
+B	druid/bear	55	273137	oh	0	0.27
+B	druid/bear	55	274756	gear	0	13.026
+B	druid/bear	55	276745	gear	0	5.432
+B	druid/bear	55	277980	oh	0	0.8919999999999999
+B	druid/bear	55	278664	mh	0	289.455
+B	druid/bear	55	281539	gear	0	3.997
+B	druid/bear	55	284323	gear	0	0.407
 B	druid/bear	60	1315	gear	0	2.77
 B	druid/bear	60	1808	gear	0	1.776
 B	druid/bear	60	1990	mh	12727	168.322
@@ -44199,14 +40272,14 @@ B	druid/bear	60	22397	ranged	0	0.0
 B	druid/bear	60	251932	mh	0	7.75
 B	druid/bear	60	253953	gear	0	1.21
 B	druid/bear	60	263405	gear	0	4.296
-B	druid/bear	60	273297	mh	0	95.178
-B	druid/bear	60	274759	gear	0	6.6
-B	druid/bear	60	276877	gear	0	2.2039999999999997
-B	druid/bear	60	278002	mh	0	37.547
-B	druid/bear	60	278921	gear	0	16.0
-B	druid/bear	60	280307	gear	12727	13.128000000000002
-B	druid/bear	60	281657	gear	0	13.080000000000002
-B	druid/bear	60	284668	oh	0	0.135
+B	druid/bear	60	271673	gear	0	0.048
+B	druid/bear	60	273137	oh	0	0.11099999999999999
+B	druid/bear	60	274756	gear	0	12.129
+B	druid/bear	60	276745	gear	0	4.88
+B	druid/bear	60	277980	oh	0	0.408
+B	druid/bear	60	278664	mh	0	287.82399999999996
+B	druid/bear	60	281539	gear	0	2.593
+B	druid/bear	60	284323	gear	0	0.34
 B	shaman/elemental	12	1315	gear	0	3.9800000000000004
 B	shaman/elemental	12	1808	gear	0	0.185
 B	shaman/elemental	12	1990	mh	12907	36.4376
@@ -44246,15 +40319,14 @@ B	shaman/elemental	12	227013	gear	0	18.183
 B	shaman/elemental	12	251932	mh	0	0.4
 B	shaman/elemental	12	253953	gear	0	0.6175
 B	shaman/elemental	12	263405	gear	0	0.2115
-B	shaman/elemental	12	271718	gear	0	1.1625
-B	shaman/elemental	12	273297	mh	0	5.1419999999999995
-B	shaman/elemental	12	274759	gear	0	1.3
-B	shaman/elemental	12	276877	gear	0	1.4839999999999998
-B	shaman/elemental	12	278002	mh	0	1.9889999999999999
-B	shaman/elemental	12	278921	gear	0	19.704
-B	shaman/elemental	12	280307	gear	12760	12.8825
-B	shaman/elemental	12	281657	gear	0	1.7610000000000001
-B	shaman/elemental	12	284668	oh	0	1.1749999999999998
+B	shaman/elemental	12	271673	gear	0	0.005
+B	shaman/elemental	12	273137	oh	0	3.159
+B	shaman/elemental	12	274756	gear	0	1.1504999999999999
+B	shaman/elemental	12	276745	gear	0	5.251
+B	shaman/elemental	12	277980	oh	0	0.768
+B	shaman/elemental	12	278664	mh	0	81.25720000000001
+B	shaman/elemental	12	281539	gear	0	2.518
+B	shaman/elemental	12	284323	gear	0	0.1185
 B	shaman/elemental	25	1315	gear	0	5.8
 B	shaman/elemental	25	1808	gear	0	0.481
 B	shaman/elemental	25	1990	mh	12909	40.1934
@@ -44294,15 +40366,14 @@ B	shaman/elemental	25	227013	gear	0	22.577
 B	shaman/elemental	25	251932	mh	0	0.5375
 B	shaman/elemental	25	253953	gear	0	2.7275
 B	shaman/elemental	25	263405	gear	0	0.4415
-B	shaman/elemental	25	271718	gear	0	4.3705
-B	shaman/elemental	25	273297	mh	0	7.6875
-B	shaman/elemental	25	274759	gear	0	1.3
-B	shaman/elemental	25	276877	gear	0	3.96
-B	shaman/elemental	25	278002	mh	0	2.8514999999999997
-B	shaman/elemental	25	278921	gear	0	19.96
-B	shaman/elemental	25	280307	gear	12760	12.8305
-B	shaman/elemental	25	281657	gear	0	1.9860000000000002
-B	shaman/elemental	25	284668	oh	0	0.09000000000000008
+B	shaman/elemental	25	271673	gear	0	0.013
+B	shaman/elemental	25	273137	oh	0	3.75
+B	shaman/elemental	25	274756	gear	0	4.452500000000001
+B	shaman/elemental	25	276745	gear	0	5.115
+B	shaman/elemental	25	277980	oh	0	2.2720000000000002
+B	shaman/elemental	25	278664	mh	0	89.84030000000001
+B	shaman/elemental	25	281539	gear	0	5.809
+B	shaman/elemental	25	284323	gear	0	0.1525
 B	shaman/elemental	34	1315	gear	0	5.1000000000000005
 B	shaman/elemental	34	1808	gear	0	0.296
 B	shaman/elemental	34	1990	mh	12907	37.994
@@ -44342,15 +40413,14 @@ B	shaman/elemental	34	227013	gear	0	22.826
 B	shaman/elemental	34	251932	mh	0	0.375
 B	shaman/elemental	34	253953	gear	0	0.59
 B	shaman/elemental	34	263405	gear	0	0.29200000000000004
-B	shaman/elemental	34	271718	gear	0	1.408
-B	shaman/elemental	34	273297	mh	0	4.835
-B	shaman/elemental	34	274759	gear	0	1.3
-B	shaman/elemental	34	276877	gear	0	2.476
-B	shaman/elemental	34	278002	mh	0	1.8599999999999999
-B	shaman/elemental	34	278921	gear	0	19.704
-B	shaman/elemental	34	280307	gear	12760	12.408
-B	shaman/elemental	34	281657	gear	0	2.34
-B	shaman/elemental	34	284668	oh	0	1.6350000000000002
+B	shaman/elemental	34	271673	gear	0	0.008
+B	shaman/elemental	34	273137	oh	0	3.135
+B	shaman/elemental	34	274756	gear	0	1.365
+B	shaman/elemental	34	276745	gear	0	8.632
+B	shaman/elemental	34	277980	oh	0	1.2
+B	shaman/elemental	34	278664	mh	0	85.69300000000001
+B	shaman/elemental	34	281539	gear	0	4.583
+B	shaman/elemental	34	284323	gear	0	0.262
 B	shaman/elemental	45	1315	gear	0	7.779999999999999
 B	shaman/elemental	45	1808	gear	0	0.296
 B	shaman/elemental	45	1990	mh	12907	39.2212
@@ -44390,15 +40460,14 @@ B	shaman/elemental	45	227013	gear	0	30.104
 B	shaman/elemental	45	251932	mh	0	0.3
 B	shaman/elemental	45	253953	gear	0	0.87
 B	shaman/elemental	45	263405	gear	0	0.27
-B	shaman/elemental	45	271718	gear	0	1.7279999999999998
-B	shaman/elemental	45	273297	mh	0	4.032
-B	shaman/elemental	45	274759	gear	0	1.3
-B	shaman/elemental	45	276877	gear	0	3.692
-B	shaman/elemental	45	278002	mh	0	1.525
-B	shaman/elemental	45	278921	gear	0	19.56
-B	shaman/elemental	45	280307	gear	12760	12.688
-B	shaman/elemental	45	281657	gear	0	3.2279999999999998
-B	shaman/elemental	45	284668	oh	0	2.835
+B	shaman/elemental	45	271673	gear	0	0.008
+B	shaman/elemental	45	273137	oh	0	3.219
+B	shaman/elemental	45	274756	gear	0	1.7029999999999998
+B	shaman/elemental	45	276745	gear	0	12.952
+B	shaman/elemental	45	277980	oh	0	1.8639999999999999
+B	shaman/elemental	45	278664	mh	0	90.3424
+B	shaman/elemental	45	281539	gear	0	6.929
+B	shaman/elemental	45	284323	gear	0	0.372
 B	shaman/elemental	55	1315	gear	0	11.25
 B	shaman/elemental	55	1808	gear	0	0.6659999999999999
 B	shaman/elemental	55	1990	mh	12909	36.798
@@ -44438,15 +40507,14 @@ B	shaman/elemental	55	227013	gear	0	35.117
 B	shaman/elemental	55	251932	mh	0	0.125
 B	shaman/elemental	55	253953	gear	0	3.015
 B	shaman/elemental	55	263405	gear	0	0.431
-B	shaman/elemental	55	271718	gear	0	4.969
-B	shaman/elemental	55	273297	mh	0	2.785
-B	shaman/elemental	55	274759	gear	0	1.3
-B	shaman/elemental	55	276877	gear	0	5.176
-B	shaman/elemental	55	278002	mh	0	0.875
-B	shaman/elemental	55	278921	gear	0	19.224
-B	shaman/elemental	55	280307	gear	12760	13.113
-B	shaman/elemental	55	281657	gear	0	3.738
-B	shaman/elemental	55	284668	oh	0	0.8500000000000001
+B	shaman/elemental	55	271673	gear	0	0.018
+B	shaman/elemental	55	273137	oh	0	3.81
+B	shaman/elemental	55	274756	gear	0	4.901
+B	shaman/elemental	55	276745	gear	0	12.542
+B	shaman/elemental	55	277980	oh	0	2.8400000000000003
+B	shaman/elemental	55	278664	mh	0	85.74100000000001
+B	shaman/elemental	55	281539	gear	0	8.038
+B	shaman/elemental	55	284323	gear	0	0.28700000000000003
 B	shaman/elemental	60	1315	gear	0	12.15
 B	shaman/elemental	60	1808	gear	0	0.888
 B	shaman/elemental	60	1990	mh	12909	37.763639999999995
@@ -44486,15 +40554,14 @@ B	shaman/elemental	60	227013	gear	0	40.407
 B	shaman/elemental	60	251932	mh	0	0.0975
 B	shaman/elemental	60	253953	gear	0	4.62
 B	shaman/elemental	60	263405	gear	0	0.56
-B	shaman/elemental	60	271718	gear	0	7.348000000000001
-B	shaman/elemental	60	273297	mh	0	3.1094999999999997
-B	shaman/elemental	60	274759	gear	0	1.3
-B	shaman/elemental	60	276877	gear	0	7.968
-B	shaman/elemental	60	278002	mh	0	0.8918999999999999
-B	shaman/elemental	60	278921	gear	0	19.176
-B	shaman/elemental	60	280307	gear	12760	13.283999999999999
-B	shaman/elemental	60	281657	gear	0	3.5610000000000004
-B	shaman/elemental	60	284668	oh	0	0.10000000000000009
+B	shaman/elemental	60	271673	gear	0	0.024
+B	shaman/elemental	60	273137	oh	0	4.26
+B	shaman/elemental	60	274756	gear	0	7.319
+B	shaman/elemental	60	276745	gear	0	13.736
+B	shaman/elemental	60	277980	oh	0	4.4399999999999995
+B	shaman/elemental	60	278664	mh	0	90.29758000000001
+B	shaman/elemental	60	281539	gear	0	12.474
+B	shaman/elemental	60	284323	gear	0	0.42600000000000005
 B	shaman/restoration	12	1315	gear	0	67.5
 B	shaman/restoration	12	1808	gear	0	5.254
 B	shaman/restoration	12	1990	mh	12909	464.712
@@ -44534,15 +40601,14 @@ B	shaman/restoration	12	227013	gear	0	241.824
 B	shaman/restoration	12	251932	mh	0	17.65
 B	shaman/restoration	12	253953	gear	0	38.485
 B	shaman/restoration	12	263405	gear	0	5.529
-B	shaman/restoration	12	271718	gear	0	58.239000000000004
-B	shaman/restoration	12	273297	mh	0	137.07000000000002
-B	shaman/restoration	12	274759	gear	0	10.1
-B	shaman/restoration	12	276877	gear	0	54.064
-B	shaman/restoration	12	278002	mh	0	56.77
-B	shaman/restoration	12	278921	gear	0	206.0
-B	shaman/restoration	12	280307	gear	12760	139.84699999999998
-B	shaman/restoration	12	281657	gear	0	22.020000000000003
-B	shaman/restoration	12	284668	oh	0	-6.199999999999999
+B	shaman/restoration	12	271673	gear	0	0.142
+B	shaman/restoration	12	273137	oh	0	40.8
+B	shaman/restoration	12	274756	gear	0	60.047
+B	shaman/restoration	12	276745	gear	0	51.778
+B	shaman/restoration	12	277980	oh	0	31.96
+B	shaman/restoration	12	278664	mh	0	1061.104
+B	shaman/restoration	12	281539	gear	0	79.032
+B	shaman/restoration	12	284323	gear	0	1.713
 B	shaman/restoration	25	1315	gear	0	41.5
 B	shaman/restoration	25	1808	gear	0	5.180000000000001
 B	shaman/restoration	25	1990	mh	12909	274.86
@@ -44582,15 +40648,14 @@ B	shaman/restoration	25	227013	gear	0	146.98
 B	shaman/restoration	25	251932	mh	0	14.75
 B	shaman/restoration	25	253953	gear	0	21.45
 B	shaman/restoration	25	263405	gear	0	5.87
-B	shaman/restoration	25	271718	gear	0	39.19
-B	shaman/restoration	25	273297	mh	0	121.75
-B	shaman/restoration	25	274759	gear	0	10.1
-B	shaman/restoration	25	276877	gear	0	36.08
-B	shaman/restoration	25	278002	mh	0	50.25
-B	shaman/restoration	25	278921	gear	0	93.89999999999999
-B	shaman/restoration	25	280307	gear	12760	54.39
-B	shaman/restoration	25	281657	gear	0	20.13
-B	shaman/restoration	25	284668	oh	0	-3.3
+B	shaman/restoration	25	271673	gear	0	0.14
+B	shaman/restoration	25	273137	oh	0	18.0
+B	shaman/restoration	25	274756	gear	0	40.3
+B	shaman/restoration	25	276745	gear	0	47.06
+B	shaman/restoration	25	277980	oh	0	19.6
+B	shaman/restoration	25	278664	mh	0	665.47
+B	shaman/restoration	25	281539	gear	0	55.34
+B	shaman/restoration	25	284323	gear	0	2.0100000000000002
 B	shaman/restoration	34	1315	gear	0	39.0
 B	shaman/restoration	34	1808	gear	0	4.144
 B	shaman/restoration	34	1990	mh	12907	232.29799999999997
@@ -44630,15 +40695,14 @@ B	shaman/restoration	34	227013	gear	0	135.48399999999998
 B	shaman/restoration	34	251932	mh	0	20.275
 B	shaman/restoration	34	253953	gear	0	16.96
 B	shaman/restoration	34	263405	gear	0	5.024
-B	shaman/restoration	34	271718	gear	0	30.823999999999998
-B	shaman/restoration	34	273297	mh	0	126.795
-B	shaman/restoration	34	274759	gear	0	10.1
-B	shaman/restoration	34	276877	gear	0	35.984
-B	shaman/restoration	34	278002	mh	0	55.855
-B	shaman/restoration	34	278921	gear	0	69.19999999999999
-B	shaman/restoration	34	280307	gear	12734	36.791999999999994
-B	shaman/restoration	34	281657	gear	0	19.380000000000003
-B	shaman/restoration	34	284668	oh	0	0.2999999999999998
+B	shaman/restoration	34	271673	gear	0	0.112
+B	shaman/restoration	34	273137	oh	0	12.899999999999999
+B	shaman/restoration	34	274756	gear	0	31.512
+B	shaman/restoration	34	276745	gear	0	58.76800000000001
+B	shaman/restoration	34	277980	oh	0	19.2
+B	shaman/restoration	34	278664	mh	0	602.9309999999998
+B	shaman/restoration	34	281539	gear	0	59.572
+B	shaman/restoration	34	284323	gear	0	2.528
 B	shaman/restoration	45	1315	gear	0	36.9
 B	shaman/restoration	45	1808	gear	0	4.4399999999999995
 B	shaman/restoration	45	1990	mh	12907	201.322
@@ -44678,15 +40742,14 @@ B	shaman/restoration	45	227013	gear	0	114.18
 B	shaman/restoration	45	251932	mh	0	17.625
 B	shaman/restoration	45	253953	gear	0	12.0
 B	shaman/restoration	45	263405	gear	0	5.4
-B	shaman/restoration	45	271718	gear	0	26.259999999999998
-B	shaman/restoration	45	273297	mh	0	119.385
-B	shaman/restoration	45	274759	gear	0	10.1
-B	shaman/restoration	45	276877	gear	0	24.52
-B	shaman/restoration	45	278002	mh	0	51.735
-B	shaman/restoration	45	278921	gear	0	55.9
-B	shaman/restoration	45	280307	gear	12734	28.620000000000005
-B	shaman/restoration	45	281657	gear	0	21.57
-B	shaman/restoration	45	284668	oh	0	1.4500000000000002
+B	shaman/restoration	45	271673	gear	0	0.12
+B	shaman/restoration	45	273137	oh	0	9.27
+B	shaman/restoration	45	274756	gear	0	26.779999999999998
+B	shaman/restoration	45	276745	gear	0	51.080000000000005
+B	shaman/restoration	45	277980	oh	0	12.32
+B	shaman/restoration	45	278664	mh	0	522.6890000000001
+B	shaman/restoration	45	281539	gear	0	39.25
+B	shaman/restoration	45	284323	gear	0	1.8800000000000001
 B	shaman/restoration	55	1315	gear	0	34.7
 B	shaman/restoration	55	1808	gear	0	4.514
 B	shaman/restoration	55	1990	mh	12907	208.36
@@ -44726,15 +40789,14 @@ B	shaman/restoration	55	227013	gear	0	120.574
 B	shaman/restoration	55	251932	mh	0	19.549999999999997
 B	shaman/restoration	55	253953	gear	0	8.335
 B	shaman/restoration	55	263405	gear	0	5.4190000000000005
-B	shaman/restoration	55	271718	gear	0	21.909
-B	shaman/restoration	55	273297	mh	0	121.25
-B	shaman/restoration	55	274759	gear	0	10.1
-B	shaman/restoration	55	276877	gear	0	24.144000000000002
-B	shaman/restoration	55	278002	mh	0	53.769999999999996
-B	shaman/restoration	55	278921	gear	0	54.0
-B	shaman/restoration	55	280307	gear	12746	30.277
-B	shaman/restoration	55	281657	gear	0	22.08
-B	shaman/restoration	55	284668	oh	0	5.300000000000001
+B	shaman/restoration	55	271673	gear	0	0.122
+B	shaman/restoration	55	273137	oh	0	7.859999999999999
+B	shaman/restoration	55	274756	gear	0	21.957
+B	shaman/restoration	55	276745	gear	0	60.758
+B	shaman/restoration	55	277980	oh	0	11.36
+B	shaman/restoration	55	278664	mh	0	533.01
+B	shaman/restoration	55	281539	gear	0	41.522000000000006
+B	shaman/restoration	55	284323	gear	0	2.393
 B	shaman/restoration	60	1315	gear	0	44.5
 B	shaman/restoration	60	1808	gear	0	5.106000000000001
 B	shaman/restoration	60	1990	mh	12907	219.45999999999998
@@ -44774,15 +40836,14 @@ B	shaman/restoration	60	227013	gear	0	140.066
 B	shaman/restoration	60	251932	mh	0	21.95
 B	shaman/restoration	60	253953	gear	0	12.415
 B	shaman/restoration	60	263405	gear	0	5.931000000000001
-B	shaman/restoration	60	271718	gear	0	28.621000000000002
-B	shaman/restoration	60	273297	mh	0	125.33
-B	shaman/restoration	60	274759	gear	0	10.1
-B	shaman/restoration	60	276877	gear	0	30.016000000000002
-B	shaman/restoration	60	278002	mh	0	56.55
-B	shaman/restoration	60	278921	gear	0	54.0
-B	shaman/restoration	60	280307	gear	12746	33.033
-B	shaman/restoration	60	281657	gear	0	25.38
-B	shaman/restoration	60	284668	oh	0	5.0
+B	shaman/restoration	60	271673	gear	0	0.138
+B	shaman/restoration	60	273137	oh	0	9.0
+B	shaman/restoration	60	274756	gear	0	29.133000000000003
+B	shaman/restoration	60	276745	gear	0	69.382
+B	shaman/restoration	60	277980	oh	0	14.8
+B	shaman/restoration	60	278664	mh	0	560.47
+B	shaman/restoration	60	281539	gear	0	50.178
+B	shaman/restoration	60	284323	gear	0	2.597
 B	shaman/enhancement	12	1315	gear	0	10.3
 B	shaman/enhancement	12	1808	gear	0	1.258
 B	shaman/enhancement	12	1990	mh	12732	201.245
@@ -44822,15 +40883,14 @@ B	shaman/enhancement	12	227013	gear	0	36.327999999999996
 B	shaman/enhancement	12	251932	mh	0	6.495
 B	shaman/enhancement	12	253953	gear	0	3.3950000000000005
 B	shaman/enhancement	12	263405	gear	0	3.2830000000000004
-B	shaman/enhancement	12	271718	gear	0	8.713000000000001
-B	shaman/enhancement	12	273297	mh	0	112.955
-B	shaman/enhancement	12	274759	gear	0	7.6
-B	shaman/enhancement	12	276877	gear	0	7.248
-B	shaman/enhancement	12	278002	mh	0	42.775
-B	shaman/enhancement	12	278921	gear	0	33.29
-B	shaman/enhancement	12	280307	gear	12734	11.889
-B	shaman/enhancement	12	281657	gear	0	11.79
-B	shaman/enhancement	12	284668	oh	0	0.21999999999999997
+B	shaman/enhancement	12	271673	gear	0	0.034
+B	shaman/enhancement	12	273137	oh	0	3.5700000000000003
+B	shaman/enhancement	12	274756	gear	0	9.659
+B	shaman/enhancement	12	276745	gear	0	14.926
+B	shaman/enhancement	12	277980	oh	0	3.64
+B	shaman/enhancement	12	278664	mh	0	423.805
+B	shaman/enhancement	12	281539	gear	0	11.764000000000001
+B	shaman/enhancement	12	284323	gear	0	0.571
 B	shaman/enhancement	25	1315	gear	0	18.949999999999996
 B	shaman/enhancement	25	1808	gear	0	3.9219999999999997
 B	shaman/enhancement	25	1990	mh	12755	193.841
@@ -44870,15 +40930,14 @@ B	shaman/enhancement	25	227013	gear	0	61.372
 B	shaman/enhancement	25	251932	mh	0	0.47499999999999964
 B	shaman/enhancement	25	253953	gear	0	10.155
 B	shaman/enhancement	25	263405	gear	0	5.227
-B	shaman/enhancement	25	271718	gear	0	23.556999999999995
-B	shaman/enhancement	25	273297	mh	0	104.25499999999998
-B	shaman/enhancement	25	274759	gear	0	7.6
-B	shaman/enhancement	25	276877	gear	0	16.631999999999998
-B	shaman/enhancement	25	278002	mh	0	35.385
-B	shaman/enhancement	25	278921	gear	0	31.58
-B	shaman/enhancement	25	280307	gear	12755	16.111
-B	shaman/enhancement	25	281657	gear	0	15.479999999999999
-B	shaman/enhancement	25	284668	oh	0	-4.021999999999999
+B	shaman/enhancement	25	271673	gear	0	0.106
+B	shaman/enhancement	25	273137	oh	0	4.949999999999999
+B	shaman/enhancement	25	274756	gear	0	24.531
+B	shaman/enhancement	25	276745	gear	0	22.054
+B	shaman/enhancement	25	277980	oh	0	8.28
+B	shaman/enhancement	25	278664	mh	0	415.871
+B	shaman/enhancement	25	281539	gear	0	24.366
+B	shaman/enhancement	25	284323	gear	0	1.099
 B	shaman/enhancement	34	1315	gear	0	19.45
 B	shaman/enhancement	34	1808	gear	0	3.33
 B	shaman/enhancement	34	1990	mh	12755	198.299
@@ -44918,15 +40977,14 @@ B	shaman/enhancement	34	227013	gear	0	68.92999999999999
 B	shaman/enhancement	34	251932	mh	0	-5.774999999999999
 B	shaman/enhancement	34	253953	gear	0	10.674999999999999
 B	shaman/enhancement	34	263405	gear	0	5.275
-B	shaman/enhancement	34	271718	gear	0	24.605
-B	shaman/enhancement	34	273297	mh	0	95.36500000000001
-B	shaman/enhancement	34	274759	gear	0	7.6
-B	shaman/enhancement	34	276877	gear	0	21.319999999999997
-B	shaman/enhancement	34	278002	mh	0	28.254999999999995
-B	shaman/enhancement	34	278921	gear	0	27.78
-B	shaman/enhancement	34	280307	gear	12723	16.145
-B	shaman/enhancement	34	281657	gear	0	16.98
-B	shaman/enhancement	34	284668	oh	0	-1.5499999999999998
+B	shaman/enhancement	34	271673	gear	0	0.09
+B	shaman/enhancement	34	273137	oh	0	4.59
+B	shaman/enhancement	34	274756	gear	0	26.975
+B	shaman/enhancement	34	276745	gear	0	29.589999999999996
+B	shaman/enhancement	34	277980	oh	0	11.04
+B	shaman/enhancement	34	278664	mh	0	421.51899999999995
+B	shaman/enhancement	34	281539	gear	0	34.24
+B	shaman/enhancement	34	284323	gear	0	1.525
 B	shaman/enhancement	45	1315	gear	0	28.1
 B	shaman/enhancement	45	1808	gear	0	1.554
 B	shaman/enhancement	45	1990	mh	12725	222.92799999999997
@@ -44966,15 +41024,14 @@ B	shaman/enhancement	45	227013	gear	0	75.15399999999998
 B	shaman/enhancement	45	251932	mh	0	-22.099999999999998
 B	shaman/enhancement	45	253953	gear	0	3.335
 B	shaman/enhancement	45	263405	gear	0	4.559
-B	shaman/enhancement	45	271718	gear	0	13.629000000000001
-B	shaman/enhancement	45	273297	mh	0	74.56
-B	shaman/enhancement	45	274759	gear	0	7.6
-B	shaman/enhancement	45	276877	gear	0	12.304
-B	shaman/enhancement	45	278002	mh	0	10.8
-B	shaman/enhancement	45	278921	gear	0	31.96
-B	shaman/enhancement	45	280307	gear	12725	20.096999999999998
-B	shaman/enhancement	45	281657	gear	0	24.03
-B	shaman/enhancement	45	284668	oh	0	4.3
+B	shaman/enhancement	45	271673	gear	0	0.042
+B	shaman/enhancement	45	273137	oh	0	3.3
+B	shaman/enhancement	45	274756	gear	0	17.147000000000002
+B	shaman/enhancement	45	276745	gear	0	44.517999999999994
+B	shaman/enhancement	45	277980	oh	0	6.0
+B	shaman/enhancement	45	278664	mh	0	456.16799999999995
+B	shaman/enhancement	45	281539	gear	0	22.381999999999998
+B	shaman/enhancement	45	284323	gear	0	1.2530000000000001
 B	shaman/enhancement	55	1315	gear	0	30.5
 B	shaman/enhancement	55	1808	gear	0	4.4399999999999995
 B	shaman/enhancement	55	1990	mh	12719	214.82799999999997
@@ -45014,15 +41071,14 @@ B	shaman/enhancement	55	227013	gear	0	96.54
 B	shaman/enhancement	55	251932	mh	0	-29.299999999999997
 B	shaman/enhancement	55	253953	gear	0	13.1
 B	shaman/enhancement	55	263405	gear	0	6.54
-B	shaman/enhancement	55	271718	gear	0	32.14
-B	shaman/enhancement	55	273297	mh	0	71.5
-B	shaman/enhancement	55	274759	gear	0	7.6
-B	shaman/enhancement	55	276877	gear	0	24.0
-B	shaman/enhancement	55	278002	mh	0	4.440000000000005
-B	shaman/enhancement	55	278921	gear	0	33.29
-B	shaman/enhancement	55	280307	gear	12719	20.22
-B	shaman/enhancement	55	281657	gear	0	23.700000000000003
-B	shaman/enhancement	55	284668	oh	0	-2.9
+B	shaman/enhancement	55	271673	gear	0	0.12
+B	shaman/enhancement	55	273137	oh	0	6.03
+B	shaman/enhancement	55	274756	gear	0	35.620000000000005
+B	shaman/enhancement	55	276745	gear	0	39.4
+B	shaman/enhancement	55	277980	oh	0	12.280000000000001
+B	shaman/enhancement	55	278664	mh	0	460.29799999999994
+B	shaman/enhancement	55	281539	gear	0	37.21
+B	shaman/enhancement	55	284323	gear	0	1.65
 B	shaman/enhancement	60	1315	gear	0	41.0
 B	shaman/enhancement	60	1808	gear	0	7.104
 B	shaman/enhancement	60	1990	mh	12752	205.37
@@ -45062,15 +41118,14 @@ B	shaman/enhancement	60	227013	gear	0	128.924
 B	shaman/enhancement	60	251932	mh	0	-26.049999999999997
 B	shaman/enhancement	60	253953	gear	0	23.36
 B	shaman/enhancement	60	263405	gear	0	8.544
-B	shaman/enhancement	60	271718	gear	0	51.42400000000001
-B	shaman/enhancement	60	273297	mh	0	81.87
-B	shaman/enhancement	60	274759	gear	0	7.6
-B	shaman/enhancement	60	276877	gear	0	36.864
-B	shaman/enhancement	60	278002	mh	0	9.550000000000004
-B	shaman/enhancement	60	278921	gear	0	35.0
-B	shaman/enhancement	60	280307	gear	12719	29.272
-B	shaman/enhancement	60	281657	gear	0	27.0
-B	shaman/enhancement	60	284668	oh	0	-7.6
+B	shaman/enhancement	60	271673	gear	0	0.192
+B	shaman/enhancement	60	273137	oh	0	9.0
+B	shaman/enhancement	60	274756	gear	0	55.432
+B	shaman/enhancement	60	276745	gear	0	43.327999999999996
+B	shaman/enhancement	60	277980	oh	0	19.36
+B	shaman/enhancement	60	278664	mh	0	470.90999999999997
+B	shaman/enhancement	60	281539	gear	0	54.232
+B	shaman/enhancement	60	284323	gear	0	2.088
 B	paladin/holy	12	25	mh	0	2.4300000000000015
 B	paladin/holy	12	1315	gear	0	8.7
 B	paladin/holy	12	1808	gear	0	1.85
@@ -45110,15 +41165,13 @@ B	paladin/holy	12	22400	ranged	0	0.0
 B	paladin/holy	12	217273	gear	0	20.15
 B	paladin/holy	12	253953	gear	0	6.574999999999999
 B	paladin/holy	12	263405	gear	0	3.915
-B	paladin/holy	12	271718	gear	0	14.825
-B	paladin/holy	12	273297	mh	0	104.61
-B	paladin/holy	12	274759	gear	0	11.2
-B	paladin/holy	12	276877	gear	0	8.44
-B	paladin/holy	12	278002	mh	0	38.0
-B	paladin/holy	12	278921	gear	0	36.900000000000006
-B	paladin/holy	12	280307	gear	12734	14.625000000000002
-B	paladin/holy	12	281657	gear	0	11.43
-B	paladin/holy	12	284668	oh	0	-2.8499999999999996
+B	paladin/holy	12	271673	gear	0	0.05
+B	paladin/holy	12	273137	oh	0	5.01
+B	paladin/holy	12	274756	gear	0	16.445
+B	paladin/holy	12	276745	gear	0	5.15
+B	paladin/holy	12	277980	oh	0	4.56
+B	paladin/holy	12	281539	gear	0	11.24
+B	paladin/holy	12	284323	gear	0	0.325
 B	paladin/holy	25	25	mh	0	0.8550000000000004
 B	paladin/holy	25	1315	gear	0	14.649999999999999
 B	paladin/holy	25	1808	gear	0	2.6639999999999997
@@ -45158,15 +41211,13 @@ B	paladin/holy	25	22400	ranged	0	0.0
 B	paladin/holy	25	217273	gear	0	22.756
 B	paladin/holy	25	253953	gear	0	9.459999999999999
 B	paladin/holy	25	263405	gear	0	4.604
-B	paladin/holy	25	271718	gear	0	20.724
-B	paladin/holy	25	273297	mh	0	105.675
-B	paladin/holy	25	274759	gear	0	11.2
-B	paladin/holy	25	276877	gear	0	13.024000000000001
-B	paladin/holy	25	278002	mh	0	37.175
-B	paladin/holy	25	278921	gear	0	40.7
-B	paladin/holy	25	280307	gear	12734	17.652
-B	paladin/holy	25	281657	gear	0	13.979999999999999
-B	paladin/holy	25	284668	oh	0	-3.4199999999999995
+B	paladin/holy	25	271673	gear	0	0.072
+B	paladin/holy	25	273137	oh	0	6.36
+B	paladin/holy	25	274756	gear	0	22.672
+B	paladin/holy	25	276745	gear	0	11.448
+B	paladin/holy	25	277980	oh	0	7.0
+B	paladin/holy	25	281539	gear	0	18.041999999999998
+B	paladin/holy	25	284323	gear	0	0.578
 B	paladin/holy	34	25	mh	0	-0.4499999999999993
 B	paladin/holy	34	1315	gear	0	18.35
 B	paladin/holy	34	1808	gear	0	3.182
@@ -45206,15 +41257,13 @@ B	paladin/holy	34	22400	ranged	0	0.0
 B	paladin/holy	34	217273	gear	0	24.778
 B	paladin/holy	34	253953	gear	0	11.305
 B	paladin/holy	34	263405	gear	0	5.0569999999999995
-B	paladin/holy	34	271718	gear	0	24.547
-B	paladin/holy	34	273297	mh	0	103.73
-B	paladin/holy	34	274759	gear	0	11.2
-B	paladin/holy	34	276877	gear	0	14.823999999999998
-B	paladin/holy	34	278002	mh	0	35.53
-B	paladin/holy	34	278921	gear	0	44.5
-B	paladin/holy	34	280307	gear	12734	20.451
-B	paladin/holy	34	281657	gear	0	15.629999999999999
-B	paladin/holy	34	284668	oh	0	-3.7200000000000006
+B	paladin/holy	34	271673	gear	0	0.086
+B	paladin/holy	34	273137	oh	0	7.4399999999999995
+B	paladin/holy	34	274756	gear	0	26.741
+B	paladin/holy	34	276745	gear	0	13.097999999999999
+B	paladin/holy	34	277980	oh	0	7.9959999999999996
+B	paladin/holy	34	281539	gear	0	19.989
+B	paladin/holy	34	284323	gear	0	0.598
 B	paladin/holy	45	25	mh	0	-3.0599999999999996
 B	paladin/holy	45	1315	gear	0	18.0
 B	paladin/holy	45	1808	gear	0	0.888
@@ -45254,15 +41303,13 @@ B	paladin/holy	45	22400	ranged	0	0.0
 B	paladin/holy	45	217273	gear	0	22.252
 B	paladin/holy	45	253953	gear	0	0.42
 B	paladin/holy	45	263405	gear	0	3.6479999999999997
-B	paladin/holy	45	271718	gear	0	6.747999999999999
-B	paladin/holy	45	273297	mh	0	93.74
-B	paladin/holy	45	274759	gear	0	11.2
-B	paladin/holy	45	276877	gear	0	1.808
-B	paladin/holy	45	278002	mh	0	30.94
-B	paladin/holy	45	278921	gear	0	52.1
-B	paladin/holy	45	280307	gear	12734	23.483999999999998
-B	paladin/holy	45	281657	gear	0	18.509999999999998
-B	paladin/holy	45	284668	oh	0	5.4
+B	paladin/holy	45	271673	gear	0	0.024
+B	paladin/holy	45	273137	oh	0	5.699999999999999
+B	paladin/holy	45	274756	gear	0	9.074
+B	paladin/holy	45	276745	gear	0	22.216
+B	paladin/holy	45	277980	oh	0	0.52
+B	paladin/holy	45	281539	gear	0	2.9539999999999997
+B	paladin/holy	45	284323	gear	0	0.28600000000000003
 B	paladin/holy	55	25	mh	0	-3.4499999999999984
 B	paladin/holy	55	1315	gear	0	20.8
 B	paladin/holy	55	1808	gear	0	0.0
@@ -45302,15 +41349,13 @@ B	paladin/holy	55	22400	ranged	0	0.0
 B	paladin/holy	55	217273	gear	0	21.0
 B	paladin/holy	55	253953	gear	0	5.8
 B	paladin/holy	55	263405	gear	0	3.4
-B	paladin/holy	55	271718	gear	0	12.559999999999999
-B	paladin/holy	55	273297	mh	0	98.27
-B	paladin/holy	55	274759	gear	0	11.2
-B	paladin/holy	55	276877	gear	0	9.52
-B	paladin/holy	55	278002	mh	0	32.13
-B	paladin/holy	55	278921	gear	0	54.0
-B	paladin/holy	55	280307	gear	12734	24.0
-B	paladin/holy	55	281657	gear	0	18.3
-B	paladin/holy	55	284668	oh	0	2.1
+B	paladin/holy	55	271673	gear	0	0.0
+B	paladin/holy	55	273137	oh	0	7.74
+B	paladin/holy	55	274756	gear	0	16.64
+B	paladin/holy	55	276745	gear	0	21.12
+B	paladin/holy	55	277980	oh	0	5.92
+B	paladin/holy	55	281539	gear	0	15.3
+B	paladin/holy	55	284323	gear	0	0.32
 B	paladin/holy	60	25	mh	0	-15.765
 B	paladin/holy	60	1315	gear	0	20.6
 B	paladin/holy	60	1808	gear	0	1.628
@@ -45350,15 +41395,13 @@ B	paladin/holy	60	22400	ranged	0	0.0
 B	paladin/holy	60	217273	gear	0	23.712
 B	paladin/holy	60	253953	gear	0	4.869999999999999
 B	paladin/holy	60	263405	gear	0	4.258
-B	paladin/holy	60	271718	gear	0	14.238
-B	paladin/holy	60	273297	mh	0	81.455
-B	paladin/holy	60	274759	gear	0	11.2
-B	paladin/holy	60	276877	gear	0	9.528
-B	paladin/holy	60	278002	mh	0	18.144999999999992
-B	paladin/holy	60	278921	gear	0	52.1
-B	paladin/holy	60	280307	gear	12734	24.054
-B	paladin/holy	60	281657	gear	0	18.900000000000002
-B	paladin/holy	60	284668	oh	0	3.3500000000000005
+B	paladin/holy	60	271673	gear	0	0.044
+B	paladin/holy	60	273137	oh	0	6.93
+B	paladin/holy	60	274756	gear	0	17.003999999999998
+B	paladin/holy	60	276745	gear	0	25.716
+B	paladin/holy	60	277980	oh	0	4.88
+B	paladin/holy	60	281539	gear	0	15.134
+B	paladin/holy	60	284323	gear	0	0.6859999999999999
 B	paladin/retribution	12	25	mh	0	2.6550000000000002
 B	paladin/retribution	12	1315	gear	0	9.25
 B	paladin/retribution	12	1808	gear	0	2.146
@@ -45398,15 +41441,13 @@ B	paladin/retribution	12	22400	ranged	0	0.0
 B	paladin/retribution	12	217273	gear	0	20.234
 B	paladin/retribution	12	253953	gear	0	7.115
 B	paladin/retribution	12	263405	gear	0	4.051
-B	paladin/retribution	12	271718	gear	0	15.901
-B	paladin/retribution	12	273297	mh	0	106.49499999999999
-B	paladin/retribution	12	274759	gear	0	12.8
-B	paladin/retribution	12	276877	gear	0	9.424000000000001
-B	paladin/retribution	12	278002	mh	0	38.765
-B	paladin/retribution	12	278921	gear	0	35.0
-B	paladin/retribution	12	280307	gear	12755	13.923
-B	paladin/retribution	12	281657	gear	0	11.4
-B	paladin/retribution	12	284668	oh	0	-2.9339999999999997
+B	paladin/retribution	12	271673	gear	0	0.058
+B	paladin/retribution	12	273137	oh	0	4.83
+B	paladin/retribution	12	274756	gear	0	17.303
+B	paladin/retribution	12	276745	gear	0	6.118
+B	paladin/retribution	12	277980	oh	0	5.004
+B	paladin/retribution	12	281539	gear	0	12.694999999999999
+B	paladin/retribution	12	284323	gear	0	0.40800000000000003
 B	paladin/retribution	25	25	mh	0	-7.049999999999998
 B	paladin/retribution	25	1315	gear	0	13.6
 B	paladin/retribution	25	1808	gear	0	2.5900000000000003
@@ -45446,15 +41487,13 @@ B	paladin/retribution	25	22400	ranged	0	0.0
 B	paladin/retribution	25	217273	gear	0	21.11
 B	paladin/retribution	25	253953	gear	0	11.225
 B	paladin/retribution	25	263405	gear	0	4.485
-B	paladin/retribution	25	271718	gear	0	22.395000000000003
-B	paladin/retribution	25	273297	mh	0	97.05000000000001
-B	paladin/retribution	25	274759	gear	0	12.8
-B	paladin/retribution	25	276877	gear	0	14.24
-B	paladin/retribution	25	278002	mh	0	28.950000000000003
-B	paladin/retribution	25	278921	gear	0	35.0
-B	paladin/retribution	25	280307	gear	12755	16.995
-B	paladin/retribution	25	281657	gear	0	12.48
-B	paladin/retribution	25	284668	oh	0	-5.0
+B	paladin/retribution	25	271673	gear	0	0.07
+B	paladin/retribution	25	273137	oh	0	6.0
+B	paladin/retribution	25	274756	gear	0	24.375
+B	paladin/retribution	25	276745	gear	0	6.57
+B	paladin/retribution	25	277980	oh	0	8.0
+B	paladin/retribution	25	281539	gear	0	19.17
+B	paladin/retribution	25	284323	gear	0	0.45500000000000007
 B	paladin/retribution	34	25	mh	0	-13.965
 B	paladin/retribution	34	1315	gear	0	16.75
 B	paladin/retribution	34	1808	gear	0	2.738
@@ -45494,15 +41533,13 @@ B	paladin/retribution	34	22400	ranged	0	0.0
 B	paladin/retribution	34	217273	gear	0	21.402
 B	paladin/retribution	34	253953	gear	0	10.995
 B	paladin/retribution	34	263405	gear	0	4.742999999999999
-B	paladin/retribution	34	271718	gear	0	23.093
-B	paladin/retribution	34	273297	mh	0	85.795
-B	paladin/retribution	34	274759	gear	0	12.8
-B	paladin/retribution	34	276877	gear	0	14.512
-B	paladin/retribution	34	278002	mh	0	20.504999999999995
-B	paladin/retribution	34	278921	gear	0	35.0
-B	paladin/retribution	34	280307	gear	12755	16.899
-B	paladin/retribution	34	281657	gear	0	14.670000000000002
-B	paladin/retribution	34	284668	oh	0	-3.1099999999999994
+B	paladin/retribution	34	271673	gear	0	0.074
+B	paladin/retribution	34	273137	oh	0	5.91
+B	paladin/retribution	34	274756	gear	0	25.389000000000003
+B	paladin/retribution	34	276745	gear	0	11.413999999999998
+B	paladin/retribution	34	277980	oh	0	8.012
+B	paladin/retribution	34	281539	gear	0	19.855
+B	paladin/retribution	34	284323	gear	0	0.544
 B	paladin/retribution	45	25	mh	0	-28.184999999999995
 B	paladin/retribution	45	1315	gear	0	18.299999999999997
 B	paladin/retribution	45	1808	gear	0	1.924
@@ -45542,15 +41579,13 @@ B	paladin/retribution	45	22400	ranged	0	0.0
 B	paladin/retribution	45	217273	gear	0	20.796
 B	paladin/retribution	45	253953	gear	0	8.41
 B	paladin/retribution	45	263405	gear	0	4.534
-B	paladin/retribution	45	271718	gear	0	19.474
-B	paladin/retribution	45	273297	mh	0	64.795
-B	paladin/retribution	45	274759	gear	0	12.8
-B	paladin/retribution	45	276877	gear	0	15.624
-B	paladin/retribution	45	278002	mh	0	4.064999999999998
-B	paladin/retribution	45	278921	gear	0	38.8
-B	paladin/retribution	45	280307	gear	12734	15.881999999999998
-B	paladin/retribution	45	281657	gear	0	17.16
-B	paladin/retribution	45	284668	oh	0	-1.85
+B	paladin/retribution	45	271673	gear	0	0.052
+B	paladin/retribution	45	273137	oh	0	5.85
+B	paladin/retribution	45	274756	gear	0	22.672000000000004
+B	paladin/retribution	45	276745	gear	0	23.467999999999996
+B	paladin/retribution	45	277980	oh	0	8.48
+B	paladin/retribution	45	281539	gear	0	24.901999999999997
+B	paladin/retribution	45	284323	gear	0	0.958
 B	paladin/retribution	55	25	mh	0	-21.479999999999997
 B	paladin/retribution	55	1315	gear	0	17.35
 B	paladin/retribution	55	1808	gear	0	2.738
@@ -45590,15 +41625,13 @@ B	paladin/retribution	55	22400	ranged	0	0.0
 B	paladin/retribution	55	217273	gear	0	21.902
 B	paladin/retribution	55	253953	gear	0	11.295
 B	paladin/retribution	55	263405	gear	0	5.202999999999999
-B	paladin/retribution	55	271718	gear	0	25.293
-B	paladin/retribution	55	273297	mh	0	74.14
-B	paladin/retribution	55	274759	gear	0	12.8
-B	paladin/retribution	55	276877	gear	0	21.087999999999997
-B	paladin/retribution	55	278002	mh	0	11.52
-B	paladin/retribution	55	278921	gear	0	36.900000000000006
-B	paladin/retribution	55	280307	gear	12755	17.509
-B	paladin/retribution	55	281657	gear	0	16.86
-B	paladin/retribution	55	284668	oh	0	-3.1399999999999997
+B	paladin/retribution	55	271673	gear	0	0.074
+B	paladin/retribution	55	273137	oh	0	6.300000000000001
+B	paladin/retribution	55	274756	gear	0	28.769
+B	paladin/retribution	55	276745	gear	0	24.166
+B	paladin/retribution	55	277980	oh	0	11.36
+B	paladin/retribution	55	281539	gear	0	33.574
+B	paladin/retribution	55	284323	gear	0	1.321
 B	paladin/retribution	60	25	mh	0	-10.395
 B	paladin/retribution	60	1315	gear	0	16.349999999999998
 B	paladin/retribution	60	1808	gear	0	2.96
@@ -45638,15 +41671,13 @@ B	paladin/retribution	60	22400	ranged	0	0.0
 B	paladin/retribution	60	217273	gear	0	22.84
 B	paladin/retribution	60	253953	gear	0	7.1
 B	paladin/retribution	60	263405	gear	0	5.76
-B	paladin/retribution	60	271718	gear	0	22.4
-B	paladin/retribution	60	273297	mh	0	79.30499999999999
-B	paladin/retribution	60	274759	gear	0	12.8
-B	paladin/retribution	60	276877	gear	0	14.6
-B	paladin/retribution	60	278002	mh	0	20.674999999999994
-B	paladin/retribution	60	278921	gear	0	38.8
-B	paladin/retribution	60	280307	gear	12727	16.98
-B	paladin/retribution	60	281657	gear	0	20.16
-B	paladin/retribution	60	284668	oh	0	-2.8499999999999996
+B	paladin/retribution	60	271673	gear	0	0.08
+B	paladin/retribution	60	273137	oh	0	5.31
+B	paladin/retribution	60	274756	gear	0	26.39
+B	paladin/retribution	60	276745	gear	0	24.88
+B	paladin/retribution	60	277980	oh	0	7.16
+B	paladin/retribution	60	281539	gear	0	23.220000000000002
+B	paladin/retribution	60	284323	gear	0	1.17
 B	paladin/protection	12	25	mh	0	8.254999999999999
 B	paladin/protection	12	1315	gear	0	7.699999999999999
 B	paladin/protection	12	1808	gear	0	1.3319999999999999
@@ -45686,15 +41717,13 @@ B	paladin/protection	12	22400	ranged	0	0.0
 B	paladin/protection	12	217273	gear	0	19.128
 B	paladin/protection	12	253953	gear	0	5.63
 B	paladin/protection	12	263405	gear	0	3.542
-B	paladin/protection	12	271718	gear	0	12.402
-B	paladin/protection	12	273297	mh	0	111.23499999999999
-B	paladin/protection	12	274759	gear	0	9.5
-B	paladin/protection	12	276877	gear	0	7.24
-B	paladin/protection	12	278002	mh	0	44.254999999999995
-B	paladin/protection	12	278921	gear	0	36.900000000000006
-B	paladin/protection	12	280307	gear	12734	14.226
-B	paladin/protection	12	281657	gear	0	10.86
-B	paladin/protection	12	284668	oh	0	-2.444
+B	paladin/protection	12	271673	gear	0	0.036
+B	paladin/protection	12	273137	oh	0	4.800000000000001
+B	paladin/protection	12	274756	gear	0	14.066
+B	paladin/protection	12	276745	gear	0	4.46
+B	paladin/protection	12	277980	oh	0	4.044
+B	paladin/protection	12	281539	gear	0	9.802999999999999
+B	paladin/protection	12	284323	gear	0	0.245
 B	paladin/protection	25	25	mh	0	7.245000000000001
 B	paladin/protection	25	1315	gear	0	11.45
 B	paladin/protection	25	1808	gear	0	1.998
@@ -45734,15 +41763,13 @@ B	paladin/protection	25	22400	ranged	0	0.0
 B	paladin/protection	25	217273	gear	0	22.442
 B	paladin/protection	25	253953	gear	0	4.745
 B	paladin/protection	25	263405	gear	0	4.1129999999999995
-B	paladin/protection	25	271718	gear	0	13.363
-B	paladin/protection	25	273297	mh	0	107.28500000000001
-B	paladin/protection	25	274759	gear	0	9.5
-B	paladin/protection	25	276877	gear	0	6.288
-B	paladin/protection	25	278002	mh	0	42.125
-B	paladin/protection	25	278921	gear	0	44.5
-B	paladin/protection	25	280307	gear	12734	19.539
-B	paladin/protection	25	281657	gear	0	13.83
-B	paladin/protection	25	284668	oh	0	-1.9
+B	paladin/protection	25	271673	gear	0	0.054
+B	paladin/protection	25	273137	oh	0	5.640000000000001
+B	paladin/protection	25	274756	gear	0	14.989
+B	paladin/protection	25	276745	gear	0	10.266
+B	paladin/protection	25	277980	oh	0	3.04
+B	paladin/protection	25	281539	gear	0	8.134
+B	paladin/protection	25	284323	gear	0	0.351
 B	paladin/protection	34	25	mh	0	13.035000000000005
 B	paladin/protection	34	1315	gear	0	10.399999999999999
 B	paladin/protection	34	1808	gear	0	1.628
@@ -45782,15 +41809,13 @@ B	paladin/protection	34	22400	ranged	0	0.0
 B	paladin/protection	34	217273	gear	0	22.212
 B	paladin/protection	34	253953	gear	0	4.869999999999999
 B	paladin/protection	34	263405	gear	0	3.918
-B	paladin/protection	34	271718	gear	0	12.878
-B	paladin/protection	34	273297	mh	0	107.255
-B	paladin/protection	34	274759	gear	0	9.5
-B	paladin/protection	34	276877	gear	0	6.327999999999999
-B	paladin/protection	34	278002	mh	0	46.945
-B	paladin/protection	34	278921	gear	0	46.400000000000006
-B	paladin/protection	34	280307	gear	12734	20.454000000000004
-B	paladin/protection	34	281657	gear	0	13.29
-B	paladin/protection	34	284668	oh	0	-0.10999999999999988
+B	paladin/protection	34	271673	gear	0	0.044
+B	paladin/protection	34	273137	oh	0	6.030000000000001
+B	paladin/protection	34	274756	gear	0	14.794
+B	paladin/protection	34	276745	gear	0	8.436
+B	paladin/protection	34	277980	oh	0	3.28
+B	paladin/protection	34	281539	gear	0	8.334
+B	paladin/protection	34	284323	gear	0	0.286
 B	paladin/protection	45	25	mh	0	-9.36
 B	paladin/protection	45	1315	gear	0	11.9
 B	paladin/protection	45	1808	gear	0	0.37
@@ -45830,15 +41855,13 @@ B	paladin/protection	45	22400	ranged	0	0.0
 B	paladin/protection	45	217273	gear	0	20.73
 B	paladin/protection	45	253953	gear	0	2.175
 B	paladin/protection	45	263405	gear	0	3.195
-B	paladin/protection	45	271718	gear	0	7.245
-B	paladin/protection	45	273297	mh	0	91.4
-B	paladin/protection	45	274759	gear	0	9.5
-B	paladin/protection	45	276877	gear	0	7.920000000000001
-B	paladin/protection	45	278002	mh	0	24.840000000000003
-B	paladin/protection	45	278921	gear	0	50.2
-B	paladin/protection	45	280307	gear	12734	21.885
-B	paladin/protection	45	281657	gear	0	14.46
-B	paladin/protection	45	284668	oh	0	2.8
+B	paladin/protection	45	271673	gear	0	0.01
+B	paladin/protection	45	273137	oh	0	6.0
+B	paladin/protection	45	274756	gear	0	9.684999999999999
+B	paladin/protection	45	276745	gear	0	21.35
+B	paladin/protection	45	277980	oh	0	4.2
+B	paladin/protection	45	281539	gear	0	14.760000000000002
+B	paladin/protection	45	284323	gear	0	0.7150000000000001
 B	paladin/protection	55	25	mh	0	-24.609999999999992
 B	paladin/protection	55	1315	gear	0	13.7
 B	paladin/protection	55	1808	gear	0	0.0
@@ -45878,15 +41901,13 @@ B	paladin/protection	55	22400	ranged	0	0.0
 B	paladin/protection	55	217273	gear	0	21.0
 B	paladin/protection	55	253953	gear	0	2.9
 B	paladin/protection	55	263405	gear	0	3.12
-B	paladin/protection	55	271718	gear	0	7.96
-B	paladin/protection	55	273297	mh	0	95.51000000000002
-B	paladin/protection	55	274759	gear	0	9.5
-B	paladin/protection	55	276877	gear	0	9.0
-B	paladin/protection	55	278002	mh	0	14.680000000000007
-B	paladin/protection	55	278921	gear	0	54.0
-B	paladin/protection	55	280307	gear	12734	24.0
-B	paladin/protection	55	281657	gear	0	15.360000000000001
-B	paladin/protection	55	284668	oh	0	1.95
+B	paladin/protection	55	271673	gear	0	0.0
+B	paladin/protection	55	273137	oh	0	6.87
+B	paladin/protection	55	274756	gear	0	11.05
+B	paladin/protection	55	276745	gear	0	22.56
+B	paladin/protection	55	277980	oh	0	5.08
+B	paladin/protection	55	281539	gear	0	16.659999999999997
+B	paladin/protection	55	284323	gear	0	0.69
 B	paladin/protection	60	25	mh	0	8.4
 B	paladin/protection	60	1315	gear	0	14.85
 B	paladin/protection	60	1808	gear	0	0.0
@@ -45926,15 +41947,13 @@ B	paladin/protection	60	22400	ranged	0	0.0
 B	paladin/protection	60	217273	gear	0	21.0
 B	paladin/protection	60	253953	gear	0	2.1
 B	paladin/protection	60	263405	gear	0	3.1
-B	paladin/protection	60	271718	gear	0	6.92
-B	paladin/protection	60	273297	mh	0	122.84
-B	paladin/protection	60	274759	gear	0	9.5
-B	paladin/protection	60	276877	gear	0	12.92
-B	paladin/protection	60	278002	mh	0	48.61
-B	paladin/protection	60	278921	gear	0	54.0
-B	paladin/protection	60	280307	gear	12734	24.0
-B	paladin/protection	60	281657	gear	0	16.049999999999997
-B	paladin/protection	60	284668	oh	0	3.55
+B	paladin/protection	60	271673	gear	0	0.0
+B	paladin/protection	60	273137	oh	0	6.63
+B	paladin/protection	60	274756	gear	0	9.88
+B	paladin/protection	60	276745	gear	0	34.4
+B	paladin/protection	60	277980	oh	0	6.88
+B	paladin/protection	60	281539	gear	0	25.67
+B	paladin/protection	60	284323	gear	0	1.3
 B	warrior/arms	12	25	mh	0	6.309
 B	warrior/arms	12	1315	gear	0	16.599999999999998
 B	warrior/arms	12	1808	gear	0	1.3319999999999999
@@ -45979,16 +41998,15 @@ B	warrior/arms	12	217273	gear	0	13.628
 B	warrior/arms	12	251932	mh	0	7.529
 B	warrior/arms	12	253953	gear	0	2.53
 B	warrior/arms	12	263405	gear	0	3.502
-B	warrior/arms	12	271718	gear	0	8.522
-B	warrior/arms	12	273297	mh	0	94.04899999999999
-B	warrior/arms	12	274759	gear	0	7.9
-B	warrior/arms	12	276877	gear	0	3.4320000000000004
-B	warrior/arms	12	278002	mh	0	36.998999999999995
-B	warrior/arms	12	278921	gear	0	16.0
-B	warrior/arms	12	280307	gear	12725	14.886
-B	warrior/arms	12	281657	gear	0	15.48
-B	warrior/arms	12	284668	oh	0	-0.95
-B	warrior/arms	12	287062	ranged	0	0.4
+B	warrior/arms	12	271673	gear	0	0.036
+B	warrior/arms	12	273137	oh	0	0.5700000000000001
+B	warrior/arms	12	274756	gear	0	9.776
+B	warrior/arms	12	276745	gear	0	17.084
+B	warrior/arms	12	277980	oh	0	1.52
+B	warrior/arms	12	278664	mh	0	303.029
+B	warrior/arms	12	280083	ranged	0	5.76
+B	warrior/arms	12	281539	gear	0	4.346
+B	warrior/arms	12	284323	gear	0	0.23399999999999999
 B	warrior/arms	25	25	mh	0	5.220000000000001
 B	warrior/arms	25	1315	gear	0	20.1
 B	warrior/arms	25	1808	gear	0	1.924
@@ -46033,16 +42051,15 @@ B	warrior/arms	25	217273	gear	0	14.796
 B	warrior/arms	25	251932	mh	0	6.42
 B	warrior/arms	25	253953	gear	0	8.41
 B	warrior/arms	25	263405	gear	0	4.034
-B	warrior/arms	25	271718	gear	0	17.474
-B	warrior/arms	25	273297	mh	0	93.94
-B	warrior/arms	25	274759	gear	0	7.9
-B	warrior/arms	25	276877	gear	0	10.664
-B	warrior/arms	25	278002	mh	0	35.97
-B	warrior/arms	25	278921	gear	0	16.0
-B	warrior/arms	25	280307	gear	12725	14.361999999999998
-B	warrior/arms	25	281657	gear	0	15.629999999999999
-B	warrior/arms	25	284668	oh	0	-3.75
-B	warrior/arms	25	287062	ranged	0	0.51
+B	warrior/arms	25	271673	gear	0	0.052
+B	warrior/arms	25	273137	oh	0	2.25
+B	warrior/arms	25	274756	gear	0	19.421999999999997
+B	warrior/arms	25	276745	gear	0	15.468
+B	warrior/arms	25	277980	oh	0	6.0
+B	warrior/arms	25	278664	mh	0	307.61999999999995
+B	warrior/arms	25	280083	ranged	0	8.6
+B	warrior/arms	25	281539	gear	0	14.362
+B	warrior/arms	25	284323	gear	0	0.33799999999999997
 B	warrior/arms	34	25	mh	0	10.094999999999999
 B	warrior/arms	34	1315	gear	0	19.2
 B	warrior/arms	34	1808	gear	0	1.998
@@ -46087,16 +42104,15 @@ B	warrior/arms	34	217273	gear	0	14.942
 B	warrior/arms	34	251932	mh	0	11.434999999999999
 B	warrior/arms	34	253953	gear	0	8.145
 B	warrior/arms	34	263405	gear	0	3.913
-B	warrior/arms	34	271718	gear	0	16.643
-B	warrior/arms	34	273297	mh	0	108.655
-B	warrior/arms	34	274759	gear	0	7.9
-B	warrior/arms	34	276877	gear	0	10.368
-B	warrior/arms	34	278002	mh	0	44.315
-B	warrior/arms	34	278921	gear	0	16.0
-B	warrior/arms	34	280307	gear	12725	14.139000000000001
-B	warrior/arms	34	281657	gear	0	14.670000000000002
-B	warrior/arms	34	284668	oh	0	-3.5999999999999996
-B	warrior/arms	34	287062	ranged	0	0.43
+B	warrior/arms	34	271673	gear	0	0.054
+B	warrior/arms	34	273137	oh	0	2.16
+B	warrior/arms	34	274756	gear	0	18.108999999999998
+B	warrior/arms	34	276745	gear	0	14.906
+B	warrior/arms	34	277980	oh	0	5.76
+B	warrior/arms	34	278664	mh	0	336.697
+B	warrior/arms	34	280083	ranged	0	9.18
+B	warrior/arms	34	281539	gear	0	13.914
+B	warrior/arms	34	284323	gear	0	0.351
 B	warrior/arms	45	25	mh	0	-23.985
 B	warrior/arms	45	1315	gear	0	18.5
 B	warrior/arms	45	1808	gear	0	1.628
@@ -46141,16 +42157,15 @@ B	warrior/arms	45	217273	gear	0	14.212
 B	warrior/arms	45	251932	mh	0	-22.724999999999998
 B	warrior/arms	45	253953	gear	0	7.57
 B	warrior/arms	45	263405	gear	0	4.058
-B	warrior/arms	45	271718	gear	0	16.678
-B	warrior/arms	45	273297	mh	0	68.635
-B	warrior/arms	45	274759	gear	0	7.9
-B	warrior/arms	45	276877	gear	0	9.568
-B	warrior/arms	45	278002	mh	0	8.194999999999997
-B	warrior/arms	45	278921	gear	0	16.0
-B	warrior/arms	45	280307	gear	12725	13.714
-B	warrior/arms	45	281657	gear	0	16.08
-B	warrior/arms	45	284668	oh	0	-3.4000000000000004
-B	warrior/arms	45	287062	ranged	0	0.6
+B	warrior/arms	45	271673	gear	0	0.044
+B	warrior/arms	45	273137	oh	0	2.04
+B	warrior/arms	45	274756	gear	0	19.214
+B	warrior/arms	45	276745	gear	0	14.196
+B	warrior/arms	45	277980	oh	0	5.44
+B	warrior/arms	45	278664	mh	0	344.18299999999994
+B	warrior/arms	45	280083	ranged	0	10.120000000000001
+B	warrior/arms	45	281539	gear	0	12.924
+B	warrior/arms	45	284323	gear	0	0.286
 B	warrior/arms	55	25	mh	0	-14.459999999999997
 B	warrior/arms	55	1315	gear	0	13.95
 B	warrior/arms	55	1808	gear	0	1.554
@@ -46195,16 +42210,15 @@ B	warrior/arms	55	217273	gear	0	14.066
 B	warrior/arms	55	251932	mh	0	-13.099999999999998
 B	warrior/arms	55	253953	gear	0	9.735
 B	warrior/arms	55	263405	gear	0	4.119
-B	warrior/arms	55	271718	gear	0	19.549
-B	warrior/arms	55	273297	mh	0	86.12
-B	warrior/arms	55	274759	gear	0	7.9
-B	warrior/arms	55	276877	gear	0	12.144
-B	warrior/arms	55	278002	mh	0	20.44
-B	warrior/arms	55	278921	gear	0	16.0
-B	warrior/arms	55	280307	gear	12722	14.497
-B	warrior/arms	55	281657	gear	0	13.830000000000002
-B	warrior/arms	55	284668	oh	0	-4.5
-B	warrior/arms	55	287062	ranged	0	0.65
+B	warrior/arms	55	271673	gear	0	0.042
+B	warrior/arms	55	273137	oh	0	2.7
+B	warrior/arms	55	274756	gear	0	22.607000000000003
+B	warrior/arms	55	276745	gear	0	6.918
+B	warrior/arms	55	277980	oh	0	7.2
+B	warrior/arms	55	278664	mh	0	336.878
+B	warrior/arms	55	280083	ranged	0	12.049999999999999
+B	warrior/arms	55	281539	gear	0	16.602
+B	warrior/arms	55	284323	gear	0	0.273
 B	warrior/arms	60	25	mh	0	-37.08
 B	warrior/arms	60	1315	gear	0	11.3
 B	warrior/arms	60	1808	gear	0	1.776
@@ -46249,16 +42263,15 @@ B	warrior/arms	60	217273	gear	0	14.504
 B	warrior/arms	60	251932	mh	0	-35.8
 B	warrior/arms	60	253953	gear	0	10.64
 B	warrior/arms	60	263405	gear	0	4.196
-B	warrior/arms	60	271718	gear	0	20.856
-B	warrior/arms	60	273297	mh	0	58.20000000000002
-B	warrior/arms	60	274759	gear	0	7.9
-B	warrior/arms	60	276877	gear	0	13.296
-B	warrior/arms	60	278002	mh	0	-4.100000000000001
-B	warrior/arms	60	278921	gear	0	16.0
-B	warrior/arms	60	280307	gear	12722	15.228
-B	warrior/arms	60	281657	gear	0	12.27
-B	warrior/arms	60	284668	oh	0	-4.9
-B	warrior/arms	60	287062	ranged	0	0.63
+B	warrior/arms	60	271673	gear	0	0.048
+B	warrior/arms	60	273137	oh	0	2.94
+B	warrior/arms	60	274756	gear	0	23.738
+B	warrior/arms	60	276745	gear	0	3.4720000000000004
+B	warrior/arms	60	277980	oh	0	7.84
+B	warrior/arms	60	278664	mh	0	359.364
+B	warrior/arms	60	280083	ranged	0	12.92
+B	warrior/arms	60	281539	gear	0	18.148
+B	warrior/arms	60	284323	gear	0	0.312
 B	warrior/fury	12	25	mh	0	6.195
 B	warrior/fury	12	1315	gear	0	15.9
 B	warrior/fury	12	1808	gear	0	1.406
@@ -46303,16 +42316,15 @@ B	warrior/fury	12	217273	gear	0	13.774000000000001
 B	warrior/fury	12	251932	mh	0	7.375
 B	warrior/fury	12	253953	gear	0	2.765
 B	warrior/fury	12	263405	gear	0	3.501
-B	warrior/fury	12	271718	gear	0	8.771
-B	warrior/fury	12	273297	mh	0	91.19500000000001
-B	warrior/fury	12	274759	gear	0	5.3
-B	warrior/fury	12	276877	gear	0	3.7359999999999998
-B	warrior/fury	12	278002	mh	0	35.905
-B	warrior/fury	12	278921	gear	0	16.0
-B	warrior/fury	12	280307	gear	12725	14.523000000000001
-B	warrior/fury	12	281657	gear	0	14.940000000000001
-B	warrior/fury	12	284668	oh	0	-1.05
-B	warrior/fury	12	287062	ranged	0	0.38
+B	warrior/fury	12	271673	gear	0	0.038
+B	warrior/fury	12	273137	oh	0	0.63
+B	warrior/fury	12	274756	gear	0	9.893
+B	warrior/fury	12	276745	gear	0	16.202
+B	warrior/fury	12	277980	oh	0	1.68
+B	warrior/fury	12	278664	mh	0	293.039
+B	warrior/fury	12	280083	ranged	0	5.6899999999999995
+B	warrior/fury	12	281539	gear	0	4.747999999999999
+B	warrior/fury	12	284323	gear	0	0.247
 B	warrior/fury	25	25	mh	0	1.3650000000000007
 B	warrior/fury	25	1315	gear	0	19.6
 B	warrior/fury	25	1808	gear	0	1.406
@@ -46357,16 +42369,15 @@ B	warrior/fury	25	217273	gear	0	13.774000000000001
 B	warrior/fury	25	251932	mh	0	2.265
 B	warrior/fury	25	253953	gear	0	5.265000000000001
 B	warrior/fury	25	263405	gear	0	3.661
-B	warrior/fury	25	271718	gear	0	12.411000000000001
-B	warrior/fury	25	273297	mh	0	67.485
-B	warrior/fury	25	274759	gear	0	5.3
-B	warrior/fury	25	276877	gear	0	6.736000000000001
-B	warrior/fury	25	278002	mh	0	24.325
-B	warrior/fury	25	278921	gear	0	16.0
-B	warrior/fury	25	280307	gear	12725	15.083
-B	warrior/fury	25	281657	gear	0	16.14
-B	warrior/fury	25	284668	oh	0	-2.3000000000000003
-B	warrior/fury	25	287062	ranged	0	0.46
+B	warrior/fury	25	271673	gear	0	0.038
+B	warrior/fury	25	273137	oh	0	1.3800000000000001
+B	warrior/fury	25	274756	gear	0	14.183
+B	warrior/fury	25	276745	gear	0	17.482
+B	warrior/fury	25	277980	oh	0	3.68
+B	warrior/fury	25	278664	mh	0	238.88500000000002
+B	warrior/fury	25	280083	ranged	0	7.29
+B	warrior/fury	25	281539	gear	0	8.998000000000001
+B	warrior/fury	25	284323	gear	0	0.247
 B	warrior/fury	34	25	mh	0	2.25
 B	warrior/fury	34	1315	gear	0	13.75
 B	warrior/fury	34	1808	gear	0	1.406
@@ -46411,16 +42422,15 @@ B	warrior/fury	34	217273	gear	0	13.774000000000001
 B	warrior/fury	34	251932	mh	0	3.09
 B	warrior/fury	34	253953	gear	0	3.165
 B	warrior/fury	34	263405	gear	0	3.681
-B	warrior/fury	34	271718	gear	0	9.971
-B	warrior/fury	34	273297	mh	0	63.269999999999996
-B	warrior/fury	34	274759	gear	0	5.3
-B	warrior/fury	34	276877	gear	0	4.216
-B	warrior/fury	34	278002	mh	0	23.5
-B	warrior/fury	34	278921	gear	0	16.0
-B	warrior/fury	34	280307	gear	12725	13.333
-B	warrior/fury	34	281657	gear	0	14.73
-B	warrior/fury	34	284668	oh	0	-1.25
-B	warrior/fury	34	287062	ranged	0	0.47
+B	warrior/fury	34	271673	gear	0	0.038
+B	warrior/fury	34	273137	oh	0	0.75
+B	warrior/fury	34	274756	gear	0	11.582999999999998
+B	warrior/fury	34	276745	gear	0	13.482
+B	warrior/fury	34	277980	oh	0	2.0
+B	warrior/fury	34	278664	mh	0	214.61200000000002
+B	warrior/fury	34	280083	ranged	0	7.15
+B	warrior/fury	34	281539	gear	0	5.428
+B	warrior/fury	34	284323	gear	0	0.247
 B	warrior/fury	45	25	mh	0	-2.43
 B	warrior/fury	45	1315	gear	0	6.8
 B	warrior/fury	45	1808	gear	0	0.592
@@ -46465,16 +42475,15 @@ B	warrior/fury	45	217273	gear	0	12.168
 B	warrior/fury	45	251932	mh	0	-2.9499999999999993
 B	warrior/fury	45	253953	gear	0	1.6800000000000002
 B	warrior/fury	45	263405	gear	0	3.472
-B	warrior/fury	45	271718	gear	0	7.672000000000001
-B	warrior/fury	45	273297	mh	0	47.77
-B	warrior/fury	45	274759	gear	0	5.3
-B	warrior/fury	45	276877	gear	0	2.192
-B	warrior/fury	45	278002	mh	0	14.71
-B	warrior/fury	45	278921	gear	0	16.0
-B	warrior/fury	45	280307	gear	12727	11.515999999999998
-B	warrior/fury	45	281657	gear	0	13.379999999999999
-B	warrior/fury	45	284668	oh	0	-0.7000000000000001
-B	warrior/fury	45	287062	ranged	0	0.58
+B	warrior/fury	45	271673	gear	0	0.016
+B	warrior/fury	45	273137	oh	0	0.42000000000000004
+B	warrior/fury	45	274756	gear	0	10.296
+B	warrior/fury	45	276745	gear	0	6.3839999999999995
+B	warrior/fury	45	277980	oh	0	1.12
+B	warrior/fury	45	278664	mh	0	172.914
+B	warrior/fury	45	280083	ranged	0	8.16
+B	warrior/fury	45	281539	gear	0	2.8760000000000003
+B	warrior/fury	45	284323	gear	0	0.10400000000000001
 B	warrior/fury	55	25	mh	0	-6.839999999999999
 B	warrior/fury	55	1315	gear	0	10.2
 B	warrior/fury	55	1808	gear	0	0.962
@@ -46519,16 +42528,15 @@ B	warrior/fury	55	217273	gear	0	12.898
 B	warrior/fury	55	251932	mh	0	-6.199999999999999
 B	warrior/fury	55	253953	gear	0	3.455
 B	warrior/fury	55	263405	gear	0	3.6270000000000002
-B	warrior/fury	55	271718	gear	0	10.277000000000001
-B	warrior/fury	55	273297	mh	0	40.91000000000001
-B	warrior/fury	55	274759	gear	0	5.3
-B	warrior/fury	55	276877	gear	0	4.4319999999999995
-B	warrior/fury	55	278002	mh	0	9.46
-B	warrior/fury	55	278921	gear	0	16.0
-B	warrior/fury	55	280307	gear	12727	11.661
-B	warrior/fury	55	281657	gear	0	13.920000000000002
-B	warrior/fury	55	284668	oh	0	-1.5
-B	warrior/fury	55	287062	ranged	0	0.56
+B	warrior/fury	55	271673	gear	0	0.026
+B	warrior/fury	55	273137	oh	0	0.8999999999999999
+B	warrior/fury	55	274756	gear	0	12.701
+B	warrior/fury	55	276745	gear	0	8.693999999999999
+B	warrior/fury	55	277980	oh	0	2.4
+B	warrior/fury	55	278664	mh	0	172.832
+B	warrior/fury	55	280083	ranged	0	9.5
+B	warrior/fury	55	281539	gear	0	5.906
+B	warrior/fury	55	284323	gear	0	0.16899999999999998
 B	warrior/fury	60	25	mh	0	-2.744999999999998
 B	warrior/fury	60	1315	gear	0	13.15
 B	warrior/fury	60	1808	gear	0	1.184
@@ -46573,16 +42581,15 @@ B	warrior/fury	60	217273	gear	0	13.336
 B	warrior/fury	60	251932	mh	0	-5.125
 B	warrior/fury	60	253953	gear	0	4.5600000000000005
 B	warrior/fury	60	263405	gear	0	3.7840000000000003
-B	warrior/fury	60	271718	gear	0	12.144000000000002
-B	warrior/fury	60	273297	mh	0	44.695
-B	warrior/fury	60	274759	gear	0	5.3
-B	warrior/fury	60	276877	gear	0	5.824000000000001
-B	warrior/fury	60	278002	mh	0	13.155
-B	warrior/fury	60	278921	gear	0	16.0
-B	warrior/fury	60	280307	gear	12725	12.182
-B	warrior/fury	60	281657	gear	0	14.879999999999999
-B	warrior/fury	60	284668	oh	0	-2.0
-B	warrior/fury	60	287062	ranged	0	0.58
+B	warrior/fury	60	271673	gear	0	0.032
+B	warrior/fury	60	273137	oh	0	1.2000000000000002
+B	warrior/fury	60	274756	gear	0	14.611999999999998
+B	warrior/fury	60	276745	gear	0	11.008
+B	warrior/fury	60	277980	oh	0	3.2
+B	warrior/fury	60	278664	mh	0	172.00099999999998
+B	warrior/fury	60	280083	ranged	0	10.549999999999999
+B	warrior/fury	60	281539	gear	0	7.792000000000001
+B	warrior/fury	60	284323	gear	0	0.20800000000000002
 B	warrior/protection	12	25	mh	0	4.83
 B	warrior/protection	12	1315	gear	0	10.919999999999998
 B	warrior/protection	12	1808	gear	0	0.629
@@ -46627,16 +42634,15 @@ B	warrior/protection	12	217273	gear	0	12.241
 B	warrior/protection	12	251932	mh	0	5.75
 B	warrior/protection	12	253953	gear	0	0.5675000000000001
 B	warrior/protection	12	263405	gear	0	2.9315
-B	warrior/protection	12	271718	gear	0	4.1605
-B	warrior/protection	12	273297	mh	0	70.428
-B	warrior/protection	12	274759	gear	0	5.4
-B	warrior/protection	12	276877	gear	0	0.8680000000000001
-B	warrior/protection	12	278002	mh	0	27.857
-B	warrior/protection	12	278921	gear	0	16.0
-B	warrior/protection	12	280307	gear	12725	12.4545
-B	warrior/protection	12	281657	gear	0	12.959999999999999
-B	warrior/protection	12	284668	oh	0	-0.135
-B	warrior/protection	12	287062	ranged	0	0.3
+B	warrior/protection	12	271673	gear	0	0.017
+B	warrior/protection	12	273137	oh	0	0.081
+B	warrior/protection	12	274756	gear	0	5.2455
+B	warrior/protection	12	276745	gear	0	12.023
+B	warrior/protection	12	277980	oh	0	0.216
+B	warrior/protection	12	278664	mh	0	225.30999999999997
+B	warrior/protection	12	280083	ranged	0	4.858
+B	warrior/protection	12	281539	gear	0	0.986
+B	warrior/protection	12	284323	gear	0	0.11050000000000001
 B	warrior/protection	25	25	mh	0	2.2000000000000006
 B	warrior/protection	25	1315	gear	0	1.615
 B	warrior/protection	25	1808	gear	0	0.148
@@ -46681,16 +42687,15 @@ B	warrior/protection	25	217273	gear	0	11.292
 B	warrior/protection	25	251932	mh	0	2.26
 B	warrior/protection	25	253953	gear	0	0.53
 B	warrior/protection	25	263405	gear	0	2.638
-B	warrior/protection	25	271718	gear	0	3.1300000000000003
-B	warrior/protection	25	273297	mh	0	48.154
-B	warrior/protection	25	274759	gear	0	5.4
-B	warrior/protection	25	276877	gear	0	0.68
-B	warrior/protection	25	278002	mh	0	18.246
-B	warrior/protection	25	278921	gear	0	16.0
-B	warrior/protection	25	280307	gear	12732	10.114
-B	warrior/protection	25	281657	gear	0	8.982
-B	warrior/protection	25	284668	oh	0	-0.22999999999999998
-B	warrior/protection	25	287062	ranged	0	0.28
+B	warrior/protection	25	271673	gear	0	0.004
+B	warrior/protection	25	273137	oh	0	0.138
+B	warrior/protection	25	274756	gear	0	4.472
+B	warrior/protection	25	276745	gear	0	1.388
+B	warrior/protection	25	277980	oh	0	0.368
+B	warrior/protection	25	278664	mh	0	150.321
+B	warrior/protection	25	280083	ranged	0	5.2540000000000004
+B	warrior/protection	25	281539	gear	0	0.906
+B	warrior/protection	25	284323	gear	0	0.026000000000000002
 B	warrior/protection	34	25	mh	0	1.545
 B	warrior/protection	34	1315	gear	0	0.9
 B	warrior/protection	34	1808	gear	0	0.148
@@ -46735,16 +42740,15 @@ B	warrior/protection	34	217273	gear	0	11.292
 B	warrior/protection	34	251932	mh	0	2.205
 B	warrior/protection	34	253953	gear	0	0.46
 B	warrior/protection	34	263405	gear	0	2.678
-B	warrior/protection	34	271718	gear	0	3.206
-B	warrior/protection	34	273297	mh	0	48.60099999999999
-B	warrior/protection	34	274759	gear	0	5.4
-B	warrior/protection	34	276877	gear	0	0.596
-B	warrior/protection	34	278002	mh	0	18.084000000000003
-B	warrior/protection	34	278921	gear	0	16.0
-B	warrior/protection	34	280307	gear	12732	10.114
-B	warrior/protection	34	281657	gear	0	8.904
-B	warrior/protection	34	284668	oh	0	-0.195
-B	warrior/protection	34	287062	ranged	0	0.3
+B	warrior/protection	34	271673	gear	0	0.004
+B	warrior/protection	34	273137	oh	0	0.11699999999999999
+B	warrior/protection	34	274756	gear	0	4.641
+B	warrior/protection	34	276745	gear	0	0.7000000000000001
+B	warrior/protection	34	277980	oh	0	0.312
+B	warrior/protection	34	278664	mh	0	153.68499999999997
+B	warrior/protection	34	280083	ranged	0	5.675999999999999
+B	warrior/protection	34	281539	gear	0	0.787
+B	warrior/protection	34	284323	gear	0	0.026000000000000002
 B	warrior/protection	45	25	mh	0	1.6550000000000002
 B	warrior/protection	45	1315	gear	0	1.79
 B	warrior/protection	45	1808	gear	0	0.074
@@ -46789,16 +42793,15 @@ B	warrior/protection	45	217273	gear	0	11.146
 B	warrior/protection	45	251932	mh	0	1.955
 B	warrior/protection	45	253953	gear	0	0.685
 B	warrior/protection	45	263405	gear	0	2.919
-B	warrior/protection	45	271718	gear	0	4.468999999999999
-B	warrior/protection	45	273297	mh	0	46.275
-B	warrior/protection	45	274759	gear	0	5.4
-B	warrior/protection	45	276877	gear	0	0.8440000000000001
-B	warrior/protection	45	278002	mh	0	17.22
-B	warrior/protection	45	278921	gear	0	16.0
-B	warrior/protection	45	280307	gear	12727	10.137
-B	warrior/protection	45	281657	gear	0	10.416
-B	warrior/protection	45	284668	oh	0	-0.325
-B	warrior/protection	45	287062	ranged	0	0.44
+B	warrior/protection	45	271673	gear	0	0.002
+B	warrior/protection	45	273137	oh	0	0.195
+B	warrior/protection	45	274756	gear	0	6.6819999999999995
+B	warrior/protection	45	276745	gear	0	1.294
+B	warrior/protection	45	277980	oh	0	0.52
+B	warrior/protection	45	278664	mh	0	146.337
+B	warrior/protection	45	280083	ranged	0	7.02
+B	warrior/protection	45	281539	gear	0	1.167
+B	warrior/protection	45	284323	gear	0	0.013000000000000001
 B	warrior/protection	55	25	mh	0	3.3810000000000002
 B	warrior/protection	55	1315	gear	0	1.9
 B	warrior/protection	55	1808	gear	0	0.074
@@ -46843,16 +42846,15 @@ B	warrior/protection	55	217273	gear	0	11.146
 B	warrior/protection	55	251932	mh	0	4.253
 B	warrior/protection	55	253953	gear	0	0.43500000000000005
 B	warrior/protection	55	263405	gear	0	2.919
-B	warrior/protection	55	271718	gear	0	4.169
-B	warrior/protection	55	273297	mh	0	47.497
-B	warrior/protection	55	274759	gear	0	5.4
-B	warrior/protection	55	276877	gear	0	0.544
-B	warrior/protection	55	278002	mh	0	18.921
-B	warrior/protection	55	278921	gear	0	16.0
-B	warrior/protection	55	280307	gear	12727	10.137
-B	warrior/protection	55	281657	gear	0	10.56
-B	warrior/protection	55	284668	oh	0	-0.2
-B	warrior/protection	55	287062	ranged	0	0.44
+B	warrior/protection	55	271673	gear	0	0.002
+B	warrior/protection	55	273137	oh	0	0.12
+B	warrior/protection	55	274756	gear	0	6.357
+B	warrior/protection	55	276745	gear	0	1.6780000000000002
+B	warrior/protection	55	277980	oh	0	0.32
+B	warrior/protection	55	278664	mh	0	143.867
+B	warrior/protection	55	280083	ranged	0	7.72
+B	warrior/protection	55	281539	gear	0	0.742
+B	warrior/protection	55	284323	gear	0	0.013000000000000001
 B	warrior/protection	60	25	mh	0	2.4599999999999995
 B	warrior/protection	60	1315	gear	0	2.68
 B	warrior/protection	60	1808	gear	0	0.074
@@ -46897,16 +42899,15 @@ B	warrior/protection	60	217273	gear	0	11.146
 B	warrior/protection	60	251932	mh	0	2.2
 B	warrior/protection	60	253953	gear	0	0.6150000000000001
 B	warrior/protection	60	263405	gear	0	2.999
-B	warrior/protection	60	271718	gear	0	4.704999999999999
-B	warrior/protection	60	273297	mh	0	48.452000000000005
-B	warrior/protection	60	274759	gear	0	5.4
-B	warrior/protection	60	276877	gear	0	0.76
-B	warrior/protection	60	278002	mh	0	18.517999999999997
-B	warrior/protection	60	278921	gear	0	16.0
-B	warrior/protection	60	280307	gear	12727	10.417
-B	warrior/protection	60	281657	gear	0	11.16
-B	warrior/protection	60	284668	oh	0	-0.29000000000000004
-B	warrior/protection	60	287062	ranged	0	0.48
+B	warrior/protection	60	271673	gear	0	0.002
+B	warrior/protection	60	273137	oh	0	0.17400000000000002
+B	warrior/protection	60	274756	gear	0	7.111
+B	warrior/protection	60	276745	gear	0	2.318
+B	warrior/protection	60	277980	oh	0	0.464
+B	warrior/protection	60	278664	mh	0	151.96800000000002
+B	warrior/protection	60	280083	ranged	0	8.741999999999999
+B	warrior/protection	60	281539	gear	0	1.048
+B	warrior/protection	60	284323	gear	0	0.013000000000000001
 B	rogue/combat	12	25	mh	0	-1.6499999999999995
 B	rogue/combat	12	1315	gear	0	2.28
 B	rogue/combat	12	1808	gear	0	0.259
@@ -46936,15 +42937,14 @@ B	rogue/combat	12	22321	gear	0	64.9
 B	rogue/combat	12	251932	mh	0	-2.049999999999999
 B	rogue/combat	12	253953	gear	0	0.6025
 B	rogue/combat	12	263405	gear	0	3.3564999999999996
-B	rogue/combat	12	273297	mh	0	99.812
-B	rogue/combat	12	274759	gear	0	5.4
-B	rogue/combat	12	276877	gear	0	0.8
-B	rogue/combat	12	278002	mh	0	33.398
-B	rogue/combat	12	278921	gear	0	9.76
-B	rogue/combat	12	280307	gear	12733	12.5995
-B	rogue/combat	12	281657	gear	0	13.38
-B	rogue/combat	12	284668	oh	0	-0.24
-B	rogue/combat	12	287062	ranged	0	1.0
+B	rogue/combat	12	271673	gear	0	0.007
+B	rogue/combat	12	273137	oh	0	0.14400000000000002
+B	rogue/combat	12	274756	gear	0	14.0335
+B	rogue/combat	12	276745	gear	0	2.193
+B	rogue/combat	12	277980	oh	0	0.384
+B	rogue/combat	12	280083	ranged	0	6.002
+B	rogue/combat	12	281539	gear	0	1.0330000000000001
+B	rogue/combat	12	284323	gear	0	0.0455
 B	rogue/combat	25	25	mh	0	-7.154999999999998
 B	rogue/combat	25	1315	gear	0	5.35
 B	rogue/combat	25	1808	gear	0	0.629
@@ -46974,15 +42974,14 @@ B	rogue/combat	25	22321	gear	0	64.9
 B	rogue/combat	25	251932	mh	0	-5.774999999999999
 B	rogue/combat	25	253953	gear	0	1.2975
 B	rogue/combat	25	263405	gear	0	3.5515
-B	rogue/combat	25	273297	mh	0	91.39500000000001
-B	rogue/combat	25	274759	gear	0	5.4
-B	rogue/combat	25	276877	gear	0	1.7440000000000002
-B	rogue/combat	25	278002	mh	0	27.445
-B	rogue/combat	25	278921	gear	0	9.76
-B	rogue/combat	25	280307	gear	12733	12.6845
-B	rogue/combat	25	281657	gear	0	14.4
-B	rogue/combat	25	284668	oh	0	-0.5
-B	rogue/combat	25	287062	ranged	0	1.0
+B	rogue/combat	25	271673	gear	0	0.017
+B	rogue/combat	25	273137	oh	0	0.30000000000000004
+B	rogue/combat	25	274756	gear	0	15.294500000000001
+B	rogue/combat	25	276745	gear	0	5.303
+B	rogue/combat	25	277980	oh	0	0.8
+B	rogue/combat	25	280083	ranged	0	6.68
+B	rogue/combat	25	281539	gear	0	2.2270000000000003
+B	rogue/combat	25	284323	gear	0	0.11050000000000001
 B	rogue/combat	34	25	mh	0	-12.975000000000001
 B	rogue/combat	34	1315	gear	0	3.81
 B	rogue/combat	34	1808	gear	0	0.37
@@ -47012,15 +43011,14 @@ B	rogue/combat	34	22321	gear	0	64.9
 B	rogue/combat	34	251932	mh	0	-11.675
 B	rogue/combat	34	253953	gear	0	0.535
 B	rogue/combat	34	263405	gear	0	3.475
-B	rogue/combat	34	273297	mh	0	79.569
-B	rogue/combat	34	274759	gear	0	5.4
-B	rogue/combat	34	276877	gear	0	0.752
-B	rogue/combat	34	278002	mh	0	19.560999999999996
-B	rogue/combat	34	278921	gear	0	10.24
-B	rogue/combat	34	280307	gear	12733	13.285
-B	rogue/combat	34	281657	gear	0	14.22
-B	rogue/combat	34	284668	oh	0	-0.18
-B	rogue/combat	34	287062	ranged	0	1.0
+B	rogue/combat	34	271673	gear	0	0.01
+B	rogue/combat	34	273137	oh	0	0.10799999999999998
+B	rogue/combat	34	274756	gear	0	14.053
+B	rogue/combat	34	276745	gear	0	4.07
+B	rogue/combat	34	277980	oh	0	0.288
+B	rogue/combat	34	280083	ranged	0	7.444000000000001
+B	rogue/combat	34	281539	gear	0	0.9219999999999999
+B	rogue/combat	34	284323	gear	0	0.065
 B	rogue/combat	45	25	mh	0	-14.329999999999998
 B	rogue/combat	45	1315	gear	0	6.75
 B	rogue/combat	45	1808	gear	0	0.6659999999999999
@@ -47050,15 +43048,14 @@ B	rogue/combat	45	22321	gear	0	64.9
 B	rogue/combat	45	251932	mh	0	-17.25
 B	rogue/combat	45	253953	gear	0	1.2149999999999999
 B	rogue/combat	45	263405	gear	0	3.6109999999999998
-B	rogue/combat	45	273297	mh	0	66.89000000000001
-B	rogue/combat	45	274759	gear	0	5.4
-B	rogue/combat	45	276877	gear	0	1.6560000000000001
-B	rogue/combat	45	278002	mh	0	12.760000000000005
-B	rogue/combat	45	278921	gear	0	10.08
-B	rogue/combat	45	280307	gear	12733	13.113
-B	rogue/combat	45	281657	gear	0	15.120000000000001
-B	rogue/combat	45	284668	oh	0	-0.44999999999999996
-B	rogue/combat	45	287062	ranged	0	1.0
+B	rogue/combat	45	271673	gear	0	0.018
+B	rogue/combat	45	273137	oh	0	0.27
+B	rogue/combat	45	274756	gear	0	15.222999999999999
+B	rogue/combat	45	276745	gear	0	6.942
+B	rogue/combat	45	277980	oh	0	0.72
+B	rogue/combat	45	280083	ranged	0	8.2
+B	rogue/combat	45	281539	gear	0	2.088
+B	rogue/combat	45	284323	gear	0	0.11699999999999999
 B	rogue/combat	55	25	mh	0	-23.339999999999996
 B	rogue/combat	55	1315	gear	0	6.699999999999999
 B	rogue/combat	55	1808	gear	0	1.036
@@ -47088,15 +43085,14 @@ B	rogue/combat	55	22321	gear	0	64.9
 B	rogue/combat	55	251932	mh	0	-22.299999999999997
 B	rogue/combat	55	253953	gear	0	2.3899999999999997
 B	rogue/combat	55	263405	gear	0	3.7060000000000004
-B	rogue/combat	55	273297	mh	0	53.94000000000001
-B	rogue/combat	55	274759	gear	0	5.4
-B	rogue/combat	55	276877	gear	0	3.176
-B	rogue/combat	55	278002	mh	0	2.850000000000005
-B	rogue/combat	55	278921	gear	0	9.28
-B	rogue/combat	55	280307	gear	12733	12.398
-B	rogue/combat	55	281657	gear	0	14.4
-B	rogue/combat	55	284668	oh	0	-0.95
-B	rogue/combat	55	287062	ranged	0	1.0
+B	rogue/combat	55	271673	gear	0	0.028
+B	rogue/combat	55	273137	oh	0	0.5700000000000001
+B	rogue/combat	55	274756	gear	0	17.108
+B	rogue/combat	55	276745	gear	0	6.212
+B	rogue/combat	55	277980	oh	0	1.52
+B	rogue/combat	55	280083	ranged	0	8.85
+B	rogue/combat	55	281539	gear	0	4.098
+B	rogue/combat	55	284323	gear	0	0.182
 B	rogue/combat	60	25	mh	0	-14.264999999999995
 B	rogue/combat	60	1315	gear	0	8.75
 B	rogue/combat	60	1808	gear	0	1.258
@@ -47126,15 +43122,14 @@ B	rogue/combat	60	22321	gear	0	64.9
 B	rogue/combat	60	251932	mh	0	-22.924999999999997
 B	rogue/combat	60	253953	gear	0	3.1950000000000003
 B	rogue/combat	60	263405	gear	0	3.763
-B	rogue/combat	60	273297	mh	0	58.655
-B	rogue/combat	60	274759	gear	0	5.4
-B	rogue/combat	60	276877	gear	0	4.208
-B	rogue/combat	60	278002	mh	0	9.495000000000005
-B	rogue/combat	60	278921	gear	0	8.8
-B	rogue/combat	60	280307	gear	12733	11.969
-B	rogue/combat	60	281657	gear	0	14.760000000000002
-B	rogue/combat	60	284668	oh	0	-1.3
-B	rogue/combat	60	287062	ranged	0	1.0
+B	rogue/combat	60	271673	gear	0	0.034
+B	rogue/combat	60	273137	oh	0	0.78
+B	rogue/combat	60	274756	gear	0	18.369
+B	rogue/combat	60	276745	gear	0	7.885999999999999
+B	rogue/combat	60	277980	oh	0	2.08
+B	rogue/combat	60	280083	ranged	0	9.34
+B	rogue/combat	60	281539	gear	0	5.474
+B	rogue/combat	60	284323	gear	0	0.22100000000000003
 B	rogue/assassination	12	25	mh	0	11.009999999999998
 B	rogue/assassination	12	1315	gear	0	3.6499999999999995
 B	rogue/assassination	12	1808	gear	0	0.5549999999999999
@@ -47164,15 +43159,14 @@ B	rogue/assassination	12	22321	gear	0	59.1
 B	rogue/assassination	12	251932	mh	0	7.75
 B	rogue/assassination	12	253953	gear	0	1.2125
 B	rogue/assassination	12	263405	gear	0	3.4724999999999997
-B	rogue/assassination	12	273297	mh	0	101.08
-B	rogue/assassination	12	274759	gear	0	5.0
-B	rogue/assassination	12	276877	gear	0	1.62
-B	rogue/assassination	12	278002	mh	0	42.105
-B	rogue/assassination	12	278921	gear	0	9.44
-B	rogue/assassination	12	280307	gear	12733	12.2275
-B	rogue/assassination	12	281657	gear	0	13.62
-B	rogue/assassination	12	284668	oh	0	-0.475
-B	rogue/assassination	12	287062	ranged	0	1.0
+B	rogue/assassination	12	271673	gear	0	0.015
+B	rogue/assassination	12	273137	oh	0	0.28500000000000003
+B	rogue/assassination	12	274756	gear	0	15.112499999999999
+B	rogue/assassination	12	276745	gear	0	3.465
+B	rogue/assassination	12	277980	oh	0	0.76
+B	rogue/assassination	12	280083	ranged	0	5.949999999999999
+B	rogue/assassination	12	281539	gear	0	2.08
+B	rogue/assassination	12	284323	gear	0	0.0975
 B	rogue/assassination	25	25	mh	0	9.27
 B	rogue/assassination	25	1315	gear	0	10.0
 B	rogue/assassination	25	1808	gear	0	1.258
@@ -47202,15 +43196,14 @@ B	rogue/assassination	25	22321	gear	0	59.1
 B	rogue/assassination	25	251932	mh	0	6.75
 B	rogue/assassination	25	253953	gear	0	3.6950000000000003
 B	rogue/assassination	25	263405	gear	0	3.763
-B	rogue/assassination	25	273297	mh	0	88.73
-B	rogue/assassination	25	274759	gear	0	5.0
-B	rogue/assassination	25	276877	gear	0	4.808
-B	rogue/assassination	25	278002	mh	0	36.58
-B	rogue/assassination	25	278921	gear	0	8.8
-B	rogue/assassination	25	280307	gear	12733	11.969
-B	rogue/assassination	25	281657	gear	0	15.06
-B	rogue/assassination	25	284668	oh	0	-1.55
-B	rogue/assassination	25	287062	ranged	0	1.0
+B	rogue/assassination	25	271673	gear	0	0.034
+B	rogue/assassination	25	273137	oh	0	0.9299999999999999
+B	rogue/assassination	25	274756	gear	0	19.019000000000002
+B	rogue/assassination	25	276745	gear	0	8.686
+B	rogue/assassination	25	277980	oh	0	2.48
+B	rogue/assassination	25	280083	ranged	0	6.890000000000001
+B	rogue/assassination	25	281539	gear	0	6.324
+B	rogue/assassination	25	284323	gear	0	0.22100000000000003
 B	rogue/assassination	34	25	mh	0	7.325000000000001
 B	rogue/assassination	34	1315	gear	0	11.65
 B	rogue/assassination	34	1808	gear	0	1.776
@@ -47240,15 +43233,14 @@ B	rogue/assassination	34	22321	gear	0	59.1
 B	rogue/assassination	34	251932	mh	0	6.665000000000001
 B	rogue/assassination	34	253953	gear	0	5.74
 B	rogue/assassination	34	263405	gear	0	3.976
-B	rogue/assassination	34	273297	mh	0	74.185
-B	rogue/assassination	34	274759	gear	0	5.0
-B	rogue/assassination	34	276877	gear	0	7.416
-B	rogue/assassination	34	278002	mh	0	30.314999999999998
-B	rogue/assassination	34	278921	gear	0	8.32
-B	rogue/assassination	34	280307	gear	12727	12.008000000000001
-B	rogue/assassination	34	281657	gear	0	14.82
-B	rogue/assassination	34	284668	oh	0	-2.45
-B	rogue/assassination	34	287062	ranged	0	1.0
+B	rogue/assassination	34	271673	gear	0	0.048
+B	rogue/assassination	34	273137	oh	0	1.47
+B	rogue/assassination	34	274756	gear	0	22.178
+B	rogue/assassination	34	276745	gear	0	9.072000000000001
+B	rogue/assassination	34	277980	oh	0	3.92
+B	rogue/assassination	34	280083	ranged	0	7.67
+B	rogue/assassination	34	281539	gear	0	9.818
+B	rogue/assassination	34	284323	gear	0	0.312
 B	rogue/assassination	45	25	mh	0	-4.724999999999998
 B	rogue/assassination	45	1315	gear	0	12.9
 B	rogue/assassination	45	1808	gear	0	2.072
@@ -47278,15 +43270,14 @@ B	rogue/assassination	45	22321	gear	0	59.1
 B	rogue/assassination	45	251932	mh	0	2.274999999999998
 B	rogue/assassination	45	253953	gear	0	6.08
 B	rogue/assassination	45	263405	gear	0	4.032
-B	rogue/assassination	45	273297	mh	0	45.475
-B	rogue/assassination	45	274759	gear	0	5.0
-B	rogue/assassination	45	276877	gear	0	7.912
-B	rogue/assassination	45	278002	mh	0	13.285000000000004
-B	rogue/assassination	45	278921	gear	0	7.52
-B	rogue/assassination	45	280307	gear	12726	12.236
-B	rogue/assassination	45	281657	gear	0	14.940000000000001
-B	rogue/assassination	45	284668	oh	0	-2.55
-B	rogue/assassination	45	287062	ranged	0	1.0
+B	rogue/assassination	45	271673	gear	0	0.056
+B	rogue/assassination	45	273137	oh	0	1.53
+B	rogue/assassination	45	274756	gear	0	22.906
+B	rogue/assassination	45	276745	gear	0	10.504000000000001
+B	rogue/assassination	45	277980	oh	0	4.08
+B	rogue/assassination	45	280083	ranged	0	8.1
+B	rogue/assassination	45	281539	gear	0	10.406
+B	rogue/assassination	45	284323	gear	0	0.364
 B	rogue/assassination	55	25	mh	0	0.42500000000000027
 B	rogue/assassination	55	1315	gear	0	11.95
 B	rogue/assassination	55	1808	gear	0	2.368
@@ -47316,15 +43307,14 @@ B	rogue/assassination	55	22321	gear	0	59.1
 B	rogue/assassination	55	251932	mh	0	5.024999999999998
 B	rogue/assassination	55	253953	gear	0	7.5200000000000005
 B	rogue/assassination	55	263405	gear	0	4.168
-B	rogue/assassination	55	273297	mh	0	52.025000000000006
-B	rogue/assassination	55	274759	gear	0	5.0
-B	rogue/assassination	55	276877	gear	0	9.728
-B	rogue/assassination	55	278002	mh	0	18.565
-B	rogue/assassination	55	278921	gear	0	7.36
-B	rogue/assassination	55	280307	gear	12721	13.304
-B	rogue/assassination	55	281657	gear	0	13.98
-B	rogue/assassination	55	284668	oh	0	-3.2
-B	rogue/assassination	55	287062	ranged	0	1.0
+B	rogue/assassination	55	271673	gear	0	0.064
+B	rogue/assassination	55	273137	oh	0	1.92
+B	rogue/assassination	55	274756	gear	0	25.064
+B	rogue/assassination	55	276745	gear	0	8.416
+B	rogue/assassination	55	277980	oh	0	5.12
+B	rogue/assassination	55	280083	ranged	0	9.06
+B	rogue/assassination	55	281539	gear	0	12.864
+B	rogue/assassination	55	284323	gear	0	0.41600000000000004
 B	rogue/assassination	60	25	mh	0	1.2750000000000008
 B	rogue/assassination	60	1315	gear	0	14.5
 B	rogue/assassination	60	1808	gear	0	2.146
@@ -47354,15 +43344,14 @@ B	rogue/assassination	60	22321	gear	0	59.1
 B	rogue/assassination	60	251932	mh	0	5.574999999999998
 B	rogue/assassination	60	253953	gear	0	5.3149999999999995
 B	rogue/assassination	60	263405	gear	0	4.031
-B	rogue/assassination	60	273297	mh	0	52.074999999999996
-B	rogue/assassination	60	274759	gear	0	5.0
-B	rogue/assassination	60	276877	gear	0	7.016
-B	rogue/assassination	60	278002	mh	0	19.205000000000002
-B	rogue/assassination	60	278921	gear	0	7.2
-B	rogue/assassination	60	280307	gear	12726	13.413000000000002
-B	rogue/assassination	60	281657	gear	0	15.78
-B	rogue/assassination	60	284668	oh	0	-2.15
-B	rogue/assassination	60	287062	ranged	0	1.0
+B	rogue/assassination	60	271673	gear	0	0.058
+B	rogue/assassination	60	273137	oh	0	1.29
+B	rogue/assassination	60	274756	gear	0	21.983
+B	rogue/assassination	60	276745	gear	0	13.142000000000001
+B	rogue/assassination	60	277980	oh	0	3.44
+B	rogue/assassination	60	280083	ranged	0	8.92
+B	rogue/assassination	60	281539	gear	0	9.108
+B	rogue/assassination	60	284323	gear	0	0.377
 B	rogue/subtlety	12	25	mh	0	10.904999999999998
 B	rogue/subtlety	12	1315	gear	0	3.5999999999999996
 B	rogue/subtlety	12	1808	gear	0	0.481
@@ -47392,15 +43381,14 @@ B	rogue/subtlety	12	22321	gear	0	58.3
 B	rogue/subtlety	12	251932	mh	0	7.625
 B	rogue/subtlety	12	253953	gear	0	1.1275
 B	rogue/subtlety	12	263405	gear	0	3.4334999999999996
-B	rogue/subtlety	12	273297	mh	0	99.51499999999999
-B	rogue/subtlety	12	274759	gear	0	4.9
-B	rogue/subtlety	12	276877	gear	0	1.496
-B	rogue/subtlety	12	278002	mh	0	41.495
-B	rogue/subtlety	12	278921	gear	0	9.44
-B	rogue/subtlety	12	280307	gear	12733	11.9705
-B	rogue/subtlety	12	281657	gear	0	13.62
-B	rogue/subtlety	12	284668	oh	0	-0.44999999999999996
-B	rogue/subtlety	12	287062	ranged	0	1.0
+B	rogue/subtlety	12	271673	gear	0	0.013
+B	rogue/subtlety	12	273137	oh	0	0.27
+B	rogue/subtlety	12	274756	gear	0	14.9305
+B	rogue/subtlety	12	276745	gear	0	3.387
+B	rogue/subtlety	12	277980	oh	0	0.72
+B	rogue/subtlety	12	280083	ranged	0	5.85
+B	rogue/subtlety	12	281539	gear	0	1.933
+B	rogue/subtlety	12	284323	gear	0	0.08449999999999999
 B	rogue/subtlety	25	25	mh	0	14.819999999999995
 B	rogue/subtlety	25	1315	gear	0	7.5
 B	rogue/subtlety	25	1808	gear	0	0.962
@@ -47430,15 +43418,14 @@ B	rogue/subtlety	25	22321	gear	0	58.3
 B	rogue/subtlety	25	251932	mh	0	8.0
 B	rogue/subtlety	25	253953	gear	0	2.855
 B	rogue/subtlety	25	263405	gear	0	3.7070000000000003
-B	rogue/subtlety	25	273297	mh	0	109.62
-B	rogue/subtlety	25	274759	gear	0	4.9
-B	rogue/subtlety	25	276877	gear	0	3.7119999999999997
-B	rogue/subtlety	25	278002	mh	0	47.059999999999995
-B	rogue/subtlety	25	278921	gear	0	9.6
-B	rogue/subtlety	25	280307	gear	12733	12.741
-B	rogue/subtlety	25	281657	gear	0	14.64
-B	rogue/subtlety	25	284668	oh	0	-1.2
-B	rogue/subtlety	25	287062	ranged	0	1.0
+B	rogue/subtlety	25	271673	gear	0	0.026
+B	rogue/subtlety	25	273137	oh	0	0.72
+B	rogue/subtlety	25	274756	gear	0	17.641000000000002
+B	rogue/subtlety	25	276745	gear	0	6.454000000000001
+B	rogue/subtlety	25	277980	oh	0	1.92
+B	rogue/subtlety	25	280083	ranged	0	7.01
+B	rogue/subtlety	25	281539	gear	0	4.886
+B	rogue/subtlety	25	284323	gear	0	0.16899999999999998
 B	rogue/subtlety	34	25	mh	0	25.405
 B	rogue/subtlety	34	1315	gear	0	8.05
 B	rogue/subtlety	34	1808	gear	0	1.406
@@ -47468,15 +43455,14 @@ B	rogue/subtlety	34	22321	gear	0	58.3
 B	rogue/subtlety	34	251932	mh	0	15.225000000000007
 B	rogue/subtlety	34	253953	gear	0	3.765
 B	rogue/subtlety	34	263405	gear	0	3.9410000000000003
-B	rogue/subtlety	34	273297	mh	0	117.445
-B	rogue/subtlety	34	274759	gear	0	4.9
-B	rogue/subtlety	34	276877	gear	0	4.936
-B	rogue/subtlety	34	278002	mh	0	56.214999999999996
-B	rogue/subtlety	34	278921	gear	0	9.6
-B	rogue/subtlety	34	280307	gear	12733	13.283
-B	rogue/subtlety	34	281657	gear	0	14.58
-B	rogue/subtlety	34	284668	oh	0	-1.55
-B	rogue/subtlety	34	287062	ranged	0	1.0
+B	rogue/subtlety	34	271673	gear	0	0.038
+B	rogue/subtlety	34	273137	oh	0	0.9299999999999999
+B	rogue/subtlety	34	274756	gear	0	19.253
+B	rogue/subtlety	34	276745	gear	0	6.7620000000000005
+B	rogue/subtlety	34	277980	oh	0	2.48
+B	rogue/subtlety	34	280083	ranged	0	7.720000000000001
+B	rogue/subtlety	34	281539	gear	0	6.4479999999999995
+B	rogue/subtlety	34	284323	gear	0	0.247
 B	rogue/subtlety	45	25	mh	0	25.079999999999995
 B	rogue/subtlety	45	1315	gear	0	8.55
 B	rogue/subtlety	45	1808	gear	0	1.406
@@ -47506,15 +43492,14 @@ B	rogue/subtlety	45	22321	gear	0	58.3
 B	rogue/subtlety	45	251932	mh	0	11.800000000000004
 B	rogue/subtlety	45	253953	gear	0	4.265
 B	rogue/subtlety	45	263405	gear	0	3.861
-B	rogue/subtlety	45	273297	mh	0	111.21999999999998
-B	rogue/subtlety	45	274759	gear	0	4.9
-B	rogue/subtlety	45	276877	gear	0	5.5360000000000005
-B	rogue/subtlety	45	278002	mh	0	53.43999999999999
-B	rogue/subtlety	45	278921	gear	0	8.96
-B	rogue/subtlety	45	280307	gear	12733	12.482999999999999
-B	rogue/subtlety	45	281657	gear	0	14.34
-B	rogue/subtlety	45	284668	oh	0	-1.7999999999999998
-B	rogue/subtlety	45	287062	ranged	0	1.0
+B	rogue/subtlety	45	271673	gear	0	0.038
+B	rogue/subtlety	45	273137	oh	0	1.08
+B	rogue/subtlety	45	274756	gear	0	19.903
+B	rogue/subtlety	45	276745	gear	0	6.7620000000000005
+B	rogue/subtlety	45	277980	oh	0	2.88
+B	rogue/subtlety	45	280083	ranged	0	8.2
+B	rogue/subtlety	45	281539	gear	0	7.298
+B	rogue/subtlety	45	284323	gear	0	0.247
 B	rogue/subtlety	55	25	mh	0	18.485
 B	rogue/subtlety	55	1315	gear	0	7.4
 B	rogue/subtlety	55	1808	gear	0	1.258
@@ -47544,15 +43529,14 @@ B	rogue/subtlety	55	22321	gear	0	58.3
 B	rogue/subtlety	55	251932	mh	0	4.625000000000009
 B	rogue/subtlety	55	253953	gear	0	3.7950000000000004
 B	rogue/subtlety	55	263405	gear	0	3.803
-B	rogue/subtlety	55	273297	mh	0	106.045
-B	rogue/subtlety	55	274759	gear	0	4.9
-B	rogue/subtlety	55	276877	gear	0	4.928
-B	rogue/subtlety	55	278002	mh	0	47.305
-B	rogue/subtlety	55	278921	gear	0	9.12
-B	rogue/subtlety	55	280307	gear	12733	12.368999999999998
-B	rogue/subtlety	55	281657	gear	0	14.1
-B	rogue/subtlety	55	284668	oh	0	-1.6
-B	rogue/subtlety	55	287062	ranged	0	1.0
+B	rogue/subtlety	55	271673	gear	0	0.034
+B	rogue/subtlety	55	273137	oh	0	0.96
+B	rogue/subtlety	55	274756	gear	0	19.149
+B	rogue/subtlety	55	276745	gear	0	5.806000000000001
+B	rogue/subtlety	55	277980	oh	0	2.56
+B	rogue/subtlety	55	280083	ranged	0	8.79
+B	rogue/subtlety	55	281539	gear	0	6.494000000000001
+B	rogue/subtlety	55	284323	gear	0	0.22100000000000003
 B	rogue/subtlety	60	25	mh	0	17.679999999999996
 B	rogue/subtlety	60	1315	gear	0	9.2
 B	rogue/subtlety	60	1808	gear	0	1.554
@@ -47582,15 +43566,14 @@ B	rogue/subtlety	60	22321	gear	0	58.3
 B	rogue/subtlety	60	251932	mh	0	1.1000000000000076
 B	rogue/subtlety	60	253953	gear	0	3.9350000000000005
 B	rogue/subtlety	60	263405	gear	0	3.919
-B	rogue/subtlety	60	273297	mh	0	104.8
-B	rogue/subtlety	60	274759	gear	0	4.9
-B	rogue/subtlety	60	276877	gear	0	5.184
-B	rogue/subtlety	60	278002	mh	0	45.99999999999999
-B	rogue/subtlety	60	278921	gear	0	8.8
-B	rogue/subtlety	60	280307	gear	12733	12.197
-B	rogue/subtlety	60	281657	gear	0	14.700000000000001
-B	rogue/subtlety	60	284668	oh	0	-1.6
-B	rogue/subtlety	60	287062	ranged	0	1.0
+B	rogue/subtlety	60	271673	gear	0	0.042
+B	rogue/subtlety	60	273137	oh	0	0.96
+B	rogue/subtlety	60	274756	gear	0	19.617
+B	rogue/subtlety	60	276745	gear	0	8.038
+B	rogue/subtlety	60	277980	oh	0	2.56
+B	rogue/subtlety	60	280083	ranged	0	8.93
+B	rogue/subtlety	60	281539	gear	0	6.742000000000001
+B	rogue/subtlety	60	284323	gear	0	0.273
 B	hunter/beastmastery	12	25	mh	0	0.05145
 B	hunter/beastmastery	12	1315	gear	0	8.555
 B	hunter/beastmastery	12	1808	gear	0	0.074
@@ -47625,14 +43608,15 @@ B	hunter/beastmastery	12	217273	gear	0	0.146
 B	hunter/beastmastery	12	251932	mh	0	0.06125
 B	hunter/beastmastery	12	253953	gear	0	0.04
 B	hunter/beastmastery	12	263405	gear	0	2.039
-B	hunter/beastmastery	12	271718	gear	0	8.175
-B	hunter/beastmastery	12	274759	gear	0	2.7
-B	hunter/beastmastery	12	276877	gear	0	3.3499999999999996
-B	hunter/beastmastery	12	278921	gear	0	0.0
-B	hunter/beastmastery	12	280307	gear	12726	11.047
-B	hunter/beastmastery	12	281657	gear	0	12.42
-B	hunter/beastmastery	12	284668	oh	0	2.9975
-B	hunter/beastmastery	12	287062	ranged	0	24.557
+B	hunter/beastmastery	12	271673	gear	0	0.002
+B	hunter/beastmastery	12	273137	oh	0	0.0015
+B	hunter/beastmastery	12	274756	gear	0	13.123500000000002
+B	hunter/beastmastery	12	276745	gear	0	15.758
+B	hunter/beastmastery	12	277980	oh	0	1.644
+B	hunter/beastmastery	12	278664	mh	0	26.925889999999995
+B	hunter/beastmastery	12	280083	ranged	0	113.46300000000001
+B	hunter/beastmastery	12	281539	gear	0	7.0405
+B	hunter/beastmastery	12	284323	gear	0	0.423
 B	hunter/beastmastery	25	25	mh	0	0.189
 B	hunter/beastmastery	25	1315	gear	0	9.629999999999999
 B	hunter/beastmastery	25	1808	gear	0	0.074
@@ -47667,14 +43651,15 @@ B	hunter/beastmastery	25	217273	gear	0	0.146
 B	hunter/beastmastery	25	251932	mh	0	0.22499999999999998
 B	hunter/beastmastery	25	253953	gear	0	0.065
 B	hunter/beastmastery	25	263405	gear	0	2.039
-B	hunter/beastmastery	25	271718	gear	0	8.205
-B	hunter/beastmastery	25	274759	gear	0	2.7
-B	hunter/beastmastery	25	276877	gear	0	2.2600000000000002
-B	hunter/beastmastery	25	278921	gear	0	0.0
-B	hunter/beastmastery	25	280307	gear	12726	11.537
-B	hunter/beastmastery	25	281657	gear	0	12.84
-B	hunter/beastmastery	25	284668	oh	0	4.585
-B	hunter/beastmastery	25	287062	ranged	0	27.895999999999997
+B	hunter/beastmastery	25	271673	gear	0	0.002
+B	hunter/beastmastery	25	273137	oh	0	0.009000000000000001
+B	hunter/beastmastery	25	274756	gear	0	13.156
+B	hunter/beastmastery	25	276745	gear	0	14.638
+B	hunter/beastmastery	25	277980	oh	0	1.104
+B	hunter/beastmastery	25	278664	mh	0	30.0858
+B	hunter/beastmastery	25	280083	ranged	0	125.15499999999999
+B	hunter/beastmastery	25	281539	gear	0	4.703
+B	hunter/beastmastery	25	284323	gear	0	0.28300000000000003
 B	hunter/beastmastery	34	25	mh	0	0.168
 B	hunter/beastmastery	34	1315	gear	0	15.0
 B	hunter/beastmastery	34	1808	gear	0	0.074
@@ -47709,14 +43694,15 @@ B	hunter/beastmastery	34	217273	gear	0	0.146
 B	hunter/beastmastery	34	251932	mh	0	0.2
 B	hunter/beastmastery	34	253953	gear	0	0.035
 B	hunter/beastmastery	34	263405	gear	0	2.039
-B	hunter/beastmastery	34	271718	gear	0	8.169
-B	hunter/beastmastery	34	274759	gear	0	2.7
-B	hunter/beastmastery	34	276877	gear	0	1.744
-B	hunter/beastmastery	34	278921	gear	0	0.0
-B	hunter/beastmastery	34	280307	gear	12726	14.057
-B	hunter/beastmastery	34	281657	gear	0	15.0
-B	hunter/beastmastery	34	284668	oh	0	5.0
-B	hunter/beastmastery	34	287062	ranged	0	26.395999999999997
+B	hunter/beastmastery	34	271673	gear	0	0.002
+B	hunter/beastmastery	34	273137	oh	0	0.0
+B	hunter/beastmastery	34	274756	gear	0	13.117
+B	hunter/beastmastery	34	276745	gear	0	19.438
+B	hunter/beastmastery	34	277980	oh	0	0.84
+B	hunter/beastmastery	34	278664	mh	0	34.8076
+B	hunter/beastmastery	34	280083	ranged	0	126.52699999999999
+B	hunter/beastmastery	34	281539	gear	0	3.6319999999999997
+B	hunter/beastmastery	34	284323	gear	0	0.223
 B	hunter/beastmastery	45	25	mh	0	0.1365
 B	hunter/beastmastery	45	1315	gear	0	21.0
 B	hunter/beastmastery	45	1808	gear	0	0.074
@@ -47751,14 +43737,15 @@ B	hunter/beastmastery	45	217273	gear	0	0.146
 B	hunter/beastmastery	45	251932	mh	0	0.1625
 B	hunter/beastmastery	45	253953	gear	0	0.035
 B	hunter/beastmastery	45	263405	gear	0	2.039
-B	hunter/beastmastery	45	271718	gear	0	8.169
-B	hunter/beastmastery	45	274759	gear	0	2.7
-B	hunter/beastmastery	45	276877	gear	0	1.504
-B	hunter/beastmastery	45	278921	gear	0	0.0
-B	hunter/beastmastery	45	280307	gear	12726	16.856999999999996
-B	hunter/beastmastery	45	281657	gear	0	17.4
-B	hunter/beastmastery	45	284668	oh	0	6.4
-B	hunter/beastmastery	45	287062	ranged	0	23.947999999999997
+B	hunter/beastmastery	45	271673	gear	0	0.002
+B	hunter/beastmastery	45	273137	oh	0	0.0
+B	hunter/beastmastery	45	274756	gear	0	13.117
+B	hunter/beastmastery	45	276745	gear	0	25.357999999999997
+B	hunter/beastmastery	45	277980	oh	0	0.72
+B	hunter/beastmastery	45	278664	mh	0	40.909299999999995
+B	hunter/beastmastery	45	280083	ranged	0	120.038
+B	hunter/beastmastery	45	281539	gear	0	3.122
+B	hunter/beastmastery	45	284323	gear	0	0.193
 B	hunter/beastmastery	55	25	mh	0	0.1575
 B	hunter/beastmastery	55	1315	gear	0	18.005
 B	hunter/beastmastery	55	1808	gear	0	0.074
@@ -47793,14 +43780,15 @@ B	hunter/beastmastery	55	217273	gear	0	0.146
 B	hunter/beastmastery	55	251932	mh	0	0.1875
 B	hunter/beastmastery	55	253953	gear	0	0.04
 B	hunter/beastmastery	55	263405	gear	0	2.039
-B	hunter/beastmastery	55	271718	gear	0	8.175
-B	hunter/beastmastery	55	274759	gear	0	2.7
-B	hunter/beastmastery	55	276877	gear	0	4.3100000000000005
-B	hunter/beastmastery	55	278921	gear	0	0.0
-B	hunter/beastmastery	55	280307	gear	12726	15.457
-B	hunter/beastmastery	55	281657	gear	0	16.2
-B	hunter/beastmastery	55	284668	oh	0	5.3975
-B	hunter/beastmastery	55	287062	ranged	0	25.927999999999997
+B	hunter/beastmastery	55	271673	gear	0	0.002
+B	hunter/beastmastery	55	273137	oh	0	0.0015
+B	hunter/beastmastery	55	274756	gear	0	13.123500000000002
+B	hunter/beastmastery	55	276745	gear	0	27.758
+B	hunter/beastmastery	55	277980	oh	0	2.124
+B	hunter/beastmastery	55	278664	mh	0	48.4825
+B	hunter/beastmastery	55	280083	ranged	0	119.44
+B	hunter/beastmastery	55	281539	gear	0	9.080499999999999
+B	hunter/beastmastery	55	284323	gear	0	0.543
 B	hunter/beastmastery	60	25	mh	0	0.21000000000000002
 B	hunter/beastmastery	60	1315	gear	0	18.01
 B	hunter/beastmastery	60	1808	gear	0	0.074
@@ -47835,14 +43823,15 @@ B	hunter/beastmastery	60	217273	gear	0	0.146
 B	hunter/beastmastery	60	251932	mh	0	0.25
 B	hunter/beastmastery	60	253953	gear	0	0.045000000000000005
 B	hunter/beastmastery	60	263405	gear	0	2.039
-B	hunter/beastmastery	60	271718	gear	0	8.181000000000001
-B	hunter/beastmastery	60	274759	gear	0	2.7
-B	hunter/beastmastery	60	276877	gear	0	3.916
-B	hunter/beastmastery	60	278921	gear	0	0.0
-B	hunter/beastmastery	60	280307	gear	12726	15.457
-B	hunter/beastmastery	60	281657	gear	0	16.2
-B	hunter/beastmastery	60	284668	oh	0	5.595
-B	hunter/beastmastery	60	287062	ranged	0	28.096
+B	hunter/beastmastery	60	271673	gear	0	0.002
+B	hunter/beastmastery	60	273137	oh	0	0.003
+B	hunter/beastmastery	60	274756	gear	0	13.13
+B	hunter/beastmastery	60	276745	gear	0	26.958
+B	hunter/beastmastery	60	277980	oh	0	1.928
+B	hunter/beastmastery	60	278664	mh	0	49.224
+B	hunter/beastmastery	60	280083	ranged	0	112.096
+B	hunter/beastmastery	60	281539	gear	0	8.238999999999999
+B	hunter/beastmastery	60	284323	gear	0	0.493
 B	hunter/marksmanship	12	25	mh	0	0.0693
 B	hunter/marksmanship	12	1315	gear	0	9.45
 B	hunter/marksmanship	12	1808	gear	0	0.074
@@ -47877,14 +43866,15 @@ B	hunter/marksmanship	12	217273	gear	0	0.146
 B	hunter/marksmanship	12	251932	mh	0	0.0825
 B	hunter/marksmanship	12	253953	gear	0	0.035
 B	hunter/marksmanship	12	263405	gear	0	2.039
-B	hunter/marksmanship	12	271718	gear	0	8.169
-B	hunter/marksmanship	12	274759	gear	0	4.5
-B	hunter/marksmanship	12	276877	gear	0	4.704
-B	hunter/marksmanship	12	278921	gear	0	0.0
-B	hunter/marksmanship	12	280307	gear	12726	11.467
-B	hunter/marksmanship	12	281657	gear	0	12.780000000000001
-B	hunter/marksmanship	12	284668	oh	0	3.2
-B	hunter/marksmanship	12	287062	ranged	0	23.189999999999998
+B	hunter/marksmanship	12	271673	gear	0	0.002
+B	hunter/marksmanship	12	273137	oh	0	0.0
+B	hunter/marksmanship	12	274756	gear	0	13.117
+B	hunter/marksmanship	12	276745	gear	0	19.438
+B	hunter/marksmanship	12	277980	oh	0	2.32
+B	hunter/marksmanship	12	278664	mh	0	34.22026
+B	hunter/marksmanship	12	280083	ranged	0	107.67500000000001
+B	hunter/marksmanship	12	281539	gear	0	9.921999999999999
+B	hunter/marksmanship	12	284323	gear	0	0.593
 B	hunter/marksmanship	25	25	mh	0	0.126
 B	hunter/marksmanship	25	1315	gear	0	10.35
 B	hunter/marksmanship	25	1808	gear	0	0.074
@@ -47919,14 +43909,15 @@ B	hunter/marksmanship	25	217273	gear	0	0.146
 B	hunter/marksmanship	25	251932	mh	0	0.15
 B	hunter/marksmanship	25	253953	gear	0	0.035
 B	hunter/marksmanship	25	263405	gear	0	2.039
-B	hunter/marksmanship	25	271718	gear	0	8.169
-B	hunter/marksmanship	25	274759	gear	0	4.5
-B	hunter/marksmanship	25	276877	gear	0	4.944
-B	hunter/marksmanship	25	278921	gear	0	0.0
-B	hunter/marksmanship	25	280307	gear	12726	11.887
-B	hunter/marksmanship	25	281657	gear	0	13.14
-B	hunter/marksmanship	25	284668	oh	0	5.0
-B	hunter/marksmanship	25	287062	ranged	0	23.355999999999998
+B	hunter/marksmanship	25	271673	gear	0	0.002
+B	hunter/marksmanship	25	273137	oh	0	0.0
+B	hunter/marksmanship	25	274756	gear	0	13.117
+B	hunter/marksmanship	25	276745	gear	0	20.877999999999997
+B	hunter/marksmanship	25	277980	oh	0	2.44
+B	hunter/marksmanship	25	278664	mh	0	38.8732
+B	hunter/marksmanship	25	280083	ranged	0	111.42200000000001
+B	hunter/marksmanship	25	281539	gear	0	10.431999999999999
+B	hunter/marksmanship	25	284323	gear	0	0.623
 B	hunter/marksmanship	34	25	mh	0	0.189
 B	hunter/marksmanship	34	1315	gear	0	16.5
 B	hunter/marksmanship	34	1808	gear	0	0.074
@@ -47961,14 +43952,15 @@ B	hunter/marksmanship	34	217273	gear	0	0.146
 B	hunter/marksmanship	34	251932	mh	0	0.22499999999999998
 B	hunter/marksmanship	34	253953	gear	0	0.035
 B	hunter/marksmanship	34	263405	gear	0	2.039
-B	hunter/marksmanship	34	271718	gear	0	8.169
-B	hunter/marksmanship	34	274759	gear	0	4.5
-B	hunter/marksmanship	34	276877	gear	0	4.624
-B	hunter/marksmanship	34	278921	gear	0	0.0
-B	hunter/marksmanship	34	280307	gear	12726	14.757000000000001
-B	hunter/marksmanship	34	281657	gear	0	15.600000000000001
-B	hunter/marksmanship	34	284668	oh	0	5.6
-B	hunter/marksmanship	34	287062	ranged	0	18.016
+B	hunter/marksmanship	34	271673	gear	0	0.002
+B	hunter/marksmanship	34	273137	oh	0	0.0
+B	hunter/marksmanship	34	274756	gear	0	13.117
+B	hunter/marksmanship	34	276745	gear	0	26.798
+B	hunter/marksmanship	34	277980	oh	0	2.28
+B	hunter/marksmanship	34	278664	mh	0	48.9798
+B	hunter/marksmanship	34	280083	ranged	0	114.868
+B	hunter/marksmanship	34	281539	gear	0	9.751999999999999
+B	hunter/marksmanship	34	284323	gear	0	0.583
 B	hunter/marksmanship	45	25	mh	0	0.29400000000000004
 B	hunter/marksmanship	45	1315	gear	0	19.5
 B	hunter/marksmanship	45	1808	gear	0	0.074
@@ -48003,14 +43995,15 @@ B	hunter/marksmanship	45	217273	gear	0	0.146
 B	hunter/marksmanship	45	251932	mh	0	0.35000000000000003
 B	hunter/marksmanship	45	253953	gear	0	0.035
 B	hunter/marksmanship	45	263405	gear	0	2.039
-B	hunter/marksmanship	45	271718	gear	0	8.169
-B	hunter/marksmanship	45	274759	gear	0	4.5
-B	hunter/marksmanship	45	276877	gear	0	4.384
-B	hunter/marksmanship	45	278921	gear	0	0.0
-B	hunter/marksmanship	45	280307	gear	12726	16.157
-B	hunter/marksmanship	45	281657	gear	0	16.8
-B	hunter/marksmanship	45	284668	oh	0	5.8
-B	hunter/marksmanship	45	287062	ranged	0	21.144
+B	hunter/marksmanship	45	271673	gear	0	0.002
+B	hunter/marksmanship	45	273137	oh	0	0.0
+B	hunter/marksmanship	45	274756	gear	0	13.117
+B	hunter/marksmanship	45	276745	gear	0	29.518
+B	hunter/marksmanship	45	277980	oh	0	2.16
+B	hunter/marksmanship	45	278664	mh	0	56.81080000000001
+B	hunter/marksmanship	45	280083	ranged	0	108.628
+B	hunter/marksmanship	45	281539	gear	0	9.241999999999999
+B	hunter/marksmanship	45	284323	gear	0	0.553
 B	hunter/marksmanship	55	25	mh	0	0.525
 B	hunter/marksmanship	55	1315	gear	0	21.0
 B	hunter/marksmanship	55	1808	gear	0	0.074
@@ -48045,14 +44038,15 @@ B	hunter/marksmanship	55	217273	gear	0	0.146
 B	hunter/marksmanship	55	251932	mh	0	0.625
 B	hunter/marksmanship	55	253953	gear	0	0.035
 B	hunter/marksmanship	55	263405	gear	0	2.039
-B	hunter/marksmanship	55	271718	gear	0	8.169
-B	hunter/marksmanship	55	274759	gear	0	4.5
-B	hunter/marksmanship	55	276877	gear	0	4.624
-B	hunter/marksmanship	55	278921	gear	0	0.0
-B	hunter/marksmanship	55	280307	gear	12726	16.856999999999996
-B	hunter/marksmanship	55	281657	gear	0	17.4
-B	hunter/marksmanship	55	284668	oh	0	6.2
-B	hunter/marksmanship	55	287062	ranged	0	26.375999999999998
+B	hunter/marksmanship	55	271673	gear	0	0.002
+B	hunter/marksmanship	55	273137	oh	0	0.0
+B	hunter/marksmanship	55	274756	gear	0	13.117
+B	hunter/marksmanship	55	276745	gear	0	31.597999999999995
+B	hunter/marksmanship	55	277980	oh	0	2.28
+B	hunter/marksmanship	55	278664	mh	0	69.875
+B	hunter/marksmanship	55	280083	ranged	0	96.05100000000002
+B	hunter/marksmanship	55	281539	gear	0	9.751999999999999
+B	hunter/marksmanship	55	284323	gear	0	0.583
 B	hunter/marksmanship	60	25	mh	0	0.6405
 B	hunter/marksmanship	60	1315	gear	0	22.53
 B	hunter/marksmanship	60	1808	gear	0	0.074
@@ -48087,14 +44081,15 @@ B	hunter/marksmanship	60	217273	gear	0	0.146
 B	hunter/marksmanship	60	251932	mh	0	0.7625
 B	hunter/marksmanship	60	253953	gear	0	0.065
 B	hunter/marksmanship	60	263405	gear	0	2.039
-B	hunter/marksmanship	60	271718	gear	0	8.205
-B	hunter/marksmanship	60	274759	gear	0	4.5
-B	hunter/marksmanship	60	276877	gear	0	4.26
-B	hunter/marksmanship	60	278921	gear	0	0.0
-B	hunter/marksmanship	60	280307	gear	12726	17.557
-B	hunter/marksmanship	60	281657	gear	0	18.0
-B	hunter/marksmanship	60	284668	oh	0	6.585
-B	hunter/marksmanship	60	287062	ranged	0	26.68
+B	hunter/marksmanship	60	271673	gear	0	0.002
+B	hunter/marksmanship	60	273137	oh	0	0.009000000000000001
+B	hunter/marksmanship	60	274756	gear	0	13.156
+B	hunter/marksmanship	60	276745	gear	0	32.398
+B	hunter/marksmanship	60	277980	oh	0	2.104
+B	hunter/marksmanship	60	278664	mh	0	75.5081
+B	hunter/marksmanship	60	280083	ranged	0	91.994
+B	hunter/marksmanship	60	281539	gear	0	8.953
+B	hunter/marksmanship	60	284323	gear	0	0.533
 B	hunter/survival	12	25	mh	0	0.07875
 B	hunter/survival	12	1315	gear	0	9.905000000000001
 B	hunter/survival	12	1808	gear	0	0.074
@@ -48129,14 +44124,15 @@ B	hunter/survival	12	217273	gear	0	0.146
 B	hunter/survival	12	251932	mh	0	0.09375
 B	hunter/survival	12	253953	gear	0	0.04
 B	hunter/survival	12	263405	gear	0	2.039
-B	hunter/survival	12	271718	gear	0	8.175
-B	hunter/survival	12	274759	gear	0	5.2
-B	hunter/survival	12	276877	gear	0	3.67
-B	hunter/survival	12	278921	gear	0	0.0
-B	hunter/survival	12	280307	gear	12726	11.677000000000001
-B	hunter/survival	12	281657	gear	0	12.96
-B	hunter/survival	12	284668	oh	0	3.3975
-B	hunter/survival	12	287062	ranged	0	23.08
+B	hunter/survival	12	271673	gear	0	0.002
+B	hunter/survival	12	273137	oh	0	0.0015
+B	hunter/survival	12	274756	gear	0	13.123500000000002
+B	hunter/survival	12	276745	gear	0	17.838
+B	hunter/survival	12	277980	oh	0	1.804
+B	hunter/survival	12	278664	mh	0	31.241750000000003
+B	hunter/survival	12	280083	ranged	0	107.80099999999999
+B	hunter/survival	12	281539	gear	0	7.7205
+B	hunter/survival	12	284323	gear	0	0.463
 B	hunter/survival	25	25	mh	0	0.07454999999999999
 B	hunter/survival	25	1315	gear	0	9.75
 B	hunter/survival	25	1808	gear	0	0.074
@@ -48171,14 +44167,15 @@ B	hunter/survival	25	217273	gear	0	0.146
 B	hunter/survival	25	251932	mh	0	0.08875
 B	hunter/survival	25	253953	gear	0	0.035
 B	hunter/survival	25	263405	gear	0	2.039
-B	hunter/survival	25	271718	gear	0	8.169
-B	hunter/survival	25	274759	gear	0	5.2
-B	hunter/survival	25	276877	gear	0	1.344
-B	hunter/survival	25	278921	gear	0	0.0
-B	hunter/survival	25	280307	gear	12726	11.607000000000001
-B	hunter/survival	25	281657	gear	0	12.9
-B	hunter/survival	25	284668	oh	0	4.6
-B	hunter/survival	25	287062	ranged	0	23.939999999999998
+B	hunter/survival	25	271673	gear	0	0.002
+B	hunter/survival	25	273137	oh	0	0.0
+B	hunter/survival	25	274756	gear	0	13.117
+B	hunter/survival	25	276745	gear	0	13.038
+B	hunter/survival	25	277980	oh	0	0.64
+B	hunter/survival	25	278664	mh	0	21.848309999999998
+B	hunter/survival	25	280083	ranged	0	124.384
+B	hunter/survival	25	281539	gear	0	2.782
+B	hunter/survival	25	284323	gear	0	0.17300000000000001
 B	hunter/survival	34	25	mh	0	0.1155
 B	hunter/survival	34	1315	gear	0	10.35
 B	hunter/survival	34	1808	gear	0	0.074
@@ -48213,14 +44210,15 @@ B	hunter/survival	34	217273	gear	0	0.146
 B	hunter/survival	34	251932	mh	0	0.1375
 B	hunter/survival	34	253953	gear	0	0.035
 B	hunter/survival	34	263405	gear	0	2.039
-B	hunter/survival	34	271718	gear	0	8.169
-B	hunter/survival	34	274759	gear	0	5.2
-B	hunter/survival	34	276877	gear	0	0.8160000000000001
-B	hunter/survival	34	278921	gear	0	0.0
-B	hunter/survival	34	280307	gear	12726	11.887
-B	hunter/survival	34	281657	gear	0	13.14
-B	hunter/survival	34	284668	oh	0	4.6
-B	hunter/survival	34	287062	ranged	0	24.724
+B	hunter/survival	34	271673	gear	0	0.002
+B	hunter/survival	34	273137	oh	0	0.0
+B	hunter/survival	34	274756	gear	0	13.117
+B	hunter/survival	34	276745	gear	0	12.621999999999998
+B	hunter/survival	34	277980	oh	0	0.376
+B	hunter/survival	34	278664	mh	0	22.4211
+B	hunter/survival	34	280083	ranged	0	120.97499999999998
+B	hunter/survival	34	281539	gear	0	1.6600000000000001
+B	hunter/survival	34	284323	gear	0	0.107
 B	hunter/survival	45	25	mh	0	0.17850000000000002
 B	hunter/survival	45	1315	gear	0	9.15
 B	hunter/survival	45	1808	gear	0	0.074
@@ -48255,14 +44253,15 @@ B	hunter/survival	45	217273	gear	0	0.146
 B	hunter/survival	45	251932	mh	0	0.21250000000000002
 B	hunter/survival	45	253953	gear	0	0.035
 B	hunter/survival	45	263405	gear	0	2.039
-B	hunter/survival	45	271718	gear	0	8.169
-B	hunter/survival	45	274759	gear	0	5.2
-B	hunter/survival	45	276877	gear	0	0.944
-B	hunter/survival	45	278921	gear	0	0.0
-B	hunter/survival	45	280307	gear	12726	11.327
-B	hunter/survival	45	281657	gear	0	12.66
-B	hunter/survival	45	284668	oh	0	4.0
-B	hunter/survival	45	287062	ranged	0	21.728
+B	hunter/survival	45	271673	gear	0	0.002
+B	hunter/survival	45	273137	oh	0	0.0
+B	hunter/survival	45	274756	gear	0	13.117
+B	hunter/survival	45	276745	gear	0	11.597999999999999
+B	hunter/survival	45	277980	oh	0	0.44
+B	hunter/survival	45	278664	mh	0	23.9737
+B	hunter/survival	45	280083	ranged	0	99.96400000000001
+B	hunter/survival	45	281539	gear	0	1.9320000000000002
+B	hunter/survival	45	284323	gear	0	0.123
 B	hunter/survival	55	25	mh	0	0.24150000000000002
 B	hunter/survival	55	1315	gear	0	7.219999999999999
 B	hunter/survival	55	1808	gear	0	0.074
@@ -48297,14 +44296,15 @@ B	hunter/survival	55	217273	gear	0	0.146
 B	hunter/survival	55	251932	mh	0	0.28750000000000003
 B	hunter/survival	55	253953	gear	0	0.05500000000000001
 B	hunter/survival	55	263405	gear	0	2.039
-B	hunter/survival	55	271718	gear	0	8.193
-B	hunter/survival	55	274759	gear	0	5.2
-B	hunter/survival	55	276877	gear	0	0.464
-B	hunter/survival	55	278921	gear	0	0.0
-B	hunter/survival	55	280307	gear	12726	10.417
-B	hunter/survival	55	281657	gear	0	11.879999999999999
-B	hunter/survival	55	284668	oh	0	3.1900000000000004
-B	hunter/survival	55	287062	ranged	0	25.944
+B	hunter/survival	55	271673	gear	0	0.002
+B	hunter/survival	55	273137	oh	0	0.006
+B	hunter/survival	55	274756	gear	0	13.143
+B	hunter/survival	55	276745	gear	0	8.51
+B	hunter/survival	55	277980	oh	0	0.20400000000000001
+B	hunter/survival	55	278664	mh	0	22.0713
+B	hunter/survival	55	280083	ranged	0	104.614
+B	hunter/survival	55	281539	gear	0	0.895
+B	hunter/survival	55	284323	gear	0	0.06
 B	hunter/survival	60	25	mh	0	0.28350000000000003
 B	hunter/survival	60	1315	gear	0	8.47
 B	hunter/survival	60	1808	gear	0	0.074
@@ -48339,14 +44339,15 @@ B	hunter/survival	60	217273	gear	0	0.146
 B	hunter/survival	60	251932	mh	0	0.3375
 B	hunter/survival	60	253953	gear	0	0.10500000000000001
 B	hunter/survival	60	263405	gear	0	2.039
-B	hunter/survival	60	271718	gear	0	8.253
-B	hunter/survival	60	274759	gear	0	5.2
-B	hunter/survival	60	276877	gear	0	0.748
-B	hunter/survival	60	278921	gear	0	0.0
-B	hunter/survival	60	280307	gear	12726	10.977
-B	hunter/survival	60	281657	gear	0	12.36
-B	hunter/survival	60	284668	oh	0	3.7649999999999997
-B	hunter/survival	60	287062	ranged	0	26.427999999999997
+B	hunter/survival	60	271673	gear	0	0.002
+B	hunter/survival	60	273137	oh	0	0.021
+B	hunter/survival	60	274756	gear	0	13.208
+B	hunter/survival	60	276745	gear	0	10.238
+B	hunter/survival	60	277980	oh	0	0.356
+B	hunter/survival	60	278664	mh	0	26.5537
+B	hunter/survival	60	280083	ranged	0	100.60099999999998
+B	hunter/survival	60	281539	gear	0	1.456
+B	hunter/survival	60	284323	gear	0	0.088
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	1484	0	0	0	25.6	461.2
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	6505	0	0	0	25.39	457.4
 G	priest/shadow	18	mainhand:277247,offhand:15945	mainhand	5201	0	0	0	23.41	421.7

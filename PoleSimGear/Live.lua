@@ -58,7 +58,7 @@ function Live.Stats(t, rec, bonus)
 		if type(v) == "number" and not secret(v) then
 			local key, r = PLAIN[k], RATED[k]
 			if k == "RESISTANCE0_NAME" then
-				armor = v
+				armor, have.armor = v, true
 			elseif k == "ITEM_MOD_DAMAGE_PER_SECOND_SHORT" then
 				dps = v
 			-- Two client names for one key are one bonus reported twice (mp5 as MANA_REGENERATION and
@@ -75,6 +75,9 @@ function Live.Stats(t, rec, bonus)
 		if FAMILY[k] then have[FAMILY[k]] = true end
 	end
 	if rec then
+		if not have.armor and (rec.ar or 0) > 0 then
+			armor, filled.armor = rec.ar, true
+		end
 		for k, v in pairs(rec.s) do
 			local f = FAMILY[k]
 			if f and not have[f] and out[k] == nil then out[k], filled[k] = v, true end
