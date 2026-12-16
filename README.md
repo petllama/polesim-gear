@@ -1,6 +1,6 @@
 # PoleSim Gear
 
-Version 1.0.2. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
+Version 1.0.3. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
 "how?" breakdown, upgrade arrows, the best quest reward, and a gear planner window with where to get
 each upgrade. In testing.
 
@@ -8,6 +8,10 @@ each upgrade. In testing.
 Unzip it into `World of Warcraft/_forever_/Interface/AddOns/` (a new install needs a game restart; an
 update needs `/reload`, unless its notes say it adds files: 0.7.7 adds two, 0.7.9 one and 0.7.24 two, so restart the
 game when updating to them).
+
+**Support:** Join the [Polestar Discord](https://discord.gg/polestar) for PoleSim Gear questions,
+feedback and bug reports. In game, open `/psg` → **Settings** → **Support / Discord** and press
+**Ctrl+C** (**Cmd+C** on Mac) to copy the invite.
 
 **Supported classes and specs** (weights from PoleSim's simulation of each spec leveling):
 
@@ -190,6 +194,12 @@ website says so instead of guessing. The website's reader: PoleSim `forever/web/
 `parse_gear_string`.
 
 ## Auction house upgrades
+
+**DaylightUI:** PoleSim Gear automatically follows DaylightUI's auction house window. Click an
+upgrade to search by item name on the **Buy** tab, or right-click a weapon set to search for its
+other hand. Check the suffix and price before buying. Switching back to Blizzard's window restores
+direct listing selection. No DaylightUI changes are needed. Starting another browse search during
+a PoleSim scan stops the scan; let one finish before starting the next.
 
 At the auction house a **PoleSim upgrades** button sits just right of the auction house's top-right
 corner; it shows or hides the panel below it (kept between sessions). Its header has a **Scored for**

@@ -252,8 +252,12 @@ function P.Tooltip(row)
 		extra[#extra + 1] = format("The browse list shows every suffix of this item as one row: scored with the best (%s); the weakest (%s) gains %s. Its listings show each one's suffix.",
 			r.anySuffix.best or "?", r.anySuffix.worstName or "?", S.Signed(r.anySuffix.worst or 0))
 	end
-	local hint = "Click: its listings in the auction house, cheapest first (buying is yours)"
-	if r.partner then hint = hint .. "\nRight-click: " .. partnerName(r) .. "'s listings" end
+	local daylight = ns.AH.DaylightFrame()
+	local hint = daylight and "Click: search by name on DaylightUI's Buy tab"
+		or "Click: its listings in the auction house, cheapest first (buying is yours)"
+	if r.partner then
+		hint = hint .. "\nRight-click: " .. (daylight and "search for " .. partnerName(r) or partnerName(r) .. "'s listings")
+	end
 	local details = P.CardDetails(r, ctx)
 	ns.Window.ItemTip(row, r.c.inst, function()
 		ns.Window.RowLines(r, ctx, band, hint, extra, details)
@@ -597,8 +601,6 @@ end
 local function create(ahf)
 	local f = CreateFrame("Frame", "PoleSimGearAHPanel", ahf)
 	P.frame = f
-	f:SetPoint("TOPLEFT", ahf, "TOPRIGHT", 2, -24)
-	f:SetPoint("BOTTOMLEFT", ahf, "BOTTOMRIGHT", 2, 0)
 	f:SetWidth(P.W)
 	f:EnableMouse(true)
 	f.bg = S.Fill(f, C.body, 0.98)
@@ -814,24 +816,56 @@ local function create(ahf)
 	return f
 end
 
--- On the AH frame: compact toggle pill above the panel's top-left corner, outside Blizzard's frame.
+-- Keep one panel (including its scan, filters and toggle) across live window swaps.
+local watched, host, watchingParent
 function P.Attach()
-	local ahf = _G.AuctionHouseFrame
-	if P.button or not (ahf and ns.Context.ClassKey()) then return end
-	local b = S.Button(ahf, "PoleSim upgrades", 124, 22, function()
-		local on = not P.frame:IsShown()
-		ns.Options.Set("ahPanel", on)
-		P.frame:SetShown(on)
-	end, S.SORT_ON)
-	b:SetPoint("TOPLEFT", ahf, "TOPRIGHT", 2, 0)
-	b.tip = "PoleSim Gear: show or hide the Auction Upgrades panel"
-	P.button = b
-	create(ahf)
+	local game = _G.AuctionHouseFrame
+	if not (game and ns.Context.ClassKey()) then return end
+	local d = _G.DaylightUIAuctionHouse
+	if d and d ~= watched then
+		if not watched then
+			game:HookScript("OnShow", P.Attach)
+			game:HookScript("OnHide", P.Attach)
+		end
+		watched = d
+		d:HookScript("OnShow", P.Attach)
+		d:HookScript("OnHide", P.Attach)
+	elseif not d and _G.DaylightUI and not watchingParent then
+		-- Picking DaylightUI for the first time builds its window just before
+		-- it reparents the game's frame to its invisible holder.
+		watchingParent = true
+		hooksecurefunc(game, "SetParent", P.Attach)
+	end
+	local ahf = ns.AH.DaylightFrame() or game
+	if host == ahf then return end
+	if not P.button then
+		P.button = S.Button(ahf, "PoleSim upgrades", 124, 22, function()
+			local on = not P.frame:IsShown()
+			ns.Options.Set("ahPanel", on)
+			P.frame:SetShown(on)
+		end, S.SORT_ON)
+		P.button.tip = "PoleSim Gear: show or hide the Auction Upgrades panel"
+		create(ahf)
+	else
+		P.button:ClearAllPoints()
+		P.frame:ClearAllPoints()
+		P.button:SetParent(ahf)
+		P.frame:SetParent(ahf)
+	end
+	host = ahf
+	P.button:SetClampedToScreen(ahf == d)
+	P.frame:SetClampedToScreen(ahf == d)
+	P.button:SetPoint("TOPLEFT", ahf, "TOPRIGHT", 2, 0)
+	P.frame:SetPoint("TOPLEFT", ahf, "TOPRIGHT", 2, -24)
+	P.frame:SetPoint("BOTTOMLEFT", ahf, "BOTTOMRIGHT", 2, 0)
 	P.Refresh()
 end
 
-ns.RegisterEvent("ADDON_LOADED", function(name) if name == "Blizzard_AuctionHouseUI" then P.Attach() end end)
-ns.RegisterEvent("PLAYER_LOGIN", function() if _G.AuctionHouseFrame then P.Attach() end end)
+ns.RegisterEvent("ADDON_LOADED", function(name)
+	if name == "Blizzard_AuctionHouseUI" or name == "DaylightUI_AuctionHouse" then P.Attach() end
+end)
+ns.RegisterEvent("PLAYER_LOGIN", P.Attach)
+ns.RegisterEvent("AUCTION_HOUSE_SHOW", P.Attach)
 
 -- Redraw on the scan's changes and what the rows show (stars, plan, scores); the AH closing empties the
 -- list (AH.Clear fires AH_CHANGED): released rows let go of their data (Style.List's resetter).

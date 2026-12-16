@@ -26,6 +26,7 @@ local function setup(results, opts)
 	_G.AuctionHouseSearchContext = { BuyItems = 9 }
 	local ahf = U.new("Frame", _G.UIParent, "AuctionHouseFrame")
 	ahf:SetSize(800, 540)
+	ahf.SearchBar = false -- absent unless a test supplies a search box
 	ahf.BrowseResultsFrame, ahf.ItemBuyFrame = false, false -- (Arrows hooks their lists: none here)
 	ahf.mode = AuctionHouseFrameDisplayMode.Buy
 	function ahf:GetDisplayMode() return self.mode end
@@ -86,6 +87,80 @@ return {
 		T.eq(P.frame:IsShown(), true); T.eq(ns.Options.Get("ahPanel"), true)
 		fx.loadAH() -- a second load event makes nothing twice
 		T.eq(#P.frame.children > 0, true)
+		fx.cleanup()
+	end,
+	daylight_window_and_buy_search = function()
+		local fx = setup(RESULTS)
+		local U, ns = fx.U, fx.ns
+		local d = U.new("Frame", UIParent, "DaylightUIAuctionHouse")
+		d:Hide()
+		fx.loadAH()
+		local P = ns.AHPanel
+		local button, panel = P.button, P.frame
+		button:Click()
+		d:Show()
+		T.eq(U.button(d, "PoleSim upgrades"), button)
+		T.eq(panel:GetParent(), d)
+		T.eq(select(2, panel:GetPoint(1)), d)
+		T.ok(not panel:IsShown(), "hidden preference survives window swap")
+		button:Click()
+		U.button(d, "Scan for upgrades"):Click()
+		answerAll(ns, fx.log)
+		local row = U.rows(P.list)[1]
+		T.ok(row.d.gain > 0, "scored upgrade")
+		local searches = {}
+		local box = U.new("EditBox", fx.ahf)
+		fx.ahf.SearchBar = { SearchBox = box }
+		-- DaylightUI WatchLinks consumes programmatic input and clears the box.
+		function box:SetText(text)
+			searches[#searches + 1] = text
+			self.text = ""
+		end
+		row:Click()
+		row:Click()
+		T.eq(searches[1], row.d.c.inst.name)
+		T.eq(searches[2], searches[1])
+		T.eq(fx.ahf.selected, nil)
+		d:Hide()
+		T.eq(U.button(fx.ahf, "PoleSim upgrades"), button)
+		T.eq(panel:GetParent(), fx.ahf)
+		row:Click()
+		T.eq(fx.ahf.selected, row.d.result)
+		_G.DaylightUIAuctionHouse = nil
+		fx.cleanup()
+	end,
+	daylight_partner_and_suffix_search = function()
+		local fx, P, U, mace = setScanned()
+		local d = U.new("Frame", UIParent, "DaylightUIAuctionHouse")
+		fire(fx.ns, "AUCTION_HOUSE_SHOW")
+		T.eq(P.frame:GetParent(), d)
+		local box = U.new("EditBox", fx.ahf)
+		fx.ahf.SearchBar = { SearchBox = box }
+		local query
+		function box:SetText(text) query, self.text = text, "" end
+		mace:Click("RightButton")
+		T.eq(query, "Orb of Power")
+		local r = { result = {}, itemKey = {}, c = { inst = { name = "Staff of the Owl", suffix = "of the Owl" } } }
+		T.ok(fx.ns.AH.Select(r))
+		T.eq(query, "Staff")
+		fx.ahf:Hide()
+		T.ok(not P.button:IsVisible(), "no scan controls away from the auctioneer")
+		_G.DaylightUIAuctionHouse = nil
+		fx.cleanup()
+	end,
+	daylight_first_enabled_during_visit = function()
+		local fx = setup()
+		_G.DaylightUI = {}
+		fx.loadAH()
+		local d = fx.U.new("Frame", UIParent, "DaylightUIAuctionHouse")
+		d:Hide()
+		fx.ahf:SetParent(fx.U.new("Frame", UIParent))
+		d:Show()
+		T.eq(fx.ns.AHPanel.frame:GetParent(), d)
+		local ok, why = fx.ns.AH.SearchName("Orb of Power")
+		T.eq(ok, false)
+		T.ok(why:find("search box"))
+		_G.DaylightUI, _G.DaylightUIAuctionHouse = nil, nil
 		fx.cleanup()
 	end,
 	-- Scan: the button turns into Cancel with "Scanning n/6..."; at the end the upgrades are listed

@@ -225,6 +225,9 @@ function Tab.Create(parent)
 	end, S.ACTION)
 	p.welcomeBtn:SetPoint("TOPLEFT", X, wy)
 	p.welcomeBtn.tip = "Re-open the welcome setup screen to choose default weight style and quick options (/psg welcome)"
+	local support = S.Button(p, "Support / Discord", 114, 22, ns.OpenDiscord, S.ACTION)
+	support:SetPoint("TOPLEFT", X + 116, wy)
+	support.tip = "Copy the Polestar Discord invite for PoleSim Gear support"
 	return p
 end
 

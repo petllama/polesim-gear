@@ -81,6 +81,15 @@ return {
 		local fn = w.box:GetScript("OnTextChanged")
 		fn(w.box, true)
 		T.eq(w.box.text, WANT)
+		-- Switching between support and export must replace both the copy text and instructions.
+		R.fx.open()
+		R.U.button(R.fx.tab("settings"), "Support / Discord"):Click()
+		T.eq(w.box.text, "https://discord.gg/polestar")
+		T.ok(w.box.focused and w.box.highlighted, "invite ready to copy")
+		T.ok(not R.U.texts(w):find("Armory", 1, true), "no gear instructions")
+		SlashCmdList.POLESIMGEAR("export gear")
+		T.eq(w.box.text, WANT)
+		T.ok(not R.U.texts(w):find("Discord", 1, true), "no invite instructions")
 		-- plain /psg export is still the recorder's export
 		T.ok(not R.ns.RecordUI.ExportFrame() or not R.ns.RecordUI.ExportFrame():IsShown(), "recorder window not opened")
 		R.done()

@@ -1054,6 +1054,23 @@ end
 ns.On("SCORES_CHANGED", rescore)
 ns.On("ITEMS_MISSING", rescore)
 
+-- DaylightUI keeps Blizzard's frame shown under an invisible parent. Its own
+-- window can also open away from the auctioneer, so require both frames.
+function AH.DaylightFrame()
+	local d, game = _G.DaylightUIAuctionHouse, _G.AuctionHouseFrame
+	if d and d:IsShown() and game and game:IsShown() then return d end
+end
+
+local function searchNameFor(r)
+	local inst = r.c and r.c.inst
+	if not inst then return end
+	local name = inst.name
+	if name and inst.suffix and name:sub(-#inst.suffix - 1) == " " .. inst.suffix then
+		return name:sub(1, #name - #inst.suffix - 1)
+	end
+	return name
+end
+
 -- Show a row's item in the auction house: AuctionHouseFrame:SelectBrowseResult (Shared
 -- Blizzard_AuctionHouseFrame.lua: the item buy view, whose list asks for the item's listings on show,
 -- sorted by buyout, cheapest first). Already in the item buy view, the list is not shown again, so its
@@ -1062,6 +1079,7 @@ ns.On("ITEMS_MISSING", rescore)
 function AH.Select(r)
 	local f = _G.AuctionHouseFrame
 	if not (r and r.result and r.itemKey) then return false, "no auction for this row" end
+	if AH.DaylightFrame() then return AH.SearchName(searchNameFor(r)) end
 	if not (f and f.SelectBrowseResult and f:IsShown()) then return false, "the auction house is not open" end
 	local api = _G.C_AuctionHouse
 	-- SelectBrowseResult reads GetItemKeyInfo(itemKey).isCommodity: nil until the client has the item
@@ -1083,6 +1101,15 @@ end
 function AH.SearchName(name)
 	local f = _G.AuctionHouseFrame
 	if not name or name == "" then return false, "no item name to search for" end
+	if AH.DaylightFrame() then
+		-- DaylightUI's WatchLinks consumes non-typed changes just like a
+		-- Shift-click, clears the box and submits the name on its Buy tab.
+		local box = f.SearchBar and f.SearchBar.SearchBox
+		if not box then return false, "the auction house search box is unavailable" end
+		box:SetText(name)
+		if box:GetText() ~= "" then return false, "DaylightUI did not accept the search" end
+		return true
+	end
 	if not (f and f.SendBrowseQuery and f:IsShown()) then return false, "the auction house is not open" end
 	f:SendBrowseQuery(name, 0, 0, {})
 	return true
@@ -1094,11 +1121,7 @@ function AH.SelectPartner(r)
 	local p = r and r.partner
 	if not p then return false end
 	if p.result and p.itemKey then return AH.Select(p) end
-	local inst = p.c and p.c.inst or {}
-	local name = inst.name
-	if name and inst.suffix and name:sub(-#inst.suffix - 1) == " " .. inst.suffix then
-		name = name:sub(1, #name - #inst.suffix - 1)
-	end
+	local name = searchNameFor(p)
 	local ok, why = AH.SearchName(name)
 	if not ok then return false, why end
 	return true, (name or "?") .. "'s listing is gone: searching the auction house for it by name"

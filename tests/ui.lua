@@ -75,6 +75,16 @@ function M:IsEnabled() return self.enabled end
 function M:SetEnabled(v) self.enabled = v and true or false end
 function M:Click(button) if self.scripts.OnClick then self.scripts.OnClick(self, button or "LeftButton") end end
 function M:GetParent() return self.parent end
+function M:SetParent(parent)
+	local old = self.parent
+	if old then
+		for i, child in ipairs(old.children) do
+			if child == self then table.remove(old.children, i) break end
+		end
+	end
+	self.parent = parent
+	parent.children[#parent.children + 1] = self
+end
 function M:GetName() return self.name end
 -- WowScrollBoxList: frames past the new data's end are released (the view's resetter runs on them, as
 -- ScrollBoxListViewMixin:Release does) into the list's pool, hidden; U.rows acquires frames.

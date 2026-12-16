@@ -1,4 +1,8 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 1.0.2 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 1.0.3 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+
+**1.0.3 over 1.0.2:** No new addon files. `/reload` is enough when updating from 1.0.2.
+- **DaylightUI:** The upgrades panel now follows DaylightUI's auction house window. Click an upgrade to search by name on the Buy tab. Check the suffix and price before buying.
+- **Support:** Open `/psg` → Settings → Support / Discord to copy the Polestar Discord invite.
 
 **1.0.2 over 1.0.1:** No new addon files. `/reload` is enough when updating from 1.0.1.
 - **Tanks:** Dungeon and raid stat weights now use simulated threat alongside survival. Protection Paladins benefit from corrected Righteous Fury and multi-target spell usage. A gear score percentage is not a percentage change in threat or survival.
