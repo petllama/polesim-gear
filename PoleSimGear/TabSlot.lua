@@ -188,6 +188,7 @@ function Tab.List(rows)
 	local out, now = {}, 0
 	for i, r in ipairs(rows) do
 		out[i] = { c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot,
+			compareSlot = r.compareSlot, partnerInst = r.partnerInst, pairWith = r.pairWith,
 			setDelta = r.setDelta, setParts = r.setParts, index = i }
 		if not r.at then now = now + 1 end
 	end

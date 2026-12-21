@@ -7,11 +7,358 @@ local Tooltip = {}
 ns.Tooltip = Tooltip
 
 local format = string.format
+-- Do not label a small real upgrade +0.0 (+0%). Use the arrow's tie tolerance.
+local function scoreDelta(gain, base)
+	local size = math.abs(gain)
+	if size <= 1e-6 then return "0.0" end
+	if size < 0.005 then return gain > 0 and "+<0.01" or "-<0.01" end
+	local points = format(size < 0.05 and "%+.2f" or "%+.1f", gain)
+	if base and base > 0.01 and 100 * size / base >= 0.5 then
+		return points .. format(" (%+.0f%%)", 100 * gain / base)
+	end
+	return points
+end
 local GREEN, RED, GREY, GOLD = { 0.3, 1, 0.3 }, { 1, 0.4, 0.4 }, { 0.6, 0.6, 0.6 }, { 1, 0.82, 0 }
 
 local function label(k) return ns.DATA.statLabels[k] or k end
 local function title(s) return (s:gsub("^%l", string.upper)) end
 local function g(x) return format("%g", x) end
+
+-- Show the item stats that change, not a second score. Intellect and Stamina are
+-- not flat mana or health, and neither a pull nor a character sheet is simulated.
+local SLOT_NAME = { [11] = "Ring 1", [12] = "Ring 2", [13] = "Trinket 1", [14] = "Trinket 2",
+	[16] = "main hand", [17] = "off hand" }
+local MANA = { "int", "mana", "spi", "mp5" }
+local HEALTH = { "sta", "health", "hp5", "armor" }
+local SPELLS = { "heal", "sp", "spDmg", "spShadow", "spFrost", "spFire", "spNature", "spHoly", "spArcane" }
+local STAT_NAME = { int = "Int", mana = "mana", spi = "Spirit", mp5 = "MP5",
+	sta = "Sta", health = "HP", hp5 = "HP5", armor = "armor", heal = "healing", sp = "spell power",
+	spDmg = "spell damage", spShadow = "Shadow", spFrost = "Frost", spFire = "Fire",
+	spNature = "Nature", spHoly = "Holy", spArcane = "Arcane" }
+local function stat(it, key)
+	if not it then return 0 end
+	if key == "armor" then return it.armor or 0 end
+	return it.stats[key] or 0
+end
+
+local function statChanges(keys, add, partner, remove, second)
+	local parts, attribute, flat
+	for _, key in ipairs(keys) do
+		local d = stat(add, key) + stat(partner, key) - stat(remove, key) - stat(second, key)
+		if key == "sta" or key == "int" then attribute = d end
+		if key == "health" or key == "mana" then flat = d end
+		if d ~= 0 then
+			parts = parts or {}
+			local sign = d > 0 and "+" or "|cffff9977"
+			parts[#parts + 1] = sign .. d .. " " .. STAT_NAME[key] .. (d < 0 and "|r" or "")
+		end
+	end
+	return parts and table.concat(parts, ", "), attribute, flat
+end
+
+-- Fail closed before inspecting any client value. Never read current health, or
+-- cache a sheet snapshot with the item: the player's buffs can change on re-hover.
+local function publicRead(fn, ...)
+	if type(fn) ~= "function" then return nil end
+	local ok, value = pcall(fn, ...)
+	if not ok then return nil end
+	local checked, hidden = pcall(issecretvalue, value)
+	if not checked or hidden ~= false then return nil end
+	local accessible, allowed = pcall(canaccessvalue, value)
+	if accessible and allowed == true then return value end
+end
+
+-- Active Forever talent nodes, not the spec selected for scoring. Attribute
+-- multipliers apply before flooring; pool multipliers also affect flat bonuses.
+local INT_NODE = { druid = 104958, mage = 105800, paladin = 105332, priest = 105837, shaman = 104756 }
+local function purchased(info)
+	return info.ranksPurchased
+end
+local function rank(node, limit)
+	local cfg = publicRead(C_ClassTalents and C_ClassTalents.GetActiveConfigID)
+	if type(cfg) ~= "number" then return end
+	local info = publicRead(C_Traits and C_Traits.GetNodeInfo, cfg, node)
+	if type(info) ~= "table" then return end
+	local r = publicRead(purchased, info)
+	if type(r) == "number" and r >= 0 and r <= limit and r % 1 == 0 then return r end
+end
+
+local function formSpell(index)
+	return select(4, GetShapeshiftFormInfo(index))
+end
+
+local function factors(ctx, mana, changed)
+	local cls = ctx.cls
+	local attr, pool = 100, 100
+	if mana then
+		if changed and INT_NODE[cls] then
+			local r = rank(INT_NODE[cls], 5)
+			if not r then return end
+			attr = 100 + 2 * r
+		elseif cls == "warlock" then
+			local r = rank(105903, 3) -- Fel Vitality
+			if not r then return end
+			pool = 100 + 5 * r
+		end
+		if ctx.raceBit == 64 then pool = pool * 1.05 end -- Gnome
+	else
+		if cls == "hunter" then
+			local r = rank(104992, 5) -- Survivalist
+			if not r then return end
+			pool = 100 + 2 * r
+		elseif cls == "warlock" and changed then
+			local r = rank(105907, 5) -- Demonic Embrace
+			if not r then return end
+			attr = 100 + 3 * r
+		elseif cls == "shaman" then
+			local r = rank(104737, 2) -- Improved Reincarnation
+			local t = changed and rank(104746, 5) -- Toughness
+			if not r or (changed and not t) then return end
+			pool, attr = 100 + 2 * r, 100 + 2 * (t or 0)
+		elseif cls == "druid" and changed then
+			local form = publicRead(GetShapeshiftForm)
+			if type(form) ~= "number" then return end
+			if form > 0 then
+				local spell = publicRead(formSpell, form)
+				if type(spell) ~= "number" then return end
+				if spell == 5487 or spell == 9634 then
+					local r = rank(104958, 5) -- Heart of the Wild (bear)
+					if not r then return end
+					attr = 100 + 4 * r
+				end
+			end
+		end
+		if ctx.raceBit == 32 then pool = pool * 1.05 end -- Tauren
+	end
+	return attr, pool
+end
+
+-- Forever: the first 20 points add one each, then 15 per point.
+local function contribution(points)
+	return points + 14 * math.max(0, points - 20)
+end
+
+local function poolWarning(ctx, cmp, delta, flat, currentSwap, mana)
+	if delta >= 0 and flat >= 0 then return end
+	if mana and (ctx.cls == "warrior" or ctx.cls == "rogue") then return end
+	local name = mana and "mana" or "health"
+	local unknown = "|cffffcc66Check " .. name .. ": item stats only; impact unknown.|r"
+	if not currentSwap or not issecretvalue or not canaccessvalue
+		or publicRead(InCombatLockdown) ~= false or publicRead(UnitAffectingCombat, "player") ~= false then
+		return unknown
+	end
+	local maximum
+	if mana then
+		-- The recorder's guarded max-mana getter requests mana even in forms.
+		maximum = publicRead(ns.RecordPower.ManaMax)
+	else
+		if C_Secrets and C_Secrets.ShouldUnitHealthMaxBeSecret
+			and publicRead(C_Secrets.ShouldUnitHealthMaxBeSecret, "player") ~= false then return unknown end
+		maximum = publicRead(UnitHealthMax, "player")
+	end
+	if type(maximum) ~= "number" or not (maximum > 0 and maximum < math.huge) then return unknown end
+	local attr, pool = factors(ctx, mana, delta ~= 0)
+	if not attr then return unknown end
+	local loss = -flat
+	if delta ~= 0 then
+		local before = publicRead(UnitStat, "player", mana and 4 or 3)
+		if type(before) ~= "number" or not (before > 0 and before < math.huge) then return unknown end
+		-- Invert the floored active attribute, then reapply the talent to the
+		-- changed raw stat. Multiplying the item delta alone loses breakpoints.
+		local raw = math.ceil(math.floor(before) * 100 / attr)
+		if raw + delta < 0 or math.floor(raw * attr / 100) ~= math.floor(before) then return unknown end
+		local after = math.floor((raw + delta) * attr / 100)
+		loss = loss + contribution(math.floor(before)) - contribution(after)
+	end
+	loss = loss * pool / 100
+	if loss >= maximum then return unknown end
+	if loss * 20 <= maximum then return end
+	local band = loss * 10 > maximum and ">10%" or ">5%"
+	local lead = (cmp.setGain or cmp.gain) * 20 <= (cmp.setBase or cmp.base) and "Small score gain" or "Caution"
+	return "|cffff9977Tradeoff — " .. lead .. ": est. loss " .. band .. " of max " .. name .. ".|r"
+end
+
+local function roleHint(ctx, modes)
+	if modes.dungeon_tank then return "Tanking? Compare Dungeon Tank." end
+	if modes.dungeon_heal then return "Healing? Compare Dungeon Healing." end
+	if modes.dungeon_dps then
+		if ctx.cls == "hunter" then return "Compare Dungeon DPS; check pet skills and ammo." end
+		return "Compare Dungeon DPS for group fights."
+	end
+end
+
+local function incomplete(it)
+	return it and (not it.stats or it.statsUnknown)
+end
+local function tableStats(it)
+	return it and (it.fromTable or (it.filled and next(it.filled)))
+end
+local function setPiece(it)
+	return it and ns.Score.SetOf and ns.Score.SetOf(it)
+end
+
+local function levelingQuest(ctx)
+	return ctx.mode == "questing" and not ctx.preview and not ns.Bands.IsEndgame(ctx.level)
+end
+
+-- Reprice the same items shown above, including an explicitly labelled owned
+-- weapon base. ForSpec would silently substitute a different outfit from bags.
+-- Compare needs only the competing slots; hit and sets need the whole outfit.
+local MAIN_HAND, OFF_HAND = { key = "mainhand" }, { key = "offhand" }
+local function fitsHand(it, def, band, dw, rules)
+	if ns.Equip.RuleWhy(rules, def == MAIN_HAND and "mh" or "oh", it) then return false end
+	for _, inv in ipairs(ns.Browser.Invs(def, band.style, dw)) do
+		if it.inv == inv then return true end
+	end
+	return false
+end
+
+local function roleSwap(mode, cmp, inst, ctx, counts)
+	local cls, slot, base = ctx.cls, cmp.slot, ctx.worn
+	local band, _, sd = ns.Bands.For(cls, ctx.spec, ctx.level, mode)
+	if not band or not band.w then return end
+	local w, rules, dw = band.w, sd.rules, ns.Context.CanDw(cls, ctx.level, band)
+	local hand = slot == 16 or slot == 17
+	local pair = cmp.partnerInst
+	if inst.inv == 22 and not dw then return end
+	local hit = { mode = mode, canDw = dw, wornSetCounts = counts }
+	hit.wornHit, hit.wornSpellHit = ns.Score.WornHit(base, band)
+	if pair then
+		local main, off = inst, pair
+		if slot == 17 then main, off = pair, inst end
+		if main.inv == 17 or (main.id == off.id and (main.unique or off.unique))
+			or not fitsHand(main, MAIN_HAND, band, dw, rules)
+			or not fitsHand(off, OFF_HAND, band, dw, rules) then return end
+		local removed = {}
+		local gain = ns.Score.Score(main, w, cls, "mh") + ns.Score.Score(off, w, cls, "oh")
+		for sl = 16, 17 do
+			local e = base[sl]
+			if e then
+				removed[#removed + 1] = e.inst
+				gain = gain - ns.Score.Score(e.inst, w, cls, ns.Equip.ROLE_OF_SLOT[sl])
+				if e.inst.inv == 17 then break end
+			end
+		end
+		return gain + ns.Score.HitCapAdjust(main, removed, w, hit, off)
+			+ ns.Score.SetBonusDelta({ main, off }, removed, counts, w)
+	end
+	local first, last = slot, slot
+	if hand then first, last = 16, 17
+	elseif inst.inv == 11 then first, last = 11, 12
+	elseif inst.inv == 12 then first, last = 13, 14 end
+	local worn = {}
+	for sl = first, last do
+		local e = base[sl]
+		if e then
+			worn[sl] = { inst = e.inst, score = ns.Score.Score(e.inst, w, cls, ns.Equip.ROLE_OF_SLOT[sl] or "gear") }
+		end
+	end
+	local result = ns.Equip.Compare(inst, w, cls, worn, dw, rules, hit)
+	if not result or result.blocked or result.equipped then return end
+	if hand and inst.unique then
+		local other = worn[result.slot == 16 and 17 or 16]
+		if other and other.inst.id == inst.id then
+			if not dw or inst.inv ~= 13 then return end
+			result = ns.Equip.CompareHand(inst, w, cls, worn, result.slot == 16 and 17 or 16, rules, hit)
+			if not result or result.blocked or result.equipped then return end
+		end
+	end
+	return result.gain, result.slot
+end
+
+local function roleChecks(lines, cmp, inst, ctx)
+	local specs = ns.DATA.specs and ns.DATA.specs[ctx.cls]
+	local modes = specs and specs[ctx.spec] and specs[ctx.spec].modes
+	if not modes then return end
+	local partner = cmp.partnerInst
+	if (not modes.dungeon_dps and not modes.dungeon_heal) or cmp.other or ctx.other
+		or cmp.future or cmp.reqLevel or (inst.rl or 0) > ctx.level
+		or (partner and (partner.rl or 0) > ctx.level)
+		or not ns.Equip.CanUse(inst, ctx.cls, ctx.level)
+		or (partner and not ns.Equip.CanUse(partner, ctx.cls, ctx.level)) then
+		lines[#lines + 1] = roleHint(ctx, modes)
+		return
+	end
+	for _, e in pairs(ctx.worn) do
+		if not e.inst or incomplete(e.inst) then
+			lines[#lines + 1] = roleHint(ctx, modes)
+			return
+		end
+	end
+	local counts = ctx.wornSetCounts or ns.Score.WornSetCounts(ctx.worn)
+	for _, mode in ipairs(ns.DATA.weightTypeOrder) do
+		if modes[mode] and (mode == "dungeon_dps" or mode == "dungeon_heal") then
+			local gain, slot = roleSwap(mode, cmp, inst, ctx, counts)
+			local action
+			if not gain then action = "can't compare"
+			elseif gain > 1e-6 then
+				action = partner and "equip pair" or "equip"
+				if SLOT_NAME[slot] and not partner and inst.inv ~= 17 then
+					action = action .. " in " .. SLOT_NAME[slot] .. (slot ~= cmp.slot and " instead" or "")
+				end
+			elseif gain < -1e-6 then action = "|cffff9977keep current|r"
+			else action = "same score" end
+			local label = ns.Bands.ModeLabel(mode)
+			if ctx.cls == "hunter" then
+				lines[#lines + 1] = action .. " for " .. label .. "; check pet skills and ammo."
+			else
+				lines[#lines + 1] = "Compare " .. label .. ": " .. action
+			end
+		end
+	end
+	if modes.dungeon_tank then lines[#lines + 1] = roleHint(ctx, modes) end
+end
+
+local function dungeonCheck(cmp, inst, ctx)
+	if not levelingQuest(ctx) or cmp.equipped or cmp.blocked then return end
+	local slot, worn, partner = cmp.slot, ctx.worn, cmp.partnerInst
+	if not slot or not worn or cmp.unknown or (ns.Context and ns.Context.WornPending and ns.Context.WornPending()) then
+		return "Dungeon check: item comparison unavailable."
+	end
+	local hand = slot == 16 or slot == 17
+	local two = hand and worn[16] and worn[16].inst and worn[16].inst.inv == 17
+	local both = hand and (inst.inv == 17 or partner)
+	local a = worn[(two or both) and 16 or slot]
+	local b = both and not two and worn[17]
+	local old, second = a and a.inst, b and b.inst
+	if (a and not old) or (b and not second) or (not old and not second and (cmp.base or 0) > 0)
+		or incomplete(inst) or incomplete(partner) or incomplete(old) or incomplete(second) then
+		return "Dungeon check: item stats unavailable."
+	end
+	local against = two and "two-hander" or (both and second and "both hands") or SLOT_NAME[slot]
+	if not old and not second then against = against and ("empty " .. against) or "empty slot" end
+	local header = "Dungeon check: item stats only" .. (against and (" vs " .. against) or "")
+	if partner then header = header .. " (pair)" end
+	local owned = cmp.vsOwned or cmp.other or ctx.other or (a and a.bag) or (b and b.bag)
+	if owned then header = header .. " (best owned)" end
+	local set = cmp.setParts or cmp.setDelta or setPiece(inst) or setPiece(partner) or setPiece(old) or setPiece(second)
+	local lines = { header }
+	local mana, int, mp = statChanges(MANA, inst, partner, old, second)
+	local health, sta, hp = statChanges(HEALTH, inst, partner, old, second)
+	if (cmp.setGain or cmp.gain) > 1e-6 and (health or mana) then
+		local currentSwap = not owned and not set and not cmp.future and not cmp.reqLevel
+			and (inst.rl or 0) <= ctx.level and (not partner or (partner.rl or 0) <= ctx.level)
+			and not (two and slot == 17 and not partner)
+		lines[#lines + 1] = poolWarning(ctx, cmp, sta, hp, currentSwap, false)
+		lines[#lines + 1] = poolWarning(ctx, cmp, int, mp, currentSwap, true)
+	end
+	if mana then lines[#lines + 1] = "Mana: " .. mana end
+	if health then lines[#lines + 1] = "Health: " .. health end
+	if not mana and not health then lines[#lines + 1] = "No listed mana or health stat changes." end
+	local spells = statChanges(SPELLS, inst, partner, old, second)
+	if spells then lines[#lines + 1] = "Spells: " .. spells end
+	if two and not partner and inst.inv ~= 17 then
+		lines[#lines + 1] = slot == 17 and "Needs a one-hander; not included." or "Off hand left empty."
+	end
+	if set then
+		lines[#lines + 1] = "Set bonuses excluded from these stats."
+	end
+	if cmp.previewStats or tableStats(inst) or tableStats(partner) or tableStats(old) or tableStats(second) then
+		lines[#lines + 1] = "Includes item-table stats; verify in game."
+	end
+	if not (two and slot == 17 and not partner) then roleChecks(lines, cmp, inst, ctx) end
+	return table.concat(lines, "\n")
+end
 
 -- cmp (Equip.Compare), inst, ctx (Context), shift held, label ours "PoleSim" -> { { left, right, color, rightColor }, ... }
 function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
@@ -23,14 +370,19 @@ function Tooltip.Lines(cmp, inst, ctx, shift, labelled)
 	elseif cmp.blocked then
 		right, color = "not for " .. title(ctx.spec), RED
 	else
-		right = format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or "")
+		right = scoreDelta(cmp.gain, cmp.base)
 		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 	end
 	lines[1] = { (labelled and "PoleSim score " or "Score ") .. format("%.1f", cmp.score), right, GOLD, color }
 	local specName = ns.Spec and ns.Spec.Display and ns.Spec.Display(ctx.cls, ctx.spec, ctx.mode) or title(ctx.spec)
+	if levelingQuest(ctx) then specName = specName .. " (Questing)" end
 	lines[2] = { format("%s, levels %d-%d: points of %s", specName, ctx.lo, ctx.band.upTo, label(ctx.ref)), nil, GREY }
 	if (inst.rl or 0) > ctx.level then lines[#lines + 1] = { format("requires level %d", inst.rl), nil, GREY } end
-	if cmp.note then lines[#lines + 1] = { cmp.note, nil, GREY } end
+	local check = dungeonCheck(cmp, inst, ctx)
+	if cmp.note and not (check and cmp.note == "against your weaker one") then
+		lines[#lines + 1] = { cmp.note, nil, GREY }
+	end
+	if check then lines[#lines + 1] = { check, nil, { 0.78, 0.86, 1 } } end
 	if cmp.owned then
 		lines[#lines + 1] = { "In your bags and better than what you wear: other weapons are compared with it (Settings)", nil, GREY }
 	elseif cmp.vsOwned then
@@ -111,6 +463,7 @@ local function lookup(link, ctx)
 		and ns.Equip.Compare(inst, ctx.w, ctx.cls, ctx.worn, ctx.canDw, ctx.rules, ctx)
 	hit = cmp and { inst, cmp } or false
 	if inst and (inst.fromTable or (inst.filled and inst.filled.armor)) then return hit, true end
+	if inst and inst.statsUnknown and levelingQuest(ctx) then return hit end
 	if c.n >= CACHE_MAX then c.t, c.n = {}, 0 end
 	c.t[link], c.n = hit, c.n + 1
 	return hit
@@ -127,7 +480,7 @@ function Tooltip.OtherLine(cmp, o)
 	elseif cmp.blocked then
 		right, color = "not for " .. ns.Spec.Title(o.cls, o.spec), RED
 	else
-		right = format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or "")
+		right = scoreDelta(cmp.gain, cmp.base)
 		color = cmp.gain > 1e-6 and GREEN or (cmp.gain < -1e-6 and RED or GREY)
 	end
 	local oname = ns.Spec.Display and ns.Spec.Display(o.cls, o.spec, o.mode) or ns.Spec.Title(o.cls, o.spec)
@@ -189,7 +542,10 @@ end
 function Tooltip.VsText(cmp, ctx)
 	if not cmp or cmp.equipped or cmp.blocked then return "" end
 	if cmp.empty then return "vs empty slot" end
-	if cmp.note == "replaces main and off hand" then return "vs both hands" end
+	local worn = ctx and ctx.worn
+	local mh = worn and worn[16] and worn[16].inst
+	if cmp.slot == 17 and mh and mh.inv == 17 and levelingQuest(ctx) then return "vs " .. shortName(mh.name or "two-hander") end
+	if cmp.bothHands or cmp.note == "replaces main and off hand" then return "vs both hands" end
 	if cmp.vsOwned and ns.Equip and ns.Equip.OwnedText then
 		local t = ns.Equip.OwnedText(ctx.worn)
 		if t then return "vs " .. shortName(t, 24) end
@@ -313,6 +669,12 @@ local function buildCardInterior(c, host)
 	if m.sub.SetJustifyH then m.sub:SetJustifyH("LEFT") end
 	if m.sub.SetWordWrap then m.sub:SetWordWrap(false) end
 
+	c.check = makeText(host, "GameFontHighlightSmall", 11, 0.78, 0.86, 1)
+	c.check:SetPoint("TOPLEFT", m, "BOTTOMLEFT", 8, -5)
+	c.check:SetWidth(CARD_W - 16)
+	c.check:SetJustifyH("LEFT")
+	c.check:SetWordWrap(true)
+
 	-- Secondary compact off-spec / other-spec card
 	local o = makeBox(host)
 	c.off = o
@@ -429,7 +791,7 @@ end
 Tooltip.HideDock = hideDock
 
 local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
-	c.bandTag:SetText(format("Lvl %d-%d", ctx.lo, ctx.band.upTo))
+	c.bandTag:SetText(format("%sLvl %d-%d", levelingQuest(ctx) and "Questing  " or "", ctx.lo, ctx.band.upTo))
 
 	local m = c.main
 	local specName = ns.Spec and ns.Spec.Display and ns.Spec.Display(ctx.cls, ctx.spec, ctx.mode) or title(ctx.spec)
@@ -457,14 +819,14 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 		m.delta:ClearAllPoints()
 		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
 		m.delta:SetTextColor(0.30, 1, 0.50)
-		m.delta:SetText(format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or ""))
+		m.delta:SetText(scoreDelta(cmp.gain, cmp.base))
 	elseif cmp.gain < -1e-6 then
 		m:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
 		setArrow(m.arrow, "down", 1, 0.22, 0.22, true)
 		m.delta:ClearAllPoints()
 		m.delta:SetPoint("LEFT", m.arrow, "RIGHT", 4, 0)
 		m.delta:SetTextColor(1, 0.44, 0.44)
-		m.delta:SetText(format("%+.1f", cmp.gain) .. (cmp.base > 0.01 and format(" (%+.0f%%)", 100 * cmp.gain / cmp.base) or ""))
+		m.delta:SetText(scoreDelta(cmp.gain, cmp.base))
 	else
 		m:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
 		setArrow(m.arrow, nil)
@@ -495,7 +857,7 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 		local sc = (sp[5] or 0) >= 0 and GREEN or { 1, 0.5, 0.25 }
 		m.sub:SetTextColor(sc[1], sc[2], sc[3])
 		m.sub:SetText(shortName(format("%s (%+.1f)", sp[3], sp[5] or 0), 36))
-	elseif cmp.note and cmp.note ~= "replaces main and off hand" then
+	elseif cmp.note and cmp.note ~= "replaces main and off hand" and not (levelingQuest(ctx) and cmp.note == "against your weaker one") then
 		m.sub:SetTextColor(0.70, 0.72, 0.78)
 		m.sub:SetText(shortName(cmp.note, 34))
 	elseif eff ~= 0 and edef then
@@ -538,7 +900,7 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 			ob:SetTheme(THEME_OFF_UP[1], THEME_OFF_UP[2])
 			setArrow(ob.arrow, "up", 0.38, 0.80, 1, true)
 			ob.delta:SetTextColor(0.40, 0.85, 1)
-			ob.delta:SetText(format("%+.1f", ocmp.gain))
+			ob.delta:SetText(scoreDelta(ocmp.gain))
 		else
 			ob:SetTheme(THEME_NEUTRAL[1], THEME_NEUTRAL[2])
 			local isDown = ocmp.gain < -1e-6
@@ -548,7 +910,7 @@ local function populateCard(c, cmp, inst, ctx, ohit, o, shift, topOff)
 			else
 				ob.delta:SetTextColor(0.65, 0.67, 0.72)
 			end
-			ob.delta:SetText(format("%+.1f", ocmp.gain))
+			ob.delta:SetText(scoreDelta(ocmp.gain))
 		end
 		totalH = totalH + 4 + 24
 	else
@@ -635,11 +997,10 @@ function Tooltip.RingRows(cmp, inst, ctx)
 				sd = ns.Score.SetBonusDelta(inst, rep, wc, ctx.w) or 0
 			end
 			local gain = (cmp.score - base) + adj + sd
-			local pct = base > 0.01 and format(" (%+.0f%%)", 100 * gain / base) or ""
 			if gain > 1e-6 then
-				right, rc = format("%+.1f", gain) .. pct, { 0.30, 1, 0.50 }
+				right, rc = scoreDelta(gain, base), { 0.30, 1, 0.50 }
 			elseif gain < -1e-6 then
-				right, rc = format("%+.1f", gain) .. pct, { 1, 0.44, 0.44 }
+				right, rc = scoreDelta(gain, base), { 1, 0.44, 0.44 }
 			else
 				right, rc = "0.0", { 0.70, 0.72, 0.76 }
 			end
@@ -659,9 +1020,23 @@ function Tooltip.DockCard(tooltip) return dockCards[tooltip] end
 
 local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 	if not (type(CreateFrame) == "function" and tooltip and tooltip.GetObjectType and tooltip:GetObjectType() == "GameTooltip") then return false end
+	local check = dungeonCheck(cmp, inst, ctx)
 	local c = getDockCard(tooltip)
 	populateCard(c, cmp, inst, ctx, ohit, o, shift, 0)
 	local totalH = 17 + 56 -- header (17) + main spec box (56)
+	if check then
+		c.check:SetText(check)
+		c.check:Show()
+		local h = c.check.GetStringHeight and c.check:GetStringHeight()
+		if type(h) ~= "number" or secret(h) or h <= 0 then
+			h = 0
+			for line in check:gmatch("[^\n]+") do h = h + 14 * math.ceil(plainLen(line) / 40) end
+		end
+		totalH = totalH + math.ceil(h) + 9
+	else
+		c.check:SetText("")
+		c.check:Hide()
+	end
 	-- 1. Main spec Shift breakdown directly below main spec box
 	local mainRows = shift and Tooltip.BreakdownRows(cmp, inst, ctx, false) or {}
 	totalH = renderPartBlock(c.body, c.partDiv, c.parts, mainRows, totalH)
@@ -791,10 +1166,10 @@ local function showDockCard(tooltip, cmp, inst, ctx, ohit, o, shift, details)
 	end
 	if above then
 		c:SetPoint("BOTTOMLEFT", tooltip, "TOPLEFT", 0, 2)
-		c:SetPoint("BOTTOMRIGHT", tooltip, "TOPRIGHT", 0, 2)
+		if not check then c:SetPoint("BOTTOMRIGHT", tooltip, "TOPRIGHT", 0, 2) end
 	else
 		c:SetPoint("TOPLEFT", tooltip, "BOTTOMLEFT", 0, -2)
-		c:SetPoint("TOPRIGHT", tooltip, "BOTTOMRIGHT", 0, -2)
+		if not check then c:SetPoint("TOPRIGHT", tooltip, "BOTTOMRIGHT", 0, -2) end
 	end
 	c:Show()
 	return true
@@ -806,7 +1181,10 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 	if not (r and r.c and r.c.inst and ctx) then return false end
 	local inst = r.c.inst
 	local use = band or ctx
-	local slotId = r.slot and r.slot.slot
+	local quest = levelingQuest(use)
+	local slotId = (quest and r.compareSlot) or (r.slot and r.slot.slot)
+	local partner = quest and (r.partner or r.pairWith)
+	local partnerInst = quest and (r.partnerInst or (partner and partner.c.inst))
 	local weapon = r.slot and (r.slot.key == "mainhand" or r.slot.key == "offhand")
 	local vsOwned = not ctx.other and weapon and ns.Equip.OwnedText(use.worn or ctx.worn)
 	local cmp = {
@@ -814,6 +1192,14 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 		gain = r.gain or 0,
 		base = r.base or 0,
 		slot = slotId,
+		partnerInst = partnerInst,
+		setGain = r.setGain, setBase = r.setBase,
+		other = ctx.other,
+		bothHands = quest and (inst.inv == 17 or partnerInst) and use.worn and use.worn[17] ~= nil,
+		unknown = r.anySuffix or (partner and partner.anySuffix) or (r.setPrice and not partnerInst)
+			or (r.at and not band) or r.bundlePick,
+		previewStats = not inst.link,
+		future = r.at and r.at > ctx.level,
 		empty = r.empty and true or false,
 		note = r.note,
 		vsOwned = vsOwned and true or false,
@@ -829,7 +1215,8 @@ function Tooltip.ShowRowCard(tooltip, r, ctx, band, shift, details)
 		local oc = ns.Equip.Compare(inst, o.w, o.cls, o.worn, o.canDw, o.rules, o)
 		if oc then ohit = { inst, oc } end
 	end
-	return showDockCard(tooltip, cmp, inst, use, ohit, o, shift, details)
+	if showDockCard(tooltip, cmp, inst, use, ohit, o, shift, details) then return true end
+	return false, dungeonCheck(cmp, inst, use)
 end
 
 -- The score card/lines (switch "tooltip"), then the wishlist star line: the player's own mark, shown

@@ -23,6 +23,14 @@ return {
 		T.ok(qprof and qprof.warning:lower():find("dungeon", 1, true), "shadow questing warns about dungeons")
 		local hprof = ns.Bands.Profile("priest", "shadow", "dungeon_heal")
 		T.ok(hprof and hprof.summary:lower():find("intellect", 1, true), "dungeon heal mentions intellect")
+		local function profile(cls, spec, mode, level)
+			return ns.Bands.Profile(cls, spec, mode, level)
+		end
+		for _, mode in ipairs({ "questing", "dungeon_dps" }) do
+			T.ok(profile("hunter", "beastmastery", mode, 35).warning:find("mana", 1, true))
+		end
+		T.ok(profile("priest", "shadow", "dungeon_heal", 26).warning:find("between pulls", 1, true))
+		T.eq(profile("priest", "shadow", "dungeon_heal", 60), hprof, "leveling guidance leaves endgame profile intact")
 		local tprof = ns.Bands.Profile("warrior", "protection", "dungeon_tank")
 		T.ok(tprof and tprof.summary:lower():find("tank", 1, true), "dungeon tank profile present")
 		local rprof = ns.Bands.Profile("warrior", "arms", "raid_dps")
@@ -51,11 +59,13 @@ return {
 		-- Warrior Dungeon DPS drops solo Spirit & Dodge
 		local bwq = ns.Bands.For("warrior", "arms", 34, "questing")
 		local bwd = ns.Bands.For("warrior", "arms", 34, "dungeon_dps")
-		T.ok((bwq.w.spi or 0) > 0.5, "warrior questing values Spirit moderately")
+		local bwd60 = ns.Bands.For("warrior", "arms", 60, "dungeon_dps")
+		T.ok((bwq.w.spi or 0) > 0.3 and (bwq.w.spi or 0) <= (bwq.w.sta or 0), "warrior questing values Spirit moderately below Stamina")
 		T.eq(bwd.w.spi or 0, 0, "warrior dungeon dps drops Spirit")
 		T.eq(bwd.w.dodge or 0, 0, "warrior dungeon dps drops Dodge")
-		T.ok((bwd.w.sta or 0) >= 0.2, "warrior dungeon dps keeps light Sta floor")
-		T.ok((bd.w.sta or 0) >= 0.2, "shadow dungeon dps keeps light Sta floor")
+		T.ok((bwd.w.sta or 0) >= 0.1, "warrior pre-60 dungeon dps keeps light Sta floor")
+		T.ok((bd.w.sta or 0) >= 0.1, "shadow pre-60 dungeon dps keeps light Sta floor")
+		T.ok((bwd60.w.sta or 0) >= 0.2, "warrior L60 dungeon dps keeps 0.2 Sta floor")
 	end,
 
 	context_mode_switch_and_tooltip = function()

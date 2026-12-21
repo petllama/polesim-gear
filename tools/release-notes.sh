@@ -9,7 +9,7 @@ notes=$(awk -v v="$v" '
 	index($0, "**" v " over ") == 1 { on = 1 }
 	on && /^$/ { exit }
 	on { print }
-' docs/CHECKLIST.md | sed -E 's/^\*\*[0-9.]+ over [0-9.]+:\*\* ?//')
+' docs/CHECKLIST.md | sed -E 's/^\*\*[0-9.]+(-rc[0-9]+)? over [0-9.]+:\*\* ?//')
 if [ -z "$notes" ]; then
 	notes="PoleSim Gear $v."
 fi

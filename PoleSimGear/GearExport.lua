@@ -49,6 +49,7 @@ local function build()
 end
 
 local function showCopy(title, help, text, note)
+	ns.RecordUI.InterruptWeightNotice()
 	if not win then build() end
 	win.title:SetText(title)
 	win.help:SetText(help)

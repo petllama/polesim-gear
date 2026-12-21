@@ -59,6 +59,7 @@ local function layoutLeft(p, hasPolestar)
 	local y = -12 - shown * ROW - 4
 	p.aheadLabel:ClearAllPoints(); p.aheadLabel:SetPoint("TOPLEFT", 16, y)
 	p.ahead:ClearAllPoints(); p.ahead:SetPoint("TOPLEFT", 240, y + 5)
+	p.weightsBtn:ClearAllPoints(); p.weightsBtn:SetPoint("TOPLEFT", 400, y + 4)
 	y = y - 30
 	p.minGainLabel:ClearAllPoints(); p.minGainLabel:SetPoint("TOPLEFT", 16, y)
 	p.minGain:ClearAllPoints(); p.minGain:SetPoint("TOPLEFT", 240, y + 5)
@@ -124,6 +125,8 @@ function Tab.Create(parent)
 	p.aheadLabel = l
 	p.ahead = S.Dropdown(p, 146, 24, ns.Window.AheadList, function(a) return ns.Options.Get("ahead") == a end,
 		function(a) ns.Options.Set("ahead", a) ns.Window.Refresh() end)
+	p.weightsBtn = S.Button(p, "Leveling weights", 168, 22, ns.RecordUI.ShowWeightNotice, S.ACTION)
+	p.weightsBtn.tip = "When to choose Questing, Dungeon DPS, Dungeon Tank or Dungeon Healing."
 	-- the upgrade prompt: minimum gain, the never list, and Polestar's own prompt
 	local g = S.Text(p, 12, C.text)
 	g:SetText("Minimum gain to ask to equip")
@@ -231,7 +234,7 @@ function Tab.Create(parent)
 	return p
 end
 
-Tab.RECORD_NOTES = { "for this character; about 20 h", "are kept. No names, chat, gold", "or map position." }
+Tab.RECORD_NOTES = { "Local: gear, talents, fights, casts;", "dungeon roles, power, pets, buffs,", "skills and ammo. No names or chat." }
 -- { label, get, set(on) }
 Tab.RECORD_SWITCHES = {
 	{ "Record leveling data for PoleSim", function() return ns.Options.Get("record") end, function(on)
@@ -374,6 +377,7 @@ function Tab.Refresh(p)
 	layoutLeft(p, hasPolestar)
 	for _, b in ipairs(p.checks) do b:Set(b.get()) end
 	p.ahead:Update()
+	p.weightsBtn:SetShown(not ns.Bands.IsEndgame(playerLevel()))
 	p.answer:SetText(hasPolestar and Tab.AnswerText() or "")
 	local n = ns.Prompt.NeverCount()
 	p.never:SetText(Tab.NeverText(n))
@@ -733,7 +737,7 @@ local function buildModal()
 	f.record:SetSize(542, 20)
 	f.recordSub = S.Text(f.setupCard, 10, C.label)
 	f.recordSub:SetWidth(526)
-	f.recordSub:SetText("Records fight lengths, casts & item stat drift locally. Never names, chat, or gold.")
+	f.recordSub:SetText("Local: gear, talents, fights, casts, dungeon roles, power, pets, buffs, skills & ammo. No names.")
 
 	-- Polestar coexistence (shown only if Polestar Gear is currently on)
 	f.polestar = S.Check(f.setupCard, "Turn off Polestar's built-in gear scores so only PoleSim's card shows", function(on)
@@ -771,6 +775,7 @@ local function buildModal()
 end
 
 function Onboard.Show()
+	ns.RecordUI.InterruptWeightNotice()
 	local g = ns.Spec and ns.Spec.ActiveGroup and ns.Spec.ActiveGroup() or 1
 	local cls = ns.Context and ns.Context.ClassKey and ns.Context.ClassKey()
 	local lvl = playerLevel()

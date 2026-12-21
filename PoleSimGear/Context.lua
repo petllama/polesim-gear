@@ -41,8 +41,13 @@ local function retryWorn(id)
 	end)
 end
 
+-- With no inventory type, check the whole outfit (hit caps and set bonuses).
 function Context.WornPending(inv)
 	if not next(pendingSlots) then return false end
+	if inv == nil then
+		if pendingSlots.hidden then retryWorn() end
+		return true
+	end
 	if inv == 11 then return pendingSlots[11] or pendingSlots[12] end
 	if inv == 12 then return pendingSlots[13] or pendingSlots[14] end
 	if WEAPON_INV[inv] then return pendingSlots[16] or pendingSlots[17] end
@@ -131,10 +136,13 @@ function Context.WornAt(cls, band)
 	local out = {}
 	for _, slot in ipairs(SLOTS) do
 		local link = GetInventoryItemLink("player", slot)
-		if link then
+		if issecretvalue and issecretvalue(link) then
+			pendingSlots.hidden = true
+		elseif link then
 			local inst, pending = ns.Live.Instance(link)
 			if inst then
 				out[slot] = { inst = inst, score = ns.Score.Score(inst, band.w, cls, ns.Equip.ROLE_OF_SLOT[slot] or "gear") }
+				if inst.statsUnknown then pendingSlots.hidden = true end
 				if inst.fromTable or (inst.filled and inst.filled.armor) then retryWorn(inst.id) end
 			elseif pending then
 				pendingSlots[slot] = true
@@ -142,8 +150,9 @@ function Context.WornAt(cls, band)
 			end
 		elseif GetInventoryItemID then
 			local id = GetInventoryItemID("player", slot)
-			if issecretvalue and issecretvalue(id) then id = nil end
-			if id and id > 0 then
+			if issecretvalue and issecretvalue(id) then
+				pendingSlots.hidden = true
+			elseif id and id > 0 then
 				pendingSlots[slot] = true
 				retryWorn(id)
 			end

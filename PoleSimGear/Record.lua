@@ -20,15 +20,16 @@
 --      role (self/tank/other), the player's healing per spell and target role (overheal when the
 --      client gives it), damage taken per role (melee/spell, by mob npc id + spell id, biggest hit),
 --      deaths per role, the player's mana every second (when readable), the healing sheet at the
---      start, drinking time since the last fight ("Group fights in dungeons" below)
+--      start, drinking time since the last fight. Dungeon observations add pre-fight context and
+--      time-stamped power and spell outcomes ("Group fights in dungeons" below).
 -- Records sit in blocks of at most an hour of ACTIVE play (pauses left out); about 20 h are kept per
 -- character (oldest blocks dropped first). Export (RecordExport.lua) summarises them; a confirmed
 -- upload deletes the blocks it carried.
 --
 -- Never stored: names (player, realm, guild, party, units; party names and GUIDs are compared in
 -- memory only to sort the party into roles), chat text (the kill XP line is parsed for its number
--- only), gold, map position, health values; mana only the player's own during dungeon group fights,
--- and only when the client lets addons read it (Forever keeps it secret so far).
+-- only), gold, map position or current health. The sheet includes maximum health and mana; current
+-- power is sampled only for the player in dungeon group fights, when readable.
 --
 -- APIs, checked in Forever's Blizzard_APIDocumentationGenerated: PLAYER_REGEN_DISABLED/ENABLED,
 -- UNIT_DIED and PARTY_KILL (GUIDs; COMBAT_LOG_EVENT_UNFILTERED is a restricted callback event on this
@@ -64,8 +65,8 @@ local SLOTS = { 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 }
 
 -- A readable value (not a secret), else nil.
 local function ok(v)
-	if v == nil then return nil end
 	if issecretvalue and issecretvalue(v) then return nil end
+	if canaccessvalue and not canaccessvalue(v) then return nil end
 	return v
 end
 local function num(v) v = ok(v) return type(v) == "number" and v or nil end
@@ -169,7 +170,8 @@ local function block()
 	local r = data()
 	if not (r and sess) then return nil end
 	local b = r.blocks[#r.blocks]
-	if b and b.s == sess.n and not r.cut and (b.a or 0) < Record.BLOCK_SECONDS then return b end
+	if b and b.s == sess.n and not r.cut and (b.a or 0) < Record.BLOCK_SECONDS
+		and (not b.g or #b.g < 10) and #b.c < 100 then return b end
 	r.cut = nil
 	b = { id = r.next, s = sess.n, t0 = rel(), a = 0, p = {}, c = {}, m = {}, d = {}, x = {}, k = {}, f = {}, g = {} }
 	r.next = r.next + 1
@@ -344,7 +346,7 @@ function Record.Snapshot()
 		c.bf[i] = round((num(pos) or 0) + (num(neg) or 0)) or 0
 	end
 	c.hp = round(num(call(UnitHealthMax, "player")))
-	c.mp = round(num(call(UnitPowerMax, "player", 0)))
+	c.mp = ns.RecordPower.ManaMax()
 	local base, eff = call(UnitArmor, "player")
 	c.ar = round(num(eff) or num(base))
 	c.ap, c.rap = power(UnitAttackPower), power(UnitRangedAttackPower)
@@ -653,7 +655,7 @@ local function onLoot()
 end
 
 local function onCast(unit, _, spell)
-	if unit ~= "player" then return end
+	if str(unit) ~= "player" then return end
 	activity()
 	if not Record.On() then return end
 	if pull then pull.acted = true end
@@ -824,6 +826,9 @@ Record.DRIFT_MAX = 50
 --   ms the damage meter's own length of the session, f flags (M no meter data, S meter values secret,
 --   p mana secret, u hit amounts secret, g mob identity secret, c a party member matched by class only,
 --   x ended by leaving the dungeon).
+--   obs pre-fight sheet timestamp and trust flag, assigned role, ammo, weapon skills and pet family;
+--   helpful and learned spell IDs; power and cast rows in tenths of a second since group combat began.
+--   See RecordContext, RecordPower and RecordEvents for unavailable values and sample limits.
 -- Where the numbers come from: Forever's combat log is a restricted event (no addon reads it), so the
 -- heal and damage totals come from the client's own damage meter (C_DamageMeter, read once the fight
 -- is over: its values are secret in combat), the biggest hit from UNIT_COMBAT (when its amount is not
@@ -898,7 +903,7 @@ local function readStats()
 	local _, int = call(UnitStat, "player", 4)
 	local mr, mrc = call(GetManaRegen)
 	return { round(num(call(GetSpellBonusHealing))) or 0, round(num(spi)) or 0, round(num(int)) or 0,
-		round(num(mr), 2) or 0, round(num(mrc), 2) or 0, round(num(call(UnitPowerMax, "player", 0))) or 0 }
+		round(num(mr), 2) or 0, round(num(mrc), 2) or 0, ns.RecordPower.ManaMax() or 0 }
 end
 
 local function setRegistered(on)
@@ -926,9 +931,17 @@ local endGroupFight, finishMeter
 
 -- The gate opened or closed (zone, roster, the recording option): register or drop the fight events;
 -- a new dungeon visit starts the pull count again.
+local sheet, context, buffsDue
+local function invalidate()
+	if gf then gf.rec.obs.context[2] = 1 end
+	context = nil
+end
+
 groupCheck = function()
 	local on = groupGate() == true
 	if on and not grp.on then
+		sheet, context, grp.stats, grp.statsAt = nil, nil, nil, nil
+		charDue = charDue or now()
 		local _, _, diff, _, _, _, _, inst = call(GetInstanceInfo)
 		inst, diff = num(inst) or 0, num(diff) or 0
 		if grp.inst ~= inst then
@@ -980,17 +993,16 @@ local function groupScan()
 	for _, token in ipairs(plates) do look(token) end
 end
 
-local function sampleMana(f, t)
-	f.sampleAt = t
-	local v = num(call(UnitPower, "player", 0))
-	if v then
-		local c = f.rec.mp.c
-		if #c < Record.GROUP_SAMPLES then c[#c + 1] = round(v) end
-		if f.rec.mp.a == -1 then f.rec.mp.a = round(v) end
-		f.rec.mp.z = round(v)
-	elseif not f.rec.f:find("p", 1, true) then
-		f.rec.f = f.rec.f .. "p"
-	end
+local roles = { TANK = 1, HEALER = 2, DAMAGER = 3 }
+local function observations(role)
+	local c = context
+	local fields = c and { unpack(c.context) } or { -1, 1, 0, -1, -1, -1, -1, -1 }
+	fields[1] = sheet and round(sheet.t * 10) or -1
+	fields[2] = (not sheet or not c or charDue or buffsDue) and 1 or 0
+	fields[3] = roles[role] or 0
+	-- Lists are immutable; refreshes replace them rather than editing earlier fights.
+	return { context = fields, buffs = c and c.buffs or {}, known = c and c.known or {},
+		quality = c and { unpack(c.quality) } or { 0, 0, 0, 0 }, power = {}, events = {}, clip = { 0, 0 } }
 end
 
 local function drinkKind(m) return m and m.rec and (m.rec.k == "d" or m.rec.k == "b") end
@@ -999,7 +1011,7 @@ startGroupFight = function()
 	if gf or not grp.on then return end
 	if gclose then finishMeter() end
 	local t = now()
-	if grp.stats == nil or not inCombat() then grp.stats, grp.statsAt = readStats(), t end
+	if not inCombat() then grp.stats, grp.statsAt = readStats(), t end
 	local dk = grp.drink
 	if drinkKind(meal) then
 		local part = t - meal.at - (meal.counted or 0)
@@ -1009,10 +1021,12 @@ startGroupFight = function()
 	grp.n = grp.n + 1
 	local rec = { t = rel(t), d = 0, i = grp.inst or 0, df = grp.diff or 0, n = grp.n, e = grp.enc or 0, es = -1,
 		b = 0, m = {}, p = {}, rs = "", h = {}, ht = 0, ab = {}, dt = {}, ds = {}, x = { s = 0, t = 0, o = 0 },
-		mp = { a = -1, z = -1, mx = round(num(call(UnitPowerMax, "player", 0))) or 0, c = {} }, st = { unpack(grp.stats) },
+		mp = { a = -1, z = -1, mx = 0, c = {} }, st = grp.stats or {},
 		dk = round(dk, 1), g = grp.lastEnd and round(rel(t) - grp.lastEnd, 1) or -1, c = {}, ct = {}, ms = 0, f = "" }
 	gf = { rec = rec, at = t, guids = {}, names = {}, uc = {}, deaths = {}, members = roster() }
-	sampleMana(gf, t)
+	rec.obs = observations(gf.members[1].role)
+	ns.RecordPower.Sample(gf, t, 0)
+	ns.RecordEvents.Start(rec.obs, t)
 	groupScan()
 end
 
@@ -1253,10 +1267,12 @@ endGroupFight = function(why)
 	local f = gf
 	if not f then return end
 	gf = nil
+	ns.RecordEvents.Stop()
+	if not Record.On() then return end
 	local t = f.quiet or now()
 	local rec = f.rec
 	rec.d = round(t - f.at, 1)
-	sampleMana(f, now())
+	ns.RecordPower.Sample(f, now(), 3)
 	if why == "x" then rec.f = rec.f .. "x" end
 	grp.lastEnd = rel(t)
 	local ctx = { members = f.members, names = f.names, uc = f.uc, deaths = f.deaths, meterBase = grp.meterSeen }
@@ -1286,8 +1302,16 @@ groupTick = function(t)
 		end
 		if fighting then
 			startGroupFight()
-		elseif not grp.statsAt or t - grp.statsAt >= 5 then
-			grp.stats, grp.statsAt = readStats(), t
+		else
+			if not context then
+				context = ns.RecordContext.Capture()
+			elseif buffsDue then
+				context.buffs, context.quality[1] = ns.RecordContext.Buffs()
+			end
+			buffsDue = nil
+			if not grp.statsAt or t - grp.statsAt >= 5 then
+				grp.stats, grp.statsAt = readStats(), t
+			end
 		end
 	else
 		if inCombatAny(gf.members) then
@@ -1299,7 +1323,7 @@ groupTick = function(t)
 			endGroupFight()
 		else
 			groupScan()
-			if t - (gf.sampleAt or 0) >= 1 then sampleMana(gf, t) end
+			if t - (gf.sampleAt or 0) >= 1 then ns.RecordPower.Sample(gf, t, gf.quiet and 2 or 1) end
 		end
 	end
 	if gclose and t >= gclose.readAt and not inCombat() then finishMeter() end
@@ -1386,7 +1410,8 @@ end
 local function writeSheet()
 	charDue = nil
 	if Record.On() then
-		add("c", Record.Snapshot())
+		sheet = add("c", Record.Snapshot())
+		context = nil
 		local okd, err = pcall(Record.DriftScan)
 		if not okd then ns.ReportOnce("record:drift", err) end
 	end
@@ -1408,8 +1433,8 @@ function Record.Tick()
 	elseif not xpDue then
 		xpRead() -- keeps the last readable values for the logout mark
 	end
-	if charDue and t >= charDue and not inCombat() then writeSheet() end
 	groupCheck()
+	if charDue and t >= charDue and not inCombat() then writeSheet() end
 	groupTick(t)
 	local r = data()
 	if r then
@@ -1457,7 +1482,14 @@ ns.RegisterEvent("UNIT_DIED", function(guid) onDied(guid, false, false) groupDie
 for _, e in ipairs({ "GROUP_ROSTER_UPDATE", "ZONE_CHANGED_NEW_AREA", "PLAYER_ENTERING_WORLD" }) do
 	ns.RegisterEvent(e, function() if sess then groupCheck() end end)
 end
-ns.On("OPTIONS", function(k) if k == "record" and sess then groupCheck() end end)
+ns.On("OPTIONS", function(k, value)
+	if k ~= "record" or not sess then return end
+	if value then charDue = now() end
+	groupCheck()
+end)
+ns.On("RECORD_UPLOADED", function()
+	if grp.on then sheet, charDue = nil, now() end
+end)
 ns.RegisterEvent("PARTY_KILL", function(attacker, target)
 	local a = str(attacker)
 	local me, pet = str(call(UnitGUID, "player")), str(call(UnitGUID, "pet"))
@@ -1475,7 +1507,25 @@ ns.RegisterEvent("ACTIVE_PLAYER_SPECIALIZATION_CHANGED", function()
 	if not sess then return end
 	charDue = now() + Record.LEVEL_DELAY
 end)
-ns.RegisterEvent("UNIT_AURA", onAura)
+-- Only sheet changes matter here, not e.g. a bag item affecting an upgrade comparison.
+local sheetChanges = { PLAYER_LEVEL_UP = true, PLAYER_EQUIPMENT_CHANGED = true, PLAYER_TALENT_UPDATE = true,
+	TRAIT_CONFIG_UPDATED = true, CHARACTER_POINTS_CHANGED = true, ACTIVE_PLAYER_SPECIALIZATION_CHANGED = true,
+	ACTIVE_TALENT_GROUP_CHANGED = true }
+ns.On("STATE", function(event)
+	if not grp.on or not sheetChanges[event] then return end
+	invalidate()
+	charDue = now() + Record.LEVEL_DELAY
+end)
+for _, event in ipairs({ "SPELLS_CHANGED", "SKILL_LINES_CHANGED", "UNIT_PET" }) do
+	ns.RegisterEvent(event, function(unit)
+		if grp.on and (event ~= "UNIT_PET" or str(unit) == "player") then invalidate() end
+	end)
+end
+ns.RegisterEvent("UNIT_AURA", function(unit, ...)
+	if str(unit) ~= "player" then return end
+	if grp.on then buffsDue = true end
+	onAura(unit, ...)
+end)
 ns.RegisterEvent("PLAYER_DEAD", onDead)
 ns.RegisterEvent("PLAYER_ALIVE", onAlive)
 ns.RegisterEvent("PLAYER_UNGHOST", onAlive)

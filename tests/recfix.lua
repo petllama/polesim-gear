@@ -18,6 +18,7 @@ function RF.setup(opts)
 	if opts.record ~= nil then
 		db.options = db.options or {}
 		db.options.record = opts.record
+		db.options.recSchema = 2
 		db.options.recAsked = true
 	end
 	if opts.prompt ~= nil then
@@ -76,6 +77,9 @@ function RF.setup(opts)
 	_G.UnitStat = function(_, i) return 10 + i, 20 + i end
 	_G.UnitHealthMax = function() return 500 end
 	_G.UnitPowerMax = function() return 800 end
+	_G.canaccessvalue = function(v) return not issecretvalue(v) end
+	_G.C_Secrets = { ShouldUnitPowerBeSecret = function() return false end,
+		ShouldUnitPowerMaxBeSecret = function() return false end }
 	_G.UnitHealth = function() error("UnitHealth is secret in Forever: never read") end
 	-- mana: secret (as in Forever so far) unless a test sets R.mana
 	_G.UnitPower = function(u) if u == "player" and R.mana then return R.mana end return { secret = true } end
@@ -129,10 +133,25 @@ function RF.setup(opts)
 		_G[name] = { IsShown = function() return R.frames[name] == true end }
 	end
 	W.level = R.level
+	local create, listeners = CreateFrame, {}
+	_G.CreateFrame = function(...)
+		local frame = create(...)
+		function frame:RegisterUnitEvent(event, ...)
+			listeners[event] = self
+		end
+		function frame:UnregisterAllEvents()
+			for event, listener in pairs(listeners) do
+				if listener == self then listeners[event] = nil end
+			end
+		end
+		return frame
+	end
 	local ns = fx.ns
 	R.fx, R.ns, R.db, R.U = fx, ns, _G.PoleSimGearDB, fx.U
 	function R.event(name, ...)
 		ns._frame.scripts.OnEvent(ns._frame, name, ...)
+		local listener = listeners[name]
+		if listener then listener.scripts.OnEvent(listener, name, ...) end
 		fx.settle()
 	end
 	function R.at(t) R.now = t end
@@ -218,10 +237,12 @@ function RF.setup(opts)
 		return out
 	end
 	function R.done()
+		_G.CreateFrame = create
 		for _, k in ipairs({ "GetTime", "UnitAffectingCombat", "UnitIsAFK", "IsPlayerMoving", "IsInInstance", "UnitCastingInfo",
 			"UnitChannelInfo", "UnitName", "GetRealmName", "GetGuildInfo", "UnitExists", "UnitGUID", "UnitCreatureType",
 			"UnitPowerType", "UnitCanAttack", "UnitThreatSituation", "UnitXP", "UnitXPMax", "GetXPExhaustion", "GetBuildInfo",
 			"UnitStat", "UnitHealthMax", "UnitPowerMax", "UnitHealth", "UnitPower", "UnitArmor", "UnitAttackPower",
+			"canaccessvalue", "C_Secrets",
 			"UnitRangedAttackPower", "GetSpellBonusDamage", "GetSpellBonusHealing", "GetCritChance", "GetRangedCritChance",
 			"GetSpellCritChance", "GetHitModifier", "GetSpellHitModifier", "GetDodgeChance", "GetParryChance", "GetBlockChance",
 			"GetManaRegen", "UnitDamage", "UnitAttackSpeed", "UnitRangedDamage", "C_Spell", "C_UnitAuras", "issecretvalue",

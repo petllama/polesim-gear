@@ -167,7 +167,7 @@ local function list(t, fmt1)
 end
 local function n0(v) return v == nil and "" or numText(v) end
 
-Export.GROUPS_VERSION = 1
+Export.GROUPS_VERSION = 2
 local function nums(t)
 	local out = {}
 	for i, v in ipairs(type(t) == "table" and t or {}) do out[i] = type(v) == "number" and v or 0 end
@@ -207,7 +207,7 @@ function Export.GroupFight(sess, g)
 		heal = rows(g.h), healTotal = g.ht or 0, absorb = rows(g.ab), taken = taken, takenBy = by,
 		deaths = { x.s or 0, x.t or 0, x.o or 0 }, mana = { mp.a or -1, mp.z or -1, mp.mx or 0 }, manaSamples = nums(mp.c),
 		stats = nums(g.st), drink = g.dk or 0, gap = g.g or -1, casts = concat(casts, ";"), castTimes = rows(g.ct),
-		meter = g.ms or 0, flags = g.f or "" }
+		meter = g.ms or 0, flags = g.f or "", obs = g.obs }
 end
 
 -- The summary of every stored block: one document (Export.Json gives its text).
@@ -216,11 +216,12 @@ end
 -- session's first pull, flags a (after a meal) d (died) s (some reads were secret).
 -- drift (0.7.11): item data drift, one row per item + suffix (0 none) + stat key whose shipped value
 -- differs from the client's (at most Record.DRIFT_MAX rows; the client build is the document's).
--- groups (0.7.14, its own version groups.v = 1; absent in older exports): dungeon group fights, at
--- most Record.GROUP_MAX, one object each (Export.GroupFight; field meanings in Record.lua "Group fights").
-function Export.Summary()
+-- groups: v1 fights may coexist with v2 observations in the same upload. At most Record.GROUP_MAX,
+-- one object each (Export.GroupFight; field meanings in Record.lua "Group fights").
+function Export.Summary(last)
 	local r = ns.Record.Data()
 	if not r or #r.blocks == 0 then return nil end
+	last = last or #r.blocks
 	local build, rev = nil, nil
 	if GetBuildInfo then
 		local okb, v, b = pcall(GetBuildInfo)
@@ -228,21 +229,23 @@ function Export.Summary()
 	end
 	local doc = { v = Export.FORMAT, addon = tostring(ns.version or "?"),
 		build = build and (tostring(build) .. (rev and ("." .. tostring(rev)) or "")) or "",
-		blocks = { r.blocks[1].id, r.blocks[#r.blocks].id }, chars = {}, sessions = {},
+		blocks = { r.blocks[1].id, r.blocks[last].id }, chars = {}, sessions = {},
 		pulls = { cols = { "sess", "start", "dur", "level", "mobs", "mobList", "kills", "casts", "gap", "flags" }, rows = {} },
 		meals = { cols = { "sess", "start", "kind", "seconds", "aura", "interrupted" }, rows = {} },
 		deaths = { cols = { "sess", "at", "level", "mobs", "mobLevels", "fight", "deadSeconds", "toNextPull" }, rows = {} },
 		xp = { cols = { "sess", "at", "level", "xp", "xpMax", "rested", "why" }, rows = {} },
 		pauses = { cols = { "sess", "start", "end", "afk" }, rows = {} },
 		drift = { cols = { "sess", "at", "item", "suffix", "stat", "shipped", "live" }, rows = {} },
-		groups = { v = Export.GROUPS_VERSION, fights = {} } }
+		groups = { v = 1, fights = {} } }
 	local lo, hi, active = nil, nil, 0
 	local bySess, order = {}, {}
 	local function level(l)
 		if type(l) ~= "number" or l <= 0 then return end
 		lo, hi = math.min(lo or l, l), math.max(hi or l, l)
 	end
-	for _, b in ipairs(r.blocks) do
+	local sheets = {}
+	for i = 1, last do
+		local b = r.blocks[i]
 		active = active + (b.a or 0)
 		if not bySess[b.s] then
 			bySess[b.s] = { b.s, 0 }
@@ -257,6 +260,8 @@ function Export.Summary()
 			local row = {}
 			for k, v in pairs(c) do row[k] = v end
 			row.sess = b.s
+			local key = b.s .. ":" .. math.floor((c.t or 0) * 10 + 0.5)
+			sheets[key] = (sheets[key] or 0) + 1
 			local sp, scr = {}, {}
 			for s = 2, 7 do
 				sp[s - 1] = c.sp and c.sp[s] or 0
@@ -296,7 +301,20 @@ function Export.Summary()
 		for _, g in ipairs(type(b.g) == "table" and b.g or {}) do -- none in blocks saved by 0.7.13 and older
 			if #doc.groups.fights < ns.Record.GROUP_MAX then
 				level(type(g.p) == "table" and tonumber((g.p[1] or ""):match(":(%d+)$")) or nil)
-				doc.groups.fights[#doc.groups.fights + 1] = Export.GroupFight(b.s, g)
+				local fight = Export.GroupFight(b.s, g)
+				if g.obs then
+					doc.groups.v = Export.GROUPS_VERSION
+					local ref = g.obs.context[1]
+					if ref >= 0 and sheets[b.s .. ":" .. ref] ~= 1 then
+						-- The sheet may already have been uploaded or expired.
+						fight.obs = {}
+						for k, v in pairs(g.obs) do fight.obs[k] = v end
+						local fields = { unpack(g.obs.context) }
+						fields[1], fields[2] = -1, 1
+						fight.obs.context = fields
+					end
+				end
+				doc.groups.fights[#doc.groups.fights + 1] = fight
 			end
 		end
 		for _, f in ipairs(type(b.f) == "table" and b.f or {}) do -- none in blocks saved by 0.7.10 and older
@@ -346,15 +364,19 @@ local function version()
 	return (tostring(ns.version or "dev"):gsub("[^%w%.%-]", ""))
 end
 
--- The export lines of a summary (default: everything stored) -> { part1, part2, ... }, checksum | nil
-function Export.Build(doc)
-	doc = doc or Export.Summary()
-	if not doc then return nil end
+-- Use the website's limits before compressing and before splitting into paste lines. A batch
+-- must fit in its entirety: the confirmation code deletes whole blocks, not individual rows.
+local function build(doc, bounded)
+	if bounded and (#doc.chars > 2000 or #doc.sessions > 5000 or #doc.pulls.rows > 50000
+		or #doc.meals.rows > 20000 or #doc.deaths.rows > 5000 or #doc.xp.rows > 20000
+		or #doc.pauses.rows > 20000) then return nil end
 	local lib = LD()
 	-- level 9 costs ~40 ms for 4 h in plain Lua 5.1 but ~280 ms for 20 h: big summaries take level 5
 	-- (~40 ms, a 20 % larger export)
 	local json = Export.Json(doc)
+	if bounded and #json >= 4 * 1024 * 1024 then return nil end
 	local data = lib:EncodeForPrint(lib:CompressDeflate(json, { level = #json <= 60000 and 9 or 5 }))
+	if bounded and #data > 400 * 1024 then return nil end
 	local crc = Export.Checksum(data)
 	local size = Export.PART_CHARS
 	local n = math.max(1, math.ceil(#data / size))
@@ -363,6 +385,12 @@ function Export.Build(doc)
 		parts[i] = format("PSG1:%s:%s:%.0f:%d/%d:%s", version(), crc, #data, i, n, data:sub((i - 1) * size + 1, i * size))
 	end
 	return parts, crc
+end
+
+-- The export lines of a summary (default: everything stored) -> { part1, part2, ... }, checksum | nil
+function Export.Build(doc)
+	doc = doc or Export.Summary()
+	if doc then return build(doc, false) end
 end
 
 -- Export text (one or more lines) -> the document | nil, why
@@ -404,20 +432,27 @@ function Export.Last()
 	return e[#e]
 end
 
--- Build the export of everything stored and remember it (its code clears these blocks). Recording goes
--- on into a new block. -> parts | nil
+-- Remember only the oldest complete blocks that fit. New play goes into a fresh block.
+-- Returns parts, more batches | nil, optional error.
 function Export.Export()
 	local doc = Export.Summary()
 	if not doc then return nil end
-	local parts, crc = Export.Build(doc)
 	local r = ns.Record.Data()
+	local last = #r.blocks
+	local parts, crc = build(doc, true)
+	while not parts do
+		if last == 1 then return nil, "One recording block exceeds the upload limit. Nothing removed." end
+		last = math.floor(last / 2)
+		doc = Export.Summary(last)
+		parts, crc = build(doc, true)
+	end
 	r.cut = true
 	local e = exports()
 	if not (e[#e] and e[#e].crc == crc) then
 		e[#e + 1] = { crc = crc, last = doc.blocks[2], code = Export.CodeFor(crc) }
 		while #e > Export.KEEP_EXPORTS do table.remove(e, 1) end
 	end
-	return parts
+	return parts, last < #r.blocks
 end
 
 -- The code the website showed -> ok, message. Deletes the blocks of that export (and older ones).

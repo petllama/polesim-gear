@@ -10,6 +10,12 @@ local format = string.format
 local view = { band = nil } -- shown band index; nil = the character's
 Tab.view = view
 local BAR = 120 -- the longest bar (the top weight), Tab.Layout's
+local MODE_HELP = {
+	questing = "Questing: solo pace and recovery, not group healing.",
+	dungeon_dps = "Dungeon DPS: group damage, not healing or solo pace.",
+	dungeon_heal = "Dungeon Healing: healing and mana, not damage.",
+	dungeon_tank = "Dungeon Tank: surviving pulls, not maximum damage.",
+}
 
 local function bandsNow()
 	local ctx = ns.Context.View()
@@ -237,9 +243,16 @@ function Tab.Refresh(p)
 	p.band:SetText(format("Levels %d-%d", b.lo, b.upTo) .. (i == mine and " (your band)" or "") .. (mshort and (" - " .. mshort) or ""))
 	S.SetEnabled(p.prev, i > 1)
 	S.SetEnabled(p.next, i < #bands)
-	p.how:SetText("Score = stats x these weights,")
+	local help = not ns.Bands.IsEndgame(ctx.level) and MODE_HELP[curMode]
+	local ref = ns.DATA.statLabels[ctx.ref] or ctx.ref
+	if help then
+		p.how:SetText(format("Score = stats x these weights (in %s).", ref))
+		p.how2:SetText(help)
+	else
+		p.how:SetText("Score = stats x these weights,")
+		p.how2:SetText(format("in points of %s.", ref))
+	end
 	local sd = ns.Bands and ns.Bands.SpecData(ctx.cls, ctx.spec, curMode) or (ns.DATA.specs[ctx.cls] and ns.DATA.specs[ctx.cls][ctx.spec])
-	p.how2:SetText(format("in points of %s.", ns.DATA.statLabels[ctx.ref] or ctx.ref))
 	p.note:SetText(Tab.NoteText(sd, ctx))
 	local rows = ns.View.WeightRows(b.w)
 	local max = rows[1] and rows[1].value or 1

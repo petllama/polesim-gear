@@ -332,11 +332,16 @@ Score.DW_OVER_CAP_SHARE = 0.35
 
 -- Marginal Hit-cap gain adjustment for replacing `replacedInsts` with `inst` under `w` and `hitCtx`
 -- ({ mode, canDw, wornHit, wornSpellHit }). -> gainAdj, note | 0, nil
-function Score.HitCapAdjust(inst, replacedInsts, w, hitCtx)
+-- A paired weapon swap crosses the cap once, with both incoming items.
+function Score.HitCapAdjust(inst, replacedInsts, w, hitCtx, partner)
 	if not (inst and w and hitCtx and ns.Bands and ns.Bands.HitCap) then return 0, nil end
 	local physCap, spellCap = ns.Bands.HitCap(hitCtx.mode)
 	if not physCap and not spellCap then return 0, nil end
 	local instP, instS = Score.ItemHit(inst)
+	if partner then
+		local p, s = Score.ItemHit(partner)
+		instP, instS = instP + p, instS + s
+	end
 	local repP, repS = 0, 0
 	for _, r in ipairs(replacedInsts or {}) do
 		local rp, rs = Score.ItemHit(r)

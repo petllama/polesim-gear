@@ -2,7 +2,7 @@
 ## Title: PoleSim Gear
 ## Notes: PoleSim's level-band gear weights: item scores, upgrade arrows, quest reward picks and a gear planner.
 ## Author: petllama
-## Version: 1.0.3
+## Version: 1.1.0
 ## X-License: GPL-3.0-only
 ## OptionalDeps: Polestar, LibForeverData
 ## SavedVariables: PoleSimGearDB
@@ -54,7 +54,11 @@ TabSettings.lua
 Minimap.lua
 AHPanel.lua
 Prompt.lua
+BestEquip.lua
 Drift.lua
+RecordContext.lua
+RecordEvents.lua
+RecordPower.lua
 Record.lua
 RecordExport.lua
 RecordUI.lua

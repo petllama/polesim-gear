@@ -54,6 +54,7 @@ local secret = issecretvalue or function() return false end
 -- client stat table, shipped record (or nil), optional random suffix bonus id -> stats, armor, dps, filled ({ key = true } from the table)
 function Live.Stats(t, rec, bonus)
 	local out, armor, dps, have, filled = {}, 0, 0, {}, {}
+	local unknown
 	for k, v in pairs(t or {}) do
 		if type(v) == "number" and not secret(v) then
 			local key, r = PLAIN[k], RATED[k]
@@ -69,6 +70,8 @@ function Live.Stats(t, rec, bonus)
 				local pct = ns.Score.Round(v / ns.DATA.rating[r[2]], 2)
 				out[r[1]] = math.max(out[r[1]] or pct, pct)
 			end
+		elseif PLAIN[k] or RATED[k] or k == "RESISTANCE0_NAME" or k == "ITEM_MOD_DAMAGE_PER_SECOND_SHORT" then
+			unknown = true
 		end
 	end
 	for k in pairs(out) do
@@ -93,7 +96,7 @@ function Live.Stats(t, rec, bonus)
 			end
 		end
 	end
-	return out, armor, dps, filled
+	return out, armor, dps, filled, unknown
 end
 
 -- The link's random suffix: a bonus id in the link's bonus-ID list that is one of the item's known
@@ -183,9 +186,9 @@ function Live.Instance(link, client)
 	if not t and not rec then return nil, "pending" end
 	local name = Live.Name(link, cname, rec)
 	local bonus = Live.Bonus(link, rec, name)
-	local stats, armor, dps, filled, fromTable
+	local stats, armor, dps, filled, fromTable, unknown
 	if t then
-		stats, armor, dps, filled = Live.Stats(t, rec, bonus)
+		stats, armor, dps, filled, unknown = Live.Stats(t, rec, bonus)
 	else -- the client knows the item but gave no stats yet: the shipped facts, all of them from the table
 		local inst = ns.Score.Instance(rec, bonus)
 		stats, armor, dps, filled = inst.stats, inst.armor, inst.dps, {}
@@ -198,5 +201,6 @@ function Live.Instance(link, client)
 		quality = quality, stats = stats, armor = armor, dps = dps, weapon = dps > 0, filled = filled,
 		speed = rec and rec.speed, -- weapon speed: the shipped table's (suffixes never change it)
 		fromTable = fromTable,
+		statsUnknown = unknown or (fromTable and rec.sfx and #rec.sfx > 0 and not bonus),
 	}
 end

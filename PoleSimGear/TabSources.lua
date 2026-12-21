@@ -240,6 +240,7 @@ local function item(r, i)
 	local rare = r.rare
 	if rare == nil then rare = r.src ~= nil and ns.Groups.Rare(r.src) end
 	return { c = r.c, gain = r.gain, base = r.base, at = r.at, slot = r.slot, note = r.note, src = r.src, others = r.others,
+		compareSlot = r.compareSlot, partnerInst = r.partnerInst,
 		otherCount = r.otherCount, rare = rare, index = i }
 end
 -- rows (by gain) -> the likely ones first, then the rare ones (each still by gain)

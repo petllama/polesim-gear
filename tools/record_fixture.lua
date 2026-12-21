@@ -24,7 +24,7 @@ R.login()
 RF.session(R, seconds)
 -- then a short Blackfathom Deeps run as a level 23 priest healing a warrior and a mage (0.7.14 groups):
 -- trash pulls with mana readable, a boss encounter, and two pulls where the client keeps mana secret
-R.level = 23
+R.level, R.role = 23, "HEALER"
 R.instance = true
 R.member("party1", "WARRIOR", 24, { role = "TANK", name = RF.NAMES[6] })
 R.member("party2", "MAGE", 22, { role = "DAMAGER", name = RF.NAMES[7] })
@@ -38,7 +38,14 @@ for i = 1, 5 do
 	RF.groupFight(R, mobs, 20 + i * 5, function(R2, s)
 		if R2.mana then R2.mana = 780 - s * 12 end
 		if boss and s == 1 then R2.gevent("ENCOUNTER_START", 1667, RF.NAMES[9], 1, 5) end
-		if s % 4 == 0 then R2.cast(s % 8 == 0 and 2061 or 139) end
+		if s % 4 == 0 then
+			local id = s % 8 == 0 and 2061 or 139
+			local guid = "Cast-" .. i .. "-" .. s
+			R2.event("UNIT_SPELLCAST_SENT", "player", RF.NAMES[6], guid, id)
+			R2.event("UNIT_SPELLCAST_SUCCEEDED", "player", guid, id)
+		elseif s == 5 then
+			R2.event("UNIT_SPELLCAST_FAILED", "player", "Cast-failed", 139, 3)
+		end
 		if s == 3 then R2.gevent("UNIT_COMBAT", "party1", "WOUND", "", 140 + i, 1) end
 	end, function(R2)
 		if boss then R2.gevent("ENCOUNTER_END", 1667, RF.NAMES[9], 1, 5, 1) end
@@ -49,7 +56,9 @@ end
 _G.C_DamageMeter = nil
 local E = R.ns.RecordExport
 local doc = E.Summary()
-local parts, crc = E.Build(doc)
+local parts, more = E.Export()
+assert(parts and not more, "fixture must fit one upload")
+local crc = E.Last().crc
 local function write(name, text)
 	local f = assert(io.open(dir .. "/" .. name, "wb"))
 	f:write(text)

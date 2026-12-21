@@ -23,6 +23,7 @@ local function copy(r, t)
 	local o = {
 		c = r.c, gain = r.gain, base = r.base, at = r.at, note = r.note, slot = r.slot,
 		vs2h = r.vs2h, pairWith = r.pairWith, setDelta = r.setDelta, setParts = r.setParts,
+		compareSlot = r.compareSlot, partnerInst = r.partnerInst,
 		setTag = r.setTag, setName = r.setName, setBonus = r.setBonus, setId = r.setId,
 		bundlePick = r.bundlePick, hitCapAdj = r.hitCapAdj, hitCapNote = r.hitCapNote,
 	}
@@ -111,7 +112,7 @@ function View.PairedSlots(model, worn, st, baseKey, ahead, rawRows)
 				local gain = (r.c.score - myBase) + sd
 				if gain > 1e-6 or isPick then
 					out[#out + 1] = copy(r, {
-						slot = def, base = myBase, gain = gain,
+						slot = def, compareSlot = def.slot, base = myBase, gain = gain,
 						setDelta = sd ~= 0 and sd or nil,
 						setParts = (sparts and #sparts > 0) and sparts or nil,
 					})
@@ -902,12 +903,12 @@ function View.Weapons(model, worn, st, ahead)
 	local set = {}
 	for _, r in ipairs(mhAll) do
 		local k = B.KeyOf(r.c.inst)
-		local g, own, sd, sparts
+		local g, own, sd, sparts, p
 		if isTwo(r.c.inst) then
 			if not ohFixed or k == pickMH then g, sd, sparts = r.gain, r.setDelta, r.setParts end -- against main + off hand
 		else
 			own = r.c.score - (r.base or 0)
-			local p = partnerFor(r.c.id)
+			p = partnerFor(r.c.id)
 			if w and wornCounts and ns.Score and ns.Score.SetBonusDelta then
 				local added = p and { r.c.inst, p.c.inst } or { r.c.inst }
 				local rep = {}
@@ -920,7 +921,7 @@ function View.Weapons(model, worn, st, ahead)
 		-- only sets that beat what is worn; the pick; under an off-hand pick every one-hander (it needs one)
 		if g and (g > 1e-6 or k == pickMH or (ohFixed and W2 and own)) then
 			set[#set + 1] = copy(r, {
-				gain = g, own = own,
+				gain = g, own = own, pairWith = p or false,
 				setDelta = (sd and sd ~= 0) and sd or nil,
 				setParts = (sparts and #sparts > 0) and sparts or nil,
 			})
@@ -951,14 +952,18 @@ function View.Weapons(model, worn, st, ahead)
 				or (wm and wo and (nm(wm) .. " + " .. nm(wo)))
 				or (wm and nm(wm)) or (wo and nm(wo)) or "empty hands"
 			local text = string.format("Weapon set: %s over %s", ns.Style and ns.Style.Signed(mp.gain) or string.format("%+.1f", mp.gain), names)
-			d = copy(mp, { gain = mp.own, setGain = mp.gain, setText = text, note = "with " .. (p.c.inst.name or "?") .. " (also planned)" })
+			local setBase = (wm and wm.score or 0) + ((not W2 and wo) and wo.score or 0)
+			d = copy(mp, { gain = mp.own, setGain = mp.gain, setBase = setBase, setText = text, partnerInst = p.c.inst,
+				note = "with " .. (p.c.inst.name or "?") .. " (also planned)" })
 			local od = copy(p, { gain = ohOwn(p), base = W2 and 0 or p.base, setGain = mp.gain, setText = text,
+				partnerInst = mp.c.inst, setBase = setBase,
 				note = "with " .. (mp.c.inst.name or "?") .. " (also planned)" })
 			if oh.best == p then oh.best = od end
 			if oh.suggestion == p then oh.suggestion = od end
 			oh.plan = od
 		else
 			d = copy(mp, { gain = mp.own, note = W2 and "leaves the off hand empty" or mp.note })
+			d.partnerInst, d.pairWith = nil, nil
 		end
 		if mh.best == mp then mh.best = d end
 		if mh.suggestion == mp then mh.suggestion = d end

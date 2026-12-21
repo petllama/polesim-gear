@@ -95,11 +95,31 @@ local SUMMARY_40 = {
 	["priest/shadow/questing"] = "Solo open-world questing (40+ Shadowform): shifts from wanding to Mind Flay & Shadow casting — prioritizes Shadow SP, MP5, Spirit, and Intellect (Wand DPS drops off).",
 }
 
+-- A fresh pull doesn't predict recovery across a dungeon. Don't promise that
+-- solo and group gear are interchangeable, even when the scores look close.
+local HUNTER_LEVELING = {
+	questing = {
+		summary = "Solo questing with your pet tanking.",
+		warning = "Compare Dungeon DPS for group damage. Check mana and recovery before selling solo gear.",
+	},
+	dungeon_dps = {
+		summary = "Group damage against packs and bosses with a tank.",
+		warning = "Check mana between pulls. Switch to Questing for solo play.",
+	},
+}
+
 -- Plain-English { summary, warning } for (cls, spec, mode[, level]) | nil
 function Bands.Profile(cls, spec, mode, level)
 	local data, eff = Bands.SpecData(cls, spec, mode)
 	local prof = data and data.profile
 	if not prof then return nil end
+	if type(level) == "number" and level < 60 then
+		if cls == "hunter" and HUNTER_LEVELING[eff] then return HUNTER_LEVELING[eff] end
+		if eff == "dungeon_heal" and (cls == "priest" or spec == "restoration"
+			or (cls == "druid" and spec == "balance") or (cls == "shaman" and spec == "elemental")) then
+			return { summary = prof.summary, warning = "Check mana between pulls. Pure spell damage doesn't help healing. Switch to Questing for solo play." }
+		end
+	end
 	if type(level) == "number" and level >= 40 then
 		local ov = SUMMARY_40[(cls or "") .. "/" .. (spec or "") .. "/" .. (eff or "questing")]
 		if ov then return { summary = ov, warning = prof.warning } end

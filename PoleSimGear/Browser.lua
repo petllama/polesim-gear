@@ -176,16 +176,18 @@ function Browser.Gains(cands, band, pair)
 	for _, def in ipairs(Browser.SLOTS) do
 		local rows = {}
 		for _, c in ipairs(cands[def.key] or {}) do
-			local gain, note, base, vs2h, sd, sparts
+			local gain, note, base, vs2h, sd, sparts, compareSlot
 			if def.key == "finger" or def.key == "trinket" then
 				local sa, ia = at(def.slot)
 				local sb, ib = at(def.slot + 1)
 				if not (same(ia, c.inst) or same(ib, c.inst)) then
 					-- unique-equipped and worn with another suffix: it can only replace that one
 					if c.inst.unique and ia and ia.id == c.id then
+						compareSlot = def.slot
 						sd, sparts = setDelta(c.inst, { ia })
 						gain, note, base = (c.score - sa) + sd, "unique: replaces the one you wear", sa
 					elseif c.inst.unique and ib and ib.id == c.id then
+						compareSlot = def.slot + 1
 						sd, sparts = setDelta(c.inst, { ib })
 						gain, note, base = (c.score - sb) + sd, "unique: replaces the one you wear", sb
 					else
@@ -194,8 +196,10 @@ function Browser.Gains(cands, band, pair)
 						local ga = (c.score - sa) + sda
 						local gb = (c.score - sb) + sdb
 						if gb > ga + 1e-6 or (math.abs(gb - ga) <= 1e-6 and sb < sa) then
+							compareSlot = def.slot + 1
 							base, gain, sd, sparts = sb, gb, sdb, spb
 						else
+							compareSlot = def.slot
 							base, gain, sd, sparts = sa, ga, sda, spa
 						end
 					end
@@ -244,8 +248,13 @@ function Browser.Gains(cands, band, pair)
 				end
 			end
 			if gain then
+				local partner
+				if vs2h then
+					if def.key == "mainhand" then partner = bestOh else partner = best1h end
+				end
 				local r = {
 					c = c, gain = gain, base = base, note = note, slot = def, vs2h = vs2h,
+					compareSlot = compareSlot, partnerInst = partner and partner.inst,
 					setDelta = (sd and sd ~= 0) and sd or nil,
 					setParts = (sparts and #sparts > 0) and sparts or nil,
 				}

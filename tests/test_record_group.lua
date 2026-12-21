@@ -282,7 +282,12 @@ return {
 		local meter = fakeMeter(R)
 		R.mana = 700
 		fight(R, { { "target", 4789, 24, "elite", RF.NAMES[9] }, { "boss1", 4887, 25, "worldboss", RF.NAMES[9] } }, 10,
-			function(R2, s) if s == 3 then R2.gevent("ENCOUNTER_START", 1667, RF.NAMES[9], 1, 5) end end,
+			function(R2, s)
+				if s == 1 then
+					R2.event("UNIT_SPELLCAST_SENT", "player", RF.NAMES[6], "Cast-test", 2061)
+					R2.event("UNIT_SPELLCAST_FAILED", "player", "Cast-test", 2061, 3)
+				elseif s == 3 then R2.gevent("ENCOUNTER_START", 1667, RF.NAMES[9], 1, 5) end
+			end,
 			function(R2) R2.gevent("ENCOUNTER_END", 1667, RF.NAMES[9], 1, 5, 1) meterFor(meter, 1) end)
 		local strings = RF.strings(_G.PoleSimGearCharDB)
 		for _, s in ipairs(RF.strings(_G.PoleSimGearDB)) do strings[#strings + 1] = s end
@@ -291,6 +296,7 @@ return {
 		strings[#strings + 1] = json
 		for _, s in ipairs(strings) do
 			for _, name in ipairs(RF.NAMES) do T.ok(not s:find(name, 1, true), "no name: " .. name .. " in " .. s:sub(1, 80)) end
+			T.ok(not s:find("Cast%-"), "no cast GUID")
 			T.ok(not s:find("Player%-"), "no player GUID")
 			T.ok(not s:find("Creature%-"), "no mob GUID")
 		end
@@ -305,7 +311,7 @@ return {
 		local E = R.ns.RecordExport
 		local doc = E.Summary()
 		T.eq(doc.v, 1, "the export format is unchanged")
-		T.eq(doc.groups.v, 1, "groups has its own version")
+		T.eq(doc.groups.v, 2, "groups has its own version")
 		local f = doc.groups.fights[1]
 		T.eq(f.inst, 48); T.eq(f.pull, 1); T.eq(f.mobs, "4789:24:e"); T.eq(f.party, "s:PRIEST:23;t:WARRIOR:24;o:MAGE:22")
 		T.eq(f.healTotal, 1100); T.eq(#f.heal, 2); T.eq(f.heal[1][1], 2061)

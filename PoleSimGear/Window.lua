@@ -539,6 +539,9 @@ function Win.Layout(W, H)
 			f.eqSets:SetWidth(sw)
 			if f.eqSetsFull then S.SetFitText(f.eqSets, f.eqSetsFull, sw) end
 		end
+		if f.eqHint then
+			f.eqHint:SetShown(eqW >= 460)
+		end
 	end
 end
 
@@ -941,10 +944,34 @@ function Win.CreateBottom(f)
 		f.legend[#f.legend + 1] = t
 		x = x + 10 + (l[2] == "your pick" and 58 or 102) + 10
 	end
+	local eqBest = S.Button(eq, "Equip Best", 96, 18, function(self, button)
+		if not ns.BestEquip then return end
+		if button == "RightButton" then
+			ns.BestEquip.OpenMenu(self)
+		else
+			ns.BestEquip.Equip("view")
+		end
+	end, S.ACTION)
+	eqBest:RegisterForClicks("LeftButtonUp", "RightButtonUp")
+	eqBest:SetPoint("TOPRIGHT", -8, -4)
+	eqBest:SetScript("OnEnter", function(self)
+		local hv = self.colours[4]
+		if self:IsEnabled() then self.bg:SetColorTexture(hv[1], hv[2], hv[3], 1) end
+		if ns.BestEquip and ns.BestEquip.Tooltip then
+			ns.BestEquip.Tooltip(self, ns.Context and ns.Context.View and ns.Context.View())
+		end
+	end)
+	eqBest:SetScript("OnLeave", function(self)
+		local fill = self.colours[1]
+		self.bg:SetColorTexture(fill[1], fill[2], fill[3], 1)
+		GameTooltip_Hide()
+	end)
+	f.equipBest = eqBest
 	local eqHint = S.Text(eq, 10, C.dim)
-	eqHint:SetPoint("TOPRIGHT", -10, -6)
+	eqHint:SetPoint("RIGHT", eqBest, "LEFT", -8, 0)
 	eqHint:SetJustifyH("RIGHT")
 	eqHint:SetText("Click any slot for upgrades")
+	f.eqHint = eqHint
 	local eqSets = S.Text(eq, 10, C.green)
 	eqSets:SetPoint("TOPRIGHT", -10, -60)
 	eqSets:SetWidth(280)
@@ -1033,6 +1060,21 @@ function Win.CreateBottom(f)
 	pen:SetPoint("CENTER")
 end
 
+function Win.RefreshEquipBest(ctx)
+	local f = frame
+	if not (f and f.equipBest and f:IsShown()) then return end
+	ctx = ctx or (ns.Context and ns.Context.View and ns.Context.View())
+	if ctx and not ctx.preview and ns.BestEquip and ns.BestEquip.Plan then
+		local plan = ns.BestEquip.Plan(ctx)
+		local cnt = plan and #plan.all or 0
+		f.equipBest.label:SetText(cnt > 0 and format("Equip Best (%d)", cnt) or "Equip Best")
+		S.SetColours(f.equipBest, cnt > 0 and S.CTA or S.ACTION)
+		f.equipBest:Show()
+	else
+		f.equipBest:Hide()
+	end
+end
+
 function Win.UpdateBottom(f, ctx)
 	local n = 0
 	local badges = {}
@@ -1072,6 +1114,7 @@ function Win.UpdateBottom(f, ctx)
 		b.badge:SetShown(kind ~= nil)
 	end
 	f.eqTitle:SetText(format("Equipped gear (%d)", n))
+	Win.RefreshEquipBest(ctx)
 	for _, cell in ipairs(f.wCells) do cell.name:SetText(""); cell.value:SetText("") end
 	if not ctx then
 		f.wTitle:SetText("Stat weights"); f.wSub:SetText("")
@@ -1219,12 +1262,17 @@ end
 -- details and hints render inside the docked card instead of raw GameTooltip:AddLine text.
 function Win.RowLines(r, ctx, band, hint, extra, cardDetails)
 	local inst = r.c.inst
-	local cardShown = ns.Tooltip and ns.Tooltip.ShowRowCard and ns.Tooltip.ShowRowCard(GameTooltip, r, ctx, band, shiftHeld(), cardDetails)
+	local cardShown, check
+	if ns.Tooltip and ns.Tooltip.ShowRowCard then
+		cardShown, check = ns.Tooltip.ShowRowCard(GameTooltip, r, ctx, band, shiftHeld(), cardDetails)
+	end
 	if cardShown and cardDetails then return end
 	-- (an auction row whose suffix is known is the auction's own: r.suffixKnown)
 	if inst.suffix and not r.suffixKnown then GameTooltip:AddLine("scored with its best suffix for this spec: " .. inst.suffix, C.label[1], C.label[2], C.label[3]) end
 	if not cardShown then
-		GameTooltip:AddDoubleLine("Score", format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
+		local scoreLabel = check and "Questing Score" or "Score"
+		GameTooltip:AddDoubleLine(scoreLabel, format("%.2f", r.c.score), C.gold[1], C.gold[2], C.gold[3], C.white[1], C.white[2], C.white[3])
+		if check then GameTooltip:AddLine(check, 0.78, 0.86, 1, true) end
 		local role = inst.inv == 17 and "mh" or (ns.Equip.ROLE_OF_SLOT[r.slot.slot] or "gear")
 		for _, p in ipairs(band and ns.Score.Parts(inst, band.w, ctx.cls, role) or {}) do
 			if p[1] == "effect" then

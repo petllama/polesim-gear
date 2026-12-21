@@ -419,6 +419,7 @@ function AH.Build(found, ctx, ahead, yield, opts)
 		local r = { key = c.key, c = cObj, gain = gain, base = base, empty = isEmpty or nil, slot = def, note = note, at = c.at,
 			price = c.price, quantity = c.quantity, result = c.result, itemKey = c.itemKey, anySuffix = anySfx,
 			suffixKnown = c.c.inst.suffix ~= nil and not c.anySuffix,
+			compareSlot = cmpSrc and cmpSrc.slot,
 			setDelta = (sd and sd ~= 0) and sd or nil, setParts = (sparts and #sparts > 0) and sparts or nil,
 			hitCapAdj = cmpSrc and cmpSrc.hitCapAdj or nil, hitCapNote = cmpSrc and cmpSrc.hitCapNote or nil }
 		r.setPrice = partner and (c.price + partner.price) or nil

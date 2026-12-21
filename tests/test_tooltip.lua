@@ -1,6 +1,6 @@
 local T = require("t")
 local FILES = { "Core.lua", "Options.lua", "Data/Weights.lua", "Data/Suffixes.lua", "Data/Items.lua", "Items.lua", "Score.lua", "Equip.lua",
-	"Sources.lua", "Browser.lua", "Wishlist.lua", "Tooltip.lua" }
+	"Sources.lua", "Bands.lua", "Browser.lua", "Wishlist.lua", "Tooltip.lua" }
 local ctx = { cls = "priest", spec = "shadow", ref = "spShadow", lo = 30, band = { upTo = 39 }, level = 34,
 	w = { int = 0.5, spShadow = 1 } }
 local inst = { id = 1, inv = 1, stats = { int = 10, spShadow = 3 }, armor = 0, dps = 0, weapon = false, rl = 30 }

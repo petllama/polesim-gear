@@ -1,4 +1,5 @@
--- The recorder's dialogs, all our own frames (Style), never StaticPopup or Blizzard's Menu (taint):
+-- The recorder's dialogs and the leveling weights notice share one calm-moment check.
+-- All our own frames (Style), never StaticPopup or Blizzard's Menu (taint):
 --   * the opt-in question, once per account on the first load of a version with the recorder;
 --   * the upload card every 2, 4 or 6 h (Settings, recEvery; default 2) of ACTIVE recorded play since
 --     the last confirmed upload (a new choice applies at once), at a calm
@@ -18,7 +19,7 @@ UI.URL = "polesim.petllama.com/upload"
 UI.BUSY_FRAMES = { "AuctionHouseFrame", "MailFrame", "MerchantFrame", "ClassTrainerFrame", "TradeFrame", "BankFrame",
 	"GossipFrame", "QuestFrame" }
 
-local optIn, card, win
+local optIn, card, win, notice
 
 local function shown(f) return f ~= nil and f:IsShown() end
 function UI.OptInFrame() return optIn end
@@ -26,11 +27,14 @@ function UI.OptInShown() return shown(optIn) end
 function UI.UploadFrame() return card end
 function UI.UploadShown() return shown(card) end
 function UI.ExportFrame() return win end
+function UI.WeightNoticeFrame() return notice end
 
 -- Another PoleSim popup open: the equip card, onboarding welcome dialog, or our dropdown/context popup.
 function UI.OtherPopup()
 	if ns.Prompt and ns.Prompt.Frame and shown(ns.Prompt.Frame()) then return true end
+	if ns.BestEquip and ns.BestEquip.BoeDialog and shown(ns.BestEquip.BoeDialog()) then return true end
 	if ns.Onboard and ns.Onboard.Shown and ns.Onboard.Shown() then return true end
+	if ns.GearExport and shown(ns.GearExport.Frame()) then return true end
 	local p = ns.Style and ns.Style.PopupFrame and ns.Style.PopupFrame()
 	return shown(p)
 end
@@ -52,7 +56,7 @@ function UI.Calm()
 		if type(f) == "table" and type(f.IsShown) == "function" and f:IsShown() then return false, name end
 	end
 	if UI.OtherPopup and UI.OtherPopup() then return false, "popup" end
-	if shown(optIn) or shown(card) or shown(win) then return false, "ours" end
+	if shown(optIn) or shown(card) or shown(win) or shown(notice) then return false, "ours" end
 	return true
 end
 
@@ -84,6 +88,97 @@ local function line(f, y, text, size, colour, w)
 	return t
 end
 
+-- Size the dialog around its wrapped paragraphs, leaving room for the footer buttons.
+local function paragraphs(f, texts)
+	local y, width = -42, f:GetWidth() - 32
+	for i, text in ipairs(texts) do
+		local t = line(f, y, text, 12, i == 1 and ns.Style.C.text or ns.Style.C.label)
+		local h = t.GetStringHeight and t:GetStringHeight()
+		if type(h) ~= "number" or h <= 0 then h = math.ceil(#text * 12 * 0.62 / width) * 15 end
+		y = y - h - 10
+	end
+	f:SetHeight(-y + 52)
+end
+
+-- Leveling weights: only an explicit dismissal or navigation counts, never a combat interruption.
+local NOTICE_DELAY = 8
+local noticeAfter = 0
+local function delayNotice()
+	noticeAfter = GetTime() + NOTICE_DELAY
+end
+function UI.InterruptWeightNotice()
+	if shown(notice) then
+		notice:Hide()
+		delayNotice()
+	end
+end
+
+-- Strip prerelease suffixes (-rc10, etc.) so dismissing once holds across RC builds and the final release.
+local function noticeKey()
+	local v = tostring(ns.version or "")
+	return (v:gsub("%-.*$", ""))
+end
+
+local function dismissNotice()
+	ns.db.weightNoticeVersion = noticeKey()
+	notice:Hide()
+end
+local function openTab(key)
+	dismissNotice()
+	local W = ns.Window
+	if shown(W.frame) then
+		W.SetTab(key)
+	else
+		ns.Options.View().tab = key -- the window reads this on show
+		W.Toggle()
+	end
+end
+
+local function showNotice()
+	if not notice then
+		local S, C = ns.Style, ns.Style.C
+		local f = dialog(500, 300)
+		line(f, -14, "PoleSim Gear " .. noticeKey() .. ": Updated Leveling Weights", 15, C.gold, 440)
+		local close = S.Button(f, "X", 20, 20, dismissNotice, S.CLOSE)
+		close:SetPoint("TOPRIGHT", -10, -10)
+		paragraphs(f, {
+			"Pre-60 leveling weights have been rebuilt across all classes to better match real leveling and dungeon play (Level 60 Dungeon and Raid weights are unchanged).",
+			"Dungeon DPS now models sustained multi-pull dungeon runs instead of full-mana single pulls — casters and hunters properly value Intellect, Spirit, and MP5 instead of stacking Stamina and going OOM.",
+			"Questing weights now blend solo pace with dungeon capability, fix Warrior and Rogue Stamina vs. Spirit survival, and keep Hunter and Enhancement secondary mana stats behind primary damage stats.",
+			"Dungeon Healing now models sustained leveling pulls (MP5 > Intellect > Spirit > +Healing). Questing tooltips also show Dungeon DPS and Dungeon Healing checks, and Equip Best lets you swap bag sets cleanly.",
+			"Recording stays optional and local unless you manually copy and upload it. Reopen this notice anytime in Settings > Leveling weights.",
+		})
+		local learn = S.Button(f, "Learn more", 104, 24, function() openTab("weights") end, S.ACTION)
+		learn:SetPoint("BOTTOMLEFT", 16, 14)
+		learn.tip = "See the weights and limits for your spec and level."
+		local settings = S.Button(f, "Recording settings", 146, 24, function() openTab("settings") end, S.ACTION)
+		settings:SetPoint("LEFT", learn, "RIGHT", 8, 0)
+		local got = S.Button(f, "Got it", 90, 24, dismissNotice, S.CTA)
+		got:SetPoint("BOTTOMRIGHT", -16, 14)
+		notice = f
+	end
+	notice:Show()
+end
+
+-- The Settings button skips the one-time and login gates, but never stacks dialogs.
+function UI.ShowWeightNotice()
+	if shown(notice) or ns.Bands.IsEndgame(ns.Context.Level()) then return end
+	if not ns.Options.Get("onboarded") or not ns.Options.Get("recAsked") then
+		return ns.Print("Finish setup and answer the recording question first. You can choose not to record.")
+	end
+	if not UI.Calm() then return ns.Print("Open Leveling weights when out of combat, outside instances and free of other prompts.") end
+	showNotice()
+end
+
+local function maybeShowNotice()
+	if ns.db.weightNoticeVersion == noticeKey() or shown(notice) or shown(ns.Window.frame) then return end
+	local at = ns.Record.LoginAt()
+	if not at or GetTime() < math.max(noticeAfter, at + NOTICE_DELAY) then return end
+	if ns.Bands.IsEndgame(ns.Context.Level()) or not ns.Context.ClassKey() then return end
+	if value(IsPlayerMoving) or value(UnitIsAFK, "player") or value(UnitIsDeadOrGhost, "player") then return end
+	if UI.Calm() then showNotice() end
+end
+
 -- The opt-in question --------------------------------------------------------------------------------
 UI.OPTIN_TITLE = "Help improve PoleSim's gear weights?"
 UI.OPTIN_TEXT = {
@@ -92,8 +187,8 @@ UI.OPTIN_TEXT = {
 		.. "offers a copy-paste export for " .. UI.URL .. ".",
 	"Recorded: level, class, race, character stats, regen, worn item ids, talents, item stats that differ from PoleSim's data; each fight's length, the mobs' "
 		.. "type and level, kills and XP, your spell casts; meals, deaths, XP and rested, pauses. In dungeon groups: your healing, "
-		.. "the party's damage taken and deaths by role (class and level only), your mana if the game allows.",
-	"Never recorded: names (yours, realm, guild, party or mobs), chat, gold, map position, health.",
+		.. "party damage taken and deaths by role, classes and levels; your readable power, form, buffs, learned spells, weapon skills, ammo, pet family and activity, cast outcomes and target roles.",
+	"Never recorded: names, chat, gold, map position or current health. Character stats include maximum health and mana.",
 	"You can turn it off any time in Settings.",
 }
 local function answer(yes)
@@ -109,15 +204,7 @@ function UI.ShowOptIn()
 		local title = S.Text(f, 14, C.gold)
 		title:SetPoint("TOP", 0, -14)
 		title:SetText(UI.OPTIN_TITLE)
-		local y = -42
-		for i, text in ipairs(UI.OPTIN_TEXT) do
-			local t = line(f, y, text, 12, i == 1 and C.text or C.label)
-			-- the wrapped height (an estimate before the client has laid it out)
-			local h = t.GetStringHeight and t:GetStringHeight()
-			if type(h) ~= "number" or h <= 0 then h = math.ceil(#text * 12 * 0.62 / 428) * 15 end
-			y = y - h - 10
-		end
-		f:SetHeight(-y + 52)
+		paragraphs(f, UI.OPTIN_TEXT)
 		f.yes = S.Button(f, "Yes, record", 120, 24, function() answer(true) end, S.TAB_ON)
 		f.yes:SetPoint("BOTTOMRIGHT", f, "BOTTOM", -6, 14)
 		f.no = S.Button(f, "No thanks", 120, 24, function() answer(false) end, S.ACTION)
@@ -166,6 +253,7 @@ function UI.ShowCard()
 		f.stop = S.Button(f, "Stop asking", 104, 22, stop, S.ACTION)
 		f.stop:SetPoint("LEFT", f.later, "RIGHT", 8, 0)
 		f.stop.tip = "Keep recording without asking; /psg export still works and Settings can turn asking back on."
+		f:SetScript("OnHide", delayNotice)
 		card = f
 	end
 	card.text:SetText(UI.CardText())
@@ -266,8 +354,8 @@ local function build()
 	f.note:SetPoint("BOTTOMLEFT", 16, 12)
 	f.note:SetWidth(488)
 	f.note:SetWordWrap(true)
-	f.note:SetText("Nothing is deleted until you enter the code. Recording goes on meanwhile.")
 	f:SetScript("OnHide", function()
+		delayNotice()
 		parts = nil
 		box:ClearFocus()
 		code:ClearFocus()
@@ -277,12 +365,16 @@ local function build()
 	return f
 end
 function UI.OpenExport()
-	local p = ns.RecordExport.Export()
+	local p, more = ns.RecordExport.Export()
 	if not p then
+		if more then ns.Print(more) return end
 		ns.Print("Nothing recorded yet." .. (ns.Record.On() and "" or " Recording is off (Settings)."))
 		return
 	end
+	UI.InterruptWeightNotice()
 	if not win then build() end
+	win.note:SetText(more and "Oldest batch only. Confirm it, then use /psg export again for the rest."
+		or "Nothing is deleted until you enter the code. Recording goes on meanwhile.")
 	parts, part = p, 1
 	win:Show()
 	confirmMode(false)
@@ -317,6 +409,14 @@ function UI.GroupText()
 			(last.mp and last.mp.z or -1) >= 0 and tostring(last.mp.z) or "secret",
 			({ a = "role", d = "damage", c = "earlier fight" })[last.rs or ""] or "unknown",
 			#flags > 0 and ("; " .. table.concat(flags, ", ")) or "")
+		local obs = last.obs
+		if obs then
+			local readable = 0
+			for _, row in ipairs(obs.power) do if row[6] == 0 then readable = readable + 1 end end
+			out[#out + 1] = format("Power readable: %d/%d; cast events: %d; sheet: %s%s.", readable,
+				#obs.power, #obs.events, obs.context[2] == 1 and "pending or changed" or "linked",
+				(obs.clip[1] == 1 or obs.clip[2] == 1) and "; sample limit reached" or "")
+		end
 	end
 	return out
 end
@@ -325,7 +425,7 @@ ns.Slash("group", function()
 end)
 
 -- When to ask ----------------------------------------------------------------------------------------
--- From Record.Tick (every few seconds): the opt-in question once, then the upload card when due.
+-- From Record.Tick (even with recording off). Setup and recorder prompts take priority.
 function UI.Check()
 	if not ns.db then return end
 	local O = ns.Options
@@ -339,13 +439,27 @@ function UI.Check()
 		if at and GetTime() - at >= UI.OPTIN_DELAY and not shown(optIn) and UI.Calm() then UI.ShowOptIn() end
 		return
 	end
-	if not (ns.Record.On() and O.Get("recPrompt")) or shown(card) then return end
-	local r = ns.Record.Data()
-	if r and r.since >= r.askAt and UI.Calm() then UI.ShowCard() end
+	if shown(card) or shown(win) then return end
+	if ns.Record.On() and O.Get("recPrompt") then
+		local r = ns.Record.Data()
+		if r and r.since >= r.askAt then
+			if UI.Calm() then UI.ShowCard() end
+			return
+		end
+	end
+	maybeShowNotice()
 end
 
-ns.RegisterEvent("PLAYER_REGEN_DISABLED", function() if card and card:IsShown() then card:Hide() end end)
+ns.RegisterEvent("PLAYER_REGEN_DISABLED", function()
+	if shown(card) then card:Hide() end
+	UI.InterruptWeightNotice()
+end)
+ns.RegisterEvent("PLAYER_REGEN_ENABLED", delayNotice)
+ns.RegisterEvent("PLAYER_LEVEL_UP", function(level)
+	if ns.Bands.IsEndgame(level) then UI.InterruptWeightNotice() end
+end)
 ns.On("OPTIONS", function(k, v)
+	if k == "onboarded" or k == "recAsked" then delayNotice() end
 	if (k == "recPrompt" or k == "record") and v == false and card then card:Hide() end
 	if k == "recPrompt" and v == true then
 		local r = ns.Record.Data()

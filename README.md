@@ -1,13 +1,11 @@
 # PoleSim Gear
 
-Version 1.0.3. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
+Version 1.1.0. WoW: Forever addon: PoleSim's simulated, level-banded gear weights in game. Item scores with a
 "how?" breakdown, upgrade arrows, the best quest reward, and a gear planner window with where to get
-each upgrade. In testing.
+each upgrade.
 
-**Download:** the latest zip is on the [Releases page](https://github.com/petllama/polesim-gear/releases/latest).
-Unzip it into `World of Warcraft/_forever_/Interface/AddOns/` (a new install needs a game restart; an
-update needs `/reload`, unless its notes say it adds files: 0.7.7 adds two, 0.7.9 one and 0.7.24 two, so restart the
-game when updating to them).
+**Download:** the latest zip is on the [Releases page](https://github.com/petllama/polesim-gear/releases/latest) (or via the CurseForge app).
+Unzip it into `World of Warcraft/_forever_/Interface/AddOns/` (a new install or an update that adds files — including 1.1.0 — needs a full game restart; `/reload` won't load new files).
 
 **Support:** Join the [Polestar Discord](https://discord.gg/polestar) for PoleSim Gear questions,
 feedback and bug reports. In game, open `/psg` → **Settings** → **Support / Discord** and press
@@ -54,9 +52,20 @@ crossbow** (not thrown): other weapons are never an upgrade there and the toolti
 it gains most, and a set never plans one item in both hands. Feral druids score weapon DPS only (the paw
 ignores the weapon's speed).
 
-**Healer specs** (Restoration, Holy, Discipline) use leveling weights: what kills mobs fastest while
-questing (Holy paladins and Restoration shamans melee a lot while leveling, so Strength and weapon DPS
-count), not dungeon healing.
+**Which weights should I use?** Start with Open World Questing for solo leveling. It accounts for
+damage taken and recovery between kills. On the Weights tab, switch to Dungeon DPS for group damage,
+Dungeon Tank for tanking or Dungeon Healing for healing, where available. A quick boss kill with full
+mana doesn't tell you how much mana you'll have left three pulls later. We're checking both before
+recommending a single set for everyone. The explanation reopens in Settings → Leveling weights.
+
+**Dungeon check:** Questing comparisons show the item stats you gain and lose. For an upgrade against
+worn gear, look for estimated losses over 5% or 10% of maximum health or mana. When a reliable estimate
+isn't possible, check the raw stats. The check excludes set bonuses. It doesn't change scores, arrows
+or equip prompts. Even without a warning, check what you give up.
+
+**Healing while leveling:** Even as Shadow you can compare Dungeon Healing without changing talents.
+Keep useful Intellect, Spirit and healing pieces before selling your old gear. Switch back to Questing
+when solo. Even healer specs use solo priorities in Questing, not dungeon healing priorities.
 
 **Paladins:** PoleSim's spell power weight counts damage and Holy Light's healing, and every paladin spell
 hits for Holy damage, so "+spell damage" alone scores like Holy spell damage and "+healing" at what spell power
@@ -273,6 +282,8 @@ load of a version with the recorder a PoleSim-styled dialog asks **"Help improve
 weights?"** once for the account (**Yes, record** / **No thanks**); Settings > "Record leveling data for
 PoleSim" changes the answer any time. Data is kept per character in your SavedVariables
 (`PoleSimGearCharDB`), about the last 20 hours of active play.
+If you previously opted in on 1.0.x, recording pauses until you agree to the expanded dungeon
+observations. Existing recordings remain available. A previous refusal stays off.
 
 **Recorded** (nothing named):
 - a character sheet at login and at every level-up: level, class, race, base and effective Strength,
@@ -301,12 +312,16 @@ PoleSim" changes the answer any time. Data is kept per character in your SavedVa
   role, your own mana every second (only when the game lets addons read it), your +healing, Spirit,
   Intellect and mana regen at the start, drinking time since the last fight and your casts with their
   time into the fight. Forever's combat log is closed to addons, so heal and damage totals come from the
-  game's own damage meter, read right after each fight. At most 200 fights per export; `/psg group` shows
+  game's own damage meter, read right after each fight. Where readable, the recorder also notes your
+  active resource and maximum, form, buffs, learned spells, weapon skills, ammo, pet family and activity,
+  and cast outcomes with target roles. An unavailable sample is not a zero. A failed cast doesn't prove
+  you ran out of mana. Up to 200 dungeon fights can be held; `/psg group` shows
   whether it is recording where you are and what the last fight could read. Party members are told apart
   in memory only (to sort them into roles); no name or GUID is stored.
 
 **Never recorded:** names (yours, your realm, guild, party, other players or mobs), chat, gold, map
-position, health values; mana only your own, in dungeon group fights.
+position or current health. Character sheets include maximum health and mana. Power samples are yours
+only and limited to dungeon groups.
 
 **Uploading:** every 2-6 hours of active recorded play (your choice: Settings > "Ask me to upload
 every" 2 h / 4 h / 6 h, default 2 h, counted from your last upload; a new choice applies at once), at a
@@ -317,7 +332,9 @@ back on). `/psg export` (or Settings > Export now) opens the export any time: on
 highlighted: **Ctrl+C, then paste at polesim.petllama.com/upload**. A big export comes in numbered parts
 (Next). After sending, the website shows a 6-character code: click **I uploaded it** and type it in; only
 then are the uploaded records removed from your SavedVariables (nothing is deleted otherwise, apart from
-the 20-hour cap). A 4-hour export is about 4-5 KB. `/psg record` prints the state.
+the 20-hour cap). If the window says **Oldest batch only**, upload all parts of that batch, confirm
+its code, then run `/psg export` again for the remaining records. Old and new fights can share an
+export. `/psg record` prints the state.
 
 The export is compressed with LibDeflate (zlib licence, bundled in `PoleSimGear/Libs/LibDeflate`, loaded
 through LibStub, public domain, `Libs/LibStub`). The recorder adds new files: **a full game restart** is

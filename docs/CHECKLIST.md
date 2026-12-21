@@ -1,4 +1,10 @@
-# In-game checklist (one session, on a priest; section M on a mage; section Q on a warlock, druid, shaman or paladin; section S on a warrior, rogue, hunter, Feral druid, Enhancement shaman or Retribution/Protection paladin) — PoleSim Gear 1.0.3 (section Z on a dual-spec character; section W in a dungeon group as a healer)
+# In-game checklist — PoleSim Gear 1.1.0
+
+**1.1.0 over 1.0.3:** **FULL GAME RESTART required** (adds `BestEquip.lua`, `RecordContext.lua`, `RecordEvents.lua`, and `RecordPower.lua`; `/reload` won't load new files). Major pre-60 leveling weights overhaul, cross-role Questing tooltips, and one-click Equip Best from Bags (Level 60 Dungeon and Raid weights are unchanged):
+- **Pre-60 Leveling Weights Overhaul (all classes):** Rebuilt **Dungeon DPS** (20 specs) with a sustained multi-pull dungeon model so casters and hunters properly value Intellect, Spirit, and MP5 instead of stacking Stamina and going OOM; updated **Dungeon Healing** (13 specs) for sustained leveling pulls (`MP5 > Intellect > Spirit > +Healing`); updated **Questing** (20 DPS specs) to blend solo pace with dungeon capability, fix Warrior and Rogue Stamina vs. Spirit survivability, and keep Hunter and Enhancement secondary mana stats behind primary damage stats.
+- **Equip Best from Bags:** Added an **Equip Best** button to `/psg`'s bottom `Equipped gear` bar (left-click equips for your current view; right-click picks any main-spec mode or off-spec; hover previews swaps) plus an **Equip Best from Bags** section on the minimap right-click menu. Already-bound upgrades equip immediately out of combat; unbound Bind-on-Equip (BoE) upgrades open a confirmation dialog before binding.
+- **Cross-Role Questing Tooltips:** Hovering items while leveling in Questing mode now shows `Dungeon DPS` and `Dungeon Healing` comparison checks alongside health/mana tradeoff flags (warnings never alter scores).
+- **Recorder v2:** Expanded optional dungeon group observations; existing volunteers are asked once for fresh consent while prior refusals stay off, and older recordings remain exportable.
 
 **1.0.3 over 1.0.2:** No new addon files. `/reload` is enough when updating from 1.0.2.
 - **DaylightUI:** The upgrades panel now follows DaylightUI's auction house window. Click an upgrade to search by name on the Buy tab. Check the suffix and price before buying.

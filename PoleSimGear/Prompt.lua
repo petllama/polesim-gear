@@ -407,6 +407,7 @@ refresh = function()
 	S.SetEnabled(f.equip, not combat and not equipping)
 	f.equip.tip = combat and "Equipping waits until combat ends." or nil
 	Prompt.Anchor()
+	if ns.RecordUI then ns.RecordUI.InterruptWeightNotice() end
 	f:Show()
 end
 Prompt.Refresh = function() refresh() end

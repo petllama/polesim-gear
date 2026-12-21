@@ -43,12 +43,18 @@ function Options.Set(key, value)
 	if Options.DEFAULTS[key] == nil or type(value) ~= type(Options.DEFAULTS[key]) then return false end
 	if Options.CHOICES[key] and not Options.CHOICES[key][value] then return false end
 	if not ns.db then queued[key] = value end
-	opts()[key] = value
+	local o = opts()
+	o[key] = value
+	if key == "record" then o.recSchema = 2 end
 	ns.Fire("OPTIONS", key, value)
 	return true
 end
 
 ns.On("DB_READY", function()
+	-- Existing volunteers agreed to the earlier, narrower scope. Keep their saved data,
+	-- but wait for a fresh answer. Never reopen a prior refusal.
+	local o = opts()
+	if o.record and o.recSchema ~= 2 then o.record, o.recAsked = false, false end
 	local q = queued
 	queued = {}
 	for key, value in pairs(q) do Options.Set(key, value) end

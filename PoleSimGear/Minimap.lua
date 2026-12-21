@@ -105,7 +105,12 @@ function M.OpenModeMenu(owner)
 			end,
 		}
 	end
-	return S.OpenPopup(owner, items, { "TOPRIGHT", owner, "BOTTOMLEFT", 0, -2 }, 175)
+	local width = 175
+	if ns.BestEquip and ns.BestEquip.AddMenuItems then
+		ns.BestEquip.AddMenuItems(items, ctx)
+		width = 235
+	end
+	return S.OpenPopup(owner, items, { "TOPRIGHT", owner, "BOTTOMLEFT", 0, -2 }, width)
 end
 
 local function create()
@@ -150,7 +155,7 @@ local function create()
 			GameTooltip:AddLine(string.format("Level %d %s - %s", ctx.level or 0, ns.Spec.Title(ctx.cls, ctx.spec), modeLbl), 0.90, 0.78, 0.35)
 		end
 		GameTooltip:AddLine("Left-click: open or close the window", 1, 1, 1)
-		GameTooltip:AddLine("Right-click: change weight type", 1, 1, 1)
+		GameTooltip:AddLine(ns.BestEquip and "Right-click: weight type & equip best" or "Right-click: change weight type", 1, 1, 1)
 		GameTooltip:AddLine("Drag: move", 1, 1, 1)
 		GameTooltip:Show()
 	end)
