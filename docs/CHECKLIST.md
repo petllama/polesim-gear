@@ -1,4 +1,9 @@
-# In-game checklist — PoleSim Gear 1.1.0
+# In-game checklist — PoleSim Gear 1.1.1
+
+**1.1.1 over 1.1.0:** No new addon files (`/reload` is enough when updating from 1.1.0; a full game restart is still required if updating from 1.0.3 or earlier):
+- **Minimap Button Collectors (EllesmereUI / HidingBar / Addon Compartment):** Detached the minimap Weight Type & Equip Best popup into `UIParent` screen coordinates at `FULLSCREEN_DIALOG` strata so auto-hiding minimap drawers no longer close the menu before you can click an equip option, raised the BoE confirmation dialog above drawers, and enabled right-clicking PoleSim Gear in the Addon Compartment to open the menu at the cursor.
+- **Slash Command `/psg equip`:** Added `/psg equip [main | off | quest | dps | heal | tank]` as a direct and macroable fallback for equipping best bag gear.
+- **One-Time Notice:** Decoupled the leveling-weights notice from the addon version string so players who already dismissed the 1.1 notice won't see it again on 1.1.1 or future updates unless the notice itself changes.
 
 **1.1.0 over 1.0.3:** **FULL GAME RESTART required** (adds `BestEquip.lua`, `RecordContext.lua`, `RecordEvents.lua`, and `RecordPower.lua`; `/reload` won't load new files). Major pre-60 leveling weights overhaul, cross-role Questing tooltips, and one-click Equip Best from Bags (Level 60 Dungeon and Raid weights are unchanged):
 - **Pre-60 Leveling Weights Overhaul (all classes):** Rebuilt **Dungeon DPS** (20 specs) with a sustained multi-pull dungeon model so casters and hunters properly value Intellect, Spirit, and MP5 instead of stacking Stamina and going OOM; updated **Dungeon Healing** (13 specs) for sustained leveling pulls (`MP5 > Intellect > Spirit > +Healing`); updated **Questing** (20 DPS specs) to blend solo pace with dungeon capability, fix Warrior and Rogue Stamina vs. Spirit survivability, and keep Hunter and Enhancement secondary mana stats behind primary damage stats.

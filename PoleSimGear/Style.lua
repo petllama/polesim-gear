@@ -521,12 +521,13 @@ local function popupFrame()
 	keys:Hide()
 	p.keys = keys
 	p:SetScript("OnUpdate", function(self)
-		if not (self.owner and self.owner:IsVisible()) then closePopup() end
+		if not self.detach and not (self.owner and self.owner:IsVisible()) then closePopup() end
 	end)
 	p:SetScript("OnHide", function(self)
 		self.catcher:Hide()
 		self.keys:Hide()
 		self.owner = nil
+		self.detach = nil
 		for _, row in ipairs(self.rows) do row.item = nil end
 	end)
 	p:Hide()
@@ -536,11 +537,18 @@ local function popupFrame()
 end
 Style.PopupFrame = function() return popup end
 -- Open the popup for owner with items; anchor: { point, relativeTo, relativePoint, x, y }.
+-- detach: stay open even if owner hides (e.g. a minimap button collector drawer like EllesmereUI)
+-- and render above drawer frames at FULLSCREEN_DIALOG.
 -- -> the popup (nil for no items). Replaces one already open.
-function Style.OpenPopup(owner, items, anchor, minW)
+function Style.OpenPopup(owner, items, anchor, minW, detach)
 	closePopup()
 	if not items or #items == 0 then return nil end
 	local p = popupFrame()
+	local strata = detach and "FULLSCREEN_DIALOG" or "DIALOG"
+	p.catcher:SetFrameStrata(strata)
+	p.catcher:SetFrameLevel(detach and 10 or 1)
+	p:SetFrameStrata(strata)
+	p:SetFrameLevel(detach and 50 or 20)
 	local w = minW or 0
 	for i, it in ipairs(items) do
 		local row = popupRow(p, i)
@@ -565,6 +573,7 @@ function Style.OpenPopup(owner, items, anchor, minW)
 	p:ClearAllPoints()
 	p:SetPoint(anchor[1], anchor[2], anchor[3], anchor[4] or 0, anchor[5] or 0)
 	p.owner = owner
+	p.detach = detach and true or false
 	p.catcher:Show()
 	p:Show()
 	if not InCombatLockdown() then

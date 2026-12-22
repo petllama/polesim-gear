@@ -399,7 +399,7 @@ function BE.ShowBoeDialog(plan)
 	local C = S.C
 	if not boeDialog then
 		local d = CreateFrame("Frame", "PoleSimGearBoeDialog", UIParent)
-		d:SetFrameStrata("DIALOG")
+		d:SetFrameStrata("FULLSCREEN_DIALOG")
 		d:SetFrameLevel(200)
 		d:SetPoint("CENTER", 0, 60)
 		d:EnableMouse(true)
@@ -608,3 +608,22 @@ ns.RegisterEvent("BAG_UPDATE_DELAYED", function()
 		ns.Window.RefreshEquipBest()
 	end
 end)
+
+-- /psg equip [main|off|quest|dps|heal|tank]
+local SLASH_MODES = {
+	quest = "questing", questing = "questing",
+	dps = "dungeon_dps", dungeon_dps = "dungeon_dps",
+	heal = "dungeon_heal", healing = "dungeon_heal", dungeon_heal = "dungeon_heal",
+	tank = "dungeon_tank", dungeon_tank = "dungeon_tank",
+	raid_dps = "raid_dps", raid_heal = "raid_heal", raid_tank = "raid_tank",
+}
+if ns.Slash then
+	ns.Slash("equip", function(arg)
+		arg = (arg or ""):lower():match("^%s*(.-)%s*$")
+		if arg == "" or arg == "main" then return BE.Equip("main") end
+		if arg == "off" or arg == "offspec" then return BE.Equip("off") end
+		local m = SLASH_MODES[arg]
+		if m then return BE.Equip({ mode = m, switchMode = true }) end
+		if ns.Print then ns.Print("usage: /psg equip [main | off | quest | dps | heal | tank]") end
+	end)
+end

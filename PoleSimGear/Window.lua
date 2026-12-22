@@ -1545,4 +1545,10 @@ ns.On("ITEMS_MISSING", function()
 		if visible() then Win.Build() end
 	end)
 end)
-function PoleSimGear_OnAddonCompartmentClick() Win.Toggle() end
+function PoleSimGear_OnAddonCompartmentClick(_, buttonName)
+	if buttonName == "RightButton" and ns.Minimap and ns.Minimap.OpenModeMenu then
+		ns.Minimap.OpenModeMenu(UIParent, true)
+		return
+	end
+	Win.Toggle()
+end

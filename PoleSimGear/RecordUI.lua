@@ -113,14 +113,12 @@ function UI.InterruptWeightNotice()
 	end
 end
 
--- Strip prerelease suffixes (-rc10, etc.) so dismissing once holds across RC builds and the final release.
-local function noticeKey()
-	local v = tostring(ns.version or "")
-	return (v:gsub("%-.*$", ""))
-end
+-- Only bump WEIGHT_NOTICE_ID when the notice text itself materially changes so routine updates
+-- (1.1.1, 1.1.2, 1.2.0, ...) never re-spam players who already dismissed this notice.
+UI.WEIGHT_NOTICE_ID = "1.1.0"
 
 local function dismissNotice()
-	ns.db.weightNoticeVersion = noticeKey()
+	ns.db.weightNoticeVersion = UI.WEIGHT_NOTICE_ID
 	notice:Hide()
 end
 local function openTab(key)
@@ -138,7 +136,7 @@ local function showNotice()
 	if not notice then
 		local S, C = ns.Style, ns.Style.C
 		local f = dialog(500, 300)
-		line(f, -14, "PoleSim Gear " .. noticeKey() .. ": Updated Leveling Weights", 15, C.gold, 440)
+		line(f, -14, "PoleSim Gear 1.1: Updated Leveling Weights", 15, C.gold, 440)
 		local close = S.Button(f, "X", 20, 20, dismissNotice, S.CLOSE)
 		close:SetPoint("TOPRIGHT", -10, -10)
 		paragraphs(f, {
@@ -171,7 +169,7 @@ function UI.ShowWeightNotice()
 end
 
 local function maybeShowNotice()
-	if ns.db.weightNoticeVersion == noticeKey() or shown(notice) or shown(ns.Window.frame) then return end
+	if ns.db.weightNoticeVersion == UI.WEIGHT_NOTICE_ID or shown(notice) or shown(ns.Window.frame) then return end
 	local at = ns.Record.LoginAt()
 	if not at or GetTime() < math.max(noticeAfter, at + NOTICE_DELAY) then return end
 	if ns.Bands.IsEndgame(ns.Context.Level()) or not ns.Context.ClassKey() then return end

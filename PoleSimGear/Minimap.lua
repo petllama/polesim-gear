@@ -75,12 +75,14 @@ local function follow(self)
 	M.Place()
 end
 
--- Right-click popup to switch weight type (uses our taint-free Style.OpenPopup, never Blizzard's MenuUtil).
-function M.OpenModeMenu(owner)
+-- Right-click popup to switch weight type and equip best gear (taint-free Style.OpenPopup).
+-- Detached and anchored in UIParent screen space so minimap button drawers/collectors (e.g.
+-- EllesmereUI, HidingBar, Addon Compartment) that auto-hide on mouse-leave do not close the menu.
+function M.OpenModeMenu(owner, atCursor)
 	local S = ns.Style
 	if not (S and S.OpenPopup) then return nil end
 	local existing = S.PopupFrame and S.PopupFrame()
-	if existing and existing:IsShown() and existing.owner == owner then
+	if existing and existing:IsShown() and owner and existing.owner == owner then
 		S.ClosePopup()
 		return nil
 	end
@@ -110,7 +112,28 @@ function M.OpenModeMenu(owner)
 		ns.BestEquip.AddMenuItems(items, ctx)
 		width = 235
 	end
-	return S.OpenPopup(owner, items, { "TOPRIGHT", owner, "BOTTOMLEFT", 0, -2 }, width)
+	local anchor
+	if not atCursor and UIParent and owner and owner ~= UIParent and type(owner.GetLeft) == "function" and type(owner.GetBottom) == "function" then
+		local l, b = owner:GetLeft(), owner:GetBottom()
+		local oScale = (owner.GetEffectiveScale and owner:GetEffectiveScale()) or 1
+		local uScale = (UIParent.GetEffectiveScale and UIParent:GetEffectiveScale()) or 1
+		if l and b then
+			local x, y = l * oScale / uScale, (b * oScale / uScale) - 2
+			local pt = x < width + 16 and "TOPLEFT" or "TOPRIGHT"
+			anchor = { pt, UIParent, "BOTTOMLEFT", x, y }
+		end
+	end
+	if not anchor and UIParent and type(GetCursorPosition) == "function" then
+		local x, y = GetCursorPosition()
+		local uScale = (UIParent.GetEffectiveScale and UIParent:GetEffectiveScale()) or 1
+		if x and y then
+			local sx, sy = x / uScale, y / uScale
+			local pt = sx < width + 16 and "TOPLEFT" or "TOPRIGHT"
+			anchor = { pt, UIParent, "BOTTOMLEFT", sx, sy }
+		end
+	end
+	anchor = anchor or { "TOPRIGHT", owner, "BOTTOMLEFT", 0, -2 }
+	return S.OpenPopup(owner, items, anchor, width, true)
 end
 
 local function create()

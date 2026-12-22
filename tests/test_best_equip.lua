@@ -221,4 +221,61 @@ return {
 		end)
 		fx.done()
 	end,
+
+	minimap_drawer_hiding_keeps_menu_open_and_equips = function()
+		-- Simulates EllesmereUI / HidingBar minimap button drawer hiding the button right after Right-Click.
+		local fx = loadFx({ cls = "priest", spec = "shadow", mode = "questing", level = 38,
+			worn = {}, minimap = true })
+		local ns = fx.ns
+		ns.BestEquip.STEP_DELAY = 0
+		local bagItems = {
+			{ id = 7050, link = makeLink(7050), isBound = true, bindType = 2, loc = "INVTYPE_HEAD" },
+		}
+		withBags(bagItems, function(equipped)
+			local btn = ns.Minimap.button
+			local popup = ns.Minimap.OpenModeMenu(btn)
+			T.ok(popup and popup:IsShown(), "popup opened")
+			T.eq(popup.strata, "FULLSCREEN_DIALOG", "detached popup renders above minimap drawers")
+			-- Drawer auto-hides the minimap button before the user clicks the menu row
+			btn:Hide()
+			if popup.scripts and popup.scripts.OnUpdate then popup.scripts.OnUpdate(popup, 0.05) end
+			T.ok(popup:IsShown(), "popup stays open after minimap drawer hides owner")
+			-- Click the Main equip row
+			local clicked = false
+			for _, row in ipairs(popup.rows or {}) do
+				local txt = (row.label and row.label.text) or ""
+				if txt:find("Main: Open World Questing (1)", 1, true) then
+					row.scripts.OnClick(row)
+					clicked = true
+					break
+				end
+			end
+			T.ok(clicked, "clicked Main equip row")
+			T.eq(#equipped, 1, "equipped item even after drawer hid the minimap button")
+			T.eq(equipped[1].link, makeLink(7050))
+		end)
+		fx.done()
+	end,
+
+	addon_compartment_right_click_and_slash_equip = function()
+		local fx = loadFx({ cls = "priest", spec = "shadow", mode = "questing", level = 38,
+			worn = {}, other = "holy", minimap = true })
+		local ns = fx.ns
+		ns.BestEquip.STEP_DELAY = 0
+		local bagItems = {
+			{ id = 7050, link = makeLink(7050), isBound = true, bindType = 2, loc = "INVTYPE_HEAD" },
+		}
+		withBags(bagItems, function(equipped)
+			-- Right-click in Addon Compartment opens the detached Weight Type & Equip Best menu
+			_G.PoleSimGear_OnAddonCompartmentClick("PoleSimGear", "RightButton")
+			local popup = ns.Style.PopupFrame()
+			T.ok(popup and popup:IsShown(), "AddonCompartment RightButton opens menu")
+			ns.Style.ClosePopup()
+			-- /psg equip works cleanly as a macro/slash fallback
+			_G.SlashCmdList.POLESIMGEAR("equip")
+			T.eq(#equipped, 1, "/psg equip equips best item")
+			T.eq(equipped[1].link, makeLink(7050))
+		end)
+		fx.done()
+	end,
 }
